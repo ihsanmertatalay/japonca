@@ -242,9 +242,7 @@
  "barla:00105": [
   "mektubat:02980"
  ],
- "barla:02226": [
-  "mektubat:02980"
- ],
+ "barla:02226": null,
  "emirdag1:00515": [
   "mektubat:02980"
  ],
@@ -252,7 +250,7 @@
   "mektubat:02980"
  ],
  "latifnukte:00269": [
-  "mektubat:02980"
+  "barla:02226"
  ],
  "sunuhat:00324": [
   "mektubat:02980"
@@ -269,5 +267,9 @@
  ],
  "barla:00107": [
   "mektubat:02983"
+ ],
+ "barla:02224": null,
+ "latifnukte:00267": [
+  "barla:02224"
  ]
 }
