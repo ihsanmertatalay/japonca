@@ -7,7 +7,7 @@ export const meta = {
   ],
 }
 const D = '/home/user/japonca/japonca'
-const MODEL = 'claude-opus-5-6', EFFORT = 'xhigh'
+const MODEL = args.model, EFFORT = args.effort || 'xhigh'
 const liste = args.parcalar
 const TERIM = { type: 'array', description: 'terimler.tsv listesinde bulunmayan, bu parçada karşılık verdiğin yeni özel adlar ve önemli terimler (en fazla 25)', items: { type: 'object', properties: { tr: { type: 'string' }, ja: { type: 'string' } }, required: ['tr', 'ja'] } }
 const S1 = { type: 'object', properties: { durum: { type: 'string', enum: ['tamam', 'sorunlu'] }, not: { type: 'string', description: 'tek-iki cümle' }, yeni_terimler: TERIM }, required: ['durum', 'not', 'yeni_terimler'] }

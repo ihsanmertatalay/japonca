@@ -56,6 +56,11 @@ def baslik_sade(j):
     if (j[0] + j[-1]) in ('（）', '〔〕') and not re.search('[（）〔〕]', re.sub('（[^（）]*）', '', j[1:-1])): j = j[1:-1].rstrip('：:。')
     return re.sub('^原注：', '', j)
 
+def bicim(t):
+    """ünlem/soru işaretinden sonra cümle sürüyorsa tam genişlik boşluk"""
+    t = re.sub(r'(?<=[！？])[ \t]+(?=\S)', '　', t)
+    return re.sub(r'([！？])(?=[ぁ-んァ-ヶ一-龥々「『（〔])', r'\1　', t)
+
 def derle(kod, D, eksik_izin=False):
     k = next(x for x in KITAPLAR if x['kod'] == kod)
     U = birimler(kod)
@@ -66,18 +71,21 @@ def derle(kod, D, eksik_izin=False):
     eksik = []; basja = {}
     cur = None
     def ekle(pg, t, yeni_par=True):
-        t = t.strip('\n')
+        t = bicim(t.strip('\n'))
         if t.strip(): sayfa[pg].append(t.strip())
     x = 0
     while x < len(U):
         u = U[x]; y = x + 1
         if u['tur'] == 'ayrac' or u['ref'] == ['*']:
             m = u['metin']; m = '＊　＊　＊' if u['tur'] == 'ayrac' else m
+            m = re.sub(r'^\{\s*\(\*\)\s*:?', '〔＊：', m)
             ekle(u['sayfa'], m); x = y; continue
         if u['ref'] is None:
             t = D.coz(u['id'])
             if t is None: eksik.append(u['id']); t = '〔未訳 %s〕' % u['id']
-            elif D.ham.get(u['id'], '').startswith('%KOPYA'): t = grup_yapistir([u], [t])
+            elif D.ham.get(u['id'], '').startswith('%KOPYA'):
+                while y < len(U) and U[y]['ref'] == []: y += 1          # elle ayrılmış yapıştırma grubu (ref_duzelt.json)
+                t = grup_yapistir(U[x:y], [t.replace('\n', '\n\n') if y > x + 1 else t])
         else:
             while y < len(U) and U[y]['ref'] == []: y += 1
             js = [D.coz(r) for r in u['ref']]

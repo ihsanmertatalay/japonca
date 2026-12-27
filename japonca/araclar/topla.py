@@ -11,7 +11,7 @@ def main():
         F = json.load(open(os.path.join(d, 'fihrist.json'), encoding='utf-8'))
         assert not any('未訳' in p['metin'] for p in P), k['kod']
         assert len(P) == k['sayfa_sayisi'], k['kod']
-        harf += sum(len(re.sub(r'\s', '', p['metin'])) for p in P)
+        harf += sum(len(re.sub(r'[\s\u0610-\u061A\u064B-\u065F\u0670\u06D6-\u06ED]', '', p['metin'])) for p in P)
         L.append({'sira': k['sira'], 'kod': k['kod'], 'ad': KJA[k['kod']], 'asil_ad': k['ad'], 'grup': k['grup'], 'klasor': k['klasor'], 'ilk_sayfa': k['ilk_sayfa'], 'son_sayfa': k['son_sayfa'],
                   'sayfa_sayisi': len(P), 'fihrist_girdisi': len(F), 'bos_sayfalar': [p['sayfa'] for p in P if not p['metin'].strip()]})
         top += P

@@ -1,0 +1,649 @@
+[
+ {
+  "d": "d1_01",
+  "okunan_birim": 132,
+  "puan": 9,
+  "genel": "132 birimin tamamı asılla cümle cümle karşılaştırıldı. Ağır mana veya akide hatası, atlanmış cümle, yanlış sure adı bulunmadı; edep dili, terimler ve üslup tutarlı, Japonca vakur ve akıcı. Yalnız \"rıza\" kelimesinin eziyet bağlamında 満悦 ile karşılanması yanlış çağrışım yapıyor; geri kalanlar küçük dilbilgisi ve terim pürüzleridir.",
+  "bulgular": [
+   {
+    "id": "emirdag2:01733 emirdag2:01734",
+    "onem": "orta",
+    "sorun": "\"Sabırla, rıza ile mukabele ettim\": burada rıza, eziyeti itirazsız, gönülden kabullenmektir. 満悦 Japoncada 'keyiflenme, hoşnut olup sevinme' anlamına gelir; 'zulme keyifle karşılık verdim' gibi okunuyor. Sözlükteki 満悦（リダー） karşılığı makam manası içindir.",
+    "eski": "忍耐と満悦（リダー）とをもって応えてきた。",
+    "yeni": "忍耐と、心からの甘受（リダー）とをもって応えてきた。"
+   },
+   {
+    "id": "emirdag2:01733 emirdag2:01734",
+    "onem": "orta",
+    "sorun": "Aynı birimdeki ikinci \"sabır ve rıza ile karşıladım\"; yukarıdaki düzeltmeyle aynı kelime kullanılmalı, 満悦 burada da yanlış çağrışım yapıyor.",
+    "eski": "忍耐と満悦とをもって、それを迎えたのである。",
+    "yeni": "忍耐と甘受とをもって、それを迎えたのである。"
+   },
+   {
+    "id": "sualar:00783",
+    "onem": "hafif",
+    "sorun": "\"Tenevvür edip müstefid eder\": edilgen 照らされ (özne biz) ile ettirgen 益を得させる (özne iman) aynı sıfat cümlesinde karışmış, özne kayıyor.",
+    "eski": "数え尽くせぬ光と贈り物とに照らされ、そこから益を得させるほどの信仰",
+    "yeni": "数え尽くせぬ光と贈り物とをもってわれらを照らし、そこから益を得させるほどの信仰"
+   },
+   {
+    "id": "sualar:01129",
+    "onem": "hafif",
+    "sorun": "\"Kur'anın îcazlı i'cazı\": îcaz i'cazın sıfatıdır. Çeviride 簡潔さを具えた Kur'an'ı niteliyor gibi okunuyor.",
+    "eski": "簡潔さ（イージャーズ）を具えたクルアーンの奇跡性（イウジャーズ）のうちにある驚異の数々",
+    "yeni": "クルアーンの、簡潔さ（イージャーズ）を具えた奇跡性（イウジャーズ）のうちにある驚異の数々"
+   },
+   {
+    "id": "tarihce:03620",
+    "onem": "hafif",
+    "sorun": "\"Evhamlandırmışlar\" yersiz kuruntuya düşürmektir; 疑念 (makul şüphe) zayıf kalıyor. Ayrıca cümlede özne olmadığı için fiili müellif yapmış gibi okunabiliyor.",
+    "eski": "と言って、彼らに疑念を抱かせた。",
+    "yeni": "と言われて、彼らは疑心暗鬼に陥らされたのである。"
+   },
+   {
+    "id": "barla:01006",
+    "onem": "hafif",
+    "sorun": "\"Her zaman emrine âmâde ve hazır olduğum Cenab-ı Mün'im\": 用意を私がしております dizilişi Japoncada bozuk ve takılıyor.",
+    "eski": "いつにてもその御命令のままに従う用意を私がしております至高なる恵み主が、",
+    "yeni": "私がいつにてもその御命令のままに従う覚悟でおります、至高なる恵み主が、"
+   },
+   {
+    "id": "sozler:03274",
+    "onem": "hafif",
+    "sorun": "\"Âmennâ ve saddaknâ\" terim listesinde ve mektubat:03217'de われらは信じ、まことと認めた şeklindedir; burada farklı yazılmış.",
+    "eski": "（われらは信じ、真実と認めた）",
+    "yeni": "（われらは信じ、まことと認めた）"
+   }
+  ]
+ },
+ {
+  "d": "d1_02",
+  "okunan_birim": 114,
+  "puan": 8,
+  "genel": "Çeviri genel olarak sadık, vakur ve terimce tutarlıdır; akide ve edep hatasına, yanlış âyet manasına veya ters çevrilmiş mantığa rastlamadım. İki asıl eksik var: munazarat:00048 hiç çevrilmemiş (\"〔未訳〕\" kalmış), tarihce:04126 imzasında ise \"namına\" manası ve \"Muhsin\" ismi düşmüş. Geri kalan bulgular küçük kelime ve terim pürüzleridir; ayrıca tarihce:00529 ve 00530'da \"！\" işaretinden sonraki boşluk diğer birimlerin aksine yarım genişliktedir.",
+  "bulgular": [
+   {
+    "id": "munazarat:00048",
+    "onem": "agir",
+    "sorun": "Birim hiç çevrilmemiş, yayına \"未訳\" yer tutucusu ile gidiyor. Sualin cevabının ilk cümlesi (\"Muhali taleb etmek, kendine fenalık etmektir\") tamamen eksik; sonraki paragraf da bağlamsız kalıyor. Önerilen metin, aynı vecizenin diğer kitaplardaki mevcut çevirisiyle uyumludur.",
+    "eski": "〔未訳〕",
+    "yeni": "答：不可能なことを求めるのは、みずからに害悪をなすことである……。"
+   },
+   {
+    "id": "tarihce:04126",
+    "onem": "orta",
+    "sorun": "TR \"İstanbul Üniversitesi Nur Talebeleri namına / Muhsin\". JA \"Nur talebelerinden biri\" demiş: \"namına\" (talebeler adına) manası kaybolmuş ve imza sahibinin ismi Muhsin atlanmış.",
+    "eski": "イスタンブル大学のヌールの学徒のひとり",
+    "yeni": "イスタンブル大学のヌールの学徒たちを代表して\nムフスィン"
+   },
+   {
+    "id": "stgayb:01125",
+    "onem": "hafif",
+    "sorun": "TR'de iki yerde de \"Risale-i Nur\" geçtiği hâlde ilki \"リサーレトゥン・ヌール\", hemen sonraki cümledeki \"リサーレイ・ヌール\" yazılmış; okur iki ayrı eser zanneder.",
+    "eski": "『リサーレトゥン・ヌール』の学徒たちのありさま",
+    "yeni": "『リサーレイ・ヌール』の学徒たちのありさま"
+   },
+   {
+    "id": "stgayb:01125",
+    "onem": "hafif",
+    "sorun": "\"Beşaret-i Gavsiye\"deki Gavs yalnız \"救援者\" diye verilmiş; Japon okur bunun Gavs-ı A'zam unvanı olduğunu anlayamaz. Terim listesindeki karşılık 救援者（ガウス）'dur.",
+    "eski": "アリーと救援者との吉報とに",
+    "yeni": "アリーと救援者（ガウス）との吉報とに"
+   },
+   {
+    "id": "sozler:02076",
+    "onem": "hafif",
+    "sorun": "\"İki levha-i hakikat\" burada 絵図 diye geçiyor, fakat hemen ardından gelen başlık (Birinci Levha) 第一の画幅. Aynı kelime yan yana iki ayrı karşılık aldığı için okur atfın hangi levhaya olduğunu göremiyor. Başlıklar bütün kitaplarda 画幅 olduğundan burası ona uydurulmalı.",
+    "eski": "二枚の真理の絵図",
+    "yeni": "二枚の真理の画幅"
+   },
+   {
+    "id": "sualar:02596",
+    "onem": "hafif",
+    "sorun": "\"Sû'-i istimal\" burada gençliğin kötüye kullanılmasıdır; 誤用 \"yanlışlıkla hatalı kullanma\" hissi verir ve 放蕩 ile hastaneye düşme bağlamına oturmaz. Terim listesindeki karşılık 濫用'dur.",
+    "eski": "誤用と放蕩とによって病院に",
+    "yeni": "濫用と放蕩とによって病院に"
+   },
+   {
+    "id": "sualar:03811",
+    "onem": "hafif",
+    "sorun": "\"Rızık isteyenlerin zevklerini memnun etmek\"te zevk, tat alma duyusudur; 味わいを喜ばせる Japoncada tuhaf duruyor (味わい yiyeceğin tadıdır) ve az sonraki 美味なる味わい ile karışıyor.",
+    "eski": "糧を求めるものたちの味わいを喜ばせるために",
+    "yeni": "糧を求めるものたちの味覚を喜ばせるために"
+   },
+   {
+    "id": "sualar:03811",
+    "onem": "hafif",
+    "sorun": "Allah'ın \"mu'cizatlı ilmi\" yalın 知 ile verilmiş; aynı birimin başında ve önceki birimlerde aynı sıfat 御知識 diye geçiyor. Terim ve edep birliği için düzeltilmeli.",
+    "eski": "奇跡に満ちた知とを目に示し",
+    "yeni": "奇跡に満ちた御知識とを目に示し"
+   },
+   {
+    "id": "bcevab:00863",
+    "onem": "hafif",
+    "sorun": "\"Canlandıran\" burada hayat ve canlılık verendir; 生き返らせる \"ölüyü diriltmek\" manasına kayıyor ve \"öldüren\" ile kurulan karşıtlığı zayıflatıyor.",
+    "eski": "人間を生き返らせるのは、希望である。",
+    "yeni": "人間を生かすのは、希望である。"
+   }
+  ]
+ },
+ {
+  "d": "d1_03",
+  "okunan_birim": 111,
+  "puan": 9,
+  "genel": "111 birimin hepsi cümle cümle karşılaştırıldı. Ağır veya orta derecede mana, akide ya da sure/hadis hatası bulunmadı. Mana, mantık bağları ve edep dili korunmuş, terimler terimler.tsv ile uyumlu; aşağıdakiler yalnız küçük pürüzlerdir. Bilgi için: sozler:04761-04762 biriminde JA'nın gösterilen TR'den uzun olması, manzumenin sayfa bölünmesinden kaynaklanıyor (devamı Hizmet Rehberi s. 192'de), hata değildir.",
+  "bulgular": [
+   {
+    "id": "stgayb:00364",
+    "onem": "hafif",
+    "sorun": "TR'de emare, 'pek çok adamların tokat yemeleri gibi, bu sene ... umumî sıkıntının bir sebebi olduğunu göstermesi'dir; yani asıl emare ikinci kısımdır, tokat yeme benzetme tarafıdır. JA emareyi yalnız tokat yemeye bağlayıp cümleyi kapatıyor, asıl emare ek bir cümleye düşüyor.",
+    "eski": "そのしるしの一つは、『リサーレイ・ヌール』に苦難を与え、あるいはその奉仕から身を引いた、きわめて多くの人々が、平手打ちを受けていることである。それと同じように、今年、",
+    "yeni": "そのしるしの一つは、こうである。『リサーレイ・ヌール』に苦難を与え、あるいはその奉仕から身を引いた、きわめて多くの人々が平手打ちを受けているのと同じように、今年、"
+   },
+   {
+    "id": "muhakemat:00324",
+    "onem": "hafif",
+    "sorun": "İmkân-ı aklî tarifinde tereddüdün konusu 'varlığına da yokluğuna da kat'î delil bulunamayan bir emir'dir. JA'da '手に入らぬことに、判断を迷う' ifadesi, delilin bulunmayışı karşısında tereddüt ediliyormuş gibi okunuyor; tarif bulanıklaşıyor.",
+    "eski": "その存在と無とについて決定的な証拠の手に入らぬことに、判断を迷うことである",
+    "yeni": "すなわち、その存在についても無についても決定的な証拠の手に入らぬ事柄について、判断を迷うことである"
+   },
+   {
+    "id": "stgayb:01047",
+    "onem": "hafif",
+    "sorun": "Son cümlede '受け止めた' fiilinin nesnesi yok; neyin hıfz-ı İlahî ve imdad-ı gaybî telakki edildiği dilbilgisi bakımından açıkta kalıyor.",
+    "eski": "居合わせた仲間たちも、定められた寿命",
+    "yeni": "居合わせた仲間たちも、これを、定められた寿命"
+   },
+   {
+    "id": "sozler:00521",
+    "onem": "hafif",
+    "sorun": "'hüccet-i a'zam'daki a'zam 'en büyük, en azametli' demektir; '最も力ある' (en kuvvetli) manayı kaydırıyor. Terimler listesinde de a'zam 最も偉大なる／至大なる／最大の ile karşılanıyor.",
+    "eski": "最も力ある一つの明証とを",
+    "yeni": "最も偉大なる一つの明証とを"
+   },
+   {
+    "id": "sozler:04754",
+    "onem": "hafif",
+    "sorun": "Ünlemden sonra cümle devam ederken kitabın genelinde kullanılan tam genişlik boşluk burada eksik (diğer birimlerde '道連れよ！　いまや' biçiminde).",
+    "eski": "おお、真理を求める者よ！真理においては",
+    "yeni": "おお、真理を求める者よ！　真理においては"
+   },
+   {
+    "id": "sozler:04757",
+    "onem": "hafif",
+    "sorun": "Aynı biçim pürüzü: ünlemden sonra tam genişlik boşluk eksik.",
+    "eski": "おお、イスラーム世界よ！あなたの",
+    "yeni": "おお、イスラーム世界よ！　あなたの"
+   }
+  ]
+ },
+ {
+  "d": "d1_04",
+  "okunan_birim": 118,
+  "puan": 9,
+  "genel": "118 birimin tamamı cümle cümle karşılaştırıldı; ağır mana veya akide hatası bulunmadı. Çeviri eksiksiz, vakur ve terim bakımından tutarlıdır; âyet/hadis manaları ve sure adları doğrudur. Bulgular bir manzum mısradaki yanlış anlaşılmaya açık ifade ile birkaç terim, saygı dili ve noktalama pürüzünden ibarettir.",
+  "bulgular": [
+   {
+    "id": "konferans:00507",
+    "onem": "orta",
+    "sorun": "「御禁止を行う」 Japoncada 'yasaklanan şeyi yapmak' gibi anlaşılabilir. Asıl mana her emrini ve her nehyini yerine getirmeye, yani yasağa riayet etmeye azimdir. 「守り行う」 ile hem emir hem nehiy için doğru mana sağlanır.",
+    "eski": "その御禁止の一つひとつを行わんとする固き決意",
+    "yeni": "その御禁止の一つひとつを守り行わんとする固き決意"
+   },
+   {
+    "id": "mektubat:00361",
+    "onem": "hafif",
+    "sorun": "'sırr-ı akrebiyetin inkişafına bakar' burada 'ona dayanır, onunla ilgilidir' demektir. Bir sonraki cümledeki 'kurbiyet esası üzerine gider' ile mukabildir. 「〜へと向かう」 inkişafı varılacak bir hedef gibi gösterip karşıtlığı bulandırıyor.",
+    "eski": "至近性の秘義が開き示されることへと向かう。",
+    "yeni": "至近性の秘義が開き示されることに基づいている。"
+   },
+   {
+    "id": "mektubat:02188",
+    "onem": "hafif",
+    "sorun": "'İhtilaf' burada sadece farklılık (相違) değil, tefrika ve anlaşmazlıktır. Uhuvvet bahsinde zalimlerin istifade ettiği şey müminlerin çekişmesidir; 相違 zayıf kalıyor.",
+    "eski": "あなたがたの相違につけ込む不義の者たち",
+    "yeni": "あなたがたの不和対立につけ込む不義の者たち"
+   },
+   {
+    "id": "sozler:03471",
+    "onem": "hafif",
+    "sorun": "terimler.tsv 'cesed-i necmî' için 星のごとき身体, 'beden-i misalî' için 像の世界の身体 veriyor. 「星気の身体」 okültizmdeki 'astral beden' (星気体) çağrışımı yapıyor. 「像の身体（ミサール体）」 de terim listesinden ayrılıyor ve anlaşılması güç.",
+    "eski": "星気の身体よりも像の身体（ミサール体）よりもなお優美なる",
+    "yeni": "星のごとき身体よりも、像の世界の身体よりもなお優美なる"
+   },
+   {
+    "id": "kastamonu:00969",
+    "onem": "hafif",
+    "sorun": "'Şuhur-u Muharreme' terimler.tsv'de 神聖なる諸月（アシュフル・フルム） olarak tespit edilmiştir ve başka yerlerde böyle geçer. 「禁制の月々」 hem listeden ayrılıyor hem Japon okura kapalı kalıyor.",
+    "eski": "聖なる禁制の月々ののち",
+    "yeni": "神聖なる諸月（アシュフル・フルム）ののち"
+   },
+   {
+    "id": "lemalar:00009",
+    "onem": "hafif",
+    "sorun": "Aynı birimin sonunda Hz. Yunus için 「目の当たりにされた」 saygı dili kullanılmışken burada düz 「見た」 denmiş. Peygamber hakkında edep ve üslup birliği için saygı hâli gerekir.",
+    "eski": "をもって見た。それゆえ、独一性",
+    "yeni": "をもって見られた。それゆえ、独一性"
+   },
+   {
+    "id": "sozler:02279",
+    "onem": "hafif",
+    "sorun": "Asılda parantez yoktur. Japoncada 「、）」 ile biten parantez noktalama bakımından bozuktur ve cümle akışını kesiyor.",
+    "eski": "（第十二の言葉において説き明かされ、証明されているように、）",
+    "yeni": "第十二の言葉において説き明かされ、証明されているように、"
+   }
+  ]
+ },
+ {
+  "d": "d1_05",
+  "okunan_birim": 105,
+  "puan": 9,
+  "genel": "Kısımdaki 105 birimin tamamı cümle cümle karşılaştırıldı; akideye veya manaya dokunan ağır bir hata, atlama, yanlış âyet manası veya yanlış sure adı bulunmadı, çeviri çok sağlam. Kayda değer iki pürüz var: Meyve Risalesi'nde art arda gelen her \"Birisi\"nin \"第一は、\" yapılması ve \"yalanlarının delilleri\" ifadesinin \"sahte deliller\" diye de okunabilmesi. Hakikat Çekirdekleri'nde numara biçimi 85'ten itibaren kanjiden Arap rakamına dönüyor; bu bozukluk denetlenen parçanın dışında 93-111 arasında da sürüyor, orada da düzeltilmeli.",
+  "bulgular": [
+   {
+    "id": "sozler:00647",
+    "onem": "orta",
+    "sorun": "\"Birisi:\" = \"(onlardan) biri\"; \"birincisi\" değil. Meyve Risalesi'nde (s.131) aynı sırada art arda birkaç kere geçtiği için Japoncada peş peşe \"第一は、…第一は、…\" çıkıyor, sıralama bozuk ve anlaşılmaz görünüyor. Birim başka kitaplarda da ortak kullanılıyor; önerilen karşılık orada da uyar.",
+    "eski": "第一は、",
+    "yeni": "その一つは、"
+   },
+   {
+    "id": "bcevab:00823",
+    "onem": "orta",
+    "sorun": "\"彼らの虚偽の証拠\" Japoncada \"onların sahte delilleri\" diye de okunur; asıl mana \"yalan söylediklerinin birkaç delili\"dir. Bölümün giriş cümlesi olduğu için çift anlam giderilmeli.",
+    "eski": "彼らの虚偽の証拠のいくつかは、次のとおりです。",
+    "yeni": "彼らが偽りを述べていることを示す証拠のいくつかは、次のとおりです。"
+   },
+   {
+    "id": "bcevab:00824",
+    "onem": "hafif",
+    "sorun": "\"恩義を負う\" fiili \"誰に\" ister, \"誰から\" değil; \"値打ちも置かずに\" da Japoncada yerleşik bir kullanım değil (\"値打ちを認める\").",
+    "eski": "誰からも恩義を負うことなく、五千リラの贈り物にさえ、びた一文の値打ちも置かずに",
+    "yeni": "誰にも恩義を負うことなく、五千リラの贈り物にさえ、びた一文の値打ちも認めずに"
+   },
+   {
+    "id": "lemalar:01530",
+    "onem": "hafif",
+    "sorun": "\"生からも祖国からも、望みの絶たれる思い\" Japoncada bozuk bir bağlantı; \"hayattan ve vatandan bir me'yusiyet geldi\" manası \"生にも祖国にも望みを失う\" ile düzgün verilir.",
+    "eski": "生からも祖国からも、望みの絶たれる思いがした",
+    "yeni": "生にも祖国にも、望みを失う思いがした"
+   },
+   {
+    "id": "sunuhat:00377",
+    "onem": "hafif",
+    "sorun": "\"安易\" bugünkü Japoncada \"kolaycılık, üstünkörülük\" gibi menfî bir mana taşır; âyetteki \"yüsr\" (kolaylık, ferahlık) için uygun değil. Aynı ibare Şuâlar, Sikke-i Tasdik ve Kastamonu metinlerinde de geçiyor; oralarda da birlikte düzeltilmeli.",
+    "eski": "困難とともに安易がある",
+    "yeni": "困難とともに容易さがある"
+   },
+   {
+    "id": "sozler:00814",
+    "onem": "hafif",
+    "sorun": "Aynı seride başlıklar \"第二の論点\", \"第四の論点\" iki noktasız iken yalnız üçüncüsü \"：\" ile bitiyor; yan yana başlıklarda biçim kopukluğu.",
+    "eski": "第三の論点：",
+    "yeni": "第三の論点"
+   },
+   {
+    "id": "mektubat:03807",
+    "onem": "hafif",
+    "sorun": "Vecizeler 84'e kadar \"八十四、\" biçiminde numaralı iken burada birden \"85．\" oluyor (kılavuz: metin içinde kanji). Ayrıca 82. vecizede \"生命\" denilen \"hayat\" burada \"生\" olmuş; terim birliği bozuluyor.",
+    "eski": "85．糧（リズク）は、御力の眼差しにおいて、生と同じほどに重要である",
+    "yeni": "八十五、糧（リズク）は、御力の眼差しにおいて、生命と同じほどに重要である"
+   },
+   {
+    "id": "mektubat:03807",
+    "onem": "hafif",
+    "sorun": "\"Hayat; muhassal-ı mazbuttur\": yan yana vecizelerdeki \"生命\" terimiyle birlik için (önceki bulguyla beraber uygulanmalı).",
+    "eski": "生は、集約され、形の定まった成果であり",
+    "yeni": "生命は、集約され、形の定まった成果であり"
+   },
+   {
+    "id": "mektubat:03808",
+    "onem": "hafif",
+    "sorun": "Numara biçimi 81-84 ile uyumsuz.",
+    "eski": "86．",
+    "yeni": "八十六、"
+   },
+   {
+    "id": "mektubat:03809",
+    "onem": "hafif",
+    "sorun": "Numara biçimi 81-84 ile uyumsuz.",
+    "eski": "87．",
+    "yeni": "八十七、"
+   },
+   {
+    "id": "mektubat:03810",
+    "onem": "hafif",
+    "sorun": "Numara biçimi 81-84 ile uyumsuz.",
+    "eski": "88．",
+    "yeni": "八十八、"
+   },
+   {
+    "id": "mektubat:03811",
+    "onem": "hafif",
+    "sorun": "Numara biçimi 81-84 ile uyumsuz.",
+    "eski": "89．",
+    "yeni": "八十九、"
+   },
+   {
+    "id": "mektubat:03812",
+    "onem": "hafif",
+    "sorun": "Numara biçimi 81-84 ile uyumsuz.",
+    "eski": "90．",
+    "yeni": "九十、"
+   },
+   {
+    "id": "mektubat:03813",
+    "onem": "hafif",
+    "sorun": "Numara biçimi 81-84 ile uyumsuz.",
+    "eski": "91．",
+    "yeni": "九十一、"
+   },
+   {
+    "id": "mektubat:03814",
+    "onem": "hafif",
+    "sorun": "Numara biçimi 81-84 ile uyumsuz (93-111 arası da aynı şekilde düzeltilmeli).",
+    "eski": "92．",
+    "yeni": "九十二、"
+   }
+  ]
+ },
+ {
+  "d": "d1_06",
+  "okunan_birim": 121,
+  "puan": 9,
+  "genel": "121 birimin tamamı Türkçe asılla cümle cümle karşılaştırıldı; mana, akide ve edep bakımından ağır bir hataya rastlanmadı. Yanlış veya müphem meallere değil Arapça asla uyulmuş (ör. Mütenebbî beyti, Tâhâ 20:47), üslup vakur ve akıcı. Tek esaslı mesele, Hakikat Nurları s. 45'te ortak kullanılan birimin o kitapta bulunmayan iki cümleyi getirmesidir; kalanlar terim birliği ve ifade pürüzleridir.",
+  "bulgular": [
+   {
+    "id": "emirdag1:00568",
+    "onem": "orta",
+    "sorun": "Hakikat Nurları'ndaki Türkçe metin (haknurlari:00149) 'lâzım ve elzemdir' ile bitiyor. Japoncada ise yalnız Emirdağ Lâhikası'nda bulunan devam cümleleri de (Hem onun mesleğinde şahsa ehemmiyet verilmiyor… aramıyorlar) yer alıyor; bu kitap için asılda olmayan ek metindir. DİKKAT: düzeltme yalnız Hakikat Nurları sayfasına (haknurlari:00149 için ayrı birim olarak) uygulanmalı; Emirdağ Lâhikası'ndaki emirdag1:00568 çevirisi doğrudur, kısaltılmamalı.",
+    "eski": "必要なのである。そのうえ、その道筋においては、個人というものに重きは置かれない。精神的な共同事業と、兄弟たちが互いのうちに自らを没し去るタファーニー（相互の滅却）という点からして、『リサーレイ・ヌール』が授かっている幾千もの学問における奇瑞、奉仕の広がりにおける容易さ、働く者たちの生計における祝福（バラカ）といった、アッラーの恵み深いもてなしは、全員にとって十分である。彼らは、それ以外の個人的な完成や奇瑞を求めはしない。",
+    "yeni": "必要なのである。"
+   },
+   {
+    "id": "sozler:03004",
+    "onem": "hafif",
+    "sorun": "Barla Lâhikası s. 21-22'deki listede giriş cümlesi '五つの理由がある', dördüncü ve beşinci başlıklar '第四の理由／第五の理由' iken ikinci başlık '第二の原因' olmuş; aynı liste içinde terim kopuyor. Birim başka kitaplarla ortak olduğu için değişiklik yalnız Barla sayfasına uygulanmalı.",
+    "eski": "第二の原因",
+    "yeni": "第二の理由"
+   },
+   {
+    "id": "sozler:03008",
+    "onem": "hafif",
+    "sorun": "Aynı Barla listesinde üçüncü başlık da '第三の原因' olmuş; giriş (五つの理由) ve dördüncü-beşinci başlıklarla (理由) uyuşmuyor. Birim ortak olduğu için değişiklik yalnız Barla sayfasına uygulanmalı.",
+    "eski": "第三の原因",
+    "yeni": "第三の理由"
+   },
+   {
+    "id": "latifnukte:00171",
+    "onem": "hafif",
+    "sorun": "'Sû'-i ahlâk' için '悪しき徳性' denmiş; 徳性 zaten erdem manası taşıdığından ifade kendi içinde çelişiyor. Külliyatın diğer yerlerinde yerleşik karşılık '悪しき品性'dir.",
+    "eski": "悪しき徳性からではなく",
+    "yeni": "悪しき品性からではなく"
+   },
+   {
+    "id": "lemalar:00110",
+    "onem": "hafif",
+    "sorun": "'Şiddet-i alâka' burada ilgi/merak değil, şiddetli bağlılık ve sevgidir. '強い関心' (kuvvetli ilgi) manayı zayıflatıyor, Şîanın delilindeki vurguyu düşürüyor.",
+    "eski": "抱かれた強い関心",
+    "yeni": "抱かれた深い愛着"
+   },
+   {
+    "id": "lemalar:01220",
+    "onem": "hafif",
+    "sorun": "'Bir kudret ve hikmet dercetsin' için kullanılan '差し込む' fiş veya anahtar sokmayı çağrıştırıyor; soyut kudret ve hikmet için tabiî değil. Başka birimlerde 'derc' için '込める' kullanılmış.",
+    "eski": "力と叡智とを差し込んでいなければ",
+    "yeni": "力と叡智とを込めていなければ"
+   },
+   {
+    "id": "sozler:01797",
+    "onem": "hafif",
+    "sorun": "'驚異' isim olduğundan '驚異なるもの' kullanımı Japoncada pürüzlü; 'hârika şeyler' için '驚くべきもの' daha doğrudur.",
+    "eski": "驚異なるもので満たし",
+    "yeni": "驚くべきもので満たし"
+   }
+  ]
+ },
+ {
+  "d": "d1_07",
+  "okunan_birim": 111,
+  "puan": 8,
+  "genel": "Çevrilmiş birimler asla sadık; akide ve edep dili, âyet manaları ve sure adları doğru, Japonca vakur ve akıcı. Asıl kusur, Sünuhat s. 80-81'de iki birimin 〔未訳〕 olarak boş kalması; bunların Münazarat 79-80'deki hemen hemen aynı metinle uyumlu tam çevirileri \"yeni\" alanında verildi (aynı kitapta sunuhat:00392 de sayfa dosyasında 〔未訳〕 görünüyor, o birim bu dosyanın dışında). Bunun dışında yalnız bir yerde (A.S.M.) ibaresi eksik çevrilmiş.",
+  "bulgular": [
+   {
+    "id": "sunuhat:00394",
+    "onem": "agir",
+    "sorun": "Birim hiç çevrilmemiş, yerinde yalnız 〔未訳〕 duruyor. Azınlıkta kalan görüşün mutlak bırakılması, taassup ve İslâm güneşine perde olan bulut temsili bütünüyle eksik. Münazarat 79-80'deki paralel metnin yayımlanan çevirisiyle uyumlu, bu metindeki \"red ve hedm\" farkı işlenmiş çeviri verildi.",
+    "eski": "〔未訳〕",
+    "yeni": "その素質の傾きによって選ばれ、ある程度の真理を含み、少数のうちにとどまる説は、現実それ自体においては、条件のついた、その素質に固有のものであるのに、その説の主が、なおざりにして、それを無条件のままに放っておいたことである。その追随者たちは、これに固執（イルティザーム）して、一般のものとした。その模倣者たちは、狂信に陥り、その説を守るために、反対する者たちを退け、打ち倒そうと努めた。この点から、衝突と、騒擾と、論難と、拒絶とが、あまりにも広く場を占めたために、彼らの足の下から立ちのぼる塵と、口から噴き出す煙と、舌からほとばしる閃きとが、稲妻を帯び、時には慈雨をもはらんだ一つの雲となって、イスラームの太陽の顕現を遮る、一つの帳を形づくった。しかしそれは、太陽の光輝から恵みを受けるための素質を授ける、慈雨をはらんだ雲という程度には、とどまらなかった。雨を降らせないばかりか、光輝をさえ妨げているのである。"
+   },
+   {
+    "id": "sunuhat:00396",
+    "onem": "agir",
+    "sorun": "Birim hiç çevrilmemiş, yerinde yalnız 〔未訳〕 duruyor. İstidadın görüşü kendi heva ve mizacına çevirmesi ile arı ve yılan temsili eksik; ⟦P81⟧ sayfa işareti de kayıp. Münazarat 80'deki paralel çeviriyle uyumlu metin verildi.",
+    "eski": "〔未訳〕",
+    "yeni": "少数のうちにとどまる説は、もし、そのなかにある真理と核心とが、それを選び取る諸々の素質のうちにある欲望と我欲に、また、受け継がれた鏡と、その気質とに打ち勝たないならば、大いなる危険のうちに置かれる。なぜなら、素質のほうが、⟦P81⟧その説によって染められ、その求めるところへと変わってゆくべきであるのに、かえって素質が、その説を自らに合わせて変え、これに自らを接ぎ木し、自らの命令に服させてしまうからである。まさにこの点から、導き（フダー）は我欲へと転じ、法学派は気質の水を吸うのである。蜂は水を飲んで蜜を滴らせ、蛇は水を飲んで毒を吐く。"
+   },
+   {
+    "id": "mektubat:03468",
+    "onem": "orta",
+    "sorun": "Asılda (A.S.M.) = Aleyhissalâtü Vesselâm var; çeviri yalnız \"selâm\" kısmını vermiş (bu, (A.S.) karşılığıdır), salât düşmüş. Kılavuza göre 彼に祝福と平安あれ olmalı; diğer birimlerde de böyle geçiyor.",
+    "eski": "ムハンマド（彼に平安あれ）の宗教と",
+    "yeni": "ムハンマド（彼に祝福と平安あれ）の宗教と"
+   }
+  ]
+ },
+ {
+  "d": "d1_08",
+  "okunan_birim": 102,
+  "puan": 9,
+  "genel": "102 birimin tamamı cümle cümle karşılaştırıldı; atlanan cümle, ters mantık, yanlış âyet/sure adı veya akide hatası bulunmadı. Meal eşleşmesi yanlış olan yerde de (Asr 103:3) Arapça esas alınmış; bulgular bir orta, gerisi hafif pürüzdür. Bulgu yapılmayan bir not: asamusa:01012 çevirisinin sonundaki 「（序論はここに終わる。）」 Asa-yı Musa aslında vardır, fakat aynı çeviriyi kullanan Gençlik Rehberi (gencreh:00220) ve Haşir (hasir:00323) metinlerinde yoktur; düzeltilecekse yalnız o iki kitapta çıkarılmalı, ortak birimden silinmemelidir.",
+  "bulgular": [
+   {
+    "id": "tarihce:00536",
+    "onem": "orta",
+    "sorun": "\"avama nasihatımı tesir ettiriyordum\" = nasihatimi avama tesirli kılıyordum. JA \"行き渡らせていた\" (yayıyordum) diyor; tesir manası kayboluyor ve az sonraki \"nasihatımdaki tesiri kırdınız\" (わが忠告のもつ力を打ち砕いた) ile bağ kopuyor.",
+    "eski": "それによって一般の人々に忠告を行き渡らせていた",
+    "yeni": "それによって、わが忠告に、一般の人々を動かす力をもたせていた"
+   },
+   {
+    "id": "mektubat:03119",
+    "onem": "hafif",
+    "sorun": "\"şuursuz\" sıfatı tesadüfe aittir; JA'da \"これらの符合は、意識をもたず、…\" dizilişi ilk okuyuşta şuursuzluğu tevafuklara yüklüyor.",
+    "eski": "意識をもたず、十のうちせいぜい一つ二つの符合の原因となり得るにすぎない偶然の仕業ではない",
+    "yeni": "十のうちせいぜい一つ二つの符合の原因となり得るにすぎない、意識なき偶然の仕業ではない"
+   },
+   {
+    "id": "mektubat:03120",
+    "onem": "hafif",
+    "sorun": "\"yine Kur'anın irşadıyla\": またしても Japoncada çoğunlukla bıkkınlık/olumsuzluk çağrıştırır; Kur'an'ın irşadı için uygun düşmüyor.",
+    "eski": "またしてもクルアーンの導き",
+    "yeni": "再びクルアーンの導き"
+   },
+   {
+    "id": "stgayb:01299",
+    "onem": "hafif",
+    "sorun": "\"Kur'an'ın bir manevî mu'cizesi\": \"一つの内なる意味における奇跡\" dizilişi bozuk (一つの, 意味'ya bağlanıyor); ayrıca külliyatın diğer yerlerinde bu ibare çoğunlukla \"一つの精神的な奇跡\" olarak geçiyor.",
+    "eski": "クルアーンの一つの内なる意味における奇跡として",
+    "yeni": "クルアーンの一つの精神的な奇跡として"
+   },
+   {
+    "id": "haknurlari:00590",
+    "onem": "hafif",
+    "sorun": "Asıldaki \"Risale-in Nur\" imlâ farkından ibarettir; \"リサーレイン・ヌール\" diye ayrı bir ad doğuyor ve hemen önceki birimlerdeki 『リサーレイ・ヌール』 ile kopukluk oluyor.",
+    "eski": "『リサーレイン・ヌール』",
+    "yeni": "『リサーレイ・ヌール』"
+   },
+   {
+    "id": "lemalar:00549",
+    "onem": "hafif",
+    "sorun": "\"敗北と屈辱とはないはずであった\" olumsuz cümlede tabiî Japonca değil; 〜も〜もない gerekir.",
+    "eski": "これほどまでの敗北と屈辱とはないはずであった",
+    "yeni": "これほどまでの敗北も屈辱もないはずであった"
+   },
+   {
+    "id": "lemalar:00550",
+    "onem": "hafif",
+    "sorun": "\"勝利と成功とはないはずではなかったか\" ifadesi hem \"と…とはない\" kalıbı hem çift olumsuz sonuyla dolaşık; asıl: \"bu derece galibiyet ve muvaffakıyet olmamak lâzım gelecekti?\"",
+    "eski": "これほどまでの勝利と成功とはないはずではなかったか",
+    "yeni": "これほどまでの勝利も成功もなかったはずではないか"
+   },
+   {
+    "id": "tarihce:03862",
+    "onem": "hafif",
+    "sorun": "\"Hazret-i Üstadımız Bedîüzzaman\"daki \"Hazret-i\" tazimi düşmüş; talebe mektubunda saygı unvanı korunmalı.",
+    "eski": "われらの師ベディウッザマンをはじめ",
+    "yeni": "われらの貴き師ベディウッザマンをはじめ"
+   },
+   {
+    "id": "tarihce:00536",
+    "onem": "hafif",
+    "sorun": "Ünlemden sonra yarım genişlikte boşluk var; diğer birimlerde tam genişlik （　） kullanılıyor.",
+    "eski": "者たちよ！ 私には",
+    "yeni": "者たちよ！　私には"
+   }
+  ]
+ },
+ {
+  "d": "d1_09",
+  "okunan_birim": 110,
+  "puan": 9,
+  "genel": "110 birimin tamamı cümle cümle karşılaştırıldı. Mana ve akide bakımından ağır hataya rastlanmadı; zincirleme cümleler, âyet mealleri, sure adları ve edep dili sağlam, Japoncası vakur ve akıcı. Bulgular bir düşürülmüş sıfat, terim listesine uymayan bir âyet adı, konuşanı karıştıran bir yer ve birkaç küçük ifade pürüzünden ibarettir.",
+  "bulgular": [
+   {
+    "id": "sualar:04023",
+    "onem": "orta",
+    "sorun": "\"âyet-i nuriye\" burada Nur Âyeti'nin (24:35) adıdır; sıfat gibi \"ışıkla dolu bu âyet\" diye çevrilince hangi âyetten söz edildiği kayboluyor. terimler.tsv: ayet i nur → 御光の御言葉.",
+    "eski": "光に満ちたこの御言葉の示唆の数々を",
+    "yeni": "この「御光の御言葉」の示唆の数々を"
+   },
+   {
+    "id": "sualar:04025",
+    "onem": "orta",
+    "sorun": "\"kanaat-ı kat'iyye\" terkibindeki \"kat'iyye\" (kesin) düşmüş; müellif sıradan bir kanaatten değil kesin kanaatten söz ediyor ve çekinmeden yazmasını buna bağlıyor.",
+    "eski": "確信が私に与えられたので、ためらうことなく",
+    "yeni": "決定的な確信が私に与えられたので、ためらうことなく"
+   },
+   {
+    "id": "emirdag2:00498",
+    "onem": "orta",
+    "sorun": "Önceki birim (497) sözün o hükûmet rüknüne söylendiğini bildiriyor (要人の一人に対して、次のように言われたという); burada ise özne eklenerek \"o rükün böyle dedi\" denmiş. Asılda \"Demesine mukabil\" öznesizdir. Ayrıca \"o reis\" için ayrı bir kelime (その長) kullanılınca üçüncü bir şahıs varmış gibi anlaşılıyor.",
+    "eski": "その要人がこう言ったのに対し、その大学の代表者は、宗教の出版に携わる人々に反対する立場であったにもかかわらず、その長に向かって、こう言ったという。",
+    "yeni": "この言葉に対し、その大学の代表者は、宗教の出版に携わる人々に反対する立場であったにもかかわらず、長たるその要人に向かって、こう言ったという。"
+   },
+   {
+    "id": "tarihce:02923",
+    "onem": "hafif",
+    "sorun": "\"beni çürütmek\" itibarını yıkmak, gözden düşürmek demektir; 私を葬れば \"beni gömerlerse/öldürürlerse\" diye de anlaşılır ve cümledeki hakaret bağlamını bulandırır.",
+    "eski": "私を葬れば『リサーレイ・ヌール』も失墜するであろう",
+    "yeni": "私の信用を失わせれば『リサーレイ・ヌール』も失墜するであろう"
+   },
+   {
+    "id": "kastamonu:01082",
+    "onem": "hafif",
+    "sorun": "\"hikmetini soruyor\" burada duraklamanın hikmetini, sebebini sormaktır; その叡智を尋ねている Japoncada neyin sorulduğunu belirsiz bırakıyor.",
+    "eski": "と言って、その叡智を尋ねている。",
+    "yeni": "と言って、そこにいかなる叡智があるのかを尋ねている。"
+   },
+   {
+    "id": "emirdag1:02100",
+    "onem": "hafif",
+    "sorun": "Para borcu için 負い目 daha çok manevî mahcubiyet/suçluluk hissi verir; burada düz para borcu kastediliyor.",
+    "eski": "私の負い目として残っている紙幣六十リラ",
+    "yeni": "私の借りとして残っている紙幣六十リラ"
+   },
+   {
+    "id": "sualar:01229",
+    "onem": "hafif",
+    "sorun": "Talebelerin mektubunda birim boyunca 私たち kullanılmışken kapanış hitabında iki defa われらの'ye geçilmiş; aynı metin içinde zamir kopukluğu.",
+    "eski": "われらのいとも高貴なる師、われらの敬い慕うお方よ！",
+    "yeni": "私たちのいとも高貴なる師、私たちの敬い慕うお方よ！"
+   }
+  ]
+ },
+ {
+  "d": "d1_10",
+  "okunan_birim": 164,
+  "puan": 9,
+  "genel": "Birimlerin tamamı asılla cümle cümle karşılaştırıldı; akide, edep, âyet manası ve sure numaralarında yanlış bulunmadı. Hatalı meal kaynakları da (ör. اِيَّاكَ için 1:4 yerine 1:5) doğru düzeltilmiş. Üslup vakur ve tutarlı; bulgular yalnızca terim birliği, hitap uyumu ve birkaç pürüzlü cümleyle sınırlı. hastalar sayfa 40'taki mektubat:00590 biriminde JA metni TR'den uzun görünüyor; bu, kaynakta 00104-00106 olarak bölünmüş birimlerin birleşik çevirisidir, ilave değildir.",
+  "bulgular": [
+   {
+    "id": "kastamonu:01210",
+    "onem": "orta",
+    "sorun": "Cümle 「異議を唱えること。」 ile yarım kalıyor, ardından 「異議は…人々は…唱えることができないものである」 diye konu-yüklem bağı bozuluyor. Asıldaki 'insafı olan böyle itiraz edemez' hükmü bulanıklaşıyor.",
+    "eski": "異議を唱えること。そのような異議は、かくのごとき人々はもとより、いささかなりとも公正さをもつ者ならば、決して唱えることができないものである。",
+    "yeni": "異議を唱えること――それは、かくのごとき人々はもとより、いささかなりとも公正さをもつ者ならば、決してなしえないことである。"
+   },
+   {
+    "id": "tarihce:00816",
+    "onem": "hafif",
+    "sorun": "'hücumunun tahakkümü' ifadesindeki tahakküm (zorbalık, zorla hükmetme) 「圧力」 ile zayıflamış. Devamındaki 'istibdadın altına alamazsın' ile bağ da kopuyor (terim listesi: tahakküm = 力ずくの支配).",
+    "eski": "その突進の圧力とをもって",
+    "yeni": "その突進の横暴さとをもって"
+   },
+   {
+    "id": "mektubat:02258",
+    "onem": "hafif",
+    "sorun": "'Sözler ve Mektublar' burada eser adıdır. İşaretsiz 「書かれた言葉と書簡」 alelade 'yazılmış sözler' gibi okunuyor; başka yerlerde 『言葉』と『書簡』 yazılmış.",
+    "eski": "これまでに書かれた言葉と書簡との大半は",
+    "yeni": "これまでに書かれた『言葉』と『書簡』との大半は"
+   },
+   {
+    "id": "mektubat:02258",
+    "onem": "hafif",
+    "sorun": "Bu birimde muhatap tekil 「あなた」, hemen ardından gelen başlıkta (mektubat:00283) çoğul 「あなた方の第一の問い」. Ortak başlığa dokunmadan zamir düşürülürse kopukluk kalkar.",
+    "eski": "あなたは、いくつかの問いを寄せている。",
+    "yeni": "いくつかの問いが寄せられている。"
+   },
+   {
+    "id": "mirkatsunne:00697",
+    "onem": "hafif",
+    "sorun": "'salavat-ı şerife' için sıfatlar virgüllerle parçalanmış, okunuşu kesik kesik: 「である、貴き、預言者への」.",
+    "eski": "嘉納される祈願である、貴き、預言者への祝福祈願（サラワート）を",
+    "yeni": "嘉納される祈願である、預言者への貴き祝福祈願（サラワート）を"
+   },
+   {
+    "id": "lemalar:02032",
+    "onem": "hafif",
+    "sorun": "Aynı paragrafta tevhid önce 「真のタウヒード／そのタウヒード」, sonra açıklamasız 「唯一性の信仰」 deniyor. Japon okur bunları iki ayrı kavram sanabilir; ilk geçişte ikisi bağlanmalı.",
+    "eski": "存在の圏における最大の真理である唯一性の信仰を",
+    "yeni": "存在の圏における最大の真理である唯一性の信仰（タウヒード）を"
+   },
+   {
+    "id": "sozler:03357",
+    "onem": "hafif",
+    "sorun": "'Kudret-i Fâtıra' terim listesinde 「万物を創始し給う御力」; diğer yerlerde de 創始し給う kullanılmış, yalnız burada 「創り出し給う御力」 kalmış.",
+    "eski": "創り出し給う御力の、かの護られた書板",
+    "yeni": "万物を創始し給う御力の、かの護られた書板"
+   },
+   {
+    "id": "sozler:03358",
+    "onem": "hafif",
+    "sorun": "「顕れの場に絶えずなっている諸事物」 tabiî Japonca değil; 'daima mazhar olan eşya' için zarf yanlış yerde.",
+    "eski": "死と生、存在と消滅との顕れの場に絶えずなっている諸事物",
+    "yeni": "死と生、存在と消滅との顕れの場と絶えずなり続けている諸事物"
+   },
+   {
+    "id": "sozler:05489",
+    "onem": "hafif",
+    "sorun": "'haşr-i ekber' terim listesinde ve metnin hemen her yerinde 「最大の復活」; burada 「最も大いなる復活」 kalmış.",
+    "eski": "最も大いなる復活を必然とする",
+    "yeni": "最大の復活を必然とする"
+   },
+   {
+    "id": "isarat:00140",
+    "onem": "hafif",
+    "sorun": "Çıplak 「委託に身を任せる」 Japoncada 'birine iş havale etmek' gibi anlaşılıyor. Tevekkülün Allah'a dayanmak olduğu bu cümlede belli olmuyor; metnin başka yerinde 「アッラーへの委託」 deniyor.",
+    "eski": "委託に身を任せることは",
+    "yeni": "アッラーへの委託に身を任せることは"
+   },
+   {
+    "id": "tarihce:00530",
+    "onem": "hafif",
+    "sorun": "Ünlemden sonra yarım kare boşluk var; kılavuz yarım kare karakter istemiyor, diğer birimlerde tam genişlik boşluk kullanılmış.",
+    "eski": "将校たちよ！ この",
+    "yeni": "将校たちよ！　この"
+   }
+  ]
+ }
+]
