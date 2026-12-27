@@ -1,0 +1,821 @@
+# PARÇA mektubat_040 — Mektubat (sayfa 476–494)
+
+## Terimler (bu parçada geçenler; bağlayıcı)
+sani → 造り主  ※Sâni' (masnu' = 御作品, san'at = 匠の技・御業)
+halik i rahim → 慈愛深き創造主
+halik → 創造主
+fatir → 創始者（ファーティル）
+rahman → 慈悲あまねく御方（ラフマーン）
+kerim → 寛大なる御方  ※Kur'an-ı Kerim'de 尊き
+vahdet → 一性  ※çokluğun mukabili; bağlama göre 統一・唯一性
+mahbub → 愛される者  ※Mahbub-u Hakikî: 真に愛さるべき御方
+cemil i mutlak → 絶対的に美しき御方
+ferd → 無二なる御方（ファルド）  ※İsm-i Ferd
+suunat → 御働きの本然（シュウーナート）  ※şuunat-ı İlahiye
+sifat → 属性  ※Allah için 御属性
+tecelli → 顕現
+cemal → 美（ジャマール）
+kemal → 完全性  ※kemal-i intizam: 完全なる秩序; kemalât: 諸々の完成・完全性
+rububiyet → 主性（ルブービーヤ）  ※養い育て統べる主としての働き
+azamet → 偉大さ
+kudret → 御力  ※insan/mahluk için 力
+rahmet i ilahiye → アッラーの慈悲
+hikmet → 叡智  ※felsefe/tabiî ilim manasında 哲学・学問; "hikmet-i beşeriye" 人間の哲学
+inayet i ilahiye → アッラーの御恩顧
+inayet → 恩顧
+ikram → 厚遇・恩賜  ※ikram-ı İlahî アッラーの恩賜
+lutuf → 恩恵
+rahmet → 慈悲
+sefkat → 慈愛
+merhamet → 憐れみ
+emr i ilahi → アッラーの御命令
+evamir i tekviniye → 創造における御命令  ※şeriat-ı tekviniye/fıtriye: 創造の法
+kader → 定命（カダル）
+imam i mubin → 明白なる原簿
+kitab i mubin → 明白なる書
+ars → 玉座（アルシュ）
+sikke → 刻印
+kuran i hakim → 英知に満ちたクルアーン
+kuran i kerim → 尊きクルアーン
+icaz i kuran → クルアーンの奇跡性（イウジャーズ）
+i caz → 奇跡性（イウジャーズ）  ※i'caz 模倣を許さぬ奇跡性; îcaz (kısalık) ise 簡潔さ
+mucizat i ahmediye → アフマド（彼に祝福と平安あれ）の奇跡  ※(A.S.M.) kaynakta yoksa dua ibaresini ekleme
+mucize → 奇跡  ※mu'cizat 諸奇跡
+ayet → 御言葉（アーヤ）  ※Kur'an âyeti; kevnî delil manasında 徴; sayı verirken 節
+ayat → 御言葉・徴
+sure → 章  ※sure adı §7
+ilham → 霊感（イルハーム）
+nuzul → 啓示の降下
+tefsir → 解釈（タフスィール）  ※eser için 注釈書
+belagat → 修辞の妙（バラーガ）  ※ilm-i belâgat 修辞学
+resul i ekrem → 最も高貴なる使徒
+peygamber → 預言者
+resul → 使徒
+risalet i ahmediye → ムハンマドの使徒性  ※Ahmediye: アフマドの使徒性
+risalet → 使徒性
+sahabe → 教友（サハーバ）
+hulefa yi rasidin → 正統カリフ
+al i beyt → 預言者家（アフル・アルバイト）
+hadis → ハディース
+sunnet i seniye → 至高なるスンナ
+sunnet → スンナ
+ummet → 共同体（ウンマ）
+seriat → シャリーア（聖法）
+ictihad → 独自の法解釈の努力（イジュティハード）
+tevekkul → 委託（タワックル）
+tesbih → 讃美（タスビーフ）  ※alet ise 数珠
+fikir → 思索・考え
+sukur → 感謝
+iman i tahkiki → 究明に基づく信仰
+iman → 信仰（イーマーン）  ※parantez yalnız ilk geçişte
+erkan i imaniye → 信仰の柱
+hakaik i imaniye → 信仰の諸真理
+hakikat → 真理  ※bir şeyin iç yüzü manasında 真実相・実相
+hakaik → 諸真理
+kufur → 不信仰
+kufran i nimet → 恩恵への忘恩
+munafik → 偽信者
+dalalet → 迷誤
+ehl i dalalet → 迷誤の徒
+sefahet → 放蕩
+zindik → 隠れたる背教者（ズィンディーク）
+dinsiz → 無宗教の  ※dinsizlik 無宗教
+ilhad → 背信  ※ehl-i ilhad 背信の徒, mülhid 背信者
+hasir → 復活（ハシュル）  ※haşr-i cismanî 肉体の復活, haşr-i a'zam 最大の復活
+kiyamet → 終末（キヤーマ）  ※kıyamet günü 復活の日
+mizan → 秤（ミーザーン）  ※düzen/ölçü manasında 均衡・尺度
+ahiret → 来世
+hayat i ebediye → 永遠の生
+hayat i dunyeviye → 現世の生
+hayat i ictimaiye → 社会生活
+cennet → 楽園  ※cennet-i a'lâ 至高の楽園, Firdevs フィルダウス
+cehennem → 火獄
+melaike → 天使
+seytan → シャイターン
+alem i sehadet → 可視界
+gayb → 不可視（ガイブ）  ※gaybî 不可視界よりの
+alem i beka → 永続の世界
+dunya → 現世  ※yerküre/âlem manasında 世界
+fani → はかない・滅びゆく
+baki → 永続する
+beka → 永続
+fena → 消滅  ※kötü manasında 悪い; tasavvufta 滅却（ファナー）
+ezeli → 無始の
+ebedi → 永遠の
+kainat → 万有  ※bağlama göre 宇宙
+alem → 世界
+nizam → 秩序
+esbab → 諸原因  ※sebeb 原因
+tabiat → 自然
+maddiyyun → 唯物論者
+maddiyyunluk → 唯物論
+tesaduf → 偶然
+temsil → 譬え
+yakin → 確信  ※mekân/zaman yakınlığına dikkat
+vahdet ul vucud → 存在一性論（ワフダトゥル・ウジュード）
+deccal → ダッジャール
+ahirzaman → 終末の世
+nefis → ナフス（自我）  ※bölümde ilk geçişten sonra ナフス; "nefsinde/nefs-i emirde" gibi deyimlere dikkat
+kalb → 心  ※organ ise 心臓
+ruh → 魂  ※霊魂; "Ruh-ul Kudüs" 聖なる霊
+akil → 理性
+vicdan → 良心
+sirr i → 秘義  ※latife olarak sır: 秘奥（スィッル）
+mahiyet → 本質
+kuvve i zaika → 味覚
+acz → 無力  ※âciz 無力なる
+riya → 見せかけ（リヤー）
+haset → 妬み
+siddik → 誠実なる  ※(R.A.) lakabı: スィッディーク
+uhuvvet → 同胞愛
+muhabbet → 愛
+izzet → 尊厳
+musibet → 災厄
+bela → 試練・災い
+sabir → 忍耐
+kanaat → 足るを知ること  ※kanaat-ı kat'iye ise 確信
+israf → 浪費
+rizk → 糧（リズク）
+sevab → 報奨
+insan i ekber → 大いなる人間（大宇宙）
+tarikat → タリーカ（スーフィー教団の道）
+velayet i kubra → 最大の聖者性
+velayet → 聖者性（ワラーヤ）
+veli → 聖者（ワリー）  ※evliya 聖者たち
+keramet → 聖者の奇瑞（カラーマ）
+kesf → 霊的開示（カシュフ）  ※fennî keşif: 発見
+ehl i hakikat → 真理の徒
+ehl i dunya → 現世の徒
+ehl i siyaset → 政治家たち
+nasara → キリスト教徒
+alem i islam → イスラーム世界
+risale i nur → 『リサーレイ・ヌール』  ※kitap külliyatı; 『』ile
+nurlar → 『ヌール』の諸書  ※Risale-i Nur kasdediliyorsa; değilse 光
+nurcu → ヌールジュ（ヌールの学徒）  ※Nurculuk ヌールジュ運動, 用法に注意
+risale → 論考
+eski said → 旧サイード
+yeni said → 新サイード
+said → サイード
+ustad → 師  ※hitapta わが師よ／師; Üstadımız われらの師
+sozler → 『言葉集』  ※tek söz: 第〜の言葉
+soz → 言葉  ※Yirminci Söz: 第二十の言葉
+mektubat → 『書簡集』  ※mektubat-ı Samedaniye ise サマドなる御方の書簡
+mektub → 書簡  ※Yirminci Mektub: 第二十の書簡; sıradan mektup: 手紙
+lem a → 閃光  ※Otuzuncu Lem'a: 第三十の閃光
+sua → 光線  ※Yedinci Şua: 第七の光線
+sikke i tasdik i gaybi → 『不可視界よりの承認の刻印』
+zerre → 微粒子
+habbe → 『種粒（ハッバ）』
+zeyl → 補遺
+tilsim → 謎・封印された秘密（ティルスム）
+hizmet i kuraniye → クルアーンへの奉仕
+hizmet → 奉仕
+bayram → バイラム  ※dinî bayram: 祭り（イード）
+hakki → ハック
+hoca → 師（ホジャ）
+imam i ali → アリー  ※İmam-ı Ali: イマーム・アリー
+muslim → ムスリム（ハディース学者）  ※Buharî ve Müslim: 『ブハーリー』『ムスリム』の両正伝集
+adem → アーダム  ※aleyhisselâm; "adem" (yokluk) ise 無
+yusuf → ユースフ  ※Türk şahıs: ユスフ
+yakub → ヤアクーブ
+yunus → ユーヌス
+isa → イーサー
+hizir → ヒドル
+zulkarneyn → ズルカルナイン
+medine i munevvere → 光輝のマディーナ
+medine → マディーナ
+avrupa → ヨーロッパ
+asya → アジア
+beraet → 無罪判決
+medeniyet → 文明
+kure i arz → 地球
+ruy i zemin → 地表
+hayvanat → 動物
+zisuur → 意識あるもの
+manzume i semsiye → 太陽系
+hakim → 英明なる御方（ハキーム）  ※Hakîm (hikmet sahibi); Hâkim (hükmeden) ise 統治者・裁定者; mahkeme hâkimi 裁判官; felsefeci "hakîm/hükema" 哲人
+rahim → 慈愛深き御方（ラヒーム）
+alim → 全知なる御方  ※Alîm; âlim/ülema (şahıs): 学者
+ism i → 御名  ※İsm-i Rahman: 「慈悲あまねく御方」の御名
+vesvese → 囁き（ワスワサ）・疑念
+sirr i teklif → 責務を課すこと（タクリーフ）
+hilkat → 創造
+icad → 存在を与えること
+hak → 真理・権利・正当  ※bağlama göre; ihkak-ı hak 権利の実現
+adem i → 〜の無・〜しないこと  ※adem-i kabul 受け入れないこと, kabul-ü adem 無を肯定すること
+vucud → 存在  ※beden manasında 身体
+pencere → 窓（第二十一の窓）  ※Yirmibirinci Pencere
+sefine i rabbaniye → 主の船
+ehl i ask → 愛（イシュク）の徒
+tercuman → 代弁者  ※mecazî
+vesselam → 平安あれ（ワッサラーム）
+mazhar → 顕れの場
+ziya → 光輝  ※nur'dan ayrı
+mesreb → 流儀
+izan → 得心
+kesret → 多
+kabiliyet → 受容力
+meslek → 道筋  ※velayet mesleği
+
+## Önceki bağlam (çevrilmeyecek)
+82- Hayat, cilve-i tevhiddendir, müntehası da vahdet kesbediyor.
+83- İnsanlarda veli, Cum'ada dakika-i icabe, Ramazanda Leyle-i Kadir, Esma-i Hüsnada İsm-i A'zam, ömürde ecel meçhul kaldıkça; sair efrad dahi kıymetdar kalır, ehemmiyet verilir. Yirmi sene mübhem bir ömür, nihayeti muayyen bin sene ömre müreccahtır.
+84- Dünyada masiyetin akibeti, ikab-ı uhrevîye delildir.
+
+## BİRİMLER
+
+@@ 3807
+85- Rızk, hayat kadar kudret nazarında ehemmiyetlidir. Kudret çıkarıyor, kader giydiriyor, inayet besliyor. Hayat; muhassal-ı mazbuttur, görünür. Rızk; gayr-ı muhassal, tedricî münteşirdir, düşündürür. Açlıktan ölmek yoktur. Zira bedende şahm ve saire suretinde iddihar olunan gıda bitmeden evvel ölüyor. Demek, terk-i âdetten neş'et eden maraz öldürür; rızıksızlık değil.
+
+@@ 3808
+86- Âkil-ül lahm vahşilerin helâl rızıkları, hayvanatın hadsiz cenazeleridir; hem rûy-i zemini temizliyorlar, hem rızıklarını buluyorlar.
+
+@@ 3809
+87- Bir lokma kırk paraya, diğer bir lokma on kuruşa. Ağıza girmeden ve boğazdan geçtikten sonra birdirler. Yalnız, birkaç sâniye ağızda bir fark var. Müfettiş ve kapıcı olan kuvve-i zaikayı taltif ve memnun etmek için birden ona gitmek, israfın en sefihidir.
+
+@@ 3810
+88- Lezaiz çağırdıkça, sanki yedim demeli. Sanki yedimi düstur yapan; "Sanki yedim" namındaki bir mescidi yiyebilirdi, yemedi.
+
+@@ 3811
+89- Eskiden ekser İslâm aç değildi, tereffühe ihtiyar vardı. Şimdi açtır, telezzüze ihtiyar yoktur.
+
+@@ 3812
+90- Muvakkat lezzetten ziyade, muvakkat eleme tebessüm etmeli; hoş geldin demeli. Geçmiş lezaiz, ah vah dedirtir. "Ah!" müstetir bir elemin tercümanıdır. Geçmiş âlâm, "Oh!" dedirtir. O "Oh" muzmer bir lezzet ve nimetin muhbiridir.
+
+@@ 3813
+91- Nisyan dahi bir nimettir. Yalnız her günün âlâmını çektirir, müterakimi unutturur.
+
+@@ 3814
+92- Derece-i hararet gibi, her musibette bir derece-i nimet vardır. Daha büyüğünü düşünüp, küçükteki derece-i nimeti görüp, Allah'a şükretmeli. Yoksa isti'zam ile üflense, şişer; merak edilse, ikileşir; ⟦P477⟧ kalbdeki misali, hayali, hakikata inkılab eder.. o da kalbi döver.
+
+@@ 3815
+93- Her adam için, heyet-i içtimaiyede görmek ve görünmek için mertebe denilen bir penceresi vardır. O pencere kamet-i kıymetinden yüksek ise, tekebbür ile tetavül edecek; eğer kamet-i kıymetinden aşağı ise, tevazu' ile tekavvüs edecek ve eğilecek.. tâ o seviyede görsün ve görünsün. İnsanda büyüklüğün mikyası; küçüklüktür, yani tevazu'dur. Küçüklüğün mizanı; büyüklüktür, yani tekebbürdür.
+
+@@ 3816
+94- Zaîfin kavîye karşı izzet-i nefsi, kavîde tekebbür olur; kavînin zaîfe karşı tevazu'u, zaîfte tezellül olur. Bir ulü-l emrin makamındaki ciddiyeti, vakardır; mahviyeti, zillettir.. hanesindeki ciddiyeti, kibirdir; mahviyeti tevazu'dur. Ferd mütekellim-i vahde olsa, müsamahası ve fedakârlığı amel-i sâlihtir; mütekellim-i maalgayr olsa, hıyanettir, amel-i talihtir. Bir şahıs, kendi namına hazm-ı nefs eder, tefahur edemez; millet namına tefahur eder, hazm-ı nefs edemez.
+
+@@ 3817
+95- Tertib-i mukaddematta "tefviz" tenbelliktir, terettüb-ü neticede tevekküldür. Semere-i sa'yine ve kısmetine rıza; kanaattır, meyl-i sa'yi kuvvetlendirir. Mevcuda iktifa, dûn-himmetliktir.
+
+@@ 3818
+96- Evamir-i şer'iyeye karşı itaat ve isyan olduğu gibi, evamir-i tekviniyeye karşı da itaat ve isyan vardır. Birincisinde mükâfat ve mücazatın ekseri âhirette; ikincisinde, ağlebi dünyada olur. Meselâ: Sabrın mükâfatı zaferdir, ataletin mücazatı sefalettir, sa'yin sevabı servettir, sebatın mükâfatı galebedir. Müsavatsız adalet, adalet değildir.
+
+@@ 3819
+97- Temasül tezadın sebebidir, tenasüb tesanüdün esasıdır, sıgar-ı nefs tekebbürün menba'ıdır, za'f gururun madenidir, acz muhalefetin menşeidir, merak ilmin hocasıdır.
+
+@@ 3820
+98- Kudret-i Fâtıra ihtiyaç ile, hususan açlık ihtiyacıyla; başta insan bütün hayvanatı gemlendirip, nizama sokmuş. Hem âlemi herc ü mercden halas edip, hem ihtiyacı medeniyete üstad ederek, terakkiyatı temin etmiştir.
+
+@@ 3821
+99- Sıkıntı, sefahetin muallimidir. Ye's, dalalet-i fikrin; zulmet-i kalb, ruh sıkıntısının menba'ıdır.
+
+@@ 3822
+100-
+
+@@ 3823
+⟦A1: اِذَا تَاَنَّثَ الرِّجَالُ بِالتَّهَوُّسِ ٭ تَرَجَّلَ النِّسَٓاءُ بِالتَّوَقُّحِ⟧ [Meali: Erkekler hevâ ve hevesle kadınlaşırsa, kadınlar da hayasızlıkla erkekleşir.]
+
+@@ 3824
+Bir meclis-i ihvana güzel bir karı girdikçe; riya, rekabet, hased damarı intibah eder. Demek inkişaf-ı nisvandan, medenî beşerde ahlâk-ı seyyie inkişaf eder.
+
+@@ 3825
+101- Beşerin şimdiki seyyiat-âlûd hırçın ruhunda, mütebessim küçük cenazeler olan suretlerin rolü ehemmiyetlidir.
+
+@@ 3826
+102- Memnu' heykel; ya bir zulm-ü mütehaccir, ya bir heves-i mütecessim veya bir riya-yı mütecessiddir.
+
+@@ 3827
+103- İslâmiyetin müsellematını tamamen imtisal ettiği cihetle bihakkın daire-i dâhiline girmiş zâtta; meyl-üt tevsi' meyl-üt tekemmüldür. Lâkaydlık ile haricde sayılan zâtta meyl-üt tevsi', meyl-üt tahribdir. Fırtına ve zelzele zamanında; değil içtihad kapısını açmak, belki pencerelerini de kapatmak maslahattır. Lâübaliler ruhsatlarla okşanılmaz; azimetlerle, şiddetle ikaz edilir.
+
+@@ 3828
+104- Bîçare hakikatlar, kıymetsiz ellerde kıymetsiz olur.
+
+@@ 3829
+105- Küremiz hayvana benziyor, âsâr-ı hayat gösteriyor. Acaba yumurta kadar küçülse, bir nevi hayvan olmayacak mıdır? Veya bir mikrop küremiz kadar büyüse, ona benzemeyecek midir? Hayatı varsa, ruhu da vardır. Âlem, insan kadar küçülse, yıldızları zerrat ve cevahir-i ferdiye hükmüne geçse; o da bir hayvan-ı zîşuur olmayacak mıdır? Allah'ın böyle çok hayvanları var.
+
+@@ 3830
+106- Şeriat ikidir:
+
+@@ 3831
+Birincisi: Âlem-i asgar olan insanın ef'al ve ahvalini tanzim eden ve sıfat-ı kelâmdan gelen bildiğimiz şeriattır.
+
+@@ 3832
+İkincisi: İnsan-ı ekber olan âlemin harekât ve sekenatını tanzim eden, sıfat-ı iradeden gelen şeriat-ı kübra-yı fıtriyedir ki; bazan yanlış olarak tabiat tesmiye edilir. Melaike bir ümmet-i azîmedir ki, sıfat-ı iradeden gelen ve şeriat-ı fıtriye denilen evamir-i tekviniyesinin hamelesi ve mümessili ve mütemessilleridirler.
+
+@@ 3833
+107-
+
+@@ 3834
+⟦A1: اِذَا وَازَنْتَ بَيْنَ حَوَاسِّ حُوَيْنَةٍ خُرْدَب۪ينِيَّةٍ وَحَوَاسِّ اْلاِنْسَانِ تَرٰى سِرًّا عَج۪يبًا اِنَّ اْلاِنْسَانَ كَصُورَةِ يٰسٓ كُتِبَ ف۪يهَا سُورَةُ يٰسٓ⟧ [Meali: Hurdebinî bir hayvanın hasseleri insanın hasseleriyle muvazene edildiğinde, acip bir sır görürsün: İnsan, içinde Yâsin Sûresi yazılmış bir Yâsin sûreti ( يٰسۤ ) gibidir.]
+
+@@ 3835
+108- Maddiyyunluk manevî taundur ki, beşere şu müdhiş sıtmayı tutturdu, gazab-ı İlahîye çarptırdı. Telkin ve tenkid kabiliyeti tevessü' ettikçe, o taun da tevessü' eder.
+
+@@ 3836
+109- En bedbaht, en muzdarib, en sıkıntılı; işsiz adamdır. Zira atalet ademin biraderzadesidir; sa'y, vücudun hayatı ve hayatın yakazasıdır.
+
+@@ 3837
+110- Ribanın kap ve kapıları olan bankaların nef'i; beşerin fenası olan gâvurlara ve onların en zalimlerine ve bunların en sefihlerinedir. Âlem-i İslâma zarar-ı mutlaktır; mutlak beşerin refahı nazara alınmaz. Zira gâvur harbî ve mütecaviz ise, hürmetsiz ve ismetsizdir.
+
+@@ 3838
+111- Cum'ada hutbe; zaruriyat ve müsellematı tezkirdir, nazariyatı talim değildir. İbare-i Arabiye daha ulvî ihtar eder. Hadîs ile âyet müvazene edilse, görünür ki; beşerin en beligi dahi, âyetin belâgatına yetişemez, ona benzemez.
+
+== 3839 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+
+@@ 3840
+[Medine-i Münevvere'de bulunan mühim bir âlimin, Risale-i Nur hakkında yazdığı bir manzumesidir.]
+
+@@ 3841
+Gönüller Fâtihi Büyük Üstada
+
+@@ 3842
+Nuruyla bütün gönlümü fetheyleyen üstad
+
+@@ 3843
+Gönlüm seni, kudsî heyecanlarla eder yâd
+
+@@ 3844
+İlhamıma can geldi beraet haberinle
+
+@@ 3845
+Mü'minleri şâdeyleyen ulvî zaferinle
+
+@@ 3846
+Sıyrıldı ufuklardan o kasvetli bulutlar
+
+@@ 3847
+Göklerde melekler, bu büyük bayramı kutlar
+
+@@ 3848
+Milyonların imanını kurtardı cihadın
+
+@@ 3849
+Par-par yanar imanlı gönüllerdeki yâdın
+
+@@ 3850
+Coşturmada imanları, binlerle vecizen
+
+@@ 3851
+Tarihini kudsî heyecanlarla süzerken
+
+@@ 3852
+İlhamımı mestetti tecellâ-yı cemalin
+
+@@ 3853
+"Fâtih" gibi rehberleri andırmada halin
+
+@@ 3854
+Dağlar gibi sarsılmadın, en korkulu günlerde
+
+@@ 3855
+Her ânı ölümler dolu tazyikin önünde
+
+@@ 3856
+Dünyalara dehşet salıyor sendeki iman
+
+@@ 3857
+Sarsılmayan imanına düşman bile hayran
+
+@@ 3858
+Rehber sana zira "Yüce Peygamberimiz"dir
+
+@@ 3859
+Ölmez eserin: Gençliğe gösterdiğin izdir
+
+@@ 3860
+Kur'an-ı Kerim'in ezelî feyzine erdin
+
+@@ 3861
+İnsanlığa, iman ve kemal dersini verdin
+
+@@ 3862
+Ey başlara Cennetlerin ufkundan inen tac
+
+@@ 3863
+Âlem senin irfanına, irşadına muhtaç
+
+@@ 3864
+Derya gibi nurlar taşıyor her eserinden
+
+@@ 3865
+"Allah"a giden Nurcuların rehberisin sen
+
+@@ 3866
+Milyonları derya gibi coşturmada "Sözler"
+
+@@ 3867
+Cennetteki âlemleri seyretmede gözler
+
+@@ 3868
+Hikmet dolu her cümlede, Kur'andaki nur var
+
+@@ 3869
+Her lem'ada, binbir güneşin huzmesi çağlar
+
+@@ 3870
+"Nur yolcusu" insanlığa örnek olacaktır
+
+@@ 3871
+Kudsî heyecanlarla, gönüller dolacaktır
+
+@@ 3872
+Mefkûresi, günden güne erdikçe kemale
+
+@@ 3873
+Gark olmada iç âlemi, en tatlı visale
+
+@@ 3874
+Coştukça denizler gibi kalbindeki iman
+
+@@ 3875
+Bin ders-i hakikat veriyor ruhuna Kur'an
+
+@@ 3876
+Âzadedir İslâmı saran tehlikelerden
+
+@@ 3877
+Davası temiz çünki siyasî lekelerden
+
+@@ 3878
+Her hamlesinin kuvve-i kudsiyesi vardır
+
+@@ 3879
+Vicdanları mesteyleyen ulvî sesi vardır
+
+@@ 3880
+Aşkın ezelî sırrına erdikçe gönüller
+
+@@ 3881
+Yer yer donatır ufkunu sevda dolu renkler
+
+@@ 3882
+Bir ülkeyi baştan başa fetheyledin ey Nur
+
+@@ 3883
+Nurun olacaktır, bütün insanlığa düstur
+
+@@ 3884
+Kur'an seni teyid ediyor mu'cizelerle
+
+@@ 3885
+Ey şanlı gönül fâtihi hiç durmadan ilerle
+
+@@ 3886
+Tarih-i hayatın doludur hârikalarla
+
+@@ 3887
+Hiç sönmeden âlemde güneşler gibi parla
+
+@@ 3888
+Manzume-i Şemsiyeyi temsil ediyorsun
+
+@@ 3889
+Heybetli fezalarda hız almış gidiyorsun
+
+@@ 3890
+İmanlı nesiller seni takibedecektir
+
+@@ 3891
+Yıllarca, asırlarca peşinden gidecektir
+
+@@ 3892
+Tarihi aşarken sen o iman dolu hızla
+
+@@ 3893
+Milyonları aşmış bütün evlâdlarınızla
+
+@@ 3894
+Birden açılır ruhuma esrarlı bir âlem
+
+@@ 3895
+Vasfeyleyemez aşkımı, şiirimdeki nâlem!
+
+@@ 3896
+Ali Ulvî
+
+@@ 3897
+[Bu mektub, oniki sene evvel yazılmış ve Sikke-i Tasdik-i Gaybî mecmuasında dercedilmiş bir mektubdan bir parçadır.
+
+@@ 3898
+Risale-i Nur'un bu vatan ve millete kazandırdığı büyük ve çok mukaddes iki neticeyi beyan etmesi, filhakika aynen bu iki neticenin tezahürü bu memlekette ve âlem-i İslâmda görülmüş olması dolayısıyla bu mektub çok ehemmiyetlidir.]
+
+== 3899 (tekrar; ÇEVRİLMEYECEK) بِاسْمِه۪ سُبْحَانَهُ 
+
+@@ 3900
+Risale-i Nur, bu mübarek vatanın manevî bir halaskârı olmak cihetiyle; şimdi iki dehşetli manevî belayı def'etmek için matbuat âlemi ile tezahüre başlamak, ders vermek zamanı geldi veya gelecek gibidir zannederim.
+
+@@ 3901
+O dehşetli beladan birisi: Hristiyan Dinini mağlub eden ve anarşiliği yetiştiren, şimalde çıkan dehşetli dinsizlik cereyanı bu vatanı manevî istilasına karşı Risale-i Nur bir sedd-i Zülkarneyn gibi bir sedd-i Kur'anî vazifesini görebilir.
+
+@@ 3902
+İkincisi: Âlem-i İslâm'ın bu mübarek vatanın ahalisine karşı pek şiddetli itiraz ve ittihamlarını izale etmek için matbuat lisanıyla konuşmak lâzım gelmiş diye kalbime ihtar edildi.
+
+@@ 3903
+Ben dünyanın halini bilmiyorum, fakat Avrupa'da istilakârane hükmeden ve edyan-ı semaviyeye dayanmayan dehşetli cereyanın istilasına karşı Risale-i Nur hakikatları bir kal'a olduğu gibi, âlem-i İslâm'ın ve Asya Kıt'asının hal-i hazırdaki itiraz ve ittihamını izale ve eskideki muhabbet ve uhuvvetini iade etmeğe vesile olan bir mu'cize-i Kur'aniyedir.
+
+@@ 3904
+Bu memleketin vatanperver siyasîleri çabuk aklını başına alıp Risale-i Nur'u tab'ederek resmen neşretmeleri lâzımdır ki, bu iki belaya karşı siper olsun.
+
+@@ 3905
+Acaba bu yirmi sene zarfında iman-ı tahkikîyi pek kuvvetli bir surette bu vatanda neşreden Risale-i Nur olmasaydı; bu dehşetli asırda, acib inkılab ve infilâklarda bu mübarek vatan, Kur'anını ve imanını dehşetli sadmelerden tam muhafaza edebilir miydi?
+
+== 3906 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+
+@@ 3907 [başlık]
+Fihriste-i Mektubat
+
+@@ 3908
+BİRİNCİ MEKTUB: 5
+
+@@ 3909
+Dört sualin cevabıdır.
+
+== 3910 (tekrar; ÇEVRİLMEYECEK) BİRİNCİ SUAL:
+
+@@ 3911
+Hazret-i Hızır'ın hayatı hakkında ve o münasebetle hayatın beş mertebesini gayet güzel ve mukni' bir tarzda beyan eder.
+
+== 3912 (tekrar; ÇEVRİLMEYECEK) İKİNCİ SUAL:
+
+@@ 3913
+⟦A1: اَلَّذ۪ى خَلَقَ الْمَوْتَ وَالْحَيٰوةَ⟧ [Meali: "Ölümü de, hayatı da yaratan Odur." Mülk Sûresi, 67:2.] âyetindeki mevti, nimet suretinde ve mahluk olduğunun sırrını gayet güzel bir surette isbat eder ki, mevt dahi hayat gibi bir nimet ve hayat gibi mahluktur.
+
+== 3914 (tekrar; ÇEVRİLMEYECEK) ÜÇÜNCÜ SUAL:
+
+@@ 3915
+"Cehennem nerededir?" cevabında, gayet makul bir surette yerini beyan eder ve gösterir. Cehennem-i Suğra ve Kübra'yı tefrik edip, fennî bir tarzda ve mantıkî bir surette isbat etmekle beraber; âhirinde gayet muhteşem ve parlak bir surette, azamet ve rububiyet-i İlahiyenin bir sırr-ı azîmini ve Cehennem-i Kübra'nın bir hikmet-i hilkatini gösterdiği gibi; Cennet ve Cehennem, şecere-i hilkatin iki meyvesi ve silsile-i kâinatın iki neticesi ve seyl-i şuunatın ve mahsulât-ı maneviye-i Arziyenin iki mahzeni, lütuf ve kahrın iki tecelligâhı olduğunu gösterir.
+
+@@ 3916
+DÖRDÜNCÜ SUAL'in cevabında; mahbublara olan aşk-ı mecazî aşk-ı hakikîye inkılab ettiği gibi, koca dünyaya karşı insanın aşk-ı mecazîsi dahi, sırr-ı iman ile makbul bir aşk-ı hakikîye inkılab edebildiğini gayet güzel ve mukni' bir surette isbat eder.
+
+@@ 3917
+İKİNCİ MEKTUB: 13
+
+@@ 3918
+Bu zamanda zaruret olmadan, irşad-ı nâsa ve neşr-i dine çalışanların, sadakaları ve hediyeleri kabul etmemeleri lâzım geldiğinin sırrını dört sebeble beyan eder.
+
+@@ 3919
+⟦A1: اِنْ اَجْرِىَ اِلَّا عَلَى اللّٰهِ⟧ [Meali: "Benim mükâfâtımı ancak Allah verir." Yûnus Sûresi, 10:72; Hûd Sûresi, 11:29; Sebe Sûresi, 34:42.] âyeti ile ⟦A2: اِتَّبِعُوا مَنْ لَا يَسْئَلُكُمْ اَجْرًا⟧ [Meali: “Doğru yolda olan ve sizden hiçbir ücret istemeyen kimselere tâbi olun.” Yâsin Sûresi, 36:21.] âyeti gibi insanlardan istiğna hakkındaki âyâtın mühim bir sırrını tefsir eder. Ve ilim ve dini neşre çalışan insanlar, mümkün olduğu kadar istiğna ve kanaatla hareket etmezse; hem ehl-i dalaletin ittihamına hedef olur, hem izzet-i ilmiyeyi muhafaza edemez. Hem salahat ve neşr-i din gibi umûr-u uhreviyeye mukabil hediyeleri almak, âhiret meyvelerini dünyada fâni bir surette yemek demektir.
+
+@@ 3920
+ÜÇÜNCÜ MEKTUB: 15 ⟦A1: فَلَٓا اُقْسِمُ بِالْخُنَّسِ ٭ اَلْجَوَارِ الْكُنَّسِ⟧ [Meali: "Yemin olsun gizlenen ve açığa çıkan yıldızlara." Tekvir Sûresi, 81:15-16.] kaseminde ve yeminindeki ulvî bir nur-u i'cazîyi ve ⟦A2: وَالْقَمَرَ قَدَّرْنَاهُ مَنَازِلَ حَتّٰى عَادَ كَالْعُرْجُونِ الْقَد۪يمِ⟧ [Meali: "Aya gelince, onun için de menziller takdir ettik ki, kurumuş hurma dalının ince yay halini alıncaya kadar incelir." Yâsin Sûresi, 36:39.] âyetinin teşbihindeki parlak bir lem'a-i i'caziyeyi ve ⟦A3: هُوَ الَّذ۪ى جَعَلَ لَكُمُ الْاَرْضَ ذَلُولاً فَامْشُوا ف۪ى مَنَاكِبِهَا⟧ [Meali: "Üzerinde gezin ve Allahın verdiği rızıktan yiyin diye yeryüzünü sizin emrinize veren Odur." Mülk Sûresi, 67:15.] âyetinde, Küre-i Arz'ı, feza-yı kâinatta yüzen bir sefine-i Rabbaniye olduğunu gösteren parlak bir hakikatı tasvir ederek, Küre-i Arz'dan Cehennem'e göçmek için ehl-i dalaletin seyahatini ve bütün eşya bir tek zâta isnad edilse, vücub derecesinde sühulet ve kolaylık olduğunu; eşyanın icadı müteaddid esbablara isnad edilse, imtina' derecesinde bir suubet ve müşkilât olduğunu gayet güzel ve mukni' ve muhtasar bir surette beyanıyla iki nükte-i mühimme-i i'caziyeyi tefsir eder.
+
+@@ 3921
+DÖRDÜNCÜ MEKTUB: 19 ⟦A1: وَمَنْ يُؤْتَ الْحِكْمَةَ فَقَدْ اُ۫وتِىَ خَيْرًا كَث۪يرًا⟧ [Meali: "Kime hikmet verilmişse işte ona pek çok hayır verilmiştir." Bakara Sûresi, 2:269.] âyetinin bir sırrı,
+
+@@ 3922
+Risale-i Nur hakkında tecelli ettiğini beyan eder.
+
+== 3923 (tekrar; ÇEVRİLMEYECEK) Hem:
+
+== 3924 (sonra çevrilecek, ATLA) "Der Tarîk-ı Nakşibendî lâzım âmed çâr terk:…
+
+@@ 3925
+Terk-i dünya, terk-i ukba, terk-i hestî, terk-i terk" düsturuna mukabil, acz-mendî tarîkında pek mühim bir düsturu beyan eder.
+
+@@ 3926
+Hem ⟦A1: اَفَلَمْ يَنْظُرُٓوا اِلَى السَّمَٓاءِ فَوْقَهُمْ كَيْفَ بَنَيْنَاهَا⟧ [Meali: "Üstlerindeki göğe bakmazlar mı, onu nasıl bina etmişiz?" Kaf Sûresi, 50:6.] âyetinin bir sırrını; şiire benzer fakat şiir olmayan, muntazam fakat manzum olmayan, gayet parlak fakat hayal olmayan, yıldızları konuşturan bir yıldızname ile tefsir eder.
+
+@@ 3927
+BEŞİNCİ MEKTUB: 22
+
+@@ 3928
+Şeriatın bir hâdimi ve bir vesilesi olan tarîkata mensub bazı zâtların, tarîkata fazla ehemmiyet verip ona kanaat ederek, hakaik-i imaniyenin neşrinde tenbellik ve lâkaydlık gösterdikleri münasebetiyle yazılmış. Ve velayetin üç kısmını beyan edip, en mühim tarîkat olan velayet-i kübra, sırr-ı verasetle Sünnet-i Seniyeye ittiba' ve neşr-i hakaik-i imaniyede ihtimam olduğunu isbat eder. Ve tarîkatların en mühim gayesi ve faidesi ve müntehası olan inkişaf-ı hakaik-i imaniye, Risale-i Nur ile dahi olabildiğini ve Risale-i Nur'un eczaları o vazifeyi, tarîkat gibi fakat daha kısa bir zamanda gördüğünü gösteriyor.
+
+@@ 3929
+ALTINCI MEKTUB: 24 ⟦A1: حَسْبُنَا اللّٰهُ وَنِعْمَ الْوَك۪يلُ ٭ فَاِنْ تَوَلَّوْا فَقُلْ حَسْبِىَ اللّٰهُ لَٓا اِلٰهَ اِلَّا هُوَ⟧ [Meali: “Allah bize yeter; O ne güzel vekildir.” Âl-i İmrân Sûresi, 3:173.“Eğer senden yüz çevirecek olurlarsa de ki: Allah bana yeter. Ondan başka hiçbir ilâh yoktur.” Tev¬be Sûresi, 9:129.] âyetlerinin bir sırrını, birbiri içinde hissedilmiş beş nevi hazîn gurbetler zulmetinde nur-u iman ve feyz-i Kur'an ve lütf-u Rahman'dan gelen bir nur-u tesellinin beyanıyla o sırrı tefsir ediyor. Bu mektub en katı kalbi de ağlattıracak derecede rikkatlidir. Ve en me'yus ve mükedder kalbi dahi ferahlandıracak derecede nurludur.
+
+@@ 3930
+YEDİNCİ MEKTUB: 27
+
+@@ 3931
+Münafıkların ittihamından beraet-i Nebeviye hakkında gelen ⟦A1: مَا كَانَ مُحَمَّدٌ اَبَٓا اَحَدٍ مِنْ رِجَالِكُمْ وَلٰكِنْ رَسُولَ اللّٰهِ وَ خَاتَمَ النَّبِيّ۪ينَ ٭ فَلَمَّا قَضٰى زَيْدٌ مِنْهَا وَطَرًا زَوَّجْنَاكَهَا لِكَىْ لَا يَكُونُ عَلَى الْمُؤْمِن۪ينَ حَرَجٌ ف۪ٓى اَزْوَاجِ اَدْعِيَٓائِهِمْ⟧ [Meali: “Muhammed, erkeklerinizden hiçbirinin babası değildir; o Allah’ın Resulüdür ve peygamberlerin so¬nuncusudur.” Ahzâb Sûresi, 33:40.“Zeyd, o kadından ilişiğini kesince biz onu sana nikâhladık ki evlâtlıkları, karılarıyla ilişkilerini kes¬tik¬lerinde (o kadınlarla evlenmek isterlerse) mü’minlere bir güçlük olmasın.” Ahzâb Sûresi, 33:37.] âyetlerinin mühim bir sırrını tefsir ediyor. Resul-i Ekrem Aleyhissalâtü Vesselâm'ın kesret-i izdivacı nefsanî olmadığını; belki akval ve ef'ali gibi, ahval ve etvarından tezahür eden ahkâm-ı şeriata vasıta olmak için hususî dairesinde ziyade şakirdleri bulunmasıdır. Ve Hazret-i Zeyneb'i tezevvücü, sırf bir emr-i İlahî ve kader-i Rabbanî ile olduğunu beyan ediyor. Eski zaman münafıkları gibi, yeni zaman zındıklarının tenkidlerini kat'î bir surette kırıyor.
+
+@@ 3932
+SEKİZİNCİ MEKTUB: 30 ⟦A1: فَاللّٰهُ خَيْرٌ حَافِظًا وَهُوَ اَرْحَمُ الرَّاحِم۪ينَ⟧ [Meali: "En iyi koruyucu Allahtır; merhametlilerin en merhametlisi de Odur." Yusuf Sûresi, 12:64.] diyen Hazret-i Yakub Aleyhisselâm'ın Hazret-i Yusuf Aleyhisselâm'a karşı hissiyatı aşk olmadığını, belki ulvî bir mertebe-i şefkat olduğunu ve şefkat aşktan çok yüksek ve keskin bulunduğunu ve ism-i Rahman ve ism-i Rahîm'in vesilesi şefkattir diye beyan ederek ⟦A2: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ⟧ [Meali: Rahmân ve Rahîm olan Allahın adıyla.] in güzel bir sırrını, ⟦A3: فَاللّٰهُ خَيْرٌ حَافِظًا وَهُوَ اَرْحَمُ الرَّاحِم۪ينَ⟧ [Meali: "En iyi koruyucu Allahtır; merhametlilerin en merhametlisi de Odur." Yusuf Sûresi, 12:64.] in parlak bir nüktesini tefsir ediyor.
+
+@@ 3933
+DOKUZUNCU MEKTUB: 32
+
+@@ 3934
+Keramet ve ikram ve inayet ve istidraca dair mühim bir ⟦P487⟧ kaideyi beyan eder. Kerametin izharı zarar olduğu gibi, ikramın izharı şükür olduğunu ve en selâmetli keramet ise, bilmediği halde mazhar olmak olduğunu ve hakikî keramet ise, kendi nefsine değil belki Rabbine itimadını ziyadeleştiren olduğunu, yoksa istidrac olduğunu; hem hayat-ı dünyeviyeyi bahtiyarane geçirmenin çaresi, âhiret için verilen hissiyat-ı şedideyi dünyanın fâni umûruna sarf etmemek olduğunu ve aşkın mecazî ve hakikî iki nev'i olduğu gibi; hırs ve inad ve endişe-i istikbal gibi hissiyat-ı şedidenin dahi, mecazî ve hakikî olarak ikişer kısmı bulunduğunu; mecazîleri gayet zararlı ve sû'-i ahlâka menşe' ve hakikîleri gayet nâfi' ve hüsn-ü ahlâka medar olduğunu isbat eder.
+
+@@ 3935
+Hem İslâm ve imanın mühim bir farkını beyan eder. Yani: İslâmiyet, hakka tarafgirlik ve iltizamdır; iman ise, hakkı iz'an ve tasdiktir. Yirmi sene evvel dinsiz bir müslüman bulunduğu gibi, şimdi de gayr-ı müslim mü'min dahi bulunur gibi göründüğünü gösterir.
+
+@@ 3936
+Hem Risale-i Nur eczaları ne derece şiddetli bir surette İslâmiyete tarafgirlik hissini verdiğini ve erkân-ı imaniyeyi ne derece kuvvetli ve kat'î isbat ettiğini beyan eder.
+
+@@ 3937
+ONUNCU MEKTUB: 36
+
+== 3938 (tekrar; ÇEVRİLMEYECEK) İki sualin cevabıdır.
+
+== 3939 (tekrar; ÇEVRİLMEYECEK) BİRİNCİSİ:
+
+@@ 3940
+⟦A1: وَلَٓا اَصْغَرَ مِنْ ذٰلِكَ وَلَٓا اَكْبَرَ اِلَّا ف۪ى كِتَابٍ مُب۪ينٍ ٭ وَ كُلَّ شَيْءٍ اَحْصَيْنَاهُ ف۪ٓى اِمَامٍ مُب۪ينٍ⟧ [Meali: “Ne göklerde ve ne de yerde zerre kadar birşey Ondan uzak kalamaz; bundan küçük veya büyük ne varsa hepsi ap açık bir kitapta yazılmıştır.” Sebe’ Sûresi, 34:3.“Biz herşeyi İmam-ı Mübinde tek tek sayıp yazdık.” Yâsin Sûresi, 36:12.] âyetlerinin bir sırrını tefsir eder. "İmam-ı Mübin", "Kitab-ı Mübin" neden ibaret olduğunu beyan eder.
+
+== 3941 (tekrar; ÇEVRİLMEYECEK) İKİNCİ SUAL:
+
+@@ 3942
+"Meydan-ı Haşir nerededir?" cevabında, gayet makul ve mühim ve parlak bir cevab veriyor.
+
+@@ 3943
+ONBİRİNCİ MEKTUB: 39
+
+@@ 3944
+Dört ayrı ayrı mebhastır. Bu dört mes'ele birbirinden uzak ⟦P488⟧ olduğundan, bu mektub perişan görünüyor. Bu perişan mektub münasebetiyle kardeşlerime ihtar ediyorum ki:
+
+@@ 3945
+Bu küçük mektubları hususî bir surette, hususî bazı kardeşlerime yazmıştım. Büyük mektublar meydana çıktıktan sonra, küçükler de umumun nazarına gösterilmesi lâzım geldi. Halbuki tanzimsiz, müşevveş bir surette idiler. Onlar ne hal ile yazılmış ise, öyle kalması lâzım geliyordu. Sonradan tashih ve tanzim etmeye me'zun değiliz! İşte bu Onbirinci Mektub, perişan bir surette, birbirinden çok uzak dört mes'eleden ibarettir. Hem müşevveş, hem perişandır. Fakat şâirlerin ve ehl-i aşkın, zülf-ü perişanı sevdikleri ve istihsan ettikleri nev'inden, bu mektub da -zülf-ü perişan tarzında- soğuk tasannu' karışmadan, hararet ve halâvet-i asliyesini muhafaza etmek niyetiyle kendi halinde bırakılmış.
+
+@@ 3946
+BU MEKTUBUN BİRİNCİ MEBHASI ⟦A1: اِنَّ كَيْدَ الشَّيْطَانِ كَانَ ضَع۪يفًا⟧ [Meali: "Muhakkak ki şeytanın tuzağı pek zayıftır." Nisâ Sûresi, 4:76.] âyetinin bir sırrını tefsir ile, vesvese-i şeytana mübtela olan adamlara mühim bir ilâç ve merhemdir.
+
+== 3947 (tekrar; ÇEVRİLMEYECEK) İKİNCİ MEBHAS
+
+== 3948 (sonra çevrilecek, ATLA) Barla Yaylası, Tepelice, çam, katran, karakavağın bir meyvesi olup, Sözler Mecmuasına yazıldığı için buraya yazılmamıştır.…
+
+@@ 3949
+ÜÇÜNCÜ VE DÖRDÜNCÜ MES'ELELERİ
+
+@@ 3950
+İ'caz-ı Kur'ana karşı medeniyetin aczini gösteren yüzer misallerden iki misaldir. Kur'ana muhalif olan hukuk-u medeniyet ne kadar haksız olduğunu isbat eden iki nümunedir.
+
+== 3951 (tekrar; ÇEVRİLMEYECEK) Birinci Misal:
+
+@@ 3952
+⟦A1: فَلِلذَّكَرِ مِثْلُ حَظِّ اْلاُنْثَيَيْنِ⟧ [Meali: Erkeğe iki kız hissesi vardır. Nisâ Sûresi, 4:176.]
+
+@@ 3953
+Mahz-ı adalet olan hükm-ü Kur'anî, kıza nısıf veriyor. Medeniyet, irsiyet hususunda kızın hakkında fazla hak vermekle büyük bir haksızlık etmiş ve merhamete muhtaç kıza zulmetmiş olduğunu kat'î bir surette isbat ediyor.
+
+== 3954 (tekrar; ÇEVRİLMEYECEK) İkinci Misal:
+
+@@ 3955
+⟦A1: فَِ۫لاُمِّهِ السُّدُسُ⟧ [Meali: Ölenin annesi için altıda bir hisse vardır. Nisâ Sûresi, 4:11.] âyetinin bir sırrına dairdir ki, mimsiz medeniyet nasıl kıza hakkından fazla hak verdiğinden haksızlık etmiş; öyle de, vâlide hakkında hakkını kesmekle daha ziyade haksızlık ettiğini ve en muhterem bir hakikat olan vâlidelik şefkatine karşı dehşetli bir haksızlık ve vahşetli bir hürmetsizlik ve cinayetli bir hakaret ve arş-ı rahmeti titreten bir küfran-ı nimet ve hayat-ı içtimaiyenin tiryak gibi bir rabıta-i şefkatine bir zehir katmak hükmünde bir hata olduğunu isbat eder.
+
+@@ 3956
+ONİKİNCİ MEKTUB: 42
+
+@@ 3957
+Mütefennin bazı dostların münakaşa ettikleri üç mes'eleye dair üç suallerine muhtasar üç cevabdır.
+
+@@ 3958
+BİRİNCİ SUAL: "Hazret-i Âdem'in Cennet'ten ihracı ve bir kısım benî-Âdemin Cehennem'e idhali hikmeti nedir?" sualine, gayet kat'î bir cevab veriyor.
+
+@@ 3959
+İKİNCİ SUAL: "Şeytanların ve şerlerin halk ve icadı, şer değil mi, çirkin değil mi? Cemil-i Mutlak ve Rahîm-i Alelıtlak'ın cemal-i rahmeti nasıl müsaade etmiş?" sualine karşı gayet kat'î bir surette cevab veriyor.
+
+@@ 3960
+ÜÇÜNCÜ SUAL: "Masum insanlara ve hayvanlara musibet ve belaları musallat etmek, zulüm değil mi? Âdil-i Mutlak'ın adaleti nasıl müsaade ediyor?" diye sualin cevabında gayet mukni' ve kat'î bir tarzda cevab veriyor.
+
+@@ 3961
+ONÜÇÜNCÜ MEKTUB: 46
+
+@@ 3962
+Ehl-i dünya ve ehl-i siyasetin bana ettikleri zulüm ve tazyik karşısındaki sükût ve tahammülümü merak eden çok kardeşlerimin müteaddid suallerine karşı, Eski Said lisanıyla ve Yeni Said'in kalbiyle verilmiş ibretli ve merak-aver bir cevabdır. Esası şudur ki: Hâlık-ı Rahîm'in rahmeti yâr ise, herkes yârdır, her yer yarar; eğer yâr değilse, herşey kalbe bârdır, herkes de düşmandır. Felillahilhamd rahmet-i İlahiye yâr olduğu için; ehl-i dünyanın bana ettikleri enva'-ı zulmü, o rahmet-i İlahiye enva'-ı merhamete çevirmiştir.
+
+@@ 3963
+Serbestlik vesikası almak ve kanunsuz tazyikattan kurtulmak için adem-i müracaatımın bir-iki mühim sebebini beyan eder. Hülâsası: Zalim insanların mahkûmu değilim; belki ben, âdil kaderin mahkûmuyum, ona müracaat ediyorum. Hem haksızlığı hak zanneden adamlara karşı hak dava etmek, bir nevi haksızlıktır ve hakka karşı bir nevi hürmetsizliktir. Hem dünya siyasetinden sırr-ı içtinabımın sebebini, mühim bir hakikatla beyan ediyor.
+
+@@ 3964
+ONDÖRDÜNCÜ MEKTUB: 50
+
+== 3965 (tekrar; ÇEVRİLMEYECEK) Te'lif edilmemiştir.
+
+@@ 3966
+ONBEŞİNCİ MEKTUB: 50
+
+@@ 3967
+Altı mühim suale, altı ehemmiyetli cevabdır.
+
+== 3968 (tekrar; ÇEVRİLMEYECEK) BİRİNCİ SUAL:
+
+@@ 3969
+"Sahabeler, velilerden büyük oldukları halde; Sahabenin içindeki fitneyi çeviren müfsidleri neden nazar-ı velayetle keşfedemediler? Tâ, dört Hulefa-yı Raşidîn'den üçünün şehadetleriyle neticelendi?" İki mühim makamla cevab veriliyor.
+
+== 3970 (tekrar; ÇEVRİLMEYECEK) İKİNCİ SUAL:
+
+@@ 3971
+"Hazret-i Ali'nin (R.A.) zamanındaki muharebelerin mahiyeti nedir? O harpte ölen ve öldürenlere ne nam verilir?" Gayet mühim ve merak-âver bir cevab verilmiş.
+
+== 3972 (tekrar; ÇEVRİLMEYECEK) ÜÇÜNCÜ SUAL:
+
+@@ 3973
+Âl-i Beyt'in başına gelen feci' ve gaddarane muamelenin hikmeti nedir?" Gayet mühim bir cevab veriliyor.
+
+== 3974 (tekrar; ÇEVRİLMEYECEK) DÖRDÜNCÜ SUAL:
+
+@@ 3975
+"Âhirzamanda Hazret-i İsa'nın (A.S.) nüzulü ve Deccal'ı öldürmesi ve insanlar umumiyetle din-i hakkı kabul etmesi ve kıyamet vaktinde Allah Allah diyenler bulunmaması rivayet ediliyor. Böyle umumiyetle imana geldikten sonra nasıl küfre gidilir?" Suallerine karşı, merak-âver ve hakikî bir mühim cevab veriliyor.
+
+== 3976 (tekrar; ÇEVRİLMEYECEK) BEŞİNCİ SUAL:
+
+@@ 3977
+"Kıyametin hâdisatından ervah-ı bâkiye müteessir olacaklar mı?" cevabında, mühim bir hakikat beyan ediliyor.
+
+== 3978 (tekrar; ÇEVRİLMEYECEK) ALTINCI SUAL:
+
+@@ 3979
+⟦A1: كُلُّ شَيْءٍ هَالِكٌ اِلَّا وَجْهَهُ⟧ [Meali: "Herşey helâk olup gidicidir. Ona bakan yüzü müstesnâ." Kasas Sûresi, 28:88.] âyetinin hükmü; âhirete, Cennet'e ve Cehennem'e ve ehillerine şümulü var mı, yok mu? cevabında, gayet mühim ve merak-âver ve kuvvetli bir cevab verilir. Bu risaledeki sualleri merak edenlere bu risale bir iksir-i a'zamdır.
+
+@@ 3980
+ONALTINCI MEKTUB: 61 ⟦A1: اَلَّذ۪ينَ قَالَ لَهُمُ النَّاسُ اِنَّ النَّاسَ قَدْ جَمَعُوا لَكُمْ فَاخْشَوْهُمْ فَزَادَهُمْ ا۪يمَانًا وَ قَالُوا حَسْبُنَا اللّٰهُ وَنِعْمَ الْوَك۪يلُ⟧ [Meali: "Onlar öyle kimselerdir ki, insanlar onlara ‘Düşman size karşı büyük bir kuvvet topladı; onlardan korkun dedikleri zaman onların imanı ziyadeleşti ve ‘Allah bize yeter; O ne güzel vekildir dediler." Âl-i İmrân Sûresi, 3:173.] âyetinin bir sırrını, başıma gelen bir hâdise münasebetiyle "Beş Nokta" ile tefsir ediyor.
+
+== 3981 (tekrar; ÇEVRİLMEYECEK) BİRİNCİ NOKTA:
+
+@@ 3982
+Hak ve hakikat olan hizmet-i Kur'aniye, şimdiki zamanda çoğu yalancılıktan ibaret ve bid'a ve dalalet olan siyasetten beni kat'iyyen men'ettiğine dairdir.
+
+== 3983 (tekrar; ÇEVRİLMEYECEK) İKİNCİ NOKTA:
+
+@@ 3984
+Hayat-ı ebediyeye ciddî çalışmak ve zararsız ve müstakim yol ile Kur'ana hizmet etmek, elbette dağdağa-i siyasetten çekilmeyi iktiza ettiğinden, ehl-i dünyanın hata ve harekâtlarını hoş görmek değil, belki kalblerimizi bulandırmamak için bakmamaktayız.
+
+== 3985 (tekrar; ÇEVRİLMEYECEK) ÜÇÜNCÜ NOKTA:
+
+@@ 3986
+Başıma gelen ağır tazyikat ve musibetlere karşı tahammülümün mühim bir sebebini iki vakıa ile beyan eder.
+
+== 3987 (tekrar; ÇEVRİLMEYECEK) DÖRDÜNCÜ NOKTA:
+
+@@ 3988
+Ehl-i dünyanın evhamlı suallerine karşı cevabdır. O cevabda bilmecburiye hizmet-i Kur'aniyeye ait bir keramet olarak hakkımızda göz ile görülen ve hiçbir cihette inkâr edilemeyen birkaç inayet-i İlahiyeyi beyan ediyor.
+
+== 3989 (tekrar; ÇEVRİLMEYECEK) BEŞİNCİ NOKTA:
+
+@@ 3990
+Ehl-i dünyanın katmerli bir zulüm ile bana teklif ettikleri bid'akârane kaidelerine karşı, onları tam susturacak bir cevabdır.
+
+@@ 3991
+BU ONALTINCI MEKTUBUN ZEYLİ: 72
+
+@@ 3992
+Zalim ehl-i dünyanın ve mülhidlerin dünyalarından ve siyasetlerinden bütün bütün çekildiğim halde, kendi hainliklerinden habbeyi kubbe yaparak hakkımda gösterdikleri evham ve telaşa karşı Eski Said lisanıyla, izzet-i ilmiyeyi muhafaza noktasında ağızlarına şiddetli bir tokat vurarak, başlarındaki evhamı uçurur.
+
+@@ 3993
+ONYEDİNCİ MEKTUB: 77
+
+@@ 3994
+Has bir kardeşime yazılmış küçük bir ta'ziyenamedir. Çendan bu mektub sureten küçüktür; fakat faidesi büyük olup, ona karşı ihtiyaç umumîdir. Hadd-i büluğa ermeden çocukları vefat eden peder ve vâlidelere mühim bir müjdedir. Bu ta'ziye ile en me'yus ve mükedder bir kalb, hakikî bir teselli ve ferah bulur. Küçük olarak vefat eden çocuklar, âlem-i bekada ebedî sevimli çocuk olarak kalıp, peder ve vâlidelerinin kucaklarına verilmesi, ⟦A1: وِلْدَانٌ مُخَلَّدُونَ⟧ [Meali: "Ebediyen yaşlanmayacak çocuklar." İnsan Sûresi, 76:19; Vakıa Sûresi, 56:17.] sırrıyla, ebedî medar-ı sürurları olduklarını isbat eder.
+
+@@ 3995
+ONSEKİZİNCİ MEKTUB: 81
+
+@@ 3996
+Üç mes'ele-i mühimmedir.
+
+== 3997 (tekrar; ÇEVRİLMEYECEK) BİRİNCİSİ:
+
+@@ 3998
+Muhakkikîn-i evliyanın keşf ile hak gördüğü ve büyük mikyasta müşahede ettikleri hâdiseler, âlem-i şehadette bazan hilaf-ı vaki' ve bazan küçük bir mikyasta tezahür etmesinin ⟦P493⟧ sırrını, şirin ve güzel bir temsil ile beyan eder.
+
+@@ 3999
+İKİNCİ MES'ELESİ:
+
+@@ 4000
+Vahdet-ül Vücud meşrebine dair gayet mühim bir hakikat ve güzel bir izahtır. Vahdet-ül Vücuddan dem vuran ve o mes'eleyi merak eden, bu İkinci Mes'eleyi dikkatle okumalı. Çünki bu Vahdet-ül Vücud mes'elesi, medar-ı iltibas olmuş mühim bir meşrebdir. Ve ehl-i hakikatın medar-ı ihtilafı olmuş bir acib meslektir. Bu İkinci Mes'ele, onun mahiyetini gösterir ve isbat eder ki; o meşreb, ehl-i sahvın meşrebi değil, hem en yüksek değil! Ve ehl-i sahv olan Sahabe ve Sıddıkîn ve veresenin meşrebleri; Vahdet-ül Vücud meşrebinden daha yüksek, daha selâmetli, daha makbul olduğunu isbat eder.
+
+@@ 4001
+ÜÇÜNCÜ MES'ELESİ:
+
+@@ 4002
+Tılsım-ı kâinatın üç muamma-yı mühimmesinden birisinin halline muhtasar bir işarettir ki: O muammalardan birisi Yirmidokuzuncu Söz'de, ikincisi Otuzuncu Söz'de, bu üçüncüsü ise Yirmidördüncü Mektub'da Kur'an-ı Hakîm'in sırrıyla tamamıyla keşfedilmiş ve o muamma açılmıştır.
+
+@@ 4003
+ONDOKUZUNCU MEKTUB: 88
+
+@@ 4004
+Mu'cizat-ı Ahmediyeye (A.M.) dairdir. Üçyüzden fazla mu'cizatı beyan eder. Bu risale, risalet-i Ahmediyenin (A.M.) mu'cizesini beyan ettiği gibi, kendisi de o mu'cizenin bir kerametidir ki, üç-dört nev' ile hârika olmuştur.
+
+== 4005 (tekrar; ÇEVRİLMEYECEK) Birincisi:
+
+@@ 4006
+Nakil ve rivayet olmakla beraber, yüzelli sahifeden
+
+@@ 4007
+{(Haşiye): Asıl nüshasına göredir.} fazla olduğu halde, kitablara müracaat edilmeden ezber olarak dağ ve bağ köşelerinde, üç-dört gün zarfında, her günde iki-üç saat çalışmak şartıyla mecmuu oniki saatte te'lif edilmesi hârika bir vakıadır ki, bu risaledeki mu'cizat-ı Ahmediyenin (A.M.) bir şu'le-i kerameti olmuştur.
+
+== 4008 (tekrar; ÇEVRİLMEYECEK) İkincisi:
+
+@@ 4009
+Şu risale, uzunluğuyla beraber ne yazması usanç verir ve ne de okuması halâvetini kaybeder. Tenbel ehl-i kalemi öyle bir şevk u gayrete getirdi ki; bu sıkıntılı ve usançlı zamanda, bir sene zarfında civarımızda yetmiş adede yakın ⟦P494⟧ nüshaları yazıldı. O mu'cize-i risaletin bir kerameti olduğunu, muttali olanlara kanaat verdi.
+
+== 4010 (tekrar; ÇEVRİLMEYECEK) Üçüncüsü:
+
+== 4011 (sonra çevrilecek, ATLA) Acemî ve tevafuktan haberi yok ve bize de daha tevafuk tezahür etmeden evvel yazdıkları nüshalarda, lafz-ı "Resul-i Ekrem Aleyhissalâtü Vesselâm" kelimesi bütün risalelerde ve lafz-ı "Kur'an", beşinci…
+
+@@ 4012
+{(Haşiye): Asıl nüshasına göredir.} etmeleri göründü ki; zerre mikdar insafı olan tesadüfe veremez. Kim görmüş ise, kat'î hükmediyor ki: "Bu bir sırr-ı gaybîdir, mu'cizat-ı Ahmediyenin (A.M.) bir kerametidir."
+
+== 4013 (sonra çevrilecek, ATLA) Şu risalenin başındaki esaslar çok mühimdirler.…
+
+== 4014 (sonra çevrilecek, ATLA) Hem şu risaledeki ehadîs hemen umumen eimme-i hadîsçe makbul ve sahih olmakla beraber, en kat'î hâdisat-ı risaleti beyan ediyorlar.…
+
+== 4015 (sonra çevrilecek, ATLA) O risalenin bütün mezayasını söylemek lâzım gelse, o risale kadar bir eser yazmak lâzım geldiğinden, müştak olanları onu bir kerre okumasına havale ediyoruz.…
+
+## Sonraki bağlam (çevrilmeyecek)
+ONDOKUZUNCU MEKTUBUN BEŞİNCİ VE ALTINCI NÜKTELERİNİN FİHRİSTESİDİR:
+Bu nükteler, umûr-u gaybiyeye dair hadîslerin birkaçını zikretmiştir. Hem Hazret-i Hasan (R.A.) ile Hazret-i Muaviye'nin (R.A.) muharebe ve musalahasını; hem Hazret-i Ali (R.A.) ile Hazret-i Zübeyr'in (R.A.) muharebe edeceğini; hem ezvac-ı tahiratın içinden birisinin mühim bir fitnenin başına geçece

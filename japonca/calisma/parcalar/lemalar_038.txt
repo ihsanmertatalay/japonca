@@ -1,0 +1,520 @@
+# PARÇA lemalar_038 — Lem'alar (sayfa 420–435)
+
+## Terimler (bu parçada geçenler; bağlayıcı)
+zat i zulcelal → 威厳あふれる御方
+zat i hayy → 永生にして自存なる御方  ※Zât-ı Hayy-u Kayyum
+hayy u kayyum → 永生にして自存なる御方
+kayyum → 自存し万物を支え給う御方（カイユーム）
+hayy → 永生なる御方（ハイイ）
+sani i zulcelal → 威厳あふれる造り主
+sani i hakim → 英明なる造り主
+sani i kadir → 全能なる造り主
+sani → 造り主  ※Sâni' (masnu' = 御作品, san'at = 匠の技・御業)
+kadir i mutlak → 絶対的に全能なる御方
+kadir i ezeli → 無始なる全能の御方
+hakim i zulcelal → 威厳あふれる英明なる御方
+rahim i zulcemal → 美あふれる慈愛深き御方
+kerim → 寛大なる御方  ※Kur'an-ı Kerim'de 尊き
+ehadiyet → 独一性（アハディーヤ）  ※her bir şeyde görünen birlik
+vahdaniyet → 唯一性
+vahdet → 一性  ※çokluğun mukabili; bağlama göre 統一・唯一性
+nakkas i ezeli → 無始なる彩りの匠
+nakkas → 彩りの匠
+mabud → 崇拝される御方  ※bâtıl için 崇拝の対象
+rabb i rahim → 慈愛深き主
+cemil i zulcelal → 威厳あふれる美しき御方
+baki i zulcelal → 威厳あふれる永続なる御方
+hafiz → 守護し給う御方  ※Allah'ın ismi Hafîz; hâfız (şahıs): クルアーン暗誦者; unvan 「ハーフズ・アリ」
+hakem → 裁定者（ハカム）
+kuddus → 至聖なる御方（クッドゥース）
+adl → 公正（アドル）
+ferd → 無二なる御方（ファルド）  ※İsm-i Ferd
+ism i azam → 最大の御名（イスム・アーザム）
+esma i husna → 最も美しき御名（美名）
+musemma → 御名の主  ※isim için 名指されるもの
+tecelli → 顕現
+cilve → 顕れ
+cemal → 美（ジャマール）
+kemal → 完全性  ※kemal-i intizam: 完全なる秩序; kemalât: 諸々の完成・完全性
+azamet → 偉大さ
+hasmet → 荘厳さ
+kudret → 御力  ※insan/mahluk için 力
+mesiet → 御意
+hikmet → 叡智  ※felsefe/tabiî ilim manasında 哲学・学問; "hikmet-i beşeriye" 人間の哲学
+inayet i ilahiye → アッラーの御恩顧
+inayet i rabbaniye → 主の御恩顧
+inayet → 恩顧
+ihsan → 恵与  ※tasavvuf bağlamında 善美（イフサーン）
+rahmet → 慈悲
+sefkat → 慈愛
+ars → 玉座（アルシュ）
+sikke → 刻印
+hatem → 封印
+kuran i hakim → 英知に満ちたクルアーン
+kur an i mu ciz → 奇跡の語りなるクルアーン  ※Kur'an-ı Mu'ciz-ül Beyan
+ayet i kerime → 尊き御言葉（アーヤ）
+ayet → 御言葉（アーヤ）  ※Kur'an âyeti; kevnî delil manasında 徴; sayı verirken 節
+ayat → 御言葉・徴
+sure → 章  ※sure adı §7
+resul i ekrem → 最も高貴なる使徒
+peygamber → 預言者
+resul → 使徒
+risalet i ahmediye → ムハンマドの使徒性  ※Ahmediye: アフマドの使徒性
+risalet → 使徒性
+hadis → ハディース
+sunnet i seniye → 至高なるスンナ
+sunnet → スンナ
+namaz → 礼拝
+dua → 祈願  ※du'a
+tevekkul → 委託（タワックル）
+teslim → 帰順  ※silah/evrak teslimi vb. ise bağlama göre
+tovbe → 悔悟（タウバ）
+tesbih → 讃美（タスビーフ）  ※alet ise 数珠
+tahmid → 称讃（タフミード）
+takdis → 聖化・聖なりと称えること
+hamd → 称讃
+sena → 賛辞
+tefekkur → 省察（タファックル）
+sukur → 感謝
+ubudiyet → しもべとしての務め（ウブーディーヤ）
+ibadet → 崇拝行為（イバーダ）
+abd → しもべ
+iman i tahkiki → 究明に基づく信仰
+iman → 信仰（イーマーン）  ※parantez yalnız ilk geçişte
+hakikat i kuraniye → クルアーンの真理
+hakikat → 真理  ※bir şeyin iç yüzü manasında 真実相・実相
+tevhid i hakiki → 真のタウヒード
+tevhid → 唯一性の信仰（タウヒード）
+sirk → 多神崇拝（シルク）
+kufur → 不信仰
+munafik → 偽信者
+zindik → 隠れたる背教者（ズィンディーク）
+hasir → 復活（ハシュル）  ※haşr-i cismanî 肉体の復活, haşr-i a'zam 最大の復活
+kiyamet → 終末（キヤーマ）  ※kıyamet günü 復活の日
+mizan → 秤（ミーザーン）  ※düzen/ölçü manasında 均衡・尺度
+berzah → 中間界（バルザフ）
+kabir → 墓
+cennet → 楽園  ※cennet-i a'lâ 至高の楽園, Firdevs フィルダウス
+cehennem → 火獄
+huri → フーリー（楽園の乙女）
+melaike → 天使
+ruhani → 霊的存在  ※ruhaniyat 霊的存在たち; sıfat ise 霊的な
+dunya → 現世  ※yerküre/âlem manasında 世界
+fani → はかない・滅びゆく
+baki → 永続する
+beka → 永続
+fena → 消滅  ※kötü manasında 悪い; tasavvufta 滅却（ファナー）
+zeval → 衰滅
+ezeli → 無始の
+ebedi → 永遠の
+sermedi → 常久の
+mevcudat → 存在物
+mahlukat → 被造物
+masnuat → 御作品  ※masnu' 御作品
+kainat → 万有  ※bağlama göre 宇宙
+alem → 世界
+nizam → 秩序
+intizam → 整然たる秩序
+esbab → 諸原因  ※sebeb 原因
+tabiat → 自然
+tesaduf → 偶然
+temsil → 譬え
+ilmelyakin → 知識による確信（イルム・アルヤキーン）
+aynelyakin → 目睹による確信（アイン・アルヤキーン）
+hakkalyakin → 体得による確信（ハック・アルヤキーン）
+yakin → 確信  ※mekân/zaman yakınlığına dikkat
+sufyan → スフヤーン
+nefs i emmare → 悪を命ずるナフス（ナフス・アンマーラ）
+nefis → ナフス（自我）  ※bölümde ilk geçişten sonra ナフス; "nefsinde/nefs-i emirde" gibi deyimlere dikkat
+kalb → 心  ※organ ise 心臓
+ruh → 魂  ※霊魂; "Ruh-ul Kudüs" 聖なる霊
+akil → 理性
+sirr i → 秘義  ※latife olarak sır: 秘奥（スィッル）
+mahiyet → 本質
+fitrat → 天性（フィトラ）  ※yaratılış manasında 創造
+acz → 無力  ※âciz 無力なる
+fakr → 貧しさ（欠乏）
+nokta i istinad → 拠り所
+ihlas → 至誠（イフラース）
+muhabbet → 愛
+iktisad → 節度・倹約
+israf → 浪費
+rizk → 糧（リズク）
+sevab → 報奨
+seyr u suluk → 霊的修行の旅
+veli → 聖者（ワリー）  ※evliya 聖者たち
+keramet → 聖者の奇瑞（カラーマ）
+tevafuk → 符合（タワーフク）
+ehl i dunya → 現世の徒
+risale i nur → 『リサーレイ・ヌール』  ※kitap külliyatı; 『』ile
+nur risale → 『ヌール』の諸論考
+nurlar → 『ヌール』の諸書  ※Risale-i Nur kasdediliyorsa; değilse 光
+nur talebe → ヌールの学徒
+risale → 論考
+risaleler → 諸論考
+ustad → 師  ※hitapta わが師よ／師; Üstadımız われらの師
+mektubat → 『書簡集』  ※mektubat-ı Samedaniye ise サマドなる御方の書簡
+mektub → 書簡  ※Yirminci Mektub: 第二十の書簡; sıradan mektup: 手紙
+lem alar → 『閃光集』
+lem a → 閃光  ※Otuzuncu Lem'a: 第三十の閃光
+sua → 光線  ※Yedinci Şua: 第七の光線
+zerre → 微粒子
+hizmet i nuriye → 『ヌール』への奉仕
+hizmet → 奉仕
+medrese i yusufiye → ユースフの学び舎（獄）
+medreset uz zehra → メドレセトゥッ・ゼフラー（光輝の学院）
+medrese → メドレセ（イスラーム学院）
+hafiz ali → ハーフズ・アリ
+bayram → バイラム  ※dinî bayram: 祭り（イード）
+hasan feyzi → ハサン・フェイズィ
+abdurrahman → アブドゥルラフマン
+muhyiddin i arabi → ムフイーッディーン・イブン・アラビー
+hasan → ハサン
+adem → アーダム  ※aleyhisselâm; "adem" (yokluk) ise 無
+isparta → ウスパルタ
+denizli → デニズリ
+van → ヴァン
+sam → ダマスカス
+rus → ロシア人  ※Rusya ロシア
+harb i umumi → 世界大戦  ※Birinci: 第一次世界大戦
+unsur → 元素・要素  ※kavmî bağlamda 民族
+semavat → 諸天
+nebatat → 植物
+hayvanat → 動物
+zihayat → 生命あるもの
+seyyarat → 惑星
+hakim → 英明なる御方（ハキーム）  ※Hakîm (hikmet sahibi); Hâkim (hükmeden) ise 統治者・裁定者; mahkeme hâkimi 裁判官; felsefeci "hakîm/hükema" 哲人
+rahim → 慈愛深き御方（ラヒーム）
+kadir → 全能なる御方  ※Kadîr; Leyle-i Kadir ayrıdır
+latif → 精妙なる御方  ※Allah'ın ismi Latîf; sıfat ise 麗しい・精妙な
+halim → 寛容なる御方
+mudebbir → 差配し給う御方
+ism i → 御名  ※İsm-i Rahman: 「慈悲あまねく御方」の御名
+lisan i hal → あり様の言葉（無言の言葉）
+lisan i kal → 口による言葉
+icad → 存在を与えること
+hak → 真理・権利・正当  ※bağlama göre; ihkak-ı hak 権利の実現
+vucud → 存在  ※beden manasında 身体
+sima → 相貌  ※kâinat/arz/insan sîması
+dergah → 御許  ※-ı İlahî
+zevk → 内なる味わい（ザウク）  ※manevî
+vesselam → 平安あれ（ワッサラーム）
+mazhar → 顕れの場
+ziya → 光輝  ※nur'dan ayrı
+suluk → 霊的な旅路（スルーク）
+mesreb → 流儀
+barekallah → バーラカッラー（アッラーの祝福あれ）
+kesret → 多
+kabiliyet → 受容力
+
+## Önceki bağlam (çevrilmeyecek)
+DOKUZUNCU RİCA:
+Acz ve za'fı bilfiil tadan ve hissiyat cihetinde çocuklar ve yavrular hükmüne geçen ihtiyarlık rahmet ve inayet-i İlahiyenin celbine vesile olduğu gibi, emr-i Kur'an ve işaret-i Nebeviye ile (A.M.) küçükleri, hürmet ⟦P420⟧ ve merhamet ve şefkatle emirber neferler gibi etrafında toplayan ve bu suretle hem Hâlık-ı Kerim'in teveccühüne mazhar, hem insanların hizmet ve yardımına medar olan ihtiyarlıktan razı olmakla, rica kapısını açar.
+ONUNCU RİCA:
+
+## BİRİMLER
+
+@@ 2617
+Kur'an-ı Hakîm'in nuruyla, hakikat ve vaki'-ül hal olan mevt, hayata tercih edilip sevildiği gibi; Âlem-i Berzahta olan emvatın, elbette dünyada muvakkat misafirler olup, onlar da oraya gidecek olan insanlardan ziyade ünsiyet ve ülfete lâyık olduğu, imanlı ihtiyarlık gözüyle yakînen müşahede edildiğinden; imanlı ihtiyarlığın büyük bir nimet-i İlahiye olduğunu ve bazan seyr ü sülûk ile derecat-ı evliya gibi yüksek makam ile tebşir ve müjde ve sürur veren kuvvetli bir ricadır.
+
+== 2618 (tekrar; ÇEVRİLMEYECEK) ONBİRİNCİ RİCA:
+
+@@ 2619
+İhtiyarlığın susmaz bir dellâlı olan beyaz kılların ikazıyla, ebedî tevehhüm edilen vücudun, başka bir âleme namzed olup fâniliği ve bazı vefadar zannedilen vefasızların darbesiyle, bütün alâkadarların alâka-i kalbe değmediği görülerek, bir melce, bir istinadgâh taharriler neticesinde, Kur'an-ı Hakîm'in lisanından çıkan "Lâ ilahe illâ Hu" ferman-ı kudsiyesi imdada yetişip, kâinatta esbab ve bu asrın yolunu şaşırtan tabiat bataklığının hiçliğini ve asılsız bir evham-ı küfrî olduğunu gösteren ayn-ı hakikat bir iki temsil ile; zerreden şemse kadar, felekten meleğe kadar, sinekten semeğe, hayalden hayata kadar kabza-i tasarrufunda ve ihata-i ilminde olan bir Kadîr-i Ezelî'nin vücub-u vücudunu isbat edip, nur-u imana vesile olan kuvvetli bir rica kapısını ihsan eder.
+
+== 2620 (tekrar; ÇEVRİLMEYECEK) ONİKİNCİ RİCA:
+
+@@ 2621
+Rahmetullahi aleyh Abdurrahman'ın vefatı üzerine, ⟦A1: كُلُّ شَيْءٍ هَالِكٌ اِلَّا وَجْهَهُ لَهُ الْحُكْمُ وَاِلَيْهِ تُرْجَعُونَ⟧ [Meali: "Onun zâtından başka herşey helâk olup gidicidir. Hüküm ve hükümranlık Onundur; siz de Ona döndürüleceksiniz." Kasas Sûresi, 28:88.] âyet-i kudsiyesinin sırrıyla, "Yâ Bâki Entel Bâki" "Yâ Bâki Entel Bâki" hakikatıyla, ⟦P421⟧ ⟦A2: فَاِنْ تَوَلَّوْا فَقُلْ حَسْبِىَ اللّٰهُ لَٓا اِلٰهَ اِلَّا هُوَ عَلَيْهِ تَوَكَّلْتُ وَهُوَ رَبُّ الْعَرْشِ الْعَظ۪يمِ⟧ [Meali: "Eğer senden yüz çevirecek olurlarsa de ki: Allah bana yeter. Ondan başka hiçbir ilâh yoktur. Ben Ona tevekkül ettim. Yüce Arşın Rabbi de Odur." Tevbe Sûresi, 9:129.] âyetinin tesellisiyle bir tek cilve-i inayeti bütün dünya yerini tutan ve bir tek cilve-i nuru bütün zulmeti izale eden Bâki-i Zülcelal ve Sermedî-i Zülkemal ve Rahîm-i Zülcemal'in teveccühü bâki ise, yeter. Gidenler onun bâki mülküne gittiğini ve yerlerine aynını gönderdiğini ve göndereceğini vaki' bir hakikatla gösterip, ekseriyetle iftirak ve hasrete mübtela olan ihtiyarların yüzlerini bir Bâki-i Zülcelal'e çeviren, zulmeti nura tebdil eden, kalblere iman nuru bahşeden elektrik-misal bir ricadır.
+
+== 2622 (tekrar; ÇEVRİLMEYECEK) ONÜÇÜNCÜ RİCA:
+
+@@ 2623
+Harb-i Umumî'de Van şehrinin, Rus'un istila etmesi ve ihrak etmesiyle harabezâr olması ve ekser ahalisinin şehadet ve muhaceretle kaybolması ve Medrese-i Horhor'un harab olup vefatı içinde, bu memlekette kapanan ve vefat eden bütün medreselerin, Horhor'un başında duran ve yekpare bir taş olan Van Kal'ası kabir taşı olarak görünmesi üzerine, Van Kal'asının başında, şiddet-i me'yusiyet ve matem içinde iken, Kur'an-ı Mu'ciz-ül Beyan'ın ⟦A1: سَبَّحَ لِلّٰهِ مَا فِى السَّمٰوَاتِ وَالْاَرْضِ وَهُوَ الْعَز۪يزُ الْحَك۪يمُ ٭ لَهُ مُلْكُ السَّمٰوَاتِ وَ الْاَرْضِ يُحْي۪ى وَ يُم۪يتُ وَ هُوَ عَلٰى كُلِّ شَيْءٍ قَد۪يرٌ⟧ [Meali: "Göklerde ve yerde ne varsa Allahı tesbih eder. Onun kudreti herşeye galiptir ve hikmeti herşeyi kuşatır. Göklerin ve yerin mülkü Ona aittir. Hayatı da, ölümü de O verir. Onun kudreti herşeye yeter." Hadid Sûresi, 57:1-2.] âyetinin hakikatı tecelli edip; o rikkatli, hirkatli, dehşetli hâlâttan kurtarıp; nazarı âfâka, âyât-ı kâinata baktırıp, misafir insanların eliyle yazılan sun'î bir mektubun silinmesi yerine, Nakkaş-ı Ezelî'nin herbir harfinde bir kitab yazılı, silinmez ve solmaz koca kâinat kitabını hediye etmesi ve okutturmasıyla izale edip, bilâhere de Medrese-i Horhor yerine Isparta'yı medrese; ve müfarakat eden talebe ve dostlara bedel daha çok talebe ve dostlar vermesiyle, sırr-ı hikmetini ve rahmetini ve şefkatini gösteren bir Rabb-ı Rahîm'in dergâhına yakınlaşan ve o dergâhta makbul birer abd olan imanlı ihtiyarların dünyanın ehval-i muhavvifanesinden mükedder ve me'yus olmamalarını; o kudsî imanı ve müsellem İslâmiyeti ihsan eden ⟦P422⟧ bir Muhsin-i Kerim'e nihayetsiz hamd ve şükürle lisanımızın zevkini ve ubudiyet ve itaatle ruhumuzun şevkini tavsiye eden kıymetdar bir ricadır.
+
+@@ 2624
+Hâfız Mustafa
+
+@@ 2625
+Rahmetullahi aleyhi rahmeten vasiaten
+
+== 2626 (tekrar; ÇEVRİLMEYECEK) ONDÖRDÜNCÜ RİCA:
+
+@@ 2627
+Ehl-i dünya, Üstadımızı herşeyden tecrid edip, beş çeşit gurbet içinde bulunduğu bir vakitte, gayet kuvvetli bir aşk-ı beka ve şiddetli bir muhabbet-i vücud ve büyük bir iştiyak-ı hayat ve hadsiz bir acz ve nihayetsiz bir fakrın kendisinde hükmettiğini görüp, me'yusane olarak başını eğdiği zaman,
+
+@@ 2628
+⟦A1: حَسْبُنَا اللّٰهُ وَنِعْمَ الْوَك۪يلُ⟧ [Meali: "Bize Allah yeter. O ne güzel vekildir." Âl-i İmrân Sûresi, 3:173.]
+
+@@ 2629
+Âyet-i Hasbiyesi imdadına yetişerek, "Beni dikkatle oku" demesi üzerine.. günde beş yüz defa okuduğunu ve okudukça bu âyetin çok kıymetli nurlarından dokuz mertebe-i Hasbiyenin yalnız ilmelyakîn ile değil aynelyakîn inkişaf ettiğini...
+
+@@ 2630
+Birinci Mertebe-i Nuriye-i Hasbiye:
+
+@@ 2631
+Ondaki aşk-ı beka, mutlak kemal sahibi Zât-ı Zülcelal ve Zülcemal'in bir isminin, bir cilvesinin mahiyetindeki bir gölgesine yapıştığı anda, ⟦A1: حَسْبُنَا اللّٰهُ وَنِعْمَ الْوَك۪يلُ⟧ [Meali: "Bize Allah yeter. O ne güzel vekildir." Âl-i İmrân Sûresi, 3:173.] âyeti gelerek perdeyi kaldırdığını.. ve kendisindeki beka lezzetinin ve saadetinin daha mükemmel bir tarzda Bâki-i Zülkemal'in bekasında ve ona olan tasdik ve imanda bulunduğunu hissetmiş ve hakkalyakîn zevk aldığını ifade etmiştir.
+
+@@ 2632
+İkinci Mertebe-i Nuriye-i Hasbiye:
+
+@@ 2633
+Üstadımız ihtiyarlık, gurbet ve kimsesizlik ve tecrid içinde bulunduğu ve ehl-i dünya desiseleriyle ve casusları ile ona hücum ettikleri zaman, "Eli bağlı, zaîf ve hasta bir tek adama ordular taarruz ediyor. Benim için bir nokta-i istinad yok mu?" diye kalbine hitab edip ⟦A1: حَسْبُنَا اللّٰهُ وَنِعْمَ الْوَك۪يلُ⟧ [Meali: "Bize Allah yeter. O ne güzel vekildir." Âl-i İmrân Sûresi, 3:173.] âyetine müracaat ettiği zaman, ⟦P423⟧ bu âyet ona: "İntisab-ı imanî vesikasıyla Kadîr-i Mutlak olan öyle bir Sultan'a intisab edersin ki: Dört yüz bin milletten mürekkeb nebatat ve hayvanat orduları, onun emri altında ve kabza-i tasarrufunda bulunan hadsiz bir kudret ve kuvvet sahibine dayanabilirsin." diye manevî bir ders verdiğini ve o dersle değil şimdiki düşmanlara, belki bütün dünyaya meydan okuyabilir bir iktidar-ı imanî hissettiğini ve bütün ruhuyla beraber ⟦A2: حَسْبُنَا اللّٰهُ وَنِعْمَ الْوَك۪يلُ⟧ [Meali: "Bize Allah yeter. O ne güzel vekildir." Âl-i İmrân Sûresi, 3:173.] dediğini ifade etmiştir.
+
+@@ 2634
+Üçüncü Mertebe-i Nuriye-i Hasbiye:
+
+@@ 2635
+Ebedî bir dünyada ve bâki bir memlekette, daimî bir saadete namzed olduğunu, fakat bu gaye-i hayal ve hedef-i ruh ve netice-i fıtratın tahakkuku, ancak mahlukatın bütün harekâtlarını ve herşeylerini bilen ve kaydeden bir Kadîr-i Mutlak'ın hadsiz kudretiyle olabildiğini düşünürken, kalbine itminan veren bir izah istediğini ve yine o âyete müracaat ettiğinde, o âyet ona:
+
+@@ 2636
+⟦A1: حَسْبُنَا⟧ [Meali: Bize yeter.] daki ⟦A2: نَا⟧ ya dikkat edip, senin ile beraber lisan-ı hal ve lisan-ı kal ile ⟦A3: حَسْبُنَا⟧ [Meali: Bize yeter.] yı kimler söylüyorlar diye emredince; bütün nebatat ve hayvanatın lisan-ı hal ile ⟦A4: حَسْبُنَا اللّٰهُ وَنِعْمَ الْوَك۪يلُ⟧ [Meali: "Bize Allah yeter. O ne güzel vekildir." Âl-i İmrân Sûresi, 3:173.] in manasını yâdettiklerini gördüğünü ve kudretin azamet ve haşmetini, mevcudatta nasıl temaşa ettiğini ifade etmiştir.
+
+@@ 2637
+Dördüncü Mertebe-i Nuriye-i Hasbiye:
+
+@@ 2638
+Kendi vücudu, belki bütün mahlukatın vücudları ademe gidiyor diye elîm bir endişede iken, yine bu Âyet-i Hasbiyeye müracaat ettiğini ve iman dûrbîni ile baktığında; ölümün firak değil visal olduğunu, bir tebdil-i mekân ve bâki bir meyvenin sünbüllenmesi olduğunu beyan etmiştir.
+
+@@ 2639
+Beşinci Mertebe-i Nuriye-i Hasbiye:
+
+@@ 2640
+Hayatın çabuk sönmesi teellümüne karşı, Âyet-i Hasbiyeden aldığı imdad ile der: Hayat, Zât-ı Hayy-u Kayyum'a baktıkça ve iman dahi hayata ⟦P424⟧ hayat ve ruh oldukça; beka bulur, hem bâki meyveler verdiği için, ömrün kısalığına ve uzunluğuna bakılmayacağını izah etmiştir.
+
+@@ 2641
+Ölü olmayanlar veya diri olmak isteyenler, hayatın mahiyetini ve hakikatını anlamayı arzu edenler, Dördüncü Şua'daki bu mertebenin dört mes'elesine baksınlar, dirilsinler.
+
+@@ 2642
+Altıncı Mertebe-i Nuriye-i Hasbiye:
+
+@@ 2643
+Daimî tahribatçı olan zeval ve fena; ve mütemadiyen ayırıcı olan ölüm ve adem, dehşetli bir surette bu güzel dünyayı ve bu güzel mahlukatı hırpaladığını, parça parça edip güzelliklerini bozduğunu görmesi üzerine, fıtratındaki aşk-ı mecazî, bu hale karşı şiddetli galeyan ve isyan ettiği zamanda, bir medar-ı teselli bulmak için, bu Âyet-i Hasbiyeye müracaat ettiğinde "Beni oku ve dikkatle manama bak!" demesi üzerine, Sure-i Nur'daki ⟦A1: اَللّٰهُ نُورُ السَّمٰوَاتِ وَالْاَرْضِ⟧ [Meali: "Allah göklerin ve yerin nurudur." Nur Sûresi, 24:35.] âyetinin rasadhanesine girip, imanın dûrbîniyle bu Âyet-i Hasbiyenin en uzak tabakalarına baktığını beyan etmekte ve dûrbînle gördüğü esrarı zikretmektedir.
+
+@@ 2644
+Bu güzel masnular, bu tatlı mahluklar, bu cemalli mevcudat; Cemil-i Zülcelal'in cemal-i kudsîsine ve nihayetsiz güzel esma-i hüsnasının sermedî güzelliklerine âyinedarlık ettiklerini ve Risale-i Nur'un eczalarında çok kuvvetli delillerle bunların izah edildiğini beyan etmektedir.
+
+== 2645 (tekrar; ÇEVRİLMEYECEK) ONBEŞİNCİ RİCA:
+
+@@ 2646
+Bu rica Denizli hapsinden sonra, Nurların teksirle basılarak intişarı üzerine, fütuhat-ı Nuriyeyi çekemeyen gizli düşman münafıklar; türlü desise ve iftiralarla, hükûmeti aleyhe çevirerek, Nur Risalelerini müsadere ettirip, tedkik edilmesi neticesinde; değil tenkid edip düşmanlık göstermek, belki tedkik eden memurların kalblerini de fethederek, tenkid yerine takdir ettirdiğini.. ve bu hâdise Nur dershanelerinin genişlemesine sebeb olduğunu.. ve bir müddet sonra gizli din düşmanları, pek âdi bahanelerle, zemheririn en şiddetli günlerinde Üstadımızı tevkif ettirerek; büyük, gayet soğuk, sobasız bir koğuşta hapsettiklerini ve bu hapiste inayet-i İlahiye ile bir hakikat inkişaf ederek, Nurların hapishane dâhilinde ⟦P425⟧ ve haricinde intişar ve fütuhatından dolayı binlerce şükrettiğini ve ruhuna "Sen onların zulmü yüzünden hem sevab, hem fâni saatlerini bâkileştirmeyi, hem manevî lezzetleri, hem vazife-i ilmiye ve diniyeyi ihlas ile yapmasını kazanıyorsun." diye ihtar edilmesi üzerine, bütün kuvvetiyle "Elhamdülillah" diye dua ettiğini gayet güzel beyan etmektedir.
+
+@@ 2647
+Bu ricanın sonunda, Risale-i Nur talebeleri, iman-ı tahkikî kuvvetiyle, bu vatanın her tarafında anarşistliği durdurduğunu, umumî emniyeti ve asayişi muhafaza ettiklerini.. ve yirmi senedir memleketin her tarafındaki Nur talebelerinin hiçbirisinin emniyeti ihlâle dair bir vukuatlarının bulunmadığını.. ve hattâ insaflı bir kısım zabıta memurlarının "Nur talebeleri manevî bir zabıtadır, asayişi muhafazada bize yardım ediyorlar, iman-ı tahkikî ile nuru okuyan her adamın kafasında bir yasakçı bırakıyorlar, emniyeti temine çalışıyorlar." diye olan itiraflarını.. ve türlü isnad ve iftiralarla, Kur'an ve iman nuruna sed çekmek isteyenlere karşı, Üstadımızın "Yüz milyon başların feda oldukları bir kudsî hakikata, başımız dahi feda olsun. Dünyayı başımıza ateş yapsanız, hakikat-ı Kur'aniyeye feda olan başlar, zındıkaya teslim-i silâh etmeyecek ve vazife-i kudsiyeden vaz geçmeyecekler inşâallah!" dediğini beyan etmektedir.
+
+== 2648 (tekrar; ÇEVRİLMEYECEK) ONALTINCI RİCA:
+
+@@ 2649
+Mahrem ve mühim mecmualar, hususan Süfyan'a ve Nur'un kerametlerine dair olan risaleler, zamanı gelince neşredilsin diye saklandığı halde.. bir aramada, o risaleler bulunduğu yerden çıkarılmış ve Üstadımız hasta bir halde tevkif edilerek hapishaneye götürüldüğünü.. ve Üstadımız müteellim ve Nur'lara gelen zarardan müteessir iken, birden inayet-i İlahiye imdada yetişerek, mahrem risaleleri okuyan resmî dairelerin, bir dershane-i Nuriye hükmüne geçip risaleleri takdirle karşıladıklarını ve yine Denizli hapsinde ihtiyarlık, hastalık ve masum arkadaşlara gelen zahmetlerden elem ve teessür içinde iken, birden inayet-i Rabbaniye yetişerek, hapishaneyi bir dershane-i Nuriyeye çevirip, bir Medrese-i Yusufiye (A.S.) olduğunu isbat ederek Medreset-üz Zehra kahramanlarının elmas kalemleri ile Nurların intişara başlamasını.. ve gizli düşmanların Üstadımızı nasıl zehirlediklerini.. ve onun yerine merhum Hâfız Ali'nin şehid olarak Berzah âlemine ⟦P426⟧ seyahat eylemesi üzerine; hepsi müteellim ve müteessir bir halde iken, yine birden inayet-i İlahiye imdada yetişerek, Üstadımızdan zehir tehlikesinin geçmesi ve merhum şehidin kabirde Nurlarla meşgul olarak, sual meleklerine Nurlarla cevab vermesi.. ve onun bedeline Denizli Kahramanı Hasan Feyzi Rahmetullahi Aleyh ve arkadaşlarının hizmete girmesi.. ve mahpusların Nurlarla ıslah olmaları gibi çok emarelerle, inayet-i Rabbaniyenin yetiştiğini ifade ettikten sonra, gençliğinde âhir ömrünü mağarada geçirmek arzusuna mukabil; bu mağaraların hapishanelere, inzivalara, çilehanelere, mutlak tecrid hücrelerine çevrilip, Yusufiye medreseleri olarak Kur'an ve imanın hakikatlarına mücahidane bir surette hizmet ettirdiğini.. ve o çileli hapislerde, üç hikmet ve hizmet-i Nuriyeye üç ehemmiyetli fayda bulunduğunu beyan eden ehemmiyetli bir ricadır.
+
+== 2650 (tekrar; ÇEVRİLMEYECEK) YİRMİYEDİNCİ LEM'A:
+
+@@ 2651
+267
+
+@@ 2652
+Başka bir mecmuada neşredildiğinden buraya dercedilmemiştir.
+
+== 2653 (tekrar; ÇEVRİLMEYECEK) YİRMİSEKİZİNCİ LEM'A:
+
+@@ 2654
+268
+
+@@ 2655
+"Yirmisekiz Nükte" olup; bir kısmı bu mecmuaya dercedilmiş, diğerleri başka bir mecmuada neşredildiğinden buraya dercedilmemiştir.
+
+@@ 2656
+YİRMİİKİNCİ NÜKTENİN İKİNCİSİ:
+
+== 2657 (sonra çevrilecek, ATLA) 268 وَمَا خَلَقْتُ الْجِنَّ وَاْلاِنْسَ اِلَّا لِيَعْبُدُونِ ٭ مَٓا اُر۪يدُ مِنْهُمْ مِنْ رِزْقٍ وَمَٓا اُر۪يدُ اَنْ يُطْعِمُونِ ٭ اِنَّ اللّٰهَ هُوَ الرَّزَّاقُ ذُو الْقُوَّةِ الْمَت۪ينُ  âyet-i keri…
+
+@@ 2658
+Birinci Vecih: Âyetteki it'am ve irzak, Resul-i Ekrem Aleyhissalâtü Vesselâm'a ait olduğunu, ⟦P427⟧ İkinci Vecih: Rızka çalışmak bahanesini, ubudiyete mani' tevehhüm ederek özür bulmak isteyenlere, gayet güzel bir cevab verir. Bu âyetten kinaye olan mana: "Bana ait olup, rızıklarını taahhüd ettiğim mahlukatıma rızık yetiştirmek için halkolunmamışsınız. Belki asıl vazifeniz ubudiyettir. Evamirime göre rızka çabalamak da bir ibadettir." der.
+
+@@ 2659
+Üçüncü Vecih: Sure-i İhlas'taki ⟦A1: لَمْ يَلِدْ وَ لَمْ يُولَدْ⟧ [Meali: "O doğmamış ve doğurulmamıştır." İhlâs Sûresi, 112:3.] âyet-i kerimesini misal alarak "Rızk ve it'am kabiliyetinde olan eşya, ilah ve mabud olamazlar; mabudiyete lâyık değiller" manasını beyan etmektedir.
+
+@@ 2660
+Uykunun nevilerini, vakitlerini ve Sünnet-i Seniyeye muhalif ve muvafık uyku zamanlarını beyan eden mühim bir mektub: 270
+
+@@ 2661
+Yatsı namazı tesbihatından sonra ⟦A1: اَلْفُ اَلْفِ صَلَاةٍ وَ اَلْفُ اَلْفِ سَلَامٍ عَلَيْكَ يَا رَسُولَ اللّٰهِ⟧ [Meali: Milyon kere salât ile milyon kere selâm Senin üzerine olsun ey Allahın Resûlü.] cümlesini okurken; bu dünya hanesini şenlendiren, ünsiyetlendiren, nurlandıran şahsiyet-i maneviye-i Muhammediyeyi nasıl müşahede ettiğini.. ve onun getirdiği nur ve hediyelere karşı şâkirane bir mukabele olarak bütün cinn ve insin ona hadsiz salât ü selâm getirmeleri lâzım geldiğini ifade eden gayet latif bir mektub: 271
+
+@@ 2662
+Hazret-i Muhyiddin'in Vahdet-i Vücud meşrebini şimdiki insanlara telkin etmekte üç mühim zararın bulunduğunu beyan eden gayet mühim bir mektub: 272
+
+@@ 2663
+Yine Muhyiddin-i Arabî ve Vahdet-i Vücud hakkında münakaşa mevzuu olan bir suale verilen ilmî, mücmel bir cevab: 273
+
+@@ 2664
+Bir bayramda, gayr-ı meşru dairede gülüp eğlenen elli zavallının, elli sene sonraki hallerini nasıl müşahede ettiğini beyan eden gayet güzel bir ibret levhası: 274 ⟦P428⟧ Nefs-i emmareye uymanın zararlarını ta'dad ederek, nefse şiddetli bir tokat mahiyetinde tesirli bir yazı: 275
+
+@@ 2665
+Kısa bir zamandaki küfre mukabil hadsiz bir Cehennem azabının nasıl hakikî adalet olduğunu beyan eden mukni' bir cevab: 276
+
+== 2666 (tekrar; ÇEVRİLMEYECEK) MANİDAR BİR TEVAFUK-U LATİFE:
+
+@@ 2667
+276
+
+@@ 2668
+Risale-i Nur'un makbuliyetine ve inayet-i İlahiyeye mazhariyetine dair manalı tevafuklar.
+
+@@ 2669
+MASUM KALBLERE NURLARIN NASIL AKSETTİĞİNİ ANLATAN SAMİMANE, NURLU BİR MEKTUBDUR:
+
+@@ 2670
+277
+
+== 2671 (tekrar; ÇEVRİLMEYECEK) ZEKÂİNİN RÜ'YASI:
+
+@@ 2672
+278
+
+@@ 2673
+Müjdeli ve manalı hayırlı bir rü'yadır.
+
+== 2674 (tekrar; ÇEVRİLMEYECEK) TARAFGİRANE VE RİSALE-İ NUR'A RAKİBANE SÖYLENEN SÖZLERE MUKABİLDİR:
+
+@@ 2675
+279
+
+@@ 2676
+Risale-i Nur'un yüksekliğini ve makbuliyetini ifade eden manzum bir kasidedir.
+
+@@ 2677
+YİRMİSEKİZİNCİ LEM'ANIN YİRMİSEKİZİNCİ NÜKTESİ:
+
+== 2678 (sonra çevrilecek, ATLA) 280 لَا يَسَّمَّعُونَ اِلَى الْمَلَأِ الْاَعْلٰى وَيُقْذَفُونَ مِنْ كُلِّ جَانِبٍ ٭ دُحُورًا وَلَهُمْ عَذَابٌ وَاصِبٌ ٭ اِلَّا مَنْ خَطِفَ الْخَطْفَةَ فَاَتْبَعَهُ شِهَابٌ ثَاقِبٌ ٭ وَلَقَدْ زَيَّنَّا…
+
+@@ 2679
+Hem âyet-i kerimeye göre bazı peygamberler ve evliyalar, semavatın üstünde bulunan Cennet'in meyvelerini yakın bir yerden alır gibi alıyormuş. Ve bazan yakından Cennet'i temaşa ediyorlarmış. Nihayet derecede uzak bir şeyin, nihayet derecede yakın olması, bu asrın aklına nasıl sığar?
+
+@@ 2680
+Hem cüz'î bir şahsın, cüz'î bir ahvali, küllî ve geniş olan semavat memleketindeki Mele-i A'lâ'da mevzubahis olması, kâinatın idaresindeki gayet hakîmane hikmete nasıl muvafık geliyor? diye sorulan bu üç başlı suale, gayet ilmî, aklî ve mukni' cevabları tazammun eder.
+
+@@ 2681
+YİRMİDOKUZUNCU LEM'A-İ ARABİYE:
+
+@@ 2682
+284
+
+@@ 2683
+Risale-i Nur'un içinde, lisan-ı Cennet ve üslûb-u Muhammed (Aleyhissalâtü Vesselâm) ve tarz-ı Kur'an-ı bahşayiş-i rahmet ile meydan-ı zuhura gelerek "Tefekkürname" ismiyle müsemma olan bu Lem'anın bir kısmı, nümune olarak bu mecmuaya dercedilmiş olup, tamamı teksir Lem'alar mecmuasında neşredilmiştir.
+
+== 2684 (tekrar; ÇEVRİLMEYECEK) OTUZUNCU LEM'A:
+
+@@ 2685
+304
+
+@@ 2686
+"Sekine" nam-ı âlîsiyle tabir edilen ve herbiri bir İsm-i A'zam olan veyahud altısı birden İsm-i A'zam bulunan Esma-i Hüsnadan "Ferd, Hayy, Kayyum, Hakem, Adl, Kuddüs" ism-i şeriflerine ait pek çok kıymetdar ve Risale-i Nur'un şaheserlerinden biri olan bu Lem'a, yüksek bir ifade ve çok ince hakikatlarla kaleme alınmış; hem çok derin mesail-i vahdaniyet, azametli genişlikleriyle tefhim edilmiş; hem pek bâriz bir surette mevcudiyet-i İlahiyeye işaret eden şu hayretengiz faaliyet ile, müdebbiriyet-i Rabbaniye o kadar güzel izah edilmiş ki, âh ne olurdu, bu risalenin hakikatlarının a'makına ulaşmak şöyle dursun, sathını olsun bari görebilseydim. Heyhat!
+
+@@ 2687
+Kasır fehmime bakılmayarak, bu risale, hissesine isabet eden bir kardeşimizin seferber halinde bulunması mazeretinden dolayı bana gönderilmişti. Liyakatsızlığımla beraber perişan halim böyle bir şaheseri fihristeye idhal edebilecek surette hülâsa etmeye kâfi gelmediğinden, mahcubiyetle emre itaat ediyorum.
+
+@@ 2688
+Bu kıymetdar Lem'a, "Altı Nükte-i Mühimme"ye inkısam etmiştir.
+
+== 2689 (tekrar; ÇEVRİLMEYECEK) BİRİNCİ NÜKTE:
+
+@@ 2690
+304 ⟦A1: وَالْاَرْضَ فَرَشْنَاهَا فَنِعْمَ الْمَاهِدُونَ⟧ [Meali: Yeri de döşeyip düzenledik. Biz ne güzel donatıcıyız ! Zâriyât Sûresi, 51:48.] âyetinin bir nüktesi ve "Kuddüs" İsm-i A'zamının bir cilvesi olup; hem mevcudiyet-i İlahiyeyi kemal-i zuhur ile, hem vahdaniyet-i İlahiyeyi kemal-i vuzuh ile göstermektedir. Evet şu muntazam kâinat ve şu azametli gayet büyük fabrika; bütün mevcudatıyla hummalı bir faaliyet içinde mütemadiyen çalışmasıyla beraber, kâinatın her tarafını tertemiz tutan, kirli ve bulaşık maddelerden, lüzumsuz olarak hiçbir tarafta hiçbir şey bulundurmayan, şu azametli seyyarattan tut, tâ zerrata kadar her mevcud, Kuddüs-ü A'zam'dan gelen emirlere müheyya ve münkad olarak gayet faal ve gayet hârika bir istihale makinesi haline getirilmekle, şu azametli kâinat ve bütün unsurları baştan başa cennetnümun güzellikleriyle, kendilerini enzar-ı âleme arzediyorlar. Ve şu kasr-ı âlemdeki masnuatın cebhelerinde müşahede edilen şu dilruba güzellik ve gayet müstahsen temizlik; bütün enzarı istihsanla kendilerine celbediyorlar ve Sâni'lerini takdir ve tahsinlerle medh ü sena ettiriyorlar. Bu Kuddüs-ü A'zam ism-i şerifinin tecelli-i a'zamından küçük bir cilvesini şaşaalı bir surette gösteren ve şu kışın bârid ve haşin çehresi altından çıkan bahar mevsimine bak: Nasıl çiçekler açmış, huri misali libaslar giymiş, güzelleşmiş, tertemiz olmuş bütün ağaçlar ve zümrüd gibi yeşillenmiş zemin yüzü, bütün heyetleriyle, kendilerini bütün enzara arzediyorlar. Camid ve şuursuz maddeler, az bir zaman içinde; istihale görmüş, zeminden yükselmiş, nur-u hayatla süslenmiş, sündüs-misal güzelliklerle kendilerini Sâni'lerinin nazarına takdim ediyorlar. Bu vaziyet karşısında; değil yalnız ins ve cinn, ⟦P431⟧ ruhanîler ve melaikeler de hayran oluyorlar. "Mâşâallah, Bârekâllah! Bu ne hayret verici güzellik ve temizlik!" deyip Sâni'-i Zülcelal'lerini takdis, tahmid ve temcid edip, râki' ve sâcid oluyorlar. İşte bu fiil-i tanzif, diğer ef'al-i İlahiye gibi, vahdaniyet ve mevcudiyet-i İlahiyeyi bedahet derecesinde isbat edip göstermektedir.
+
+== 2691 (tekrar; ÇEVRİLMEYECEK) İKİNCİ NÜKTE:
+
+@@ 2692
+308 ⟦A1: وَاِنْ مِنْ شَيْءٍ اِلَّا عِنْدَنَا خَزَٓائِنُهُ وَمَا نُنَزِّلُهُٓ اِلَّا بِقَدَرٍ مَعْلُومٍ⟧ [Meali: "Hiçbir şey yoktur ki, hazineleri Bizim yanımızda olmasın. Herşeyi Biz belirli bir miktarla indiririz." Hicr Sûresi, 15:21.] âyetinin bir nüktesi ve "Adl" ism-i a'zamının bir cilvesidir. Şöyle ki: Şu kâinat mütemadiyen tahrib ve tamir içinde çalkalanmakta, her vakit harb ve hicret içinde kaynamakta, her zaman mevt ve hayat içinde yuvarlanmaktadır. Bu hayret-engiz tebeddülât ve tahavvülât ise, dehşetli cirmlerin intizamlı hareketlerinden; ve küre-i zeminin yüzündeki dört yüz bin nebatî ve hayvanî zîhayatın muntazaman iaşe ve terbiyelerinden; ve sel gibi akan karıştırıcı ve istilacı unsurların gayet muntazam vazifelerinden; ziya ve zulmetin, sıcak ve soğuğun, hayat ve mematın döğüşmelerine varıncaya kadar bütün eşya öyle bir mizan-ı adalet içinde istikbalden gelip, hale uğrayarak, maziye akıp gidiyor ki; Fesübhanallah, insaflı ve dikkatli bir nazarla bu âlem sarayına bakan her ferd-i insan, muhakkak olarak diyecek: "Bu saray-ı âlemin Sâni'i; bu saray-ı âlemi, Adl isminin a'zamî tecellisine mazhar etmekle beraber, hem vâhiddir, hem de öyle mizan-ı adaletle işler görüyor ki, en ehemmiyetsiz ve en küçük, kıymetsiz telakki edilen şeylerde dahi şirke yer bırakmıyor ve şirkin bu mizan-ı adalete sokulmasına zerre kadar müsaade etmiyor. Hem bu pek hârika intizam-ı ekmel içindeki gayet hassas mizan-ı adalete, elbette bu kâinatın Sâni'-i Zülcelal'inden başkası müdahale edemeyecek." Hem bütün esbab o Sâni'-i Zülcelal'in dest-i kudretinin bir perdesi olduğunu anlayacak. Ve o Sâni'-i Zülcemal'in hem vâhid olduğuna, hem mevcudiyetine; hayranlık içinde, güneşin vücuduna inandığı gibi iman edecek.
+
+== 2693 (tekrar; ÇEVRİLMEYECEK) ÜÇÜNCÜ NÜKTE:
+
+@@ 2694
+311 ⟦A1: اُدْعُ اِلٰى سَب۪يلِ رَبِّكَ بِالْحِكْمَةِ⟧ [Meali: "Rabbinin yoluna hikmetle çağır." Nahl Sûresi, 16:125.] ⟦P432⟧ âyetinin bir nüktesi ve "Hakem" ism-i a'zamının bir cilvesi olup, "Beş Nokta" ile izah edilmiştir.
+
+== 2695 (tekrar; ÇEVRİLMEYECEK) Birinci Nokta:
+
+@@ 2696
+İsm-i Hakem'in tecelli-i a'zamı şu kâinatı öyle bir kitab-ı kebir hükmüne getirmiştir ki; o kitab-ı kebirin zemin yüzü, bir sahifesi; ve her müzeyyen bahçe, bir satırı; ve her süslü çiçeği ve yapraklı ağacı, bir kelimesi suretinde halketmiştir. O halde, şu kâinat baştan başa Hakîm-i Zülcelal'in eserleriyle süslenmiş. Hem kendi san'atını kendisi müşahede edip, hem de nâmütenahî gözlerle birbirine baktıran; ve birbiri içinde çok deliller ve vecihlerle nakkaşının vücuduna şehadet eden ve daima mizan ve intizam içinde tazelenen; ve her küçük bir çekirdekte koca bir ağacı derceden; ve herbir ağaçta koca kâinatın fihristesini yerleştiren; ve her bahar sahifesini murassa' nişan ve münakkaş hediyelerle süsleyip, huzurunda resm-i geçit ettiren; ve her an bu masnuatının lisanıyla medh ü senasını teganni ettiren bu azametli ve hikmetli kudrete, hangi tesadüfün haddi var ki, parmak uzatabilsin.
+
+== 2697 (tekrar; ÇEVRİLMEYECEK) İkinci Nokta:
+
+== 2698 (tekrar; ÇEVRİLMEYECEK) "İki Mes'ele"dir.
+
+@@ 2699
+Birinci Mes'ele: Nihayet kemalde bir cemal ve nihayet cemalde bir kemal, kendini görmek ve göstermek istemesine ve tanıttırıp sevdirmesine mukabil, iman ile onu tanımayı ve ubudiyetle kendini ona sevdirmeyi ders veriyor.
+
+@@ 2700
+İkinci Mes'ele: Bütün kuvvetiyle şirki reddedip kabul etmeyen bu hikmetli intizam-ı mükemmel, hem vahdeti, hem istiklal ve infiradı iktiza ettiğini izah etmekle beraber, koca kâinatı umum ahval ve keyfiyatıyla mizan-ı adl ve nizam-ı hikmetinde tutan bir Kadîr-i Mutlak'a şirk ve küfür ile acz isnad etmek ne kadar büyük bir hata ve tevhid ile iman etmek, ne kadar doğru hak ve hakikatlı bir mukabele olduğunu bildiriyor.
+
+== 2701 (tekrar; ÇEVRİLMEYECEK) Üçüncü Nokta:
+
+@@ 2702
+Sâni'-i Kadîr, ism-i Hakem ve Hakîm'iyle, kâinatta en ziyade hikmetlere medar ve mazhar kıldığı insanı; bir merkez, bir medar hükmünde yaratmış. Ve insan dairesi içinde de rızkı bir merkez hükmüne getirmiş. İnsanda şuur ve rızıkta zevk vasıtasıyla ism-i Hakem'in parlak bir surette cilvesinin göründüğünü; ve yüzer fenlerden her bir ⟦P433⟧ fennin bir cihette ism-i Hakem'in cilvesini tarif ettiğini; (meselâ Fenn-i Tıb, Fenn-i Kimya, Fenn-i Ziraat, Fenn-i Ticaret ve hâkeza...) bu fenlerin herbirisinin kat'î şehadetleriyle, ihtiyar ve irade, kasd ve meşieti gösteren bu hadsiz intizamat ve hikmetleri o Sâni'-i Hakîm umum kâinata verdiği gibi, en küçük bir zîhayatta ve en küçük bir çekirdekte dahi dercetmesiyle, Zât-ı Akdes'inin fâil-i muhtar olduğunu; ve herşey onun emriyle vücud bulduğunu; ve onu bilmemek ve tanımamak ne kadar acib bir cehalet ve divanelik olduğunu izah ediyor.
+
+== 2703 (tekrar; ÇEVRİLMEYECEK) Dördüncü Nokta:
+
+@@ 2704
+Sâni'-i Hakîm, herbir mevcuduna taktığı yüzler hikmeti, o mevcudların nihayet hassasiyetiyle tavzif ettiği yüzler vazifelerinden pek çok faide ve gayeleri nihayet dikkat ile takib ettiği halde, onun cemal-i rahmet ve kemal-i adaletine ve nihayet derecede hikmetine zıd olan; ve rahmet ve adaletini inkâr ettiren haşirsizliğe hiçbir cihetle müsaade etmediğini beyan ediyor.
+
+== 2705 (tekrar; ÇEVRİLMEYECEK) Beşinci Nokta:
+
+== 2706 (tekrar; ÇEVRİLMEYECEK) "İki Mes'ele"dir.
+
+@@ 2707
+Birinci Mes'ele: Fıtratta israf ve abesiyet ve faidesizlik bulunmadığından, ⟦A1: كُلُوا وَ اشْرَبُوا وَ لَا تُسْرِفُوا⟧ [Meali: "Yiyin, için, fakat israf etmeyin." Arâf Sûresi, 7:31.] âyet-i kerimesiyle, iktisadsız hareket edenleri tehdid eder.
+
+@@ 2708
+İkinci Mes'ele: Cenab-ı Hakk'ın "Hakem ve Hakîm" isimleri, bir cihette Resul-i Ekrem Aleyhissalâtü Vesselâm'ın risaletine delalet ve istilzam ettiklerini; ve esma-i hüsnadan çok isimlerin dahi, herbiri bir cihette, cilve-i a'zamıyla, a'zamî derecede ve mertebe-i kat'iyyette risalet-i Ahmediyeyi (A.S.M.) istilzam ettiklerini, pek parlak bir surette izah ediyor.
+
+== 2709 (tekrar; ÇEVRİLMEYECEK) DÖRDÜNCÜ NÜKTE:
+
+@@ 2710
+318 ⟦A1: قُلْ هُوَ اللّٰهُ اَحَدٌ⟧ [Meali: "De ki: O Allah birdir." İhlâs Sûresi, 112:1.] âyetinin bir nüktesi, Vâhid ve Ehad isimlerini tazammun eden "Ferd" ism-i a'zamının tecelli-i a'zamına dair tevhid-i hakikîyi gösteren "Yedi İşaret"tir.
+
+== 2711 (tekrar; ÇEVRİLMEYECEK) Birinci İşaret:
+
+@@ 2712
+İsm-i Ferd'in kâinat heyet-i mecmuasında koyduğu hadsiz hâtemlerden üç sikkeye işaret eder.
+
+@@ 2713
+Birinci Sikke: Kâinatın mevcudatında ve enva'larında görünen ve bir sikke-i kübra-yı ehadiyet olan "teavün, tesanüd, tecavüb, teanuk" sikkesidir.
+
+@@ 2714
+İkinci Sikke: Zeminin yüzünde her bahar mevsiminde müşahede edilen, dört yüz bin nebatî ve hayvanî enva'ın atkı ipleriyle dokunan hâtem-i vahdaniyettir.
+
+@@ 2715
+Üçüncü Sikke: Hazret-i Âdem'den tâ kıyamete kadar gelmiş ve gelecek bütün insanların a'zâ-yı esasîde bir olan sîmalarındaki sikke-i vahdaniyettir.
+
+== 2716 (tekrar; ÇEVRİLMEYECEK) İkinci İşaret:
+
+@@ 2717
+İsm-i Ferd'in cilve-i vahdeti, kâinatın bütün enva'larını ve unsurlarını öyle bir surette birbirine girift etmekle birbirinin içine almıştır ki; mecmu-u kâinatı tecezzi kabul etmez bir küll hükmüne getirdiği ve çok birliklerle vahdaniyeti ilân ettiğini gösteriyor.
+
+== 2718 (tekrar; ÇEVRİLMEYECEK) Üçüncü İşaret:
+
+@@ 2719
+Yine İsm-i Ferd'in cilve-i a'zamı, kâinatı öyle birbiri içine girmiş hadsiz mektubat-ı Samedaniye hükmüne getirmiştir ki; herbir mektubda hadsiz hâtem-i vahdaniyet basılmış ve herbir mektub, kelimatı adedince kâtibini bildiren ehadiyet mühürlerini taşıdığını gösteriyor.
+
+== 2720 (tekrar; ÇEVRİLMEYECEK) Dördüncü İşaret:
+
+@@ 2721
+İsm-i Ferd'in güneş gibi zahir cilve-i a'zamını gayet makul ve hadsiz kolaylıkla kabul ettiren ve şirkin muhaliyetini ve nihayet derecede akıldan uzak olduğunu gösteren bürhanlardan üç tanesini beyan ediyor.
+
+@@ 2722
+Birincisi: Zât-ı Ferd'in hadsiz kudretine nisbeten en büyük şeyin icadı, en küçük bir şeyin icadı gibi kolay ve sühuletli olduğunu; bir baharı, bir çiçek kadar ve bir ağacı, bir meyve kadar rahatça icad edip idare ettiğini; ve bu keyfiyet-i icad eğer müteaddid esbaba verilse, vahdetten kesrete girildiği için, en küçük bir şeyin icadı, en büyük bir şeyin icadı gibi pek çok masraflı, pek çok müşkilâtlı, pek çok zahmetli olduğunu temsilleriyle isbat eder.
+
+@@ 2723
+İkincisi: Mevcudatın icadı ya ibda' ve ihtira' suretiyle hiçten ve yoktan olacak veyahud inşa ve terkib suretiyle anasır ⟦P435⟧ ve eşyadan toplamakla olacak. Bu iki surette; icad-ı eşya Zât-ı Ferd-i Vâhid'e verilmez de esbabdan istenilse, hadsiz derece müşkilâtlı ve suubetli ve gayr-ı makul, belki de pek çok muhalatı intac edecek. Eğer cilve-i ferdiyete ve sırr-ı ehadiyete verilse; bir kibrit çakar gibi, eserleriyle azameti anlaşılan nihayetsiz kudretiyle, hiçten ve ademden veyahud anasır ve eşyadan toplamak suretiyle âyine-i ilmindeki muayyen ilmî kalıblarla, hadsiz derece kolaylıkla ve sühuletle eşyanın icad edildiği görülecek.
+
+@@ 2724
+Üçüncüsü: Eğer bütün eşyanın icadı bir Zât-ı Ferd-i Vâhid'e verilse, bir tek şey gibi kolay olduğunu; ve eğer esbaba ve tabiata havale edilse, bir tek şeyin vücudu umum eşya kadar müşkilâtlı olduğunu, üç şirin temsil ile izah eder.
+
+@@ 2725
+Birinci Temsil: Bin nefere ait bir vaziyet ve idare, o bin neferi idare eden bir zabite havale edilse ve bir nefer de on zabitin idaresine verilse, bin neferin idaresinin ne kadar kolay olduğunu ve bir neferin idaresinin ne kadar müşkilâtlı olduğunu..
+
+@@ 2726
+İkinci Temsil: Ayasofya gibi kubbeli bir câmiin kubbesindeki taşların muallakta durmaları ve o vaziyeti teşkil etmeleri taşlardan istenilse, nihayet derecede suubetli olduğunu; ve bir ustadan o vaziyet istenilse, nihayet derecede kolay olduğunu..
+
+## Sonraki bağlam (çevrilmeyecek)
+Üçüncü Temsil: Küre-i Arz, Zât-ı Ferd-i Vâhid'in bir memuru olarak hareket etse, o hareketten hasıl olan haşmetli ve azametli neticelerin gayet sühuletle husulü- vahdetteki kolaylığı gösterdiği gibi; şirk ve küfür yolunda aynı neticeleri istihsal etmek için, Küre-i Arz'dan milyonlar defa büyük, hads
+Beşinci İşaret:

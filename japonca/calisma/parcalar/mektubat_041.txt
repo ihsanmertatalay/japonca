@@ -1,0 +1,541 @@
+# PARÇA mektubat_041 — Mektubat (sayfa 494–510)
+
+## Terimler (bu parçada geçenler; bağlayıcı)
+vacib ul vucud → 必然的に在る御方
+hayy → 永生なる御方（ハイイ）
+sani i hakim → 英明なる造り主
+sani → 造り主  ※Sâni' (masnu' = 御作品, san'at = 匠の技・御業)
+rahman → 慈悲あまねく御方（ラフマーン）
+rahmaniyet → あまねき慈悲（ラフマーニーヤ）
+kerim → 寛大なる御方  ※Kur'an-ı Kerim'de 尊き
+vahdaniyet → 唯一性
+rabb ul alemin → 万有の主
+ferd → 無二なる御方（ファルド）  ※İsm-i Ferd
+esma i ilahiye → アッラーの御名
+lafza i celal → 「アッラー」という威厳ある御名
+suunat → 御働きの本然（シュウーナート）  ※şuunat-ı İlahiye
+cilve → 顕れ
+celal → 威厳（ジャラール）  ※cemal ile karşıt kullanımda
+cemal → 美（ジャマール）
+kemal → 完全性  ※kemal-i intizam: 完全なる秩序; kemalât: 諸々の完成・完全性
+rububiyet → 主性（ルブービーヤ）  ※養い育て統べる主としての働き
+kudret i ilahiye → アッラーの御力
+kudret → 御力  ※insan/mahluk için 力
+irade i ilahiye → アッラーの御意志
+rahmet i ilahiye → アッラーの慈悲
+hikmet → 叡智  ※felsefe/tabiî ilim manasında 哲学・学問; "hikmet-i beşeriye" 人間の哲学
+inayet i ilahiye → アッラーの御恩顧
+inayet i rabbaniye → 主の御恩顧
+inayet → 恩顧
+rahmet → 慈悲
+sefkat → 慈愛
+merhamet → 憐れみ
+kuran i hakim → 英知に満ちたクルアーン
+kur an i mu ciz → 奇跡の語りなるクルアーン  ※Kur'an-ı Mu'ciz-ül Beyan
+furkan → 識別の書（フルカーン）
+kelamullah → アッラーの御言葉
+i caz → 奇跡性（イウジャーズ）  ※i'caz 模倣を許さぬ奇跡性; îcaz (kısalık) ise 簡潔さ
+mucizat i ahmediye → アフマド（彼に祝福と平安あれ）の奇跡  ※(A.S.M.) kaynakta yoksa dua ibaresini ekleme
+mucize → 奇跡  ※mu'cizat 諸奇跡
+ayet → 御言葉（アーヤ）  ※Kur'an âyeti; kevnî delil manasında 徴; sayı verirken 節
+sure → 章  ※sure adı §7
+tefsir → 解釈（タフスィール）  ※eser için 注釈書
+fesahat → 明晰な麗しさ
+resul i ekrem → 最も高貴なる使徒
+muhammed i arabi → アラビアの人ムハンマド
+peygamber → 預言者
+resul → 使徒
+nubuvvet → 預言者性
+risalet i ahmediye → ムハンマドの使徒性  ※Ahmediye: アフマドの使徒性
+risalet → 使徒性
+mirac → 昇天（ミウラージュ）
+sakk i kamer → 月の分裂
+asr i saadet → 至福の時代
+sahabe → 教友（サハーバ）
+al i beyt → 預言者家（アフル・アルバイト）
+hadis → ハディース
+sunnet → スンナ
+ehl i sunnet → スンナの民  ※Ehl-i Sünnet ve Cemaat: スンナと共同体の民
+ummet → 共同体（ウンマ）
+salavat → 預言者への祝福祈願（サラワート）
+vacib → 必須（ワージブ）  ※kelâm/felsefede 必然（的存在）
+ezan → 礼拝の呼びかけ（アザーン）
+zekat → 浄財（ザカート）
+hac → 巡礼（ハッジ）
+dua → 祈願  ※du'a
+tesbih → 讃美（タスビーフ）  ※alet ise 数珠
+hamd → 称讃
+zikir → 唱念（ズィクル）  ※"söz etme" manasında 言及
+fikir → 思索・考え
+sukur → 感謝
+ubudiyet → しもべとしての務め（ウブーディーヤ）
+ibadet → 崇拝行為（イバーダ）
+iman → 信仰（イーマーン）  ※parantez yalnız ilk geçişte
+hakaik i imaniye → 信仰の諸真理
+hakikat → 真理  ※bir şeyin iç yüzü manasında 真実相・実相
+hakaik → 諸真理
+kelime i sehadet → 信仰告白の言葉（シャハーダ）
+tevhid i hakiki → 真のタウヒード
+tevhid → 唯一性の信仰（タウヒード）
+serik → 同位者  ※şürekâ 諸々の同位者
+zindik → 隠れたる背教者（ズィンディーク）
+ilhad → 背信  ※ehl-i ilhad 背信の徒, mülhid 背信者
+irtidad → 背教  ※mürted 背教者
+hasir → 復活（ハシュル）  ※haşr-i cismanî 肉体の復活, haşr-i a'zam 最大の復活
+kiyamet → 終末（キヤーマ）  ※kıyamet günü 復活の日
+ahiret → 来世
+hayat i ictimaiye → 社会生活
+cennet → 楽園  ※cennet-i a'lâ 至高の楽園, Firdevs フィルダウス
+cehennem → 火獄
+azrail → アズラーイール
+ruhani → 霊的存在  ※ruhaniyat 霊的存在たち; sıfat ise 霊的な
+seytan → シャイターン
+iblis → イブリース
+alem i sehadet → 可視界
+alem i misal → 像の世界（ミサール界）
+dunya → 現世  ※yerküre/âlem manasında 世界
+baki → 永続する
+beka → 永続
+zeval → 衰滅
+ezeli → 無始の
+mevcudat → 存在物
+kainat → 万有  ※bağlama göre 宇宙
+alem → 世界
+esbab → 諸原因  ※sebeb 原因
+muhal → 不可能  ※farz-ı muhal: 不可能を仮定するならば
+temsil → 譬え
+rafizi → ラーフィド派
+nefis → ナフス（自我）  ※bölümde ilk geçişten sonra ナフス; "nefsinde/nefs-i emirde" gibi deyimlere dikkat
+kalb → 心  ※organ ise 心臓
+ruh → 魂  ※霊魂; "Ruh-ul Kudüs" 聖なる霊
+vicdan → 良心
+sirr i → 秘義  ※latife olarak sır: 秘奥（スィッル）
+letaif → 精妙なる諸機能（ラターイフ）  ※latife 精妙な機能; "latife" şaka manasında 戯言
+mahiyet → 本質
+fitrat → 天性（フィトラ）  ※yaratılış manasında 創造
+kuvve i maneviye → 精神力
+acz → 無力  ※âciz 無力なる
+fakr → 貧しさ（欠乏）
+giybet → 陰口（ギーバ）
+uhuvvet → 同胞愛
+muhabbet → 愛
+adavet → 敵意
+hamiyet → 義侠心  ※hamiyet-i milliye 民族への義侠心, -diniye 宗教への義侠心
+izzet → 尊厳
+musibet → 災厄
+rizk → 糧（リズク）
+velayet → 聖者性（ワラーヤ）
+kesf → 霊的開示（カシュフ）  ※fennî keşif: 発見
+ehl i velayet → 聖者性の徒
+tevafuk → 符合（タワーフク）
+ruya yi sadika → 正夢
+ehl i iman → 信仰の徒
+ehl i islam → イスラームの民
+ehl i hak → 真理の民
+ehl i cennet → 楽園の人々
+yahudi → ユダヤ教徒
+risale i nur → 『リサーレイ・ヌール』  ※kitap külliyatı; 『』ile
+risale → 論考
+risaleler → 諸論考
+eski said → 旧サイード
+said → サイード
+ustad → 師  ※hitapta わが師よ／師; Üstadımız われらの師
+soz → 言葉  ※Yirminci Söz: 第二十の言葉
+mektub → 書簡  ※Yirminci Mektub: 第二十の書簡; sıradan mektup: 手紙
+sua → 光線  ※Yedinci Şua: 第七の光線
+ayet ul kubra → 『最大の徴』  ※âyet-i kübra 最大の徴; Âyet-ül Kürsî: 玉座の節
+zeyl → 補遺
+tilsim → 謎・封印された秘密（ティルスム）
+hizb ul kuran → 『ヒズブル・クルアーン』  ※"Kur'an'ın cemaati" manasında クルアーンの党
+hizmet i kuraniye → クルアーンへの奉仕
+hizmet → 奉仕
+lutfi → リュトフィ
+zubeyr → ズベイル
+bekir → ベキル
+hakki → ハック
+efendi → エフェンディ
+imam i ali → アリー  ※İmam-ı Ali: イマーム・アリー
+muhyiddin i arabi → ムフイーッディーン・イブン・アラビー
+fahreddin i razi → ファフルッディーン・ラーズィー
+imam i safii → イマーム・シャーフィイー
+buhari → ブハーリー
+muslim → ムスリム（ハディース学者）  ※Buharî ve Müslim: 『ブハーリー』『ムスリム』の両正伝集
+tirmizi → ティルミズィー
+ebu bekir → アブー・バクル
+omer → ウマル  ※sahabe; Türk şahıs オメル
+osman → ウスマーン  ※sahabe; Türk şahıs オスマン
+fatima → ファーティマ
+hasan → ハサン
+huseyin → フサイン  ※Türk şahıs: ヒュセイン
+muaviye → ムアーウィヤ
+adem → アーダム  ※aleyhisselâm; "adem" (yokluk) ise 無
+ismail → イスマーイール  ※Türk şahıs: イスマイル
+musa → ムーサー
+davud → ダーウード
+yunus → ユーヌス
+lokman → ルクマーン
+istanbul → イスタンブル
+kabe → カアバ
+beyt ul makdis → エルサレムの聖域  ※Mescid-i Aksa: アクサー・モスク
+hayber → ハイバル
+milliyet → 民族性  ※milliyetçilik/menfî milliyet: 否定的民族主義, müsbet milliyet: 肯定的民族意識
+zihayat → 生命あるもの
+hakim → 英明なる御方（ハキーム）  ※Hakîm (hikmet sahibi); Hâkim (hükmeden) ise 統治者・裁定者; mahkeme hâkimi 裁判官; felsefeci "hakîm/hükema" 哲人
+rahim → 慈愛深き御方（ラヒーム）
+kadir → 全能なる御方  ※Kadîr; Leyle-i Kadir ayrıdır
+latif → 精妙なる御方  ※Allah'ın ismi Latîf; sıfat ise 麗しい・精妙な
+vedud → 慈しみ深く愛し給う御方
+vesvese → 囁き（ワスワサ）・疑念
+hilkat → 創造
+hak → 真理・権利・正当  ※bağlama göre; ihkak-ı hak 権利の実現
+adem i → 〜の無・〜しないこと  ※adem-i kabul 受け入れないこと, kabul-ü adem 無を肯定すること
+vucud → 存在  ※beden manasında 身体
+dergah → 御許  ※-ı İlahî
+vesselam → 平安あれ（ワッサラーム）
+musned → 『ムスナド』
+mazhar → 顕れの場
+feyiz → 恩沢
+ziya → 光輝  ※nur'dan ayrı
+marifetullah → アッラーを知ること（マアリファトゥッラー）
+hallak → 創造してやまぬ御方
+
+## Önceki bağlam (çevrilmeyecek)
+Şu risalenin başındaki esaslar çok mühimdirler.
+Hem şu risaledeki ehadîs hemen umumen eimme-i hadîsçe makbul ve sahih olmakla beraber, en kat'î hâdisat-ı risaleti beyan ediyorlar.
+O risalenin bütün mezayasını söylemek lâzım gelse, o risale kadar bir eser yazmak lâzım geldiğinden, müştak olanları onu bir kerre okumasına havale ediyoruz.
+
+## BİRİMLER
+
+@@ 4016
+ONDOKUZUNCU MEKTUBUN BEŞİNCİ VE ALTINCI NÜKTELERİNİN FİHRİSTESİDİR:
+
+@@ 4017
+Bu nükteler, umûr-u gaybiyeye dair hadîslerin birkaçını zikretmiştir. Hem Hazret-i Hasan (R.A.) ile Hazret-i Muaviye'nin (R.A.) muharebe ve musalahasını; hem Hazret-i Ali (R.A.) ile Hazret-i Zübeyr'in (R.A.) muharebe edeceğini; hem ezvac-ı tahiratın içinden birisinin mühim bir fitnenin başına geçeceğini; hem Hazret-i Ali'nin (R.A.) katlini haber vermiş. Hem Hazret-i Hüseyin'in (R.A.) Kerbelâ'da katlini; hem zâtından (A.M.) sonra Âl-i Beyti, katl ve nefye maruz kalacaklarını; hem Hazret-i Ali'nin (R.A.) hilafetinin te'hirini; hem hilafet ne için Âl-i Beyt-i Nebevî'de takarrur etmediğini; hem asr-ı saadetin başına gelen o dehşetli fitnenin hikmetini; hem ehl-i İslâm, umum devletlere galebe çalacaklarını; hem Hazret-i Ebu Bekir (R.A.) ve Hazret-i Ömer'in (R.A.) mahiyet-i hilafetlerini; hem müşrik Kureyş reislerinin nerede katlolunacaklarını; hem bir ay uzun mesafede Mûte Harbi'nden aynen haber verdiğini; hem Hazret-i Hasan'ın (R.A.) hilafetini; hem Hazret-i Osman'ın (R.A.)
+
+@@ 4018
+Kur'an okurken şehid olacağını; hem Devlet-i Abbasiyeyi; hem Cengiz ve Hülâgu'yu; hem İran'ın fethini; hem Habeş Meliki'nin cenaze namazını, vefatından haberi olmadan aynı vakitte kıldığını bildirir. Hem Hazret-i Fatıma'nın (R.A.) vefatını; hem Ebu Zerr'in (R.A.) yalnız bir dağda vefat edeceğini; hem Ümm-ü Haram'ın Kıbrıs'ta vefat edeceğini; hem yüzbin adamı öldüren Haccac-ı Zalim'i; hem İstanbul'un fethini; hem İmam-ı Ebu Hanife'yi (R.A.) hem İmam-ı Şafiî'yi (R.A.) hem ümmetinin yetmişüç fırka olacağını; hem Kaderiye Taifesini, hem Râfızîleri; hem Hazret-i Ali'nin (R.A.) yüzünden insanlar iki kısım olacaklarını; hem Fars ve Rum kızlarını; hem Hayber Kal'asının fethini; hem Hazret-i Ali (R.A.) ile Muaviye'nin harbini; hem Hazret-i Ömer (R.A.) sağ kaldıkça fitnelerin zuhur etmeyeceğini; hem Sehl İbn-i Amr'ın (R.A.) mühim bir vazifesini; hem Kisra'nın oğlu babasını öldürdüğünü aynı dakikada haber verdiğini; hem Hâtıb'ın, Kureyş'e gizli mektub yazdığını; hem Ebu Leheb'in oğlu Utbe'yi bir arslanın parçalamasına ettiği bedduasının kabul olup aynen çıktığını; hem Bilâl-i Habeşî'nin (R.A.) ezan okuduğu zaman, Kureyşîlerin gizli tenkid ettiklerini aynen haber verdiğini; hem Hazret-i Abbas (R.A.) iman etmeden evvel onun gizli parasından haber verdiğini; hem Hazret-i Peygamber'e (A.M.) bir yahudinin sihir ettiğini; hem Sahabe meclisinde birinin irtidad edeceğini; hem Hazret-i Peygamber'in (A.M.) katlini niyet edenlerin iman ettiklerini; hem müşriklerin Kâ'be duvarındaki yazılarını kurtların yediğini ve yalnız o yazılar içindeki Allah isimlerini yemediklerini; hem Beyt-ül Makdis'in fethinde büyük bir taun çıkacağını; hem Yezid ve Velid gibi şerir reisleri haber verdiğini; hem "Bundan sonra onlar bize değil, biz onlara hücum edeceğiz" diye haber verdiğini ve bunlar gibi çok ihbarat-ı gaybiye bu iki nüktede beyan edilmiştir.
+
+== 4019 (sonra çevrilecek, ATLA) MU'CİZAT-I AHMEDİYENİN BİRİNCİ ZEYLİ: 197 يٰسٓ ٭ وَالْقُرْاٰنِ الْحَك۪يمِ ٭ اِنَّكَ لَمِنَ الْمُرْسَل۪ينَ  âyetinin mealinde yüzer âyâtın en mühim hakikatları olan risalet-i Ahmediyeyi (A.M.) "Ondört …
+
+@@ 4020
+ŞAKK-I KAMER MU'CİZESİNE DAİR: 207
+
+== 4021 (sonra çevrilecek, ATLA) Şu risale, Şakk-ı Kamer mu'cizesine bu zaman feylesoflarının ettikleri itirazlarını "Beş Nokta" ile gayet kat'î bir surette reddedip inşikak-ı Kamer'in vukuuna hiçbir mani bulunmadığını gösterir. Ve â…
+
+@@ 4022
+MU'CİZAT-I AHMEDİYE ZEYLİNİN BİR PARÇASI: 211
+
+@@ 4023
+Risalet-i Ahmediye (A.M.) hakkında olup, Mi'rac Risalesinin Üçüncü Esasının nihayetindeki üç mühim müşkilden birinci müşkile ait "Şu mi'rac-ı azîm, niçin Muhammed-i Arabî Aleyhissalâtü Vesselâm'a mahsustur?" sualine muhtasar bir fihriste suretinde verilen cevabdır.
+
+@@ 4024
+ÂYET-ÜL KÜBRA RİSALESİNİN, RİSALET-İ AHMEDİYEDEN BAHSEDEN ONALTINCI MERTEBESİ: 216
+
+@@ 4025
+Kâinatın erkânından Hâlıkını soran bir seyyahın müşahedatından bir parça olup, makam münasebetiyle buraya ilhak edilmiştir.
+
+@@ 4026
+YİRMİNCİ MEKTUB: 222 ⟦A1: فَاعْلَمْ اَنَّهُ لَٓا اِلٰهَ اِلَّا اللّٰهُ⟧ [Meali: "Bil ki Allahtan başka ilâh yoktur." Muhammed Sûresi, 47:19.] âyetinin en mühim bir hakikatını bildiren ve ⟦A2: لَٓا اِلٰهَ اِلَّا اللّٰهُ وَحْدَهُ لَا شَر۪يكَ لَهُ لَهُ الْمُلْكُ وَ لَهُ الْحَمْدُ يُحْي۪ى وَ يُم۪يتُ وَ هُوَ حَىٌّ لَا يَمُوتُ بِيَدِهِ الْخَيْرُ وَ هُوَ عَلٰى كُلِّ شَيْءٍ قَد۪يرٌ وَ اِلَيْهِ الْمَص۪يرُ⟧ [Meali: "Allahtan başka ibadete lâyık hiçbir ilâh yoktur. O birdir ve hiçbir şeriki yoktur. Mülk umumen Onundur; hamd bütünüyle Ona aittir. Hayatı veren de, ölümü veren de Odur. O, kendisine ölüm ârız olmayan Hayy-ı Ezelîdir. Bütün hayır Onun elindedir. Onun kudreti herşeye yeter. Herkesin ve herşeyin dönüşü de Onadır." Buharî, Ezân 155, Teheccüd 21, Umre 12, Cihad 133, Bedül-Halk 11, Mağâzî 29, Daavât 18, 52, Rikâk 11, Itisâm 3; Müslim, Zikir 28, 30, 74, 75, 76, Vitir 24, Cihad 158, Edeb 101; Tirmizî, Mevâkıt 108, Hac 104, Daavât 35, 36; Nesâî, Sehiv 83-86, Menâsik 163, 170, Îmân 12; İbni Mâce, Ticârât 40, Menâsik 84, Edeb 58, Dua 10, 14, 16; Ebû Dâvud, Menâsik 56; Dârîmî, Salât 88, 90, Menâsik 34, İstizân 53, 57; Muvatta, Hac 127, 243, Kurân 20, 22.] kelâmının onbir kelimesinde onbir beşaret ve onbir bürhan-ı ⟦P497⟧ kat'î bulunduğuna dair bir mektubdur. Elhak meratib-i tevhid-i hakikînin hakkında bu mektub bir kibrit-i ahmerdir ve bir iksir-i a'zamdır. O derece parlak ve o mertebede kuvvetli delilleri ve hüccetleri gösteriyor ki, en mütemerrid zındıkları dahi imana getiriyor. Ondokuzuncu Mektub olan Risale-i Ahmediye (A.M.) kelime-i şehadetin ikinci kelâmı olan ⟦A3: اَشْهَدُ اَنَّ مُحَمَّدًا رَسُولُ اللّٰهِ⟧ [Meali: Muhammedin (a.s.m.) Allahın resulü olduğuna şehadet ederim.] hükmünü ne derece kat'î ve kuvvetli isbat etmiştir; öyle de bu Yirminci Mektub, kelime-i şehadetin birinci kelâmı olan ⟦A4: اَشْهَدُ اَنْ لَٓا اِلٰهَ اِلَّا اللّٰهُ⟧ [Meali: Allahtan başka ibadete lâyık hiçbir ilâh bulunmadığını şehadet ederim.] hükmünü, o kat'iyyet ve kuvvetle isbat ediyor. Hakikî ve kuvvetli imanı kazanmak isteyenler bunu okusunlar. Ve bilhâssa Dokuzuncu Kelime bahsinde, ilim ve irade-i İlahiyenin isbatını çok vâzıh bir surette beyan ettiği gibi; Onuncu Kelime bahsinde de ⟦A5: وَ هُوَ عَلٰى كُلِّ شَيْءٍ قَد۪يرٌ⟧ [Meali: "O herşeye kâdirdir." Hûd Sûresi, 11:4; Rûm Sûresi, 30:50; Şûrâ Sûresi, 42:9; Mülk Sûresi, 67:1.] bürhanıyla ⟦A6: مَا خَلْقُكُمْ وَلَا بَعْثُكُمْ اِلَّا كَنَفْسٍ وَاحِدَةٍ⟧ [Meali: "Sizin yaratılmanız da, diriltilmeniz de, tek bir kişinin yaratılıp diriltilmesi gibidir." Lokman Sûresi, 31:28.] âyetinin mühim bir sırrını ve en muazzam bir hakikatını "Beş Nükte"de beyan ediyor. Hakaik-i imaniyenin bir tılsım-ı a'zamını o beş nükte ile hallediyor.
+
+@@ 4027
+YİRMİNCİ MEKTUB'UN ONUNCU KELİMESİNE ZEYL: 254 ⟦A1: اَلَا بِذِكْرِ اللّٰهِ تَطْمَئِنُّ الْقُلُوبُ⟧ [Meali: "Haberiniz olsun ki, kalbler ancak Allahın zikriyle huzura kavuşur." Rad Sûresi, 13:28.] âyetiyle ⟦A2: ضَرَبَ اللّٰهُ مَثَلاً رَجُلاً ف۪يهِ شُرَكَاءُ مُتَشَاكِسُونَ وَرَجُلاً سَلَمًا لِرَجُلٍ هَلْ يَسْتَوِيَانِ مَثَلاً⟧ [Meali: “Birçok geçimsiz kimsenin ortaklığı altındaki bir köle ile, tek bir efendiye bağlı olan bir köleyi Allah misal olarak verdi. Bu ikisinin durumu bir olur mu? Hamd Allah’a mahsustur; lâkin onların çoğu bu¬nu bilmez.” Zümer Sûresi, 39:29.] ⟦P498⟧ âyetinin en mühim ve en muazzam bir hakikatını üç temsil ile tefsir ediyor. Ve herşey ve bütün eşya Cenab-ı Hakk'ın kudretiyle olsa, bir tek şey kadar kolay olduğuna ve kudret-i İlahiyeye verilmediği vakit, bir tek şey kâinat kadar müşkilâtlı ve suubetli olduğuna dair en mühim bir sırrını ve en muğlak muammasını, gayet kolay bir tarzda tefsir ederek keşfeder.
+
+@@ 4028
+YİRMİBİRİNCİ MEKTUB: 259
+
+@@ 4029
+Küçük bir mektubdur; fakat gayet büyük bir âyetin büyük bir hakikatını beyan ettiği için, ona ihtiyaç büyüktür.
+
+@@ 4030
+⟦A1: اِمَّا يَبْلُغَنَّ عِنْدَكَ الْكِبَرَ اَحَدُهُمَٓا اَوْ كِلَاهُمَا فَلَا تَقُلْ لَهُمَٓا اُفٍّ وَلَا تَنْهَرْهُمَا وَقُلْ لَهُمَا قَوْلاً كَر۪يمًا ٭ وَاخْفِضْ لَهُمَا جَنَاحَ الذُّلِّ مِنَ الرَّحْمَةِ وَقُلْ رَبِّ ارْحَمْهُمَا كَمَا رَبَّيَان۪ى صَغ۪يرًا⟧ [Meali: "Onlardan biri veya her ikisi senin yanında ihtiyarlık çağına erişecek olursa, onlara sakın ‘Öf bile deme, onları azarlama; onlara güzel söz söyle. Onlara merhamet ve tevazu kanadını ger ve de ki: ‘Ey Rabbim, nasıl onlar beni küçükken besleyip büyüttülerse, Sen de onlara öylece merhamet buyur." İsrâ Sûresi, 17:23-24.] âyeti, beş ayrı ayrı surette ihtiyar vâlideyne şefkati celbettiğinin sırrını gösteriyor. Hanesinde ihtiyar vâlideyni veya akrabası veya müslüman kardeşleri bulunan zâtlar, bu mektubu okumağa pek çok muhtaçtırlar.
+
+@@ 4031
+YİRMİİKİNCİ MEKTUB: 262
+
+@@ 4032
+"İki Mebhas"tır.
+
+@@ 4033
+BİRİNCİ MEBHAS ⟦A1: اِنَّمَا الْمُؤْمِنُونَ اِخْوَةٌ فَاَصْلِحُوا بَيْنَ اَخَوَيْكُمْ ٭ اِدْفَعْ بِالَّت۪ى هِىَ اَحْسَنُ فَاِذَا الَّذ۪ى بَيْنَكَ وَبَيْنَهُ عَدَاوَةٌ كَاَنَّهُ وَلِىٌّ حَم۪يمٌ ٭ وَالْكَاظِم۪ينَ الْغَيْظَ وَالْعَاف۪ينَ عَنِ النَّاسِ وَاللّٰهُ يُحِبُّ الْمُحْسِن۪ينَ⟧ [Meali: "Müminler ancak kardeştirler; siz de kardeşlerinizin arasını düzeltin." Hucurat Sûresi, 49:10. "Kötülüğe iyiliğin en güzeliyle karşılık ver. Bir de bakarsın, aranızda düşmanlık bulunan kimse candan bir dost oluvermiştir." Fussılet Sûresi, 41:34. "Öfkelerini yutanlar ve insanların kusurlarını affedenlere gelince, Allah iyilik yapanları ve iyi kullukta bulunanları sever." Âl-i İmrân Sûresi, 3:134.] âyetlerinin sırrıyla; ehl-i imanı, uhuvvet ve muhabbete davet ediyor. Nifak, şikak, kin ve adavetten menedecek mühim esbabı gösteriyor. Kin ve adavet; -ehl-i iman ortasında- hem ⟦P499⟧ hakikatça, hem hikmetçe, hem insaniyetçe, hem İslâmiyetçe, hem hayat-ı şahsiyece, hem hayat-ı içtimaiyece, hem hayat-ı maneviyece gayet çirkin ve merdud ve zulüm olduğunu gayet kat'î bir surette isbat edip, mezkûr âyetlerin mühim bir sırrını tefsir eder.
+
+@@ 4034
+İKİNCİ MEBHAS ⟦A1: اِنَّ اللّٰهَ هُوَ الرَّزَّاقُ ذُو الْقُوَّةِ الْمَت۪ينُ ٭ وَكَاَيِّنْ مِنْ دَٓابَّةٍ لَا تَحْمِلُ رِزْقَهَا اَللّٰهُ يَرْزُقُهَا وَاِيَّاكُمْ وَ هُوَ السَّم۪يعُ الْعَل۪يمُ⟧ [Meali: "Şüphesiz ki rızık veren, mutlak kudret ve kuvvet sahibi olan ancak Allahtır." Zâriyat Sûresi, 51:58. "Yeryüzünde yürüyen ve kendi rızkını yüklenemeyen nice canlının ve sizin rızkınızı Allah verir. O herşeyi hakkıyla işitir, herşeyi hakkıyla bilir." Ankebut Sûresi, 29:60.] sırrıyla, ehl-i imanı hırstan şiddetli bir surette men'eden esbabı gösterir. Ve hırs dahi, adavet kadar muzır ve çirkin olduğunu kat'î delillerle isbat ederek; şu âyet-i azîmenin mühim bir sırrını tefsir ediyor. Hırsa mübtela adamlar, bu ikinci mebhası çok dikkatle mütalaa etmelidirler. Kin ve adavet marazıyla hasta olanlar, tam şifalarını birinci mebhasta bulurlar.
+
+@@ 4035
+İkinci Mebhasın hâtimesinde, zekatın ehemmiyetini ve bir rükn-ü İslâmî olduğunun hikmetini güzel bir surette beyan etmekle beraber; hakikatlı bir rü'yada güzel bir hakikat beyan ediliyor.
+
+@@ 4036
+Şu risalenin Hâtimesinde, ⟦A1: اَيُحِبُّ اَحَدُكُمْ اَنْ يَاْكُلَ لَحْمَ اَخ۪يهِ مَيْتًا فَكَرِهْتُمُوهُ⟧ [Meali: “Sizden biri, ölü kardeşinin etini yemekten hoşlanır mı?” Hucurât Sûresi, 49:12.] âyeti altı derece zemmi zemmetmekle, altı vecihle gıybetten zecrettiğini ve mu'cizane ve hârika bir i'caz ile, gıybeti hem aklen, hem kalben, hem insaniyeten, hem vicdanen, hem fıtraten, hem milliyeten mezmum ve merdud ve çirkin ve muzır olduğunu gayet kat'î bir surette, Kur'anın i'cazına yakışacak bir tarzda beyan ediyor. Ve gıybet, alçakların silâhı olduğu cihetle, izzet-i nefis sahibi bu pis silâha tenezzül edip istimal etmediğine dair denilmiştir:
+
+== 4037 (tekrar; ÇEVRİLMEYECEK) اُكَبِّرُ نَفْس۪ى عَنْ جَزَاءٍ بِغِيْبَةٍ ٭ فَكُلُّ اِغْتِيَابٍ جَهْدُ مَنْ لَا لَهُ جَهْدٌ
+
+@@ 4038
+YİRMİÜÇÜNCÜ MEKTUB: 278
+
+@@ 4039
+Bu mektubun birkaç mebhası var. Öteki mebhaslara bedel latif ve manidar bir tek mebhas aynen yazıldı. Şöyle ki:
+
+== 4040 (sonra çevrilecek, ATLA) Ahsen-ül kasas olan kıssa-i Yusuf'un (A.S.) hâtimesini haber veren تَوَفَّن۪ى مُسْلِمًا وَ اَلْحِقْن۪ى بِالصَّالِح۪ينَ  âyetinin ulvî ve latif ve müjdeli ve i'cazkârane bir nüktesi şudur ki: Sair fera…
+
+== 4041 (sonra çevrilecek, ATLA) Hem Hazret-i Yusuf Aleyhisselâm'ın âlî sıddıkiyetini gösteriyor ve diyor: "Dünyanın en parlak ve en sürurlu haleti dahi ona gaflet vermiyor, onu meftun etmiyor; yine âhireti istiyor."…
+
+@@ 4042
+YİRMİDÖRDÜNCÜ MEKTUB: 284
+
+@@ 4043
+{(Haşiye): Bu mektubun mesailini bir derece ihsas etmek arzu edildiğinden; fihristiyet ihtisarı muhafaza edilmedi, uzun oldu.}
+
+@@ 4044
+Kâinatın tılsım-ı acibini ve müşkil muammasının en mühim bir sırrını keşf ve halleden bir mektubdur ve en mühim bir ⟦P501⟧ sualin cevabıdır. Şöyle ki:
+
+@@ 4045
+"Esma-i İlahiyenin a'zamlarından olan Rahîm, Kerim, Vedud'un iktiza ettikleri şefkatperverane ve maslahatkârane ve muhabbetdarane taltifleri; ne suretle pek müdhiş ve muvahhiş olan mevt ve adem ile, zeval ve firak ile, musibet ve meşakkat ile tevfik edilir?" diye sualin cevabında, tılsım-ı kâinatın üçüncü muammasını halleden ve kâinattaki daimî faaliyetin muktezasını ve esbab-ı mûcibesini gösteren "Beş Remiz" ile ve gayelerini ve faidelerini isbat eden "Beş İşaret" ile cevab veriyor. Şu mektub "İki Makam"dır. Birinci Makamı "Beş Remiz"dir.
+
+== 4046 (tekrar; ÇEVRİLMEYECEK) BİRİNCİ REMİZ:
+
+@@ 4047
+İsbat ediyor ki: Sâni'-i Hakîm ne yaparsa haktır. Hiçbir şey ve hiçbir zîhayat, ona karşı hak dava edemediğini ve "Haksız bir iş oldu" diyemediğinin sırrını, kat'î bir tarzda isbat eder.
+
+== 4048 (tekrar; ÇEVRİLMEYECEK) İKİNCİ REMİZ:
+
+@@ 4049
+Hayretnüma, dehşetengiz, daimî bir suretteki faaliyet-i Rabbaniyenin sırrını ve halk ve tebdil-i eşyadaki hikmet-i azîmesini beyan ediyor ve en mühim bir muamma-yı hilkati hallediyor.
+
+== 4050 (tekrar; ÇEVRİLMEYECEK) ÜÇÜNCÜ REMİZ:
+
+@@ 4051
+Zevale giden eşya ademe gitmediğini, belki daire-i kudretten daire-i ilme geçtiğini ve eşyadaki hüsn ü cemale ait istihsan ve şeref ve makam, esma-i İlahiyeye ait olduğunu gayet güzel bir surette isbat eder.
+
+== 4052 (tekrar; ÇEVRİLMEYECEK) DÖRDÜNCÜ REMİZ:
+
+@@ 4053
+Mevcudatın mütemadiyen tebeddül ve tegayyür etmeleri; bir tek sahifede, her dakikada ayrı ayrı ve manidar mektubları yazmak nev'inden, sahife-i kâinatta esma-i İlahiyenin cilveleriyle yazılan cemal ve celal ve kemal-i İlahiyenin hadsiz âyâtını, mahdud sahifelerde de hadsiz bir surette yazıldığını isbat eder.
+
+== 4054 (tekrar; ÇEVRİLMEYECEK) BEŞİNCİ REMİZ:
+
+@@ 4055
+İki nükte-i mühimmedir.
+
+@@ 4056
+Birisi: Vâcib-ül Vücud'a intisabını iman ile hisseden adam, hadsiz envâr-ı vücuda mazhar olduğunu ve hissetmeyen, nihayetsiz zulümat-ı ademe ve âlâm-ı firaka maruz bulunduğunu gösterir.
+
+@@ 4057
+İkinci Nükte: Dünyanın üç yüzü bulunduğunu.. zahir yüzünde, zeval, firak, mevt ve adem var; fakat esma-i İlahiyenin âyinesi ve âhiretin mezraası olan içyüzlerinde, zeval ve firak, mevt ve adem ise, tazelenmek ve teceddüddür ve bekanın cilvelerini gösteren bir tavzif ve terhistir.
+
+@@ 4058
+BU MEKTUBUN İKİNCİ MAKAMI: 290
+
+@@ 4059
+Bir "Mukaddime" ile "Beş İşaret"tir.
+
+== 4060 (tekrar; ÇEVRİLMEYECEK) MUKADDİME:
+
+@@ 4061
+Hallakıyet ve tasarrufat-ı İlahiyeden gayet azîm bir hakikatı, muazzam ve muhteşem kanunlarla beyan ediyor. Meselâ: Bir kuşun tüylü libasını değiştiren Sâni'-i Hakîm, aynı kanunla kâinatın suretini kıyamet vaktinde ve âlem-i şehadetin libasını haşirde o kanun ile değiştirir.
+
+@@ 4062
+Hem bir ağacın ne kadar meyveleri ve çiçekleri bulunuyor; herbir çiçeğin o kadar gayeleri, herbir meyvenin o kadar hikmetleri bulunduğunu gösterir.
+
+@@ 4063
+"Beş İşaret" ise: Eşya, vücuddan gittikten sonra verdikleri ehemmiyetli beş netice itibariyle, bir vecihle madum iken, beş vecihle mevcud kalıyor. Şöyle ki:
+
+@@ 4064
+Herbir mevcud, vücuddan gittikten sonra, ifade ettiği manalar ve arkasında bâki kalan hüviyet-i misaliyesi, âlem-i misalde mahfuz kalır. Hem hayatının etvarıyla "mukadderat-ı hayatiye" denilen sergüzeşte-i hayatiyesi âlem-i misalin defterlerinden olan levh-i misalîde yazılır. Ruhanîlere, daimî mevcud bir mütalaagâh olur. Hem cinn ve insin amelleri gibi, âhiret pazarına ve âlem-i âhirete gönderilecek mahsulâtı bâki kalır. Hem etvar-ı hayatiyeleriyle ettikleri enva'-ı tesbihat-ı Rabbaniye bâki kalıyor. Hem şuunat-ı Sübhaniyenin zuhuruna medar çok şeyleri arkasında mevcud bırakır, öyle gider. Bu ⟦P503⟧ beş İşaretteki beş hakikatı, kat'î delil hükmünde beş makul ve makbul temsil ile beyan eder.
+
+@@ 4065
+YİRMİDÖRDÜNCÜ MEKTUB'UN BİRİNCİ ZEYLİ: 299 ⟦A1: قُلْ مَا يَعْبَؤُ۬ا بِكُمْ رَبّ۪ى لَوْلَا دُعَٓاؤُ۬كُمْ⟧ [Meali: Furkan Sûresi, 25:77.] âyetinin mühim bir sırrını beş nükte ile tefsir ediyor. Ve dua, bir sırr-ı azîm-i ubudiyet olduğunu ve kâinattan daimî bir surette dergâh-ı rububiyete giden en azîm vesile ise dua olduğunu ve duanın azîm tesiri bulunduğunu kat'î isbat etmekle beraber; külliyet ve devam kesbeden bir dua, kat'iyyen makbul olduğuna binaen; umum ümmetin Resul-i Ekrem Aleyhissalâtü Vesselâm'a salavat namıyla dualarının neticesinde, Resul-i Ekrem Aleyhissalâtü Vesselâm'ın ne kadar yüksek bir mertebede olduğunu gösterir. Duanın da üç nev'-i mühimmini zikretmekle beraber, beyan eder ki; duanın en güzel ve en latif meyvesi, en leziz ve en hazır neticesi şudur ki: Dua eden adam, bilir ve dua ile bildirir ki; birisi var, onun sesini dinler, derdine derman yetiştirir, ona merhamet eder, onun eli herşeye yetişir. Ve bu boş, hâlî dünyada o yalnız değil; belki bir Kerim zât var; ona bakar, ünsiyet verir. Onun hadsiz ihtiyacatını yerine getirebilir ve hadsiz düşmanlarını def'edebilir bir zâtın huzurunda kendini tasavvur ederek, bir ferah ve sürur duyup, dünya kadar ağır bir yükü üzerinden atıp, "Elhamdülillahi Rabb-il âlemîn" der.
+
+@@ 4066
+İKİNCİ ZEYLİ: 303
+
+@@ 4067
+Mi'rac-ı Nebevî ve Mevlid-i Nebevîye (A.M.) dair üç mühim suale, gayet mukni' ve mantıkî ve parlak bir cevabdır. Bu zeyil çendan kısadır, fakat gayet kıymetdardır. Mevlid-i Nebevîye (A.M.) iştiyakı olanlar buna çok müştaktırlar.
+
+@@ 4068
+Hâtimesinde gayet mühim bir düstur-u mantıkî ile, kâinatta en büyük ferd-i ekmel ve üstad-ı küll ve habib-i a'zam, Resul-i Ekrem Aleyhissalâtü Vesselâm olduğunu isbat eder.
+
+@@ 4069
+YİRMİBEŞİNCİ MEKTUB: 308
+
+@@ 4070
+Sure-i Yâsin'in yirmibeş âyetine dair "Yirmibeş Nükte" olmak üzere ⟦P504⟧ olmak üzere rahmet-i İlahiyeden istenilmiş; fakat daha zamanı gelmediğinden yazılmamıştır.
+
+@@ 4071
+YİRMİALTINCI MEKTUB: 309 ⟦A1: وَاِمَّا يَنْزَغَنَّكَ مِنَ الشَّيْطَانِ نَزْغٌ فَاسْتَعِذْ بِاللّٰهِ اِنَّهُ هُوَ السَّم۪يعُ الْعَل۪يمُ⟧ [Meali: "Şeytandan sana bir vesvese geldiğinde Allaha sığın. Şüphesiz ki O herşeyi hakkıyla işiten, herşeyi hakkıyla bilendir." Fussilet Sûresi, 41:36.] sırrına dair "Hüccet-ül Kur'an Aleşşeytan ve Hizbihî" namıyla, İblis'i ilzam ve ehl-i tuğyanı iskât eden gayet mühim bir mektubdur.
+
+@@ 4072
+Bu mektubun "Dört Mebhas"ı var.
+
+== 4073 (tekrar; ÇEVRİLMEYECEK) BİRİNCİ MEBHAS:
+
+@@ 4074
+Şeytanın en müdhiş hücumunu def'etmekle, şeytanı öyle bir surette ilzam eder ki; içine girerek saklanıp vesvese edecek bir yer bırakmıyor. Ve o kadar kuvvetli delail-i akliye ile ve kat'î bürhanlarla şeytanı ve şeytanın şakirdlerini ilzam eder ki, şeytan olmasa idiler imana gelecektiler. Fakat maatteessüf şeytan-ı cinn ve insin, gayet çirkin davalarını ve desiselerini bütün bütün ibtal ve def'etmek için, farazî bir surette onların çirkin fikirlerini zikredip öyle ibtal ediyor. Meselâ der ki: "Eğer farazâ dediğiniz gibi, Kur'an Kelâmullah olmazsa; en âdi ve sahte bir kitab olurdu. Halbuki meydandaki âsârıyla göstermiş ki, en âlî bir kitabdır." İşte bu gibi farazî tabiratın, titreyerek yazılmasına mecburiyet hasıl olmuştur. Şu mebhasın âhirinde, şeytanın Sure-i ⟦A1: قٓ وَ الْقُرْاٰنِ الْمَج۪يدِ⟧ [Meali: "Kaf. Şerefi pek yüce olan Kurâna yemin olsun." Kaf Sûresi, 50:1.] in fesahat ve selasetine dair bir vesvese ve itirazını reddediyor.
+
+== 4075 (tekrar; ÇEVRİLMEYECEK) İKİNCİ MEBHAS:
+
+@@ 4076
+Bir insanda, vazife ve ubudiyet ve zât itibariyle üç şahsiyet bulunduğunu ve o şahsiyetlerin ahlâkı ve âsârı bazan birbirine muhalif olduğunu beyan eder.
+
+== 4077 (tekrar; ÇEVRİLMEYECEK) ÜÇÜNCÜ MEBHAS:
+
+@@ 4078
+⟦A1: يَٓا اَيُّهَا النَّاسُ اِنَّا خَلَقْنَاكُمْ مِنْ ذَكَرٍ وَاُنْثٰى وَجَعَلْنَاكُمْ شُعُوبًا وَقَبَٓائِلَ لِتَعَارَفُوا⟧ [Meali: "Ey insanlar! Biz sizi bir erkekle bir dişiden yarattık; sonra da, birbirinizi tanıyasınız diye milletlere ve kabilelere ayırdık." Hucurat Sûresi, 49:13.] ⟦P505⟧ âyetinin, hayat-ı içtimaiye-i beşeriyenin münasebatına dair gayet mühim bir sırrını ve insanlar, millet millet ve kabîle kabîle yaratılmasının mühim bir hikmetini Yedi Mes'ele ile tefsir ediyor. Bu mebhas, milliyetçilere mühim bir tiryaktır. Bu zamanın en müdhiş marazına gayet nâfi' bir ilâçtır. Ve sahtekâr hamiyet-füruşların ve yalancı milliyetperverlerin yüzlerindeki perdeyi açar, sahtekârlıklarını gösterir.
+
+== 4079 (tekrar; ÇEVRİLMEYECEK) DÖRDÜNCÜ MEBHAS:
+
+@@ 4080
+Altı sualin cevabında "On Mes'ele"dir.
+
+== 4081 (tekrar; ÇEVRİLMEYECEK) Birincisi:
+
+@@ 4082
+"Rabb-ül Âlemîn" kelimesinin tefsirinde onsekiz bin âlem dediklerinin hikmeti münasebetiyle, birkaç nükte-i Kur'aniye beyan edilir.
+
+== 4083 (tekrar; ÇEVRİLMEYECEK) İkinci Mes'ele:
+
+@@ 4084
+"Allah'ı bilmek, varlığını bilmenin gayrıdır" Muhyiddin-i Arabî, Fahreddin-i Razî'ye demiş. Ondan murad nedir? Cevabında, gayet mühim bir mes'ele-i marifetullah beyan edilmiştir.
+
+== 4085 (tekrar; ÇEVRİLMEYECEK) Üçüncü Mes'ele:
+
+@@ 4086
+⟦A1: وَلَقَدْ كَرَّمْنَا بَن۪ى اٰدَمَ⟧ [Meali: "And olsun ki biz Âdemoğullarını şan ve şeref sahibi kıldık." İsrâ Sûresi, 17:70.] âyetiyle ⟦A2: اِنَّهُ كَانَ ظَلُومًا جَهُولاً⟧ [Meali: "Gerçekten insan çok zalim, çok cahildir." Ahzâb Sûresi, 33:72.] âyetinin vech-i tevfiki nedir? diye sualine, gayet güzel ve nurlu mühim bir cevabdır.
+
+== 4087 (tekrar; ÇEVRİLMEYECEK) Dördüncü Mes'ele:
+
+@@ 4088
+⟦A1: جَدِّدُوا ا۪يمَانَكُمْ بِلَٓا اِلٰهَ اِلَّا اللّٰهُ⟧ [Meali: "İmanınızı Lâ ilâhe illâllah ile yenileyiniz." Müsned, 2:359; el-Münzirî, et-Terğîb vet-Terhîb, 2:415; Hâkim, el-Müstedrek, 4:256; el-Heysemî, Mecmeuz-Zevâid, 1:52.] hikmeti nedir? diye suale, gayet güzel ve nurlu bir cevabdır.
+
+@@ 4089
+Dördüncü Mes'elenin Zeylinde, vahdaniyetin gayet azîm bir hüccetine ve geniş ve uzun bir bürhanına muhtasar bir işarettir.
+
+== 4090 (tekrar; ÇEVRİLMEYECEK) Beşinci Mes'ele:
+
+@@ 4091
+"Yalnız "Lâ ilahe illallah" diyen, "Muhammedürresulullah" demeyen ehl-i necat olabilir mi?" sualine karşı mühim bir cevabdır.
+
+== 4092 (tekrar; ÇEVRİLMEYECEK) Altıncısı:
+
+@@ 4093
+Birinci Mebhas'taki şeytanla münazaranın çirkin tabiratlarının sebeb-i zikrini bildiriyor. Hem mühim bir temsil ile, hizb-üş şeytanı en dar ve en muhal ve en menfur bir mevkie sıkıştırıyor. Meydanı Hizb-ül Kur'an hesabına zabtederek, herbir hal-i Ahmediye (A.S.M.) herbir haslet-i Muhammediye (A.S.M.) herbir tavr-ı Nebevî (A.S.M.) o kuvvetli temsile göre birer mu'cize hükmüne geçip, nübüvvetini isbat ettiğini gösterir.
+
+== 4094 (tekrar; ÇEVRİLMEYECEK) Yedincisi:
+
+@@ 4095
+Vehham ve zarardan sakınmak için bizden uzaklaşan bazı dostların kuvve-i maneviyelerini teyid için ve hizmetimizden bazı maksadlarla çekilen ve maksadlarının aksiyle tokat yiyenleri, çok misallerden yedi küçük misal ile gösterir ki; siperini bırakıp kaçanlar, daha ziyade yaralanırlar.
+
+== 4096 (tekrar; ÇEVRİLMEYECEK) Sekizincisi:
+
+@@ 4097
+Diyorlar ki: "Elfaz-ı Kur'aniye ve zikriye ve tesbihatların herbirinden, bütün letaif-i insaniye hisselerini istiyorlar. Manaları bilinmezse, hisse alınmaz; öyle ise tercüme edilse daha iyi değil mi?" diye olan müdhiş ve mugalatalı şu suale karşı, gayet mühim ve ibretli ve zevkli bir cevabdır. Elfaz-ı Kur'aniye ve Nebeviye (A.S.M.) manalara, camid ve ruhsuz libas değiller; belki hayatdar feyiz-aver cildlerdir. Zîhayat bir cesed soyulsa, elbette ölür. Hem lisan-ı nahvî olan elfaz-ı Kur'aniyedeki i'caz ve îcaz, hakikî tercümeye mani olduğunu gösterir.
+
+== 4098 (tekrar; ÇEVRİLMEYECEK) Dokuzuncusu:
+
+@@ 4099
+"Ehl-i Sünnet ve Cemaat olan ehl-i hak dairesinin haricinde ehl-i velayet bulunabilir mi?" sualine, mühim ve merak-aver bir cevabdır.
+
+== 4100 (tekrar; ÇEVRİLMEYECEK) Onuncusu:
+
+@@ 4101
+Kur'an-ı Hakîm'in hizmetinde bulunan bu bîçare Said ile görüşen ve görüşmek arzu eden dostlara mühim bir düsturdur.
+
+@@ 4102
+YİRMİYEDİNCİ MEKTUB: 346
+
+== 4103 (sonra çevrilecek, ATLA) Bu mektub, Risale-i Nur Müellifinin talebelerine yazdığı ayn-ı hakikat ve çok letafetli, güzel mektublarıyla; Risale-i Nur Talebelerinin üstadlarına ve bazan birbirlerine yazdıkları ve Risale-i Nur'un…
+
+@@ 4104
+YİRMİSEKİZİNCİ MEKTUB: 346
+
+@@ 4105
+"Sekiz Mes'ele" namıyla sekiz risaledir.
+
+@@ 4106
+BİRİNCİ RİSALE OLAN BİRİNCİ MES'ELE
+
+@@ 4107
+Rü'ya-yı sadıkanın hakikatini ve faidesini, gayet güzel ve hakikatlı "Yedi Nükte" ile beyan ediyor. Bu risale hem kıymetdardır, hem merak-averdir.
+
+@@ 4108
+İKİNCİ MES'ELE OLAN İKİNCİ RİSALE
+
+@@ 4109
+"Hazret-i Musa Aleyhisselâm, Hazret-i Azrail Aleyhisselâm'ın gözüne tokat vurmuş." mealindeki bir hadîse dair ehemmiyetli bir münakaşayı kökünden kaldırır ve bu nevi hadîslere mülhidler tarafından gelen itirazata bir sed çeker. Bu risale küçüktür, fakat merak-averdir.
+
+@@ 4110
+ÜÇÜNCÜ MES'ELE OLAN ÜÇÜNCÜ RİSALE
+
+@@ 4111
+Bu bîçare müflis Said'in ziyaretine gelenlerin ne niyetle görüşmeleri lâzım geldiğini beyan edip, sırf Kur'an-ı Hakîm'in dellâlı itibariyle görüşmek lâzım geldiğini ve o görüşmenin mühim faidelerini ve Said'in şahsiyetinin hiçliği nazara alınmayacağını, belki dellâlı olduğu mukaddes dükkânın kıymetdar cevherlerini nazara almak lâzım geldiğini "Beş Nokta" ile gayet güzel bir surette isbat etmekle beraber; hizmet-i Kur'aniyenin keramatından ve inayet-i Rabbaniyeden, ben ve bazı ⟦P508⟧ kardeşlerim mazhar olduğumuz çok inayetlerden birkaç vaki' ve kat'î misalleri zikrediyor.
+
+@@ 4112
+Bu risalenin tetimmesinde; risalelerin yazmasında, hususan te'lifinde ve bilhâssa Yirmidokuzuncu Mektub'da tezahür eden hârika bir inayeti beyan ediyor.
+
+@@ 4113
+DÖRDÜNCÜ RİSALE OLAN DÖRDÜNCÜ MES'ELE
+
+@@ 4114
+Mescidimize iki defa taarruz edildi, âhirki defa da kapadılar. Ondan iki veya üç sene mukaddem, yine mübarek bir misafirin gelmesiyle, gayet vahşiyane ve zalimane tecavüz edildiği için, her taraftan benden sual edildi. Böyle merak-ı umumîyi tahrik eden bir hâdiseye lâyık cevab vermek için, Eski Said lisanıyla "Dört Nokta" ile mühim bir ibretli cevabdır.
+
+@@ 4115
+BEŞİNCİ RİSALE OLAN BEŞİNCİ MES'ELE
+
+@@ 4116
+Kur'an-ı Mu'ciz-ül Beyan'da tekrar ile ⟦A1: اَفَلَا يَشْكُرُونَ ٭ اَفَلَا يَشْكُرُونَ⟧ [Meali: “Hâlâ şükretmezler mi?” Yâsin Sûresi, 36:35, 73.] ve şükretmeyenleri, otuzbir defa ⟦A2: فَبِاَىِّ اٰلَٓاءِ رَبِّكُمَا تُكَذِّبَانِ⟧ [Meali: "Rabbinizin nimetlerinden hangi birini inkâr edersiniz?"] fermanıyla tehdid ettiğinin sırrını gayet âlî ve tatlı ve makul ve makbul bir surette tefsir ediyor; insan bir şükür fabrikası olduğunu isbat ediyor. Kâinat bir nimet hazinesi olup; şükür ise anahtarı olduğunu; ve rızık, onun neticesi ve şükrün mukaddimesi bulunduğunu gayet güzel ve kat'î bir surette isbat ediyor.
+
+== 4117 (tekrar; ÇEVRİLMEYECEK) Der tarîk-ı acz-mendî, lâzım âmed çâr çîz:
+
+@@ 4118
+Acz-i mutlak, fakr-ı mutlak, şevk-i mutlak, şükr-ü mutlak ey aziz! olan düstur-u hakikattaki dördüncü rükün bulunan şükr-ü mutlakın parlak ve yüksek hakikatını izah ediyor.
+
+@@ 4119
+ALTINCI RİSALE OLAN ALTINCI MES'ELE
+
+== 4120 (tekrar; ÇEVRİLMEYECEK) Teksir Mektubat mecmuasında neşredildiğinden buraya dercedilmedi.
+
+@@ 4121
+YEDİNCİ RİSALE OLAN YEDİNCİ MES'ELE ⟦P509⟧ ⟦A1: قُلْ بِفَضْلِ اللّٰهِ وَبِرَحْمَتِه۪ فَبِذٰلِكَ فَلْيَفْرَحُوا هُوَ خَيْرٌ مِمَّا يَجْمَعُونَ⟧ [Meali: "Onlara söyle ki: Allahın lütfuyla ve rahmetiyle-ancak bununla ferahlansınlar. Bu, onların dünyada toplayıp durduklarından daha hayırlıdır." Yûnus Sûresi, 10:58.] âyetinin, Risale-i Nur ve hâdimleri hakkındaki mühim bir sırrını, "Yedi İşaret" namıyla, yedi inayet-i Rabbaniyeyi beyan ediyor. Ve tahdis-i nimet suretinde bu inayet-i seb'anın izharına, yedi makul sebebini beyan ediyor. Bu inayet-i seb'a-i külliyenin hârikalarına işareten, kendi kendine te'lif vaktinde iki sahifenin bütün satırları başlarında yirmisekiz elif gelerek, Yirmisekizinci Mektub'un mertebesine tevafuk ettiğini,
+
+@@ 4122
+{(Haşiye): Asıl nüshasına göredir.} te'liften bir zaman sonra muttali olduk. Bu inayet-i seb'ayı okuyan adam, Risale-i Nur eczalarının ne kadar ehemmiyetli ve nazar-ı inayet-i İlahiyede bulunduğunu ve himayet-i Rabbaniyede olduğunu bilecek. Bu yedi inayet külliyedir, cüz'iyatları yetmişi geçer.
+
+@@ 4123
+Âhirinde, bir sırr-ı inayete ait mahrem bir sualin cevabı vardır. Hâtimesinde, inayet-i seb'adan birincisi olan tevafukata gelen veya gelmek ihtimali olan evhamı gayet kat'î bir surette def'ediyor. O hâtimenin âhirinde de, Üçüncü Nükte'de inayet-i hâssa ve inayet-i âmmeye dair mühim bir sırr-ı dakik-i rububiyete ve ehemmiyetli bir sırr-ı Rahmaniyete işaret ediyor.
+
+@@ 4124
+SEKİZİNCİ RİSALE OLAN SEKİZİNCİ MES'ELE
+
+@@ 4125
+Altı sualin cevabı olan "Sekiz Nükte"dir.
+
+@@ 4126
+BİRİNCİ NÜKTE: Tevafuktaki işarat-ı gaybiye, umum Risale-i Nur eczalarında cüz'î-küllî bulunduğuna dairdir.
+
+@@ 4127
+İKİNCİ NÜKTE: Tevafukatın meziyeti, Lafz-ı Celal'den başka ne için Kur'anda fevkalâde matlub olmadığının sırrını beyan eder.
+
+@@ 4128
+ÜÇÜNCÜ NÜKTE: Bir kardeşimizin fazla ihtiyat ve cesaretsizliği yerinde olmadığını ve bir müftünün Onuncu Söz'e sathî tenkidine karşı güzel bir cevabdır. (Fakat bu mecmuaya idhal edilmemiştir.)
+
+@@ 4129
+DÖRDÜNCÜ NÜKTE: "Meydan-ı haşirde insanlar nasıl ⟦P510⟧ toplanacaklar, çıplak olarak mı? Herkes ahbablarını görebilir mi? Resul-i Ekrem Aleyhissalâtü Vesselâm'ı şefaat için nasıl bulacağız? Hadsiz insanlarla bir tek zât olan Resul-i Ekrem Aleyhissalâtü Vesselâm nasıl görüşecek? Ehl-i Cennet ve Cehennem'in libasları nasıl olacak? Ve bize kim yol gösterecek?" Altı meraklı sualin mukni' ve makul cevabıdır.
+
+== 4130 (sonra çevrilecek, ATLA) BEŞİNCİ NÜKTE: "Zaman-ı Fetrette, Resul-i Ekrem Aleyhissalâtü Vesselâm'ın ecdadı, bir din ile mütedeyyin mi idiler?" cevabında, güzel bir hakikat beyan ediliyor.…
+
+@@ 4131
+ALTINCI NÜKTE: "Hazret-i İsmail Aleyhisselâm'dan sonra, Peygamber'in (A.M.) ecdadından peygamber gelmiş midir?" sualine karşı, gayet mühim bir cevabdır.
+
+@@ 4132
+YEDİNCİ NÜKTE: "Resul-i Ekrem Aleyhissalâtü Vesselâm'ın peder ve vâlidesinin ve ceddi Abdülmuttalib'in imanları hakkında en sahih haber hangisidir?" sualine karşı gayet mühim ve makul bir cevabdır.
+
+@@ 4133
+SEKİZİNCİ NÜKTE: "Amcası Ebu Talib'in imanı hakkında esahh olan nedir? Cennet'e girebilir mi?" sualine karşı güzel bir cevabdır.
+
+== 4134 (tekrar; ÇEVRİLMEYECEK) YİRMİDOKUZUNCU MEKTUB
+
+@@ 4135
+"Dokuz Kısım"dır. Yirmidokuz nükte-i mühimme içinde vardır. O dokuz kısım, küçük büyük onyedi risaledir.
+
+## Sonraki bağlam (çevrilmeyecek)
+BİRİNCİ RİSALE OLAN BİRİNCİ KISIM بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]
+اَلْحَمْدُ لِلّٰهِ رَبِّ الْعَالَم۪ينَ ٭ الرَّحْمٰنِ الرَّح۪يمِ ٭ مَالِكِ يَوْمِ الدّ۪ينِ ٭ اِيَّاكَ نَعْبُدُ وَاِيَّاكَ نَسْتَع۪ينُ ٭ اِهْدِنَا الصِّرَاطَ الْمُسْتَق۪يمَ ٭ صِرَاطَ الَّذ۪ينَ اَنْعَمْتَ عَلَيْهِمْ ٭ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَ لَا الضَّٓالّ۪ينَ ٭ [Meali: “Rahmân ve rahîm olan A

@@ -1,0 +1,401 @@
+# PARÇA lemalar_003 — Lem'alar (sayfa 29–42)
+
+## Terimler (bu parçada geçenler; bağlayıcı)
+rahman → 慈悲あまねく御方（ラフマーン）
+kerim → 寛大なる御方  ※Kur'an-ı Kerim'de 尊き
+hafiz → 守護し給う御方  ※Allah'ın ismi Hafîz; hâfız (şahıs): クルアーン暗誦者; unvan 「ハーフズ・アリ」
+musemma → 御名の主  ※isim için 名指されるもの
+lafza i celal → 「アッラー」という威厳ある御名
+sifat → 属性  ※Allah için 御属性
+celal → 威厳（ジャラール）  ※cemal ile karşıt kullanımda
+kemal → 完全性  ※kemal-i intizam: 完全なる秩序; kemalât: 諸々の完成・完全性
+hasmet → 荘厳さ
+kudret → 御力  ※insan/mahluk için 力
+ilm i muhit → 万物を包む御知識
+hikmet i ilahiye → アッラーの叡智
+hikmet → 叡智  ※felsefe/tabiî ilim manasında 哲学・学問; "hikmet-i beşeriye" 人間の哲学
+ihsan → 恵与  ※tasavvuf bağlamında 善美（イフサーン）
+rahmet → 慈悲
+sefkat → 慈愛
+merhamet → 憐れみ
+izn i ilahi → アッラーのお許し
+kader → 定命（カダル）
+cuz i ihtiyari → 限られた自由意志
+sikke → 刻印
+hatem → 封印
+kuran i hakim → 英知に満ちたクルアーン
+kur an i mu ciz → 奇跡の語りなるクルアーン  ※Kur'an-ı Mu'ciz-ül Beyan
+i caz → 奇跡性（イウジャーズ）  ※i'caz 模倣を許さぬ奇跡性; îcaz (kısalık) ise 簡潔さ
+ayet i kerime → 尊き御言葉（アーヤ）
+ayet → 御言葉（アーヤ）  ※Kur'an âyeti; kevnî delil manasında 徴; sayı verirken 節
+ayat → 御言葉・徴
+sure → 章  ※sure adı §7
+tefsir → 解釈（タフスィール）  ※eser için 注釈書
+belagat → 修辞の妙（バラーガ）  ※ilm-i belâgat 修辞学
+resul i ekrem → 最も高貴なる使徒
+muhammed i arabi → アラビアの人ムハンマド
+peygamber → 預言者
+resul → 使徒
+nubuvvet → 預言者性
+sahabe → 教友（サハーバ）
+hulefa yi rasidin → 正統カリフ
+ashab i suffe → スッファの人々
+hadis i serif → 尊きハディース
+hadis → ハディース
+ummet → 共同体（ウンマ）
+ictihad → 独自の法解釈の努力（イジュティハード）
+takva → 敬畏（タクワー）
+namaz → 礼拝
+dua → 祈願  ※du'a
+teslim → 帰順  ※silah/evrak teslimi vb. ise bağlama göre
+sena → 賛辞
+zikir → 唱念（ズィクル）  ※"söz etme" manasında 言及
+fikir → 思索・考え
+ibadet → 崇拝行為（イバーダ）
+iman → 信仰（イーマーン）  ※parantez yalnız ilk geçişte
+hakaik i kuraniye → クルアーンの諸真理
+hakikat → 真理  ※bir şeyin iç yüzü manasında 真実相・実相
+hakaik → 諸真理
+kafir → 不信仰者
+munafik → 偽信者
+hidayet → 導き
+gaflet → 無自覚（ガフラ）  ※アッラーを忘れた状態
+hasir → 復活（ハシュル）  ※haşr-i cismanî 肉体の復活, haşr-i a'zam 最大の復活
+kiyamet → 終末（キヤーマ）  ※kıyamet günü 復活の日
+hesab → 清算  ※âhiret hesabı
+sirat → スィラートの橋
+sirat i mustakim → 真っすぐな道
+ahiret → 来世
+cin → ジン
+gayb → 不可視（ガイブ）  ※gaybî 不可視界よりの
+dunya → 現世  ※yerküre/âlem manasında 世界
+ebed ul abad → 永劫
+alem → 世界
+esbab → 諸原因  ※sebeb 原因
+devr → 循環と無限遡及  ※kelâm terimi devr ve teselsül
+mana yi isari → 示唆的意味
+yakin → 確信  ※mekân/zaman yakınlığına dikkat
+ahirzaman → 終末の世
+nefis → ナフス（自我）  ※bölümde ilk geçişten sonra ナフス; "nefsinde/nefs-i emirde" gibi deyimlere dikkat
+kalb → 心  ※organ ise 心臓
+ruh → 魂  ※霊魂; "Ruh-ul Kudüs" 聖なる霊
+sirr i → 秘義  ※latife olarak sır: 秘奥（スィッル）
+fakr → 貧しさ（欠乏）
+ihlas → 至誠（イフラース）
+haset → 妬み
+siddik → 誠実なる  ※(R.A.) lakabı: スィッディーク
+izzet → 尊厳
+kanaat → 足るを知ること  ※kanaat-ı kat'iye ise 確信
+iktisad → 節度・倹約
+gunah → 罪
+nev i beser → 人類
+halife i arz → 代理者（ハリーファ）  ※siyasî: カリフ
+velayet → 聖者性（ワラーヤ）
+gavs i azam → 最大の救援者（ガウス・アーザム）  ※Abdülkadir Geylanî
+gavs → 救援者（ガウス）
+keramet → 聖者の奇瑞（カラーマ）
+keramet i gavsiye → ガウスの奇瑞
+ebced → アブジャド数価
+cifir → ジフル（文字の数秘学）
+tevafuk → 符合（タワーフク）
+isaret i gaybiye → 不可視界よりの示唆
+ihbar i gaybi → 不可視事の告知
+ehl i iman → 信仰の徒
+ehl i tahkik → 究明の学徒
+ehl i dunya → 現世の徒
+nasara → キリスト教徒
+yahudi → ユダヤ教徒
+mecusi → マギ教徒
+alem i islam → イスラーム世界
+nur talebe → ヌールの学徒
+risale → 論考
+said → サイード
+ustad → 師  ※hitapta わが師よ／師; Üstadımız われらの師
+soz → 言葉  ※Yirminci Söz: 第二十の言葉
+mektub → 書簡  ※Yirminci Mektub: 第二十の書簡; sıradan mektup: 手紙
+lem alar → 『閃光集』
+lem a → 閃光  ※Otuzuncu Lem'a: 第三十の閃光
+sikke i tasdik i gaybi → 『不可視界よりの承認の刻印』
+lemaat → 『閃耀（レメアート）』
+hizmet i kuraniye → クルアーンへの奉仕
+hizmet → 奉仕
+hulusi → フルースィ
+lutfi → リュトフィ
+abdulmecid → アブドゥルメジド
+bekir → ベキル
+galib → ガーリプ
+seyh → シェイフ  ※Arap/klasik: シャイフ
+bey → ベイ
+pasa → パシャ
+imam i ali → アリー  ※İmam-ı Ali: イマーム・アリー
+buhari → ブハーリー
+tirmizi → ティルミズィー
+ebu bekir → アブー・バクル
+omer → ウマル  ※sahabe; Türk şahıs オメル
+osman → ウスマーン  ※sahabe; Türk şahıs オスマン
+hasan → ハサン
+isa → イーサー
+lokman → ルクマーン
+tevrat → 律法の書（タウラー）
+incil → 福音書（インジール）
+isparta → ウスパルタ
+barla → バルラ
+egirdir → エイルディル
+van → ヴァン
+mekke → マッカ
+kabe → カアバ
+ceziret ul arab → アラビア半島
+bedir → バドル
+uhud → ウフド
+halk partisi → 人民党
+kure i arz → 地球
+ruy i zemin → 地表
+hakim → 英明なる御方（ハキーム）  ※Hakîm (hikmet sahibi); Hâkim (hükmeden) ise 統治者・裁定者; mahkeme hâkimi 裁判官; felsefeci "hakîm/hükema" 哲人
+rahim → 慈愛深き御方（ラヒーム）
+kadir → 全能なる御方  ※Kadîr; Leyle-i Kadir ayrıdır
+latif → 精妙なる御方  ※Allah'ın ismi Latîf; sıfat ise 麗しい・精妙な
+ism i → 御名  ※İsm-i Rahman: 「慈悲あまねく御方」の御名
+vesvese → 囁き（ワスワサ）・疑念
+icad → 存在を与えること
+hak → 真理・権利・正当  ※bağlama göre; ihkak-ı hak 権利の実現
+vucud → 存在  ※beden manasında 身体
+bereket → 祝福（バラカ）
+vesselam → 平安あれ（ワッサラーム）
+musned → 『ムスナド』
+mazhar → 顕れの場
+ziya → 光輝  ※nur'dan ayrı
+kesret → 多
+
+## Önceki bağlam (çevrilmeyecek)
+MÜHİM BİR SUAL:
+Fahr-ül Âlemîn ve Habib-i Rabb-ül Âlemîn Hazret-i Resul-i Ekrem Aleyhissalâtü Vesselâm'ın Sahabelerinin, müşrikîne karşı Uhud'un nihayetinde ve Huneyn'in bidayetinde mağlubiyetinin hikmeti nedir?
+ELCEVAB:
+
+## BİRİMLER
+
+@@ 151
+Müşrikler içinde, o zamanda saff-ı Sahabede bulunan ekâbir-i Sahabeye istikbalde mukabil gelecek Hazret-i Hâlid gibi çok zâtlar bulunduğundan, şanlı ve şerefli olan istikballeri nokta-i nazarında bütün bütün izzetlerini kırmamak için, hikmet-i İlahiye, hasenat-ı istikbaliyelerinin bir mükâfat-ı muaccelesi olarak mazide onlara vermiş, bütün bütün izzetlerini kırmamış. Demek mazideki Sahabeler, müstakbeldeki Sahabelere karşı mağlub olmuşlar. Tâ o müstakbel Sahabeler, berk-i süyuf korkusuyla değil, belki bârika-i hakikat şevkiyle İslâmiyete girsin ve o şehamet-i fıtriyeleri çok zillet çekmesin.
+
+== 152 (tekrar; ÇEVRİLMEYECEK) ÜÇÜNCÜSÜ:
+
+@@ 153
+⟦A1: لَا تَخَافُونَ⟧ kaydıyla ihbar ediyor ki: "Sizler emniyet-i mutlaka içinde Kâ'beyi tavaf edeceksiniz." Halbuki Ceziret-ül Arab'daki ⟦P30⟧ bedevi akvam, çoğu düşman olmakla beraber, Mekke etrafı ve Kureyş kabîlesi kısm-ı a'zamı düşman iken, yakın bir zamanda hiç havf hissedilmezken Kâ'beyi tavaf edeceksiniz ihbarıyla Ceziret-ül Arab'ı itaat altına ve bütün Kureyş'i İslâmiyet içine ve emniyet-i tâmme vaz'edilmesine, delalet ve ihbar eder. Aynen haber verdiği gibi vukua gelmiştir.
+
+== 154 (tekrar; ÇEVRİLMEYECEK) DÖRDÜNCÜSÜ:
+
+@@ 155
+⟦A1: هُوَ الَّذ۪ٓى اَرْسَلَ رَسُولَهُ بِالْهُدٰى وَ د۪ينِ الْحَقِّ لِيُظْهِرَهُ عَلَى الدّ۪ينِ كُلِّه۪⟧ [Meali: "Bütün dinlere üstün kılmak üzere Resulünü hidayet ve hak din ile gönderen Odur." Fetih Sûresi, 48:28.]
+
+@@ 156
+Kemal-i kat'iyyetle ihbar ediyor ki: "Resul-i Ekrem Aleyhissalâtü Vesselâm'ın getirdiği din, umum dinlere galebe çalacak." Halbuki o zamanda yüzer milyon tebaası bulunan Nasara ve Yahudi ve Mecusi dinleri ve Roma, Çin ve İran hükûmeti gibi yüzer milyon tebaası bulunan cihangir devletlerin edyan-ı resmîleri iken, kendi küçük kabîlesine karşı tam galebe edemeyen bir vaziyette bulunan Muhammed-i Arabî Aleyhissalâtü Vesselâm'ın getirdiği din, umum dinlere galib ve umum devletlere muzaffer olacağını ihbar ediyor. Hem gayet vuzuh ve kat'iyyetle ihbar ediyor. İstikbal, o haber-i gaybîyi, Bahr-i Muhit-i Şarkî'den Bahr-i Muhit-i Garbî'ye kadar İslâm kılıncının uzamasıyla tasdik etmiştir.
+
+== 157 (tekrar; ÇEVRİLMEYECEK) BEŞİNCİSİ:
+
+@@ 158
+⟦A1: مُحَمَّدٌ رَسُولُ اللّٰهِ وَالَّذ۪ينَ مَعَهُٓ اَشِدَّٓاءُ عَلَى الْكُفَّارِ رُحَمَٓاءُ بَيْنَهُمْ تَرٰيهُمْ رُكَّعًا سُجَّدًا⟧ [Meali: "Muhammed Allahın Resulüdür. Onunla beraber olanlar da kâfirlere karşı şiddetli, kendi aralarında ise pek merhametlidirler. Sen onların rükû ve secde ettiklerini görürsün." Fetih Sûresi, 48:29.] ilâ âhir... Şu âyetin başı, Sahabelerin Enbiyadan sonra nev'-i beşer içinde en mümtaz olduklarına sebeb olan secaya-yı âliye ve mezaya-yı galiyeyi haber vermekle, mana-yı sarihiyle; tabakat-ı Sahabenin istikbalde muttasıf oldukları ayrı ayrı mümtaz has sıfatlarını ifade etmekle beraber, mana-yı işarîsiyle; ehl-i tahkikçe vefat-ı Nebevîden sonra makamına geçecek Hulefa-yı Raşidîn'e hilafet tertibi ile işaret edip her birisinin en meşhur medar-ı imtiyazları olan sıfât-ı hâssayı dahi haber veriyor. Şöyle ki:
+
+@@ 159
+⟦A1: وَالَّذ۪ينَ مَعَهُٓ⟧ [Meali: "Onunla beraber olanlar..." Fetih Sûresi, 48:29.] maiyet-i mahsusa ve sohbet-i hâssa ile ve en evvel vefat ederek yine maiyetine girmekle meşhur ve mümtaz olan Hazret-i Sıddık'ı gösterdiği gibi, ⟦A2: اَشِدَّٓاءُ عَلَى الْكُفَّارِ⟧ [Meali: "Kâfirlere karşı şiddetli..." Fetih Sûresi, 48:29.] ile istikbalde Küre-i Arz'ın devletlerini fütuhatıyla titretecek ve adaletiyle zalimlere sâıka gibi şiddet gösterecek olan Hazret-i Ömer'i gösterir. Ve ⟦P31⟧ ⟦A3: رُحَمَٓاءُ بَيْنَهُمْ⟧ [Meali: "Kendi aralarında merhametlidirler." Fetih Sûresi, 48:29.] ile istikbalde en mühim bir fitnenin vukuu hazırlanırken kemal-i merhamet ve şefkatinden İslâmlar içinde kan dökülmemek için ruhunu feda edip teslim-i nefs ederek Kur'an okurken mazlumen şehid olmasını tercih eden Hazret-i Osman'ı da haber verdiği gibi, ⟦A4: تَرٰيهُمْ رُكَّعًا سُجَّدًا يَبْتَغُونَ فَضْلاً مِنَ اللّٰهِ وَ رِضْوَانًا⟧ [Meali: Sen onların rükû ve secde ettiklerini görürsün. Onlar Allahın lûtfunu ve rızasını ararlar. bk. Fetih Sûresi, 48: 29.] saltanat ve hilafete kemal-i liyakat ve kahramanlıkla girdiği halde ve kemal-i zühd ve ibadet ve fakr ve iktisadı ihtiyar eden ve rükû ve sücudda devamı ve kesreti herkesçe musaddak olan Hazret-i Ali'nin (R.A.) istikbaldeki vaziyetini ve o fitneler içindeki harbleriyle mes'ul olmadığını ve niyeti ve matlubu fazl-ı İlahî olduğunu haber veriyor.
+
+== 160 (tekrar; ÇEVRİLMEYECEK) ALTINCISI:
+
+@@ 161
+⟦A1: ذٰلِكَ مَثَلُهُمْ فِى التَّوْرٰيةِ⟧ [Meali: Onların Tevrattaki vasıfları budur. bk. Fetih Sûresi, 48: 29.] fıkrası, iki cihet ile ihbar-ı gaybîdir.
+
+== 162 (tekrar; ÇEVRİLMEYECEK) Birincisi:
+
+@@ 163
+Hazret-i Peygamber Aleyhissalâtü Vesselâm gibi ümmi bir zâta nisbeten gayb hükmünde olan Tevrat'taki evsaf-ı Sahabeyi haber veriyor. Evet Tevrat'ta -Ondokuzuncu Mektub'da beyan edildiği gibi- âhirzamanda gelecek Peygamber'in Sahabeleri hakkında Tevrat'ta bu fıkra var: "Kudsîlerin bayrakları beraberlerindedir." Yani Onun Sahabeleri ehl-i taat ve ibadet ve ehl-i salahat ve velayettirler ki, o vasıfları "kudsîler" yani "mukaddes" tabiriyle ifade etmiştir. Tevrat'ın pek çok ayrı ayrı lisanlara tercüme edilmesi vasıtasıyla o kadar tahrifat olduğu halde, şu Sure-i Feth'in ⟦A1: مَثَلُهُمْ فِى التَّوْرٰيةِ⟧ [Meali: Onların Tevrattaki vasıfları budur. bk. Fetih Sûresi, 48: 29.] hükmünü müteaddid âyâtıyla tasdik ediyor.
+
+@@ 164 [başlık]
+İkinci cihet ihbar-ı gaybî şudur ki:
+
+@@ 165
+⟦A1: مَثَلُهُمْ فِى التَّوْرٰيةِ⟧ [Meali: Onların Tevrattaki vasıfları budur. bk. Fetih Sûresi, 48: 29.] fıkrasıyla ihbar ediyor ki: "Sahabeler ve Tâbiînler, ibadette öyle bir dereceye gelecekler ki, ruhlarındaki nuraniyet, yüzlerinde parlayacak ve cebhelerinde kesret-i sücuddan hasıl olan bir hâtem-i velayet nev'inde alınlarında sikkeler görünecek." Evet istikbal bunu vuzuh ile ve kat'iyyet ile ve parlak bir surette isbat etmiştir. Evet o kadar acib fitneler ve dağdağa-i siyaset içinde, gece ve gündüzde Zeynelâbidîn gibi bin rek'at namaz kılan ve Taus-u Yemenî gibi, kırk sene yatsı abdestiyle sabah namazını eda eden çok mühim pek çok zâtlar, ⟦A2: مَثَلُهُمْ فِى التَّوْرٰيةِ⟧ [Meali: Onların Tevrattaki vasıfları budur. bk. Fetih Sûresi, 48: 29.] sırrını göstermişlerdir.
+
+== 166 (tekrar; ÇEVRİLMEYECEK) YEDİNCİSİ:
+
+== 167 (sonra çevrilecek, ATLA) وَ مَثَلُهُمْ فِى اْلاِنْج۪يلِ كَزَرْعٍ اَخْرَجَ شَطْاَهُ فَاٰزَرَهُ فَاسْتَغْلَظَ فَاسْتَوٰى عَلٰى سُوقِه۪ يُعْجِبُ الزُّرَّاعَ لِيَغ۪يظَ بِهِمُ الْكُفَّارَ  fıkrası, iki cihetle ihbar-ı gaybîdir.…
+
+== 168 (tekrar; ÇEVRİLMEYECEK) Birincisi:
+
+@@ 169
+Nebiyy-i Ümmi'ye nisbeten gayb hükmünde olan, İncil'in Sahabeler hakkındaki ihbarını ihbardır. Evet İncil'de, âhirzamanda gelecek Peygamber'in (A.M.) vasfında ⟦A1: مَعَهُ قَض۪يبٌ مِنْ حَد۪يدٍ وَاُمَّتُهُ كَذٰلِكَ⟧ [Meali: "Onun demirden bir asâsı, yani kılıcı olacak ve onunla savaşacak. Ümmeti de onun gibi olacak." Nebhânî, Hüccetullah alel-Âlemîn: 99:114.] gibi âyetler var. Yani: Hazret-i İsa (A.S.) gibi kılınçsız değil, belki sahib-üs seyf bir peygamber gelecek, cihada memur olacak ve onun sahabeleri dahi, kılınçlı ve cihada memur olacaklardır. O kadîb-i hadîd sahibi, reis-i âlem olacak. Çünki İncil'in bir yerinde der: "Ben gidiyorum, tâ âlemin reisi gelsin." Yani: Âlemin Reisi geliyor. Demek oluyor ki; İncil'in bu iki fıkrasından anlaşılıyor ki: Sahabeler, çendan mebdede az ve zaîf görünecekler. Fakat çekirdekler gibi neşvünema bularak yükselip kalınlaşıp kuvvetleşerek, küffarın gayzlarını onlara yutkundurup boğduracak vakitte, kılınçlarıyla nev'-i beşeri kendilerine müsahhar edip, reisleri olan Peygamber'in (A.M.) ise, âleme reis olduğunu isbat edecekler. Aynen şu Sure-i Feth'in âyetinin mealini ifade ediyor.
+
+== 170 (tekrar; ÇEVRİLMEYECEK) İkinci Vecih:
+
+@@ 171
+Şu fıkra ihbar ediyor ki: Sahabeler çendan azlığından ve za'fından Sulh-u Hudeybiye'yi kabul etmişler; elbette, her halde az bir zamandan sonra sür'aten öyle bir inkişaf ve ihtişam ve kuvvet kesbedecekler ki, rûy-i zemin tarlasında dest-i kudretle ekilen nev'-i beşerin o zamanda gafletleri cihetiyle kısa, kuvvetsiz, nâkıs, bereketsiz sünbüllerine nisbeten gayet yüksek ve kuvvetli ve meyvedar ve bereketli bir surette çoğalacaklar ve kuvvet bulacaklar ve haşmetli hükûmetleri gıbtadan, hasedden ve kıskançlıktan gelen bir gayz içinde bırakacaklar. Evet istikbal, bu ihbar-ı gaybîyi çok parlak bir surette göstermiştir.
+
+@@ 172
+Şu ihbarda hafî bir îma daha var ki: Sahabeyi tavsifat-ı mühimme ile sena ederken, en büyük bir mükâfatın va'di, makamca lâzım geldiği halde, ⟦A1: مَغْفِرَةً⟧ kelimesiyle işaret ediyor ki: İstikbalde Sahabeler içinde fitneler ⟦P33⟧ vasıtasıyla mühim kusurlar olacak. Çünki mağfiret, kusurun vukuuna delalet eder. Ve o zamanda Sahabeler nazarında en mühim matlub ve en yüksek ihsan, "mağfiret" olacak ve en büyük mükâfat ise; afv ile, mücazat etmemektir.
+
+@@ 173
+⟦A1: مَغْفِرَةً⟧ kelimesi, nasıl bu latif îmayı gösteriyor. Öyle de Surenin başındaki ⟦A2: لِيَغْفِرَلَكَ اللّٰهُ مَا تَقَدَّمَ مِنْ ذَنْبِكَ وَمَا تَاَخَّرَ⟧ [Meali: "Tâ ki, Allah senin geçmiş ve gelecek günahlarını bağışlasın." Fetih Sûresi, 48:2.] cümlesiyle münasebetdardır. Surenin başı, hakikî günahlardan mağfiret değil; çünki ismet var, günah yok. Belki makam-ı nübüvvete lâyık bir mana ile Peygamber'e müjde-i mağfiret ve âhirinde Sahabelere mağfiret ile müjde etmekle, o îmaya bir letafet daha katar.
+
+@@ 174
+İşte âhir-i Feth'in mezkûr üç âyeti, on vücuh-u i'cazından yalnız ihbar-ı gaybî vechinin çok vücuhundan yalnız yedi vechini bahsettik. Cüz'-i ihtiyarî ve kadere dair Yirmialtıncı Söz'ün âhirinde, şu âhirki âyetin hurufatının vaziyetindeki mühim bir lem'a-i i'caza işaret edilmiştir. Bu âhirki âyet, cümleleriyle Sahabeye baktığı gibi, kayıdlarıyla dahi yine Sahabenin ahvaline bakıyor. Ve elfazıyla, Sahabenin evsafını ifade ettikleri gibi, hurufatıyla ve o âyetteki hurufatın tekerrür-ü adediyle yine Ashab-ı Bedir, Uhud, Huneyn, Suffe, Rıdvan gibi tabakat-ı meşhure-i Sahabede bulunan zâtlara işaret ettikleri gibi, ilm-i cifrin bir nev'i ve bir anahtarı olan tevafuk cihetiyle ve ebced hesabıyla daha çok esrarı ifade ediyor.
+
+== 175 (sonra çevrilecek, ATLA) سُبْحَانَكَ لَا عِلْمَ لَنَٓا اِلَّا مَا عَلَّمْتَنَٓا اِنَّكَ اَنْتَ الْعَل۪يمُ الْحَك۪يمُ …
+
+@@ 177
+Sure-i Feth'in âhirindeki âyetin mana-yı işarîsiyle verdiği ihbar-ı gaybî münasebetiyle; gelecek âyette aynı haber, aynı mana-yı işarî ile verdiği münasebetle bir nebze ondan bahsedilecek.
+
+@@ 178 [başlık]
+BİR TETİMME
+
+@@ 179
+⟦A1: وَلَهَدَيْنَاهُمْ صِرَاطًا مُسْتَق۪يمًا وَمَنْ يُطِعِ اللّٰهَ وَ الرَّسُولَ فَاُولٰٓئِكَ مَعَ الَّذ۪ينَ اَنْعَمَ اللّٰهُ عَلَيْهِمْ مِنَ النَّبِيّ۪ينَ وَ الصِّدّ۪يق۪ينَ وَ الشُّهَدَٓاءِ وَ الصَّالِح۪ينَ وَ حَسُنَ اُولٰٓئِكَ رَف۪يقًا⟧ [Meali: "Muhakkak onları doğru yola ilettik. Her kim Allaha ve Peygambere itaat ederse, işte onlar, Al-lahın kendilerine pek büyük nimetler bağışladığı peygamberler, sıddıklar, şehidler ve salih kimselerle beraberdirler. Ne güzel arkadaştır onlar!" Nisâ Sûresi, 4:68-69.]
+
+@@ 180
+Bu âyetin beyanında binler nüktelerinden "İki Nükte"ye işaret edeceğiz.
+
+== 181 (tekrar; ÇEVRİLMEYECEK) BİRİNCİ NÜKTE:
+
+@@ 182
+Kur'an-ı Mu'ciz-ül Beyan mefahimiyle, mana-yı sarihiyle ifade-i hakaik ettiği gibi; üslûblarıyla, hey'atıyla çok maânî-i işariyeyi dahi ifade ediyor. Her bir âyetin çok tabaka-i manaları var. Kur'an, ilm-i muhitten geldiği için, bütün manaları murad olabilir. İnsanın cüz'î fikri ve şahsî iradesiyle olan kelâmlar gibi, bir iki manaya inhisar etmez.
+
+@@ 183
+İşte bu sırra binaen âyât-ı Kur'aniyenin ehl-i tefsir tarafından hadsiz hakaikı beyan edilmiş. Müfessirînin beyan etmediği daha çok hakaikı var. Ve bilhâssa hurufatında ve mana-yı sarihinden başka, işaratında çok ulûm-u mühimme vardır.
+
+== 184 (tekrar; ÇEVRİLMEYECEK) İKİNCİ NÜKTE:
+
+@@ 185
+İşte bu âyet-i kerime ⟦A1: مِنَ النَّبِيّ۪ينَ وَ الصِّدّ۪يق۪ينَ وَ الشُّهَدَٓاءِ وَ الصَّالِح۪ينَ وَ حَسُنَ اُولٰٓئِكَ رَف۪يقًا⟧ [Meali: "Peygamberler, sıddıklar, şehidler ve salih kimseler—ne güzel arkadaştır onlar!" Nisâ Sûresi, 4:69.] tabiriyle, sırat-ı müstakimin ehli ve hakikî niam-ı İlahiyeye mazhar, nev'-i beşerdeki taife-i Enbiya ve kafile-i Sıddıkîn ve cemaat-ı şüheda ve esnaf-ı sâlihîn ve enva'-ı tâbiînin bulunduklarını ifade etmekle beraber, âlem-i İslâmiyette o beş kısmın en mükemmelini dahi ayrıca sarahaten gösterdikten sonra o beş kısmın imamları ve baştaki rüesalarını sıfât-ı meşhureleriyle zikretmekle onlara delalet edip ifade ettiği gibi, ihbar-ı gayb nev'inden bir lem'a-i i'caz ile o taifelerin istikbaldeki reislerinin vaziyetlerini bir vecihle tayin ediyor. Evet ⟦A2: مِنَ النَّبِيّ۪ينَ⟧ nasılki sarahatle Hazret-i Peygamber Aleyhissalâtü Vesselâm'a bakıyor.
+
+@@ 186
+⟦A1: وَالصِّدّ۪يق۪ينَ⟧ fıkrasıyla Ebu Bekir-is Sıddık'a bakıyor. Hem Peygamber Aleyhissalâtü Vesselâm'dan sonra ikinci olduğuna ve en evvel yerine geçeceğine ve "Sıddık" ismi, ümmetçe ona ünvan-ı mahsus ve sıddıkînlerin başında görüneceğine işaret ettiği gibi;
+
+@@ 187
+⟦A1: وَالشُّهَدَٓاءِ⟧ kelimesiyle Hazret-i Ömer, Hazret-i Osman, Hazret-i Ali Rıdvanullahi Aleyhim Ecmaîn'i üçünü beraber ifade ediyor. Hem üçü Sıddık'tan sonra nübüvvetin hilafetine mazhar olacaklarını ve üçü de şehid olacaklarını, fazilet-i şehadetleri de sair fezaillerine ilâve edileceğini işaret ve gaybî bir surette ifade ediyor.
+
+@@ 188
+⟦A1: وَالصَّالِح۪ينَ⟧ kelimesiyle Ashab-ı Suffe, Bedir, Rıdvan gibi mümtaz zevata işaret ederek ⟦A2: وَ حَسُنَ اُولٰٓئِكَ رَف۪يقًا⟧ [Meali: "Muhakkak onları doğru yola ilettik. Her kim Allaha ve Peygambere itaat ederse, işte onlar, Al-lahın kendilerine pek büyük nimetler bağışladığı peygamberler, sıddıklar, şehidler ve salih kimselerle beraberdirler. Ne güzel arkadaştır onlar!" Nisâ Sûresi, 4:68-69.] ⟦P35⟧ cümlesiyle mana-yı sarihiyle onların ittibaına teşvik ve Tâbiînlerdeki tebaiyeti çok müşerref ve güzel göstermekle, mana-yı işarîsiyle hulefa-i erbaanın beşincisi olarak ve ⟦A3: اِنَّ الْخِلَافَةَ بَعْد۪ى ثَلَاثُونَ سَنَةً⟧ [Meali: "Hilâfet benden sonra otuz sene devam edecek, ondan sonra saltanat şekline girecektir." el-Münâviî, Feyzül-Kadîr: c.3 s.509; İbnu Abdilber, et-Temhîd: c.8 s.67. Ayrıca bk.: Tirmizî, Fiten: 48; Müsned, 5:220, 221; el-Elbânî, Sahîhu Câmius-Sağîr, no: 3336.] hadîs-i şerifin hükmünü tasdik ettiren müddet-i hilafeti azlığıyla beraber kıymetini azîm göstermek için o mana-yı işarîsiyle Hazret-i Hasan Radıyallahü Anh'ı gösterir.
+
+== 189 (tekrar; ÇEVRİLMEYECEK) Elhasıl:
+
+@@ 190
+Sure-i Feth'in âhirki âyeti, hulefa-i erbaaya baktığı gibi, bu âyet dahi teyiden, ihbar-ı gayb nev'inden onların istikbaldeki vaziyetlerine kısmen işaret suretiyle bakar. İşte Kur'anın enva'-ı i'cazından olan ihbar-ı gayb nev'inin lemaat-ı i'caziyesi âyât-ı Kur'aniyede o kadar çoktur ki, hasra gelmez. Ehl-i zahirin kırk elli âyete hasretmeleri, nazar-ı zahirî iledir. Hakikatta ise binden geçer. Bazan bir âyette dört beş vecihle ihbar-ı gaybî bulunur.
+
+== 191 (tekrar; ÇEVRİLMEYECEK) رَبَّنَا لَا تُؤَاخِذْنَٓا اِنْ نَس۪ينَٓا اَوْ اَخْطَاْنَا 
+
+== 192 (sonra çevrilecek, ATLA) سُبْحَانَكَ لَا عِلْمَ لَنَٓا اِلَّا مَا عَلَّمْتَنَٓا اِنَّكَ اَنْتَ الْعَل۪يمُ الْحَك۪يمُ …
+
+@@ 194 [başlık]
+BU TETİMMEYE İKİNCİ BİR İZAH
+
+@@ 195
+{(*): Kardeşlerim her ikisini faydalı bulmasından, iki izahı beraber kaydetmişler; yoksa biri kâfi idi.}
+
+@@ 196
+Şu âhir-i Feth'in işaret-i gaybiyesini teyid eden, hem Fatiha-i Şerife'deki sırat-ı müstakim ehli ve ⟦A1: صِرَاطَ الَّذ۪ينَ اَنْعَمْتَ عَلَيْهِمْ⟧ [Meali: "Kendilerine nimet ve ihsanda bulunduğun peygamberlerinin ve onlara tâbi olan sâlih kullarının yolu." Fâtiha Sûresi, 1:7.] âyetindeki murad kimler olduğunu beyan eden, hem ebed-ül âbâdın pek uzun yolunda en nuranî, ünsiyetli, kesretli, cazibedar bir kafile-i rüfekayı gösteren ve ehl-i iman ve ashab-ı şuuru şiddetle o kafileye tebaiyet noktasında iltihak ve refakata mu'cizane sevkeden şu âyet ⟦A2: فَاُولٰٓئِكَ مَعَ الَّذ۪ينَ اَنْعَمَ اللّٰهُ عَلَيْهِمْ مِنَ النَّبِيّ۪ينَ وَ الصِّدّ۪يق۪ينَ وَ الشُّهَدَٓاءِ وَ الصَّالِح۪ينَ وَ حَسُنَ اُولٰٓئِكَ رَف۪يقًا⟧ [Meali: "Muhakkak onları doğru yola ilettik. Her kim Allaha ve Peygambere itaat ederse, işte onlar, Al-lahın kendilerine pek büyük nimetler bağışladığı peygamberler, sıddıklar, şehidler ve salih kimselerle beraberdirler. Ne güzel arkadaştır onlar!" Nisâ Sûresi, 4:68-69.] yine âhir-i Feth'in âhirki âyeti gibi İlm-i Belâgat'ta "maariz-ül kelâm" ⟦P36⟧ ve "müstetbeat-üt terakib" tabir edilen mana-yı maksuddan başka işarî ve remzî manalarla hulefa-i erbaa ve beşinci halife olan Hazret-i Hasan'a (R.A.) işaret ediyor. Gaybî umûrdan birkaç cihette haber veriyor. Şöyle ki:
+~~ (bu parçadaki @@ 179 ile kısmen aynı; ortak kısımların çevirisi aynı olsun)
+
+@@ 197
+Nasılki şu âyet, mana-yı sarihi ile nev'-i beşerde niam-ı âliye-i İlahiyeye mazhar olan ehl-i sırat-ı müstakim olan kafile-i enbiya ve taife-i sıddıkîn ve cemaat-ı şüheda ve enva'-ı sâlihîn ve sınıf-ı tâbiîn; "muhsinîn" olduğunu ifade ettiği gibi, âlem-i İslâmda dahi o taifelerin en ekmeli ve en efdali bulunduğunu ve Nebiyy-i Âhirzaman'ın sırr-ı veraset-i nübüvvetten teselsül eden taife-i verese-i enbiya ve Sıddık-ı Ekber'in maden-i sıddıkıyetinden teselsül eden kafile-i Sıddıkîn ve hulefa-yı selâsenin şehadet mertebesiyle merbut bulunan kafile-i şüheda, ⟦A1: وَ الَّذ۪ينَ اٰمَنُوا وَ عَمِلُوا الصَّالِحَاتِ⟧ [Meali: "İman eden ve güzel işler yapanlar." Bakara Sûresi, 2:82.] sırrıyla bağlanan cemaat-ı sâlihîn ve ⟦A2: اِنْ كُنْتُمْ تُحِبُّونَ اللّٰهَ فَاتَّبِعُون۪ى يُحْبِبْكُمُ اللّٰهُ⟧ [Meali: "De ki: Eğer Allahı seviyorsanız bana uyun ki Allah da sizi sevsin." Âl-i İmrân Sûresi, 3:31.] sırrını imtisal eden ve Sahabelerin ve Hulefa-yı Raşidîn'in refakatinde giden esnaf-ı tâbiîni ihbar-ı gaybî nev'inden gösterdiği gibi, ⟦A3: وَالصِّدّ۪يق۪ينَ⟧ kelimesiyle mana-yı işarî cihetinde Resul-i Ekrem Aleyhissalâtü Vesselâm'dan sonra makamına geçecek ve halifesi olacak ve ümmetçe "Sıddık" ünvanıyla şöhret bulacak ve sıddıkîn kafilesinin reisi olacak Hazret-i Ebu Bekir-is Sıddık'ı ihbar ediyor.
+
+@@ 198
+⟦A1: وَالشُّهَدَٓاءِ⟧ kelimesiyle Hulefa-yı Raşidîn'den üçünün şehadetini haber veriyor ve Sıddık'tan sonra üç şehid, halife olacaklar. Çünki "şüheda" cem'dir. Cem'in ekalli üçtür. Demek Hazret-i Ömer, Hazret-i Osman, Hazret-i Ali (Radıyallahü Anhüm) Sıddık'tan sonra riyaset-i İslâmiyete geçecekler ve şehid olacaklar. Aynı haber-i gaybî vukubulmuştur. Hem ⟦A2: وَالصَّالِح۪ينَ⟧ kaydıyla Ehl-i Suffe gibi taat ve ibadette Tevrat'ın senasına mazhar olmuş ehl-i salahat ve takva ve ibadet, istikbalde kesretle bulunacağını ihbar etmekle beraber, ⟦A3: وَ حَسُنَ اُولٰٓئِكَ رَف۪يقًا⟧ [Meali: "Muhakkak onları doğru yola ilettik. Her kim Allaha ve Peygambere itaat ederse, işte onlar, Al-lahın kendilerine pek büyük nimetler bağışladığı peygamberler, sıddıklar, şehidler ve salih kimselerle beraberdirler. Ne güzel arkadaştır onlar!" Nisâ Sûresi, 4:68-69.] cümlesi; Sahabeye, ⟦P37⟧ ilim ve amelde refakat ve tebaiyet eden Tâbiînlerin tebaiyetini tahsin etmekle, ebed yolunda o dört kafilenin refakatlarını hasen ve güzel göstermekle beraber; Hazret-i Hasan'ın (R.A.) birkaç ay gibi kısacık müddet-i hilafeti, çendan az idi. Fakat ⟦A4: اِنَّ الْخِلَافَةَ بَعْد۪ى ثَلَاثُونَ سَنَةً⟧ [Meali: "Hilâfet benden sonra otuz sene devam edecek, ondan sonra saltanat şekline girecektir." el-Münâviî, Feyzül-Kadîr: c.3 s.509; İbnu Abdilber, et-Temhîd: c.8 s.67. Ayrıca bk.: Tirmizî, Fiten: 48; Müsned, 5:220, 221; el-Elbânî, Sahîhu Câmius-Sağîr, no: 3336.] hükmüyle ve o ihbar-ı gaybiye-i Nebeviyenin tasdiki ile ve ⟦A5: اِنَّ ابْن۪ى حَسَنٌ هٰذَا سَيِّدٌ سَيُصْلِحُ اللّٰهُ بِهِ بَيْنَ فِئَتَيْنِ عَظ۪يمَتَيْنِ⟧ [Meali: "Şu benim oğlum Hasan, seyyiddir. Allah onun vasıtasıyla Müslümanların iki büyük ordusunu barıştıracaktır." Buharî, Fiten: 20; Tirmizî, Menâkıb: 25; Nesâî, Cuma: 27; Müsned, 5:38, 44,49, 51.] hadîsindeki mu'cizane ihbar-ı gaybi-yi Nebevîyi tasdik eden; ve iki büyük ordu, iki cemaat-ı azîme-i İslâmiyenin musalahasını temin eden ve nizaı ortalarından kaldıran Hazret-i Hasan'ın (R.A.) kısacık müddet-i hilafetini ehemmiyetli gösterip, hulefa-i erbaaya bir beşinci halife göstermek için, ihbar-ı gaybî nev'inden mana-yı işarîsiyle ve ⟦A6: وَ حَسُنَ اُولٰٓئِكَ رَف۪يقًا⟧ [Meali: "Muhakkak onları doğru yola ilettik. Her kim Allaha ve Peygambere itaat ederse, işte onlar, Al-lahın kendilerine pek büyük nimetler bağışladığı peygamberler, sıddıklar, şehidler ve salih kimselerle beraberdirler. Ne güzel arkadaştır onlar!" Nisâ Sûresi, 4:68-69.] kelimesinde beşinci halifenin ismine İlm-i Belâgat'ta "müstetbeat-üt terakib" tabir edilen bir sır ile işaret ediyor.
+
+@@ 199
+İşte mezkûr işarî ihbarlar gibi daha çok sırlar var. Sadedimize gelmediği için şimdilik kapı açılmadı. Kur'an-ı Hakîm'in çok âyâtı var ki, herbir âyet çok vecihlerle ihbar-ı gaybî nev'indendir. Bu nevi ihbarat-ı gaybiye-i Kur'aniye binlerdir.
+
+== 200 (tekrar; ÇEVRİLMEYECEK) رَبَّنَا لَا تُؤَاخِذْنَٓا اِنْ نَس۪ينَٓا اَوْ اَخْطَاْنَا 
+
+== 201 (sonra çevrilecek, ATLA) سُبْحَانَكَ لَا عِلْمَ لَنَٓا اِلَّا مَا عَلَّمْتَنَٓا اِنَّكَ اَنْتَ الْعَل۪يمُ الْحَك۪يمُ …
+
+== 203 (tekrar; ÇEVRİLMEYECEK) Hâtime
+
+@@ 204
+Kur'an-ı Hakîm'in tevafuk cihetinden tezahür eden i'cazî nüktelerinden bir nüktesi şudur ki: Kur'an-ı Hakîm'de İsm-i Allah, Rahman, Rahîm, Rab ve İsm-i Celal yerindeki Hüve'nin mecmuu, dörtbin küsurdur.
+
+== 205 (tekrar; ÇEVRİLMEYECEK) بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ 
+   → بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ［「慈悲あまねく慈愛深きアッラーの御名によって」］
+
+@@ 206
+(Hesab-ı Ebced'in ikinci nev'i ki, huruf-u heca tertibiyledir) o da dörtbin küsur eder. Büyük adedlerde küçük kesirler, tevafuku bozmadığından küçük kesirlerden kat'-ı nazar edildi. Hem ⟦A1: الٓمٓ⟧ [Meali: Bakara Sûresi, 2:1; Âl-i İmran Sûresi, 3:1; Ankebût Sûresi, 29:1; Rûm Sûresi, 30:1; Lokman Sûresi, 31:1; Secde Sûresi, 32:1.] tazammun ettiği iki vav-ı atıf ile beraber ikiyüz seksen küsur eder. Aynen Sure-i El-Bakara'nın ikiyüz seksen küsur İsm-i Celaline ve hem ikiyüz seksen küsur âyâtın adedine tevafuk etmekle beraber, Ebced'in hecaî tarzındaki ikinci hesabıyla, yine dörtbin küsur eder. O da yukarıda zikri geçmiş beş esma-i meşhurenin adedine tevafuk etmekle beraber ⟦A2: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ⟧ [Meali: Rahmân ve Rahîm olan Allahın adıyla.] in kesirlerinden kat'-ı nazar, adedine tevafuk ediyor. Demek bu sırr-ı tevafuka binaen ⟦A3: الٓمٓ⟧ [Meali: Bakara Sûresi, 2:1; Âl-i İmran Sûresi, 3:1; Ankebût Sûresi, 29:1; Rûm Sûresi, 30:1; Lokman Sûresi, 31:1; Secde Sûresi, 32:1.] hem müsemmasını tazammun eden bir isimdir, hem El-Bakara'ya isim, hem Kur'ana isim, hem ikisine muhtasar bir fihriste, hem ikisinin enmuzeci ve hülâsası ve çekirdeği, hem ⟦A4: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ⟧ [Meali: Rahmân ve Rahîm olan Allahın adıyla.] in mücmelidir. Ebced'in meşhur hesabıyla ⟦A5: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ⟧ [Meali: Rahmân ve Rahîm olan Allahın adıyla.] ism-i Rab adedine müsavi olmakla beraber, ⟦A6: الرَّحْمٰنِ الرَّح۪يمِ⟧ [Meali: "Kullarına karşı sınırsız rahmet sahibi olan ve rahmetinin eserleri dünya ve âhireti dolduran Allah." Fatiha Sûresi, 1:3.] deki müşedded ⟦A7: ﴿ر﴾⟧ iki ⟦A8: ﴿ر﴾⟧ sayılsa; o vakit dokuzyüz doksan olup, pek çok esrar-ı mühimmeye medar olup, ondokuz harfiyle ondokuz bin âlemin miftahıdır.
+
+@@ 207
+Kur'an-ı Mu'ciz-ül Beyan'da Lafza-i Celalin tevafukat-ı latifesindendir ki, ⟦P39⟧ bütün Kur'anda sahifenin âhirki satırın yukarı kısmında seksen Lafza-i Celal, birbirine tevafukla baktığı gibi, aşağıki kısımda da aynen seksen Lafza-i Celal, birbirine tevafukla bakar. Tam o âhirki satırın ortasında yine ellibeş Lafza-i Celal, birbiri üstüne düşüp ittihad ederek güya ellibeş Lafza-i Celalden terekküb etmiş bir tek Lafza-i Celaldir. Âhirki satırın başında yalnız ve bazı üç harfli kısa bir kelime fasıla ile yirmibeş tam tevafukla tam ortadaki ellibeşin tam tevafukuna zammedilince seksen tevafuk olup, o satırın nısf-ı evvelindeki seksen tevafuka ve nısf-ı âhirdeki yine seksen tevafuka tevafuk ediyor. Acaba böyle latif, zarif, muntazam, mevzun, i'cazlı bu tevafukat; nüktesiz, hikmetsiz olur mu? Hâşâ, olamaz. Belki o tevafukatın ucuyla mühim bir define açılabilir.
+
+== 208 (tekrar; ÇEVRİLMEYECEK) رَبَّنَا لَا تُؤَاخِذْنَٓا اِنْ نَس۪ينَٓا اَوْ اَخْطَاْنَا 
+
+== 209 (tekrar; ÇEVRİLMEYECEK) سُبْحَانَكَ لَا عِلْمَ لَنَٓا اِلَّا مَا عَلَّمْتَنَٓا اِنَّكَ اَنْتَ الْعَل۪يمُ الْحَك۪يمُ 
+
+== 210 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+
+== 212 (tekrar; ÇEVRİLMEYECEK) Sekizinci Lem'a
+
+@@ 213
+Keramet-i Gavsiye Risalesidir. Sikke-i Tasdik-i Gaybî mecmuasında ve teksir Lem'alar mecmuasında neşredilmiştir.
+
+== 215 (tekrar; ÇEVRİLMEYECEK) Dokuzuncu Lem'a
+
+@@ 216
+Teksir Lem'alar mecmuasında neşredilmiştir.
+
+== 217 (tekrar; ÇEVRİLMEYECEK) Onuncu Lem'a
+
+@@ 218
+Şefkat Tokatları Risalesi ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ⟧ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]
+
+@@ 219
+⟦A1: يَوْمَ تَجِدُ كُلُّ نَفْسٍ مَا عَمِلَتْ مِنْ خَيْرٍ مُحْضَرًا وَمَا عَمِلَتْ مِنْ سُٓوءٍ تَوَدُّ لَوْ اَنَّ بَيْنَهَا وَبَيْنَهُٓ اَمَدًا بَع۪يدًا وَيُحَذِّرُكُمُ اللّٰهُ نَفْسَهُ وَاللّٰهُ رَؤُفٌ بِالْعِبَادِ⟧ [Meali: "Herkes hayır olarak ne işlemiş, kötülük olarak ne işlemişse, kıyamet gününde hepsini önünde hazır bulur. O zaman ister ki, işlediği kötülüklerle kendisi arasında büyük bir mesafe bulunsun. Allah, sizi kendisinden gelecek bir azaptan sakındırıyor. Çünkü Allah kullarına çok şefkatlidir." Âl-i İmrân Sûresi, 3:30.] âyetinin bir sırrını, hizmet-i Kur'aniyede arkadaşlarımın beşeriyet muktezası olarak sehiv ve hatalarının neticesinde yedikleri şefkat tokatlarını beyan etmekle tefsir ediyor. Hizmet-i Kur'aniyenin bir silsile-i kerameti ve o hizmet-i kudsiyenin etrafında izn-i İlahî ile nezaret eden ve himmet ve duasıyla yardım eden Gavs-ı A'zam'ın bir nevi kerameti beyan edilecek. Tâ ki, bu hizmet-i kudsiyede bulunanlar, ciddiyetlerinde, hizmetlerinde sebat etsinler.
+
+@@ 220
+Bu hizmet-i kudsiyenin kerameti üç nevidir:
+
+== 221 (tekrar; ÇEVRİLMEYECEK) Birinci nev'i:
+
+@@ 222
+O hizmeti ihzar etmek ve hâdimlerini o hizmete sevketmek cihetidir.
+
+== 223 (tekrar; ÇEVRİLMEYECEK) İkinci kısım:
+
+@@ 224
+Manileri bertaraf etmek ve muzırların şerrini def'edip, onları tokatlamaktır.
+
+@@ 225
+Bu iki kısmın hâdiseleri çoktur, hem çok uzundur.
+
+@@ 226
+{(*): Meselâ: Halk Partisi, Nur talebelerine verdikleri azab ve sıkıntı ve ihanetlerden, kendileri dünyada daha ziyade cezasını çektiler, aynını gördüler.}
+
+@@ 227
+Başka vakte talikan, en hafif olan üçüncü bir kısımdan bahsedeceğiz.
+
+@@ 228
+Üçüncü kısım şudur ki: Hizmette hâlisen çalışanlara fütur geldiği vakit, şefkatli bir tokat yerler, intibaha gelerek yine o hizmete girerler. Bu kısmın hâdisatı, yüzden fazladır. Yalnız yirmi hâdiseden onüç ondördü şefkatli tokat yemişler, altı yedisi zecr tokatı görmüşler.
+
+== 229 (tekrar; ÇEVRİLMEYECEK) BİRİNCİSİ:
+
+@@ 230
+Bu bîçare Said'dir. Her ne vakit hizmete fütur verir, "neme lâzım" deyip hususî nefsime ait işlerle meşgul olduğum zaman tokat yemişim. Hem de kanaatım geliyor ki; ihmalimden tokat yedim. Çünki hangi maksadım beni iğfale sevketmiş ise, onun aksi ile tokat yerdim. Sair hâlis arkadaşlarımın da yedikleri şefkat tokatları, dikkat ede ede, benim gibi hangi maksad için ihmal etmişse, onun aksiyle şefkat tokatlarını yediklerinden kanaatımız gelmiş ki: O hâdiseler, hizmet-i Kur'aniyenin kerametindendir.
+
+@@ 231
+Meselâ: Bu bîçare Said, Van'da ders-i hakaik-i Kur'aniye ile meşgul olduğum miktarca Şeyh Said hâdisatı zamanında vesveseli hükûmet, hiçbir cihette bana ilişmedi ve ilişemedi. Vakta ki "neme lâzım" dedim, kendi nefsimi düşündüm. Âhiretimi kurtarmak için Erek Dağı'nda harabe mağara gibi bir yere çekildim. O vakit sebebsiz beni aldılar nefyettiler. Burdur'a getirildim. Orada yine hizmet-i Kur'aniyede bulunduğum miktarca, -o vakit menfîlere çok dikkat ediliyordu, her akşam isbat-ı vücud etmekle mükellef oldukları halde- ben ve hâlis talebelerim müstesna kaldık. Ben hiçbir vakit isbat-ı vücuda gitmedim, hükûmeti tanımadım. Oranın valisi, oraya gelen Fevzi Paşa'ya şikayet etmiş. Fevzi Paşa demiş: "Ona ilişmeyiniz, hürmet ediniz!" Bu sözü ona söylettiren, hizmet-i Kur'aniyenin kudsiyetidir. Ne vakit nefsimi kurtarmak, yalnız âhiretimi düşünmek fikri bana galebe etti. Hizmet-i Kur'aniyede muvakkat fütur geldi; aks-i maksadımla tokat yedim. Yani, bir menfadan diğerine (Isparta'ya) gönderildim. Isparta'da yine hizmet başına geçtim. Yirmi gün geçtikten sonra bazı korkak insanların ihtarlarıyla: "Belki bu vaziyeti hükûmet hoş görmeyecek, bir parça teenni etsen, daha iyi olur." dediler. Bende tekrar yalnız kendimi düşünmek hatırası kuvvet buldu. "Aman halklar gelmesin" dedim. Yine o menfadan dahi üçüncü nefy olarak Barla'ya verildim. Barla'da ne vakit bana fütur gelmiş ise, yalnız kendimi düşünmek hatırası kuvvet bulmuş ise, bu ehl-i dünyanın yılanlarından, münafıklarından birisi bana musallat olmuş. Bu sekiz senede seksen hâdiseyi, kendi başımdan geçtiği için hikâye edebilirim. Usandırmamak için kısa kesiyorum.
+
+@@ 232
+Ey kardeşlerim! Başıma gelen şefkat tokatlarını söyledim. Sizlerin de başınıza gelen şefkat tokatlarını, izin verseniz ve helâl etseniz söyleyeceğim. Gücenmeyiniz. Gücenen olursa ismini tasrih etmeyeceğim.
+
+== 233 (tekrar; ÇEVRİLMEYECEK) İKİNCİSİ:
+
+@@ 234
+Öz kardeşim ve en birinci ve yüksek ve fedakâr bir talebem ⟦P42⟧ olan Abdülmecid'in Van'da güzel bir evi vardı. İdaresi yerinde, hem muallim idi. Hizmet-i Kur'aniyenin daha revaçlı bir yeri olan hududa gitmekliğim için arzumun hilafına olarak teşebbüs edenlere, içtihadınca güya menfaatim için iştirak etmedi, re'y vermedi. Güya ben hududa gitseydim, hem hizmet-i Kur'aniye siyasetsiz, safi olmayacak, hem onu Van'dan çıkaracak idiler diye iştirak etmedi. Maksadının aksiyle şefkatli bir tokat yedi. Hem Van'dan, hem o güzel evinden, hem memleketinden ayrıldı; Ergani'ye gitmeye mecbur kaldı.
+
+== 235 (tekrar; ÇEVRİLMEYECEK) ÜÇÜNCÜSÜ:
+
+@@ 236
+Hizmet-i Kur'aniyenin pek mühim bir âzâsı olan Hulusi Bey, Eğirdir'den memlekete gittiği vakit, saadet-i dünyeviyeyi tam zevkettirecek ve temin edecek esbab bulunduğundan, bir derece sırf uhrevî olan hizmet-i Kur'aniyede fütura yüz göstermeğe dair esbab hazırlandı. Çünki hem çoktan görmediği peder ve vâlidesine kavuştu, hem vatanını gördü, hem şerefli, rütbeli bir surette gittiği için dünya ona güldü, güzel göründü. Halbuki hizmet-i Kur'aniyede bulunana; ya dünya ona küsmeli veya o dünyaya küsmeli. Tâ ihlas ile, ciddiyet ile hizmet-i Kur'aniyede bulunsun.
+
+@@ 237
+İşte Hulusi'nin kalbi çendan lâ-yetezelzel idi. Fakat bu vaziyet onu fütura sevkettiğinden şefkatli tokat yedi. Tam bir-iki sene bazı münafıklar ona musallat oldular. Dünyanın lezzetini de kaçırdılar. Hem dünyayı ondan, hem onu dünyadan küstürdüler. O vakit vazife-i maneviyesindeki ciddiyete tam manasıyla sarıldı.
+
+== 238 (tekrar; ÇEVRİLMEYECEK) DÖRDÜNCÜSÜ:
+
+@@ 239
+Muhacir Hâfız Ahmed'dir. O kendisi söylüyor: Evet ben itiraf ediyorum ki: Hizmet-i Kur'aniyede âhiretim nokta-i nazarında içtihadımda hata ettim. Hizmete fütur verecek bir arzuda bulundum. Şefkatli, fakat şiddetli ve keffaretli bir tokat yedim. Şöyle ki: Üstadım yeni icadlara
+
+## Sonraki bağlam (çevrilmeyecek)
+{(*): Yani: Türkçe ezan gibi, şeair-i İslâmiyeye muhalif bid'atlardır.} tarafdar olmadığı için -benim câmiim onun komşusudur; şuhur-u selâse geliyor, câmiimi terketsem hem ben çok sevab kaybediyorum, hem mahalle namazsızlığa alışacak. Yeni usûl yapmazsam menedileceğim. İşte bu içtihada göre- ruhum k
+BEŞİNCİSİ:
