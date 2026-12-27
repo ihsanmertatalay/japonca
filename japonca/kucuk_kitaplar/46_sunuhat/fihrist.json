@@ -1,0 +1,254 @@
+[
+ {
+  "baslik": "閃き",
+  "sayfa": 3,
+  "seviye": 0,
+  "yol": "閃き",
+  "asil_baslik": "Sünuhat"
+ },
+ {
+  "baslik": "閃き",
+  "sayfa": 3,
+  "seviye": 0,
+  "yol": "閃き",
+  "asil_baslik": "Sünuhat"
+ },
+ {
+  "baslik": "著述の趣意",
+  "sayfa": 4,
+  "seviye": 1,
+  "yol": "閃き > 著述の趣意",
+  "asil_baslik": "İfade-i meram"
+ },
+ {
+  "baslik": "殉教者は、みずからを生きている者と知っている",
+  "sayfa": 12,
+  "seviye": 1,
+  "yol": "閃き > 殉教者は、みずからを生きている者と知っている",
+  "asil_baslik": "Şehid kendini hayy bilir."
+ },
+ {
+  "baslik": "第一の文",
+  "sayfa": 13,
+  "seviye": 1,
+  "yol": "閃き > 第一の文",
+  "asil_baslik": "BİRİNCİ CÜMLE"
+ },
+ {
+  "baslik": "第二の文",
+  "sayfa": 17,
+  "seviye": 1,
+  "yol": "閃き > 第二の文",
+  "asil_baslik": "İKİNCİ CÜMLE"
+ },
+ {
+  "baslik": "クルアーンの絶対なる主権",
+  "sayfa": 30,
+  "seviye": 1,
+  "yol": "閃き > クルアーンの絶対なる主権",
+  "asil_baslik": "Kur'anın Hâkimiyet-i Mutlakası"
+ },
+ {
+  "baslik": "夢のなかの演説",
+  "sayfa": 42,
+  "seviye": 1,
+  "yol": "閃き > 夢のなかの演説",
+  "asil_baslik": "RÜ'YADA BİR HİTABE"
+ },
+ {
+  "baslik": "夢の補遺",
+  "sayfa": 58,
+  "seviye": 1,
+  "yol": "閃き > 夢の補遺",
+  "asil_baslik": "RÜ'YANIN ZEYLİ"
+ },
+ {
+  "baslik": "いくつかの箴言",
+  "sayfa": 61,
+  "seviye": 1,
+  "yol": "閃き > いくつかの箴言",
+  "asil_baslik": "BİRKAÇ VECİZELER"
+ },
+ {
+  "baslik": "今より七年前に、わが論考の一つに書き加えた補遺",
+  "sayfa": 63,
+  "seviye": 1,
+  "yol": "閃き > 今より七年前に、わが論考の一つに書き加えた補遺",
+  "asil_baslik": "Bundan yedi sene evvel bir risaleme yazdığım bir zeyldir"
+ },
+ {
+  "baslik": "第一の理由",
+  "sayfa": 64,
+  "seviye": 2,
+  "yol": "閃き > 今より七年前に、わが論考の一つに書き加えた補遺 > 第一の理由",
+  "asil_baslik": "Birinci Sebeb"
+ },
+ {
+  "baslik": "第二の原因",
+  "sayfa": 66,
+  "seviye": 2,
+  "yol": "閃き > 今より七年前に、わが論考の一つに書き加えた補遺 > 第二の原因",
+  "asil_baslik": "İkinci Sebeb"
+ },
+ {
+  "baslik": "曙光",
+  "sayfa": 77,
+  "seviye": 0,
+  "yol": "曙光",
+  "asil_baslik": "Tulûat"
+ },
+ {
+  "baslik": "はしがき",
+  "sayfa": 78,
+  "seviye": 1,
+  "yol": "曙光 > はしがき",
+  "asil_baslik": "İFADE"
+ },
+ {
+  "baslik": "要するに",
+  "sayfa": 86,
+  "seviye": 1,
+  "yol": "曙光 > 要するに",
+  "asil_baslik": "Elhasıl"
+ },
+ {
+  "baslik": "不義の激烈なる一種",
+  "sayfa": 93,
+  "seviye": 1,
+  "yol": "曙光 > 不義の激烈なる一種",
+  "asil_baslik": "Zulmün şedid bir nev'i"
+ },
+ {
+  "baslik": "受けて然るべき一つの罰",
+  "sayfa": 94,
+  "seviye": 1,
+  "yol": "曙光 > 受けて然るべき一つの罰",
+  "asil_baslik": "Müstehak bir ceza"
+ },
+ {
+  "baslik": "第二義的な原因",
+  "sayfa": 97,
+  "seviye": 1,
+  "yol": "曙光 > 第二義的な原因",
+  "asil_baslik": "İkinci derecede sebeb"
+ },
+ {
+  "baslik": "直観（ハドス）による一つの真理",
+  "sayfa": 101,
+  "seviye": 1,
+  "yol": "曙光 > 直観（ハドス）による一つの真理",
+  "asil_baslik": "Hadsî bir hakikat"
+ },
+ {
+  "baslik": "示唆（イシャーラート）",
+  "sayfa": 103,
+  "seviye": 0,
+  "yol": "示唆（イシャーラート）",
+  "asil_baslik": "İşarat"
+ },
+ {
+  "baslik": "はしがき",
+  "sayfa": 104,
+  "seviye": 1,
+  "yol": "示唆（イシャーラート） > はしがき",
+  "asil_baslik": "İFADE"
+ },
+ {
+  "baslik": "第一は、",
+  "sayfa": 105,
+  "seviye": 2,
+  "yol": "示唆（イシャーラート） > はしがき > 第一は、",
+  "asil_baslik": "Birincisi"
+ },
+ {
+  "baslik": "第二は、",
+  "sayfa": 105,
+  "seviye": 2,
+  "yol": "示唆（イシャーラート） > はしがき > 第二は、",
+  "asil_baslik": "İkincisi"
+ },
+ {
+  "baslik": "第三は、",
+  "sayfa": 106,
+  "seviye": 2,
+  "yol": "示唆（イシャーラート） > はしがき > 第三は、",
+  "asil_baslik": "Üçüncüsü"
+ },
+ {
+  "baslik": "第四は、",
+  "sayfa": 106,
+  "seviye": 2,
+  "yol": "示唆（イシャーラート） > はしがき > 第四は、",
+  "asil_baslik": "Dördüncüsü"
+ },
+ {
+  "baslik": "第五は、",
+  "sayfa": 106,
+  "seviye": 2,
+  "yol": "示唆（イシャーラート） > はしがき > 第五は、",
+  "asil_baslik": "Beşincisi"
+ },
+ {
+  "baslik": "第六の条件",
+  "sayfa": 106,
+  "seviye": 1,
+  "yol": "示唆（イシャーラート） > 第六の条件",
+  "asil_baslik": "Altıncı şart,"
+ },
+ {
+  "baslik": "時代が老いてゆくにつれて、クルアーンは若返り、その諸々の暗示は明らかになってゆく",
+  "sayfa": 110,
+  "seviye": 1,
+  "yol": "示唆（イシャーラート） > 時代が老いてゆくにつれて、クルアーンは若返り、その諸々の暗示は明らかになってゆく",
+  "asil_baslik": "Zaman ihtiyarlandıkça Kur'an gençleşiyor, rumuzu tavazzuh ediyor."
+ },
+ {
+  "baslik": "そのトルコ語",
+  "sayfa": 112,
+  "seviye": 1,
+  "yol": "示唆（イシャーラート） > そのトルコ語",
+  "asil_baslik": "Türkçesi"
+ },
+ {
+  "baslik": "ナフスに仕える者たちの注目を請う",
+  "sayfa": 115,
+  "seviye": 1,
+  "yol": "示唆（イシャーラート） > ナフスに仕える者たちの注目を請う",
+  "asil_baslik": "Nefisperestlerin nazar-ı dikkatine"
+ },
+ {
+  "baslik": "快楽に仕える者たちの注目を請う",
+  "sayfa": 116,
+  "seviye": 1,
+  "yol": "示唆（イシャーラート） > 快楽に仕える者たちの注目を請う",
+  "asil_baslik": "Lezzetperestlerin nazar-ı dikkatine"
+ },
+ {
+  "baslik": "結婚すべきこと",
+  "sayfa": 117,
+  "seviye": 1,
+  "yol": "示唆（イシャーラート） > 結婚すべきこと",
+  "asil_baslik": "Evlenmeli"
+ },
+ {
+  "baslik": "光り輝く闇",
+  "sayfa": 119,
+  "seviye": 1,
+  "yol": "示唆（イシャーラート） > 光り輝く闇",
+  "asil_baslik": "Zulmet-i münevvere"
+ },
+ {
+  "baslik": "宗教を蘇らせることは、民を蘇らせることである",
+  "sayfa": 120,
+  "seviye": 1,
+  "yol": "示唆（イシャーラート） > 宗教を蘇らせることは、民を蘇らせることである",
+  "asil_baslik": "İhya-yı din, ihya-yı millettir."
+ },
+ {
+  "baslik": "宗教の生命は、生の光である",
+  "sayfa": 120,
+  "seviye": 1,
+  "yol": "示唆（イシャーラート） > 宗教の生命は、生の光である",
+  "asil_baslik": "Hayat-ı din, nur-u hayattır."
+ }
+]

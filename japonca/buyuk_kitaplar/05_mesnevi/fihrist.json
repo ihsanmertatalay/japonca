@@ -14,45 +14,45 @@
   "asil_baslik": "İtizar"
  },
  {
-  "baslik": "mukaddemesi",
+  "baslik": "序論",
   "sayfa": 7,
   "seviye": 0,
-  "yol": "mukaddemesi",
+  "yol": "序論",
   "asil_baslik": "mukaddemesi"
  },
  {
   "baslik": "第一の論点",
   "sayfa": 7,
   "seviye": 1,
-  "yol": "mukaddemesi > 第一の論点",
+  "yol": "序論 > 第一の論点",
   "asil_baslik": "Birinci Nokta"
  },
  {
   "baslik": "第二の論点",
   "sayfa": 7,
   "seviye": 1,
-  "yol": "mukaddemesi > 第二の論点",
+  "yol": "序論 > 第二の論点",
   "asil_baslik": "İkinci Nokta"
  },
  {
   "baslik": "第三の論点",
   "sayfa": 8,
   "seviye": 1,
-  "yol": "mukaddemesi > 第三の論点",
+  "yol": "序論 > 第三の論点",
   "asil_baslik": "Üçüncü Nokta"
  },
  {
   "baslik": "第四の論点",
   "sayfa": 8,
   "seviye": 1,
-  "yol": "mukaddemesi > 第四の論点",
+  "yol": "序論 > 第四の論点",
   "asil_baslik": "Dördüncü Nokta"
  },
  {
   "baslik": "第五の論点",
   "sayfa": 9,
   "seviye": 1,
-  "yol": "mukaddemesi > 第五の論点",
+  "yol": "序論 > 第五の論点",
   "asil_baslik": "Beşinci Nokta"
  },
  {
@@ -644,87 +644,87 @@
   "asil_baslik": "Onuncu Risale"
  },
  {
-  "baslik": "ONDÖRDÜNCÜ REŞHA",
+  "baslik": "第十四の露",
   "sayfa": 230,
   "seviye": 0,
-  "yol": "ONDÖRDÜNCÜ REŞHA",
+  "yol": "第十四の露",
   "asil_baslik": "ONDÖRDÜNCÜ REŞHA"
  },
  {
   "baslik": "第一の雫",
   "sayfa": 230,
   "seviye": 1,
-  "yol": "ONDÖRDÜNCÜ REŞHA > 第一の雫",
+  "yol": "第十四の露 > 第一の雫",
   "asil_baslik": "BİRİNCİ KATRE"
  },
  {
   "baslik": "第二の雫",
   "sayfa": 230,
   "seviye": 1,
-  "yol": "ONDÖRDÜNCÜ REŞHA > 第二の雫",
+  "yol": "第十四の露 > 第二の雫",
   "asil_baslik": "İKİNCİ KATRE"
  },
  {
   "baslik": "第三の雫",
   "sayfa": 230,
   "seviye": 1,
-  "yol": "ONDÖRDÜNCÜ REŞHA > 第三の雫",
+  "yol": "第十四の露 > 第三の雫",
   "asil_baslik": "ÜÇÜNCÜ KATRE"
  },
  {
   "baslik": "第一の論点",
   "sayfa": 230,
   "seviye": 2,
-  "yol": "ONDÖRDÜNCÜ REŞHA > 第三の雫 > 第一の論点",
+  "yol": "第十四の露 > 第三の雫 > 第一の論点",
   "asil_baslik": "Birinci Nokta"
  },
  {
   "baslik": "第二の論点",
   "sayfa": 231,
   "seviye": 2,
-  "yol": "ONDÖRDÜNCÜ REŞHA > 第三の雫 > 第二の論点",
+  "yol": "第十四の露 > 第三の雫 > 第二の論点",
   "asil_baslik": "İkinci Nokta"
  },
  {
   "baslik": "第三の論点",
   "sayfa": 231,
   "seviye": 2,
-  "yol": "ONDÖRDÜNCÜ REŞHA > 第三の雫 > 第三の論点",
+  "yol": "第十四の露 > 第三の雫 > 第三の論点",
   "asil_baslik": "Üçüncü Nokta"
  },
  {
   "baslik": "第四の論点",
   "sayfa": 231,
   "seviye": 2,
-  "yol": "ONDÖRDÜNCÜ REŞHA > 第三の雫 > 第四の論点",
+  "yol": "第十四の露 > 第三の雫 > 第四の論点",
   "asil_baslik": "Dördüncü Nokta"
  },
  {
   "baslik": "第五の論点",
   "sayfa": 232,
   "seviye": 2,
-  "yol": "ONDÖRDÜNCÜ REŞHA > 第三の雫 > 第五の論点",
+  "yol": "第十四の露 > 第三の雫 > 第五の論点",
   "asil_baslik": "Beşinci Nokta"
  },
  {
   "baslik": "第六の論点",
   "sayfa": 232,
   "seviye": 2,
-  "yol": "ONDÖRDÜNCÜ REŞHA > 第三の雫 > 第六の論点",
+  "yol": "第十四の露 > 第三の雫 > 第六の論点",
   "asil_baslik": "Altıncı Nokta"
  },
  {
   "baslik": "第四の雫",
   "sayfa": 232,
   "seviye": 1,
-  "yol": "ONDÖRDÜNCÜ REŞHA > 第四の雫",
+  "yol": "第十四の露 > 第四の雫",
   "asil_baslik": "DÖRDÜNCÜ KATRE"
  },
  {
   "baslik": "第六の雫",
   "sayfa": 234,
   "seviye": 1,
-  "yol": "ONDÖRDÜNCÜ REŞHA > 第六の雫",
+  "yol": "第十四の露 > 第六の雫",
   "asil_baslik": "ALTINCI KATRE"
  },
  {

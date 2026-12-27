@@ -1,0 +1,485 @@
+[
+ {
+  "baslik": "光の最初の扉",
+  "sayfa": 4,
+  "seviye": 0,
+  "yol": "光の最初の扉",
+  "asil_baslik": "NUR'UN İLK KAPISI"
+ },
+ {
+  "baslik": "序論",
+  "sayfa": 5,
+  "seviye": 0,
+  "yol": "序論",
+  "asil_baslik": "Mukaddime"
+ },
+ {
+  "baslik": "第一の教え",
+  "sayfa": 8,
+  "seviye": 0,
+  "yol": "第一の教え",
+  "asil_baslik": "Birinci Ders"
+ },
+ {
+  "baslik": "第二の教え",
+  "sayfa": 14,
+  "seviye": 0,
+  "yol": "第二の教え",
+  "asil_baslik": "İkinci Ders"
+ },
+ {
+  "baslik": "第三の教え",
+  "sayfa": 23,
+  "seviye": 0,
+  "yol": "第三の教え",
+  "asil_baslik": "Üçüncü Ders"
+ },
+ {
+  "baslik": "第四の教え",
+  "sayfa": 34,
+  "seviye": 0,
+  "yol": "第四の教え",
+  "asil_baslik": "Dördüncü Ders"
+ },
+ {
+  "baslik": "第五の教え",
+  "sayfa": 39,
+  "seviye": 0,
+  "yol": "第五の教え",
+  "asil_baslik": "Beşinci Ders"
+ },
+ {
+  "baslik": "第六の教え",
+  "sayfa": 43,
+  "seviye": 0,
+  "yol": "第六の教え",
+  "asil_baslik": "Altıncı Ders"
+ },
+ {
+  "baslik": "第七の教え",
+  "sayfa": 48,
+  "seviye": 0,
+  "yol": "第七の教え",
+  "asil_baslik": "Yedinci Ders"
+ },
+ {
+  "baslik": "第八の教え",
+  "sayfa": 52,
+  "seviye": 0,
+  "yol": "第八の教え",
+  "asil_baslik": "Sekizinci Ders"
+ },
+ {
+  "baslik": "第九の教え",
+  "sayfa": 55,
+  "seviye": 0,
+  "yol": "第九の教え",
+  "asil_baslik": "Dokuzuncu Ders"
+ },
+ {
+  "baslik": "第一の前提",
+  "sayfa": 55,
+  "seviye": 1,
+  "yol": "第九の教え > 第一の前提",
+  "asil_baslik": "Birinci Mukaddeme"
+ },
+ {
+  "baslik": "第二の前提",
+  "sayfa": 56,
+  "seviye": 1,
+  "yol": "第九の教え > 第二の前提",
+  "asil_baslik": "İkinci Mukaddeme"
+ },
+ {
+  "baslik": "第三の前提",
+  "sayfa": 57,
+  "seviye": 1,
+  "yol": "第九の教え > 第三の前提",
+  "asil_baslik": "Üçüncü Mukaddeme"
+ },
+ {
+  "baslik": "第四の前提",
+  "sayfa": 58,
+  "seviye": 1,
+  "yol": "第九の教え > 第四の前提",
+  "asil_baslik": "Dördüncü Mukaddeme"
+ },
+ {
+  "baslik": "第五の前提",
+  "sayfa": 58,
+  "seviye": 1,
+  "yol": "第九の教え > 第五の前提",
+  "asil_baslik": "Beşinci Mukaddeme"
+ },
+ {
+  "baslik": "第六の前提",
+  "sayfa": 59,
+  "seviye": 1,
+  "yol": "第九の教え > 第六の前提",
+  "asil_baslik": "Altıncı Mukaddeme"
+ },
+ {
+  "baslik": "第七の前提",
+  "sayfa": 61,
+  "seviye": 1,
+  "yol": "第九の教え > 第七の前提",
+  "asil_baslik": "Yedinci Mukaddeme"
+ },
+ {
+  "baslik": "第八の前提",
+  "sayfa": 62,
+  "seviye": 1,
+  "yol": "第九の教え > 第八の前提",
+  "asil_baslik": "Sekizinci Mukaddeme"
+ },
+ {
+  "baslik": "第九の前提",
+  "sayfa": 65,
+  "seviye": 1,
+  "yol": "第九の教え > 第九の前提",
+  "asil_baslik": "Dokuzuncu Mukaddeme"
+ },
+ {
+  "baslik": "第十の講義",
+  "sayfa": 67,
+  "seviye": 0,
+  "yol": "第十の講義",
+  "asil_baslik": "Onuncu Ders"
+ },
+ {
+  "baslik": "第十一の講義",
+  "sayfa": 84,
+  "seviye": 0,
+  "yol": "第十一の講義",
+  "asil_baslik": "Onbirinci Ders"
+ },
+ {
+  "baslik": "第十二の講義",
+  "sayfa": 99,
+  "seviye": 0,
+  "yol": "第十二の講義",
+  "asil_baslik": "Onikinci Ders"
+ },
+ {
+  "baslik": "第十三の講義",
+  "sayfa": 102,
+  "seviye": 0,
+  "yol": "第十三の講義",
+  "asil_baslik": "Onüçüncü Ders"
+ },
+ {
+  "baslik": "第十四の講義",
+  "sayfa": 107,
+  "seviye": 0,
+  "yol": "第十四の講義",
+  "asil_baslik": "Ondördüncü Ders"
+ },
+ {
+  "baslik": "第一の閃光",
+  "sayfa": 107,
+  "seviye": 1,
+  "yol": "第十四の講義 > 第一の閃光",
+  "asil_baslik": "BİRİNCİ LEM'A"
+ },
+ {
+  "baslik": "第二の閃光",
+  "sayfa": 108,
+  "seviye": 1,
+  "yol": "第十四の講義 > 第二の閃光",
+  "asil_baslik": "İKİNCİ LEM'A"
+ },
+ {
+  "baslik": "第三の閃光",
+  "sayfa": 109,
+  "seviye": 1,
+  "yol": "第十四の講義 > 第三の閃光",
+  "asil_baslik": "ÜÇÜNCÜ LEM'A"
+ },
+ {
+  "baslik": "第四の閃光",
+  "sayfa": 110,
+  "seviye": 1,
+  "yol": "第十四の講義 > 第四の閃光",
+  "asil_baslik": "DÖRDÜNCÜ LEM'A"
+ },
+ {
+  "baslik": "第五の閃光",
+  "sayfa": 111,
+  "seviye": 1,
+  "yol": "第十四の講義 > 第五の閃光",
+  "asil_baslik": "BEŞİNCİ LEM'A"
+ },
+ {
+  "baslik": "第六の閃光",
+  "sayfa": 112,
+  "seviye": 1,
+  "yol": "第十四の講義 > 第六の閃光",
+  "asil_baslik": "ALTINCI LEM'A"
+ },
+ {
+  "baslik": "第七の閃光",
+  "sayfa": 113,
+  "seviye": 1,
+  "yol": "第十四の講義 > 第七の閃光",
+  "asil_baslik": "YEDİNCİ LEM'A"
+ },
+ {
+  "baslik": "第八の閃光",
+  "sayfa": 114,
+  "seviye": 1,
+  "yol": "第十四の講義 > 第八の閃光",
+  "asil_baslik": "SEKİZİNCİ LEM'A"
+ },
+ {
+  "baslik": "第九の閃光",
+  "sayfa": 115,
+  "seviye": 1,
+  "yol": "第十四の講義 > 第九の閃光",
+  "asil_baslik": "DOKUZUNCU LEM'A"
+ },
+ {
+  "baslik": "第十の閃光",
+  "sayfa": 117,
+  "seviye": 1,
+  "yol": "第十四の講義 > 第十の閃光",
+  "asil_baslik": "ONUNCU LEM'A"
+ },
+ {
+  "baslik": "第十一の閃光",
+  "sayfa": 118,
+  "seviye": 1,
+  "yol": "第十四の講義 > 第十一の閃光",
+  "asil_baslik": "ONBİRİNCİ LEM'A"
+ },
+ {
+  "baslik": "第十二の閃光",
+  "sayfa": 120,
+  "seviye": 1,
+  "yol": "第十四の講義 > 第十二の閃光",
+  "asil_baslik": "ONİKİNCİ LEM'A"
+ },
+ {
+  "baslik": "第十三の閃光",
+  "sayfa": 121,
+  "seviye": 1,
+  "yol": "第十四の講義 > 第十三の閃光",
+  "asil_baslik": "ONÜÇÜNCÜ LEM'A"
+ },
+ {
+  "baslik": "第十四の閃光",
+  "sayfa": 122,
+  "seviye": 1,
+  "yol": "第十四の講義 > 第十四の閃光",
+  "asil_baslik": "ONDÖRDÜNCÜ LEM'A"
+ },
+ {
+  "baslik": "第一の露",
+  "sayfa": 122,
+  "seviye": 2,
+  "yol": "第十四の講義 > 第十四の閃光 > 第一の露",
+  "asil_baslik": "Birinci Reşha"
+ },
+ {
+  "baslik": "第二の露",
+  "sayfa": 124,
+  "seviye": 2,
+  "yol": "第十四の講義 > 第十四の閃光 > 第二の露",
+  "asil_baslik": "İkinci Reşha"
+ },
+ {
+  "baslik": "第三の露",
+  "sayfa": 124,
+  "seviye": 2,
+  "yol": "第十四の講義 > 第十四の閃光 > 第三の露",
+  "asil_baslik": "Üçüncü Reşha"
+ },
+ {
+  "baslik": "第四の露",
+  "sayfa": 125,
+  "seviye": 2,
+  "yol": "第十四の講義 > 第十四の閃光 > 第四の露",
+  "asil_baslik": "Dördüncü Reşha"
+ },
+ {
+  "baslik": "第五の露",
+  "sayfa": 126,
+  "seviye": 2,
+  "yol": "第十四の講義 > 第十四の閃光 > 第五の露",
+  "asil_baslik": "Beşinci Reşha"
+ },
+ {
+  "baslik": "第六の露",
+  "sayfa": 127,
+  "seviye": 2,
+  "yol": "第十四の講義 > 第十四の閃光 > 第六の露",
+  "asil_baslik": "Altıncı Reşha"
+ },
+ {
+  "baslik": "第七の露",
+  "sayfa": 128,
+  "seviye": 2,
+  "yol": "第十四の講義 > 第十四の閃光 > 第七の露",
+  "asil_baslik": "Yedinci Reşha"
+ },
+ {
+  "baslik": "第八の露",
+  "sayfa": 128,
+  "seviye": 2,
+  "yol": "第十四の講義 > 第十四の閃光 > 第八の露",
+  "asil_baslik": "Sekizinci Reşha"
+ },
+ {
+  "baslik": "第九の露",
+  "sayfa": 129,
+  "seviye": 2,
+  "yol": "第十四の講義 > 第十四の閃光 > 第九の露",
+  "asil_baslik": "Dokuzuncu Reşha"
+ },
+ {
+  "baslik": "第十の露",
+  "sayfa": 131,
+  "seviye": 2,
+  "yol": "第十四の講義 > 第十四の閃光 > 第十の露",
+  "asil_baslik": "Onuncu Reşha"
+ },
+ {
+  "baslik": "第十一の露",
+  "sayfa": 131,
+  "seviye": 2,
+  "yol": "第十四の講義 > 第十四の閃光 > 第十一の露",
+  "asil_baslik": "Onbirinci Reşha"
+ },
+ {
+  "baslik": "第十二の露",
+  "sayfa": 133,
+  "seviye": 2,
+  "yol": "第十四の講義 > 第十四の閃光 > 第十二の露",
+  "asil_baslik": "Onikinci Reşha"
+ },
+ {
+  "baslik": "第十三の露",
+  "sayfa": 134,
+  "seviye": 2,
+  "yol": "第十四の講義 > 第十四の閃光 > 第十三の露",
+  "asil_baslik": "Onüçüncü Reşha"
+ },
+ {
+  "baslik": "第十四の露",
+  "sayfa": 136,
+  "seviye": 2,
+  "yol": "第十四の講義 > 第十四の閃光 > 第十四の露",
+  "asil_baslik": "Ondördüncü Reşha"
+ },
+ {
+  "baslik": "迷誤の徒の闇の頁を描き出す画幅",
+  "sayfa": 149,
+  "seviye": 0,
+  "yol": "迷誤の徒の闇の頁を描き出す画幅",
+  "asil_baslik": "Ehl-i Dalaletin Sahife-i Zulmaniyesini Tasvir Eden Levhadır"
+ },
+ {
+  "baslik": "導かれし人々の光に満ちた頁を描き出す画幅",
+  "sayfa": 151,
+  "seviye": 0,
+  "yol": "導かれし人々の光に満ちた頁を描き出す画幅",
+  "asil_baslik": "Ehl-i Hidayetin Sahife-i Nuraniyesini Tasvir Eden Levhadır"
+ },
+ {
+  "baslik": "囁きの病に悩む人々への教え",
+  "sayfa": 153,
+  "seviye": 0,
+  "yol": "囁きの病に悩む人々への教え",
+  "asil_baslik": "Maraz-ı vesveseye mübtela olanlara derstir"
+ },
+ {
+  "baslik": "第一の側面",
+  "sayfa": 153,
+  "seviye": 1,
+  "yol": "囁きの病に悩む人々への教え > 第一の側面",
+  "asil_baslik": "Birinci Vecih"
+ },
+ {
+  "baslik": "第二の側面は、こうである",
+  "sayfa": 154,
+  "seviye": 1,
+  "yol": "囁きの病に悩む人々への教え > 第二の側面は、こうである",
+  "asil_baslik": "İkinci Vecih budur ki"
+ },
+ {
+  "baslik": "第三の側面",
+  "sayfa": 155,
+  "seviye": 1,
+  "yol": "囁きの病に悩む人々への教え > 第三の側面",
+  "asil_baslik": "Üçüncü Vecih"
+ },
+ {
+  "baslik": "第四の側面",
+  "sayfa": 156,
+  "seviye": 1,
+  "yol": "囁きの病に悩む人々への教え > 第四の側面",
+  "asil_baslik": "Dördüncü Vecih"
+ },
+ {
+  "baslik": "第五の側面",
+  "sayfa": 158,
+  "seviye": 1,
+  "yol": "囁きの病に悩む人々への教え > 第五の側面",
+  "asil_baslik": "Beşinci Vecih"
+ },
+ {
+  "baslik": "第十三の閃光の第十二の示唆より、第四の問い",
+  "sayfa": 160,
+  "seviye": 0,
+  "yol": "第十三の閃光の第十二の示唆より、第四の問い",
+  "asil_baslik": "Onüçüncü Lem'anın Onikinci İşaretinden Dördüncü Sual"
+ },
+ {
+  "baslik": "第十三の閃光の第十三の示唆の、第三の論点より",
+  "sayfa": 163,
+  "seviye": 0,
+  "yol": "第十三の閃光の第十三の示唆の、第三の論点より",
+  "asil_baslik": "Onüçüncü Lem'anın Onüçüncü İşaretinin Üçüncü Noktasından"
+ },
+ {
+  "baslik": "ヌールの勇士の一人、メフメト・カヤによる、『リサーレイ・ヌール』についての推賛の辞（タクリーズ）",
+  "sayfa": 165,
+  "seviye": 0,
+  "yol": "ヌールの勇士の一人、メフメト・カヤによる、『リサーレイ・ヌール』についての推賛の辞（タクリーズ）",
+  "asil_baslik": "Nur'un bir kahramanı Mehmed Kaya'nın Risale-i Nur hakkında bir takrizidir"
+ },
+ {
+  "baslik": "アンカラ大学において朗読された講演",
+  "sayfa": 176,
+  "seviye": 0,
+  "yol": "アンカラ大学において朗読された講演",
+  "asil_baslik": "Ankara Üniversitesi'nde Okunan Bir Konferanstır"
+ },
+ {
+  "baslik": "クルアーンを真実と認める外国の哲学者たちの証言",
+  "sayfa": 203,
+  "seviye": 0,
+  "yol": "クルアーンを真実と認める外国の哲学者たちの証言",
+  "asil_baslik": "Ecnebi Feylesofların Kur'an'ı tasdiklerine dair şehadetleri"
+ },
+ {
+  "baslik": "ビスマルク公の言明",
+  "sayfa": 203,
+  "seviye": 0,
+  "yol": "ビスマルク公の言明",
+  "asil_baslik": "Prens Bismarck (Bismark)'ın Beyanatı"
+ },
+ {
+  "baslik": "最も清らかで最も正しい宗教は、イスラームである",
+  "sayfa": 205,
+  "seviye": 0,
+  "yol": "最も清らかで最も正しい宗教は、イスラームである",
+  "asil_baslik": "En temiz ve en doğru din Müslümanlıktır"
+ },
+ {
+  "baslik": "時代が移りゆくほどに、クルアーンの崇高なる秘義は開かれてゆく",
+  "sayfa": 206,
+  "seviye": 0,
+  "yol": "時代が移りゆくほどに、クルアーンの崇高なる秘義は開かれてゆく",
+  "asil_baslik": "Zamanlar geçtikçe, Kur'anın ulvî sırları inkişaf ediyor"
+ }
+]

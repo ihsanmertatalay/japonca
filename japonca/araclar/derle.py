@@ -51,6 +51,11 @@ def grup_yapistir(G, jas):
     for pos, p in reversed(ek): out = out[:pos].rstrip('\n') + '⟦P%d⟧' % p + ('\n\n' if out[:pos].endswith('\n') else '') + out[pos:]
     return out
 
+def baslik_sade(j):
+    j = re.sub(r'\s*\n\s*', ' ', j).strip().rstrip('：:。')
+    if (j[0] + j[-1]) in ('（）', '〔〕') and not re.search('[（）〔〕]', re.sub('（[^（）]*）', '', j[1:-1])): j = j[1:-1].rstrip('：:。')
+    return re.sub('^原注：', '', j)
+
 def derle(kod, D, eksik_izin=False):
     k = next(x for x in KITAPLAR if x['kod'] == kod)
     U = birimler(kod)
@@ -89,9 +94,9 @@ def derle(kod, D, eksik_izin=False):
     eksikbas = []
     for f in F:
         n = ' '.join(norm(f['baslik']))
-        j = FJA.get(f['baslik']) or basja.get((n, f['sayfa'])) or gen.get(n)
+        j = FJA.get('%s|%s|%s' % (kod, f['sayfa'], f['baslik'])) or FJA.get(f['baslik']) or basja.get((n, f['sayfa'])) or gen.get(n)
         if not j: eksikbas.append(f['baslik']); j = f['baslik']
-        fja.append(re.sub(r'\s*\n\s*', ' ', j).strip().rstrip('：:。'))
+        fja.append(baslik_sade(j))
     yol = []; FO = []; bol = {}; basl = collections.defaultdict(list)
     for f, j in zip(F, fja):
         yol = yol[:f['seviye']] + [j]

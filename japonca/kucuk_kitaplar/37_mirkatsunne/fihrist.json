@@ -294,24 +294,24 @@
   "asil_baslik": "Zeyl"
  },
  {
-  "baslik": "32. Sözden 3. MEVKIF@#105",
+  "baslik": "第三十二の言葉より、第三の階",
   "sayfa": 105,
   "seviye": 0,
-  "yol": "32. Sözden 3. MEVKIF@#105",
+  "yol": "第三十二の言葉より、第三の階",
   "asil_baslik": "32. Sözden 3. MEVKIF@#105"
  },
  {
   "baslik": "第一の論題",
   "sayfa": 105,
   "seviye": 1,
-  "yol": "32. Sözden 3. MEVKIF@#105 > 第一の論題",
+  "yol": "第三十二の言葉より、第三の階 > 第一の論題",
   "asil_baslik": "BİRİNCİ MEBHAS"
  },
  {
-  "baslik": "（『光のマスナヴィー』より）",
+  "baslik": "『光のマスナヴィー』より",
   "sayfa": 116,
   "seviye": 0,
-  "yol": "（『光のマスナヴィー』より）",
+  "yol": "『光のマスナヴィー』より",
   "asil_baslik": "Mesnevî-i Nuriye'den"
  },
  {
@@ -672,24 +672,24 @@
   "asil_baslik": "BEŞİNCİ NÜKTE"
  },
  {
-  "baslik": "Ondördüncü Lem'anın İkinci Makamı'ndan ALTINCI SIR@ALTINCI SIR",
+  "baslik": "第十四の閃光の第二の部より、第六の秘義",
   "sayfa": 200,
   "seviye": 0,
-  "yol": "Ondördüncü Lem'anın İkinci Makamı'ndan ALTINCI SIR@ALTINCI SIR",
+  "yol": "第十四の閃光の第二の部より、第六の秘義",
   "asil_baslik": "Ondördüncü Lem'anın İkinci Makamı'ndan ALTINCI SIR@ALTINCI SIR"
  },
  {
-  "baslik": "Yirmiüçüncü Söz'den Beşinci Nokta@Beşinci Nokta",
+  "baslik": "第二十三の言葉より、第五の論点",
   "sayfa": 202,
   "seviye": 0,
-  "yol": "Yirmiüçüncü Söz'den Beşinci Nokta@Beşinci Nokta",
+  "yol": "第二十三の言葉より、第五の論点",
   "asil_baslik": "Yirmiüçüncü Söz'den Beşinci Nokta@Beşinci Nokta"
  },
  {
-  "baslik": "（『光のマスナヴィー』より）",
+  "baslik": "『光のマスナヴィー』より",
   "sayfa": 219,
   "seviye": 0,
-  "yol": "（『光のマスナヴィー』より）",
+  "yol": "『光のマスナヴィー』より",
   "asil_baslik": "Mesnevî-i Nuriye'den"
  }
 ]

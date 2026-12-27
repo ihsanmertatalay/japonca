@@ -266,17 +266,17 @@
   "asil_baslik": "Dördüncü sual"
  },
  {
-  "baslik": "Beşinci sual",
+  "baslik": "第五の問",
   "sayfa": 58,
   "seviye": 1,
-  "yol": "第十五の書簡 > Beşinci sual",
+  "yol": "第十五の書簡 > 第五の問",
   "asil_baslik": "Beşinci sual"
  },
  {
-  "baslik": "Altıncı sual",
+  "baslik": "第六の問",
   "sayfa": 59,
   "seviye": 1,
-  "yol": "第十五の書簡 > Altıncı sual",
+  "yol": "第十五の書簡 > 第六の問",
   "asil_baslik": "Altıncı sual"
  },
  {
@@ -2667,73 +2667,73 @@
   "asil_baslik": "Yirmidokuzuncu Mektub"
  },
  {
-  "baslik": "Birinci Kısım@Yirmidokuzuncu",
+  "baslik": "第一の部分",
   "sayfa": 387,
   "seviye": 1,
-  "yol": "第二十九の書簡 > Birinci Kısım@Yirmidokuzuncu",
+  "yol": "第二十九の書簡 > 第一の部分",
   "asil_baslik": "Birinci Kısım@Yirmidokuzuncu"
  },
  {
   "baslik": "第一の機微",
   "sayfa": 388,
   "seviye": 2,
-  "yol": "第二十九の書簡 > Birinci Kısım@Yirmidokuzuncu > 第一の機微",
+  "yol": "第二十九の書簡 > 第一の部分 > 第一の機微",
   "asil_baslik": "Birinci Nükte"
  },
  {
   "baslik": "第二の機微",
   "sayfa": 389,
   "seviye": 2,
-  "yol": "第二十九の書簡 > Birinci Kısım@Yirmidokuzuncu > 第二の機微",
+  "yol": "第二十九の書簡 > 第一の部分 > 第二の機微",
   "asil_baslik": "İkinci Nükte"
  },
  {
   "baslik": "第三の機微",
   "sayfa": 390,
   "seviye": 2,
-  "yol": "第二十九の書簡 > Birinci Kısım@Yirmidokuzuncu > 第三の機微",
+  "yol": "第二十九の書簡 > 第一の部分 > 第三の機微",
   "asil_baslik": "Üçüncü Nükte"
  },
  {
   "baslik": "第四の機微",
   "sayfa": 390,
   "seviye": 2,
-  "yol": "第二十九の書簡 > Birinci Kısım@Yirmidokuzuncu > 第四の機微",
+  "yol": "第二十九の書簡 > 第一の部分 > 第四の機微",
   "asil_baslik": "Dördüncü Nükte"
  },
  {
   "baslik": "第五の機微",
   "sayfa": 392,
   "seviye": 2,
-  "yol": "第二十九の書簡 > Birinci Kısım@Yirmidokuzuncu > 第五の機微",
+  "yol": "第二十九の書簡 > 第一の部分 > 第五の機微",
   "asil_baslik": "Beşinci Nükte"
  },
  {
   "baslik": "第六の機微",
   "sayfa": 393,
   "seviye": 2,
-  "yol": "第二十九の書簡 > Birinci Kısım@Yirmidokuzuncu > 第六の機微",
+  "yol": "第二十九の書簡 > 第一の部分 > 第六の機微",
   "asil_baslik": "Altıncı Nükte"
  },
  {
   "baslik": "第七の機微",
   "sayfa": 395,
   "seviye": 2,
-  "yol": "第二十九の書簡 > Birinci Kısım@Yirmidokuzuncu > 第七の機微",
+  "yol": "第二十九の書簡 > 第一の部分 > 第七の機微",
   "asil_baslik": "Yedinci Nükte"
  },
  {
   "baslik": "第八の機微",
   "sayfa": 396,
   "seviye": 2,
-  "yol": "第二十九の書簡 > Birinci Kısım@Yirmidokuzuncu > 第八の機微",
+  "yol": "第二十九の書簡 > 第一の部分 > 第八の機微",
   "asil_baslik": "Sekizinci Nükte"
  },
  {
   "baslik": "第九の機微",
   "sayfa": 397,
   "seviye": 2,
-  "yol": "第二十九の書簡 > Birinci Kısım@Yirmidokuzuncu > 第九の機微",
+  "yol": "第二十九の書簡 > 第一の部分 > 第九の機微",
   "asil_baslik": "Dokuzuncu Nükte"
  },
  {

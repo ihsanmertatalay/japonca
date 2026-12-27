@@ -1,0 +1,100 @@
+[
+ {
+  "baslik": "同胞愛の論考",
+  "sayfa": 4,
+  "seviye": 0,
+  "yol": "同胞愛の論考",
+  "asil_baslik": "UHUVVET RİSALESİ"
+ },
+ {
+  "baslik": "第二十二の書簡",
+  "sayfa": 5,
+  "seviye": 0,
+  "yol": "第二十二の書簡",
+  "asil_baslik": "Yirmiikinci Mektub"
+ },
+ {
+  "baslik": "第一の論題",
+  "sayfa": 5,
+  "seviye": 1,
+  "yol": "第二十二の書簡 > 第一の論題",
+  "asil_baslik": "Birinci Mebhas"
+ },
+ {
+  "baslik": "第一の側面",
+  "sayfa": 6,
+  "seviye": 2,
+  "yol": "第二十二の書簡 > 第一の論題 > 第一の側面",
+  "asil_baslik": "BİRİNCİ VECİH"
+ },
+ {
+  "baslik": "第二の側面",
+  "sayfa": 7,
+  "seviye": 2,
+  "yol": "第二十二の書簡 > 第一の論題 > 第二の側面",
+  "asil_baslik": "İKİNCİ VECİH"
+ },
+ {
+  "baslik": "第三の側面",
+  "sayfa": 9,
+  "seviye": 2,
+  "yol": "第二十二の書簡 > 第一の論題 > 第三の側面",
+  "asil_baslik": "ÜÇÜNCÜ VECİH"
+ },
+ {
+  "baslik": "第四の側面",
+  "sayfa": 10,
+  "seviye": 2,
+  "yol": "第二十二の書簡 > 第一の論題 > 第四の側面",
+  "asil_baslik": "DÖRDÜNCÜ VECİH"
+ },
+ {
+  "baslik": "第五の側面",
+  "sayfa": 16,
+  "seviye": 2,
+  "yol": "第二十二の書簡 > 第一の論題 > 第五の側面",
+  "asil_baslik": "BEŞİNCİ VECİH"
+ },
+ {
+  "baslik": "第六の側面",
+  "sayfa": 22,
+  "seviye": 2,
+  "yol": "第二十二の書簡 > 第一の論題 > 第六の側面",
+  "asil_baslik": "ALTINCI VECİH"
+ },
+ {
+  "baslik": "第二の論題",
+  "sayfa": 24,
+  "seviye": 1,
+  "yol": "第二十二の書簡 > 第二の論題",
+  "asil_baslik": "İkinci Mebhas"
+ },
+ {
+  "baslik": "陰口について",
+  "sayfa": 33,
+  "seviye": 1,
+  "yol": "第二十二の書簡 > 陰口について",
+  "asil_baslik": "Gıybet hakkındadır"
+ },
+ {
+  "baslik": "この一篇は、きわめて貴重である",
+  "sayfa": 37,
+  "seviye": 0,
+  "yol": "この一篇は、きわめて貴重である",
+  "asil_baslik": "Bu parça çok kıymetlidir"
+ },
+ {
+  "baslik": "第三の論点",
+  "sayfa": 39,
+  "seviye": 0,
+  "yol": "第三の論点",
+  "asil_baslik": "Üçüncü Nokta"
+ },
+ {
+  "baslik": "第四の語句",
+  "sayfa": 40,
+  "seviye": 0,
+  "yol": "第四の語句",
+  "asil_baslik": "DÖRDÜNCÜ KELİME"
+ }
+]
