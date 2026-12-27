@@ -172,7 +172,7 @@
 {"id": "sunuhat:00172", "tur": "metin", "sayfa": 40, "metin": "Bu şûranın bazı mukaddematı olan cemaat-ı İslâmiye teşkilatı ve evkafın Meşihat'a ilhakı gibi umûrun daha evvel tahakkuku münasib ise de, baştan başlansa, sonra mukaddemat ihzar edilse yine maksad hasıl olur. Daire-i intihabiyeleri hem mahdud, hem muhtelit olan a'yan ve meb'usanın vazife-i resmiyeleri itibariyle, bilvasıta ve dolayısıyla bu işe tesiri olabilir. Halbuki vasıtasız, doğrudan doğruya bu vazife-i uzmayı deruhde edecek hâlis İslâm bir şûra lâzımdır.", "ref": null}
 {"id": "sunuhat:00173", "tur": "metin", "sayfa": 41, "metin": "Bir şey mâ-vudia-lehinde istihdam edilmezse, atalete uğrar, matlub eseri göstermez. Binaenaleyh mühim bir maksad için tesis edilen Dâr-ül Hikmet-il İslâmiyeyi, şimdiki âdi bir komisyon derecesinden çıkarıp, Meşihat'taki devairin rüesasıyla beraber şûranın a'zâ-yı tabiiyesi addetmek ve haricdeki âlem-i İslâmdan, şimdilik onbeş-yirmi kadar, İslâmın dinen, ahlâken itimadını kazanmış müntehab ülemasını celbeylemek, bu mes'ele-i uzmanın esasını teşkil eder.", "ref": null}
 {"id": "sunuhat:00174", "tur": "metin", "sayfa": 41, "metin": "Vehham olmamalıyız. Korkmakla din rüşvet verilmez. Dinin za'fiyeti bahanesine olan müzahref medeniyete lanet. Havf ve za'f, tesirat-ı hariciyeyi teşci' eder. Muhakkak maslahat, mevhum mazarrata feda edilmez.", "ref": null}
-{"id": "sunuhat:00175", "tur": "arapca", "sayfa": 41, "metin": "وَ مِنَ اللّٰهِ التَّوْف۪يقُ [Meali: Muvaffakiyet de Allah'tandır.]", "ref": null}
+{"id": "sunuhat:00175", "tur": "arapca", "sayfa": 41, "metin": "وَ مِنَ اللّٰهِ التَّوْف۪يقُ [Meali: Muvaffakiyet de Allah'tandır.]", "ref": ["tarihce:00206"]}
 {"id": "sunuhat:00176", "tur": "ayrac", "sayfa": 41, "metin": "* * *", "ref": ["*"]}
 {"id": "sunuhat:00177", "tur": "baslik", "sayfa": 42, "metin": "RÜ'YADA BİR HİTABE", "ref": ["tarihce:00931"]}
 {"id": "sunuhat:00178", "tur": "metin", "sayfa": 42, "metin": "Meali ve hatırda kalan elfazı aynendir.", "ref": null}
@@ -378,7 +378,7 @@
 {"id": "sunuhat:00378", "tur": "metin", "sayfa": 75, "metin": "SAİD NURSÎ (R.H.)", "ref": null}
 {"id": "sunuhat:00379", "tur": "ayrac", "sayfa": 75, "metin": "* * *", "ref": ["*"]}
 {"id": "sunuhat:00380", "tur": "baslik", "sayfa": 77, "metin": "Tulûat", "ref": null}
-{"id": "sunuhat:00381", "tur": "metin", "sayfa": 77, "metin": "Müellifi: Bedîüzzaman Said Nursî", "ref": null}
+{"id": "sunuhat:00381", "tur": "metin", "sayfa": 77, "metin": "Müellifi: Bedîüzzaman Said Nursî", "ref": ["sozler:04254"]}
 {"id": "sunuhat:00382", "tur": "ayrac", "sayfa": 77, "metin": "* * *", "ref": ["*"]}
 {"id": "sunuhat:00383", "tur": "baslik", "sayfa": 78, "metin": "İFADE", "ref": null}
 {"id": "sunuhat:00384", "tur": "metin", "sayfa": 78, "metin": "Telepati nev'inden, ruhumla şiddet-i alâkası olan bir şahs-ı meçhul, muhtelif ve birbirinden uzak mevzulara dair; birdenbire kibrit yakmak gibi, seri sualler soruyor. Ratb ve yâbis karışıyor.", "ref": null}
@@ -514,7 +514,7 @@
 {"id": "sunuhat:00514", "tur": "metin", "sayfa": 102, "metin": "Lâkin şems binler âyinede temessül etse, herbir timsal çendan şemsin azamet-i mahiyetine ve mertebe-i kemaline mâlik değilse de; lâkin Şemsin hissi hükmünde olan harareti, hayatı hükmünde olan ziyası, aklı hükmünde olan tenviri olan havass-ı selâseyi câmi'dir. Nuranînin timsali hayy-ı murtabıttır. Kesifin timsali, meyyit-i müteharriktir. Ruh, en münevver bir nurdur. Tahdidi kabul etmeyen âlem-i misalin pencerelerinde temaşager bir ruhun gayr-ı mahsur timsalleri de, birer ruh-u mütecessiddir. Havassına mâliktir, onun gayrı değillerdir.", "ref": null}
 {"id": "sunuhat:00515", "tur": "ayrac", "sayfa": 102, "metin": "* * *", "ref": ["*"]}
 {"id": "sunuhat:00516", "tur": "baslik", "sayfa": 103, "metin": "İşarat", "ref": null}
-{"id": "sunuhat:00517", "tur": "metin", "sayfa": 103, "metin": "Müellifi: Bedîüzzaman Said Nursî", "ref": null}
+{"id": "sunuhat:00517", "tur": "metin", "sayfa": 103, "metin": "Müellifi: Bedîüzzaman Said Nursî", "ref": ["sozler:04254"]}
 {"id": "sunuhat:00518", "tur": "ayrac", "sayfa": 103, "metin": "* * *", "ref": ["*"]}
 {"id": "sunuhat:00519", "tur": "baslik", "sayfa": 104, "metin": "İFADE:", "ref": ["sunuhat:00383"]}
 {"id": "sunuhat:00520", "tur": "metin", "sayfa": 104, "metin": "Bundan altı sene evvel, şu zelzelenin bidayetinde, İşarat-ül İ'caz tefsirini yazarken, وَ مِمَّا رَزَقْنَاهُمْ يُنْفِقُونَ [Meali: \"Kendilerine rızık olarak verdiklerimizden muhtaçların ihtiyaçlarını giderirler.\" Bakara Sûresi, 2:3.] beyanı sadedinde, şu risaledeki fehmimi aynen yazmıştım. Zaman, fehmimi teyid ettiğinden neşrediyorum. Zeyli, perakende hakikatlerden bir aşuradır.", "ref": null}
@@ -576,7 +576,7 @@
 {"id": "sunuhat:00576", "tur": "metin", "sayfa": 113, "metin": "{(*): Tulûat'ın âhirine dikkat.}", "ref": null}
 {"id": "sunuhat:00577", "tur": "metin", "sayfa": 113, "metin": "Biri birinden eltaf ve eşeff, kudretin çok âyineleri vardır. Camdan suya, sudan havaya, havadan esîre, esîrden âlem-i misale, hattâ zamana, hattâ fikre ilââhir tenevvü' ediyor. Suda kesifin aksi, aslın aynı değilse, nuranîde gayrı da değil, havada aynıdır.", "ref": null}
 {"id": "sunuhat:00578", "tur": "metin", "sayfa": 113, "metin": "Hava âyinesinde bir kelime milyonlar kelimat olur. Kudretin şu matbaasında sırr-ı tenasül, kalem-i sun'-u İlahî acib istinsah ediyor.", "ref": null}
-{"id": "sunuhat:00579", "tur": "arapca", "sayfa": 113, "metin": "فَتَبَارَكَ اللّٰهُ اَحْسَنُ الْخَالِق۪ينَ [Meali: \"Yaratıcılık mertebelerinin en güzelinde olan Allah'ın şânı ne yücedir.\" Mü'minûn Sûresi, 23:14.]", "ref": null}
+{"id": "sunuhat:00579", "tur": "arapca", "sayfa": 113, "metin": "فَتَبَارَكَ اللّٰهُ اَحْسَنُ الْخَالِق۪ينَ [Meali: \"Yaratıcılık mertebelerinin en güzelinde olan Allah'ın şânı ne yücedir.\" Mü'minûn Sûresi, 23:14.]", "ref": ["sozler:05124"]}
 {"id": "sunuhat:00580", "tur": "ayrac", "sayfa": 113, "metin": "* * *", "ref": ["*"]}
 {"id": "sunuhat:00581", "tur": "metin", "sayfa": 114, "metin": "\"Misleyn telakki edilen zıddeyn\"", "ref": null}
 {"id": "sunuhat:00582", "tur": "metin", "sayfa": 114, "metin": "Zevkî olan sofiye vahdet-ül vücudu, Allah hesabına kâinatı inkârdır.", "ref": null}

@@ -8,7 +8,7 @@ tekrarları önceki kitaplardaki birimlere bağlar.
 """
 import json, re, unicodedata, collections, difflib, os, sys
 KOK = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-CIKTI = os.path.join(KOK, 'japonca', 'calisma', 'birimler')
+CIKTI = os.environ.get('BIRIM_CIKTI') or os.path.join(KOK, 'japonca', 'calisma', 'birimler')
 AR = r'\u0600-\u06ff\u0750-\u077f\ufb50-\ufdff\ufe70-\ufefc'
 ARX = re.compile('[%s]' % AR)
 SEP = re.compile(r'^\*( ?\*)+$')
@@ -142,7 +142,9 @@ def main():
             u['_w'] = norm(u['metin'])
             bs.append(len(W)); W += u['_w']
         bs.append(len(W))
-        bas_ix = {b: x for x, b in enumerate(bs) if x < len(U) and (x == 0 or True)}
+        bas_ix = {}
+        for x, b in enumerate(bs):
+            if x < len(U): bas_ix.setdefault(b, x)
         x = 0
         say = collections.Counter()
         while x < len(U):
@@ -215,5 +217,5 @@ def main():
         top.update(say)
         print('%-13s birim %6d  yeni %8d  tekrar %8d  (yeni içinde benzerli %d)' % (kod, len(U), say['yeni'], say['ref'], say['ipuclu']))
     print(dict(top))
-    json.dump(farklar, open('/tmp/claude-0/s/180230955417/scratchpad/farklar.json', 'w'), ensure_ascii=False)
+    json.dump(farklar, open('/dev/null', 'w'), ensure_ascii=False)
 if __name__ == '__main__': main()

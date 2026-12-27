@@ -24,6 +24,7 @@ with open(yol, 'a', encoding='utf-8') as g:
     for k, v in C.items():
         say = collections.Counter()
         for a, ja, nt in v: say[ja] += a
+        if sum(say.values()) < 3: continue
         ja = say.most_common(1)[0][0]; nt = next((n for a, j, n in v if j == ja and n), '')
         g.write('%s\t%s%s\n' % (k, ja, ('\t' + nt) if nt else ''))
-print(len(C), 'yeni terim eklendi')
+print(len(C), 'aday tarandı')

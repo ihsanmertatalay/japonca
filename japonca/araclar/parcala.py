@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Yeni (tekrar olmayan) birimleri çeviri parçalarına böler. Kullanım: parcala.py <kod> [...]"""
-import sys, os, re, json, glob
+import sys, os, re, json, glob, difflib
 from ortak import *
 HEDEF = 26000
 def terimler():
@@ -26,12 +26,36 @@ def oran(u, hs, D):
     a = altili(u['metin']); b = set()
     for h in hs: b |= altili(D.kaynak[h]['metin'])
     return len(a & b) / len(a)
+def sade(t):
+    t = re.sub(r'\s*⟦P\d+⟧\s*', ' ', re.sub(r'\[Meali:.*?\]', '', t))
+    return AR_RUN.sub('⟨Arapça⟩', t)
+def benzer_goster(u, k, ja):
+    """benzer birimin çevirisini ve kaynaklar arasındaki kelime farklarını kısa biçimde verir"""
+    a, b = sade(k).split(), sade(u['metin']).split()
+    f = lambda L: [''.join(norm(w)) or w for w in L]
+    ops = difflib.SequenceMatcher(None, f(a), f(b), autojunk=False).get_opcodes()
+    es = [o for o in ops if o[0] == 'equal' and o[2] - o[1] >= 3]
+    if not es: return None
+    a1, a2, b1, b2 = es[0][1], es[-1][2], es[0][3], es[-1][4]
+    fark = ['“%s” → “%s”' % (' '.join(a[o[1]:o[2]])[:160], ' '.join(b[o[3]:o[4]])[:160]) for o in ops if o[0] != 'equal' and o[1] >= a1 and o[2] <= a2 and o[3] >= b1 and o[4] <= b2]
+    ja = AR_RUN.sub('⟨Arapça⟩', ja).replace('\n', '⏎')
+    kisim = ''
+    if a2 - a1 < .6 * len(a) and len(ja) > 300:
+        p1, p2 = max(0, a1 / len(a) - .15), min(1, a2 / len(a) + .15)
+        x, y = int(p1 * len(ja)), int(p2 * len(ja))
+        x = max([0] + [m.end() for m in re.finditer('。', ja[:x])]); z = ja.find('。', y); y = len(ja) if z < 0 else z + 1
+        kisim = ' (yalnız ilgili bölge; %KOPYA tam metni getirir)'; ja = ja[x:y]
+    ek = []
+    if b1 > 0 or b2 < len(b): ek.append('bu birimde ortak kısım: “%s … %s”' % (' '.join(b[b1:b1 + 5]), ' '.join(b[max(b1, b2 - 5):b2])))
+    if a1 > 0 or a2 < len(a): ek.append('benzer metinde ortak kısım: “%s … %s”' % (' '.join(a[a1:a1 + 5]), ' '.join(a[max(a1, a2 - 5):a2])))
+    return '~~ KAYNAK FARKLARI (benzer → bu): %s%s\n~~ MEVCUT ÇEVİRİSİ%s: %s' % ('; '.join(fark[:40]) or 'yok', ('\n~~ ' + '; '.join(ek)) if ek else '', kisim, ja)
 def yaz(kod, no, U, i, j, R, D, yol, yalniz=None):
     B = U[i:j]
     ic = []; bekle = []; icinde = {u['id'] for u in B if u['ref'] is None}
     for u in B:
         num = int(u['id'].split(':')[1])
         if u['tur'] == 'ayrac': continue
+        if yalniz is not None and num not in yalniz and min(abs(num - y) for y in yalniz) > 1: continue
         if u['ref'] is not None:
             if u['ref'] == [] : continue
             t = re.sub(r'\[Meali:.*?\]', '', u['metin'])
@@ -53,10 +77,11 @@ def yaz(kod, no, U, i, j, R, D, yol, yalniz=None):
         bekle.append(num)
         m, L = ayikla(u['metin'])
         s = '@@ %d%s\n%s' % (num, ' [başlık]' if u['tur'] == 'baslik' else '', m)
-        ben = [(h, D.kaynak[h]['metin'], D.coz(h)) for h in hazir]
+        ben = [(h, D.kaynak[h]['metin'], D.coz(h)) for h in hazir if oran(u, [h], D) >= .12 or oran(D.kaynak[h], [u['id']], D) >= .3]
         if ayni: s += '\n~~ (bu parçadaki @@ %s ile kısmen aynı; ortak kısımların çevirisi aynı olsun)' % ', '.join(str(int(h.split(':')[1])) for h in ayni)
         for h, k, jt in ben[:4]:
-            s += '\n~~ BENZER %s\n~~ KAYNAK: %s\n~~ ÇEVİRİSİ: %s' % (h, re.sub(r'\[Meali:.*?\]', '', k), jt.replace('\n', '⏎'))
+            g = benzer_goster(u, k, jt)
+            if g: s += '\n~~ BENZER %s\n%s' % (h, g)
         ic.append(s)
     json.dump(bekle, open(yol[:-4] + '.json', 'w'))
     if not bekle:
