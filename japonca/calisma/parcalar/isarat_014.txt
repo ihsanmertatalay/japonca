@@ -130,6 +130,11 @@ mevcud → 存在し給う御方（マウジュード）  ※isim
 sariye → サーリヤ
 kelime → 句（第一の句…第十一の句）  ※Yirminci Mektub'un onbir kelimesi
 musahedat → 霊的な目睹（ムシャーハダ）  ※velayet
+marifet → 知（マアリファ）
+tasdik → 真実と認めること（タスディーク）  ※tasavvur mukabili
+asir → 一くだり（アシュル）
+silsile → 系譜（スィルスィラ）  ※tarîkat
+riza → 満悦（リダー）  ※makam
 
 ## Önceki bağlam (çevrilmeyecek)
 Hülâsa:
@@ -370,6 +375,7 @@ Bu cümle, beşerin istifadesi yalnız Arz'a münhasır olmadığına, sema dahi
 Bu cümledeki ilm-i küllî, semavatın tanzim ve tesviyesine delil olduğu gibi, tanzim ve tesviyenin vücudu da ilm-i küllînin vücuduna delildir.
 
 == 1528 (tekrar; ÇEVRİLMEYECEK) İkinci Vecih ise:
+   → 他方、第二の面：
 
 @@ 1529
 Evvelki cümle kudret-i kâmileye, bu cümle ise küllî ve şümullü ilme delalet eder.
