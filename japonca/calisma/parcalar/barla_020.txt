@@ -1,0 +1,759 @@
+# PARÇA barla_020 — Barla Lâhikası (sayfa 318–335)
+
+## Terimler (bu parçada geçenler; bağlayıcı)
+cenab i hak → 至高なるアッラー  ※Cenab-ı Hak(k)
+vacib ul vucud → 必然的に在る御方
+sani → 造り主  ※Sâni' (masnu' = 御作品, san'at = 匠の技・御業)
+halik → 創造主
+kerim → 寛大なる御方  ※Kur'an-ı Kerim'de 尊き
+hafiz → 守護し給う御方  ※Allah'ın ismi Hafîz; hâfız (şahıs): クルアーン暗誦者; unvan 「ハーフズ・アリ」
+hakem → 裁定者（ハカム）
+adl → 公正（アドル）
+ism i azam → 最大の御名（イスム・アーザム）
+esma i ilahiye → アッラーの御名
+lafza i celal → 「アッラー」という威厳ある御名
+sifat → 属性  ※Allah için 御属性
+tecelli → 顕現
+cilve → 顕れ
+celal → 威厳（ジャラール）  ※cemal ile karşıt kullanımda
+kemal → 完全性  ※kemal-i intizam: 完全なる秩序; kemalât: 諸々の完成・完全性
+hikmet → 叡智  ※felsefe/tabiî ilim manasında 哲学・学問; "hikmet-i beşeriye" 人間の哲学
+inayet → 恩顧
+ihsan → 恵与  ※tasavvuf bağlamında 善美（イフサーン）
+ikram → 厚遇・恩賜  ※ikram-ı İlahî アッラーの恩賜
+lutuf → 恩恵
+rahmet → 慈悲
+merhamet → 憐れみ
+kader i ilahi → アッラーの定命
+kader → 定命（カダル）
+ars → 玉座（アルシュ）
+kuran i hakim → 英知に満ちたクルアーン
+kur an i mu ciz → 奇跡の語りなるクルアーン  ※Kur'an-ı Mu'ciz-ül Beyan
+kuran i azimussan → いと偉大なるクルアーン
+furkan i hakim → 英知に満ちた識別の書（フルカーン）
+furkan → 識別の書（フルカーン）
+icaz i kuran → クルアーンの奇跡性（イウジャーズ）
+i caz → 奇跡性（イウジャーズ）  ※i'caz 模倣を許さぬ奇跡性; îcaz (kısalık) ise 簡潔さ
+mucizat i ahmediye → アフマド（彼に祝福と平安あれ）の奇跡  ※(A.S.M.) kaynakta yoksa dua ibaresini ekleme
+mucize → 奇跡  ※mu'cizat 諸奇跡
+ayet → 御言葉（アーヤ）  ※Kur'an âyeti; kevnî delil manasında 徴; sayı verirken 節
+ayat → 御言葉・徴
+sure → 章  ※sure adı §7
+tefsir → 解釈（タフスィール）  ※eser için 注釈書
+belagat → 修辞の妙（バラーガ）  ※ilm-i belâgat 修辞学
+resul i ekrem → 最も高貴なる使徒
+peygamber → 預言者
+resul → 使徒
+nubuvvet → 預言者性
+risalet → 使徒性
+sahs i manevi → 精神的共同人格  ※bir şahıs hakkında 霊的人格
+hakikat i muhammediye → ムハンマドの真実相  ※Ahmediye: アフマドの真実相
+nur u muhammedi → ムハンマドの光
+mirac → 昇天（ミウラージュ）
+hadis → ハディース
+salavat → 預言者への祝福祈願（サラワート）
+seriat → シャリーア（聖法）
+vacib → 必須（ワージブ）  ※kelâm/felsefede 必然（的存在）
+kebair → 大罪
+namaz → 礼拝
+hac → 巡礼（ハッジ）
+ramazan → ラマダーン月
+leyle i kadir → 御稜威の夜（ライラトゥル・カドル）
+suhur u selase → 聖なる三か月
+dua → 祈願  ※du'a
+teslim → 帰順  ※silah/evrak teslimi vb. ise bağlama göre
+tesbih → 讃美（タスビーフ）  ※alet ise 数珠
+hamd → 称讃
+tefekkur → 省察（タファックル）
+ibadet → 崇拝行為（イバーダ）
+iman → 信仰（イーマーン）  ※parantez yalnız ilk geçişte
+hakaik i kuraniye → クルアーンの諸真理
+hakikat i kuraniye → クルアーンの真理
+hakikat → 真理  ※bir şeyin iç yüzü manasında 真実相・実相
+hakaik → 諸真理
+ilhad → 背信  ※ehl-i ilhad 背信の徒, mülhid 背信者
+hasir → 復活（ハシュル）  ※haşr-i cismanî 肉体の復活, haşr-i a'zam 最大の復活
+kiyamet → 終末（キヤーマ）  ※kıyamet günü 復活の日
+mahkeme i kubra → 最大の法廷
+hesab → 清算  ※âhiret hesabı
+mizan → 秤（ミーザーン）  ※düzen/ölçü manasında 均衡・尺度
+ahiret → 来世
+hayat i ebediye → 永遠の生
+saadet i ebediye → 永遠の幸福
+cennet → 楽園  ※cennet-i a'lâ 至高の楽園, Firdevs フィルダウス
+cehennem → 火獄
+melaike → 天使
+cebrail → ジブリール
+ecel → 定められた寿命（アジャル）
+gayb → 不可視（ガイブ）  ※gaybî 不可視界よりの
+alem i beka → 永続の世界
+dunya → 現世  ※yerküre/âlem manasında 世界
+beka → 永続
+imkan → 可能性（イムカーン）  ※kelâm; mümkinat 可能的存在
+mevcudat → 存在物
+mahlukat → 被造物
+kainat → 万有  ※bağlama göre 宇宙
+alem → 世界
+intizam → 整然たる秩序
+tesaduf → 偶然
+yakin → 確信  ※mekân/zaman yakınlığına dikkat
+nefis → ナフス（自我）  ※bölümde ilk geçişten sonra ナフス; "nefsinde/nefs-i emirde" gibi deyimlere dikkat
+kalb → 心  ※organ ise 心臓
+ruh → 魂  ※霊魂; "Ruh-ul Kudüs" 聖なる霊
+akil → 理性
+vicdan → 良心
+mahiyet → 本質
+siddik → 誠実なる  ※(R.A.) lakabı: スィッディーク
+uhuvvet → 同胞愛
+sabir → 忍耐
+kanaat → 足るを知ること  ※kanaat-ı kat'iye ise 確信
+israf → 浪費
+gunah → 罪
+nev i beser → 人類
+nev i insan → 人類
+veli → 聖者（ワリー）  ※evliya 聖者たち
+kutub → 極（クトゥブ）  ※kutb-u a'zam 最大の極
+keramet → 聖者の奇瑞（カラーマ）
+naksi → ナクシュバンディー  ※şah-ı nakşibend シャー・ナクシュバンド
+tevafuk → 符合（タワーフク）
+isaret i gaybiye → 不可視界よりの示唆
+ehl i hakikat → 真理の徒
+ehl i tahkik → 究明の学徒
+nurlar → 『ヌール』の諸書  ※Risale-i Nur kasdediliyorsa; değilse 光
+risale → 論考
+risaleler → 諸論考
+said → サイード
+ustad → 師  ※hitapta わが師よ／師; Üstadımız われらの師
+sozler → 『言葉集』  ※tek söz: 第〜の言葉
+soz → 言葉  ※Yirminci Söz: 第二十の言葉
+mektubat → 『書簡集』  ※mektubat-ı Samedaniye ise サマドなる御方の書簡
+mektub → 書簡  ※Yirminci Mektub: 第二十の書簡; sıradan mektup: 手紙
+lem alar → 『閃光集』
+lem a → 閃光  ※Otuzuncu Lem'a: 第三十の閃光
+hizmet i kuraniye → クルアーンへの奉仕
+hizmet → 奉仕
+husrev → フスレヴ
+hulusi → フルースィ
+sabri → サブリ
+refet → レフェト
+rusdu → リュシュデュ
+suleyman → スレイマン  ※peygamber/Kanuni: スライマーン／スレイマン1世
+lutfi → リュトフィ
+abdulmecid → アブドゥルメジド
+abdurrahman → アブドゥルラフマン
+bekir → ベキル
+galib → ガーリプ
+hakki → ハック
+mustafa cavus → ムスタファ・チャヴシュ
+hoca → 師（ホジャ）
+seyh → シェイフ  ※Arap/klasik: シャイフ
+bey → ベイ
+efendi → エフェンディ
+imam i rabbani → イマーム・ラッバーニー
+imam i gazali → ガザーリー  ※İmam-ı: イマーム・ガザーリー
+imam i ali → アリー  ※İmam-ı Ali: イマーム・アリー
+sah i geylani → シャイフ・ジーラーニー
+mevlana → マウラーナー  ※Rumî
+mevlana cami → マウラーナー・ジャーミー
+imam i azam → 最大のイマーム（アブー・ハニーファ）
+celaleddin i suyuti → スユーティー
+omer → ウマル  ※sahabe; Türk şahıs オメル
+adem → アーダム  ※aleyhisselâm; "adem" (yokluk) ise 無
+ibrahim → イブラーヒーム  ※Türk şahıs: イブラヒム
+isparta → ウスパルタ
+barla → バルラ
+kuleonu → クレオニュ
+islamkoy → イスラームキョイ
+sam → ダマスカス
+kure i arz → 地球
+semavat → 諸天
+hayvanat → 動物
+zihayat → 生命あるもの
+hakim → 英明なる御方（ハキーム）  ※Hakîm (hikmet sahibi); Hâkim (hükmeden) ise 統治者・裁定者; mahkeme hâkimi 裁判官; felsefeci "hakîm/hükema" 哲人
+kadir → 全能なる御方  ※Kadîr; Leyle-i Kadir ayrıdır
+latif → 精妙なる御方  ※Allah'ın ismi Latîf; sıfat ise 麗しい・精妙な
+ism i → 御名  ※İsm-i Rahman: 「慈悲あまねく御方」の御名
+taklid → 模倣
+hilkat → 創造
+hak → 真理・権利・正当  ※bağlama göre; ihkak-ı hak 権利の実現
+vucud → 存在  ※beden manasında 身体
+sems us sumus → 諸太陽の太陽（シャムスッシュムース）
+dergah → 御許  ※-ı İlahî
+zevk → 内なる味わい（ザウク）  ※manevî
+vesselam → 平安あれ（ワッサラーム）
+mazhar → 顕れの場
+ziya → 光輝  ※nur'dan ayrı
+kozmografya → 天文学
+masadak → （意味の）当てはまるもの
+medar i senevi → 年周軌道
+futur → 倦怠
+himmet → 霊的な助力（ヒンマ）  ※Gavs'ın himmeti
+hafiz mustafa → ハーフズ・ムスタファ
+abdullah cavus → アブドゥッラー・チャヴシュ
+kaside → 頌詩（カスィーダ）
+sadaka → 施し（サダカ）
+zekai → ゼキャーイ
+hisset → 吝嗇
+mustensih → 書写者
+elif → アリフ
+nota → 覚え書き  ※Onyedinci Lem'a
+malik → 所有し給う御方（マーリク）  ※ism-i İlahî
+dustur → 規範
+tesrik i mesai → 協働
+tevfik → 御助け（タウフィーク）
+insa → 築き上げること（インシャー）
+onbesinci nota → 第十五の覚え書き
+acluni kesful hafa → アジュルーニー『カシュフル・ハファー』
+intisab → つながり
+gurbet → 異郷の孤独
+el acluni kesful hafa → アジュルーニー『カシュフル・ハファー』
+hassa → 特質  ※hayatın hâssaları
+mulk → 外的王国（ムルク）  ※melekût mukabili
+tanzim → 秩序づけ  ※fiil-i tanzim
+mertebe → 位階  ※Lem'a-i Arabiye
+kull → 全体（クッル）
+fikra → 小節（第六の小節）  ※Yirminci Mektub, İkinci Makam
+muftu → ムフティー
+bida → ビドア（後代の逸脱）
+ahiret kardesi → 来世の兄弟
+vekil → 委ねられる御方（ワキール）  ※ni'mel vekil
+adil → 公正なる御方（アーディル）  ※ism-i İlahî
+misafirhane i dunya → 現世という客舎
+yedi kebair → 七つの大罪
+feyz → 霊的な恵み（ファイズ）
+suhuf → 書巻（スフフ）
+isarat i kuraniye → 『クルアーンの示唆』  ※Birinci Şua
+muhakkik → 究明の学者／究明を極めた
+aziz → 威力並びなき御方（アズィーズ）  ※esmâ
+mevcud → 存在し給う御方（マウジュード）  ※isim
+nukteli isaret → 機微ある示唆
+samli hafiz → シャムル・ハーフズ  ※Tevfik
+lafzullah → 「アッラー」という御名の語
+kelime → 句（第一の句…第十一の句）  ※Yirminci Mektub'un onbir kelimesi
+suleyman efendi → スレイマン・エフェンディ  ※Mevlid yazarı
+tefeul → 吉兆を求めること（タファーウル）
+saika → 駆り立てる感覚（サーイカ）
+refika i hayat → 人生の伴侶
+seyda → セイダー
+marifet → 知（マアリファ）
+niyaz → 懇願（ニヤーズ）
+riza → 満悦（リダー）  ※makam
+munasebet → 結びつき  ※kelimeler/harfler arası
+tasavvur → 表象（タサウウル）  ※ilim mertebesi
+mecmua → 集成  ※Nur mecmuaları
+niyet → 意図（ニーヤ）
+secde → 跪拝（サジダ）
+haram → 禁じられたこと（ハラーム）
+nokta → 『ヌクタ（点）』  ※risale adı
+divan i nubuvvet → 預言者性の集い
+nazm → 構成（ナズム）  ※Kur'an nazmı
+mehaz → 源泉
+gayret → 峻厳さ（ガイラ）  ※İlahî izzet ve gayret
+mihmandar i kerim → 寛大なるもてなしの主
+suret → 様相  ※Onuncu Söz'deki On İki Suret
+secere i kainat → 万有の樹
+eyyam i kuraniye → クルアーンの「日」
+meyve → 『果実の論考』  ※Risalesi
+temessul → 映現（タマッスル）
+ikaz → 警醒  ※Yirmibirinci Söz'ün beş ikazı
+mukellef → 責務を課された者（ムカッラフ）
+halik i kull i sey → 万物の創造主
+asil → 根本（第〜の根本）  ※On İki Asıl başlıkları
+medar → 根拠  ※Birinci Medar
+cekirdek i asli → 根源の種子
+lillah → リッラー（アッラーのために）
+kafi → すべてを満ち足らわせ給う御方  ※esmâ
+istiyak → 慕情
+divan → 詩集（ディーワーン）  ※şiir
+itikad → 信条（イウティカード）  ※ilim mertebesi
+muhakkikin → 究明の学者たち
+
+## Önceki bağlam (çevrilmeyecek)
+Eğer denilse: Şu tevafukat-ı gaybiye eğer bir meziyet-i belâgat olsa idi, Kur'an-ı Mu'ciz-ül Beyan belâgatların enva'ından en ileride olduğu gibi, bu nevide de en ileri olmak lâzım gelirdi. Eğer bir meziyet-i belâgat değil, neden büyük bir ikram-ı İlahî sayıyorsunuz? Hem hangi kitab olursa olsun, bu nevi tesadüfat içinde çok bulunabilir.
+Elcevab:
+…âzım geldiği için, hıfzı çok işkal edecek ve hâfızları çok azaltacak olan şu nevi tevafukat-ı müteşabihe, Kur'an-ı Hakîm'de çok ileri gitmemiştir. Ehl-i hıfza, rahmet içinde mutabık-ı mukteza-yı hal bir manevî belâgatı, bu meziyet-i belâgatın terkiyle yapmıştır. Çok defa kısa kesmekle, çok uzun manaları ifade etmesi gibi. Hem şu tevafukat-ı belâgat olmasa da, madem içinde eser-i kasd ve şuur görünür; kasd ve şuur ise, bilmüşahede ve bil'itiraf, müellif ve müstensihlerin değil, elbette bir dest-i gaybînin tanzimiyledir. Ve o dest-i gaybînin bu tarz müdahalesi ise, alâmet-i kabuldür ve rızaya emaredir. Ve bu emare de remz eder ki; yazılan hakikatlar kusursuzdur, hak bir surette gösterilmiştir.
+
+## BİRİMLER
+
+@@ 2737
+Amma sair kitablarda şu nevi tevafukat bulunuşu tesadüfe verilebilir. Fakat şu risalelerdeki şuurlu tevafukat-ı gaybiyeyi, bütün gören zâtların ittifakıyla, şuursuz tesadüfe havale edilemez ve verilmesine imkân verilmiyor. Hattâ en mühim iki müstensih ve bizler, değil ki bir risalenin umumunda; bir tek sahife kanaat verir ki, tesadüf karışamaz, haddi değildir. Çünki misil olarak iki-üç kelime bulunur; birbirine bakar öyle bir vaziyette ki, zahiren bir kasdı irae ediyor.
+
+@@ 2738
+Meselâ: Şimdi bakıyoruz, şu sahifede yaş lafzı, üç defa tekerrür etmiş. Üçü öyle bir vaziyette birbirine bakıyor ki, şübhe bırakmaz ki, bir tanzim-i gaybîdir. Hem şimdi baktığımız şu sahifede, yalnız altı hüzün kelimesi var. O altı hüzün, üç satırda öyle latif iki kavisi teşkil etmiş ki, neş'eli bir hüznü görene verir.
+
+@@ 2739
+Hem işaret-i gaybiye olmak için, başka hiçbir kitabda bulunmamak lâzım gelmez. Meselâ: Nasılki belâgat-ı Kur'aniye derece-i i'caza vâsıl olduğu için, bir mu'cize-i risalet olduğu halde; sair ehl-i belâgatın umum kitablarında, derecatlarına göre belâgat vardır. Onlarda belâgat bulunması, i'caz-ı Kur'an'a münafî olamaz.
+
+@@ 2740
+Öyle de i'caz-ı Kur'an'ın yüzer kısmından bir kısmının cilvesi, bir nevi ikram-ı İlahî nev'inden, Kur'an'ın bir nevi tefsiri olan Sözler'de, hakaik-i Kur'aniyenin hüsn-ü intizamına işareten görünüp tecelli etmesine, sair kitablarda tevafukatın bulunması zarar vermez. Çünki o dereceye yetişmezler. Çünki Sözler'deki o nevi tevafukat, o dereceye gelmiş ki, dikkat edenlere kat'î kanaat verir ki, beşerin düşünüşü değil ve ihtiyarıyla da olmamıştır. Belki nakşî bir nevi Kur'an i'cazının gölgesinin gölgesi, kendi tefsirinin âyinesinde, bir nevi ikram-ı İlahî suretinde temessül ediyor.
+
+== 2741 (tekrar; ÇEVRİLMEYECEK) اَلْحَمْدُ لِلّٰهِ هٰذَا مِنْ فَضْلِ رَبّ۪ى 
+   → اَلْحَمْدُ لِلّٰهِ هٰذَا مِنْ فَضْلِ رَبّ۪ى［称讃はアッラーに属す。「これはわが主の恩恵によるものである」（蟻章27:40）］
+
+@@ 2743
+Yirmisekizinci Mektub'un Sekizinci Mes'elesinin Üçüncü Nüktesi:
+
+== 2744 (tekrar; ÇEVRİLMEYECEK) بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ وَاِنْ مِنْ شَيْءٍ اِلَّا يُسَبِّحُ بِحَمْدِه۪ 
+
+@@ 2745
+⟦A1: اَلسَّلَامُ عَلَيْكُمْ وَ عَلٰى وَالِدَيْكُمْ وَ عَلٰى اِخْوَانِكُمْ وَ عَلٰى رُفَقَائِكُمْ ف۪ى دَرْسِ الْقُرْاٰنِ⟧ [Meali: Allahın selâmı sizin, anne ve babanızın, kardeşlerinizin, Kurân dersindeki arkadaşlarınızın üzerine olsun.]
+
+== 2746 (tekrar; ÇEVRİLMEYECEK) Aziz Kardeşim!
+   → 親愛なる兄弟よ！
+
+== 2747 (tekrar; ÇEVRİLMEYECEK) Evvelâ:
+   → 第一に、
+
+@@ 2748
+Kardeşimiz Abdülmecid'in, Yirmialtıncı Mektub'un Üçüncü Mebhasını, lüzumsuz bir ihtiyata binaen ziyade görmesini, sen de onun ziyadesini ziyade görmekliğin beni ziyade sevindirdi.
+
+@@ 2749
+⟦A1: وَ كَيْفَ اَخَافُ مَٓا اَشْرَكْتُمْ وَلَا تَخَافُونَ اَنَّكُمْ اَشْرَكْتُمْ بِاللّٰهِ⟧ [Meali: "Siz Allaha ortak koşmaktan korkmazken, ben mi sizin ortak koştuklarınızdan korkacağım?" Enâm Sûresi, 6:81.] diyen ve Kur'an'ın takdirine mazhar olan Hazret-i İbrahim Aleyhisselâm'ın ittiba'ına mükellef olduğumuza işaret eden ⟦A2: فَاتَّبِعُوا مِلَّةَ اِبْره۪يمَ حَن۪يفًا مُسْلِمًا⟧ sırrına mazhar olduğumuzu bilmeliyiz.
+
+== 2750 (tekrar; ÇEVRİLMEYECEK) Sâniyen:
+   → 第二に、
+
+@@ 2751
+Bana karşı umumen dost bir şehir ahalisinden bir müftü, sathî bir nazarıyla, vâhî bazı tenkidatı, Onuncu Söz'ün teferruat kısmına etmiş diye Abdülmecid yazıyor. Abdülmecid'in ona verdiği cevablar, iki yer müstesna, mütebâkisi kâfidir. Fakat iki yerde, o da o zâtın sathî sualine, sathî olarak cevab vermiş:
+
+== 2752 (tekrar; ÇEVRİLMEYECEK) Birincisi:
+   → 第一は、
+
+@@ 2753
+O zât demiş ki: "Onuncu Söz'ün hakikatları münkirlere karşı değil. Çünki sıfât ve esma-i İlahiyeye bina edilmiş." Abdülmecid cevabında diyor ki: "Münkirleri hakikatlardan evvelki dört işaretle imana getirmiş, ikrar ettirmiş. Sonra hakikatları dinlettiriyor." mealinde cevab vermiş.
+
+@@ 2754
+Hakikî cevabı şudur ki: Herbir hakikat, üç şeyi birden isbat ediyor; hem Vâcib-ül Vücud'un vücudunu, hem esma ve sıfâtını, sonra haşri onlara bina edip isbat ediyor. En muannid münkirden tâ en hâlis bir mü'mine kadar herkes her "Hakikat"tan hissesini alabilir. Çünki "Hakikat"larda mevcudata, âsâra nazarı çeviriyor.
+
+@@ 2755
+Der ki: Bunlarda muntazam ef'al var, muntazam fiil ise fâilsiz olmaz. Öyle ise bir fâili var. İntizam ve mizan ile o fâil iş gördüğü için, hakîm ve âdil olmak lâzım gelir. Madem hakîmdir, abes işleri yapmaz. Madem adaletle iş görüyor, hukukları zayi' etmez. Öyle ise bir mecma-i ekber, bir mahkeme-i kübra olacak.
+
+@@ 2756
+İşte "Hakikat"lar bu tarzda işe girişmişler. Mücmel olduğu için üç davayı birden isbat ediyorlar. Sathî nazar farkedemiyor. Zâten o mücmel "Hakikat"ların herbirisi, başka risaleler ve Sözler'de kemal-i izahla tafsil edilmiş.
+
+@@ 2757
+Abdülmecid'in ikinci nâkıs cevabı şudur ki:
+
+@@ 2758
+O zâtın yanlış sualine mümaşat edip, yanlışını kabul ettiği için, yanlış etmiş. Çünki Onuncu Söz'ün "Haşiye"sinde, ism-i a'zam, yalnız her ismin bir mertebesinden ibaret olduğu zikredilmemiş. Belki ⟦P321⟧ çok yerlerde demişiz: İsm-i a'zamdan ve her ismin a'zamî mertebesinden tezahür eder. İsm-i a'zamı isbat etmekle beraber, her ismin bir mertebe-i a'zamı var ki; Resul-i Ekrem Aleyhissalâtü Vesselâm bunlara mazhar olduğu gibi haşr-i a'zam da onlara bakıyor. Meselâ ism-i Hâlık meratibi, benim Hâlıkımdan tut, tâ Hâlık-ı Küll-i Şey'e kadar olan mertebe-i a'zama kadar meratibi var.
+
+@@ 2759
+O şübheli zâtın, her ismin bir mertebe-i a'zamı olduğunu tezyif etmek niyetiyle, mutasavvıfa-i mütefelsife fikridir demiş. Halbuki başta İmam-ı A'zam, İmam-ı Gazalî, Celaleddin-i Süyutî, İmam-ı Rabbanî, Şah-ı Geylanî gibi sıddıkîn-i muhakkikîn, ism-i a'zamı ayrı ayrı görmüşler. İmam-ı A'zam demiş: "El-Adl, El-Hakem ism-i a'zamdır" ve hâkeza. Her ne ise bu mes'ele bu kadar yeter.
+
+@@ 2760
+O zâtın sathî ilişmesinden üç cihetle memnun oldum:
+
+== 2761 (tekrar; ÇEVRİLMEYECEK) Birincisi:
+   → 第一は、
+
+@@ 2762
+Tenkid etmek istediği halde, edemediği için gösteriyor ki; Onuncu Söz'ün hakaikı, kabil-i tenkid değildir. Olsa olsa teferruat kabîlinden bazı ibarelerine ilişebilir.
+
+== 2763 (tekrar; ÇEVRİLMEYECEK) İkincisi:
+   → 第二は、
+
+@@ 2764
+İnşâallah âlî bir zekâ ve gayreti bulunan Abdülmecid'i gayrete getirdi. Hulusi'ye yakışacak çalışkan, müteyakkız bir arkadaş oldu.
+
+== 2765 (tekrar; ÇEVRİLMEYECEK) Üçüncüsü:
+   → 第三は、
+
+@@ 2766
+O zât müşteridir ki ilişmiş, müşteri olmayan lâkayd kalır. İnşâallah ileride tam istifade edecek.
+
+@@ 2767
+Bu nüktenin bir güzel mealini ya sen, ya Abdülmecid kaleme alıp, benim selâmımla, memnuniyetimle beraber, o zâta gönderebilirsiniz.
+
+@@ 2768
+Mahallenizin imamı Hâfız Ömer Efendi'ye selâm et ve de ki, ben onu kabul ettim. Talebelik şartlarını da ona söyle. Pederiniz ve Fethi Bey ve Hoca Abdurrahman, Sözler'i ciddî dinlemeleri beni çok mesrur ediyor. Ben onlara dua ediyorum. Onlar da bana dua etsinler. Seyda namındaki zât, pederinizin intisab ettiği zât değil, ondan evvel gelmiş iştihar etmiş mühim bir zâttır. Başta Sabri, Süleyman, Tevfik, bütün ihvanlar size selâm ediyorlar.
+
+== 2769 (tekrar; ÇEVRİLMEYECEK) Kardeşiniz
+   → あなたがたの兄弟
+
+== 2770 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+== 2772 (tekrar; ÇEVRİLMEYECEK) وَاِنْ مِنْ شَيْءٍ اِلَّا يُسَبِّحُ بِحَمْدِه۪ 
+
+== 2773 (tekrar; ÇEVRİLMEYECEK) اَلسَّلَامُ عَلَيْكُمْ وَ رَحْمَةُ اللّٰهِ وَ بَرَكَاتُهُ بِعَدَدِ عَاشِرَاتِ دَقَائِقِ اَيَّامِ الْفِرَاقِ 
+
+== 2774 (tekrar; ÇEVRİLMEYECEK) Aziz, sıddık kardeşim!
+   → 親愛なる、誠実なるわが兄弟よ！
+
+@@ 2775
+Sana bu defa Yirmidokuzuncu Mektub'un üçüncü kısmını ve beşinci kısmını gönderiyorum. Üçüncü kısımda bir sırr var. Ramazanda bir saatte, benimle müsevvid zât hasta iken sür'atle yazılmış. Göreceğiniz tarz aynen bulunmuş, biz hayret ettik. Anladık ki o kısımda Kur'an'a dair niyetimiz tam haktır ve lâzımdır ki, böyle olmuştur.
+
+@@ 2776
+Hem Mu'cizat-ı Ahmediye'deki tevafukata bir sened-i kat'î olarak iki parça (o mektubdan dördüncü, beşinci cüzlerini) gönderdim. O iki parça o risalenin te'lifinin akabinde, acemî bir müstensih müsvedde-i aslîden acele yazdığı, hattâ salavatları (A.S.M.) işaretiyle geçtiği halde, iki sene sonra tedkik ettik, ümidimiz fevkinde acib bir tevafuk gördük.
+
+@@ 2777
+Sonra ondan daha acemî bir müstensihe dedim: "Resul-i Ekrem (A.S.M.) kelimesiyle, Kur'an kelimesini kırmızı yaz, aynen o nüshayı istinsah et." Halbuki ikinci müstensih çok acemî idi. Evvelki müstensihin nüshasındaki tevafuku kısmen bozmuş, şuuru taalluk ettiği için letafetini ihlâl etmiş. Fakat yine tevafukata bir hüccet olur. Siz de güzelce kendinize tebyiz ediniz. O müsvedde-i ûlânın bir sureti ya sende veya Abdülmecid'de mahfuz kalsın.
+
+@@ 2778
+Felillahilhamd şimdi Kur'an-ı Mu'ciz-ül Beyan'ın ikiyüz ecza-i i'cazından bir cüz'ünü göze gösterecek birkaç Kur'an'ı yazdırıyoruz. Birisi tamam oluyor. İçinde (2806) Lafza-i Celal'den, yüzde bir müstesna, umumen tevafuku, gaybî tarzında görünüyor. Lafzullah'ı kırmızı ile yazdırdık, gören "Kur'an'ın i'cazını gözümle görebiliyorum" diyebilir. İnşâallah bu cüz'-i i'caz, hatt-ı Kur'anîyi muhafaza edecek, tahriften kurtaracak.
+
+@@ 2779
+Elmas kalemli kardeşlerimize taksim ettim. En birinci kardeşimiz Hakkı Efendi birinci cüz'ü yazdı. İkincisini, üçüncüsünü senin bedeline yazmağa hâhişkârdır.
+
+@@ 2780
+Başta vâlideyninize, Fethi Bey, Hoca Abdurrahman Bey, yeni talebem İmam Ömer Efendi olarak Sözler'le alâkadar olanlara selâm ve dua ediyorum, dualarını isterim.
+
+@@ 2781
+Sâbık Müftü Kemal Efendi'ye de ki: Müjde! Her bir saat hastalıklı ömrü, bir gün ibadet hükmündedir. Şu zamanda hayatın en iyi sureti böyledir. Biz dergâh-ı İlahîde onun hakkında en hayırlısını niyaz edip dua ediyoruz ve edeceğiz. Öylelerin duası makbuldür. Bana dua etsin. Hoca Abdurrahman ile Fethi Bey, ikisi has talebelerin daire-i duası içinde duada kazancıma hissedardırlar. İkisi bana dua etsinler. Eskide benim Ömer isminde talebem vardı, senin şimdiki orada Ömer Efendi ona duada arkadaş olmuştur.
+
+== 2782 (tekrar; ÇEVRİLMEYECEK) اَلْبَاقِى هُوَ الْبَاقِى 
+   → اَلْبَاق۪ى هُوَ الْبَاق۪ى［永続なる御方、ただかれのみが永続し給う］
+
+@@ 2783
+Kardeşiniz Mirzazade
+
+== 2784 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+@@ 2786
+Yirmidokuzuncu Mektub'un Dördüncü Kısmı hem uzundur, hem bir tek nüshadır. Bu defa gönderemedim. O kısım doğrudan doğruya i'caz-ı Kur'an'ın bir âyinesidir ve çok da mühimdir. Otuz sekiz sahifedir. Başta Sabri, Süleyman, Hüsrev, Bekir, Tevfik, Galib sizlere selâm ederler. Ondokuzuncu Mektub'un Dördüncü Cüz'ünü, Onbeşinci Nükteli İşaret'e kadar tashih ettim. Acele göndermek lâzım geldi, vakit bulamadım tam tashih edeyim.
+
+@@ 2787
+Sen evvelâ Onbeşinci Nükteli İşaret'ten sonra kendi nüshanızla mukabele edip tashih ediniz, sonra tebyiz ediniz. Yirmisekizinci Mektub'un Yedinci Mes'elesinde acib bir tevafuk görüldü, şöyle: İki sahife baştan başa, yalnız baştaki satır müstesna, yirmidokuz satır şuur ve ihtiyarımızın haricinde, bütün (elif) gelmiş. Bu bütün (elif) Yirmisekizinci Mektub'dan Yirmidokuzuncu Mektub'a ehemmiyetli bir işaret-i gaybiyedir, diyordu. Sonra nümunesini size göndereceğiz.
+
+== 2788 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+== 2790 (tekrar; ÇEVRİLMEYECEK) (Said Nursî'nin bir fıkrasıdır)
+
+@@ 2791
+⟦A1: بِاسْمِهِ وَاِنْ مِنْ شَيْءٍ اِلَّا يُسَبِّحُ بِحَمْدِه۪⟧ [Meali: Allahın adıyla. "Hiçbir şey yoktur ki Onu övüp tesbih etmesin." İsrâ Sûresi, 17:44.]
+
+== 2792 (tekrar; ÇEVRİLMEYECEK) اَلسَّلَامُ عَلَيْكُمْ وَ رَحْمَةُ اللّٰهِ وَ بَرَكَاتُهُ 
+
+@@ 2793
+Aziz, sıddık, hakikatlı âhiret kardeşim ve ciddî ve kuvvetli arkadaşım!
+
+@@ 2794
+Kur'an-ı Hakîm'in baş haşiyelerinde, âyât-ı Kur'aniyenin adedi 6666 olmakla, envâr-ı Kur'aniye ve hakikat-ı Furkaniye eyyam-ı şer'iye ile 6666 sene kadar Küre-i Arz'da hükmü cereyan edeceğine işaret ettiğine dair sualinize o vakit zihnim başka yere müteveccih olduğu için izahlı bir cevab veremedim. Sonra bana ihtar edildi ki: Âsım'ın suali ehemmiyetlidir, cevab ver. Ben de o ihtara binaen, üç esasla bir parça izah edeceğim:
+
+== 2795 (tekrar; ÇEVRİLMEYECEK) Birinci Esas:
+   → 第一の原則
+
+@@ 2796
+Nasılki Nur-u Muhammedî ve hakikat-ı Ahmediye Aleyhissalâtü Vesselâm, divan-ı nübüvvetin hem fâtihası hem hâtimesidir. Bütün Enbiya, onun asıl nurundan istifaza ve hakikat-ı dininin neşrinde onun muinleri ve vekilleri hükmünde oldukları ve nur-u Ahmedî (A.M.) cebhe-i Âdem'den tâ Zât-ı Mübarekine müteselsilen tezahür edip neşr-i nur ederek intikal ede ede tâ zuhur-u etemle kendinde cilveger olmuştur.
+
+@@ 2797
+Hem mahiyet-i kudsiye-i Ahmediye, Risale-i Mi'rac'da kat'î bir surette isbat edildiği gibi, şu şecere-i kâinatın hem çekirdek-i aslîsi, hem en âhir ve en mükemmel meyvesi olmuş. Öyle de hakikat-ı Kur'aniye, zaman-ı Âdem'den şimdiye kadar hakikat-ı Muhammediye (A.M.) ile beraber müteselsilen Enbiyaların suhuf ve kütüblerinde nurlarını neşrederek gele gele tâ nüsha-i kübrası ve mazhar-ı etemmi olan Kur'an-ı Azîmüşşan suretinde cilveger olmuştur.
+
+@@ 2798
+Bütün Enbiyanın usûl-ü dinleri ve esas-ı şeriatları, hülâsa-i kitabları Kur'anda bulunduğuna, ehl-i tahkik ve ehl-i hakikat ittifak etmişler. Bu sırra binaen, fetret-i mutlakanın zamanı ihraç edildikten sonra, rivayet-i meşhure ile zaman-ı Âdem'den tâ kıyamete kadar, eyyam-ı şer'iye ile tabir edilen 7000 seneden fetret-i mutlakanın zamanı tarh edildikten sonra 6666 sene kadar Din-i İslâm'ın sırrını neşreden hakikat-ı Kur'aniye Küre-i Arz'da ⟦P325⟧ ayrı ayrı perdeler altında neşr-i envâr edeceğine, âyâtın adedi işaret ediyor, demektir.
+
+== 2799 (tekrar; ÇEVRİLMEYECEK) İkinci Esas:
+   → 第二の原則
+
+@@ 2800
+Malûmdur ki, Küre-i Arz'ın mihveri üstündeki hareketiyle gece-gündüzler ve medar-ı senevîsi üstündeki hareketiyle seneler hasıl oluyor. Güneşle beraber her bir seyyarenin belki sevabitin ve Şems-üş Şümus'un dahi her birinin mihveri üstünde eyyam-ı mahsusalarını gösteren bir hareketi ve medarı üzerinde deveranı dahi bir nevi seneleri gösteriyor. Hâlık-ı Arz ve Semavat'ın hitabat-ı ezeliyesinde o eyyam ve seneleri dahi irae ettiğine delili şudur ki:
+
+@@ 2801
+Furkan-ı Hakîm'de ⟦A1: ثُمَّ يَعْرُجُ اِلَيْهِ ف۪ى يَوْمٍ كَانَ مِقْدَارُهُٓ اَلْفَ سَنَةٍ مِمَّا تَعُدُّونَ⟧ [Meali: "Sonra bütün işler, sizin gününüzle bin sene kadar uzun olan kıyamet gününde Ona arz edilir." Secde Sûresi, 32:5.]
+
+@@ 2802
+⟦A1: تَعْرُجُ الْمَلٰٓئِكَةُ وَ الرُّوحُ اِلَيْهِ ف۪ى يَوْمٍ كَانَ مِقْدَارُهُ خَمْس۪ينَ اَلْفَ سَنَةٍ⟧ [Meali: "Melekler ve Cebrâil, elli bin sene uzunluğunda bir gün olan kıyamet gününde, Allahın emrini almak üzere Arşa yükselirler." Meâric Sûresi, 70:4.] gibi âyetler isbat ediyor. Evet kış günlerinde ve şimal taraflarında gurub ve tulû' mabeyninde dört saat günden ve bu yerlerde kışta sekiz-dokuz saatten ibaret eyyamlardan tut, tâ Güneş'in mihveri üstünde bir aya yakın yevminden, hattâ Kozmoğrafya'nın rivayetine göre tâ "Rabb-üş Şi'ra" tabiriyle Kur'an'da namı ilân edilen ve şemsimizden büyük "Şi'ra" namında diğer bir şemsin belki bin seneden ibaret olan gününden, tâ Şems-üş Şümus'un mihveri üstündeki ellibin seneden ibaret bir tek yevmine kadar eyyam-ı Rabbaniye vardır.
+
+@@ 2803
+İşte Semavat ve Arz'ın Rabbi, o Şems-üş Şümus ve Şi'ra'nın Hâlıkı hitab ettiği vakit, o Semavat ve Arz'ın ecramına ve âlemlerine bakan kudsî kelâmında o eyyamları zikreder ve zikretmesi gayet yerindedir.
+
+@@ 2804
+Madem eyyamın lisan-ı şer'îde böyle ıtlakatı vardır. İlm-i Tabakat-ül Arz ve Coğrafya ve Tarih-i Beşeriyet ülemasınca nev'-i beşerin yedibin sene değil belki yüzbinler sene geçirdiğini teslim de etsek, Âdem'den kıyamete kadar ömr-ü beşer yedibin senedir olan rivayet-i meşhurenin sıhhatına ve beyan ettiğimiz 6666 sene nur-u Kur'an hükümferma olduğuna münafî olamaz, cerhedemez. Çünki eyyam-ı şer'iyenin dört saatten elli bin seneye kadar hükmü ve şümulü var. Fakat nefs-ül emirdeki eyyamın hakikatı o rivayet-i meşhurede hangisi olduğu şimdilik bu dakikada kalbime inkişaf ettirilmedi. Demek o sırrın inkişafı münasib değil.
+
+== 2805 (tekrar; ÇEVRİLMEYECEK) Üçüncü Esas:
+   → 第三の原則
+
+== 2806 (tekrar; ÇEVRİLMEYECEK) لَا يَعْلَمُ الْغَيْبَ اِلَّا اللّٰهُ 
+   → لَا يَعْلَمُ الْغَيْبَ اِلَّا اللّٰهُ［不可視（ガイブ）を知るは、ただアッラーのみ。］
+
+@@ 2807
+Şu mes'elede şimdilik delilini gösteremeyeceğim bir müddeayı beyan ediyorum. Şöyle ki: Şu dünyanın bir ömrü ve şu dünyadaki Küre-i Arz'ın dahi ondan kısa diğer bir ömrü ve Küre-i Arz'da yaşayan nev'-i insanın daha kısa bir ömrü vardır. Bu birbiri içinde üç nevi mahlukatın ömürleri, saatin içindeki dakika, sâniye, saatleri sayan çarkların nisbeti gibidir. Nev'-i insanın ömrü, Küre-i Arz'ın iki hareketiyle hasıl olan malûm eyyam ile olduğu gibi; zîhayatın vücuduna mazhar olduğu zamandan itibaren Küre-i Arz'ın ömrü ise merkez-i irtibatı olan Şems'in hareket-i mihveriyesiyle hasıl olan eyyam ile olması hikmet-i Rabbaniyeden uzak değildir. Ve dünyanın ömrü ise Şems-üş Şümus'un hareket-i mihveriyesi ile hasıl olan eyyam iledir.
+
+@@ 2808
+Şu halde nev'-i insanın ömrü yedibin sene eyyam-ı malûme-i Arziye ile olsa, Küre-i Arz'ın hayata menşe' olduğu zamandan harabiyetine kadar eyyam-ı Şemsiye ile ikiyüzbin seneden geçer. Ve Şems-üş Şümus'a tâbi' ve âlem-i bekadan ayrılıp Küremize bakan dünyaların ömrü -Şems-üş Şümus'un işarat-ı Kur'aniye ile her bir günü ellibin sene olmasıyla- yedibin sene o eyyam ile yüz yirmialtı milyar sene yaşarlar.
+
+@@ 2809
+{(Haşiye): Bu hesab Şamlı Hâfız, Kuleönü'nden Mustafa ve arkadaşı Hâfız Mustafa'nın şehadetiyle bir dakika zarfında ezber yapılmıştır. (Sene 360 gün hesabına göredir, kusur varsa bakılmamak gerektir.)}
+
+@@ 2810
+Demek eyyam-ı şer'iye tabir ettiğimiz eyyam-ı Kur'aniyede bunlar dâhil olabilirler. Evet Semavat ve Arz'ın Hâlıkı, Semavat ve Arz'a bakan bir kelâmıyla, Semavat ve Arz'ın sebeb-i hilkati ve çekirdek-i aslîsi ve en mükemmel âhir meyvesi olan bir zâta hitabında, o eyyamları istimal etmek, Kur'anın ulviyetine ve muhatabının kemaline yakışır ve ayn-ı belâgattır....
+
+@@ 2811
+⟦A1: وَ الْعِلْمُ عِنْدَ اللّٰهِ ٭ وَ اللّٰهُ اَعْلَمُ بِاَسْرَارِ كِتَابِه۪⟧
+
+== 2812 (tekrar; ÇEVRİLMEYECEK) رَبَّنَا لَا تُؤَاخِذْنَٓا اِنْ نَس۪ينَٓا اَوْ اَخْطَاْنَا 
+
+== 2813 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+@@ 2815
+Onbeşinci Nota'nın Üçüncü Mes'elesi
+
+@@ 2816
+Ey insan ve ey nefsim, muhakkak bil ki: Cenab-ı Hakk'ın sana in'am ettiği vücudun, cismin, a'zâların, malın ve hayvanatın ibahedir, temlik değildir. Yani, istifaden için kendi mülkünü senin eline vermiş, istifade et diye ibahe etmiş. Senin gibi, idare etmekten hakikaten âciz ve tedbirden cidden cahil bir şahsa temlik etmemiş. Çünki mülk olarak verse idi, idaresini sana bırakmak lâzım gelirdi.
+
+@@ 2817
+Acaba en kolay, en zahir ve daire-i ihtiyar ve şuurda dâhil olan bir midenin idaresini yapamadığın halde; nasıl göz ve kulak gibi daire-i ihtiyar ve şuurun haricinde idare isteyen şeylere mâlik olabilirsin?
+
+@@ 2818
+Madem sana verilen hayat ve hayatın levazımatı temlik değil, ibahedir. Elbette ibahenin düsturuyla hareket etmek lâzımdır. Yani nasıl bir zât, ziyafete misafirleri davet eder. Onlara, meclis ziyafetindeki eşyadan ve ziyafetten istifadeyi ibahe ediyor, temlik etmiyor. İbahe ve ziyafetin kaidesi ise; mihmandarın rızası dâhilinde tasarruf etmektir. Öyle ise israf edemez, başkasına ikram edemez, sofradan kaldırıp başkasına sadaka veremez, dökemez, zayi' edemez. Eğer temlik olsa idi, yapabilirdi ve kendi arzusuyla hareket edebilirdi.
+
+@@ 2819
+Aynen bunun gibi; Cenab-ı Hak sana ibahe suretinde verdiği hayatı intihar ile hâtime çekemezsin, gözünü çıkaramazsın ve manen gözü kör etmek demek olan gözü verenin rızası haricinde harama sarfedemezsin. Ve hâkeza kulağı ve dili ve bunlar gibi cihazatı harama sarfetmekle manen öldüremezsin. Ve eti yenilmeyen hayvanını lüzumsuz tazib edip katledemezsin. Ve hâkeza.
+
+@@ 2820
+Bütün sana verilen nimetler, bu misafirhane-i dünyanın sahibi olan Mihmandar-ı Kerim-i Zülcelal'in kavanin-i şeriatı dairesinde tasarruf etmek gerektir.
+
+== 2821 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+@@ 2823
+⟦A1: بِاسْمِهِ وَاِنْ مِنْ شَيْءٍ اِلَّا يُسَبِّحُ بِحَمْدِه۪⟧ [Meali: Allahın adıyla. "Hiçbir şey yoktur ki Onu övüp tesbih etmesin." İsrâ Sûresi, 17:44.]
+
+== 2824 (tekrar; ÇEVRİLMEYECEK) اَلسَّلَامُ عَلَيْكُمْ وَ رَحْمَةُ اللّٰهِ وَ بَرَكَاتُهُ 
+
+@@ 2825
+Aziz kardeşim Re'fet Bey!
+
+@@ 2826
+Senin mektubunu ve kitabını memnuniyetle aldım. Gayet sevdiğim bir talebem olan Hulusi Bey'in ruhunu sizde hissettim. Seni yeni değil, Hulusi gibi eski bir talebe olarak kabul ettim. Talebeliğin hâssası şudur ki, yazılan Sözler'e kendi malı gibi sahib olmalıdır. Kendisi te'lif etmiş ve yazmış nazarıyla bakıp, neşrine ve ehil olanlara iblağına çalışmaktır. Mâşâallah hattın güzeldir. Vakit bulursan bir kısmını yazın. Bir kısmını Hüsrev gibi ciddî talebeler yazar, onlardan bilâhere alır yazarsınız ve onlarla teşrik-i mesaî edersiniz. Altı senedir Isparta'da ciddî talebelerin çıkmasına muntazırdım, bekliyordum. El-minnetü lillah, şimdi sizin ile beraber birkaç tane çıkmağa başladı. Çünki bir talebe, yüz dosta müreccahtır. Sözler namındaki envâr-ı Kur'aniye ise, en mühim ibadet olan ibadet-i tefekküriye nev'indendir. Şu zamanda en mühim vazife, imana hizmettir. İman saadet-i ebediyenin anahtarıdır.
+
+== 2827 (tekrar; ÇEVRİLMEYECEK) اَلْبَاقِى هُوَ الْبَاقِى 
+   → اَلْبَاق۪ى هُوَ الْبَاق۪ى［永続なる御方、ただかれのみが永続し給う］
+
+== 2828 (tekrar; ÇEVRİLMEYECEK) Kardeşiniz
+   → あなたがたの兄弟
+
+== 2829 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+@@ 2831
+⟦A1: بِاسْمِهِ وَاِنْ مِنْ شَيْءٍ اِلَّا يُسَبِّحُ بِحَمْدِه۪⟧ [Meali: Allahın adıyla. "Hiçbir şey yoktur ki Onu övüp tesbih etmesin." İsrâ Sûresi, 17:44.]
+
+== 2832 (tekrar; ÇEVRİLMEYECEK) اَلسَّلَامُ عَلَيْكُمْ وَ رَحْمَةُ اللّٰهِ وَ بَرَكَاتُهُ 
+
+@@ 2833
+Ciddî, sıddık, dikkatli, hakikatlı kardeşim Re'fet Bey!
+
+@@ 2834
+Cenab-ı Hak yeni hayatınızı mübarek eylesin ve refika-i hayatınızı hayat-ı ebediyenizde, Otuzikinci Söz'ün Üçüncü Mevkıfının âhirlerindeki Üçüncü İşaret'te, refika-i hayata dair vâde ve sıfata mazhar eylesin, âmîn.
+
+@@ 2835
+Bu defaki mektubun çok güzeldir. Arkadaşlarının fıkraları içerisinde "Yirmiyedinci Mektub" içine dercedeceğim. Arasıra yazı ile meşgul olsanız, iyi olur. İnşâallah yeni hayatınız size risalelerin hakaikına karşı yeni bir şevk uyandıracak.
+
+@@ 2836
+Kardeşim! Sen, Hüsrev, Âsım nazarımda çok kıymetdarsınız. Cenab-ı Hak sizleri ve sizin gibileri Kur'an hizmetinde sabit-kadem ve fedakâr ve kemal-i sadakatta daim ve muvaffak eylesin, âmîn.
+
+@@ 2837
+Orada Şeyh Mustafa, Lütfü, Rüşdü gibi kardeşlerime çok selâm ediyorum.
+
+== 2838 (tekrar; ÇEVRİLMEYECEK) اَلْبَاقِى هُوَ الْبَاقِى 
+   → اَلْبَاق۪ى هُوَ الْبَاق۪ى［永続なる御方、ただかれのみが永続し給う］
+
+== 2839 (tekrar; ÇEVRİLMEYECEK) Kardeşiniz
+   → あなたがたの兄弟
+
+== 2840 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+@@ 2842
+⟦A1: بِاسْمِهِ وَاِنْ مِنْ شَيْءٍ اِلَّا يُسَبِّحُ بِحَمْدِه۪⟧ [Meali: Allahın adıyla. "Hiçbir şey yoktur ki Onu övüp tesbih etmesin." İsrâ Sûresi, 17:44.]
+
+== 2843 (tekrar; ÇEVRİLMEYECEK) اَلسَّلَامُ عَلَيْكُمْ وَ رَحْمَةُ اللّٰهِ وَ بَرَكَاتُهُ 
+
+@@ 2844
+Aziz, sıddık, ciddî, samimî âhiret kardeşim ve hizmet-i Kur'aniyede çalışkan bir arkadaşım Re'fet Bey!
+
+@@ 2845
+Mektubunuz beni mesrur etti. Biliniz ki, iki sene evvel mabeynimizde hararetli bir uhuvvet başladı. Sonra bazı ârızalarla ileri gitmedi. Müjde şimdi ileri gidiyor. Çünki Hüsrev bana yazdığı mektubunda, senden çok memnun olduğunu, Barla'dan döndükten sonra seni istediğim tarzda bana gösteriyor.
+
+@@ 2846
+Demek tam onunla ittihad ve teşrik-i mesaî ediyorsun. Elinden geldiği kadar onunla münasebeti kuvvetleştir. Hem herbir has talebenin mühim bir vazifesi, bir çocuğa Kur'an öğretmek olduğundan, sen bu vazifeyi yapmağa başladın. Sen birinci talebelerden olduğundan inşâallah senin çocuğun da birincilerden olacaktır. Madem çocuk benim de evlâd-ı maneviyemdir; ona verdiğin ders, yarısı senin namına ise, yarısı da benim hesabıma olmalıdır.
+
+@@ 2847
+Senin rü'yan ise çok mübarektir. Tabiri pek zahirdir. Isparta bir câmi'dir. Hüsrev, Re'fet, Lütfü, Rüşdü gibi zâtların samimî mütesanid heyetin şahs-ı manevîsi sana Said suretinde gösterilmiş. Risaleler ile verdiğiniz ders ise, va'z u nasihat suretinde gösterilmiş. Sen namazı kılmadığınızdan geç kalıp, acele ederek derse yetişmek tabiri; Sözler'in neşri haricinde bazı vezaif-i diniye, hem bir parça tenbellik, sizi birincilik hakkın olan birinci derste ikinci derecede kaldığınıza işaret edip, seni ikaz ediyor.
+
+@@ 2848
+Her ne ise... Ben senden şimdi çok memnunum ve oradaki kardeşlerim dahi senden çok memnundurlar. Cenab-ı Hak bizi ve sizi tarîk-ı Hak'ta hizmet-i Kur'aniyede sebat ve metaneti versin, âmîn. Kayınpederiniz Hacı İbrahim Efendi'ye çok selâm ile Bedreddin'e ve hemşireme çok dua ediyorum.
+
+== 2849 (tekrar; ÇEVRİLMEYECEK) اَلْبَاقِى هُوَ الْبَاقِى 
+   → اَلْبَاق۪ى هُوَ الْبَاق۪ى［永続なる御方、ただかれのみが永続し給う］
+
+== 2850 (tekrar; ÇEVRİLMEYECEK) Kardeşiniz
+   → あなたがたの兄弟
+
+== 2851 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+== 2853 (tekrar; ÇEVRİLMEYECEK) بِاسْمِهِ سُبْحَانَهُ وَاِنْ مِنْ شَيْءٍ اِلَّا يُسَبِّحُ بِحَمْدِه۪ 
+   → بِاسْمِهِ سُبْحَانَهُ وَاِنْ مِنْ شَيْءٍ اِلَّا يُسَبِّحُ بِحَمْدِه۪［あらゆる欠如から超絶し給うアッラーの御名によって。「称讃をもってかれを讃美しないものは、何一つとしてな…
+
+== 2854 (tekrar; ÇEVRİLMEYECEK) اَلسَّلَامُ عَلَيْكُمْ وَ رَحْمَةُ اللّٰهِ وَ بَرَكَاتُهُ 
+
+@@ 2855
+Aziz, sıddık, gayyur kardeşim!
+
+@@ 2856
+Süleyman Efendi'den anladım ki, bazı hususî müşkilâta maruz oluyorsun. Sizin gibi metin insanlara sabır tavsiyesi zâiddir. Hizmetin kudsiyeti ve o hizmetteki zevk ve gayretindeki şevk, o acı hususî müşkilâta karşı gelir ve galebe eder tahmin ediyorum. Mümkün olduğu kadar aldırmamalısın. Kıymetdar, kusursuz bir malın dükkâncısı müşterilere yalvarmaya muhtaç değil. Müşterinin aklı varsa o yalvarsın.
+
+@@ 2857
+⟦A1: خَيْرُ اْلاُمُورِ اَحْمَزُهَا⟧ [Meali: "İşlerin en hayırlısı zorlu olanıdır." el-Aclûnî, Keşfül-Hafâ, 1:55] sırrınca azîm hayırların müşkilâtı çok oluyor. Müşkilât çoğaldıkça ehl-i himmet fütur değil, gayret ve sebatını ziyadeleştirir. İnşâallah siz de öyle metin ve sebatkârlardansınız.
+
+== 2858 (tekrar; ÇEVRİLMEYECEK) اَلْبَاقِى هُوَ الْبَاقِى 
+   → اَلْبَاق۪ى هُوَ الْبَاق۪ى［永続なる御方、ただかれのみが永続し給う］
+
+== 2859 (tekrar; ÇEVRİLMEYECEK) Kardeşiniz
+   → あなたがたの兄弟
+
+== 2860 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+@@ 2862
+⟦A1: بِاسْمِهِ وَاِنْ مِنْ شَيْءٍ اِلَّا يُسَبِّحُ بِحَمْدِه۪⟧ [Meali: Allahın adıyla. "Hiçbir şey yoktur ki Onu övüp tesbih etmesin." İsrâ Sûresi, 17:44.]
+
+== 2863 (tekrar; ÇEVRİLMEYECEK) اَلسَّلَامُ عَلَيْكُمْ وَ رَحْمَةُ اللّٰهِ وَ بَرَكَاتُهُ 
+
+== 2864 (tekrar; ÇEVRİLMEYECEK) Aziz, sıddık kardeşim Re'fet Bey,
+   → 親愛にして誠実なる、わが兄弟レフェト・ベイよ！
+
+@@ 2865
+Mâşâallah şimdi siz ümid ettiğim tarzda risaleleri takib ediyorsunuz ve yazıyorsunuz. Senin gibilerin az sa'yi dahi çok hükmündedir. Çünki çoklar size itimad edip, sizi taklid eder. Sizin gibi ciddî kardeşleri, bu gurbet memleketinde bulduğumdan, burası benim için hakikî bir vatan hükmüne geçti, hakikî vatanımı unutturdu. Yazılan eserlerin yüksekliği, me'haz ve maden-i kudsîleri olan Kur'an'dan sonra sizler gibi muhatabların ciddî iştiyakları ve tam tefehhümleridir. Siz beni bulduğunuzdan bir şükretseniz, ben sizi bulduğumdan dolayı bin şükrediyorum.
+
+@@ 2866
+Mektubunda ism-i a'zamı sual ediyorsun. İsm-i a'zam gizlidir. Ömürde ecel, ramazanda leyle-i kadir gibi, esmada ism-i a'zamın istitarı mühim hikmeti var. Kendi nokta-i nazarımda hakikî ism-i a'zam gizlidir, havassa bildirilir. Fakat her ismin de a'zamî bir mertebesi var ki, o mertebe ism-i a'zam hükmüne geçiyor. Evliyaların ism-i a'zamı ayrı ayrı bulması bu sırdandır. Hazret-i Ali'nin (R.A.) Ercuze namında bir kasidesi Mecmuat-ül Ahzab'da var. İsm-i a'zamı altı isimde zikrediyor. İmam-ı Gazalî onu Cünnet-ül Esma namındaki risalesinde, Hazret-i Ali'nin zikrettiği ve ism-i a'zamın muhiti olan o esma-i sitteyi şerh ve hâssalarını beyan etmiştir. O altı isim de, ⟦A1: فَرْدٌ ٭ حَىٌّ ٭ قَيُّومٌ ٭ حَكَمٌ ٭ عَدْلٌ ٭ قُدُّوسٌ⟧ dür.
+
+@@ 2867
+Keramet-i gaybiyenin ikinci parçasını tashih ederek, bir parça daha ilâve ettik, gönderdim.
+
+@@ 2868
+Bedreddin'in sür'atle ileri gitmesi, Kur'an-ı Hakîm'in feyz-i kerametindendir. Cenab-ı Hak muvaffak etsin.
+
+@@ 2869
+Hacı İbrahim Efendi'ye bilhâssa selâm ediyorum. Lütfü, Rüşdü, Hâfız Ahmed, Sezai Efendilere selâm ediyoruz. Âhiret hemşireme de dua ediyorum. Senin bu defaki mektubun bir parçası Mektubat içine dercedildi.
+
+== 2870 (tekrar; ÇEVRİLMEYECEK) اَلْبَاقِى هُوَ الْبَاقِى 
+   → اَلْبَاق۪ى هُوَ الْبَاق۪ى［永続なる御方、ただかれのみが永続し給う］
+
+== 2871 (tekrar; ÇEVRİLMEYECEK) Kardeşiniz
+   → あなたがたの兄弟
+
+== 2872 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+== 2874 (tekrar; ÇEVRİLMEYECEK) بِاسْمِهِ سُبْحَانَهُ وَاِنْ مِنْ شَيْءٍ اِلَّا يُسَبِّحُ بِحَمْدِه۪ 
+   → بِاسْمِهِ سُبْحَانَهُ وَاِنْ مِنْ شَيْءٍ اِلَّا يُسَبِّحُ بِحَمْدِه۪［あらゆる欠如から超絶し給うアッラーの御名によって。「称讃をもってかれを讃美しないものは、何一つとしてな…
+
+== 2875 (tekrar; ÇEVRİLMEYECEK) اَلسَّلَامُ عَلَيْكُمْ وَ رَحْمَةُ اللّٰهِ وَ بَرَكَاتُهُ 
+
+@@ 2876
+Aziz, sıddık kardeşim ve hizmet-i Kur'aniyede hakikatlı bir arkadaşım Re'fet Bey!
+
+@@ 2877
+Bu defa istinsah ettiğiniz risaleler çok güzel olmuştur. Senin gayret ve samimiyet ve ciddiyetini bana gösterdiler ve Re'fet tenbel değildir, isbat ettiler. Onları tashih edip göndermiştim. Sonra işittim ki, getiren adam İslâmköyü'nde bırakmış. Otuzbirinci Mektub'un Üçüncü, Dördüncü Lem'alarını yazmağa vakit bulamadım. Korkuyorum ki onların da ⟦A1: اِذَا جَٓاءَ نَصْرُ اللّٰهِ⟧ [Meali: "Allahın yardımı geldiği zaman..." Nasr Sûresi, 110:1.] sırrı gibi, mevsimi geçerek sonra güzel yazılmamış olsun. İnşâallah sizlerin iştiyakı beni çalıştıracak. Fakat bu şuhur-u selâse çok kıymetdardır; Leyle-i Kadr'in sırrıyla seksen sene bir ömrü kazandıracak bir vakitte, en iyi, en efdal şeylerle meşgul olmak lâzım geliyor. İnşâallah Kur'an'a ait mesaille iştigal, bir nevi manevî mütefekkirane Kur'an okumak hükmündedir. Hem ibadet, hem ilim, hem marifet, hem tefekkür, hem kıraat-ı Kur'an manaları risalelerin istinsah ve mütalaalarında vardır itikadındayız. Zâten bu ciheti siz takdir etmişsiniz.
+
+@@ 2878
+Mu'cizat-ı Ahmediye'yi sizin için yazdırdım, tekmil oldu. Fakat başka bir nüsha ona göre yazdırmak lâzım olduğu için muvakkaten burada kalacak. Senin mektubunda Hâfız Sezai bizimle ciddî alâkadar olduğunu gösteriyor. Ben bir zaman idi, Ağros'lu Zekâi gibi samimî, hararetli Isparta'da yeni bir kardeşimiz bulunacak, vicdanen hissediyordum. İnşâallah bu Sezai, o olacak. Ben onu işittiğim vakit, hissettiğim şahıs tevehhüm ettim. Eğer tasavvurum gibi ise zâten iyi, olmasa öyle olmağa çalışsın. Eğer Zekâi nasıl adamdır merak ederse, Yirmiyedinci Mektub'un fıkralarında Zekâi'nin mahiyetini ve ne derece samimî olduğunu gösterir fıkraları var, baksın.
+
+@@ 2879
+Kayınpederin Hacı İbrahim Efendi'ye çok selâm ediyorum. O zâtı ciddî bir âhiret kardeşi telakki etmişim. İnşâallah senin bu yeni gayret ve sa'yinden o da hissedardır.
+
+@@ 2880
+Bedreddin'in küçüklüğüyle beraber, büyük talebeler dairesine dâhil etmişim. O, küçüklerin büyüğüdür. Ve inşâallah Cenab-ı Hak onun emsalini çoğaltsın. Bedreddin'in vâlidesine dua ediyorum. Elbette Bedreddin'in hüsn-ü terbiyesinde en mühim hisse onundur. Çünki, onun en birinci üstadı odur.
+
+@@ 2881
+Bekir Ağa, Lütfü Efendi, Hâfız Ahmed, Sezai gibi kardeşlere selâm ediyorum.
+
+== 2882 (tekrar; ÇEVRİLMEYECEK) اَلْبَاقِى هُوَ الْبَاقِى 
+   → اَلْبَاق۪ى هُوَ الْبَاق۪ى［永続なる御方、ただかれのみが永続し給う］
+
+== 2883 (tekrar; ÇEVRİLMEYECEK) Kardeşiniz
+   → あなたがたの兄弟
+
+== 2884 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+== 2886 (tekrar; ÇEVRİLMEYECEK) بِاسْمِ مَنْ تُسَبِّحُ لَهُ السَّمٰوَاتُ السَّبْعُ وَالْاَرْضُ وَمَنْ ف۪يهِنَّ وَاِنْ مِنْ شَيْءٍ اِلَّا يُسَبِّحُ بِحَمْدِه۪ اَلسَّلَامُ عَلَيْكُمْ وَ رَحْمَةُ…
+
+== 2887 (tekrar; ÇEVRİLMEYECEK) Aziz, sıddık kardeşim!
+   → 親愛なる、誠実なるわが兄弟よ！
+
+== 2888 (tekrar; ÇEVRİLMEYECEK) Evvelâ:
+   → 第一に、
+
+@@ 2889
+Bu yeni hâdisenin mahiyetini merak etmişsiniz, oraya gelen iki uzun mektub mahiyetini gösteriyor.
+
+@@ 2890
+⟦A1: وَمَنْ اَظْلَمُ مِمَّنْ مَنَعَ مَسَاجِدَ اللّٰهِ اَنْ يُذْكَرَ ف۪يهَا اسْمُهُ⟧ [Meali: "Allahın mescidlerinde Allahın adının anılmasına mâni olan." Bakara Sûresi, 2:114.] âyeti o hâdiseye sebebiyet verenlerin başına sâıka gibi iniyor ve inecek. Fakat biz acûlüz. Her şeyin bir vakt-i muayyenesi var.
+
+@@ 2891
+⟦A1: فَضُرِبَ بَيْنَهُمْ بِسُورٍ لَهُ بَابٌ بَاطِنُهُ ف۪يهِ الرَّحْمَةُ وَ ظَاهِرُهُ مِنْ قِبَلِهِ الْعَذَابُ⟧ [Meali: "Derken müminlerle onların arasına bir duvar çekilir ki, onun bir kapısı vardır; içerisi rahmet, dış tarafı ise azaptır." Hadîd Sûresi, 57:13.] âyetine mâsadak olarak bu hâdise bize karşı vech-i merhametle bakıyor. Mülhidlere karşı olan vecih, azab ve kahr ile nazar ediyor. Her ne ise... Cennet ucuz olmadığı gibi, Cehennem de lüzumsuz değildir.
+
+== 2892 (tekrar; ÇEVRİLMEYECEK) Sâniyen:
+   → 第二に、
+
+@@ 2893
+Bedreddin'i burada dinlemek arzu ediyordum, vakit müsaade etmedi. Ben manen orada hayalen dinliyorum. İnşâallah evlâdlık mertebesinden talebelik mertebesine gidiyor.
+
+== 2894 (tekrar; ÇEVRİLMEYECEK) Sâlisen:
+   → 第三に、
+
+@@ 2895
+Benim kendi hattımla mektub istiyorsun. Bir dudaksız adama, lâmbayı üfle söndür demişler. Demiş: En zahmetli işi bana gösteriyorsunuz, yapmayacağım.
+
+@@ 2896
+Belî, Cenab-ı Hak bana hüsn-ü hat vermemiş, hem bir satır yazmak bana büyük bir iş gibi usanç veriyor. Eskiden beri diyordum: Ya Rabbi! Ben o kadar muhtaç iken ve nazmı severken, bu iki nimet bana verilmedi, diye teşekki değil, tefekkür ediyordum. Sonra bana kat'î tebeyyün etti ki, şiir ve hat bana verilmemekte, büyük bir ihsan imiş.
+
+@@ 2897
+Hem o hatt'a ihtiyacımı sizin gibi kalem kahramanlarının muavenetleri temin ediyor. Hatt bilse idim, hatt'a itimad edip, mesail ruhta kararlayarak nakşedilmeyecekti. Eskiden hangi ilme başladım, hattım olmadığı için ruhuma yazardım. Fevkalâde bir meleke ihsan edildi.
+
+@@ 2898
+Şiir ise çendan kıymetdar, şirin bir vasıta-yı ifadedir. Fakat şiirde hayal hükmettiği için hakikata karışır, hakikatların suretini değiştirir. Bazan hakikat birbirine geçer. Hâlis hak ve mahz-ı hakikat olan Kur'an-ı Hakîm'in hizmetinde istikbalde bulunacağımız mukadder olduğundan, kader-i İlahî bir inayet olarak bize şiir kapısını açmadı.
+
+@@ 2899
+⟦A1: وَمَا عَلَّمْنَاهُ الشِّعْرَ⟧ [Meali: "Biz peygambere şiir öğretmedik." Yâsin Sûresi, 36:69.] sırrı buna bakar.
+
+@@ 2900
+İşte kendi hattıma mukabil, sana iki nükte söyledim. İnşâallah başka bir vakit senin hatırın için büyük zahmet çekip birkaç satır yazacağım. Galib Bey'in iki eli var; sağ elini bana vermiş, benim hesabıma yazıyor, sol eli de kendine kalmış. Bu mektub o iki el ile yazılmıştır. Hazır Mes'ud, Galib ve Süleyman Efendiler, Mustafa Çavuş, Abdullah Çavuş selâm ediyorlar. Ben de başta Hüsrev, Bekir Bey umum kardeşlerimize selâm ediyorum. Bilhâssa kayınpederiniz Hacı İbrahim Bey'e ve muhtereme hemşireme ve mübarek Bedreddin'e çok dua ediyorum.
+
+== 2901 (tekrar; ÇEVRİLMEYECEK) اَلْبَاقِى هُوَ الْبَاقِى 
+   → اَلْبَاق۪ى هُوَ الْبَاق۪ى［永続なる御方、ただかれのみが永続し給う］
+
+== 2902 (tekrar; ÇEVRİLMEYECEK) Kardeşiniz
+   → あなたがたの兄弟
+
+== 2903 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+@@ 2905
+Aziz, sıddık, müdakkik âhiret kardeşim, hizmet-i Kur'aniyede arkadaşım!
+
+== 2906 (tekrar; ÇEVRİLMEYECEK) Evvelâ:
+   → 第一に、
+
+@@ 2907
+Mektubunuzda, benim her mektubumun başında ⟦A1: وَاِنْ مِنْ شَيْءٍ اِلَّا يُسَبِّحُ بِحَمْدِه۪⟧ [Meali: "Hiçbir şey yoktur ki Allahı hamd ile tesbih etmesin." İsrâ Sûresi, 17:44.] yazılmasının hikmetini soruyorsunuz. Bunun hikmeti şudur ki: Kur'an-ı Hakîm'in hazain-i kudsiyesine, bana açılan en birinci kapı o olduğudur. En evvel hakaik-i âliye-i Kur'aniyeden, şu âyetin hakikatı bana zahir olmuş ve ekser risalelerde, o hakikat sereyan etmiştir.
+
+@@ 2908
+Hem bir hikmeti şudur ki; itimad ettiğim mühim üstadlarımın mektublarının başlarında istimal etmeleridir.
+
+@@ 2909
+Hem mektubunuzda "yedi kebair"i soruyorsunuz. Kebair çoktur, fakat ekber-ül kebair ve mubikat-ı seb'a tabir edilen günahlar yedidir: "Katl, zina, şarab, ukuk-u vâlideyn (yani kat'-ı sıla-yı rahm), kumar, yalancı şehadetlik, dine zarar verecek bid'alara tarafdar olmak"tır.
+
+== 2910 (tekrar; ÇEVRİLMEYECEK) Sâniyen:
+   → 第二に、
+
+@@ 2911
+Bu yaz mevsiminde hakaik-i Kur'aniyeye nisbeten, meyveler hükmünde tevafukata dair, hurufat-ı Kur'aniyenin nüktelerini beyan ediyorduk. Şimdi mevsim değişmiş, huruftan ziyade hakaika ihtiyaç vardır. Gelecek yaza kadar muvakkaten o kapıyı ihtiyarımızla çalmayacağız. Fakat o hurufa ait beyanat ne derece hak olduğunu, Mevlâna Câmî'nin Divanıyla kardeşlerimle tefe'ül ettik. Dedik: Ya Câmî! Bu hurufat-ı Kur'aniyeye dair beyan ettiğimiz nüktelere ne dersin? Bir Fatiha okuyup falı açtık. İşte başta fal şu geldi:
+
+@@ 2912
+⟦A1: جَام۪ى اَزْ خَطِّ خُوشَشْ پَاكْ مَكُنْ لَوْحِ ضَم۪يرْ⟧
+
+@@ 2913
+⟦A1: ك۪ينْ نَه حَرْف۪يسْتْ كِه اَزْ صَفْحَهءِ اِدْرَاكْ رَوَدْ⟧
+
+## Sonraki bağlam (çevrilmeyecek)
+Yani, "Bu huruf öyle harf değildir ki, akıl ve idrak sahifesinden gitsin. Öyle kudsî harf, öyle güzel şirin hatt, daima kalbimin sahifelerinde yazılmalı, silinmemeli." Acibdir ki, bütün Divanında bu fala ⟦P336⟧ benzer mealde yazı göremedik. Demek bu fal, Hazret-i Câmî'nin kerametinden bir nebze oldu
+اَلْبَاقِى هُوَ الْبَاقِى [Meali: Bâkî olan sadece Odur.]

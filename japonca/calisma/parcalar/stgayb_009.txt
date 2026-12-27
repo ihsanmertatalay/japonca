@@ -1,0 +1,581 @@
+# PARÇA stgayb_009 — Sikke-i Tasdik-i Gaybî (sayfa 194–209)
+
+## Terimler (bu parçada geçenler; bağlayıcı)
+cenab i hak → 至高なるアッラー  ※Cenab-ı Hak(k)
+cenab i erhamurrahimin → 慈悲する者のうち最も慈悲深き御方
+erhamurrahimin → 慈悲する者のうち最も慈悲深き御方
+hafiz → 守護し給う御方  ※Allah'ın ismi Hafîz; hâfız (şahıs): クルアーン暗誦者; unvan 「ハーフズ・アリ」
+ferd → 無二なる御方（ファルド）  ※İsm-i Ferd
+cilve → 顕れ
+hikmet → 叡智  ※felsefe/tabiî ilim manasında 哲学・学問; "hikmet-i beşeriye" 人間の哲学
+inayet → 恩顧
+rahmet → 慈悲
+merhamet → 憐れみ
+mucizat i ahmediye → アフマド（彼に祝福と平安あれ）の奇跡  ※(A.S.M.) kaynakta yoksa dua ibaresini ekleme
+mucize → 奇跡  ※mu'cizat 諸奇跡
+sure → 章  ※sure adı §7
+ilham → 霊感（イルハーム）
+tefsir → 解釈（タフスィール）  ※eser için 注釈書
+resul i ekrem → 最も高貴なる使徒
+zat i ahmediye → アフマドの御方
+rahmeten lil alemin → 諸世界への慈悲
+resul → 使徒
+risalet → 使徒性
+sahs i manevi → 精神的共同人格  ※bir şahıs hakkında 霊的人格
+mirac → 昇天（ミウラージュ）
+asere i mubessere → 楽園を約束された十人
+al i beyt → 預言者家（アフル・アルバイト）
+hadis i serif → 尊きハディース
+hadis → ハディース
+ummet → 共同体（ウンマ）
+seriat → シャリーア（聖法）
+seair i islamiye → イスラームの標章
+ictihad → 独自の法解釈の努力（イジュティハード）
+farz → 義務（ファルド）  ※farz-ı kifaye 連帯義務, farz-ı ayn 個人義務
+namaz → 礼拝
+leyle i mirac → 昇天の夜
+leyle i regaib → 希求の夜（ラガーイブの夜）
+dua → 祈願  ※du'a
+teslim → 帰順  ※silah/evrak teslimi vb. ise bağlama göre
+tesbih → 讃美（タスビーフ）  ※alet ise 数珠
+fikir → 思索・考え
+tefekkur → 省察（タファックル）
+sukur → 感謝
+ibadet → 崇拝行為（イバーダ）
+iman → 信仰（イーマーン）  ※parantez yalnız ilk geçişte
+hakaik i imaniye → 信仰の諸真理
+hakaik i kuraniye → クルアーンの諸真理
+hakikat → 真理  ※bir şeyin iç yüzü manasında 真実相・実相
+hakaik → 諸真理
+serik → 同位者  ※şürekâ 諸々の同位者
+munafik → 偽信者
+dalalet → 迷誤
+ehl i dalalet → 迷誤の徒
+zindik → 隠れたる背教者（ズィンディーク）
+dinsiz → 無宗教の  ※dinsizlik 無宗教
+ilhad → 背信  ※ehl-i ilhad 背信の徒, mülhid 背信者
+hasir → 復活（ハシュル）  ※haşr-i cismanî 肉体の復活, haşr-i a'zam 最大の復活
+kiyamet → 終末（キヤーマ）  ※kıyamet günü 復活の日
+sirat → スィラートの橋
+sirat i mustakim → 真っすぐな道
+ahiret → 来世
+melaike → 天使
+alem i sehadet → 可視界
+gayb → 不可視（ガイブ）  ※gaybî 不可視界よりの
+dunya → 現世  ※yerküre/âlem manasında 世界
+baki → 永続する
+zeval → 衰滅
+ebedi → 永遠の
+kainat → 万有  ※bağlama göre 宇宙
+alem → 世界
+tabiat → 自然
+maddiyyun → 唯物論者
+maddiyyunluk → 唯物論
+tesaduf → 偶然
+muhal → 不可能  ※farz-ı muhal: 不可能を仮定するならば
+temsil → 譬え
+mana yi isari → 示唆的意味
+yakin → 確信  ※mekân/zaman yakınlığına dikkat
+mehdi → マフディー
+ahirzaman → 終末の世
+nefs i emmare → 悪を命ずるナフス（ナフス・アンマーラ）
+nefis → ナフス（自我）  ※bölümde ilk geçişten sonra ナフス; "nefsinde/nefs-i emirde" gibi deyimlere dikkat
+enaniyet → 我執
+akil → 理性
+sirr i → 秘義  ※latife olarak sır: 秘奥（スィッル）
+kuvve i maneviye → 精神力
+zaaf → 弱さ
+nokta i istinad → 拠り所
+hubb u cah → 名誉欲
+adavet → 敵意
+husn u zan → 好意的な見方
+musibet → 災厄
+bela → 試練・災い
+kanaat → 足るを知ること  ※kanaat-ı kat'iye ise 確信
+israf → 浪費
+derd i maiset → 生計の苦労
+gunah → 罪
+nev i beser → 人類
+velayet → 聖者性（ワラーヤ）
+veli → 聖者（ワリー）  ※evliya 聖者たち
+kutub → 極（クトゥブ）  ※kutb-u a'zam 最大の極
+gavs i azam → 最大の救援者（ガウス・アーザム）  ※Abdülkadir Geylanî
+gavs → 救援者（ガウス）
+keramet → 聖者の奇瑞（カラーマ）
+kesf → 霊的開示（カシュフ）  ※fennî keşif: 発見
+ehl i velayet → 聖者性の徒
+tevafuk → 符合（タワーフク）
+ihbar i gaybi → 不可視事の告知
+ruya yi sadika → 正夢
+ehl i iman → 信仰の徒
+ehl i hakikat → 真理の徒
+ehl i hak → 真理の民
+avam → 一般の人々
+alem i islam → イスラーム世界
+risale i nur → 『リサーレイ・ヌール』  ※kitap külliyatı; 『』ile
+risalet un nur → 『リサーレトゥン・ヌール』
+nur talebe → ヌールの学徒
+risale → 論考
+risaleler → 諸論考
+eski said → 旧サイード
+said → サイード
+ustad → 師  ※hitapta わが師よ／師; Üstadımız われらの師
+sozler → 『言葉集』  ※tek söz: 第〜の言葉
+soz → 言葉  ※Yirminci Söz: 第二十の言葉
+mektub → 書簡  ※Yirminci Mektub: 第二十の書簡; sıradan mektup: 手紙
+lem alar → 『閃光集』
+lem a → 閃光  ※Otuzuncu Lem'a: 第三十の閃光
+sualar → 『光線集』
+sua → 光線  ※Yedinci Şua: 第七の光線
+zerre → 微粒子
+sunuhat → 『閃き』
+katre → 『雫（カトラ）』
+tilsim → 謎・封印された秘密（ティルスム）
+hizb i nuri → 『ヒズブ・ヌーリーヤ』
+hizmet → 奉仕
+medrese → メドレセ（イスラーム学院）
+husrev → フスレヴ
+refet → レフェト
+hafiz ali → ハーフズ・アリ
+ceylan → ジェイラン  ※Türkçe kelime olarak ガゼル
+nazif → ナーズィフ
+salahaddin → サラーハッディン  ※tarihî kumandan: サラーフッディーン
+hilmi → ヒルミ
+emin → エミン
+seyh → シェイフ  ※Arap/klasik: シャイフ
+buhari → ブハーリー
+muslim → ムスリム（ハディース学者）  ※Buharî ve Müslim: 『ブハーリー』『ムスリム』の両正伝集
+tirmizi → ティルミズィー
+osman → ウスマーン  ※sahabe; Türk şahıs オスマン
+ibrahim → イブラーヒーム  ※Türk şahıs: イブラヒム
+davud → ダーウード
+isa → イーサー
+incil → 福音書（インジール）
+isparta → ウスパルタ
+kastamonu → カスタモヌ
+emirdag → エミルダー
+denizli → デニズリ
+istanbul → イスタンブル
+ankara → アンカラ
+anadolu → アナトリア
+mekke i mukerreme → 栄えあるマッカ
+mekke → マッカ
+harb i umumi → 世界大戦  ※Birinci: 第一次世界大戦
+mahkeme i temyiz → 破毀院
+beraet → 無罪判決
+medeniyet → 文明
+kure i arz → 地球
+semavat → 諸天
+hakim → 英明なる御方（ハキーム）  ※Hakîm (hikmet sahibi); Hâkim (hükmeden) ise 統治者・裁定者; mahkeme hâkimi 裁判官; felsefeci "hakîm/hükema" 哲人
+latif → 精妙なる御方  ※Allah'ın ismi Latîf; sıfat ise 麗しい・精妙な
+vesvese → 囁き（ワスワサ）・疑念
+hak → 真理・権利・正当  ※bağlama göre; ihkak-ı hak 権利の実現
+bereket → 祝福（バラカ）
+zevk → 内なる味わい（ザウク）  ※manevî
+tercuman → 代弁者  ※mecazî
+vesselam → 平安あれ（ワッサラーム）
+musned → 『ムスナド』
+mazhar → 顕れの場
+ziya → 光輝  ※nur'dan ayrı
+mesreb → 流儀
+barekallah → バーラカッラー（アッラーの祝福あれ）
+kesret → 多
+meslek → 道筋  ※velayet mesleği
+futur → 倦怠
+hafiz mustafa → ハーフズ・ムスタファ
+ervah i habise → 悪しき霊
+safi → 癒し給う御方（シャーフィー）  ※ism-i İlahî
+futuhat → 勝利の開け
+sadaka → 施し（サダカ）
+hisset → 吝嗇
+saban i serif → 尊きシャアバーン月
+melek i rad → 雷の天使
+dustur → 規範
+zindika → 隠れたる背教（ザンダカ）
+isar → イーサール（他者を己に優先させること）
+uluvv u cenab → 度量の大きさ
+manevi kazanc → 精神的な稔り
+medeniyet i sefihe → 放蕩の文明
+tiryak → 霊薬
+sadik → サードゥク  ※şahıs
+ferdiyet → 無二性（ファルディーヤ）
+kull → 全体（クッル）
+kulli → 普遍なるもの（クッリー）
+cuzi → 個別なるもの（ジュズイー）
+fikra → 小節（第六の小節）  ※Yirminci Mektub, İkinci Makam
+batman → バトマン
+el hakim el mustedrek → ハーキム『ムスタドラク』
+ibni mace → イブン・マージャ
+dirhem → ディルハム
+vekil → 委ねられる御方（ワキール）  ※ni'mel vekil
+sema → 旋舞（サマーウ）  ※Mevlevî
+adil → 公正なる御方（アーディル）  ※ism-i İlahî
+feyz → 霊的な恵み（ファイズ）
+isarat i kuraniye → 『クルアーンの示唆』  ※Birinci Şua
+kelime → 句（第一の句…第十一の句）  ※Yirminci Mektub'un onbir kelimesi
+mirac risalesi → 「昇天（ミウラージュ）の論考」
+iltifat i rahmet → 慈悲の御顧み
+miraciye → 昇天讃歌（ミウラージーヤ）
+tefeul → 吉兆を求めること（タファーウル）
+saika → 駆り立てる感覚（サーイカ）
+kamet → イカーマ（礼拝開始の告知）
+cuma gecesi → 金曜の前夜
+tasdik → 真実と認めること（タスディーク）  ※tasavvur mukabili
+asir → 一くだり（アシュル）
+varta → 陥穽
+silsile → 系譜（スィルスィラ）  ※tarîkat
+riza → 満悦（リダー）  ※makam
+munasebet → 結びつき  ※kelimeler/harfler arası
+nahiye → 郷
+seair → 標章  ※saltanat-ı rububiyetin
+tasavvur → 表象（タサウウル）  ※ilim mertebesi
+mucahid → 奮闘者（ムジャーヒド）
+tevil → 深意の読み解き（タアウィール）
+mecmua → 集成  ※Nur mecmuaları
+nokta → 『ヌクタ（点）』  ※risale adı
+menba → 源泉  ※Birinci Menba'
+makam → 語りの場  ※belâgat
+fazl → 恵み
+iltifat → 転換（イルティファート）  ※belâgatta gaybetten hitaba geçiş
+cevv i sema → 天空
+mukaddime → イブン・ハルドゥーン『歴史序説』  ※İbn Haldun
+suret → 様相  ※Onuncu Söz'deki On İki Suret
+medar → 根拠  ※Birinci Medar
+istiyak → 慕情
+
+## Önceki bağlam (çevrilmeyecek)
+Sizin, müceddid hakkındaki mektubunuzu hayretle okuduk, Üstadımıza söyledik. Üstadımız diyor ki:
+"Evet bu zamanda hem iman ve din, hem hayat-ı içtimaiye ve şeriat, hem hukuk-u âmme ve siyaset-i İslâmiye için, gayet ehemmiyetli bir müceddid ister. Fakat en ehemmiyetlisi, hakaik-i imaniyeyi muhafaza noktasındaki tecdid, en mukaddes ve en büyüğüdür. Şeriat ve hayat-ı içtimaiye ve siyasiye daireleri ona nisbeten ikinci, üçüncü, dördüncü derecede kalıyor.
+Rivayet-i hadîsiyede, tecdid-i din hakkındaki ziyade ehemmiyet ise, imanî hakaikteki tecdid itibariyledir. Fakat efkâr-ı âmmede ve hayatperest insanların nazarında zahiren geniş ve hâkimiyet noktasında cazibedar olan hayat-ı içtimaiye-i İslâmiye ve siyaset-i diniye cihetleri daha ziyade ehemmiyetli göründüğü için, o adese ile o nokta-i nazardan bakıyorlar, mana veriyorlar.
+
+## BİRİMLER
+
+@@ 1348
+Hem bu üç vezaif birden bir şahısta, veyahut bir cemaatte, bu zamanda bulunması ve mükemmel olması ve birbirini cerhetmemesi pek uzak, âdeta kabil görülmüyor. Âhirzamanda, Âl-i Beyt-i Nebevî'nin cemaat-ı nuraniyesini temsil eden Mehdi'de ve cemaatindeki şahs-ı manevîde ancak içtima edebilir. Cenab-ı Hakk'a ⟦P195⟧ hadsiz şükür olsun ki, bu asırda Risalet-ün Nur'un hakiki şakirdlerinin şahs-ı manevîsi, hakaik-i imaniye muhafazasında tecdid vazifesini yaptırmıştır. Yirmi seneden beri o vazife-i kudsiyede tesirli ve fatihane neşriyatiyle gayet dehşetli ve kuvvetli zındıka ve dalalet hücumuna karşı tam mukabele edip, yüzbinler ehl-i imanın imanlarını kurtardığını kırkbin adam şehadet eder.
+
+@@ 1349
+Amma benim gibi âciz ve zaîf bir bîçarenin, böyle binler derece haddimden fazla bir yükü yüklenmek tarzında, biçare şahsımı medar-ı nazar etmemeli." diyor ve size selâm ediyor. Biz de zât-ı âlînize ve oradaki Risalet-ün Nur ile alâkadar olanlara selâm ediyoruz.
+
+== 1350 (tekrar; ÇEVRİLMEYECEK) Risale-i Nur şakirdlerinden
+   → 『リサーレイ・ヌール』の学徒たちのうち
+
+== 1351 (tekrar; ÇEVRİLMEYECEK) Emin, Feyzi
+
+@@ 1353
+Üstadımızın ehemmiyetli bir mektubudur
+
+@@ 1354
+Gayet ciddî bir ihtar ile bir hakikatı beyan etmeye lüzum var. Şöyle ki:
+
+@@ 1355
+⟦A1: لَا يَعْلَمُ الْغَيْبَ اِلَّا اللّٰهُ⟧ [Meali: Gerçek ilim ancak Allah katındadır.] sırrıyla ehl-i velayet, gaybî olan şeyleri bildirilmezse bilmezler. En büyük bir veli dahi, hasmının hakikî halini bilmedikleri için, haksız olarak mübareze etmesini Aşere-i Mübeşşere'nin mabeynindeki muharebe gösteriyor. Demek iki veli, iki ehl-i hakikat birbirini inkâr etmekle makamlarından sukut etmezler. Meğer bütün bütün zahir-i şeriata muhalif ve hata bir içtihad ile hareket edilmiş ola. Bu sırra binaen ⟦A2: وَ الْكَاظِم۪ينَ الْغَيْظَ وَ الْعَاف۪ينَ عَنِ النَّاسِ⟧ [Meali: "Öfkelerini yutanlar ve insanların kusurlarını affedenler..." Âl-i İmrân Sûresi, 3:134.] deki ulüvv-ü cenab düsturuna ittibaen ve avam-ı mü'minînin şeyhlerine karşı hüsn-ü zanlarını kırmamakla, imanlarını sarsılmadan muhafaza etmek ve Risale-i Nur'un erkânlarının haksız itirazlara karşı haklı fakat zararlı hiddetlerinden kurtarmak lüzumuna binaen; ve ehl-i ilhadın iki taife-i ehl-i hakikatın mabeynindeki husumetten istifade ederek, birinin silâhıyla, itirazıyla ötekini cerhedip ötekinin delilleriyle berikini çürütüp ikisini de yere vurmak ve çürütmekten içtinaben, Risale-i Nur şakirdleri bu mezkûr beş esasa binaen, muarızlara hiddet ve tehevvürle ve mukabele-i ⟦P196⟧ bilmisil ile karşılamamalı. Yalnız kendilerini muhafaza için musalahakârane, medar-ı itiraz noktaları izah etmek ve cevab vermek gerektir.
+
+@@ 1356
+Çünki bu zamanda enaniyet çok ileri gitmiş. Herkes, kameti mikdarında bir buz parçası olan enaniyetini eritmiyor, bozmuyor; kendisini mazur biliyor, ondan niza çıkıyor. Ehl-i hak zarar eder, ehl-i dalalet istifade ediyor.
+
+== 1357 (tekrar; ÇEVRİLMEYECEK) Çünki bu zamanda enaniyet çok ileri gitmiş. Herkes, kameti mikdarında bir buz parçası olan enaniyetini eritmiyor, bozmuyor; kendisini mazur biliyor, ondan niza …
+
+@@ 1358
+İstanbul'da malûm itiraz hâdisesi îma ediyor ki; ileride, meşrebini çok beğenen bazı zâtlar ve hodgâm bazı sofi-meşreb ve nefs-i emmaresini tam öldürmeyen ve hubb-u câh vartasından kurtulmayan bazı ehl-i irşad ve ehl-i hak, Risalet-ün Nur ve şakirdlerine karşı kendi meşreblerini ve mesleklerinin revacını ve etba'larının hüsn-ü teveccühlerini muhafaza niyetiyle itiraz edecekler, belki dehşetli mukabele etmek ihtimali var. Böyle hâdiselerin vukuunda, bizlere itidal-i dem ve sarsılmamak ve adavete girmemek ve o muarız taifenin de rüesalarını çürütmemek gerektir.
+
+@@ 1359
+Fâş etmek hatırıma gelmeyen bir sırrı, fâş etmeye mecbur oldum. Şöyle ki:
+
+@@ 1360
+Risale-i Nur'un şahs-ı manevîsi ve o şahs-ı manevîyi temsil eden has şakirdlerinin şahs-ı manevîsi "Ferîd" makamına mazhar oldukları için, değil hususî bir memleketin kutbu, belki -ekseriyet-i mutlaka ile- Hicaz'da bulunan kutb-u a'zamın tasarrufundan hariç olduğu.. ve onun hükmü altına girmeye mecbur değil. Her zamanda bulunan iki imam gibi, onu yani kutb-u a'zamı, tanımağa mecbur olmuyor. Ben eskide Risale-i Nur'un şahs-ı manevîsini, o imamlardan birisini zannediyordum. Şimdi anlıyorum ki; Gavs-ı A'zam'da kutbiyet ve gavsiyetle beraber "ferdiyet" dahi bulunduğundan, âhirzamandaki şakirdlerinin bağlandığı Risalet-ün Nur, o ferdiyet makamının mazharıdır. Gizlenmeye lâyık olan bu sırr-ı azîme binaen, Mekke-i Mükerreme'de dahi -farz-ı muhal olarak- Risale-in Nur aleyhinde bir itiraz kutb-u a'zamdan dahi gelse; Risale-in Nur şakirdleri sarsılmayıp, o mübarek kutb-u a'zamın itirazını iltifat ve selâm suretinde telakki edip, teveccühünü de kazanmak için, medar-ı itiraz noktaları o büyük üstadlarına karşı izah ile, ellerini öpmektir.
+
+@@ 1361
+Evet kardeşlerim; bu zamanda öyle dehşetli cereyanlar ve hayatı ve cihanı sarsacak hâdiseler içinde, hadsiz bir metanet ve itidal-i dem ve nihayetsiz ⟦P197⟧ bir fedakârlık taşımak gerektir. Evet ⟦A1: يَسْتَحِبُّونَ الْحَيَاةَ الدُّنْيَا عَلَى اْلاٰخِرَةِ⟧ [Meali: "Onlar dünya hayatını seve seve âhirete tercih ederler." İbrahim Sûresi, 14:3.] âyetinin sırr-ı işarîsiyle; âhireti bildikleri ve iman ettikleri halde, dünyayı âhirete severek tercih etmek ve kırılacak şişeyi bâki elmasa, bilerek rıza ve sevinçle tercih etmek ve akibeti görmeyen kör hissiyatın hükmüyle, hazır bir dirhem zehirli bir lezzeti, ileride bir batman safi lezzete tercih etmek, bu zamanın dehşetli bir marazı, bir musibetidir. O musibet sırrıyla, mü'minler dahi bazan ehl-i dalalete tarafdar olmak gibi dehşetli hatada bulunuyorlar. Cenab-ı Hak ehl-i imanı ve Risale-i Nur şakirdlerini bu musibetlerin şerrinden muhafaza eylesin, âmîn.
+
+== 1362 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+== 1364 (tekrar; ÇEVRİLMEYECEK) Sual:
+   → 問：
+
+@@ 1365
+İşarat-ı Kur'aniye Risalesi'nde, Fatiha'nın sırat-ı müstakim ashabı ki, ⟦A1: الَّذ۪ينَ اَنْعَمْتَ عَلَيْهِمْ⟧ [Meali: "Nimet ve lütfuna mazhar ettiğin kimseler..." Fatiha Sûresi, 1:7.] âyetinin tarif eylediği taife içinde, hem ⟦A2: لَا تَزَالُ طَٓائِفَةٌ مِنْ اُمَّت۪ى ... حَتّٰى يَاْتِىَ اللّٰهُ بِاَمْرِه۪⟧ [Meali: "Ümmetimden bir taife, Allahın emri gelinceye kadar (yani kıyâmetin kopmasına kadar) hak üzere galip olacaktır." Bu hadis-i şerif, hadis kaynaklarında bu lafızlarla rivayet edildiği gibi, aynı mânâyı ifade eden farklı lâfızlarla da rivayet edilmiştir. Buhari, İtisam: 10; Müslim, İman: 247, İmâre: 170, 173, 174; Ebu Davud, Fiten: 1; Tirmizî, Fiten: 27, 51; İbni Mâce, Mukaddime: 1, Fiten: 9; Müsned, 5:34,269, 278, 279; el-Hâkim, el-Müstedrek, 4:449-450, 550.] ilâ âhir... hadîsinin âhirzamanda gösterdiği mücahidler içinde, hem Ve-l'Asrı Suresi'nin ⟦A3: اِلَّا الَّذ۪ينَ اٰمَنُوا وَ عَمِلوُا الصَّالِحَاتِ⟧ [Meali: "Ancak îmân eden ve güzel işler yapanlar müstesnâ." Asr Sûresi, 103:3.] ile başlayan üç cümlesinde mana-yı işarî ile hususî bir surette dâhil bir ferdin, Risale-i Nur şakirdleri olduğuna sebeb nedir ve vech-i tahsisi nedir?
+
+== 1366 (tekrar; ÇEVRİLMEYECEK) Elcevab:
+   → 答：
+
+@@ 1367
+Sebebi ise; Risale-i Nur, yüze yakın din tılsımlarını ve hakaik-i Kur'aniye muammalarını hall ve keşfetmiştir ki; her bir tılsımın bilinmemesinden çok insanlar şübehata ve şükûke düşüp, tereddüdlerden kurtulmayıp, bazan imanını kaybederdi. Şimdi bütün dinsizler toplansa, o tılsımların keşfinden sonra galebe edemezler. Yirmisekizinci Mektub'da İnayat-ı Seb'ada bir kısmına işaret edilmiş. İnşâallah bir zaman o tılsımlar, müstakil bir risalede cem' edilecek.
+
+== 1368 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+@@ 1370
+Salahaddin'in fıkrasından bir parçadır ........................
+
+@@ 1371
+Bir vakit Tosya'dan Kastamonu'ya gelirken, beraberimde Risale-i Nur'un Lem'aları ve Şualar'ı vardı. Haşre dair bir mebhas okuyordum. Kamyon yokuşları tırmanıyordu. Havanın ve makinenin harareti bana ağırlık ve fikrime de "Bu Risale-i muazzam bir mu'cize-i Kur'aniyedir. Başka sahada mu'cize gösterebilir mi? Halbuki mu'cize, Enbiyalara mahsustur. Resul-i Ekrem Aleyhissalâtü Vesselâm'dan sonra mu'cize gösterilmeyecektir." mülahazası esnasında kamyon müdhiş sadmelerle üç taklada, yirmibeş-otuz metre yerden aşağıya yuvarlandı. Şehadet getiriyordum. Yaralı mıyım diye kendimi yokladım. Yüzbin şükür hiçbir yaram yok. Korkarak doğruldum, şoförün kafası parçalanmış, "ah, of" çekiyor. Etrafımı tedkik ettim; şoför tarafındaki camlar hurdahaş olmuş. Benim tarafımdaki ince cam bile kırılmamış. O anda bunun büyük bir keramet olduğunu, mu'cize olmadığını ve bir daha böyle maceralı şeyleri tefekkür etmemek için kerametkârane Risale-i Nur'un bir tokadı olduğunu anladım.
+
+== 1372 (tekrar; ÇEVRİLMEYECEK) Risale-i Nur şakirdlerinden
+   → 『リサーレイ・ヌール』の学徒たちのうち
+
+@@ 1373
+Salahaddin Çelebi
+
+== 1375 (tekrar; ÇEVRİLMEYECEK) Aziz, sıddık kardeşlerim!
+   → 親愛なる、誠実なる兄弟たちよ！
+
+@@ 1376
+Risale-i Nur'un hakkaniyetine ve ehemmiyetine dair bir imza-yı gaybî hükmünde bu mecmuanın gösterdiği kıymet Risale-i Nur'da bulunduğunu, bu zamanın dehşetli fırtınaları isbat ediyor.
+
+@@ 1377
+Evet kardeşlerim, Hazret-i İsa Aleyhisselâm İncil-i Şerif'te demiş ki: "Ben gidiyorum, tâ size tesellici gelsin." Yani Hazret-i Ahmed Aleyhissalâtü Vesselâm gelsin, demesiyle Kur'an'ın beşere gayet büyük bir neticesi, bir gayesi, bir hediyesi; tesellidir.
+
+@@ 1378
+Evet bu dehşetli kâinatın fırtınaları ve zeval tahribatları ve bu boşluk nihayetsiz fezada herşey ile alâkadar olan insan için teselliyi ve istimdad noktalarını Kur'an veriyor. En ziyade o teselliye muhtaç bu zamandır ve en ziyade kuvvetli bir surette o teselliyi isbat eden, gösteren Risale-i Nur'dur. Çünki zulümat ve evhamın menbaı olan ⟦P199⟧ tabiatı, o delmiş geçmiş, hakikat nuruna girmiş. Yirmidokuzuncu ve Otuzuncu ve Onaltıncı Sözler gibi ekser parçalarında, hakaik-i imaniyenin yüzer tılsımlarını keşf ve izah edip, aklı inkârdan tereddüdlerden kurtarmış. İşte bu hakikat içindir ki; bu çok usandırıcı zamanda, usandırmayacak bir tarzda, çok tekrar ile, aklı başında olanları Risale-i Nur ile meşgul ediyor. Re'fet mektubunda demiş: "Ne vakit bir araya gelsek, Sözler'den birisini açıp okuruz, tatlı tatlı istifade edip üstadımızla görüşürüz. Hem Risale-i Nur'un en bâriz hâsiyeti, usandırmamaktır. Yüz defa okunsa, yüzbirincide yine zevk ile okunabilir." demiş. Doğru söylemiş.
+
+@@ 1379
+Yalnız Risale-i Nur'un tercümanı, hakikî vazifesinin haricinde dünyadaki istikbaliyata nadiren arasıra bakması, zahirî bir müşevveşiyet verir. Meselâ: Bundan otuz-kırk sene evvel: "Bir nur gelecek, bir nur âlemi göreceğiz" demiş ve o manayı, geniş bir dairede ve siyasette tasavvur etmiş.
+
+@@ 1380
+Hem bundan ondört, onbeş sene evvel, "Dinsizliği çevirenler müdhiş semavî tokatlar yiyecekler" diye büyük, geniş, küre-i arz dairesindeki hâdiseyi, dar bir memlekette ve mahdud insanlarda tasavvur etmiş. Halbuki istikbal, o iki ihbar-ı gaybîyi tasavvurun pek fevkinde tefsir ve tabir eyledi. Eski Said'in "Bir nur âlemi göreceğiz" demesi, Risale-i Nur'un dairesinin manasını hissetmiş; geniş bir daire-i siyasiye tasavvur ettiği gibi, Sırr-ı İnna A'tayna'da, onüç ondört sene sonra, "Dinsizliği, zındıkayı neşredenler, müdhiş tokatlar yiyecekler." deyip; geniş bir hakikatı dar bir dairede tasavvur etmiş. İstikbal, o iki hakikatı tabir ve tefsir eyledi. Başta Isparta olarak Risale-i Nur dairesi, evvelki hakikatı pek parlak ve güzel bir surette gösterdiği gibi; ikinci hakikatı da, medeniyet-i sefihenin tuğyanının ve maddiyyunluk
+
+@@ 1381
+{(Haşiye): Evet maddiyyunluk taununun hastalığı nev'-i beşere bu dehşetli sıtmayı ve küre-i arza bu titremeyi vermiştir.} taununun aşılamasını çeviren ve idare eden ervah-ı habisenin başlarına gelen bu dehşetli semavî tokatlar, geniş bir dairede, sırr-ı İnna A'tayna'nın hakikatını, tam tamına isbat etmiş.
+
+== 1382 (tekrar; ÇEVRİLMEYECEK) Sual:
+   → 問：
+
+@@ 1383
+Risale-i Nur kat'î bürhanlara istinaden hükümleri aynı aynına, tevilsiz, tabirsiz hakikat çıkması ve yalnız işaret-i tevafukiye ve sünuhat-ı kalbiyeye itimaden beyanatı, böyle dünyevî olan ⟦P200⟧ mesail-i istikbaliyede neden tabir ve tevile muhtaç oluyor? diye hatırıma geldi.
+
+@@ 1384
+Böyle bir cevab ihtar edildi ki:
+
+@@ 1385
+Gaybî istikbal-i dünyevîde başa gelen hâdisatı bildirmemekte; Cenab-ı Erhamürrâhimîn'in çok büyük bir rahmeti saklandığı ve gaybı gizlemekte çok ehemmiyetli bir hikmeti bulunduğu cihetle, gaybî şeyleri haber vermekten yasak edip, yalnız mübhem ve mücmel bir surette, ya ilham veya ihtar ile bir emareyi vesile ederek, keşfiyatta ve rü'ya-yı sadıkada bir kısım gaybî hakikatlarını ihsas eder. Ve o hakikatların hususî suretleri, vukuundan sonra bilinir.
+
+== 1386 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+@@ 1388
+Risale-i Nur şakirdlerinden Emin, Hilmi, Kâmil ve Feyzi'nin bir fıkrasıdır.
+
+@@ 1389
+Risale-i Nur'un kasabalara, cemaatlere berekete medar olması ve ona zarar verenlere tokat gelmesi gibi; şahıslara da, pek zahir bir surette hem bereket ve hüsn-ü maişet (ona çalışanlara); ve gaybî tokatlar, (onun aleyhinde çalışanlara) gelmesi.. bu havalide pek çok hâdiseleri var. Biz kendi nefsimizde; çalıştığımız zaman pek zahirî bir surette bir hüsn-ü maişet, bir inayet gördüğümüz gibi; Risale-i Nur'un erkânından Nazif, kat'î bir surette haber veriyor ki: Üç-dört adam, dünya servetinin hatırı için Risale-in Nur aleyhinde toplanıp, münafıkane bir tedbir kurdukları hengâmda; üç gün sonra o üç adamın haneleri ve dükkânları yanıp, binler lira zayiatla tokat yediler.
+
+@@ 1390
+Hem bir dessas ve casus adam, Risalet-ün Nur şakirdleri aleyhinde çalışıyordu ki, onları hapse attırsın. Bir gün -serbest olarak- "Ben bir ipucu bulamadım ki, bunları hapse sokayım. Eğer bir ipucu bulsam, onları hapse sokacağım." diye ilân ettiği vakitten iki gün sonra bir iş yapıp, Risale-i Nur şakirdleri yerinde, o iki sene hapse girdi.
+
+@@ 1391
+Hem bedbaht, muannid bir adam, şiddetli Risale-i Nur aleyhinde hem şakirdlerinin bir rüknü aleyhinde bulunduğu hengâmda, bir-iki gün sonra meyhaneye gidip içe içe çatlamış, orada ölmüş.
+
+@@ 1392
+Bu nevide çok hâdiseler var. Demek Risale-i Nur dostlara tiryak olduğu gibi, düşmanlara da sâıka oluyor.
+
+@@ 1393
+Hem Gavs-ı A'zam'ın Üstadımız hakkında ⟦A1: فَاِنَّكَ مَحْرُوسٌ بِعَيْنِ الْعِنَايَةِ⟧ [Meali: Sen inayet altında gözetilip korunanlardansın.] fıkrasıyla, inayet ve teshile daima mazhar olduğuna; ve tevafuk, Risale-i Nur'un bir madeni bulunduğuna pek çok emarelerden, bu bir-iki gün zarfında, küçük ve latif, fakat kat'î kanaat veren cüz'î hâdiselerin tevafukatında gözümüzle gördüğümüz inayat-ı Rabbaniyenin nümunelerinden beş-altısını beyan ediyoruz ki, onlar bu iki gün zarfında beraber vukua gelmiş:
+
+== 1394 (tekrar; ÇEVRİLMEYECEK) Birincisi:
+   → 第一は、
+
+@@ 1395
+Dün Üstadımıza, Risale-i Nur'a ait üç hizmet lâzım geldi. Kimse de yok. Bizler de uzakta. Merdivenden inip, bir çocuğu bulup, bizlere göndermek niyetiyle kapıyı açtı. Risale-i Nur'un o üç hizmetini görecek üç şakirdi, fevkalâde bir tarzda dakikasıyla kapıya gelmişler.
+
+== 1396 (tekrar; ÇEVRİLMEYECEK) İkincisi: ..............................
+   → 第二は、
+
+== 1397 (tekrar; ÇEVRİLMEYECEK) Üçüncüsü:
+   → 第三は、
+
+@@ 1398
+Üstadımız, aynı bugün Emin kardeşimize dedi: Üç-dört aydır her hafta karyesinden buraya gelen hane sahibesi gelmedi, dört ay oldu kirasını almadı. Herhalde haber gönderiniz gelsin, kirasını alsın." dediği aynı vakitte, dört aydan beri gelmeyen o hane sahibesi kapıyı vurdu, geldi. Beş aylık kirasını aldı. Üstadımız, bu hâdise-i inayetten memnuniyeti için, ona uzak bir nahiyeden gelen, yuvarlak, hiç görmediğimiz ve burada bulunmayan bir küçük ekmeği o hane sahibesine verdi. Aynı vakitte yirmi dakika zarfında, burada bulunmayan o aynı ekmekten beş misli, iki sene Risale-i Nur'un bir kitabını alıp mütalaasının manevî ücretinin binde bir ücreti olarak geldi. Ve bir parça aşure çorbasını dahi yine o ev sahibesine verdi. Aynen o aşurenin on misli kadar, üç latif ekmek, yine iki sene iki kitabın okumasına binde bir ücret olarak geldi. Gözümüzle gördük.
+
+@@ 1399
+Hem bugün o hane sahibesinin, yedi senedir adını bilmediği için Üstadımız ona "İsmin nedir?" diye sordu. Dedi: Hayriye'dir.
+
+@@ 1400
+Hayriye isminde olmak tefe'üliyle, iki saat sonra, Hayri namında Risale-i Nur'un bir şakirdi, haberimiz yokken İstanbul'a gitmiş. Hem ticaret münasebetiyle iki mühim şakirdleri dahi gidip geç kaldılar. Maddî ve manevî fırtınalar münasebetiyle Üstadımız hem onları, hem oradaki mühim bir şakirdi için çok merak ediyordu. Bugün o Hayri, iki saat o Hayriye'den sonra kapıyı açtı geldi; o üç şakird hakkındaki merakı izale etmekle beraber, Üstadın dört aydan beri devam eden tefarik namındaki bir kokusu bugün bitmiş kendimiz gördük. Hayri'nin bir küçük şişe elinde, "İşte size tefarik getirdim."dedi. İşte bu küçük, latif tefarikteki tevafuka Bârekâllah dedi.
+
+@@ 1401
+Bu iki gün zarfında bu küçük nümuneler gibi, Üstadımız Mu'cizat-ı Ahmediye'nin (A.S.M.) tashihatıyla meşgul olduğu için, çok nümuneler görmüş. Madem iki gün zarfında bu kadar inayatın cilvelerini görüyoruz. Risale-i Nur dairesi içinde dikkat edilse herkes -kendi nefsinde- hizmeti derecesinde böyle nümuneleri görecektir.
+
+== 1402 (tekrar; ÇEVRİLMEYECEK) Risale-i Nur şakirdlerinden
+   → 『リサーレイ・ヌール』の学徒たちのうち
+
+@@ 1403
+Hilmi, Emin, Kâmil, Feyzi, Hâfız Ahmed
+
+@@ 1404
+Evet, ben de tasdik ediyorum.
+
+== 1405 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+@@ 1407
+Feyziyle Emin diyorlar:
+
+@@ 1408
+Üstadımız olan Risale-i Nur'un ciddî hakaikleri içinde en tatlı bir fakihesi tevafuk olduğu için, kardeşlerimize yine bu iki gün zarfında küçük bir-iki tevafuku, size bundan evvelki tevafuka haşiye olarak yazıyoruz:
+
+@@ 1409
+Evet nasılki kelimatta ve kelimat-ı mektubede tevafuk; bir kasd, bir inayet-i hususiyeyi gösteriyor. Bazan hârika olup keramet derecesine çıkıyor. Bazan latif bir zarafet veriyor. Aynen öyle de, Risale-i Nur'a ait ve Üstadımıza ait hâdisatta da aynen kasdî ve inayetkârane tevafuku, akvalde olduğu gibi, o ef'alde de görüyoruz. Ezcümle:
+
+@@ 1410
+Size yazılan, dört ay gelmeyen hane sahibesi için Emin kardeşimize dedi: "Haber gönder" tekellümünde, onun kapı çalması tevafuk ettiği gibi; aynı cümleyi bir gün sonra iki defa ⟦P203⟧ okuduğu zaman, "Emin'e dediği" kelimesi okunduğu ânında, aşağıdaki kapıyı Emin açtı. Gelmek zamanı gelmeden geldi. İkinci gün, yine başka bir adama okunduğu vakit, "Emin'e dediği" kelimesini okuduğu vakit, aynı anda yukarı kapıyı Emin açtı, gelme âdetine muhalif olarak geldi, girdi. Bu iki tevafuk, hane sahibesinin tevafukuna tevafuku gösteriyor ki; en cüz'î işlerimiz de tesadüf değil, kasdî tevafuktur.
+
+@@ 1411
+Hem dört ay evvel bize bir parça tarhana getiren Risale-i Nur şakirdlerinden Fuad'ın İstanbul'a gidip, otuz gün te'hirinden geç kalmasından endişe ettiğimiz aynı günde, onun tarhanası bittiği aynı günde gelmesi, tevafuk etti.
+
+@@ 1412
+Hem aynı günde, bir parça tereyağı, (biz de, Üstadımız da bunun bereketini hissediyorduk) bittiği dakikada onun mikdarına tevafuk edip, zannımızca aynı yerden, aynı mikdar, aynı zamanda geldiği gibi; hem buralarda köylerde, kül içinde yapılan bir çörek, Üstadımızın hoşuna gittiği için sabah-akşam ondan yiyip ve onbeş gün devam eden ve bittiği aynı günde, aynı çörekten, onun akrabasından birisi getirdi. Bu tevafukun hatırı için geri çevirmedi, kabul etti. Gözümüzle bu latif tevafuktaki şirin inayat-ı İlahiyenin cüz'î cilvelerini gördük ve anladık ki, kör tesadüf işimize karışmıyor. Manidar tevafuk, Risale-i Nur'un kelimatında ve hurufatında olduğu gibi, ona temas eden harekât ve ef'alde dahi manidar tevafuklar var. İnayete temas ettiği için, en cüz'î birşey de olsa kıymeti büyüktür. Böyle uzun yazmak ve ziyade ehemmiyet vermek israf olmaz. Çünki, manası olan inayet ve iltifat-ı rahmet muraddır. Ve o bahis de, manevî bir şükürdür.
+
+== 1413 (tekrar; ÇEVRİLMEYECEK) Risale-i Nur şakirdlerinden
+   → 『リサーレイ・ヌール』の学徒たちのうち
+
+== 1414 (tekrar; ÇEVRİLMEYECEK) Emin, Feyzi
+
+@@ 1416
+Risale-i Nur eczalarını mahkemeden alıp, bana getirip teslim eden Hâfız Mustafa'ya hitabdır.
+
+== 1417 (tekrar; ÇEVRİLMEYECEK) بِاسْمِه۪ سُبْحَانَهُ وَاِنْ مِنْ شَيْءٍ اِلَّا يُسَبِّحُ بِحَمْدِه۪ 
+   → بِاسْمِهِ سُبْحَانَهُ وَاِنْ مِنْ شَيْءٍ اِلَّا يُسَبِّحُ بِحَمْدِه۪［あらゆる欠如から超絶し給うアッラーの御名によって。「称讃をもってかれを讃美しないものは、何一つとしてな…
+
+@@ 1418
+⟦A1: اَلسَّلَامُ عَلَيْكُمْ وَ رَحْمَةُ اللّٰهِ وَ بَرَكَاتُهُ بِعَدَدِ حُرُوفَاتِ رَسَٓائِلِ النُّورِ⟧ [Meali: Risale-i Nur harflerinin sayısınca Allahın selâmı, rahmeti ve bereketi üzerinize olsun.]
+
+@@ 1419
+Sen binler safalarla geldin, beni ebedî minnetdar ettin. Ve sadık arkadaşların ile Risale-i Nur'un serbestiyetine hizmetiniz o derece büyük ve kıymetdardır, değil yalnız bizi ve Risale-i Nur şakirdlerini, belki bu memleketi, belki âlem-i İslâm'ı manen minnetdar ettiniz ki; ehl-i imanın imdadına yetişmeye Risale-i Nur'un yolunu serbestçe açtınız. Ben, bir seneden beri seni ve seninle beraber Risale-i Nur'un bu serbestiyetine çalışanları, Hâfız Ali ve Hüsrev gibi Risale-i Nur'un kahramanlarıyla beraber manevî kazançlarıma ve dualarıma şerik etmişim; hem devam edecek. Buraya kadar yoldaki herbir dakika, bir gün hizmette bulunmak gibi beni minnetdar eyledin.
+
+@@ 1420
+Hâkim-i âdil namını alan malûm zâtı ve lehimizde onunla beraber çalışanları, bu hakikî adalete hizmetleri için âhir ömrüme kadar unutmayacağım. Altı-yedi aydır onları da aynen manevî kazançlarıma şerik ediyorum. Bana teslim ettikleri Risalelerin bir kısmını, kardeşlerime cevab vereceğim, bütününü yazsınlar, onlara hediye edeceğim. Çünki onlar, Risale-i Nur'un bundan sonraki hizmetine tam hissedardırlar. Bu mes'elede ben Denizli şehrini kendi karyeme arkadaş edip bütün emvatını ve ehl-i imanın hayatta olanlarını hem kendim, hem Risale-i Nur'un talebeleri, manevî kazançlarımıza hissedar etmeğe karar verdik. Denizli hapishanesini de, bir imtihan medresemiz telakki ediyoruz. Ve bizimle alâkadar hem Denizli'de, hem hapsinde umumuna ve hususuna ve tam adaletini gördüğümüz mahkeme heyetine çok selâm ve dualar ederiz.
+
+== 1421 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+== 1423 (tekrar; ÇEVRİLMEYECEK) بِاسْمِه۪ سُبْحَانَهُ 
+   → بِاسْمِهِ سُبْحَانَهُ［あらゆる欠如から超絶し給うアッラーの御名によって］
+
+== 1424 (tekrar; ÇEVRİLMEYECEK) اَلسَّلَامُ عَلَيْكُمْ وَ رَحْمَةُ اللّٰهِ وَ بَرَكَاتُهُ 
+
+== 1425 (tekrar; ÇEVRİLMEYECEK) Beşinci Nokta:
+   → 第五の論点：
+
+@@ 1426
+Risale-i Nur, bu Anadolu memleketine belaların def'ine ehemmiyetli bir vesiledir. Sadaka nasıl belayı def'ediyor, onun intişarı ve okunması küllî bir sadaka nev'inde semavî ve arzî belaların def'ine vesile olduğu çok emareler ve çok hâdiselerle tebeyyün etmiş. Hattâ Kur'anın işaretiyle tahakkuk etmiş. Ve yazmasını ve intişarını men'etmek zamanlarında ⟦P205⟧ dört defa zelzelelerin başlaması ve intişarıyla durmaları ve Anadolu'da ekser yerlerde okunması, Harb-i Umumî'nin Anadolu'ya girmemesine bir vesile olduğu Sure-i ⟦A1: وَ الْعَصْرِ⟧ [Meali: "Yemin olsun asra." Asr Sûresi, 103:1-2.] işaret ettiği halde, bu iki ay kuraklık zamanında mahkemenin Risale-i Nur'un beraetine ve vatana menfaatli olduğuna dair kararını Mahkeme-i Temyiz tasdik ederek tam bir serbestiyetle Risale-i Nur'un intişarı ve okunmasını beklerken, bütün bütün aksine olarak men'edilmesi ve mahkemedeki risaleleri sahiblerine iade edildiği halde, bizi de o cihetçe konuşmaktan men'etmeleri cihetiyle, belaların def'ine vesile olan bu küllî sadaka-i maneviye belaya karşı çıkamadı, günahımız neticesi kuraklık başladı.
+
+@@ 1427
+Biz Risale-i Nur şakirdleri dünyaya çok ehemmiyet vermediğimizden, dünyaya yalnız Risale-i Nur için baktığımızdan, bu yağmursuzlukta dahi o noktadan bakıyoruz. İşte Denizli'de mahkemeye verilen cüz'î bir kısım Risale-i Nur, sahiblerine iadesinin aynı zamanında, burada dahi bir kısım zâtlar yazmağa başlamaları aynı vakitte, bu yağmursuzlukta bir derece rahmet yağdı, fakat Risale-i Nur'un serbestiyeti cüz'î olmasından, rahmet dahi cüz'î kaldı. İnşâallah yakında benim de risalelerim iade edilecek, tam serbest ve intişarı küllîleşecek ve rahmet dahi tam olacak.
+
+@@ 1428
+{(Haşiye) : Hem aynen öyle oldu, biz gördük.}
+
+== 1430 (tekrar; ÇEVRİLMEYECEK) بِاسْمِه۪ سُبْحَانَهُ 
+   → بِاسْمِهِ سُبْحَانَهُ［あらゆる欠如から超絶し給うアッラーの御名によって］
+
+@@ 1431
+⟦A1: اَلسَّلَامُ عَلَيْكُمْ بِعَدَدِ قَطَرَاتِ الْمَطَرِ ف۪ى لَيْلَةِ الرَّغَٓائِبِ⟧ [Meali: Regaib gecesindeki yağmurun damlaları sayısınca Allahın selâmı üzerinize olsun.]
+
+== 1432 (tekrar; ÇEVRİLMEYECEK) Aziz kardeşlerim!
+   → 親愛なるわが兄弟たちよ！
+
+@@ 1433
+Size iki puslayı Leyle-i Regaib'den altı saat evvel yazdım. "Hizb-i Nuriye" ve Hüsrev'in kâğıdı ile teslimden sonra, kat'iyyen benim kanaatimde bir nevi mu'cize-i Ahmediye olarak, iki aydan beri mütemadiyen kuraklık ve yağmursuzluk ve her tarafta daima namazlardan sonra pek çok duaların akîm kaldığı ve herkes me'yusiyetinden derd-i maişet endişesiyle kalben ağlarken, birden Leyle-i Regaib -bütün ömrümde hiç işitmediğim ve başkaları ⟦P206⟧ da işitmediği- üç saatte yüz defa, belki fazla tekrarla melek-i ra'dın bu yüksek ve şiddetli tesbihatıyla öyle bir rahmet yağdı ki; en muannide dahi Leyle-i Regaib'in kudsiyetini ve Hazret-i Risalet'in bir derece, bir cihette âlem-i şehadete teşrifinin umum kâinatça ve bütün asırlarda nazar-ı ehemmiyette ve Rahmeten lil'âlemîn olduğunu isbat etti ve kâinat o geceyi alkışlıyor diye gösterdi. Acaba, dualarımızda Isparta bu memleketle beraberdi, bu yağmurda hissesi var mı, merak ediyorum. Şimdiye kadar çok emarelerle Risale-i Nur bir vesile-i rahmet olmasından, bu rahmet îma eder ki, her halde bir fütuhatı perde altında vardır ve belki serbestiyetine bir işarettir.
+
+@@ 1434
+{(Haşiye) : Sonra tahakkuk etti ki; aynı zamanda hem fütuhatı hem serbestiyeti perde altında tahakkuk etmiş.}
+
+@@ 1435
+Hem burada "Lem'alar"ın verdikleri iştiyak cihetiyle yazıcıların çoğalması, inşâallah bir nevi makbul dua hükmüne geçti.
+
+== 1436 (tekrar; ÇEVRİLMEYECEK) Risale-i Nur Talebeleri namına
+
+@@ 1437
+Evet Mehmed, Evet Ceylan
+
+== 1438 (tekrar; ÇEVRİLMEYECEK) Duanıza Muhtaç Kardeşiniz
+   → あなた方の祈願を必要とする兄弟
+
+== 1439 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+== 1441 (tekrar; ÇEVRİLMEYECEK) بِاسْمِه۪ سُبْحَانَهُ 
+   → بِاسْمِهِ سُبْحَانَهُ［あらゆる欠如から超絶し給うアッラーの御名によって］
+
+== 1442 (tekrar; ÇEVRİLMEYECEK) اَلسَّلَامُ عَلَيْكُمْ وَ رَحْمَةُ اللّٰهِ وَ بَرَكَاتُهُ 
+
+== 1443 (tekrar; ÇEVRİLMEYECEK) Aziz sıddık kardeşlerim!
+   → 親愛なる、誠実なる兄弟たちよ！
+
+@@ 1444
+Leyle-i Mi'racın, aynı Leyle-i Regaib gibi hiç inkâr edilmez bir tarzda, bir nevi mu'cize-i Ahmediye gibi bir kerametini ve kâinatça hürmetini gözümüzle gördük. Şöyle ki:
+
+@@ 1445
+Nasıl evvelce yazdığımız gibi, iki ay kuraklık içinde burada hiç yağmur gelmediği, güya Leyle-i Regaib'i bekliyor gibi o mübarek gecenin gelmesiyle emsalsiz bir gürültü ile kudsiyetini burada gösterdiği gibi; aynen öyle de: O geceden beri buraya bir katre yağmur düşmediği halde, yirmi günden sonra aynen Mi'rac gecesi birdenbire öyle bir rahmet yağdı ki, dinsizlerde şübhe bırakmadı ki; Sahib-ül Mi'rac Rahmeten lil'âlemîn olduğu gibi, onun Mi'rac gecesi de bir vesile-i rahmettir. Hem ehl-i imanın imanlarını kuvvetlendirdiği gibi, me'yusiyetlerini de bir derece izale etti.
+
+@@ 1446
+Hâl-i âlemi bilmiyorum, fakat hissediyorum ki: Ehl-i iman hem haricî birkaç tarafta tazyikat, hem dâhilî endişeler ve kuraklıktan gelen derd-i maişet ve nokta-i istinadı dünyaca bulamamaktan ehemmiyetli bir me'yusiyetin tesiriyle, hattâ ibadete karşı bir fütur gelmişti. Birden Mi'rac gecesi, burada kerametiyle Leyle-i Regaib'in kerametini takviye ederek, ehl-i imana bildirdi ki: "Siz sahibsiz değilsiniz. Kâinat kabzasında bulunan bir zâtın, âleme rahmet gönderdiği bir istinadgâhınız vardır." diye me'yusiyet ve endişelerini kısmen izale eyledi.
+
+@@ 1447
+Hem Risale-i Nur'un bir silsile-i kerametini teşkil eden tevafuk, bu hâdisede hiç tesadüfe havale edilmez bir tarzda üç-dört tevafukla, Leyle-i Mi'rac ve Leyle-i Regaib hürmetlerinde Risale-i Nur'un da bir hissesi var olduğunu gördük.
+
+@@ 1448
+Birinci tevafuk:
+
+@@ 1449
+İbtida ve intiha-i terakkiyat-ı hayat-ı Ahmediyenin ünvanları olan Leyle-i Regaib ve Leyle-i Mi'rac bu kuraklık zamanında kesretli rahmette tevafuklarıdır.
+
+@@ 1450
+İkinci tevafuk:
+
+@@ 1451
+Bugünlerde Hüsrev'in tevafuklu yazdığı Mi'rac Risalesi'ni burada Risale-i Nur talebeleri şevke gelip aynen tevafukunu, hattâ yedi "fakat, fakat, fakat" kelimelerinin parlak tevafukunu gösteren nüshaları yazdılar, bitirdiler. Ben de tashih ediyordum, başkaları da okuyordular. Birden Mi'rac gecesi kesretli rahmeti ile gelmesi, Risale-i Nur'un yazılması ve Hüsrev'in Mi'rac Risalesi ve intişarı dahi bir vesile-i rahmet olduğunu talebelerine bir kanaat verdi. İki-üç tevafuk daha var. Bize kat'î kanaat veriyor ki; tesadüf içinde yoktur. Doğrudan doğruya bu muannid zamanda şeair-i İslâmiyenin ehemmiyetlerini göstermeğe bir işarettir. Umum kardeşlerime selâm ve mi'raclarını tebrik ederim.
+
+== 1452 (tekrar; ÇEVRİLMEYECEK) اَلْبَاق۪ى هُوَ الْبَاق۪ى 
+   → اَلْبَاق۪ى هُوَ الْبَاق۪ى［永続なる御方、ただかれのみが永続し給う］
+
+== 1453 (tekrar; ÇEVRİLMEYECEK) Kardeşiniz
+   → あなたがたの兄弟
+
+== 1454 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+@@ 1455
+Evet, Üstadımızı tasdik ediyoruz.
+
+@@ 1456
+Mehmed, Mehmed, Osman, İbrahim, Ceylan, Hayri v.s.
+
+== 1458 (tekrar; ÇEVRİLMEYECEK) بِاسْمِه۪ سُبْحَانَهُ 
+   → بِاسْمِهِ سُبْحَانَهُ［あらゆる欠如から超絶し給うアッラーの御名によって］
+
+== 1459 (tekrar; ÇEVRİLMEYECEK) اَلسَّلَامُ عَلَيْكُمْ وَ رَحْمَةُ اللّٰهِ وَ بَرَكَاتُهُ 
+
+== 1460 (tekrar; ÇEVRİLMEYECEK) Aziz, sıddık kardeşlerim!
+   → 親愛なる、誠実なる兄弟たちよ！
+
+== 1461 (tekrar; ÇEVRİLMEYECEK) Bir sual:
+   → 一つの問い：
+
+@@ 1462
+"Tevafukla bu keramet nasıl kat'î sabit oluyor?" diye kardeşlerimizden birisinin sualine küçük bir cevabdır.
+
+== 1463 (tekrar; ÇEVRİLMEYECEK) Elcevab:
+   → 答：
+
+@@ 1464
+Bir şeyde tevafuk olsa, küçük bir emare olur ki; onda bir kasıd var; rastgele bir tesadüf değil. Ve bilhâssa bir tevafuk birkaç cihette olsa, o emare tam kuvvetleşir. Ve bilhâssa yüz ihtimal içinde iki şeye mahsus ve o iki şey birbiriyle tam münasebetdar olsa, o tevafuktan gelen işaret sarih bir delalet hükmüne geçer ki; bir kasd ve irade ile ve bir maksad için o tevafuk olmuş, tesadüfün ihtimali yok.
+
+@@ 1465
+İşte bu mes'ele-i Mi'raciye de aynen böyle oldu. Doksandokuz gün içinde yalnız Leyle-i Regaib ve Leyle-i Mi'raca yağmur ve rahmetin tevafuku ve o iki gece ve güne mahsus olması, daha evvel ve daha sonra olmaması ve ihtiyac-ı şedidin tam vaktine muvafakatı ve Mi'raciye Risalesi'nin burada çoklar tarafından şevk ile kıraat ve kitabet ve neşrine rastgelmesi ve o iki mübarek gecenin birbiriyle birkaç cihette tevafuk etmesi ve mevsimi olmadığı halde acib gürültülerle, sönmeyecek maddî manevî zemin gürültüleriyle feryadlarına tehdidkârane ve tesellidarane tevafuk etmesi ve ehl-i imanın me'yusiyetinden teselli aramalarına ve dalaletin savletinden gelen vesvese ve za'fiyete karşı kuvve-i maneviyenin takviyesini istemelerine tam tevafuku ve bu geceler gibi şeair-i İslâmiyeye karşı hürmetsizlik edenlerin hatalarına bir tekdir olarak, kâinat bu gecelere hürmet eder, neden siz etmiyorsunuz? diye manasında, kesretli rahmetle şeair-i İslâmiyeye karşı, hattâ semavat ve feza-yı âlem hürmetlerini göstermekle tevafuk etmesi, zerre mikdar insafı olan bilir ki; bu işde hususî bir kasd ve irade ve ehl-i imana hususî bir inayet ve merhamettir, hiçbir cihetle tesadüf ihtimali olamaz. Demek hakikat-ı Mi'rac, bir mu'cize-i Ahmediye (A.S.M.) ve keramet-i kübrası olduğu ve Mi'rac merdiveni ile göklere çıkması ile Zât-ı Ahmediye'nin (A.S.M.) semavat ehline ehemmiyetini ve kıymetini gösterdiği gibi; bu seneki Mi'rac da zemine ve bu memleket ahalisine kâinatça hürmetini ve kıymetini gösterip bir keramet gösterdi.
+
+== 1466 (tekrar; ÇEVRİLMEYECEK) Duanıza muhtaç kardeşiniz
+   → あなた方の祈願を必要とする兄弟
+
+== 1467 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+== 1469 (tekrar; ÇEVRİLMEYECEK) Aziz, sıddık kardeşlerim!
+   → 親愛なる、誠実なる兄弟たちよ！
+
+@@ 1470
+Bizim kat'iyyen şekk ve şübhemiz kalmadı ki; bu hizmetimizin neticesi olan Risale-i Nur'un serbestiyetini değil yalnız biz ve bu Anadolu ve âlem-i İslâm alkışlıyor, takdir ediyor; belki kâinat dahi memnun olup cevv-i sema ve feza-yı âlem alkışlıyor ki; üç-dört ayda bir yağmura şiddet-i ihtiyaç varken gelmedi, yalnız Ankara teslim kararına tevafuk eden Leyle-i Regaibdeki emsalsiz ve gürültülü rahmetin gelmesi ve Denizli'de mahkemenin bilfiil teslimine karar vermesi, yine Leyle-i Mi'rac'da aynen Risale-i Nur'un bir rahmet olduğuna işareten Leyle-i Regaib'e tevafuk ederek kesretle melek-i ra'dın alkışlamasıyla ve rahmetin Emirdağı'nda gelmesi, o teslim kararına tevafuk etmesi ve bir hafta sonra demek Denizli'de vekillerimizin eliyle alınması hengâmlarında yine aynen Leyle-i Mi'rac'a ve Leyle-i Regaib'e tevafuk ederek aynen onlar gibi, Şaban-ı Şerifin bir Cuma gecesinde kesretli rahmet ve yağmurun bu memlekette gelmesi onlara tevafuklarıyla kat'î kanaat verir ki; Risale-i Nur'un müsaderesine ve hapsine dört zelzelelerin tevafuku Küre-i Arz'ca bir itiraz olduğu gibi, bu Emirdağı memleketinde dört ay zarfında yalnız üç cuma gecesinde -ki, biri Leyle-i Regaib ve biri Leyle-i Mi'rac, biri de Şaban-ı Muazzam'ın birinci cuma gecesinde- rahmetin kesretle gelmesi ve Risale-i Nur'un da serbestiyetinin üç devresine tam tamına tevafuk etmesi; küre-i havaiyenin bir tebriki, bir müjdesidir ve Risale-i Nur dahi manevî bir rahmet bir yağmur olduğuna kuvvetli bir işarettir.
+
+## Sonraki bağlam (çevrilmeyecek)
+Ve en latif bir emare de şudur ki; dün birdenbire bir serçe kuşu pencereye geldi, pencereye vurdu. Biz uçurmak için işaret ettik, gitmedi. Mecbur olduk, dedim: "Pencereyi aç, o ne diyecek?" Girdi durdu, tâ bu sabaha kadar; sonra o odayı ona bıraktık, yatak odama geldim. Bu sabah çıktım, kapıyı açtım
+Acaba emsalsiz bir tarzda hem serçe kuşu acib bir surette, hem kuddüs kuşu garib bir surette gelip bakması, sonra kaybolması ve masum çocuğun rü'yası tam tamına çıkması, hem Risale-i Nur'un Hâfız Ali gibi bir zâtın eliyle buraya gelmesinin aynı zamanına tevafuku hiç tesadüf olabilir mi? Hiçbir ihtim

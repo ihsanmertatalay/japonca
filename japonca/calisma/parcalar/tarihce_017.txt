@@ -1,0 +1,912 @@
+# PARÇA tarihce_017 — Tarihçe-i Hayat (sayfa 257–290)
+
+## Terimler (bu parçada geçenler; bağlayıcı)
+cenab i hak → 至高なるアッラー  ※Cenab-ı Hak(k)
+rezzak → 糧を授け給う御方（ラッザーク）
+cilve → 顕れ
+kemal → 完全性  ※kemal-i intizam: 完全なる秩序; kemalât: 諸々の完成・完全性
+azamet → 偉大さ
+hikmet → 叡智  ※felsefe/tabiî ilim manasında 哲学・学問; "hikmet-i beşeriye" 人間の哲学
+ikram → 厚遇・恩賜  ※ikram-ı İlahî アッラーの恩賜
+rahmet → 慈悲
+sefkat → 慈愛
+merhamet → 憐れみ
+izn i ilahi → アッラーのお許し
+kader i ilahi → アッラーの定命
+kader → 定命（カダル）
+i caz → 奇跡性（イウジャーズ）  ※i'caz 模倣を許さぬ奇跡性; îcaz (kısalık) ise 簡潔さ
+ayet → 御言葉（アーヤ）  ※Kur'an âyeti; kevnî delil manasında 徴; sayı verirken 節
+sure → 章  ※sure adı §7
+rahmeten lil alemin → 諸世界への慈悲
+hadis → ハディース
+sunnet i seniye → 至高なるスンナ
+sunnet → スンナ
+muctehid → 法解釈者（ムジュタヒド）
+vacib → 必須（ワージブ）  ※kelâm/felsefede 必然（的存在）
+namaz → 礼拝
+zekat → 浄財（ザカート）
+ramazan → ラマダーン月
+dua → 祈願  ※du'a
+tevekkul → 委託（タワックル）
+fikir → 思索・考え
+tefekkur → 省察（タファックル）
+sukur → 感謝
+ibadet → 崇拝行為（イバーダ）
+iman i tahkiki → 究明に基づく信仰
+iman → 信仰（イーマーン）  ※parantez yalnız ilk geçişte
+hakaik i imaniye → 信仰の諸真理
+hakikat → 真理  ※bir şeyin iç yüzü manasında 真実相・実相
+hakaik → 諸真理
+tevhid → 唯一性の信仰（タウヒード）
+kufur → 不信仰
+kafir → 不信仰者
+munafik → 偽信者
+dalalet → 迷誤
+zindik → 隠れたる背教者（ズィンディーク）
+dinsiz → 無宗教の  ※dinsizlik 無宗教
+ilhad → 背信  ※ehl-i ilhad 背信の徒, mülhid 背信者
+hasir → 復活（ハシュル）  ※haşr-i cismanî 肉体の復活, haşr-i a'zam 最大の復活
+kabir → 墓
+ahiret → 来世
+hayat i ebediye → 永遠の生
+hayat i ictimaiye → 社会生活
+cennet → 楽園  ※cennet-i a'lâ 至高の楽園, Firdevs フィルダウス
+cehennem → 火獄
+cin → ジン
+seytan → シャイターン
+gayb → 不可視（ガイブ）  ※gaybî 不可視界よりの
+dunya → 現世  ※yerküre/âlem manasında 世界
+fani → はかない・滅びゆく
+baki → 永続する
+fena → 消滅  ※kötü manasında 悪い; tasavvufta 滅却（ファナー）
+mevcudat → 存在物
+kainat → 万有  ※bağlama göre 宇宙
+alem → 世界
+esbab → 諸原因  ※sebeb 原因
+feylesof → 哲学者
+tesaduf → 偶然
+yakin → 確信  ※mekân/zaman yakınlığına dikkat
+nefis → ナフス（自我）  ※bölümde ilk geçişten sonra ナフス; "nefsinde/nefs-i emirde" gibi deyimlere dikkat
+enaniyet → 我執
+kalb → 心  ※organ ise 心臓
+ruh → 魂  ※霊魂; "Ruh-ul Kudüs" 聖なる霊
+akil → 理性
+vicdan → 良心
+mahiyet → 本質
+hiss i kabl el vuku → 予感
+ihlas → 至誠（イフラース）
+siddik → 誠実なる  ※(R.A.) lakabı: スィッディーク
+muhabbet → 愛
+adavet → 敵意
+husn u zan → 好意的な見方
+izzet → 尊厳
+musibet → 災厄
+kanaat → 足るを知ること  ※kanaat-ı kat'iye ise 確信
+iktisad → 節度・倹約
+rizk → 糧（リズク）
+gunah → 罪
+tarikat → タリーカ（スーフィー教団の道）
+ehl i tarikat → タリーカの徒
+velayet → 聖者性（ワラーヤ）
+veli → 聖者（ワリー）  ※evliya 聖者たち
+kutub → 極（クトゥブ）  ※kutb-u a'zam 最大の極
+gavs i azam → 最大の救援者（ガウス・アーザム）  ※Abdülkadir Geylanî
+gavs → 救援者（ガウス）
+keramet → 聖者の奇瑞（カラーマ）
+kesf → 霊的開示（カシュフ）  ※fennî keşif: 発見
+mursid → 導師（ムルシド）
+murid → 弟子（ムリード）
+ehl i iman → 信仰の徒
+ehl i dunya → 現世の徒
+risale i nur → 『リサーレイ・ヌール』  ※kitap külliyatı; 『』ile
+nur risale → 『ヌール』の諸論考
+nurlar → 『ヌール』の諸書  ※Risale-i Nur kasdediliyorsa; değilse 光
+nurcu → ヌールジュ（ヌールの学徒）  ※Nurculuk ヌールジュ運動, 用法に注意
+nur talebe → ヌールの学徒
+risale → 論考
+risaleler → 諸論考
+bediuzzaman → ベディウッザマン  ※(時代の比類なき人)
+said nursi → サイード・ヌルスィー
+eski said → 旧サイード
+yeni said → 新サイード
+said → サイード
+ustad → 師  ※hitapta わが師よ／師; Üstadımız われらの師
+soz → 言葉  ※Yirminci Söz: 第二十の言葉
+mektub → 書簡  ※Yirminci Mektub: 第二十の書簡; sıradan mektup: 手紙
+isarat ul i caz → 『奇跡性の示唆』
+kastamonu lahika → 『カスタモヌ書簡集補遺』
+lahika → 補遺書簡（ラーヒカ）
+munazarat → 『対論』
+hutuvat i sitte → 『六つの歩み』
+tilsim → 謎・封印された秘密（ティルスム）
+hizmet i imaniye → 信仰への奉仕
+hizmet → 奉仕
+medreset uz zehra → メドレセトゥッ・ゼフラー（光輝の学院）
+medrese → メドレセ（イスラーム学院）
+sabri → サブリ
+suleyman → スレイマン  ※peygamber/Kanuni: スライマーン／スレイマン1世
+molla → モッラー
+hakki → ハック
+seyh → シェイフ  ※Arap/klasik: シャイフ
+pasa → パシャ
+musa → ムーサー
+isparta → ウスパルタ
+kastamonu → カスタモヌ
+eskisehir → エスキシェヒル
+inebolu → イネボル
+van → ヴァン
+nurs → ヌルス
+istanbul → イスタンブル
+ankara → アンカラ
+avrupa → ヨーロッパ
+turk → トルコ人
+harb i umumi → 世界大戦  ※Birinci: 第一次世界大戦
+hurriyet → 自由  ※Hürriyetin ilanı/devri: 立憲自由（1908年）
+istibdad → 専制
+dar ul hikmet → イスラーム叡智院（ダールルヒクメ）
+heyet i vekile → 内閣
+mahkeme i temyiz → 破毀院
+iddianame → 起訴状
+mudafaa → 弁明  ※müdafaat 諸弁明（法廷弁論）
+tecrid i mutlak → 完全な隔離
+medeniyet → 文明
+hayvanat → 動物
+alim → 全知なる御方  ※Alîm; âlim/ülema (şahıs): 学者
+latif → 精妙なる御方  ※Allah'ın ismi Latîf; sıfat ise 麗しい・精妙な
+halim → 寛容なる御方
+hak → 真理・権利・正当  ※bağlama göre; ihkak-ı hak 権利の実現
+vucud → 存在  ※beden manasında 身体
+kufv → 比類
+bereket → 祝福（バラカ）
+zevk → 内なる味わい（ザウク）  ※manevî
+mazhar → 顕れの場
+ziya → 光輝  ※nur'dan ayrı
+mesreb → 流儀
+kesret → 多
+meslek → 道筋  ※velayet mesleği
+desise → 策略  ※şeytanın desisesi
+mucahede → 奮闘（ムジャーハダ）
+ismet → 無謬性（イスマ）
+futur → 倦怠
+abdullah cavus → アブドゥッラー・チャヴシュ
+safi → 癒し給う御方（シャーフィー）  ※ism-i İlahî
+futuhat → 勝利の開け
+hisset → 吝嗇
+aktab → 枢軸（クトゥブ）たる大聖者たち
+dustur → 規範
+zindika → 隠れたる背教（ザンダカ）
+manevi kazanc → 精神的な稔り
+rivayet i sahiha → 真正なる伝承
+tesettur → ヒジャーブ（身を覆うこと）
+intisab → つながり
+ayasofya → アヤソフィア
+gurbet → 異郷の孤独
+dahiliye vekaleti → 内務省
+sadik → サードゥク  ※şahıs
+mertebe → 位階  ※Lem'a-i Arabiye
+cuzi → 個別なるもの（ジュズイー）
+istirak → 主権の分かち合い  ※hâkimiyette
+musir → 元帥
+vekil → 委ねられる御方（ワキール）  ※ni'mel vekil
+faal → 思いのままに為し給う御方（ファッアール）
+adil → 公正なる御方（アーディル）  ※ism-i İlahî
+tilsim i kainat → 万有の封印された秘密（ティルスム）
+katran agaci → レバノン杉
+isarat i kuraniye → 『クルアーンの示唆』  ※Birinci Şua
+enver pasa → エンヴェル・パシャ
+antere → アンタラ  ※Antera
+mudur → 行政長  ※nahiye müdürü
+kile → キレ（穀物の量の単位）
+kiyye → クイイェ
+mevzu → 捏造（マウドゥーウ）  ※hadis
+mevcud → 存在し給う御方（マウジュード）  ※isim
+kelime → 句（第一の句…第十一の句）  ※Yirminci Mektub'un onbir kelimesi
+kuddise sirruhu → クッディサ・スィッルフ（その秘奥が聖められんことを）
+sahsiyet → 人格
+mahviyet → 己を無とするへりくだり
+cuma gecesi → 金曜の前夜
+tasdik → 真実と認めること（タスディーク）  ※tasavvur mukabili
+31 mart hadisesi → 3月31日事件
+baspapaz → 首席司祭  ※Anglikan
+sohbet → 同伴（ソフバ）のもたらす特質  ※hâssa-i sohbet
+munasebet → 結びつき  ※kelimeler/harfler arası
+huviyet → 固有の姿  ※mahiyet mukabili
+okka → オッカ
+mucib → 応え給う御方（ムジーブ）  ※isim
+itirazname → 異議申立書
+divan i riyaset → 議長府
+meclis i mebusan → 国民議会
+inkilab → 変転
+tevil → 深意の読み解き（タアウィール）
+nokta → 『ヌクタ（点）』  ※risale adı
+edyan i semaviye → 天啓の諸宗教
+makam → 語りの場  ※belâgat
+iltifat → 転換（イルティファート）  ※belâgatta gaybetten hitaba geçiş
+edeb → 礼節（アダブ）
+suret → 様相  ※Onuncu Söz'deki On İki Suret
+meyve → 『果実の論考』  ※Risalesi
+tahayyul → 想像
+asil → 根本（第〜の根本）  ※On İki Asıl başlıkları
+medar → 根拠  ※Birinci Medar
+kafi → すべてを満ち足らわせ給う御方  ※esmâ
+divan → 詩集（ディーワーン）  ※şiir
+darulfunun → 大学（ダーリュルフュヌーン）
+katran → レバノン杉  ※ağacı
+
+## Önceki bağlam (çevrilmeyecek)
+Ey beni bu belaya sevkedip, bu hâdiseyi icad eden mülhid zalimler! Madem ve her halde manen ve maddeten beni i'dam etmeye niyet etmiştiniz; neden umum mazlumların ve bîçarelerin hukuklarını ⟦P257⟧ muhafaza eden adliyenin çok ehemmiyetli haysiyetini rahnedar edecek entrikalarla, dolaplarla adliyenin eliyle yürüdünüz? Doğrudan doğruya karşımda merdane çıkıp, "Senin vücudunu bu dünyada istemiyoruz" demeli idiniz.
+Sorgu hâkimlerinin dört aya yakın bir zamanda -117 adamın isticvabı ve tahkikatıyla- meşgul olduğu bir mes'eleyi, bir buçuk günde Ağır Ceza Mahkemesi gayet sathî bir nazarla bakıp, onların içindeki noksan ve hataları görmeyerek ve bilhâssa Akademi Heyeti müvacehesinde izah ve isbat edeceğimi iddia ettiğim Risale-i Nur'daki mühim keşfiyat-ı maneviyeye ait ilmî müdafaatım, esbab-ı mûcibe ile red ve cerhedilmeksizin, sathî bir nazarla hükümde isti'cal ettiklerinden, hakperest ve adaletperver olmalarına, bu sathî nazar sebebiyle, pek yanlış olan bu kararın isabet-i kanuniyesi olmadığından, mûcib-i tedkik ve nakzdır.
+Netice:
+
+## BİRİMLER
+
+@@ 1599
+Bu bâbda duruşma evrakının ve bilhâssa müsadere edilen matbu' ve gayr-ı matbu' risalelerimin tedkik ve mütalaasından anlaşılacağı üzere, ilmî ve mantıkî ve kanunî bütün itirazat ve müdafaatım nazar-ı teemmüle alınmamış. Gerek Sorgu Hâkimliğince ve gerek mahkemece esbab-ı mûcibe gösterilmeksizin, delilsiz ve kanunsuz, indî mütalaalarla açıktan reddedilmiş ve bu sebeble, otuz senedir Avrupa feylesoflarına ve medeniyetin sefih kısmına karşı Türk-İslâm hukukunu müdafaa eden ve tılsım-ı kâinatın muammasını açan ve manevî keşfiyatı hâvi risalelerim müsadere olunduktan başka; ahval-i sıhhıyem noktasında tahammül edemeyeceğim cismanî ceza ile mahkûm edilmiş olduğumdan; gerek yukarıda serdedilen sebebler ve gerekse iddianameye karşı verdiğim itiraznamem ve son celse-i muhakemede esasa dair beş umdeyi hâvi tahrirî takdim ettiğim ikinci itiraznamem ve son müdafaatımda tafsilen izahata ve ilmî ve kanunî sebeblere ve indettedkik tesadüf buyurulacak nevakıs-ı kanuniyeye binaen, pek açık ve sarih bir surette mağduriyetimi istilzam eden bu hükmünüzün nakzıyla, adaletin izharını heyetinizden beklerim.
+
+@@ 1600
+⟦A1: وَ اُفَوِّضُ اَمْر۪ٓى اِلَى اللّٰهِ اِنَّ اللّٰهَ بَص۪يرٌ بِالْعِبَادِ⟧ [Meali: "Ben işimi Allaha havale ediyorum. Muhakkak ki Allah kullarını hakkıyla görür." Mümin Sûresi, 40:44.] der, tevekkül ile Cenab-ı Hakk'a iltica eylerim.
+
+@@ 1601
+Sâbık yüz küsur sahifeden ibaret yedi safha müdafaatım müteaddid ⟦P258⟧ defa mahkemede okunmakla beraber; müteaddid mahkemenin defterlerinde zabta geçmiş bu gelecek tashih layihası ise, daha temyiz evrakımız gelmediğinden okunmamış ve zabta geçmemiştir; elbette yakında o da zabta geçer.
+
+@@ 1603
+Mahkeme-i Temyiz'in davamızı nakzetmeyip tasdiki takdirinde, tashih-i dava için Heyet-i Vekile'ye yazılmış bir arzuhaldir.
+
+@@ 1604
+(Orada zahiren görülecek şekva ise, hükûmete şekva etmektir; ve tenkidler, hükûmeti iğfale çalışan entrikacıları tenkid etmektir.)
+
+== 1605 (tekrar; ÇEVRİLMEYECEK) Ey ehl-i hall ü akd!
+   → 国事を結び、また解く権限を握る方々よ！
+
+== 1606 (tekrar; ÇEVRİLMEYECEK) Dünyada emsali nâdir bulunan bir haksızlığa giriftar edildim. Bu haksızlığa karşı sükût etmek, hakka karşı bir hürmetsizlik olduğundan bilmecburiye gayet ehemmi…
+   → 私は、世にも稀な一つの不正に陥れられた。この不正に対して沈黙することは、正義に対する一つの不敬であるから、私はやむなく、きわめて重要な一つの真実を明かさざるを得ない。私は言う。私の処刑と百一年の刑とを必然とするほどの私の過ちを、法の範囲内で…
+
+@@ 1607
+{(Haşiye): Mahkeme-i Temyiz'den davamızı nakz yerine tasdik geldiği takdirde, Heyet-i Vekile'ye ve hem Meclis-i Meb'usana, hem Dâhiliye Vekaletine ve hem Adliye Nezaretine vermek üzere, davamızı tashih münasebetiyle yazılmış bir layihadır. Eğer bu haklı derdimi ve ehemmiyetli hakkımı bu mercilere dinlettiremezsem, bu hayata veda etmek bana vâcib olur. Çünki, sükûtumla şahsî bir hakkımla beraber; binler muhterem hukuk zayi' olur.}
+
+== 1608 (tekrar; ÇEVRİLMEYECEK) Evet herbir hükûmetin bir kanunu, bir usûlü var. O kanuna göre ceza verilir. Hükûmet-i Cumhuriyenin kanunlarıyla, beni ve dostlarımı en ağır bir cezaya müstehak…
+   → まことに、いずれの政府にも、それぞれの法があり、それぞれの手続きがある。刑罰は、その法に従って与えられる。共和国政府の法のうちに、私と友人たちとを最も重い刑に値する者とする理由が見いだされないのであれば、当然、讃辞と報償と謝罪とをもって、わ…
+
+== 1609 (tekrar; ÇEVRİLMEYECEK) Elbette o tesirli hizmet, ya dâhilde gayet müdhiş bir netice verir veyahut gayet nâfi' ve yüksek ve ilmî bir semere verecek. Onun için göz boyamak nev'inde ve e…
+   → この影響力ある奉仕は、必ずや、国内にきわめて恐るべき結果をもたらすか、さもなければ、きわめて有益で、高く、学問的な実りをもたらすであろう。それゆえ、人の目をくらまし、世論を欺き、われらに関する不義なる者たちの陰謀と虚言とを覆い隠すために、子…
+
+== 1610 (tekrar; ÇEVRİLMEYECEK) Evet binler lira kıymetinde elmasları çalabilen mahir bir hırsız, on kuruşluk bir cam parçasına hırsızlık etmekle, elmas çalmış gibi aynı cezaya kendini mahkûm …
+   → まことに、幾千リラもの値打ちのあるダイヤモンドを盗むことのできる巧みな盗人が、十クルシュのガラスの破片を盗んで、ダイヤモンドを盗んだのと同じ刑に自らを陥れるなどということは、この世のいかなる盗人の、いや、いかなる意識あるもののすることでもな…
+
+== 1611 (tekrar; ÇEVRİLMEYECEK) Ey efendiler! Haydi vehminiz gibi ben o hırsız gibi oldum. Ben Isparta nahiyelerinden perişan bir köyde dokuz sene inzivada bulunan ve şimdi benimle beraber gay…
+   → 諸氏よ！　よろしい、あなた方の思い過ごしのとおり、私がその盗人のようであったとしよう。私は、ウスパルタの郷に属する荒れ果てた一つの村に、九年のあいだ隠遁していた者である。今、私とともにきわめて軽い刑を科された五人から十人の素朴で哀れな者たち…
+
+== 1612 (tekrar; ÇEVRİLMEYECEK) Evet fahr ve temeddüh niyetiyle değil belki mecburiyet ve mahcubiyetle hodfüruşane eski bir kısım riyakârlığımı hatırlatmakla beni ehemmiyetsiz, vücudundan isti…
+   → まことに、誇りや自讃の意図からではない。むしろやむを得ず、恥じ入りながら、自らを売り込むかのように、かつての私の見せかけ（リヤー）の一部を思い起こさせることになるが、私を、取るに足りず、その存在から益を得ることもできない、凡庸な位階に落とそ…
+
+@@ 1613
+İki Mekteb-i Musibet Şehadetnamesi namındaki matbu' eski müdafaatımı görenlerin tasdikiyle; 31 Mart hâdisesinde, bir nutuk ile, isyan etmiş sekiz taburu itaate getiren ve bir zaman gazetelerin yazdıkları gibi, İstiklal Harbinde Hutuvat-ı Sitte namında bir makale ile İstanbul'daki efkâr-ı ülemayı İngiliz aleyhine çevirip harekât-ı milliye lehinde ehemmiyetli hizmet eden ve Ayasofya'da binler adama nutkunu dinlettiren ve Ankara'daki Meclis-i Meb'usanın şiddetli alkışlamasıyla karşılanan ve yüzelli bin banknot -yüzaltmışüç meb'usun imzasıyla- medrese ve dârülfünuna ⟦P260⟧ tahsisatı kabul ettiren ve reis-i cumhurun hiddetine karşı divan-ı riyasette
+~~ BENZER sualar:02434
+~~ KAYNAK FARKLARI (benzer → bu): “dârülfünununa” → “dârülfünuna”
+~~ benzer metinde ortak kısım: “İki Mekteb-i Musibet Şehadetnamesi namındaki … cumhurun hiddetine karşı divan-ı riyasette”
+~~ MEVCUT ÇEVİRİSİ (yalnız ilgili bölge; %KOPYA tam metni getirir): 『二つの災厄の学び舎の修了証書』という名で印刷された、かつてのわが諸弁明を見た人々が確かに認めるとおり、ここに、次のような一人の男がいる。彼は、3月31日事件において、一つの演説によって、反乱を起こした八つの大隊を服従に立ち返らせた。かつて新聞が書いたとおり、独立戦争においては、『六つの歩み』という名の一篇の論説によって、イスタンブルの学者たち（ウラマー）の考えをイギリスに敵対するほうへ転じさせ、国民運動のために重要な奉仕をした。アヤソフィアでは、幾千もの人々に自らの演説を聴かせた。アンカラの国会では、激しい拍手をもって迎えられ、百六十三人の議員の署名をもって、自らのメドレセ（イスラーム学院）にして大学である学び舎のために、紙幣十五万リラの交付金を承認させた。大統領の怒りに対しては、議長府において、完全なる堅忍をもって、怯むことなく応じ、礼拝へと招いた。イスラーム叡智院（ダールルヒクメ）においては、統一派の政府の全員一致によって、イスラームの叡智を、ヨーロッパの哲人たちに影響力ある形で受け入れさせるという務めにふさわしいと認められた。
+
+@@ 1614
+{(Haşiye): Eski Said söz istiyor, diyor ki: "Onüç senedir beni konuşturmadınız. Şimdi, madem beni nazara alıp, sizi ittiham altına alıyorlar ve sizden korkuyorlar; elbette benim onlarla konuşmam lâzım geliyor. Gerçi benlik, enaniyet çirkindir; fakat mağrur ve muannid enaniyetlilere karşı, haklı bir surette ve sırf kendisini müdafaa ve muhafaza etmek için benlik göstermek lâzım geliyor. Onun için, Yeni Said gibi mahviyetle, mülayimane konuşamayacağım." Ben de ona söz verdim. Fakat enaniyetlerine, temeddühlerine iştirak etmiyorum.} kemal-i metanetle fütur getirmeyerek mukabele edip namaza davet eden ve Dâr-ül Hikmet-il İslâmiye'de hükûmet-i İttihadiyenin ittifakıyla hikmet-i İslâmiyeyi Avrupa hükemasına tesirli bir surette kabul ettirmek vazifesine lâyık görünen ve cephe-i harbde yazdığı ve şimdi müsadere edilen İşarat-ül İ'caz, o zamanın baş kumandanı olan Enver Paşa'ya o derece kıymetdar görünmüş ki, kimseye yapmadığı bir hürmetle istikbaline koştuğu o yadigâr-ı harbin hayrına, şerefine hissedar olmak fikriyle, İşarat-ül İ'caz'ın tab'ı için kâğıdını vererek müellifinin harbdeki mücahedatı takdirkârane yâd edilen bir adam; böyle âdi bir beygir hırsızı veyahut kız kaçırıcı ve bir yankesici gibi en aşağı bir cinayetle kendini bulaştırıp izzet-i ilmiyesini ve kudsiyet-i hizmetini ve kıymetdar binler dostlarını rezil edip sukut edemez ki, siz onu bir senelik ceza ile mahkûm edip âdi bir keçi, koyun hırsızı gibi muamele edesiniz... Ve sebebsiz on sene sıkıntılı bir tarassudla tazib ettikten sonra şimdi de bir sene hapis ile beraber bir sene de nezaret altında tutmak suretiyle, (padişahın tahakkümünü kaldıramadığı halde) garazkâr bir hafiyenin veya âdi bir polisin tahakkümü altında azab vermekten ise, i'dam edilmesini daha evlâ görür. Eğer böyle bir adam dünyaya karışsa idi ve karışmağa arzusu olsa idi ve hizmet-i kudsiyesi müsaade etse idi, Menemen hâdisesinin ve Şeyh Said vakıasının onar misli olacak bir tarzda karışırdı. Dünyaya işittirecek bir top sadâsı, bir sinek sadâsına inmeyecekti.
+~~ BENZER sualar:02434
+~~ KAYNAK FARKLARI (benzer → bu): “tarassud ile” → “tarassudla”
+~~ bu birimde ortak kısım: “kemal-i metanetle fütur getirmeyerek mukabele … sadâsı, bir sinek sadâsına inmeyecekti.”; benzer metinde ortak kısım: “kemal-i metanetle fütur getirmeyerek mukabele … sadâsı, bir sinek sadâsına inmeyecekti.”
+~~ MEVCUT ÇEVİRİSİ: 『二つの災厄の学び舎の修了証書』という名で印刷された、かつてのわが諸弁明を見た人々が確かに認めるとおり、ここに、次のような一人の男がいる。彼は、3月31日事件において、一つの演説によって、反乱を起こした八つの大隊を服従に立ち返らせた。かつて新聞が書いたとおり、独立戦争においては、『六つの歩み』という名の一篇の論説によって、イスタンブルの学者たち（ウラマー）の考えをイギリスに敵対するほうへ転じさせ、国民運動のために重要な奉仕をした。アヤソフィアでは、幾千もの人々に自らの演説を聴かせた。アンカラの国会では、激しい拍手をもって迎えられ、百六十三人の議員の署名をもって、自らのメドレセ（イスラーム学院）にして大学である学び舎のために、紙幣十五万リラの交付金を承認させた。大統領の怒りに対しては、議長府において、完全なる堅忍をもって、怯むことなく応じ、礼拝へと招いた。イスラーム叡智院（ダールルヒクメ）においては、統一派の政府の全員一致によって、イスラームの叡智を、ヨーロッパの哲人たちに影響力ある形で受け入れさせるという務めにふさわしいと認められた。また、彼が戦いの前線で書き、今は没収されている『奇跡性の示唆』は、当時の総司令官エンヴェル・パシャの目に、きわめて貴重なものと映った。パシャは、誰に対しても示したことのない敬意をもって、⟦P457⟧それを迎えに走り、その戦いの形見の善と誉れとにあずかろうとの考えから、『奇跡性の示唆』の印刷のための用紙を提供し、その著者の戦場における奮闘は、讃辞をもって語られた。このような一人の男が、下賤な馬泥棒や、娘をかどわかす者や、掏摸のように、最も低劣な犯罪に身を汚し、自らの学問の尊厳と、自らの奉仕の聖性と、貴重な幾千もの友人たちとを辱めて、堕落することなどあり得ない。それであるのに、あなた方は彼を一年の刑に処して、下賤な山羊泥棒、羊泥棒のように扱おうというのか……。また、理由もなく十年のあいだ、苦しみに満ちた監視によって責め苦しめた後に、今また、一年の獄に加えて、さらに一年を監視下に置くという形で、（スルタンの専横にさえ耐えられなかったというのに、）悪意ある一人の密偵や、下賤な一人の警官の専横のもとで責め苦を与えられるくらいなら、処刑されるほうがまだましだと、彼は考える。もしこのような男が現世に関わっていたなら、また関わる望みをもち、その聖なる奉仕がそれを許していたなら、メネメン事件やシェイフ・サイードの事変の十倍にもなるような形で関わっていたであろう。世界に轟きわたる大砲の音が、一匹の蠅の羽音にまで落ちることはなかったであろう。
+
+== 1615 (tekrar; ÇEVRİLMEYECEK) Evet hükûmet-i cumhuriyenin nazar-ı dikkatine arzediyorum ki; beni bu belaya sevkeden gizli komitenin yaptığı tedabir ve ettiği propaganda ve entrikalar bu hali…
+   → まことに、私は共和国政府の注意を促したい。私をこの災いへと追いやった隠れた秘密組織のめぐらした策と、行った宣伝と陰謀とは、このありさまをよく示している。なぜなら、いかなる事件においても見られたことのないような形で、全般にわたる宣伝と、陰謀と…
+
+@@ 1616
+İşte entrikacıların çevirdikleri plân, benim gibi binler adamı en ağır cezaya çarpacak bir hâdiseye göre tertib edilmiş. Halbuki, en âdi bir adamın en âdi bir hırsızlığı gibi bir hâdiseyi andıracak bir ceza vaziyetini netice verdi. Yüzonbeş adamdan onbeş masumlara beş-altı ay ceza verildi. Acaba dünyada hiçbir zîakıl, elinde gayet keskin elmas kılınç bulunsa, müdhiş bir arslanın veya ejderhanın kuyruğuna hafifçe iliştirip kendine musallat eder mi? Eğer maksadı tahaffuz veya döğüşmek ise, kılıncı başka yere havale eder.
+~~ BENZER sualar:02436
+~~ KAYNAK FARKLARI (benzer → bu): “bir” → “”; “bir” → “”; “veyahut” → “veya”
+~~ bu birimde ortak kısım: “entrikacıların çevirdikleri plân, benim gibi … kılıncı başka yere havale eder.”; benzer metinde ortak kısım: “entrikacıların çevirdikleri plân, benim gibi … kılıncı başka yere havale eder.”
+~~ MEVCUT ÇEVİRİSİ: さて、この陰謀家たちのめぐらした企みは、私のような者を幾千人も最も重い刑に陥れるほどの事件を想定して仕組まれていた。ところがそれは、最も卑小な一人の男の、最も卑小な一つの盗みのような事件を思わせる処罰の様相を、結果としてもたらした。百十五人のうち、罪なき十五人に、五、六か月の刑が与えられたのである。いったい、この世の理性あるもののうちに、きわめて鋭いダイヤモンドの剣を手にしていながら、それを恐るべき獅子や竜の尾に軽く触れさせて、わざわざ自らに襲いかからせる者がいるだろうか。もしその目的が、身を守ること、あるいは戦うことであるなら、その剣を別のところに振り下ろすはずである。
+
+== 1617 (tekrar; ÇEVRİLMEYECEK) İşte sizin nazarınızda ve vehminizde beni o adam gibi telakki etmişsiniz ki, beni bu tarzda cezaya, mahkûmiyete çarptınız. Eğer bu derece hilaf-ı şuur ve muhali…
+   → さて、あなた方の目と思い過ごしとのうちでは、私をその男のように見なしたのである。それゆえに、私をこのような形で刑罰と有罪判決とに陥れたのである。もし私が、それほどまでに意識に背き、理性に反する振る舞いをしているのなら、この広大な国に恐怖を与…
+
+@@ 1618
+Ey ehl-i hall ü akd! Acaba hiç mümkün müdür ki; yirmi sene evvel gazetelerin yazdığı gibi, bir makale ile otuz bin adamı kendi fikrine çeviren ve koca Hareket Ordusu'nun nazar-ı dikkatini kendine çeviren ve İngiliz başpapazının altıyüz kelime ile istediği suallerine altı kelime ile cevab veren ve bidayet-i hürriyette en meşhur bir diplomat gibi nutuk söyleyen bir adamın yüzyirmi risalesinde dünyaya, siyasete bakacak yalnız onbeş kelime mi bulunur? Hiçbir akıl kabul eder mi ki; bu adam siyaseti takib ediyor ve maksadı dünyadır ve hükûmete ilişmektir. Eğer fikri, siyaset ve hükûmete ilişmek olsa idi, böyle bir adam bir tek risalesinde sarihan, işareten, yüz yerde maksadını ihsas edecekti. Acaba o adamın maksadı siyasetçe tenkid olsa idi, yalnız tesettür ve irsiyete dair eski zamandan beri cari bir-iki düsturdan başka medar-ı tenkid bulamaz mı idi?
+~~ BENZER sualar:02438
+~~ KAYNAK FARKLARI (benzer → bu): “yirmibeş” → “yirmi”; “döndüren” → “çeviren”
+~~ MEVCUT ÇEVİRİSİ: 国事を結び、また解く権限を握る方々よ！　いったい、次のようなことがあり得ようか。二十五年前に新聞が書いたとおり、一篇の論説によって三万の人々を自らの考えへと転じさせ、かの大いなる行動軍（ハレケト・オルドゥス）の注目を自らに向けさせ、イギリスの首席司祭が六百語の答えを求めた諸々の問いに、六つの語をもって答え、立憲自由（1908年）の初めには、最も名高い外交官のように演説をした一人の男の、百二十の論考のうちに、現世と政治とに目を向けるものとして、わずか十五の語しか見いだされないなどということが。この男が政治を追い求めており、その目的は現世であり、政府に手を出すことであるなどということを、いかなる理性が受け入れようか。もしその考えが、政治と、政府に手を出すこととにあったのなら、このような男は、ただ一つの論考の中においてさえ、明らさまに、あるいは示唆によって、百か所でその目的をほのめかしていたであろう。いったい、もしその男の目的が政治的な批判にあったのなら、ただヒジャーブ（身を覆うこと）と相続とに関する、昔から行われてきた一、二の規範のほかには、批判のよりどころを見つけられなかったというのか。
+
+== 1619 (tekrar; ÇEVRİLMEYECEK) Evet koca bir inkılabı yapan bir hükûmetin rejimine ⟦P262⟧ muhalif bir fikr-i siyaseti takib eden bir adam, bir-iki malûm maddeler değil, yüzbinler madde-i tenk…
+   → まことに、大いなる変革を成し遂げた一つの政府の体制に反する政治思想を追い求める男であるなら、一、二の周知の事項どころか、幾十万もの批判すべき事項を見つけることができたであろう。それではまるで、共和国政府の変革とは、一、二の小さな問題だけのこ…
+
+@@ 1620
+İşte beni ve beş-on dostlarımı bu âdi, ehemmiyetsiz cezaya çarpmak, umum memlekette aleyhimize bir şiddetli propaganda ve milleti korkutup bizden nefret ettirmek ve Dâhiliye Nâzırı mühim bir kuvvetle Isparta'da bir tek neferin göreceği işi görmek için Isparta'ya celbedilmesi ve Heyet-i Vekile reisi İsmet, vilayat-ı şarkıyeye o münasebetle gitmesi ve iki ay benim hapiste bütün bütün konuşmaktan men'edilmem ve bu gurbette, kimsesizlikte hiç kimse halimi sormak ve selâm göndermeye meydan verilmemek gösteriyor ki; dağ gibi bir ağaçta nohut gibi bir tek meyve bulundurup manasız, hikmetsiz, kanunsuz bir vaziyettir ki, değil hükûmet-i cumhuriye gibi en ziyade kanunperest ve kanunî bir hükûmet, belki hikmetle iş görmek manasıyla hükûmet namı verilen dünyada hiçbir hükûmetin işi olamaz.
+~~ BENZER sualar:02440
+~~ KAYNAK FARKLARI (benzer → bu): “ve” → “”; “Şükrü Kaya,” → “”; “için -yani beni tevkif etmek” → “”; “ve” → “”; “hiçbir kimsenin” → “hiç kimse”; “göndermesine” → “göndermeye”; “verilmemesi” → “verilmemek”
+~~ MEVCUT ÇEVİRİSİ: さて、私と五人から十人のわが友人たちとを、このような卑小で取るに足りない刑に陥れたこと、国じゅうで、われらに敵対する激しい宣伝を行い、国民を恐れさせて、われらを憎ませたこと、内務大臣シュクリュ・カヤが、ウスパルタで、ただ一人の兵卒で足りる仕事をするために――すなわち、私を逮捕するために――かなりの兵力とともにウスパルタへ呼び寄せられたこと、内閣の長イスメトが、それにちなんで東部諸県へ赴いたこと、そして、⟦P459⟧二か月のあいだ、私が獄において語ることを一切禁じられたこと、この異郷の孤独と寄る辺なさのうちにあって、誰一人として私の様子を尋ね、挨拶を送ることさえ許されなかったこと、これらは次のことを示している。それは、山のような一本の木に、ひよこ豆のようなただ一つの実をならせるにも似た、無意味で、叡智を欠き、法を無視した事態であって、共和国政府のように最も法を重んじ、法に則る政府はもとより、叡智（ヒクメト）をもって事を行うという意味から政府（ヒュキューメト）という名を与えられている、この世のいかなる政府のなす業でもあり得ない。
+
+== 1621 (tekrar; ÇEVRİLMEYECEK) Ben hukukumu kanun dairesinde istiyorum. Kanun namına kanunsuzluk edenleri cinayetle ittiham ediyorum. Böyle cânilerin keyiflerini elbette hükûmet-i cumhuriyeni…
+   → 私は、自らの権利を、法の範囲内で求める。法の名において無法を行う者たちを、私は犯罪のかどで告発する。このような犯罪者たちのほしいままな振る舞いを、共和国政府の法は必ずや退け、私の権利を返してくれるものと、私は望みをかけている。
+
+@@ 1622
+Eskişehir hapsinde tecrid-i mutlakta
+
+== 1623 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+== 1625 (tekrar; ÇEVRİLMEYECEK) Onaltıncı Mektub
+   → 第十六の書簡
+
+== 1626 (tekrar; ÇEVRİLMEYECEK) بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ 
+   → بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ［「慈悲あまねく慈愛深きアッラーの御名によって」］
+
+== 1627 (tekrar; ÇEVRİLMEYECEK) اَلَّذ۪ينَ قَالَ لَهُمُ النَّاسُ اِنَّ النَّاسَ قَدْ جَمَعُوا لَكُمْ فَاخْشَوْهُمْ فَزَادَهُمْ ا۪يمَانًا وَ قَالُوا حَسْبُنَا اللّٰهُ وَنِعْمَ الْوَك۪يلُ 
+   → اَلَّذ۪ينَ قَالَ لَهُمُ النَّاسُ اِنَّ النَّاسَ قَدْ جَمَعُوا لَكُمْ فَاخْشَوْهُمْ فَزَادَهُمْ اِيمَانًا وَ قَالُوا حَسْ…
+
+== 1628 (tekrar; ÇEVRİLMEYECEK) Şu mektub فَقُولَا لَهُ قَوْلاً لَيِّنًا  sırrına mazhar olmuş, şiddetli yazılmamış.
+   → この書簡は、فَقُولَا لَهُ قَوْلاً لَيِّنًا［「二人して、彼に穏やかな言葉で語りかけよ」（ター・ハー章20:44）］という御言葉の秘義の顕れとなり、激しい調子では書かれていない。
+
+== 1629 (tekrar; ÇEVRİLMEYECEK) Çoklar tarafından sarihan ve manen gelen bir suale cevabdır.
+   → これは、多くの人々から、あからさまに、あるいは言外に寄せられた一つの問いへの答えである。
+
+== 1630 (tekrar; ÇEVRİLMEYECEK) Şu cevabı vermek benim için hoş değil, arzu etmiyorum. Her şey'imi, Cenab-ı Hakk'ın tevekkülüne bağlamıştım. Fakat ben kendi halimde ve âlemimde rahat bırakılma…
+   → （この答えを述べることは、私にとって快いことではなく、望むところでもない。私は自分のすべてを、至高なるアッラーへの委託（タワックル）に結びつけていた。しかし、私はあるがままに、自分の世界の中にそっとしておいてはもらえず、顔を現世のほうへ向け…
+
+== 1631 (tekrar; ÇEVRİLMEYECEK) BİRİNCİ NOKTA:
+   → 第一の論点
+
+== 1632 (tekrar; ÇEVRİLMEYECEK) Denilmiş: "Ne için siyasetten çekildin? Hiç yanaşmıyorsun?
+   → こう言われた。「なぜ政治から身を引いたのか。なぜまったく近寄ろうとしないのか」
+
+== 1633 (tekrar; ÇEVRİLMEYECEK) Elcevab:
+   → 答：
+
+== 1634 (tekrar; ÇEVRİLMEYECEK) Dokuz-on sene evveldeki Eski Said, bir mikdar siyasete girdi. Belki siyaset vasıtasıyla dine ve ilme hizmet edeceğim diye beyhude yoruldu.. ve gördü ki; o yol m…
+   → 九年か十年前の旧サイードは、いくらか政治に足を踏み入れた。政治という手段によって宗教と学問に奉仕できるかもしれないと考えて、いたずらに疲れ果てた。そして悟ったのである。その道は疑わしく、困難に満ち、私にとっては⟦P62⟧余計な口出しであり、…
+
+== 1635 (tekrar; ÇEVRİLMEYECEK) İKİNCİ NOKTA:
+   → 第二の論点
+
+== 1636 (tekrar; ÇEVRİLMEYECEK) Yeni Said ne için bu kadar şiddetle siyasetten tecennüb ediyor?
+   → 新サイードは、なぜこれほどまでに激しく政治を避けるのか。
+
+== 1637 (tekrar; ÇEVRİLMEYECEK) Elcevab:
+   → 答：
+
+== 1638 (tekrar; ÇEVRİLMEYECEK) Milyarlar seneden ziyade olan hayat-ı ebediyeye çalışmasını ve kazanmasını; meşkuk bir-iki sene hayat-ı dünyeviyeye lüzumsuz, fuzulî bir surette karışma ile fed…
+   → 何十億年をもはるかに超える永遠の生のために働き、それを勝ち取ることを、あるかどうかも定かでない一、二年の現世の生に不必要で余計な関わり方をすることによって、犠牲にしてしまわないためである。また、最も重要で、最も必要で、最も純粋で、最も真理に…
+
+== 1639 (tekrar; ÇEVRİLMEYECEK) İşte böyle hadsiz bir hayat-ı ebediyeye çalışmayı ve iman gibi kudsî bir nura hizmeti bırakmak, ihtiyarlık zamanında lüzumsuz tehlikeli siyaset oyuncaklarına at…
+   → このように、果てしない永遠の生のために働くことと、信仰のような聖なる光に奉仕することとを捨てて、老いの時に、不必要で危険な政治の玩具に身を投じることが、私のように、しがらみもなく、独りであり、過去の罪の償いを求めねばならない人間にとって、ど…
+
+== 1640 (tekrar; ÇEVRİLMEYECEK) Amma Kur'an ve imanın hizmeti ne için beni men'ediyor dersen, ben de derim ki: Hakaik-i imaniye ve Kur'aniye birer elmas hükmünde olduğu halde, siyaset ile âlûd…
+   → しかし、「クルアーンと信仰への奉仕が、なぜあなたを政治から遠ざけるのか」と言うなら、私もこう言おう。信仰とクルアーンの諸真理は、一つ一つが金剛石にも等しいのに、もし私が政治にまみれていたなら、惑わされやすい一般の人々は、私の手にあるその金剛…
+
+== 1641 (tekrar; ÇEVRİLMEYECEK) Eğer derseniz:
+   → もし、あなた方がこう言うなら：
+
+== 1642 (tekrar; ÇEVRİLMEYECEK) Şeyhler bazan işimize karışıyorlar. Sana da bazan şeyh derler.
+   → シェイフたちは、時として我々の仕事に口を出す。おまえもまた、時にシェイフと呼ばれている。
+
+== 1643 (tekrar; ÇEVRİLMEYECEK) Ben de derim:
+   → 私もこう言おう。
+
+== 1644 (tekrar; ÇEVRİLMEYECEK) Hey efendiler! Ben şeyh değilim, ben hocayım. Buna delil: Dört senedir buradayım; bir tek adama tarîkat verseydim, şübheye hakkınız olurdu. Belki yanıma gelen h…
+   → 諸氏よ！　私はシェイフではない。私は師（ホジャ）である。その証拠に、私はここに四年いるが、もしただの一人にでもタリーカ（スーフィー教団の道）を授けていたなら、あなた方には疑う権利があったろう。しかし私は、私のもとに来るすべての人に、むしろこ…
+
+== 1645 (tekrar; ÇEVRİLMEYECEK) Eğer derseniz:
+   → もし、あなた方がこう言うなら：
+
+== 1646 (tekrar; ÇEVRİLMEYECEK) Sana Said-i Kürdî derler. Belki sende unsuriyet-perverlik fikri var; o işimize gelmiyor.
+   → おまえはサイード・クルディー（クルド人サイード）と呼ばれている。おそらくおまえには、人種主義の考えがあるのだろう。それは我々にとって都合が悪い。
+
+== 1647 (tekrar; ÇEVRİLMEYECEK) Ben de derim:
+   → 私もこう言おう。
+
+== 1648 (tekrar; ÇEVRİLMEYECEK) Hey efendiler! Eski Said ve Yeni Said'in yazdıkları meydanda. Şahid gösteriyorum ki: Ben اَ ْلاِسْلَامِيَّةُ جَبَّتِ الْعَصَبِيَّةَ الْجَاهِلِيَّةَ  ferman-ı ka…
+   → 諸氏よ！　旧サイードと新サイードの書いたものは、衆目の前にある。私はそれを証人として示そう。私は、َاْلاِسْلَامِيَّةُ جَبَّتِ الْعَصَبِيَّةَ الْجَاهِلِيَّةَ［「イスラームは、無知の時代…
+
+== 1649 (tekrar; ÇEVRİLMEYECEK) ÜÇÜNCÜ NOKTA:
+   → 第三の論点：
+
+== 1650 (tekrar; ÇEVRİLMEYECEK) Hâlimi, istirahatimi düşünen ve her musibete karşı sabır ile sükûtumu istiğrab eden dostlarımın şöyle bir sualleri var ki: "Sana gelen zahmetlere, sıkıntılara n…
+   → 私の身の上と安らぎを案じ、私があらゆる災厄に対して忍耐をもって沈黙しているのを不思議に思う友人たちに、次のような問いがある。「あなたは、身に降りかかる苦労や苦痛に、どうして耐えているのですか。以前のあなたは、とても激しく、誇り高く、ごくわず…
+
+== 1651 (tekrar; ÇEVRİLMEYECEK) Elcevab:
+   → 答：
+
+== 1652 (tekrar; ÇEVRİLMEYECEK) İki küçük hâdiseyi ve hikâyeyi dinleyiniz, cevabını alınız:
+   → 二つの小さな出来事、二つの話に耳を傾け、その答えを受け取りなさい。
+
+== 1653 (tekrar; ÇEVRİLMEYECEK) Birinci hikâye:
+   → 第一の話：
+
+== 1654 (tekrar; ÇEVRİLMEYECEK) İki sene evvel benim hakkımda bir müdür sebebsiz, gıyabımda tezyifkârane, hakaretli sözler söylemişti. Sonra bana söylediler. Bir saat kadar Eski Said damarıyla…
+   → 二年前、ある行政官が、理由もなく、私のいないところで、私を貶める侮辱的な言葉を口にした。後になって人がそれを私に伝えた。一時間ほど、私は旧サイードの気性によって心を乱された。その後、至高なるアッラーの慈悲によって、次のような一つの真理が心に…
+
+== 1655 (tekrar; ÇEVRİLMEYECEK) Nefsime dedim: Eğer onun tahkiri ve beyan ettiği kusurlar, şahsıma ⟦P267⟧ ve nefsime ait ise; Allah ondan razı olsun ki, benim nefsimin ayıblarını söyler. Eğer …
+   → 私はわがナフスに言った。もし彼の侮辱と、彼の述べた欠点とが、私個人と私のナフスに関わるものであるなら、彼にアッラーのご満悦があるように。私のナフスの欠点を語ってくれたのだから。もし彼の言ったことが正しければ、それは私をナフスの訓育へと向かわ…
+
+== 1656 (tekrar; ÇEVRİLMEYECEK) وَاُفَوِّضُ اَمْر۪ٓى اِلَى اللّٰهِ اِنَّ اللّٰهَ بَص۪يرٌ بِالْعِبَادِ  dedim. O vakıayı olmamış gibi saydım, unuttum. Fakat maatteessüf sonra anlaşıldı ki, Kur'…
+   → 私は、وَاُفَوِّضُ اَمْر۪ٓى اِلَى اللّٰهِ اِنَّ اللّٰهَ بَص۪يرٌ بِالْعِبَادِ［「私はわがことをアッラーにお委ねする。まことにアッラーは、しもべたちをよく見給う御方であられる…
+
+== 1657 (tekrar; ÇEVRİLMEYECEK) İkinci hikâye:
+   → 第二の話：
+
+== 1658 (tekrar; ÇEVRİLMEYECEK) Şu senede işittim ki, bir hâdise olmuş. O hâdisenin vukuundan sonra yalnız icmalen vukuunu işittiğim halde, o vakıa ile ciddî alâkadar imişim gibi bir muamele g…
+   → 今年、ある事件が起こったと耳にした。その事件が起こった後に、ただそれが起こったということを、あらまし聞いただけであるのに、私はあたかもその事件に深く関わっていたかのような扱いを受けた。もとより私は文通をしていなかった。したとしても、ごくまれ…
+
+== 1659 (tekrar; ÇEVRİLMEYECEK) İşte başıma gelen bu iki hâdiseye karşı, aynen iki sene evvel, o memurun bana karşı muamelesine gösterdiğim sabır ve tahammülü gösterdim. İnşâallah devam da ett…
+   → このように、わが身に起こったこの二つの出来事に対して、私は、二年前にあの役人が私にした仕打ちに対して示したのとまったく同じ忍耐と我慢を示した。インシャーアッラー（アッラーの御心ならば）、これからも続けるつもりである。私はまたこうも考え、こう…
+
+== 1660 (tekrar; ÇEVRİLMEYECEK) DÖRDÜNCÜ NOKTA:
+   → 第四の論点
+
+== 1661 (tekrar; ÇEVRİLMEYECEK) Evhamlı birkaç sualin cevabıdır:
+   → 猜疑に満ちたいくつかの問いへの答えである。
+
+== 1662 (tekrar; ÇEVRİLMEYECEK) Birincisi:
+   → 第一は、
+
+== 1663 (tekrar; ÇEVRİLMEYECEK) Ehl-i dünya bana der: "Ne ile yaşıyorsun? Çalışmadan nasıl geçiniyorsun? Memleketimizde tenbelce oturanları ve başkasının sa'yi ile geçinenleri istemiyoruz."
+   → 現世の徒は私に言う。「おまえは何によって生きているのか。働きもせずに、どうやって暮らしているのか。我々は、この国で怠けて座っている者や、他人の働きによって暮らす者を望まない」
+
+== 1664 (tekrar; ÇEVRİLMEYECEK) Elcevab:
+   → 答：
+
+@@ 1665
+Ben iktisad ve bereketle yaşıyorum. Rezzakımdan başka kimsenin minnetini almıyorum ve almamağa da karar vermişim. Evet günde yüz para, belki kırk para ile yaşayan bir adam, başkasının minnetini almaz. Şu mes'elenin izahını hiç arzu etmiyordum. Belki bir gururu ve bir enaniyeti ihsas eder fikriyle, beyan etmek bana pek nâhoştur. Fakat madem ehl-i dünya evhamlı bir ⟦P269⟧ surette soruyorlar, ben de derim ki: Küçüklüğümden beri halkların malını kabul etmemek -velev zekat dahi olsa- hem maaşı kabul etmemek -yalnız bir-iki sene Dâr-ül Hikmet-il İslâmiye'de dostlarımın icbarıyla kabul etmeye mecbur oldum- hem maişet-i dünyeviye için minnet altına girmemek, bütün ömrümde bir düstur-u hayatımdır. Ehl-i memleketim ve başka yerlerde beni tanıyanlar bunu biliyorlar. Bu beş seneki nefyimde, çok dostlar bana hediyelerini kabul ettirmek için çok çalıştılar, kabul etmedim. "Öyle ise nasıl idare edersin?" denilse, derim: Bereket ve ikram-ı İlahî ile yaşıyorum. Nefsim çendan her hakarete, her ihanete müstehak ise de; fakat Kur'an hizmetinin kerameti olarak, erzak hususunda ikram-ı İlahî olan berekete mazhar oluyorum.
+~~ BENZER mektubat:00492
+~~ KAYNAK FARKLARI (benzer → bu): “ve o parayı da manen millete iade ettik-” → “”
+~~ MEVCUT ÇEVİRİSİ: 私は、倹約と祝福（バラカ）によって生きている。わが糧を授け給う御方（ラッザーク）のほかには、誰の恩義も受けておらず、また受けまいと心に決めてもいる。まことに、一日を百パラで、いや四十パラで暮らしている人間は、他人の恩義を受けはしない。この問題の説明は、まったく望むところではなかった。慢心や我執を感じさせるかもしれないと思うと、述べることは私には実に不快なのである。しかし、現世の徒が猜疑をもって尋ねるのだから、私もこう言おう。幼い頃から、人々の財を——たとえそれが浄財（ザカート）であっても——受け取らないこと、また俸給を受け取らないこと——ただ一、二年、イスラーム叡智院（ダールルヒクメ）において、友人たちに強いられてやむなく受け取ったが、その金も、実質において国民に返した——、また現世の生計のために恩義を負わないことは、私の全生涯を通じての人生の規範である。故郷の人々も、ほかの土地で私を知る人々も、このことを知っている。この五年の流刑の間、多くの友人が、贈り物を私に受け取らせようと大いに努めたが、私は受け取らなかった。「それでは、どうやって暮らしを立てているのか」と問われるなら、私は言う。祝福と、アッラーの恩賜とによって生きているのだと。私のナフスは、なるほどあらゆる侮辱、あらゆる辱めに値するものではあるが、しかし私は、クルアーンへの奉仕の奇瑞（カラーマ）として、糧食に関して、アッラーの恩賜である祝福に浴しているのである。
+
+== 1666 (tekrar; ÇEVRİLMEYECEK) وَ اَمَّا بِنِعْمَةِ رَبِّكَ فَحَدِّثْ  sırrıyla, Cenab-ı Hakk'ın bana ettiği ihsanatı yâdedip, bir şükr-ü manevî nev'inden birkaç nümunesini söyleyeceğim. Bir …
+   → وَ اَمَّا بِنِعْمَةِ رَبِّكَ فَحَدِّثْ［「そして汝の主の恩恵については、これを語れ」（朝章93:11）］という秘義によって、至高なるアッラーが私に賜った数々の恵与を思い起こし、精神的な感謝の一つとして、…
+
+@@ 1667
+İşte birisi: Şu altı aydır otuzaltı ekmekten ibaret bir kile buğday bana kâfi geldi. Daha var, bitmemiş. Ne mikdar kifayet
+~~ BENZER mektubat:00495
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “Şu altı aydır otuzaltı ekmekten … var, bitmemiş. Ne mikdar kifayet”
+~~ MEVCUT ÇEVİRİSİ: この六か月の間、パン三十六個分にあたる一キレ（穀物の量の単位）の小麦が、私には足りている。まだ残っており、尽きていない。あとどれだけ
+
+== 1668 (tekrar; ÇEVRİLMEYECEK) {(Haşiye): Bir sene devam etti.} edecek, bilmiyorum.
+   → 〔原注：一年の間続いた。〕もつのか、私にはわからない。
+
+== 1669 (tekrar; ÇEVRİLMEYECEK) İkincisi:
+   → 第二は、
+
+@@ 1670
+Şu mübarek Ramazanda, yalnız iki haneden bana yemek geldi, ikisi de beni hasta etti. Anladım ki, başkasının yemeğini yemekten memnû'um. Mütebâkisi, bütün Ramazanda benim idareme bakan mübarek bir hanenin ve sadık bir arkadaşım olan o hane sahibi Abdullah Çavuş'un ihbarı ve şehadetiyle; üç ekmek, bir kıyye pirinç bana kâfi gelmiştir. Hattâ o pirinç, onbeş gün Ramazandan sonra bitmiştir.
+~~ BENZER mektubat:00498
+~~ KAYNAK FARKLARI (benzer → bu): “(kilo demek)” → “”
+~~ MEVCUT ÇEVİRİSİ: この祝福されたラマダーン月に、ただ二軒の家から私に食事が届いたが、その二つとも私を病気にした。私は、他人の食事を食べることを⟦P67⟧禁じられているのだと悟った。そのほかは、ラマダーン月の間ずっと私の世話をしてくれた祝福された一家と、私の忠実な友であるその家の主アブドゥッラー・チャヴシュとの報告と証言によれば、パン三個と、米一クイイェ（キロのこと）とで、私には足りたのである。しかもその米は、ラマダーン月が過ぎて十五日の後に、ようやく尽きた。
+
+== 1671 (tekrar; ÇEVRİLMEYECEK) Üçüncüsü:
+   → 第三は、
+
+@@ 1672
+Dağda, üç ay bana ve misafirlerime bir kıyye tereyağı, -her gün ekmekle beraber yemek şartıyla- kâfi geldi. Hattâ Süleyman isminde mübarek bir misafirim vardı. Benim ekmeğim de ve onun ekmeği de bitiyordu. Çarşamba günü idi; dedim ona: Git ⟦P270⟧ ekmek getir. İki saat, her tarafımızda kimse yok ki, oradan ekmek alınsın. "Cum'a gecesi senin yanında bu dağda beraber dua etmek arzu ediyorum" dedi. Ben de dedim:
+~~ BENZER mektubat:00500
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ benzer metinde ortak kısım: “Dağda, üç ay bana ve … ediyorum" dedi. Ben de dedim:”
+~~ MEVCUT ÇEVİRİSİ (yalnız ilgili bölge; %KOPYA tam metni getirir): 山では、三か月の間、私と客人たちに、バター一クイイェが——毎日パンと一緒に食べるという条件で——足りた。それどころか、こういうこともあった。スレイマンという名の、祝福された客人がいた。私のパンも、彼のパンも、尽きようとしていた。水曜日のことであった。私は彼に、「行ってパンを持ってきなさい」と言った。二時間の道のりのうちには、周囲のどちらを向いても、パンを手に入れられるような人は誰もいなかった。彼は、「金曜の前夜には、あなたのおそばで、この山で、ご一緒に祈願をしたいのです」と言った。私も言った。「タワッカルナー・アラッラー（私たちはアッラーにお委ねした）。留まりなさい」。その後、何の関わりもなく、何の口実もないのに、私たち二人は歩きに歩いて、ある山の頂に登った。水差しには少しばかりの水があった。少しの砂糖と茶があった。私は言った。「兄弟よ、少し茶をいれてくれ」。
+
+@@ 1673
+⟦A1: تَوَكَّلْنَا عَلَى اللّٰهِ⟧ [Meali: Allaha tevekkül ettik.] kal. Sonra hiç münasebeti olmadığı halde ve bir bahane yokken, ikimiz yürüye yürüye bir dağın tepesine çıktık. İbrikte bir parça su vardı. Bir parça şeker ile çayımız vardı. Dedim: "Kardeşim, bir parça çay yap." O ona başladı, ben de derin bir dereye bakar bir katran ağacı altında oturdum. Müteessifane şöyle düşündüm ki: Küflenmiş bir parça ekmeğimiz var; bu akşam ancak ikimize yeter. İki gün nasıl yapacağız ve bu safi-kalb adama ne diyeceğim? diye düşünmede iken, birden bire başım çevrilir gibi başımı çevirdim; gördüm ki: Koca bir ekmek, katran ağacının üstünde, dalları içinde bize bakıyor. Dedim: "Süleyman müjde! Cenab-ı Hak bize rızık verdi." O ekmeği aldık; bakıyoruz ki, kuşlar ve hayvanat-ı vahşiye hiçbiri ilişmemiş. Yirmi-otuz gündür hiçbir insan o tepeye çıkmamıştı. O ekmek, ikimize iki gün kâfi geldi. Biz yerken, bitmek üzere iken, dört sene sadık bir sıddıkım olan müstakim Süleyman, ekmekle aşağıdan çıkageldi.
+~~ BENZER mektubat:00500
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “kal. Sonra hiç münasebeti olmadığı … müstakim Süleyman, ekmekle aşağıdan çıkageldi.”; benzer metinde ortak kısım: “kal." Sonra hiç münasebeti olmadığı … müstakim Süleyman, ekmekle aşağıdan çıkageldi.”
+~~ MEVCUT ÇEVİRİSİ: 山では、三か月の間、私と客人たちに、バター一クイイェが——毎日パンと一緒に食べるという条件で——足りた。それどころか、こういうこともあった。スレイマンという名の、祝福された客人がいた。私のパンも、彼のパンも、尽きようとしていた。水曜日のことであった。私は彼に、「行ってパンを持ってきなさい」と言った。二時間の道のりのうちには、周囲のどちらを向いても、パンを手に入れられるような人は誰もいなかった。彼は、「金曜の前夜には、あなたのおそばで、この山で、ご一緒に祈願をしたいのです」と言った。私も言った。「タワッカルナー・アラッラー（私たちはアッラーにお委ねした）。留まりなさい」。その後、何の関わりもなく、何の口実もないのに、私たち二人は歩きに歩いて、ある山の頂に登った。水差しには少しばかりの水があった。少しの砂糖と茶があった。私は言った。「兄弟よ、少し茶をいれてくれ」。彼はそれに取りかかり、私は、深い谷を見下ろすレバノン杉の木の下に座った。私は悲しい思いで、こう考えていた。「私たちには、黴の生えたパンが一切れあるだけだ。今晩、二人にやっと足りるだけである。二日の間、どうしたものか。この心の清らかな人に、何と言おうか」と。そう考えているうちに、突然、まるで頭を向けさせられるかのように、頭をめぐらせた。すると見よ、大きなパンが一つ、レバノン杉の上の、枝の間から、私たちを見ているではないか。私は言った。「スレイマン、吉報だ！　至高なるアッラーが、私たちに糧（リズク）を授けてくださった」。私たちはそのパンを取った。見れば、鳥も、野の獣も、何一つ手をつけていなかった。この二、三十日の間、その頂に登った人は一人もいなかったのである。そのパンは、私たち二人に二日間足りた。私たちが食べていて、それが尽きようとしていた時、四年来の私の忠実にして誠実なる友、廉直なスレイマン［訳注：客人のスレイマンとは別の人物］が、パンを持って、下から不意に登ってきたのである。
+
+== 1674 (tekrar; ÇEVRİLMEYECEK) Dördüncüsü:
+   → 第四は、
+
+== 1675 (tekrar; ÇEVRİLMEYECEK) Şu üstümdeki sakoyu, yedi sene evvel, eski olarak almıştım. Beş senedir elbise, çamaşır, pabuç, çorap için dört buçuk lira ile idare ettim. Bereket, iktisad ve …
+   → 私が今着ているこの上着は、七年前に、古着として買ったものである。この五年間、衣服、下着、履物、靴下のために、四リラ半でやりくりしてきた。倹約の祝福と、アッラーの慈悲とが、私には足りたのである。
+
+== 1676 (tekrar; ÇEVRİLMEYECEK) İşte şu nümuneler gibi çok şeyler var ve bereket-i İlahiyenin çok cihetleri var. Bu köy halkı çoğunu bilirler. Fakat sakın bunları fahr için zikrediyorum zannet…
+   → このように、これらの例に似たことは多くあり、アッラーの祝福には多くの側面がある。この村の人々は、その多くを知っている。しかし、私がこれらを誇るために述べているとは、決して思わないでいただきたい。むしろ、やむを得ず述べたのである。また、これが…
+
+== 1677 (tekrar; ÇEVRİLMEYECEK) İkinci vehimli sual:
+   → 第二の猜疑の問い：
+
+== 1678 (tekrar; ÇEVRİLMEYECEK) Ehl-i dünya diyorlar ki: Sana nasıl emniyet edeceğiz ki, sen dünyamıza karışmayacaksın? Seni serbest bıraksak, belki dünyamıza karışırsın. Hem nasıl bileceğiz k…
+   → 現世の徒は言う。「おまえが我々の現世に干渉しないと、どうして信用できようか。おまえを自由にすれば、我々の現世に干渉するかもしれない。それに、おまえが狡猾な手を使っていないと、どうしてわかろうか。自分を現世を捨てた者のように見せかけ、人々の財…
+
+== 1679 (tekrar; ÇEVRİLMEYECEK) Elcevab:
+   → 答：
+
+== 1680 (tekrar; ÇEVRİLMEYECEK) Yirmi sene evvelki Divan-ı Harb-i Örfî'de ve Hürriyet'ten daha evvel zamanda çoklara malûm hal ve vaziyetim ve "İki Mekteb-i Musibetin Şehadetnamesi" namında o …
+   → 二十年前の戒厳令軍法会議における、また立憲自由（1908年）よりもさらに前の時代における、多くの人に知られた私のありようと立場、そして『二つの災厄の学び舎の修了証書』と名づけられた、当時の軍法会議での私の諸弁明は、私が狡猾どころか、ほんのわ…
+
+== 1681 (tekrar; ÇEVRİLMEYECEK) Üçüncü vehimli sual:
+   → 第三の猜疑の問い：
+
+== 1682 (tekrar; ÇEVRİLMEYECEK) Ehl-i dünya diyorlar ki: Sen bizi sever misin? Beğeniyor musun? Eğer seversen, neden bize küsüp karışmıyorsun? Eğer beğenmiyorsan bize muarızsın; biz muarızları…
+   → 現世の徒は言う。「おまえは我々を好いているのか。良しとしているのか。もし好いているなら、なぜ我々に背を向けて、関わろうとしないのか。⟦P69⟧もし良しとしないのなら、おまえは我々に敵対する者である。我々は、敵対する者を踏み潰すぞ」
+
+== 1683 (tekrar; ÇEVRİLMEYECEK) Elcevab:
+   → 答：
+
+== 1684 (tekrar; ÇEVRİLMEYECEK) Ben değil sizi, belki dünyanızı sevseydim, dünyadan çekilmezdim. Ne sizi ve ne de dünyanızı beğenmiyorum. Fakat karışmıyorum. Çünki ben başka maksaddayım; başka…
+   → もし私が、あなた方はおろか、あなた方の現世だけでも愛していたなら、現世から身を引きはしなかったろう。私は、あなた方も、あなた方の現世も、良しとはしない。しかし、干渉はしない。なぜなら、私は別の目的のうちにあるからである。別の事柄が私の心を満…
+
+== 1685 (tekrar; ÇEVRİLMEYECEK) Dördüncü şübheli sual:
+   → 第四の疑いの問い：
+
+== 1686 (tekrar; ÇEVRİLMEYECEK) Ehl-i dünya diyorlar ki: O kadar belalar gördük ki, kimseye emniyetimiz kalmadı. Sana nasıl emin olabiliriz ki; fırsat senin eline geçse, arzu ettiğin gibi karı…
+   → 現世の徒は言う。「我々はあまりに多くの災いを見てきたので、もう誰も信用できなくなった。機会がおまえの手に入ったとき、おまえが思いのままに干渉しないと、どうして確信できようか」
+
+== 1687 (tekrar; ÇEVRİLMEYECEK) Elcevab:
+   → 答：
+
+== 1688 (tekrar; ÇEVRİLMEYECEK) Evvelki noktalar size emniyet vermekle beraber.. memleketimde, talebe ve akrabam içinde, beni dinleyenlerin ortasında, heyecanlı hâdiseler içinde dünyanıza karı…
+   → 先に述べた諸論点が、すでにあなた方に安心を与えるものである。それに加えて、私は、故郷にあって、学徒や親族の中で、私の言葉に耳を傾ける人々のただ中で、心を沸き立たせる出来事のさなかにあってさえ、あなた方の現世に干渉しなかった。それであるのに、…
+
+== 1689 (tekrar; ÇEVRİLMEYECEK) BEŞİNCİ NOKTA:
+   → 第五の論点：
+
+== 1690 (tekrar; ÇEVRİLMEYECEK) Beş küçük mes'eleye dairdir:
+   → 五つの小さな問題に関するものである。
+
+== 1691 (tekrar; ÇEVRİLMEYECEK) Birincisi:
+   → 第一は、
+
+== 1692 (tekrar; ÇEVRİLMEYECEK) Ehl-i dünya bana diyorlar ki: Bizim usûl-ü medeniyetimizi, tarz-ı hayatımızı ve suret-i telebbüsümüzü ne için sen kendine tatbik etmiyorsun? Demek bize muarızsı…
+   → 現世の徒は私に言う。「我々の文明の作法、我々の生活様式、我々の服装を、なぜおまえは自らに当てはめないのか。つまり、おまえは我々に敵対する者なのだな」
+
+== 1693 (tekrar; ÇEVRİLMEYECEK) Ben de derim:
+   → 私もこう言おう。
+
+== 1694 (tekrar; ÇEVRİLMEYECEK) Hey efendiler! Ne hak ile bana usûl-ü medeniyetinizi teklif ediyorsunuz? Halbuki siz, beni hukuk-u medeniyetten ıskat etmiş gibi, haksız olarak beş sene bir köy…
+   → 諸氏よ！　いかなる権利によって、あなた方は私に、自分たちの文明の作法を求めるのか。ところがあなた方は、私から文明の諸権利を剥奪したかのように、不当にも五年の間、文通も交わりも禁じられた形で、私を一つの村に住まわせた。流刑者は皆、町で友人や親…
+
+== 1695 (tekrar; ÇEVRİLMEYECEK) İkinci Mes'ele:
+   → 第二の問題
+
+== 1696 (tekrar; ÇEVRİLMEYECEK) Ehl-i dünya diyorlar ki: Bize ahkâm-ı diniyeyi ve hakaik-i İslâmiyeyi talim edecek resmî bir dairemiz var. Sen ne salahiyetle neşriyat-ı diniye yapıyorsun? Sen …
+   → 現世の徒は言う。「我々には、宗教の諸規定とイスラームの諸真理を教える公の機関がある。おまえはいかなる権限によって、宗教の出版を行っているのか。おまえは流刑に処せられた身なのだから、こうしたことに関わる権利はない」
+
+== 1697 (tekrar; ÇEVRİLMEYECEK) Elcevab:
+   → 答：
+
+== 1698 (tekrar; ÇEVRİLMEYECEK) Hak ve hakikat inhisar altına alınmaz! İman ve Kur'an nasıl inhisar altına alınabilir? Siz dünyanızın usûlünü, kanununu inhisar altına alabilirsiniz. Fakat haka…
+   → 正しき道理と真理とは、独占されるものではない！　信仰とクルアーンが、どうして独占されえようか。あなた方は、自分たちの現世の作法と法を独占することはできる。しかし、信仰の諸真理とクルアーンの諸原則は、公の形式で、報酬と引き換えに行う、現世の取…
+
+== 1699 (tekrar; ÇEVRİLMEYECEK) Sâniyen:
+   → 第二に、
+
+== 1700 (tekrar; ÇEVRİLMEYECEK) Yazdığım hakaik-i imaniyeyi doğrudan doğruya nefsime hitab etmişim. Herkesi davet etmiyorum. Belki ruhları muhtaç ve kalbleri yaralı olanlar, o edviye-i Kur'ani…
+   → 私は、自ら書いた信仰の諸真理を、じかに自らのナフスに語りかけた。誰も彼もを招いているのではない。むしろ、魂が渇望し、心に傷を負った人々が、そのクルアーンの薬を探し求め、見いだすのである。ただ、自分の生計の資とするために、新しい文字［訳注：ラ…
+
+== 1701 (tekrar; ÇEVRİLMEYECEK) Üçüncü Mes'ele:
+   → 第三の問題
+
+== 1702 (tekrar; ÇEVRİLMEYECEK) Benim bazı dostlarım, ehl-i dünya bana şübheli baktıkları için, ehl-i dünyaya hoş görünmek için; benden zahiren teberri ediyorlar, belki tenkid ediyorlar. Halbu…
+   → 私の友人の幾人かは、現世の徒が私を疑いの目で見ているので、現世の徒によく見られようとして、うわべでは私との関わりを断つ態度をとり、それどころか私を批判している。ところが、狡猾な現世の徒は、彼らが関わりを断ち、私を避けることを、自分たちへの忠…
+
+== 1703 (tekrar; ÇEVRİLMEYECEK) Ben de derim:
+   → 私もこう言おう。
+
+== 1704 (tekrar; ÇEVRİLMEYECEK) Ey âhiret dostlarım! Benim Kur'ana hizmetkârlığımdan teberri edip kaçmayınız. Çünki inşâallah benden size zarar gelmez. Eğer farazâ musibet gelse veya bana zulm…
+   → わが来世の友たちよ！　クルアーンに仕える者としての私から、関わりを断って逃げてはならない。インシャーアッラー、私からあなた方に害が及ぶことはないからである。もし仮に災厄が訪れ、あるいは私に不当な仕打ちがなされたとしても、あなた方は私との関わ…
+
+== 1705 (tekrar; ÇEVRİLMEYECEK) Dördüncü Mes'ele:
+   → 第四の問題
+
+== 1706 (tekrar; ÇEVRİLMEYECEK) Şu nefiy zamanımda görüyorum ki: Hodfüruş ve siyaset bataklığına düşmüş bazı insanlar, bana tarafgirane, rakibane bir nazarla bakıyorlar. Güya ben de onlar gibi…
+   → この流刑の時期に、私は目にしている。自らを売り込み、政治の泥沼に落ちた一部の人々が、私を党派の目、競争相手の目で見ているのである。あたかも、私もまた彼らと同じように、現世の潮流に関わっているかのように。
+
+== 1707 (tekrar; ÇEVRİLMEYECEK) Hey efendiler! Ben imanın cereyanındayım. Karşımda imansızlık cereyanı var. Başka cereyanlarla alâkam yok. O adamlardan ücret mukabilinde iş görenler, belki ken…
+   → 諸氏よ！　私は信仰の潮流のうちにある。私の前にあるのは、不信仰の潮流である。ほかの潮流とは、何の関わりもない。その人々のうち、報酬と引き換えに働いている者は、おそらく自分を、ある程度は許されるべき者と見なしていよう。しかし、報酬もなしに、義…
+
+== 1708 (tekrar; ÇEVRİLMEYECEK) Beşinci Mes'ele:
+   → 第五の問題
+
+== 1709 (tekrar; ÇEVRİLMEYECEK) Dünya madem fânidir. Hem madem ömür kısadır. Hem madem gayet lüzumlu vazifeler çoktur. Hem madem hayat-ı ebediye burada kazanılacaktır. Hem madem dünya sahibsiz…
+   → 現世が滅びゆくものである以上、また、寿命が短い以上、また、極めて必要な務めが多くある以上、また、永遠の生がここで勝ち得られるものである以上、また、現世が主（あるじ）なきものではない以上、また、この現世という宿には、極めて英明にして寛大なる、…
+
+== 1710 (tekrar; ÇEVRİLMEYECEK) Elbette en bahtiyar odur ki: Dünya için âhireti unutmasın, âhiretini dünyaya feda etmesin, hayat-ı ebediyesini hayat-ı dünyeviye için bozmasın, malayani şeylerl…
+   → 必ずや、最も幸いなる者とは、こういう者である。現世のために来世を忘れず、来世を現世の犠牲にせず、現世の生のために永遠の生を損なわず、益なき事どもに生涯を費やし尽くさない。自らを客と心得て、宿の主（あるじ）たる御方の御命令に従って振る舞い、平…
+
+== 1711 (tekrar; ÇEVRİLMEYECEK) {(Haşiye): Bu mademler içindir ki; şahsıma karşı olan zulümlere, sıkıntılara aldırmıyorum ve ehemmiyet vermiyorum. "Meraka değmiyor" diyorum ve dünyaya karışmıy…
+   → 〔原注：これらの「〜である以上」のゆえにこそ、私は自分の身に加えられる不正や苦しみを気にかけず、重んじもしない。「案ずるに値しない」と言って、現世に関わらないのである。〕
+
+== 1712 (tekrar; ÇEVRİLMEYECEK) Onaltıncı Mektub'un Zeyli
+   → 第十六の書簡の補遺
+
+== 1713 (tekrar; ÇEVRİLMEYECEK) بِاسْمِه۪ وَاِنْ مِنْ شَيْءٍ اِلَّا يُسَبِّحُ بِحَمْدِه۪ 
+
+== 1714 (tekrar; ÇEVRİLMEYECEK) Ehl-i dünya sebebsiz, benim gibi âciz, garib bir adamdan tevehhüm edip binler adam kuvvetinde tahayyül ederek, beni çok kayıdlar altına almışlar. Barla'nın bir …
+   → 現世の徒は、理由もなく、私のような無力で寄る辺なき異郷の男に根拠のない恐れを抱き、数千人の力があるかのように空想して、私を多くの制約の下に置いた。バルラの一集落であるベドレにも、バルラのある山にも、一晩か二晩とどまることさえ許さなかった。聞…
+
+== 1715 (tekrar; ÇEVRİLMEYECEK) Ben de derim ki: Ey bedbaht ehl-i dünya! Bütün kuvvetinizle dünyaya çalıştığınız halde, neden dünyanın işini dahi bilmiyorsunuz? Divane gibi hükmediyorsunuz. Eğ…
+   → 私もまた言おう。不幸なる現世の徒よ！　おまえたちは全力を挙げて現世のために働いていながら、なぜ現世の事さえも分かっていないのか。まるで狂人のような判断を下している。もしおまえたちの恐れが私の身一つに発するものであるなら、五万の兵どころか、た…
+
+== 1716 (tekrar; ÇEVRİLMEYECEK) Eğer korkunuz mesleğimden ve Kur'ana ait dellâllığımdan ve kuvve-i maneviye-i imaniyeden ise; ellibin nefer değil, yanlışsınız! Meslek itibariyle elli milyon ku…
+   → もしおまえたちの恐れが、私の道筋に、クルアーンを告げ広める触れ役であることに、そして信仰（イーマーン）の精神力に発するものであるなら、五万の兵どころではない。おまえたちは間違っている！　道筋という点では、私は五千万の力を持っている。心得てお…
+
+== 1717 (tekrar; ÇEVRİLMEYECEK) Madem böyledir, ben sizin dünyanıza karışmıyorum, siz de benim âhiretime karışmayınız! Karışsanız da beyhudedir.
+   → そうである以上、私はおまえたちの現世に関わらない。おまえたちもまた、私の来世に手を出すな！　手を出したところで、無駄なことである。
+
+== 1718 (tekrar; ÇEVRİLMEYECEK) Takdir-i Huda, kuvvet-i bâzu ile dönmez
+   → アッラーの御定めは、腕の力では覆らず。
+
+== 1719 (tekrar; ÇEVRİLMEYECEK) Bir şem'a ki, Mevlâ yaka, üflemekle sönmez.
+   → 主の灯し給う燭（ともしび）は、吹けども消えず。
+
+@@ 1720
+Benim hakkımda, müstesna bir surette, ehl-i dünya pek ziyade tevehhüm edip, âdeta korkuyorlar. Bende bulunmayan ve bulunsa dahi siyasî bir kusur teşkil etmeyen ve ittihama medar olmayan şeyhlik, büyüklük, hanedan, aşiret sahibi, nüfuzlu, etbaı çok, hemşehrileriyle görüşmek, dünya ahvaliyle alâkadar olmak, hattâ siyasete girmek, hattâ muhalif olmak gibi bende bulunmayan emirleri tahayyül ederek evhama düşmüşler. Hattâ hapiste ve hariçteki, yani kendilerince kabil-i afv olmayanların dahi aflarını müzakere ettikleri sırada, beni âdeta herşeyden men'ettiler. Fena ve fâni bir adamın, güzel ve bâki şöyle bir sözü var:
+~~ BENZER mektubat:00548
+~~ KAYNAK FARKLARI (benzer → bu): “” → “ehl-i dünya”; “ehl-i dünya” → “”
+~~ MEVCUT ÇEVİRİSİ: 現世の徒は、私に関しては、例外的なまでに甚だしい疑念を抱き、ほとんど恐れている。シェイフであること、大人物であること、名門の出であること、部族を率いること、勢力があること、追随者が多いこと、同郷の者たちと会うこと、現世の情勢に関心を持つこと、さらには政治に加わること、さらには反対派であることなど、私にはなく、またたとえあったとしても政治上の過ちとはならず、告発の根拠ともならない事柄を、ありもせぬのに空想して、妄想に陥ったのである。それどころか、獄中にある者や獄外にある者、すなわち彼ら自身が赦しえないとする者たちの赦免をさえ協議していたその折に、私にはほとんど一切のことを禁じた。悪しき、滅びゆく一人の男に、美しく、永続する、次のような言葉がある。
+
+== 1721 (tekrar; ÇEVRİLMEYECEK) Zulmün topu var, güllesi var, kal'ası varsa;
+   → 不正に大砲あり、砲弾あり、城塞ありとも、
+
+== 1722 (tekrar; ÇEVRİLMEYECEK) Hakkın da bükülmez kolu, dönmez yüzü vardır.
+   → 正義にもまた、ねじ伏せられぬ腕あり、退くことなき面（おもて）あり。
+
+== 1723 (tekrar; ÇEVRİLMEYECEK) Ben de derim:
+   → 私もこう言おう。
+
+== 1724 (tekrar; ÇEVRİLMEYECEK) Ehl-i dünyanın hükmü var, şevketi var, kuvveti varsa;
+   → 現世の徒に支配あり、威勢あり、武力ありとも、
+
+== 1725 (tekrar; ÇEVRİLMEYECEK) Kur'anın feyziyle, hâdiminde de:
+   → クルアーンの恵みによりて、その奉仕者にもまた、
+
+== 1726 (tekrar; ÇEVRİLMEYECEK) Şaşırmaz ilmi, susmaz sözü vardır;
+   → 惑うことなき知あり、黙すことなき言葉あり。
+
+== 1727 (tekrar; ÇEVRİLMEYECEK) Yanılmaz kalbi, sönmez nuru vardır.
+   → 誤ることなき心あり、消えることなき光あり。
+
+== 1728 (tekrar; ÇEVRİLMEYECEK) Çok dostlarla beraber bana nezaret eden bir kumandan, mükerreren sual ettiler: Neden vesika için müracaat etmiyorsun? İstida vermiyorsun?
+   → 多くの友人たちが、また私を監視する一人の指揮官も、繰り返し私に尋ねた。「なぜ許可証を求めて願い出ないのか。なぜ請願書を出さないのか」と。
+
+== 1729 (tekrar; ÇEVRİLMEYECEK) Elcevab:
+   → 答：
+
+== 1730 (tekrar; ÇEVRİLMEYECEK) Beş-altı sebeb için müracaat etmiyorum ve edemiyorum:
+   → 五つ六つの理由によって、私は願い出ていないし、また願い出ることができない。
+
+== 1731 (tekrar; ÇEVRİLMEYECEK) Birincisi:
+   → 第一は、
+
+== 1732 (tekrar; ÇEVRİLMEYECEK) Ben ehl-i dünyanın dünyasına karışmadım ki onların mahkûmu olayım, onlara müracaat edeyim. Ben, kader-i İlahînin mahkûmuyum ve ona karşı kusurum var, ona müraca…
+   → 私は現世の徒の現世に手を出したことはない。それゆえ、彼らの裁きに服する身となり、彼らに願い出るいわれはない。私は、アッラーの定命（カダル）の裁きに服する身であり、それに対してこそ私には過失がある。ゆえに、それに対して願い出ているのである。
+
+== 1733 (tekrar; ÇEVRİLMEYECEK) İkincisi:
+   → 第二は、
+
+== 1734 (tekrar; ÇEVRİLMEYECEK) Bu dünya çabuk tebeddül eder bir misafirhane olduğunu yakînen iman edip bildim. Onun için, hakikî vatan değil, her yer birdir. Madem vatanımda bâki kalmayacağım…
+   → この現世が、速やかに移り変わる一つの宿であることを、私は確信をもって信じ、知った。それゆえ、ここは真の故郷ではなく、どこであろうと同じことである。私が故郷に永続してとどまることはない以上、いたずらにそのためにあがき、そこへ行くことは、何の役…
+
+== 1735 (tekrar; ÇEVRİLMEYECEK) Üçüncüsü:
+   → 第三は、
+
+== 1736 (tekrar; ÇEVRİLMEYECEK) Müracaat, kanun dairesinde olur. Halbuki bu altı senedir bana karşı muamele, keyfî ve fevkalkanundur. Menfîler kanunuyla bana muamele edilmedi. Hukuk-u medeniye…
+   → 願い出は、法の範囲内でなされるものである。ところが、この六年間、私に対する扱いは恣意的であり、法を超えたものであった。流刑者に関する法によって私を扱うことすらしなかった。市民としての権利を、それどころか現世に生きる者としての権利をも剥奪され…
+
+== 1737 (tekrar; ÇEVRİLMEYECEK) Dördüncüsü:
+   → 第四は、
+
+== 1738 (tekrar; ÇEVRİLMEYECEK) Bu sene buranın müdürü, benim namıma, Barla'nın bir mahallesi hükmünde olan Bedre Karyesi'nde, tebdil-i hava için birkaç gün kalmağa dair müracaat etti; müsaade…
+   → 今年、この地の郷長が私に代わって、バルラの一集落にも等しいベドレ村に、転地のため、⟦P74⟧数日とどまることを願い出たが、彼らは許可しなかった。これほど些細な私の必要に対してさえ拒絶の返答をする者たちに、どうして願い出ることができようか。願…
+
+== 1739 (tekrar; ÇEVRİLMEYECEK) Beşincisi:
+   → 第五は、
+
+== 1740 (tekrar; ÇEVRİLMEYECEK) Haksızlığı hak iddia edenlere karşı hak dava etmek ve onlara müracaat etmek; bir haksızlıktır, hakka karşı bir hürmetsizliktir. Ben bu haksızlığı ve hakka karşı…
+   → 不正を正当だと言い張る者たちに対して正当な権利を訴え、彼らに願い出ることは、それ自体が一つの不正であり、正義に対する不敬である。私は、この不正と、正義に対する不敬とを犯すことを望まない。平安あれ（ワッサラーム）。
+
+== 1741 (tekrar; ÇEVRİLMEYECEK) Altıncı Sebeb:
+   → 第六の理由：
+
+@@ 1742
+Bana karşı ehl-i dünyanın verdikleri sıkıntı, siyaset için değil; çünki onlar da bilirler ki, siyasete karışmıyorum, siyasetten kaçıyorum. Belki bilerek veya bilmeyerek zındıka hesabına, benim dine merbutiyetimden beni tazib ediyorlar. Öyle ise onlara müracaat etmek, dinden pişmanlık göstermek ve meslek-i zındıkayı okşamak demektir. Hem ben onlara müracaat ve dehalet ettikçe; âdil olan kader-i İlahî, beni onların zalim eliyle tazib edecektir. Çünki onlar diyanete merbutiyetimden beni sıkıyorlar. Kader ise, benim diyanette ve ihlasta noksaniyetim var; arasıra ehl-i dünyaya riyakârlıklarımdan dolayı beni sıkıyor. Öyle ise, şimdilik şu sıkıntıdan kurtuluşum yok. Eğer ehl-i dünyaya müracaat etsem, kader der: "Ey riyakâr! Bu müracaatın cezasını çek!" Eğer müracaat etmezsem, ehl-i dünya der: "Bizi tanımıyorsun, sıkıntıda kal!"
+~~ BENZER mektubat:00570
+~~ KAYNAK FARKLARI (benzer → bu): “için” → “dolayı”
+~~ MEVCUT ÇEVİRİSİ: 現世の徒が私に加える苦しみは、政治のためではない。なぜなら彼らもまた、私が政治に関わらず、政治から逃れていることを知っているからである。むしろ彼らは、知ってか知らずか、隠れたる背教（ザンダカ）のために、私が宗教に固く結ばれているがゆえに、私を苦しめているのである。そうである以上、彼らに願い出ることは、宗教を悔いる態度を示し、隠れたる背教の道筋におもねることを意味する。しかも、私が彼らに願い出て庇護を求めれば求めるほど、公正なるアッラーの定命は、彼らの不義の手によって私を苦しめるであろう。なぜなら、彼らは私が敬虔に固く結ばれているがゆえに私を圧迫しているが、定命のほうは、敬虔と至誠（イフラース）において私に欠けたところがあり、時おり現世の徒に対して私が偽善を見せるがゆえに、私を圧迫しているからである。ゆえに、今のところ、この苦しみから逃れるすべは私にはない。もし現世の徒に願い出れば、定命が言う。「偽善者よ！　この願い出の罰を受けよ！」もし願い出なければ、現世の徒が言う。「おまえはわれわれを認めない。苦しみのうちにとどまれ！」
+
+== 1743 (tekrar; ÇEVRİLMEYECEK) Yedinci Sebeb:
+   → 第七の理由：
+
+@@ 1744
+Malûmdur ki, bir memurun vazifesi, heyet-i içtimaiyeye muzır eşhasa meydan vermemek ve nâfi'lere yardım etmektir. Halbuki beni nezaret altına alan memur, kabir kapısına gelen, misafir bir ihtiyar adama ⟦A1: لَٓا اِلٰهَ اِلَّا اللّٰهُ⟧ [Meali: Allahtan başka ilâh yoktur.] daki imanın latif bir zevkini izah ettiğim vakit, -bir cürm-ü meşhud halinde beni yakalamak gibi- çok zaman yanıma gelmediği halde, o vakit güya bir kabahat işliyorum gibi yanıma geldi. İhlas ile dinleyen o bîçareyi de mahrum bıraktı; beni de hiddete getirdi. Halbuki burada bazı adamlar vardı; o onlara ehemmiyet vermiyordu. Sonra edebsizliklerde ve köydeki hayat-ı içtimaiyeye zehir verecek surette bulundukları vakit, onlara iltifat etmeye ve takdir etmeye başladı. Hem malûmdur ki: Zindanda yüz cinayeti bulunan bir adam, nezarete memur zabit olsun, nefer olsun, her zaman onlarla görüşebilir. Halbuki bir senedir, hem âmir, hem nezarete memur hükûmet-i milliyece iki mühim zât kaç defa odamın yanından geçtikleri halde, kat'â ve aslâ ne benim ile görüştüler ve ne de halimi sordular. Ben evvel zannettim ki, adavetlerinden yanaşmıyorlar. Sonra tahakkuk etti ki, evhamlarından... Güya ben onları yutacağım gibi kaçıyorlar. İşte şu adamlar gibi eczası ve memurları bulunan bir hükûmeti, hükûmet diyerek merci' tanıyıp müracaat etmek, kâr-ı akıl değil, beyhude bir zillettir. Eski Said olsaydı Antere gibi diyecekti:
+~~ BENZER mektubat:00572
+~~ KAYNAK FARKLARI (benzer → bu): “"Lâ ilahe illallah"daki” → “⟨Arapça⟩ daki”
+~~ MEVCUT ÇEVİRİSİ: 周知のとおり、役人の務めとは、社会に有害な人物にはびこる余地を与えず、有益な者を助けることである。ところが、私を監視下に置いている役人は、墓の扉にまで来ている一人の老いた客人に、私が「ラー・イラーハ・イッラッラー（アッラーのほかに神はなし）」のうちにある信仰の精妙な内なる味わい（ザウク）を説き明かしていたとき――長らく私のもとへ来ることもなかったのに――その時に限って、あたかも私が何か罪でも犯しているかのように、私を現行犯で捕らえようとでもするかのように、私のもとへやって来た。至誠をもって聴いていたその哀れな人からも聴く機会を奪い、私をも憤らせた。ところが、この地には何人かの者たちがいて、彼はその者たちを気にも留めていなかった。のちに、その者たちが無作法を働き、村の社会生活に毒を注ぐような振る舞いをするようになると、彼は彼らに目をかけ、褒めはじめたのである。また周知のとおり、牢獄にあって百もの重罪を負う者であっても、監視の任に当たる者が将校であれ兵卒であれ、いつでも彼らと面会することができる。ところがこの一年、国民の政府における二人の重要な人物で、上官でもあり監視の任にも当たる者が、幾度も私の部屋の傍らを通りながら、断じて、ただの一度も、私に会うことも、私の様子を尋ねることもなかった。私は初め、敵意のゆえに近寄らないのだと思っていた。のちに、妄想のゆえであることが明らかになった……。あたかも私が彼らを呑み込んでしまうかのように、逃げているのである。まさに、このような者たちをその構成員とし役人としている政府を、⟦P75⟧政府と呼び、拠り所と認めて願い出ることは、理性ある者の業ではなく、無益な屈辱である。旧サイードであったなら、アンタラのようにこう言ったであろう。
+
+== 1745 (tekrar; ÇEVRİLMEYECEK) مَاءُ الْحَيَاةِ بِذِلَّةٍ كَجَهَنَّمَ ٭ وَ جَهَنَّمُ بِالْعِزِّ فَخْرُ مَنْزِل۪ى 
+   → مَاءُ الْحَيَاةِ بِذِلَّةٍ كَجَهَنَّمَ ٭ وَ جَهَنَّمُ بِالْعِزِّ فَخْرُ مَنْزِل۪ى［「屈辱とともにある命の水は、火獄にも等しい。尊厳とともにある火獄は、わが誉れ…
+
+== 1746 (tekrar; ÇEVRİLMEYECEK) Eski Said yok; Yeni Said ise, ehl-i dünya ile konuşmayı manasız görüyor. Dünyaları başlarını yesin! Ne yaparlarsa yapsınlar! Mahkeme-i Kübra'da onlarla muhakeme…
+   → 旧サイードはもういない。新サイードはといえば、現世の徒と語ることを無意味と見なしている。「彼らの現世が、彼ら自身を食らい尽くすがよい！　何なりと、したいようにするがよい！　最大の法廷で、彼らとともに裁きを受けることになろう」と言って、沈黙す…
+
+== 1747 (tekrar; ÇEVRİLMEYECEK) Adem-i müracaatımın sebeblerinden sekizincisi:
+   → 私が願い出ない理由の第八：
+
+== 1748 (tekrar; ÇEVRİLMEYECEK) "Gayr-ı meşru' bir muhabbetin neticesi, merhametsiz bir adavet olduğu" kaidesince, âdil olan kader-i İlahî, lâyık olmadıkları halde meylettiğim şu ehl-i dünyanı…
+   → 「正当ならざる愛の結末は、憐れみなき敵意である」という原則に従い、公正なるアッラーの定命は、それに値しない者たちであるにもかかわらず私が心を傾けた、この現世の徒の不義の手によって、私を苦しめている。私もまた、「私はこの苦しみに値する」と言っ…
+
+== 1749 (tekrar; ÇEVRİLMEYECEK) Hem istemediğim halde, birisi bana iyi dese, bana nezaret eden memur kıskanarak kızıyor; nüfuzunu kırayım diye vicdansızcasına tedbirler yapıyor; âmirlerinden i…
+   → また、私が望んでもいないのに、誰かが私のことを良く言えば、私を監視する役人は妬んで腹を立てる。「彼の影響力を挫いてやろう」と、良心のかけらもない手立てを⟦P76⟧講じる。上官たちに目をかけてもらおうとして、私を悩ませる。
+
+== 1750 (tekrar; ÇEVRİLMEYECEK) İşte böyle vaziyette bir adam, Cenab-ı Hak'tan başka kime müracaat eder? Hâkim, kendi müddeî olsa, elbette ona şekva edilmez. Gel sen söyle bu hale ne diyeceğiz…
+   → まさにこのような境遇にある者が、至高なるアッラーのほか、誰に願い出ることができようか。裁く者が自ら訴える側であるなら、当然、その者に訴え出ることはできない。さあ、あなたが言ってみよ、このありさまに何と言えばよいのか。あなたが何と言おうと………
+
+== 1751 (tekrar; ÇEVRİLMEYECEK) Hey bedbahtlar! Ben size ne yaptım ve ne yapıyorum? İmanınızın kurtulmasına ve saadet-i ebediyenize hizmet ediyorum! Demek hizmetim ⟦P280⟧ hâlis, lillah için ol…
+   → ああ、不幸なる者たちよ！　私がおまえたちに何をしたというのか、何をしているというのか。おまえたちの信仰が救われるよう、おまえたちの永遠の幸福のために、奉仕しているのだ！　してみれば、私の奉仕は純粋な、アッラーの御ためのものではなかったのであ…
+
+== 1752 (tekrar; ÇEVRİLMEYECEK) حَسْبُنَا اللّٰهُ وَنِعْمَ الْوَك۪يلُ ٭ نِعْمَ الْمَوْلٰى وَنِعْمَ النَّص۪يرُ  derim.
+   → حَسْبُنَا اللّٰهُ وَنِعْمَ الْوَك۪يلُ ٭ نِعْمَ الْمَوْلٰى وَنِعْمَ النَّص۪يرُ［「われらにはアッラーがあれば足りる。何と善き、事を委ねるべき御方であられることか」（…
+
+== 1753 (tekrar; ÇEVRİLMEYECEK) اَلْبَاقِى هُوَ الْبَاقِى 
+   → اَلْبَاق۪ى هُوَ الْبَاق۪ى［永続なる御方、ただかれのみが永続し給う］
+
+== 1754 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+== 1756 (tekrar; ÇEVRİLMEYECEK) Dördüncü Kısım
+   → 第四の部類：
+
+@@ 1757 [başlık]
+Kastamonu Hayatı
+
+@@ 1758
+Bedîüzzaman Said Nursî, Eskişehir hapsinden çıktıktan sonra, Kastamonu vilayetine nefyediliyor. Uzun bir müddet polis karakolunda ikamete mecbur edildikten sonra, karakolun tam karşısında, daimî bir tarassud altında olan bir eve yerleştiriliyor.
+
+@@ 1759
+(Bedîüzzaman Said Nursî'nin Kastamonu'da sekiz sene karakolun göz hapsi altında ikamete mecbur edildiği ev (solda) ve karşısında polis karakolu (sağda).)
+
+@@ 1760
+Orada, sekiz sene ağır bir istibdad ve göz hapsi altında bir sürgün hayatı geçirtiliyor. Fakat o, kat'iyyen boş durmuyor, neşr-i envâr-ı Kur'aniyeye gizli olarak devam ediyor. Bilhâssa İnebolu'da çok fedakâr ve faal talebeleri yetişiyor. Aynen Isparta talebeleri gibi, şevkle Risale-i Nur'u yazmaya ve etrafa perde altında neşretmeye başlıyorlar. Karadeniz havalisinde de, Risale-i Nur eserleri böylece büyük bir rağbet görmeye başlıyor.
+
+@@ 1761
+Hazret-i Üstad Kastamonu'da iken, Isparta'daki talebeleriyle daima alâkadar idi. O, izn-i İlahî ile biliyordu ki; Risale-i Nur'u dünyaya ilân ve neşredecek fedakârlardan ve naşirlerden kısm-ı a'zamı Isparta'dan çıkacak veya Isparta merkezindeki hizmet ile bu büyük vazife îfa edilecek. ...........
+
+@@ 1762
+Risale-i Nur şakirdleri, sevgili Üstadlarının hal ve istirahatıyla çok alâkadardırlar. Müşfik Üstadlarından ve Nurcu kardeşlerinin Risale-i Nur hizmetlerinden sık sık haber almayı arzu ederler.
+
+@@ 1763
+Bedîüzzaman Said Nursî, yirmiyedi sene zarfında, Nur talebelerine hitaben ilmî, imanî, İslâmî mevzularda ve hizmet-i imaniyeye dair bazı mektublar yazmıştır. Nur talebeleri de, çok müştak oldukları bu mektubları el yazılarıyla çoğaltarak neşretmişlerdir. Din düşmanlarının, postahanelerden Nur Risalelerini ve mektublarını göndermeyi yasak edecek dereceye varan şiddetli tazyikatları zamanında bu mektubları ve Nur risalelerini, Nur talebeleri köyden köye, kasabadan kasabaya, vilayetten vilayete götürmüşlerdir. Hattâ kendi aralarında "Nur Postacıları" meydana getirmişlerdir. Bütün ruh u canlarıyla gönüllü olan bu Nur Postacıları, bu hizmetin en kudsî bir vazife olduğuna inanmışlardır. Gayet ehemmiyetli ve hakikatlı olduğu kadar gayet güzel olan ve Risale-i Nur'un "Lâhika Mektubları" ismini alan bu mektublar, Nur talebelerinin ruhî birçok ihtiyaçlarını tatmin etmiştir. Hem Risale-i Nur talebelerine, Kur'an ve iman hizmetinde birer rehber hükmüne geçmiş; hem İslâmiyet düşmanlarının bütün bütün yalan ve uydurma propagandalarına aldanmamak ve intibah vermek hususunda uyandırıcı bir tesir husule getirmiştir. Ve bu suretle de, dinsizliğin o muvakkat şaşaalı saltanatı devrinde -çok kimselerin ümidsizliğe ve atalete düşürüldüğü o karanlık günlerde- kalblere inşirah ve sürur vermiş ⟦P283⟧ ve iman hizmeti için faaliyet aşkını yerleştirmiştir. Ve böylece mü'minleri yeisten kurtarıp, İslâmiyetin, Risale-i Nur'la istikbaldeki parlak zaferlerine işaretler edip müjdeler vermiştir.
+
+@@ 1764
+Evet o nuranî Lâhika mektubları ki; ruhları, kalbleri cezb ve fetheden, akılları teshir eden hakikatlarla doludur. Bu Lâhika mektublarından bazıları ileride yeri geldikçe dercedilecektir. Hazret-i Üstad'ın Kastamonu'daki hayatına dair malûmatı, Kastamonu'dan yazdığı mektubların bir kısmından bazı parçalar almakla ve oradaki hâlis ve sadık Nur talebelerinin mektublarından birkaç mektubu bu tarihçeye idhal etmek suretiyle takdim ediyoruz. Aşağıda yazılan mektublar beşyüz sahifeden ziyade olan Kastamonu Lâhikası'ndan, Üstad'ın Kastamonu'dan Isparta'daki talebelerine gönderdiği mektublarından beş-on mektubdur. Bu mektublarda Hazret-i Üstad, talebelerine, el yazısıyla risaleleri yazmalarının, neşretmelerinin ehemmiyetini; Risale-i Nur talebelerinin şimdilik cüz'î gibi görünen hizmetlerinin, hakikatta kâinatta en muazzam mes'ele olduğunu ve bir gün bu memlekette Risale-i Nur'un nuruyla geniş çapta fütuhat olacağını müjdelemekte, Risale-i Nur'un dairesinin ve neşriyatının temellerini, esaslarını vaz' ve tahkim etmektedir.
+
+== 1766 (tekrar; ÇEVRİLMEYECEK) بِاسْمِه۪ سُبْحَانَهُ 
+   → بِاسْمِهِ سُبْحَانَهُ［あらゆる欠如から超絶し給うアッラーの御名によって］
+
+== 1767 (tekrar; ÇEVRİLMEYECEK) Aziz, sıddık kardeşlerim!
+   → 親愛なる、誠実なる兄弟たちよ！
+
+@@ 1768
+Risale-i Nur'un hizmetindeki ekser şakirdleri birer nevi keramet ve ikram-ı İlahî hissettikleri gibi; bu âciz kardeşiniz çok muhtaç olduğu için, çok nevilerini ve çeşitlerini hissediyor. Ve bu sıralarda bu havalideki şakirdler, yeminle itiraf ediyorlar ki: Biz Nur'un hizmetinde çalıştıkça hem maişetçe, hem istirahat-ı kalbce bir genişlik, bir ferah zahir bir surette hissediyoruz. Ben kendimce o kadar hissediyorum ki, nefis ve şeytanım, o bedahete karşı hayret ederek sustular.
+
+== 1769 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+== 1771 (tekrar; ÇEVRİLMEYECEK) بِاسْمِه۪ سُبْحَانَهُ 
+   → بِاسْمِهِ سُبْحَانَهُ［あらゆる欠如から超絶し給うアッラーの御名によって］
+
+@@ 1772
+Âhiret Kardeşlerime Mühim Bir İhtar
+
+@@ 1773
+"İKİ MADDE"dir:
+
+== 1774 (tekrar; ÇEVRİLMEYECEK) Birincisi:
+   → 第一は、
+
+@@ 1775
+Risale-i Nur'a intisab eden kimsenin en ehemmiyetli vazifesi, onu yazmak ve yazdırmaktır ve intişarına yardım etmektir. Onu yazan ve yazdıran ve okuyan, Risale-i Nur talebesi ünvanını alır. Ve o ünvan altında, her yirmidört saatte benim lisanımla belki yüz defa, bazan daha ziyade hayırlı dualarımda ve manevî kazançlarımda hissedar olmakla beraber; benim gibi dua eden kıymetdar binler kardeşlerim ve Risale-i Nur talebelerinin dualarına ve kazançlarına dahi hissedar olur.
+
+@@ 1776
+Hem dört vecihle dört nevi ibadet-i makbule hükmünde bulunan kitabetinde hem imanını kuvvetlendirmek, hem başkalarının imanlarını tehlikeden kurtarmaya çalışmak, hem hadîsin hükmüyle, bir saat tefekkür bazan bir sene kadar bir ibadet hükmüne geçen tefekkür-ü imanîyi elde etmek ve ettirmek, hem hüsn-ü hattı olmayan ve vaziyeti çok ağır bulunan üstadına yardım etmekle hasenatına iştirak etmek gibi çok faideleri elde edebilir. Ben, kasemle temin ederim ki; bir küçük risaleyi ⟦P285⟧ kendine bilerek yazan adam, bana büyük bir hediye vermiş hükmüne geçer; belki herbir sahifesi bir okka şeker kadar beni memnun eder.
+
+== 1777 (tekrar; ÇEVRİLMEYECEK) İkinci Madde:
+   → 第二の事項：
+
+@@ 1778
+Maatteessüf Risale-i Nur'un imansız ve emansız cinni ve insi düşmanları, onun çelik gibi metin kal'alarına, elmas kılıncı gibi kuvvetli hüccetlerine mukabele edemediklerinden, çok gizli desiseler ve hafî vasıtalarla, haberleri olmadan yazanların şevklerini kırmak ve fütur vermek ve yazıdan vazgeçirmek cihetinde şeytancasına hücum edip darbe vuruyorlar. Hususan burada ihtiyaç pek çok ve yazıcılar pek az, düşmanlar çok dikkatli, kısmen talebeleri mukavemetsiz olduğundan; bu memleketi o Nurlardan bir derece mahrum ediyorlar.
+
+@@ 1779
+Benim ile hakikat meşrebinde sohbet etmek ve görüşmek isteyen adam, hangi risaleyi açsa; benim ile değil, hâdim-i Kur'an olan üstadıyla görüşür ve hakaik-i imaniyeden zevkle bir ders alabilir. ...........
+
+@@ 1780
+Sabri'nin mektubu yolda iken ve gelmeden evvel o mektubun manevî tesiri ile bu âyeti ⟦A1: اَوَمَنْ كَانَ مَيْتًا⟧ [Meali: "Ölü iken îmân ile diriltip nûra kavuşturduğumuz ve halk içinde o nûr ile doğru yolda yürüyen kimse, inkâr karanlıkları içinde kalıp da ondan hiçbir zaman çıkmayacak olan kimse gibi olur mu?" Enâm Sûresi, 6:122.] âyetiyle beraber düşünürken birden hatırıma geldi. Risale-i Nur'un bu derece kuvvetli işarat-ı Kur'aniyeye ve şakirdlerinin bu kadar kıymetli beşarat-ı Kur'aniyeye ve aktabların iltifatına mazhariyetinin sırrı ve hikmeti, musibetin azameti ve dehşetidir ki, hiçbir eserin mazhar olmadığı bir kudsî takdir ve tahsin almış. Demek ehemmiyet onun fevkalâde büyüklüğünde değil, belki musibetin fevkalâde dehşetine ve tahribatına karşı mücahedesi az olduğu halde gayet büyük bir ehemmiyet kesbetmiş ki bu iki âyette işaret ve beşaret-i Kur'aniyede ifade eder ki, Risale-i Nur dairesine girenler tehlikede olan imanlarını kurtarıyorlar ve imanla kabre giriyorlar ve Cennet'e gidecekler diye müjde veriyor. Evet bazı vakit olur ki, bir nefer gördüğü hizmet için bir müşirin fevkine çıkar, binler derece kıymet alır.
+
+@@ 1782
+Ondokuzuncu Söz'ün âhirinde beyan edilen Kur'andaki tekrarın ⟦P286⟧ ekser hikmetleri, Risale-i Nur'da dahi cereyan ediyor. Bilhâssa ikinci hikmeti tamtamına vardır. O hikmet şudur ki:
+
+@@ 1783
+Herkes her vakit Kur'ana muhtaçtır. Fakat herkes, her vakit bütün Kur'anı okumağa muktedir olamaz. Fakat bir sureye galiben muktedir olur. Onun için en mühim makasıd-ı Kur'aniye ekser uzun surelerde dercedilerek; herbir sure bir küçük Kur'an hükmüne geçmiş. Demek hiç kimseyi mahrum etmemek için haşir ve tevhid ve kıssa-i Musa gibi bazı maksadlar tekrar edilmiş. Aynı ehemmiyetli hikmet içindir ki, bazı defa haberim olmadan, ihtiyarım ve rızam olmadığı halde, bazı ince hakaik-i imaniye ve kuvvetli hüccetleri müteaddid risalelerde tekrar edilmiş. Ben çok hayret ederdim. Neden onlar bana unutturulmuş? Sonra kat'î bir surette bildim ki: Herkes bu zamanda Risale-i Nur'a muhtaçtır. Fakat umumunu elde edemez. Elde etse de tamam okuyamaz. Fakat küçük bir Risale-i Nur hükmüne geçmiş bir risale-i câmiayı elde edebilir. Ve ekser vakitlerde muhtaç olduğu mes'eleleri ondan okuyabilir ve gıda gibi her zaman ihtiyaç tekerrür ettiği gibi, o da mütalaasını tekrar eder.
+~~ BENZER sozler:01568
+~~ KAYNAK FARKLARI (benzer → bu): “derc edilerek her bir” → “dercedilerek; herbir”; “” → “haşir ve”; “ve Haşir” → “”
+~~ bu birimde ortak kısım: “herkes, her vakit bütün Kur'anı … gibi bazı maksadlar tekrar edilmiş.”; benzer metinde ortak kısım: “herkes her vakit bütün Kur'anı … gibi bazı maksadlar tekrar edilmiş.”
+~~ MEVCUT ÇEVİRİSİ (yalnız ilgili bölge; %KOPYA tam metni getirir): クルアーンは、唱念の書であり、祈願の書であり、呼びかけの書であるから、その中の繰り返しは好ましいものであり、いや、必要不可欠なものであり、最も修辞の妙にかなうものである。欠けたる者たちが思いなすようなものではない……。なぜなら、唱念の本分は、繰り返しによって照らすことである。祈願の本分は、幾たびも重ねることによって根づかせることである。命令と呼びかけの本分は、繰り返しによって強めることである。また、誰もがいつでもクルアーンのすべてを読むことができるわけではない。しかし、一つの章ならば、たいていは読むことができる。それゆえ、クルアーンの最も重要な主旨は、長い章の大半の中に収められ、一つひとつの章が、一つの小さなクルアーンにも等しいものとなっている。つまり、誰一人それを奪われることのないように、唯一性の信仰、復活、ムーサーの物語のような、いくつかの主旨が繰り返されたのである。また、肉体の必要と同じように、精神的な必要もまたさまざまである。あるものは、人間が息をするごとに必要とする（肉体にとっての空気、魂にとっての「フー（かれ）」のように）。あるものは、一刻ごとに必要とする（「ビスミッラー（アッラーの御名によって）」のように）。以下同様である……。つまり、御言葉（アーヤ）の繰り返しは、必要が繰り返されることから⟦P243⟧生じたものであり、その必要を指し示して、目覚めさせ、励ますために、また、憧れと求める心とをかき立てるために、繰り返すのである。
+
+== 1784 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+== 1786 (tekrar; ÇEVRİLMEYECEK) بِاسْمِه۪ سُبْحَانَهُ 
+   → بِاسْمِهِ سُبْحَانَهُ［あらゆる欠如から超絶し給うアッラーの御名によって］
+
+@@ 1787
+Şefkat-i insaniye, merhamet-i Rabbaniyenin bir cilvesi olduğundan; elbette rahmetin derecesinden aşmamak ve Rahmeten-lil-âlemîn Zât'ın mertebe-i şefkatinden taşmamak gerektir. Eğer aşsa ve taşsa o şefkat, elbette merhamet ve şefkat değildir; belki dalalete ve ilhada sirayet eden bir maraz-ı ruhî ve bir sekam-ı kalbîdir.
+
+@@ 1788
+Meselâ: Kâfir ve münafıkların Cehennem'de yanmalarını ve azab ve cihad gibi hâdiseleri kendi şefkatine sığıştırmamak ve tevile sapmak; Kur'anın ve edyan-ı semaviyenin bir kısm-ı azîmini inkâr ve tekzib olduğu gibi, bir zulm-ü azîm ve gayet derecede bir merhametsizliktir. Çünki masum hayvanları parçalayan canavarlara himayetkârane şefkat etmek, o bîçare hayvanlara şedid bir gadr ve vahşi bir vicdansızlıktır. Ve binler müslümanların hayat-ı ebediyelerini mahveden ve yüzer ehl-i imanı sû'-i akibete ve müdhiş günahlara sevkeden adamlara şefkatkârane tarafdar olmak ve merhametkârane cezadan kurtulmalarına dua etmek, elbette o mazlum ⟦P287⟧ ehl-i imana dehşetli bir merhametsizliktir ve şeni' bir gadirdir.
+
+@@ 1789
+Risale-i Nur'da kat'iyyetle isbat edilmiş ki; küfür ve dalalet, kâinata büyük bir tahkir ve mevcudata bir zulm-ü azîmdir ve rahmetin ref'ine ve âfâtın nüzulüne vesiledir. Hattâ deniz dibinde balıklar, cânilerden şekva ederler ki; "İstirahatımızın selbine sebeb oldular" diye rivayet-i sahiha vardır. O halde kâfirin ve münafığın azab çekmesine acıyıp şefkat eden adamlar, şefkate lâyık hadsiz masumlara acımıyorlar.
+
+@@ 1791
+Risale-i Nur, hakaik-i İslâmiyeye dair ihtiyaçlara kâfi geliyor, başka eserlere ihtiyaç bırakmıyor. Kat'î ve çok tecrübelerle anlaşılmış ki, imanı kurtarmak ve kuvvetlendirmek ve tahkikî yapmanın en kısa ve en kolayı Risale-i Nur'dadır. Evet onbeş sene yerine, onbeş haftada Risale-i Nur o yolu kestirir, iman-ı tahkikîye îsal eder. Bu fakir kardeşiniz yirmi sene evvel, kesret-i mütalaa ile bazan bir günde bir cild kitabı anlayarak mütalaa ederken; yirmi seneye yakındır ki, Kur'an ve Kur'an'dan gelen Risale-i Nur bana kâfi geliyordu. Bir tek kitaba muhtaç olmadım, başka kitabları da yanımda bulundurmadım. Risale-i Nur çok mütenevvi hakaika dair olduğu halde, te'lifi zamanında, yirmi seneden beri ben muhtaç olmadım. Elbette siz, yirmi derece daha ziyade muhtaç olmamak lâzım gelir.
+
+@@ 1792
+Hem madem ben sizlere kanaat ettim ve ediyorum, başkalara bakmıyorum ve meşgul olmuyorum. Siz dahi Risale-i Nur'a kanaat etmeniz lâzımdır, belki bu zamanda elzemdir.
+
+== 1794 (tekrar; ÇEVRİLMEYECEK) Birinci Esas:
+   → 第一の原則
+
+@@ 1795
+Ehl-i imanın me'yusiyetine karşı, "İstikbalde bir nur var" diye müjde verdiğidir. Bir hiss-i kabl-el vuku' ile Risale-i Nur'un istikbalde, dehşetli bir zamanda, çok ehl-i imanın imanlarını takviye edip kurtarmasını hissedip; o adese ile Hürriyet İnkılabındaki siyaset dairelerine bakmış; tabirsiz, tevilsiz tatbike çalışmış. Siyaset ve kuvvet ve kemmiyet noktasında zannetmiş. Doğru hissetmiş, fakat tam doğru diyememiş.
+
+== 1796 (tekrar; ÇEVRİLMEYECEK) İkinci Esas:
+   → 第二の原則
+
+@@ 1797
+Eski Said, bazı siyasî insanlar ve hârika ediblerin hissettikleri gibi, çok dehşetli bir istibdadı hissedip ona (istibdada) karşı cephe almışlardı. O hiss-i kabl-el vuku' tabir ve tevile muhtaç iken bilmeyerek resmî, zaîf ve ismî bir istibdad görüp o siyasî ⟦P288⟧ ve dâhî edibler ona karşı hücum gösteriyorlardı. Halbuki onlara dehşet veren, bir zaman sonra gelecek olan istibdadların zaîf bir gölgesini asıl zannederek öyle davranmışlar, öyle beyan etmişler. Maksad doğru, fakat hedef hata.
+
+@@ 1798
+İşte Eski Said de, eski zamanda böyle acib bir istibdadı hissetmiş. Bazı âsârında, ona hücum ile beyanatı var. O müdhiş istibdad-ı acibeye karşı meşruta-i meşruayı bir vasıta-i necat görüyordu. Ve hürriyet-i şer'iye, Kur'an'ın ahkâmı dairesindeki meşveretle o müdhiş musibeti def'eder diye düşünüp öyle çalışmış.
+
+@@ 1799
+Hem Münazarat Risalesi'nin ruhu ve esası hükmünde olan, hâtimesindeki Medreset-üz Zehra'nın hakikatı ise, istikbalde çıkacak olan Risale-i Nur Medresesine bir zemin ihzar etmek idi ki; bilmediği halde ihtiyarsız olarak ona sevkolunuyordu. Bir hiss-i kabl-el vuku' ile o nuranî hakikatı maddî suretinde arıyordu. Sonra o hakikatın maddî ciheti dahi vücuda gelmeye başladı. Sultan Reşad (Merhum), ondokuzbin altun lirayı Van'da temeli atılan o Medreset-üz Zehra'ya verdi, temel atıldı. Fakat sâbık Harb-i Umumî çıktı, geri kaldı. Beş-altı sene sonra Ankara'ya gittim, yine o hakikata çalıştım. İkiyüz meb'ustan yüzaltmışüç meb'usun imzalarıyla, o medresemize yüzellibin banknota iblağ ederek o tahsisat kabul edildi. Fakat binler teessüf medreseler kapandı, o hakikat geri kaldı. Fakat Cenab-ı Hakka hadsiz şükür olsun ki, o medresenin manevî hüviyeti Isparta Vilayetinde tesis edildi, Risale-i Nur'u tecessüm ettirdi. İnşâallah istikbalde Risale-i Nur şakirdleri, o âlî hakikatın maddî suretini de tesis etmeye muvaffak olacaklar...
+
+== 1800 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+== 1802 (tekrar; ÇEVRİLMEYECEK) بِاسْمِه۪ سُبْحَانَهُ  ...........
+   → بِاسْمِهِ سُبْحَانَهُ［あらゆる欠如から超絶し給うアッラーの御名によって］
+
+== 1803 (sonra çevrilecek, ATLA) Risale-i Nur'un yüksek, kıymetdar hizmet-i imaniyesi onlara kâfi olarak kanaat veriyordu. O şakirdlerin gayet keskin kalb basireti şöyle bir hakikatı anlamış ki: Risale-i Nur ile hizmet ise, imanı ⟦P2…
+
+@@ 1804
+İşte bu dakik sırrı, senin Isparta'lı kardeşlerinin bir kısmının akılları görmese de umumunun keskin kalbleri görmüş ki; benim gibi bir bîçare, günahkâr bir adamın arkadaşlığını evliyalara eğer bulunsaydı, müçtehidlere dahi tercih ettiler. Bu hakikata binaen, bu şehre bir kutub, bir gavs-ı a'zam gelse, seni on günde velayet derecesine çıkaracağım dese, sen Risale-i Nur'u bırakıp onun yanına gitsen, Isparta kahramanlarına arkadaş olamazsın.
+
+== 1805 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+== 1807 (tekrar; ÇEVRİLMEYECEK) بِاسْمِه۪ سُبْحَانَهُ 
+   → بِاسْمِهِ سُبْحَانَهُ［あらゆる欠如から超絶し給うアッラーの御名によって］
+
+@@ 1808
+Risale-i Nur talebelerinden bir kısım kardeşlerimin benim haddimin çok fevkinde hüsn-ü zanlarını ta'dil etmek için ihtar edilen bir muhaveredir.
+
+@@ 1809
+Bundan kırk sene evvel, büyük kardeşim Molla Abdullah (Rahmetullahi Aleyh) ile bir muhaveremi hikâye ediyorum:
+
+@@ 1810
+O merhum kardeşim, evliya-i azîmeden Hazret-i Ziyaeddin'in (Kuddise Sırruhu) has müridi idi. Ehl-i tarîkatça, mürşidinin hakkında müfritane muhabbet ve hüsn-ü zan etse de makbul gördükleri için o merhum kardeşim dedi ki: "Hazret-i Ziyaeddin bütün ulûmu biliyor. Kâinatta, kutb-u a'zam gibi her şeye ıttılaı var." Beni, onunla rabtetmek için hârika makamlarını beyan etti.
+
+@@ 1811
+Ben de o kardeşime dedim ki: "Sen mübalağa ediyorsun. Ben onu görsem, çok mes'elelerde onu ilzam edebilirim. Hem sen, benim kadar hakikî onu sevmiyorsun. Çünki kâinattaki ulûmları bilir bir kutb-u a'zam suretinde tahayyül ettiğin bir Ziyaeddin seversin; yani o ünvan ile bağlısın, muhabbet edersin. Eğer perde-i gayb açılsa, hakikatı görülse, ⟦P290⟧ senin muhabbetin ya zâil olur veyahut dörtte birisine iner. Fakat ben o zât-ı mübareki, senin gibi pek ciddî severim, takdir ederim. Çünki sünnet-i seniye dairesinde, hakikat mesleğinde, ehl-i imana hâlis ve tesirli ve ehemmiyetli bir rehberdir. Şahsî makamı görülse, değil geri çekilmek, vazgeçmek, muhabbette noksan olmak; bilakis daha ziyade hürmet ve takdir ile bağlanacağım. Demek ben hakikî bir Ziyaeddin'i, sen de hayalî bir Ziyaeddin'i seversin."
+
+@@ 1812
+Benim o kardeşim insaflı ve müdakkik bir âlim olduğu için, benim nokta-i nazarımı kabul edip takdir etti.
+
+@@ 1813
+Ey Risale-i Nur'un kıymetli talebeleri ve benden daha bahtiyar ve fedakâr kardeşlerim! Şahsiyetim itibariyle sizin ziyade hüsn-ü zannınız belki size zarar vermez. Fakat sizin gibi hakikatbîn zâtlar vazifeye, hizmete bakıp, o noktada bakmalısınız. Perde açılsa, benim baştan aşağıya kadar kusuratla âlûde mahiyetim görünse bana acıyacaksınız. Sizi kardeşliğimden kaçırmamak için, kusuratımı gizliyorum.
+
+== 1814 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+== 1816 (tekrar; ÇEVRİLMEYECEK) بِاسْمِه۪ سُبْحَانَهُ 
+   → بِاسْمِهِ سُبْحَانَهُ［あらゆる欠如から超絶し給うアッラーの御名によって］
+
+== 1817 (sonra çevrilecek, ATLA) Bir hafta evvelki mektubunuza karşı hüsn-ü zannınızı bir derece cerheden benim cevabımın hikmeti şudur ki:…
+
+## Sonraki bağlam (çevrilmeyecek)
+Bu zamanda öyle fevkalâde hâkim cereyanlar var ki, herşeyi kendi hesabına aldığı için, farazâ hakikî beklenilen ve bir asır sonra gelecek o zât dahi bu zamanda gelse idi, harekâtını o cereyanlara kaptırmamak için siyaset âlemindeki vaziyetten feragat edecek ve hedefini değiştirecek diye tahmin ediyo
+Hem üç mes'ele var: Biri hayat, biri şeriat, biri iman. Hakikat noktasında ve en mühimmi ve en a'zamı, iman mes'elesidir. Fakat şimdiki umumun nazarında ve hal-i âlem ilcaatında en mühim mes'ele, hayat ve şeriat göründüğünden o zât şimdi olsa da, üç mes'elenin birden umum rûy-i zeminde vaziyetlerini

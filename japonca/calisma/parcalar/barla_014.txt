@@ -1,0 +1,619 @@
+# PARÇA barla_014 — Barla Lâhikası (sayfa 223–240)
+
+## Terimler (bu parçada geçenler; bağlayıcı)
+cenab i hak → 至高なるアッラー  ※Cenab-ı Hak(k)
+sani → 造り主  ※Sâni' (masnu' = 御作品, san'at = 匠の技・御業)
+halik → 創造主
+kerim → 寛大なる御方  ※Kur'an-ı Kerim'de 尊き
+mahbub → 愛される者  ※Mahbub-u Hakikî: 真に愛さるべき御方
+hafiz → 守護し給う御方  ※Allah'ın ismi Hafîz; hâfız (şahıs): クルアーン暗誦者; unvan 「ハーフズ・アリ」
+kudret → 御力  ※insan/mahluk için 力
+rahmet i ilahiye → アッラーの慈悲
+inayet → 恩顧
+ihsan → 恵与  ※tasavvuf bağlamında 善美（イフサーン）
+lutuf → 恩恵
+rahmet → 慈悲
+sefkat → 慈愛
+merhamet → 憐れみ
+kesb → 獲得（カスブ）
+kuran i hakim → 英知に満ちたクルアーン
+icaz i kuran → クルアーンの奇跡性（イウジャーズ）
+i caz → 奇跡性（イウジャーズ）  ※i'caz 模倣を許さぬ奇跡性; îcaz (kısalık) ise 簡潔さ
+sure → 章  ※sure adı §7
+ilham → 霊感（イルハーム）
+nuzul → 啓示の降下
+tefsir → 解釈（タフスィール）  ※eser için 注釈書
+fahr i alem → 世界の誉れなる御方  ※Hz. Peygamber
+resul i ekrem → 最も高貴なる使徒
+peygamber → 預言者
+resul → 使徒
+sunnet i seniye → 至高なるスンナ
+sunnet → スンナ
+ummet → 共同体（ウンマ）
+namaz → 礼拝
+ramazan → ラマダーン月
+dua → 祈願  ※du'a
+tevekkul → 委託（タワックル）
+teslim → 帰順  ※silah/evrak teslimi vb. ise bağlama göre
+tesbih → 讃美（タスビーフ）  ※alet ise 数珠
+hamd → 称讃
+sena → 賛辞
+fikir → 思索・考え
+tefekkur → 省察（タファックル）
+sukur → 感謝
+ubudiyet → しもべとしての務め（ウブーディーヤ）
+ibadet → 崇拝行為（イバーダ）
+iman → 信仰（イーマーン）  ※parantez yalnız ilk geçişte
+hakaik i imaniye → 信仰の諸真理
+hakikat i kuraniye → クルアーンの真理
+hakikat → 真理  ※bir şeyin iç yüzü manasında 真実相・実相
+hakaik → 諸真理
+munafik → 偽信者
+dalalet → 迷誤
+ehl i dalalet → 迷誤の徒
+gaflet → 無自覚（ガフラ）  ※アッラーを忘れた状態
+ehl i gaflet → 無自覚の徒
+gafil → 無自覚な者
+dinsiz → 無宗教の  ※dinsizlik 無宗教
+ilhad → 背信  ※ehl-i ilhad 背信の徒, mülhid 背信者
+hesab → 清算  ※âhiret hesabı
+ahiret → 来世
+hayat i dunyeviye → 現世の生
+saadet i ebediye → 永遠の幸福
+saadet i dareyn → 両世の幸福
+cehennem → 火獄
+ruhani → 霊的存在  ※ruhaniyat 霊的存在たち; sıfat ise 霊的な
+alem i gayb → 不可視界
+gayb → 不可視（ガイブ）  ※gaybî 不可視界よりの
+dunya → 現世  ※yerküre/âlem manasında 世界
+ezeli → 無始の
+alem → 世界
+esbab → 諸原因  ※sebeb 原因
+yakin → 確信  ※mekân/zaman yakınlığına dikkat
+nefs i emmare → 悪を命ずるナフス（ナフス・アンマーラ）
+nefis → ナフス（自我）  ※bölümde ilk geçişten sonra ナフス; "nefsinde/nefs-i emirde" gibi deyimlere dikkat
+enaniyet → 我執
+kalb → 心  ※organ ise 心臓
+ruh → 魂  ※霊魂; "Ruh-ul Kudüs" 聖なる霊
+akil → 理性
+vicdan → 良心
+sirr i → 秘義  ※latife olarak sır: 秘奥（スィッル）
+acz → 無力  ※âciz 無力なる
+siddik → 誠実なる  ※(R.A.) lakabı: スィッディーク
+muhabbet → 愛
+hamiyet → 義侠心  ※hamiyet-i milliye 民族への義侠心, -diniye 宗教への義侠心
+izzet → 尊厳
+sabir → 忍耐
+kanaat → 足るを知ること  ※kanaat-ı kat'iye ise 確信
+derd i maiset → 生計の苦労
+gunah → 罪
+gavs i azam → 最大の救援者（ガウス・アーザム）  ※Abdülkadir Geylanî
+gavs → 救援者（ガウス）
+keramet → 聖者の奇瑞（カラーマ）
+keramet i gavsiye → ガウスの奇瑞
+mursid → 導師（ムルシド）
+alem i islam → イスラーム世界
+risale i nur → 『リサーレイ・ヌール』  ※kitap külliyatı; 『』ile
+nurlar → 『ヌール』の諸書  ※Risale-i Nur kasdediliyorsa; değilse 光
+nur talebe → ヌールの学徒
+risale → 論考
+risaleler → 諸論考
+said → サイード
+ustad → 師  ※hitapta わが師よ／師; Üstadımız われらの師
+sozler → 『言葉集』  ※tek söz: 第〜の言葉
+soz → 言葉  ※Yirminci Söz: 第二十の言葉
+mektub → 書簡  ※Yirminci Mektub: 第二十の書簡; sıradan mektup: 手紙
+lem a → 閃光  ※Otuzuncu Lem'a: 第三十の閃光
+katre → 『雫（カトラ）』
+hizmet i kuraniye → クルアーンへの奉仕
+hizmet → 奉仕
+husrev → フスレヴ
+hulusi → フルースィ
+sabri → サブリ
+refet → レフェト
+rusdu → リュシュデュ
+suleyman → スレイマン  ※peygamber/Kanuni: スライマーン／スレイマン1世
+hafiz ali → ハーフズ・アリ
+lutfi → リュトフィ
+bayram → バイラム  ※dinî bayram: 祭り（イード）
+bekir → ベキル
+galib → ガーリプ
+hakki → ハック
+mustafa cavus → ムスタファ・チャヴシュ
+seyh → シェイフ  ※Arap/klasik: シャイフ
+bey → ベイ
+efendi → エフェンディ
+abdulkadir i geylani → アブドゥルカーディル・ジーラーニー
+muhyiddin i arabi → ムフイーッディーン・イブン・アラビー
+ismail → イスマーイール  ※Türk şahıs: イスマイル
+firavun → フィルアウン
+egirdir → エイルディル
+atabey → アタベイ
+sam → ダマスカス
+kurd → クルド人
+turk → トルコ人
+milliyet → 民族性  ※milliyetçilik/menfî milliyet: 否定的民族主義, müsbet milliyet: 肯定的民族意識
+nebatat → 植物
+hakim → 英明なる御方（ハキーム）  ※Hakîm (hikmet sahibi); Hâkim (hükmeden) ise 統治者・裁定者; mahkeme hâkimi 裁判官; felsefeci "hakîm/hükema" 哲人
+kadir → 全能なる御方  ※Kadîr; Leyle-i Kadir ayrıdır
+latif → 精妙なる御方  ※Allah'ın ismi Latîf; sıfat ise 麗しい・精妙な
+hilkat → 創造
+hak → 真理・権利・正当  ※bağlama göre; ihkak-ı hak 権利の実現
+vucud → 存在  ※beden manasında 身体
+zevk → 内なる味わい（ザウク）  ※manevî
+tercuman → 代弁者  ※mecazî
+vesselam → 平安あれ（ワッサラーム）
+mazhar → 顕れの場
+feyiz → 恩沢
+ziya → 光輝  ※nur'dan ayrı
+mesreb → 流儀
+hallak → 創造してやまぬ御方
+kesret → 多
+kabiliyet → 受容力
+desise → 策略  ※şeytanın desisesi
+lillahilhamd → リッラーヒル・ハムド（称讃はアッラーにこそ属す）
+ummi → 読み書きを学ばれなかった（ウンミー）
+himmet → 霊的な助力（ヒンマ）  ※Gavs'ın himmeti
+minhac us sunne → 『ミンハージュッ・スンナ（スンナの大道）』
+sadaka → 施し（サダカ）
+zekai → ゼキャーイ
+hisset → 吝嗇
+malik → 所有し給う御方（マーリク）  ※ism-i İlahî
+illet → 原因  ※hikmet mukabili
+aktab → 枢軸（クトゥブ）たる大聖者たち
+hodfurusluk → 自己の売り込み
+zuhd → 禁欲（ズフド）
+deva → 薬  ※Hastalar Lem'ası
+ahiret hemsirelerim → 来世の姉妹たち
+ihtira → 無からの創出（イフティラー）
+insa → 築き上げること（インシャー）
+tiryak → 霊薬
+rica → 希望  ※İhtiyarlar Risalesi bölümü
+enis → 親しき友であられる御方（アニース）
+gavs i geylani → 救援者（ガウス）ジーラーニー
+dellal → 触れ役  ※Kur'an dellâlı
+sadik → サードゥク  ※şahıs
+mulk → 外的王国（ムルク）  ※melekût mukabili
+cuzi → 個別なるもの（ジュズイー）
+istirak → 主権の分かち合い  ※hâkimiyette
+fikra → 小節（第六の小節）  ※Yirminci Mektub, İkinci Makam
+bari → 創り出し給う御方（バーリウ）
+bida → ビドア（後代の逸脱）
+ahiret kardesi → 来世の兄弟
+hatve → 歩み
+aziz → 威力並びなき御方（アズィーズ）  ※esmâ
+mevcud → 存在し給う御方（マウジュード）  ※isim
+nasibe → ナースィバ派
+kelime → 句（第一の句…第十一の句）  ※Yirminci Mektub'un onbir kelimesi
+veysel karani → ウワイス・アルカラニー
+kuddise sirruhu → クッディサ・スィッルフ（その秘奥が聖められんことを）
+mahviyet → 己を無とするへりくだり
+mahbubiyet → 愛される者たること（マフブービーヤ）  ※ünvan
+bais → 復活させ給う御方（バーイス）  ※ism-i İlahî
+zuhdu → ズュフデュ
+muvaffakiyet → （授けられた）成功
+tasdik → 真実と認めること（タスディーク）  ※tasavvur mukabili
+binbasi asim bey → アースム・ベイ少佐
+asir → 一くだり（アシュル）
+incizab → 霊的な牽引（ジャズバ）  ※tasavvufî
+niyaz → 懇願（ニヤーズ）
+munasebet → 結びつき  ※kelimeler/harfler arası
+nil i mubarek → 祝福されたナイル
+mucahid → 奮闘者（ムジャーヒド）
+seyyid → サイイド（預言者の子孫）  ※sıfat
+mecmua → 集成  ※Nur mecmuaları
+niyet → 意図（ニーヤ）
+nokta → 『ヌクタ（点）』  ※risale adı
+menba → 源泉  ※Birinci Menba'
+fazl → 恵み
+iltifat → 転換（イルティファート）  ※belâgatta gaybetten hitaba geçiş
+gayret → 峻厳さ（ガイラ）  ※İlahî izzet ve gayret
+suret → 様相  ※Onuncu Söz'deki On İki Suret
+tahayyul → 想像
+ihya → 生かすこと（生命を与えること）  ※hayat vermek
+kurus → クルシュ
+selamet → 健全さ  ※kelâmda
+medar → 根拠  ※Birinci Medar
+hale → ハレー彗星  ※kuyruklu yıldız
+cinar agaci → プラタナスの木
+lillah → リッラー（アッラーのために）
+kafi → すべてを満ち足らわせ給う御方  ※esmâ
+istiyak → 慕情
+
+## Önceki bağlam (çevrilmeyecek)
+…Üstadım! Vakit vakit tehacümlerine, taarruzlarına maruz kaldığımız bu menhus hainlerin zulmünden ne zaman âzade kalacağız. Bu mülhid mütecavizler, haddini tecavüz etmeye başladılar. Artık tecavüzün bu derecesi fazladır. Bu itibarla muazzam bir bârika-i hakikatın zuhuru yaklaştığı iman ve itikadı, bizi teselli ediyor. Ne zaman ki, tahribat ve istibdad haddini aştı, uçurum kendini gösteriyor. "Büyük felâketler, güler yüzlü intibahlar doğurur" derler ki, pek musîb bir söz. Herhangi bir hükûmet zulmü ve istibdadı artırdı, mazlum milletler istiklalini kazanıyor. Şu asırda dinsizlik ve tahribat fazlalaştı. İnşâallah mazlum ve masum ehl-i imanın yüzü gülecek. Parlak bir hakikat güneşi tulû' edecek.
+Aziz Üstadım! Nâkıs kalemim, âciz lisanım, hissiyatıma tercüman olamıyor. Her dindaş gibi, benim de kalbim aziz imanımın aşkıyla çarpıyor. Hamdolsun, damarlarımızda dolaşan kan, binler senelik ehl-i hak ve imandan, irsen intikal etmiş bir mayadır.
+Sevgili Üstadım! Öyle anlar geliyor ki, hayat çok alçalıyor. Biz insanlar o derece eğilmek mecburiyetinde kalıyoruz. Bu fikrimle, nefsim hesabına bir hisse-i gurur aramıyorum. Menhus ve mülevves ellerin, temiz bileklerimizi sıkması, sabır taşını çatlatacak kadar müellim bir hal değil midir? Tahribatın en müdhiş zamanında hastalanan insaniyeti, manevî ilâçlarla tedavi etmeye çalışırken, bize musallat olan hainlere mukabele etmek, acaba zavallı bir milletin sürükleneceği uçuruma sed çekmek için çekilecek mezahim ve meşakk-ı hayatın ind-i İlahîde makbuliyeti için sabretmek, son dereceye kadar tahammül etmek... Bu fikir, fakirin hayli düşüncesi neticesi bulabildiği bir hakikat.
+
+## BİRİMLER
+
+@@ 1838
+Sevgili Üstadım! Şu günleri, düşünceler ve elemler içerisinde geçiriyorum. Hâdiseyi birkaç ağızdan birbirini tutmayan rivayetler gibi, dallı budaklı olarak işittim. Bendenize hâdisenin cereyanı hakkında lütfen bir haber veriniz. İnsan cünun getirecek.
+
+@@ 1839
+Sevgili Hocam! Siz herkes için, beşeriyet için, zararlı olan tahribat ve âfâtın önünü almak için, gece gündüz çalışınız, kendinizi tehlikeye atın da acı acı tahkirata maruz kalın. Hâyır aziz Üstadım, hâyır! Yüce dâhî, hâyır! Sizin nasîbiniz bu değil. Size verilecek mükâfat, bu olamaz. Bu haletler olsa olsa, üç-beş dinsizin, bir takım Cehennem yolcularının çılgınlığıdır. Bu hale sabretmek ve ehemmiyet ⟦P224⟧ vermemekle, pek yüce mükâfatlara mazhariyetler kesbediyorsunuz. Siz aslâ ve kat'â müteessir olmayın. Ne kadar vahşiyane ve zalimane olursa da, dönüp arkanıza bakmayın. Size açılan manevî âlemlerin kapılarına doğru ilerleyin. Yürüyün, yürüyün, tâ nâmütenahî yürüyün. Gittiğiniz yerlerde uzaklaştığınız âlemlerde bizim gibi yaralı, âciz, zaîf, pür-kusur, kemter bîçareler için de, müebbed bir istirahat ve saadet yatağını hazırlayın.
+
+== 1840 (tekrar; ÇEVRİLMEYECEK) Zekâi
+   → ゼキャーイ
+
+== 1842 (tekrar; ÇEVRİLMEYECEK) (Zekâi'nin fıkrasıdır)
+
+@@ 1843
+Kalbim derin bir ihtiyaç ve iştiyak içinde, şu mübarek günlerde, Üstadımın ziyaretini arzu ediyor. Nasılki yaz günlerinin sıcak demlerinde bil'umum nebatat yağmura ihtiyaç hissederse, Zekâi de üstadımın nasihatlarına ve telkinlerine öylece müştak ve muhtaçtır.
+
+@@ 1844
+Üstadım, eyyam-ı mübareke pek çabuk gelip geçti. Benim gibi manevî yaralarından mecruh bîçareler, böyle mübarek günlerde, elbette kusurlarının afvını ve meşru emellerinin husulünü, Hallak-ı Âlem'den temenni ve niyaz etmişlerdir. Cenab-ı Allah mâh-ı gufranın kudsiyeti hürmetine kusurlarımızı afv u mağfiret eylesin. Âmîn.
+
+@@ 1845
+Sevgili Üstadım, bu defa üç gün izinle Atabey'e gidip, ebeveynimi ve âhiret dostlarımızı ziyaret ettim.
+
+@@ 1846
+Ah Üstadım, bazan zahirî hâdisat insanı çok düşündürüyor. Gayr-ı ihtiyarî, ruhu garib ve rikkatle karışık bir ızdıraba düşürüyor. Bu anlarda hayatın kararsızlıklarından mütevellid ye's, bizi müteessir ediyor. Şefkat ve merhamete hasret çekiyoruz.
+
+@@ 1847
+Üstadım! Öyle zannediyorum ki, âcizleri, hayatın ihtilata mecbur eden ahvalinden uzaklaşamadıkça, kalbim ârâmgâh-ı lezzetinde tam bir sükûnu bulamayacak. İnşâallah duanızın himmetiyle, o anlara da selâmetle vâsıl olacağım. Bu hissiyatımı izah etmek, anlaşılmış bir ruh için zâid değil midir?
+
+@@ 1848
+Aziz Üstadım! Emsal-i kesîresiyle Üstadımızın riyaseti altında müşerref olmaklığımızı dilediğim îd-i fıtrınızı tebrik vesilesiyle takdim-i ihtiramat eyler, muhterem ellerinizden ve ayaklarınızdan öperim, sevgili Üstadım.
+
+== 1849 (tekrar; ÇEVRİLMEYECEK) Günahkâr talebeniz
+
+== 1850 (tekrar; ÇEVRİLMEYECEK) Zekâi
+   → ゼキャーイ
+
+@@ 1852
+(Âhiret hemşirelerimden Müzeyyene'nin fıkrasıdır)
+
+== 1853 (tekrar; ÇEVRİLMEYECEK) Sevgili Üstadım!
+
+@@ 1854
+İki aya yakın zamandan beri, gelen âhiret kardeşlerle selâmınızı alıyorsam da, benim gibi âcize bir talebenin, sizin her vakit nurlu nasihatlarınızı dinlemeğe ihtiyacı olduğundan dolayı, haftaları bütün mahzuniyetle geçiriyorum. Evet zaman oluyor ki, gözlerimden dökülen yaşları, nurlu risaleleri okumakla teskin ediyorum. Zaman oluyor, kalbim mütemadiyen ağlıyor. Hele şu mübarek Ramazan, birkaç müfsidin kalbimize saldığı hançerin acısını kalben, bütün gün için için ağlamakla geçiriyoruz.
+
+@@ 1855
+Nihayet aldığım bir haber üzerine, yine eskisi gibi âhiret kardeşlerimizin, sizi ziyaret etmekten mahrum olmadıklarından memnun oldum. Yalnız mübarek ibadethanenin ve bütün ehl-i iştiyakın sizin duanızdan mahrum kaldığına çok acıyorum. Hattımın noksanlığı ve zaîfliği dolayısıyla risaleleri yazamadığımdan beni afv ediniz. "Şu zamanlarda dünyayı sevmez olduğumuz halde, kurtulamadığımıza çok müteessirim. Issız sahralar, susuz çöller, kimsesiz yerler ruhumuzun meskeni oluyor. Hayalen oralarda dolaşıyoruz. Evet, birşey arıyoruz. Heyhat... Aradığımız gün hem çok uzak, hem çok yakın görülüyor. Daha ne kadar bu hal içerisinde çırpınacağız." diye feryad eden kardeşlerimizin hissiyatına bu âcize, bu fakire iştirak ediyorum.
+
+@@ 1856
+Âcize talebeniz
+
+@@ 1857
+Müzeyyene
+
+== 1859 (tekrar; ÇEVRİLMEYECEK) (Ahmed Hüsrev'in fıkrasıdır)
+
+@@ 1860
+Senelerden beri zalimlerin pençe-i zulmünde inleyen bu bîçare müslüman kardeşlerinizle geçirmekte olduğunuz bu mübarek bayramın belki dokuzuncusunu hücra köşelerde, dostlarınızdan uzak, akraba ve taallukatınızdan mahrum bir vaziyette, teâli ve terakkisi için çalıştığınız cem'iyet-i İslâmiye arasından uzaklaştırıldığınız bir halde geçireceğinizi hatırladıkça yüreğim parçalanıyor, ruhum azîm bir elemle yanıyor, gözlerimden yaşlar dökülüyor. Kalbimden yükselip gelen bir ses "Ağla hem çok ağla! Belki rahmet-i İlahiyenin nüzulü ve âlem-i İslâmın saadet ve selâmeti için ağlayanlarla beraber ağla!" diyor.
+
+@@ 1861
+Bu anda kalb gözüm, bu hüzne iştirak ederek, Dicle ve Fırat ve Nil-i Mübarek gibi âlem-i gayb vâdilerinde sular akıtarak ağlıyor.
+
+@@ 1862
+Ah, sevgili üstadım! Ehl-i gaflet gülerken, ehl-i ilhad nefsî müştehiyatları arkasında koşarken, biz ne acı hayatlarla karşılaşıyoruz. Ah, sevgili Üstadım! Cenab-ı Hak bize saadet vermeyecek mi? Acaba bu gün daha çok uzayacak mı? İhtiyarsız kendime sorduğum bu suallere yine kendim cevab verirken, teenni ve sabır tavsiye ediyorum. Ve Sırr-ı İnna A'tayna tebşiratıyla müteselli oluyorum.
+
+@@ 1863
+Ey kıymetdar Üstadım! Sizin hüznünüze, huzurunuzda olduğum halde iştirakimi istiyordum. Öyle hissediyorum ki, ruhen hiç de uzak değilim. Bazan kendimi unutuyorum. Güya kanatsız tayeran ediyor, koca çınar ağacının arasından girerek meclisinize dâhil oluyorum.
+
+@@ 1864
+Sevgili Üstadım! Hâlıkımdan ebediyen razı olmuşum. O da sizden ebediyen razı olsun. Maalesef ziyaretinizle müşerref olamıyorum. Buna bedel Bekir Bey'le takdim ettiğim ve arzu edilen şekilde yazamadığım İ'caz-ı Kur'an'ın sahifelerini açtıkça hakir talebenizin her sahifeye mukabil ellerinizden öpmekte olduğumu kabul buyurmanızı istirhamla, sıhhat u selâmet ve muvaffakıyetiniz için dua ederek, el ve ayaklarınızdan öperim, efendim hazretleri.
+
+== 1865 (tekrar; ÇEVRİLMEYECEK) اَلْبَاقِى هُوَ الْبَاقِى 
+   → اَلْبَاق۪ى هُوَ الْبَاق۪ى［永続なる御方、ただかれのみが永続し給う］
+
+@@ 1866
+Talebeniz Ahmed Hüsrev
+
+== 1868 (tekrar; ÇEVRİLMEYECEK) (Sabri Efendi'nin fıkrasıdır)
+
+@@ 1869
+Dün Eğirdir'e gittim. Hulusi Bey'in ihlaslı ve sadakatlı mektubunu getirdim. Nuranî kalb ve ruhtan cûş eden şu mektubun muhteviyat ve münderecatını bu fakir de tekrar ederim. Kendi hesabıma takdim ediyorum. O muhterem kardeşime bedel fakire, madem ki Üstad-ı Muhteremim sâni-i Hulusi ismini vermiş. O hâlis imza sahibinin halfinde bu fakir de görünse, ifadatına iştirak etse, irsiyet-i maneviyesi daha iyi, sabit ve zahir olur, emel-i âcizanesini esas gaye ve maksad bildim efendim.
+
+== 1870 (tekrar; ÇEVRİLMEYECEK) Âciz talebeniz
+   → あなたの無力なる学徒
+
+== 1871 (tekrar; ÇEVRİLMEYECEK) Sabri
+
+@@ 1873
+(Aydın'lı İsmail'in fıkrasıdır)
+
+@@ 1874
+Sizin tatlı Sözlerinizi yazmaya başladım ve yazmaya doyamıyorum. Ve sizin tatlı Sözlerinizi yazmağa başladığım anda, ruhumda bir ferahlık hissediyorum. Aynı zamanda sizi hiçbir türlü unutamıyorum. Ve daima sizin mektubunuzu yazmak istiyorum.
+
+@@ 1875
+Talebeniz İsmail
+
+@@ 1877
+(Aydın'da Doktor Şevket'in fıkrasıdır)
+
+@@ 1878
+Üstad-ı A'zamım Efendim!
+
+@@ 1879
+Nuranî ve çok kıymetdar eserlerinizi okuduk. Nurlu ve feyizli eserlerinizin tesiriyle parlayan kasvetli kalblerimizle, siz Üstadımıza ebediyen minnetdar ve medyun-u şükran bulunduğumuz gibi; risaleleri bizlere okutturmağa ve yazdırmağa sebeb olan Hâfız Zühdü Efendi kardeşimizi de, daima hayırla yâd etmekten kendimizi alamıyoruz. Kendilerine fiat takdir edilemeyecek derecede kıymete mâlik bulunan muhterem risalelerinizi yazıp ikmal etmemize, Cenab-ı Hakk'ın bizi muvaffak kılması için Üstad-ı Ekremimizin dua ve himmetlerine muhtaç bulunuyoruz.
+
+== 1880 (tekrar; ÇEVRİLMEYECEK) Talebeniz
+
+@@ 1881
+Doktor Şevket
+
+== 1883 (tekrar; ÇEVRİLMEYECEK) (Ahmed Hüsrev'in fıkrasıdır)
+
+@@ 1884
+Sevgili, müşfik Üstadım Efendim Hazretleri!
+
+@@ 1885
+Arz-ı hürmet ve iştiyakla el ve ayaklarınızdan öperim. Hulusi Bey'in suallerine verilen cevablara ait cihandeğer kıymetli, nurlu, feyizli sözlerinizi iki gün evvel aldım. Suallerin cevabları o kadar latif idi ki, ne okumağa doyabildim ve ne de idrakim kadar olsun hakkıyla kavrayabildim.
+
+@@ 1886
+Muhyiddin-i Arabî hazretlerinin makbulînden olduğu halde, hatasının ve her kitabında mühdî olamamasının esbabı, o kadar amîk bir şekilde ve o derece ince bir tarzda izah buyuruluyor ki, bu âlî dersinizi sair kardeşlerimle beraber okudum. Dedim: "Aziz kardeşlerim, bu âlî dersten istifade ediyor, mühim bir şey anlıyorum, fakat zübde edemiyorum, zihnimde toparlayamıyorum, siz ne dersiniz?"
+
+@@ 1887
+Hazırûn dersimizin yüksekliğine işaret ederek, İslâmiyetin ardı ve arkası kesilmeyen hücumlara maruz kaldığı bir zamanda, bu nurlu eserlere kavuştuğumuzdan dolayı, binler teşekkür ettik. Bilhâssa doktora verilen son cevab haşiyesinin letafeti yüzümüzde âsârını göstermişti.
+
+@@ 1888
+Bir taraftan hınzır etinin hürmeti esbabı illeti, gayet güzel bir surette izah edilmiş, diğer taraftan da âlî müfekkirenizden parlayan nurlarla, hem de pek yakında dünyanın ufuklarında İslâmiyetin güneşinin parlayacağına işaret buyuruyorsunuz. Cenab-ı Hak sizden hadsiz hesabsız razı olsun.
+
+@@ 1889
+Sevgili Üstadım, âciz talebeniz bu aczi ile manevî himmetinize iltica ediyorum. Ve öyle ümid ediyorum ki, Hallak-ı Kerim'im beni ihtiyarım olmayarak istihdam ettiği bu vâdide, duanız himmeti ile inşâallah bir idrak ve bir kabiliyet ihsan buyuracaktır.
+
+== 1890 (tekrar; ÇEVRİLMEYECEK) Hakir talebeniz
+
+== 1891 (tekrar; ÇEVRİLMEYECEK) Ahmed Hüsrev
+
+== 1893 (tekrar; ÇEVRİLMEYECEK) (Said'in bir fıkrasıdır)
+
+@@ 1894
+⟦A1: بِاسْمِهِ وَاِنْ مِنْ شَيْءٍ اِلَّا يُسَبِّحُ بِحَمْدِه۪⟧ [Meali: Allahın adıyla. "Hiçbir şey yoktur ki Onu övüp tesbih etmesin." İsrâ Sûresi, 17:44.]
+
+== 1895 (tekrar; ÇEVRİLMEYECEK) اَلسَّلَامُ عَلَيْكُمْ وَ رَحْمَةُ اللّٰهِ وَ بَرَكَاتُهُ 
+
+@@ 1896
+Aziz, sıddık, fedakâr ve vefadar kardeşim Kürd Bekir Bey!
+
+@@ 1897
+Maatteessüf bilmecburiye nâhoş ve malayani sayılacak bir bahis söyleyeceğim. Fakat bu bahsim, hakikî hamiyetperver Türkçülere karşı değil, belki firengîlik hesabına sahtekâr bir surette Türkçülüğü kendine perde eden mütecavizlere karşı söylüyorum. Şöyle ki:
+
+@@ 1898
+Mülhid münafıkların en son ve alçakça ve vicdansızca aleyhimizde istimal ettikleri bir silâhı şudur ki, diyorlar: "Said Kürddür, bir Kürdün arkasında bu kadar koşmak hamiyet-i milliyeye yakışmaz." Ben bu münafıkların vicdansızca desiselerine karşı değil, belki safdillerin temiz kalbleri bunların sözleriyle bulanmamak için diyorum ki:
+
+@@ 1899
+Evet ben başka memlekette dünyaya gelmişim. Fakat Cenab-ı Hak beni bu memleketin evlâdına hizmetkâr etmiş ki; dokuz sene mütemadiyen bu memleketteki milletin ondan dokuz kısmının saadetine kendi dilleriyle hizmet ettiğim, bu havalideki insanlara malûmdur.
+
+@@ 1900
+Hem ben bu memlekette Hulusi, Sabri, Hâfız Ali, Hüsrev, Re'fet, Âsım, Mustafa Çavuş, Süleyman, Lütfü, Rüşdü, Mustafa, Zekâi, Abdullah gibi yirmi-otuz Müslüman-Türk gençlerini âdeta yirmi-otuz bin milletdaşlarıma tercih ettiğimi ve onları o otuz bin adam yerine kabul ettiğimi, bu dokuz senedeki Türkçe âsâr ile ve hizmet ile göstermişim. Evet ben bin gafil ve âmi Kürdü bir Türk olan Hulusi'ye karşı tutmadığımı ve bin cahil Kürdü birer Türk olan Âsım ve Re'fet'e mukabil göremediğimi ve bir genç olan Hüsrev'i bin âmi Kürdle değişmediğimi ehl-i dikkat ve benim ahvalime muttali olanlar tasdik ettikleri halde; firengîlik namına ve ilhad hesabına, Türkçülük perdesi altında, sahtekâr bir milliyetperverlik suretinde ve hodfüruşluk cihetinde bana tecavüz edenler ve Türk milletini ve milliyetini zehirleyen mülhidler bilsinler ki: Ben millet-i İslâmiyenin en mühim ve mücahid ve muazzam bir ordusu olan Türk milletine binler Türk kadar hizmet ettiğimi, binler Türk şahiddirler. İşte bana Kürd diyen ve ittiham eden, zahir hamiyetperverlik gösteren sahtekârlar, bu millete ne gibi hizmet ettiklerini göstersinler.
+
+@@ 1901
+Bu firavuncukların enaniyetini kabartan mahviyetkârane söz söylemek caiz olmadığından, bilmecburiye o mütekebbirlere karşı izzet-i ilmiyeyi muhafaza etmek için, söylenmeyecek ve izharı münasib olmayan uhrevî hizmetlerimi Cenab-ı Hakk'ın afvına güvenerek izhar ettim.
+
+== 1902 (tekrar; ÇEVRİLMEYECEK) اَلْبَاقِى هُوَ الْبَاقِى 
+   → اَلْبَاق۪ى هُوَ الْبَاق۪ى［永続なる御方、ただかれのみが永続し給う］
+
+== 1903 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+== 1905 (tekrar; ÇEVRİLMEYECEK) (Zekâi'nin fıkrasıdır)
+
+== 1906 (tekrar; ÇEVRİLMEYECEK) Aziz Üstadım!
+
+@@ 1907
+Bu elîm hâdisat hususunda sabr ve tevekkülden bahsetmek bilirim ki, zaiddir. Esasen bizim gibi hayatın cüz'î ızdırabından âh u enîn eden kemterlere, sabr ve tevekkül gibi define-i saadet ve necatın kıymetini siz öğrettiniz. Hamdolsun, günden güne bu kelimelerin ⟦P230⟧ mefhumunu daha iyi kavrıyoruz ve takdir edebiliyoruz. İlk zamanlarda yani Nurlara çok uzak olduğumuz gaflet zamanlara, hayatta, hâdisatta, herşeyde (sabr ve tevekkül) bizlere zahiren acı ve kabil-i hazım değil gibi geliyordu, öyle görüyorduk. Fakat bu hususatı bihakkın telkin ve tenvir buyuran üstadımızın irşadı, bizim nazarımızda sathî ve zahirî şeyleri silmektedir. Bu fakirin ve günahkârın en ziyade medar-ı süruru olan birşey varsa, o da ancak akıl ve fikir ve bahr-i muhit-i kebirden bir katre nisbetinde kalb gözüyle hakikî nurları görüp muvakkat bir an ve zaman için mütelezziz olmasıdır.
+
+@@ 1908
+Sevgili Üstadım, hamdolsun kardeşlerimiz fikren ve ruhen hal-i terakkidedirler. İnşâallah, manen ve nazar-ı İlahî'de de terakki ediyorlar. Yirmiyedinci Mektub gittikçe coşan berrak bir şelâle gibi çağlamaktadır. Yegâne arzum ve emelim tarîk-ı selâmet sâliklerinin kesretini ve elimizdeki mecmua-i hakaikın daha çok kıymetli ve temiz ellerde dolaştığını görmektir. İnşâallah zaman bu mukteza-yı hak ve hakikatı icra edecektir. Âcizleri bu ümid ve intizar ile hayırlı akibeti Cenab-ı Hak'tan temenni ediyor ve şimdilik gayyur, sadık, müttaki ağabeylerim ve kardeşlerimin meziyetleriyle ve temiz kalbleriyle ve hüsn-ü niyetleriyle iftihar ediyorum. Nurlarla, projektörlerle, semavî yıldızlarla ezelî bir iman gibi manevî toplarla mücehhez olan sefine-i maneviyemizin şu zamanın dalgalarından, kasırgalarından âzade kalmasını Cenab-ı Hallak-ı Âlem'den yalvarırken müteveccih olduğumuz, hilkat-i âlemlere bâis ve bâdî olan iki cihan serveri, âcizlerin senedi Cenab-ı Peygamber Aleyhissalâtü Vesselâm Efendimizin ve etbaı ervahının sefinemizin erkân ve etbaıyla müttefik olduğu ümid ü imanını besliyorum. Âcizleri ise, manen her an zarar ve ziyan içinde bir taraftan ıslah-ı hal edememiş, hasara uğrayan mukaddes bilgilerin tashih ve takviyesine muhtaç, diğer taraftan nefsin hücumuna maruz ve huzuzatına mübtela, öbür taraftan günahlarına mukabil olmayan cüz'î bir ubudiyetin saadet-i ebediyeyi bihakkın temine kâfi gelemeyeceğinden korkup kusurlarımın cezasının tahayyülünden an be-an müzmahilim. Bizler kendi ubudiyetimiz ve bu nâkıs hizmetimizle bize delil bir mürşid ve bir şefi' olmadıkça saadet-i ebediyeye vâsıl olmak ne kadar uzak. Heyhat! Hayat-ı dünyeviye dümdüz değil. Hissiyat-ı beşeriye tebeddüle pek müstaid.
+
+@@ 1909
+Aziz Üstadım! Madem ki bizi talebeliğinize ve kardeşliğinize, hattâ kabule lâyık olmayan vatandaşlarınızı ve mecruhları huzurunuza ve arkadaşlığınıza kabul buyurdunuz. Ve bizim yaralarımıza deva olacak semavî eczahane-i kudsiyeden ilâçları bize gösteriyor ve istimal ediyorsunuz. Lütfen şu âciz talebelerinizin feryadlarına acıyarak bir an evvel bizi tedavi edin de yaralarımız kabuklansın, kurusun. Ondan sonra esas mühim vazifelerimizi îfa etmeye başlayalım. Bizim yaralarımıza deva olacak iksirler ve tiryaklar sizde mevcud iken, şifayı ve delalet-i âliyelerini zât-ı fâzılanelerinden umarız.
+
+@@ 1910
+Sefine-i maneviyenizin ilânat müvezzii talebeniz Zekâi
+
+@@ 1912
+(Galib'in Farisî fıkrası. Keramat-ı Gavsiye münasebetiyle yazmış.)
+
+@@ 1913
+⟦A1: كِيسْتَمْ مَنْ چُو يَكِى عَاجِز و بِى تَاب و زَبُونْ ٭ دِلْ حَزِينْ سِينَه پُرْ آلَام و سَرَمْ مَسْتِ جُنُونْ⟧
+
+@@ 1914
+⟦A1: اَزْ غَمِ فِرْقَتِ دِلْدَارْ بَسِى پُويَنْدَمْ ٭ كَسْ نَمِى بُودْ دِلِ زَارِ مَرَا رَاهْنُمُونْ⟧
+
+@@ 1915
+⟦A1: سَالْهَا دَرْ اَلَمِ هَجْرْ پَرِيشَانْ بُودَمْ ٭ نَه يَكِى يَارِ مُوَافِقْ نَه يَكِى جَامِ سُكُونْ⟧
+
+@@ 1916
+⟦A1: رَاهِ بِهْبُودِىءِ مَنْ گُمْ شُدَه بُودْ آنْ بَآنْ ٭ دَرْ سَرَمْ شَوْقِ جُنُونْ بُودْ شَب و رُوزْ فُزُونْ⟧
+
+@@ 1917
+⟦A1: عَاقِبَتْ دَسْتِ قَضَا هَادِئِ بِهْبُودَمْ شُدْ ٭ هِمَّتِ زُمْرَهءِ مَرْدَانِ خُدَا جِلْوَه نُمُونْ⟧
+
+@@ 1918
+⟦A1: چِه نَوَازِشْ كِه: دِلَمْ يَافِتَه دَرْسَايَهِ پِيرْ ٭ شُدَمْ اَلْحَاصِلْ اَزْدَوْلَتُ و لُطْفَشْ مَأْمُونْ⟧
+
+@@ 1919
+⟦A1: بَخْتِ نَاسَازِ مَرَا سَازِىءِ اِقْبَالْ رَسِيدْ ٭ دِلِ بِيچَارَهءِ مَنْ شُدْ زِفُيُوضَشْ مَمْنُونْ⟧
+
+@@ 1920
+⟦A1: نِيسْتْ عَجَبْ خَاكِ سِيَهْ لَعْل شَوَدْ دَرْ پِيشَشْ ٭ نُورِ حَقَّسْتْ هَمَانْ اِينْ نَه فِسَانَه نَه فُسُونْ⟧
+
+@@ 1921
+⟦A1: دَرْ زَمِينِ اَهْلِ حَقْ اَنْوَارِ تَجَلَّا ىِ خُدَاسْتْ ٭ پِيشِشَانْ مَاضِى و آتِى هَمَه يَكْ نُقْطَهءِ نُونْ⟧
+
+@@ 1922
+⟦A1: آنْچِه مَاضِيسْتْ بِخَوانَنْد بَدِلْ هَمْچُو كِتَابْ ٭ حَال و آتِى هَمَه يَكْ شِيوَه شَوَدْ كُفّ و كُمُونْ⟧
+
+@@ 1923
+⟦A1: دِلِ شَانْ آيِينَهءِ آيَتِ لَوْحِ مَحْفُوظْ ٭ زَانْ سَبَبْ نِهَانْ اَزْدِلِ شَانْ كُنْ فَيَكُونْ⟧
+
+@@ 1924
+⟦A1: آنْچِه دِيدَنْد و بِگُويَنْدْ خُدَا آمُوزَدْ ٭ آلَت و قُدْرَتِ حَقَّنْدْ مُكَمَّلْ مَوْزُونْ⟧
+
+@@ 1925
+⟦A1: هَانْ دَرْ نُسْخَهءِ تَوْرَاتْ ثَنَاىِ مَحْمُودْ ٭ هَانْ دَرْ لَوْحِ زَبُورْ وَصْفِ مَسِيحَا اَفْزُونْ⟧
+
+@@ 1926
+⟦A1: وَصْفِ اَصْحَابِ مُحَمَّدْ هَمَه دَرْ اِنْجِيلَسْتْ ٭ اِينْ چِه بِينِشْ هَمَه اَزْ وَحْىِ خُدَاىِ بِيچُونْ⟧
+
+@@ 1927
+⟦A1: بَازْ دَرْ اَهْلِ وَلَايَتْ تُو بِينِى اِينْ رَازْ ٭ دَادَه اَزْ خَبَرِ آتِى پَيَامِ مَقْرُونْ⟧
+
+@@ 1928
+⟦A1: خَبَرِ گُلْشَنِى مِى دَادْ جَلَالِ رُومِى ٭ شَيْخِ اَكْبَرْ خَبَرِ مِصْرِى دِهَدْ اَمْرِ يَكُونْ⟧
+
+@@ 1929
+⟦A1: اَحْمَدِ جَامْ دِهَدْ اَزْ اَحْمَدِ فَارُوقِى خَبَرْ ٭ مَنْ كُدَامَشْ بِشُمَارَمْ كِه زِاَعْدَادْ فُزُونْ⟧
+
+@@ 1930
+⟦A1: هَرْ يَكِى گُفْتَه خَبَرْ رَمْز و اِشَارَتْ كَرْدَنْدْ ٭ پِيشِيَانْ اَزْ پَسِيَانْ دَادَه نِشَانِ سَيَكُونْ⟧ ⟦P233⟧ ⟦A2: بَاخُصُوصْ مَرْدِ خُدَا حَضْرَتِ عَبْدُ الْقَادِرْ ٭ غَوْثِ اَعْظَمْ قُطْبِ دَائِرَهءِ كُنْ فَيَكُونْ⟧
+
+@@ 1931
+⟦A1: پَسْ اِشَارَتْ دِهَدْ ازْحَالَتِ آتِىِ جِهَانْ ٭ هَرْ چِه دِيدَسْتْ بِگُفْتَسْتْ بَيَانِ مَسْنُونْ⟧
+
+@@ 1932
+⟦A1: گُفْت دَرْ نَظْمِ تَجَلَّى كِه شَوَمْ حِرْزِ مُرِيدْ ٭ اَزْشَرّ و فِتْنَه نِگَهْبَانِ مُرِيدَمْ مَاْمُونْ⟧
+
+@@ 1933
+⟦A1: كَرْدَه اَزْ فِتْنَهءِ جَنگِيز و هُلَاگُو اِخْبَارْ ٭ بِنْگَرَدْ لِيكْ رُمُوزِ سُخَنَشْ تَا بِكُنُونْ⟧
+
+@@ 1934
+⟦A1: خَبَرِ فِتْنَهءِ اِينْ دَوْرِ زِنُطْقَشْ پَيْدَا ٭ يَافْتَه اَزْ رَمْزِ اُو اَرْبَابِ يَقِينْ سَرْ فُزُونْ⟧
+
+@@ 1935
+⟦A1: فِتْنَهءِ دَوْرِ كُنُونْ چُونْكِه زِحَدْ اَفْزُونَسْتْ ٭ زِشِرَارِ شَرّ و فِتْنَه شُدَه جَيْحُونِ هَامُونْ⟧
+
+@@ 1936
+⟦A1: اَهْلِ دَانِشْ هَمَه سَرْ جَيْبِ قَبَا مِيكَرْدَنْدْ ٭ عَرْصَهءِ دِينْ زِمَرْدَانْ شُدَه خَالِى مَشْحُونْ⟧
+
+@@ 1937
+⟦A1: دِيدَهءِ دَهْرْ نَدِيدَسْتْ بَدِينْ دَغْدَغَه هِيچْ ٭ مِى رَوَدْ رُودِ فِرَاتْ خَلْق هَمَه تَشْنَه نُمُونْ⟧
+
+@@ 1938
+⟦A1: دَرْ هَمَه هِيچْ عَصْر فِتْنَهءِ اِينْ دَوْر نَبُودْ ٭ اَكْثَرِ خَلْق شُدَه حَالِ زَمَانْرَا مَفْتُونْ⟧
+
+@@ 1939
+⟦A1: مُلْحِدَانْ رُوزُ شَبْ اِيجَادِ فِتَنْ مِى كَرْدَنْدْ ٭ زَهْرِ خَنْد نَكُنَدْ بَلْكِه بِگِرْيَدْ مَجْنُونْ⟧
+
+@@ 1940
+⟦A1: بَرْ بَدِينْ فِتْنَه و شَرْ حَضْرَتِ اُسْتَادِ سَعِيدْ ٭ جَبْهَه بِگِرِفْتْ خُوشَا مَرْدِ سَعَادَتْمَقْرُونْ⟧
+
+@@ 1941
+⟦A1: تِيغِ سَرْتِيزْ شُدَه دَرْ كَفِ اُو چُونْكِه قَلَمْ كِلْكِ اُو زُمْرَهءِ اِلْحَادْ هَمَه كَرْدَه زَبُونْ⟧
+
+@@ 1942
+⟦A1: هَيْبَتِ دِينْ زِگُفْتَارِ خُوشَشْ پَيْدَا شُدْ ٭ هَرْكِه اِينْ نُورْ نَبِينَدْ شَوَدْ اِذْعَانَشْ دُونْ⟧
+
+@@ 1943
+⟦A1: كِلْكِ اُسْتَادْ اَزْ لَدُنْ بَسْطِ حَقَائِقْ مِيكَرْدْ ٭ تَا اَبَدْ اَزْ فَيْضِ عَيَانَشْ هَمَه جَانْ نُورِ عُيُونْ⟧
+
+@@ 1944
+⟦A1: لَا تَخَفْ قُلْهُ﴾ بِفَرْمُودْ مَگَرْ حَضْرَتِ غَوْثْ ٭ دَرْحَقِّ حَضْرَتِ اُسْتَادْ شَوَدْ اَصْلِ مُتُونْ⟧
+
+@@ 1945
+⟦A1: حَبَّذَا رَمْزِ كِه گُفْتْ حَضْرَتِ عَبْدُ الْقَادِرْ ٭ نِعْمَ ذَا نُطْقِ كِه كَرْدَسْتْ سَعِيدْ سَعْدِ نُمُونْ⟧
+
+@@ 1946
+⟦A1: آنْ كِه دِيدَسْتْ پَسَنْدَسْت بَيَانْ مِى كَرْدَسْتْ ٭ حَقْ پَسَنْدَسْت شَوَدْ تَشْنَهءِ فَيْضَشْ اَفْزُونْ⟧
+
+@@ 1947
+⟦A1: بَعْد زِينْ غَالِبِ بِيچَارَه دُعَا مِى گُويِيمْ ٭ بَادْ رَاضِى زِسَعِيدْ ذَاتِ خُدَاىِ بِيچُونْ⟧
+
+@@ 1948
+⟦A1: هِمَّتَشْ عَالِى و فَيْضَشْ هَمَه اَعْلَا بَادَا ٭ بِدِهَدْ حَضْرَتِ حَقْ نَشْئَهءِ غَيْرِ مَمْنُونْ⟧
+
+@@ 1949
+⟦A1: تَا فَلَكْ دَائِر و اِينْ اَرْض هَمِى شُدْ سَائِرْ عَظَّمَ اللّٰهُ لَهُ الْاَجْرَ وَ قَرَّتْهُ عُيُونْ⟧
+
+@@ 1950
+⟦A1: غَالِبْ⟧
+
+== 1951 (tekrar; ÇEVRİLMEYECEK) (Âsım Bey'in fıkrasıdır)
+
+@@ 1952
+Otuzbirinci Mektub'un Dördüncü Lem'ası olan Minhac-üs Sünne, elhak çok kıymetdar ve emsali bulunmayan bir risale-i şerifedir. Takdir ve tahsine bihakkın elyak, medh ü senaya şayeste olup, ne kadar medhedilse yine azdır. Her gören ve her okuyan ve dinleyen meftun oluyor. Hattâ meşrebçe Alevîlik, Sünnîlik cihetinde müfrit olanlar bile, son derece takdir etmektedirler. Müfrit meşreblerin birbirine karşı adamları dahi, hiç itiraz edemeyip münakaşa kapısı açamıyorlar.
+
+== 1953 (tekrar; ÇEVRİLMEYECEK) Âsım
+
+== 1955 (tekrar; ÇEVRİLMEYECEK) (Ahmed Hüsrev'in fıkrasıdır)
+
+@@ 1956
+Muhyiddin-i Arabî Hazretlerinin meşrebini izah edip, noksaniyetini beyan eden nurlu beyanatınızdan çok istifade ettim. O mes'eleye ait evvelki dersinizden anlayamadığım cümleler ve karanlık noktalar, bu defa başka bir tarza çevrilerek karşıma çıktığını hissettim. Ve güzel yüzlü hakikatlarını görmeye başladım. Elhak çok tefeyyüz ettim. Kardeşim Re'fet Bey'le beraber okuduk. Üstadımıza minnetdarane teşekkürler ettik. Cenab-ı Hak, size lâyık olduğunuz ecr-i kesîri ihsan etsin. Âmîn.
+
+== 1957 (tekrar; ÇEVRİLMEYECEK) Ahmed Hüsrev
+
+== 1959 (tekrar; ÇEVRİLMEYECEK) (Babacan Mehmed Ali'nin fıkrasıdır)
+
+@@ 1960
+Ey benim ruh-u canım Üstadım Hazretleri!
+
+@@ 1961
+Size karşı hakkıyla talebelik vazifesini îfa edemiyorum ve Risale-i Nur'a tam hizmet edemiyorum. Çünki Risale-i Nur'la tezahür eden kuvvet ü kudret, zekâvet, esrar u envârı düşündükçe, tefekkür ettikçe kendimden geçip, bîhuş kalıyorum. Öyle yüksek yerlere çıkamıyorum. İnşâallah Cenab-ı Hakk'ın izniyle, kullarına bahşetmiş olduğu en kıymetdar cevahirden bin kat ziyade kıymetli bulunan Kur'an-ı Hakîm'in sırlarını izhar eden risalelerden gücüm yettiği kadar istifadeye çalışacağım. Gündüz derd-i maişetle vakit bulamadığımdan, gecenin bir kısmını o Nurlarla ışıklandıracağım.
+
+@@ 1962
+O Nurları yazdıkça kalemim ve kalbim gayet şirin ve ruhanî bir sevinç hissediyorum. Cenab-ı Hakk'a nasıl hamd ve şükredeceğimi ⟦P235⟧ bilemiyorum. Bazan o Risale-i Nur'un envârına karşı ihtiyarım elimden gidiyor. Gafletli geçmiş zamanımı düşündükçe mahzun ve mükedder bulunuyorum. Bu Nurları bulduktan sonra istikbalimi gördükçe kahkaha ile gülüyorum, ferah oluyorum ve müferrah oluyorum. Onbeş senedir böyle bir hizmeti arzu ediyordum. Dünyanın çok safahat-ı hayatını ve zevkiyatını gördüm. Bu ebede karşı arzuyu tatmin ve işba' etmiyordular.
+
+@@ 1963
+İşte tam o arzuyu tatmin ve temin edecek gıdayı Risale-i Nur'da buldum, elhamdülillah. Şimdiye kadar nefsim dünyanın zahirî zevklerine kapılmış ve beni diğer bir âlemin zindanlarına kadar sevk etmeyi kurmuş ve bir derece muvaffak olmuştu ve bana binmişti. Şimdi ⟦A1: وَ هُوَ عَلٰى كُلِّ شَيْءٍ قَد۪يرٌ⟧ [Meali: "O herşeye kâdirdir." Hûd Sûresi, 11:4; Rûm Sûresi, 30:50; Şûrâ Sûresi, 42:9; Mülk Sûresi, 67:1.] olan Cenab-ı Mevlâ ve Tekaddes Hazretlerine hadsiz hamd ve şükrediyorum ki, Said isminde bir zâtın vasıtasıyla esrar-ı Kur'aniyeyi benim imdadıma yetiştirdi. Nefs-i emmarenin o beliyyesinden kurtuldum. Onbeş senedir hakikata giden yolu aramak için, çok kapılar çaldım. Çoklarında dünyaya aid zînetleri gördüğümden geri çekildim, fakat lillahilhamd tam bir kapı buldum. Cenab-ı Hak beni o kapıya tam hizmetkâr yapıp sebat versin. Bu zulmetli asırda hakaik-i imaniyenin envârını neşreden Risale-i Nur, ne derece parlak olduğu ve herkese menfaatli bulunduğu inkâr edilmez. İnkâr edilse bilmemezlikten ve anlamamazlıktandır. (Anlayana sivrisinek saz gelir, anlamayana davul zurna az gelir.) Cenab-ı Hak gözlerimizin perdelerini kaldırsın, hakaikı hakkıyla bize göstersin, âmîn.
+
+@@ 1964
+Babacan Mehmed Ali
+
+@@ 1966
+(Binbaşı Âsım Bey'in fıkrasıdır)
+
+== 1967 (tekrar; ÇEVRİLMEYECEK) Muhterem Üstadım Efendim!
+
+@@ 1968
+Her defa olduğu gibi bu kerre de nâmüstehak olduğum halde hakk-ı fakiranemde lütf u ibzal buyurulan iltifatat-ı bînihaye bu fakiri mestediyor. Ne yapacağımı şaşırıyorum. Ancak Cenab-ı Lemyezel Hazretlerinin lütf u kerem ü ihsanına hamd ü şükr ü sena ederek risale-i şerifelere sarılıyorum. Ve lezzet alıp, siz üstadımı karşımda ve yanımda bulup mütehayyir ve mütefekkir olarak bahr-i sürura dalıp gidiyorum. Ve bu halin devam u tezyidini eltâf ve inayet-i Sübhaniyeden niyaz ediyorum. Nasıl etmeyeyim? Ya Hazret! Fakire bunca iltifattan başka hele bu defaki lütufnamelerinin başına birçok tavsiften sonra "Hizmet-i Kur'aniyede kuvvetli arkadaşım ve tarîk-ı Hakta ve ebed yolunda enîs yoldaşım" kelimat-ı latifesi, bu cihankıymet kelâmlarınız, benim gibi fakir, hakir, muhtaç bir kardeşinize karşı ibzal ü himmet buyurulması, sizin büyüklüğünüze ve daha doğrusu Gavs-ı A'zam Şeyh Geylanî (Kuddise sırruhu-l âlî) Hazretlerinin teveccüh, dua, himaye ve muhafazası olduğuna nasıl iman etmeyeyim. Nasılki bu defa Gavs-ı A'zam'ın ihbarat-ı gaybiyesi risale-i şerifesini gördüm, okudum, yazdım. Gavs-ı A'zam, a'zam-ı aktab olduğunu bilir ve kalben tasdik ederiz ve ziyade muhabbet etmekte iken, bu defa bu kanaat, bu muhabbet tasdikimi kat-ender kat ziyadeleştirdi ve takviye etti. Ve Hazret-i Şeyh'e iman ve muhabbetimi habl-i metin ile bağladı. Nasıl bağlanmayayım? Bu keramet ve ihbar-ı gaybiyesi ki, hakikat fışkıran ve ruha hayat bahşeden Sözler'i söyleyen, haber veren öyle bir sahib-i menba'-ı keramat ve hakikat olan Hazret-i Gavs-ı A'zam, üstadımın üstadıdır.
+
+@@ 1969
+İşte bu keyfiyet, üstadıma olan incizab, merbutiyet ve teslimimi bir kat daha tarsin etti ve yıkılmaz ve tahrib edilmez bir kal'a hükmünü aldırdı. Madem bu fakir, bu muhkem kal'adayım, hariçten ve hiç kimseden pervam yok. Ve haricin taarruz ve kıyamına da mukabil taarruz ve hücumlar his ve kuvvetini elde ettim. Lütf u inayet-i Bari ile, Gavs-ı A'zam'ın teveccüh ve duasıyla siz üstadıma kavuştum.
+
+== 1970 (tekrar; ÇEVRİLMEYECEK) هٰذَا مِنْ فَضْلِ رَبّ۪ى 
+
+@@ 1971
+Bâri-i Teâlâ ve Tekaddes Hazretlerinden dilerim ve niyaz eylerim ki, âhir ömrüme kadar bu yolda hatve-endaz olayım ve buyurulduğu ⟦P237⟧ gibi "sıddık, fedakâr, hakikî âhiret kardeşiniz ve hizmet-i Kur'aniyede kuvvetli arkadaşınız ve tarîk-ı Hakta ve ebed yolunda enîs yoldaşınız" olmağa bihakkın kesb-i istihkak ve liyakat edeyim. Ve minallahittevfik.
+
+@@ 1972
+Ya üstad-ı ekremim! Size, yani Risale-i Nur'a hüsn-ü hatt ve daha doğrusu ta'zim, tekrim, hürmet, samimiyet, muhabbet ve teslimiyetimin binde birini takdim edemiyorum. Âciz kalemim ve lisanım, hissiyat ve ruhumun tercümanı olamıyor.
+
+@@ 1973
+Ruhumun siz üstadıma karşı incizab ve mahbubiyeti, yüzde beş şahsınıza karşı ise, doksanbeşi neşr-i envâr-ı hakikat ve dellâllığında bulunduğunuz Kur'an-ı Hakîm şerefine ta'zim ve tekrimdir. Öyle kanaat ve imanım var ki, sizin nur ve hakikat fışkıran Sözleriniz, Kur'an-ı Hakîm'den muktebes tefsiridir. Takdir, tahsin, medh ü sitayiş etmeyen ve muhabbet ve merbutiyet beslemeyen insan değildir ve daha doğrusu merdud-u İlahî ve Peygamberî olanlardır. Cenab-ı Hâlık-ı Lemyezel Hazretleri bu gibilere de tarîk-ı hakkı nasîbedar eylesin. Âmîn bi-hürmeti Seyyid-il Mürselîn.
+
+@@ 1974
+Sevgili Üstadım! Hemşirenizin hastalığının had devresi geçmiş. Evvelce arzetmiştim, yüzde yirmisi mevcuddur. Henüz yataktan kalkmadı. Kuvvet ve iktidarı yok. Namaz kılabiliyorsa da vücudu titremekte ve arasıra ârızaya maruz kalmaktadır. Lehülhamdü ve-l minne, çok şükür Cenab-ı Hakk'ın lütf u keremine ve bugününe. Mazinin sıkıntı ve elemi geçti. Hal-i hazırına şükür ve istikbale tevekkülle meşguldür. Ve siz üstadıma dualar ediyor ve diyor ki: "Şu nur ve hakikat-ı Kur'aniye risale-i şerifeleri imdadıma yetişti." Hele Otuzbirinci Mektub'un İkinci Lem'asındaki sabır ve tahammül ve şükür bahsine o kadar bağlanmıştır ki, mezkûr risale-i şerifeyi evvel ve âhir ve bilhâssa hastalığı sırasında müteaddiden fakire okutmuş ve Cenab-ı Hakk'a hamd ü sena etmiş ve diğer Üçüncü Lem'ayı ve sair risale-i şerifeleri okutup dinlemekte ve göz yaşları dökmektedir.
+
+== 1975 (tekrar; ÇEVRİLMEYECEK) اَلْحَمْدُ لِلّٰهِ هٰذَا مِنْ فَضْلِ رَبّ۪ى 
+   → اَلْحَمْدُ لِلّٰهِ هٰذَا مِنْ فَضْلِ رَبّ۪ى［称讃はアッラーに属す。「これはわが主の恩恵によるものである」（蟻章27:40）］
+
+@@ 1976
+Bunlar ve diğer risale-i şerifeler hakikat ⟦P238⟧ fışkıran, nurlar saçan bir feyizdir. Şu kadar diyebilirim ki, ehl-i dalalet ve bid'aların en ileri gidenleri ve mülhidlerin en şeni'lerini bile imana getireceğine kanaatım var. Yeter ki ruhuna nüfuz edebilsin.
+
+@@ 1977
+Çok şükür sevgili üstadımızın sayesinde ve teveccüh ve duasıyla bu Nurlardan mütenevvir ve mütena'im oluyoruz. Hele Gavs-ı A'zam Şeyh Geylanî Hazretlerinin keramat ve ihbarat-ı gaybiyesini hemşireniz o kadar lezzet ve muhabbetle dinliyor ki; üç sene evvelisi hastalığa tutulduğu vakit, o halinde ve kısmen aklı başında olmadığı zamanlar bahçede ağaçların dallarını tutup, "Ya Abdülkadir-i Geylanî! Ya Veysel Karanî, meded!" diye bağırıp sallanıyordu. Bu defa keramat ve ihbarat-ı gaybiyesini mufassal surette görmeye ve dinlemeğe muvaffak oldu. Bu risale-i şerife, fakire de ziyadesiyle tesir etti, sürur ve gözyaşlarını akıttı ve akıtmakta sa'y ü gayret etti. Mahmidet ve şevkimi artırdı. Şükrümü nasıl îfa edeceğimi bilemiyorum. Hâlık-ı Lemyezel Hazretlerine karşı vazife-i ubudiyetim noksan, iki cihan serveri Seyyid-il Mürselîn Fahr-i Âlem (Sallallahü Teâlâ Aleyhi Vesellem) Efendimize karşı ümmetlik vazifesinde kusur ve noksanım ziyade ve hizmet-i Kur'aniyeye karşı bihakkın sa'y ü gayret ve çalışmakta kusur ve noksanım çok olmakla beraber, fakiri siz üstadımla beraber bulundurup, hâdim-i Kur'an kardeşlerle birleştirip, hizmet-i Kur'aniyeden -velev ki bir bahr-i ummandan bir katre olsun- fakire hisse verilse, kendimi mes'ud ve bahtiyar addederim. Hamd ü sena ve şükrüme hadd ü pâyan göremem. Bütün okuduğum arkadaş ve kardeşlerin hepsi hep takdir ve tahsin ve tasdik ediyorlar ve kanaat-ı kâmilede bulunuyorlar. Hizmet-i Kur'ana şevk u gayretleri tezayüd ediyor ve bu kafilede ve bu dairedekilere gıbta ediyorlar. Cenab-ı Hâlık ümmet-i Muhammed'in kalblerine ilham versin, ruhlarını nurlandırsın, saadet-i dâreyn ihsan buyursun.
+
+@@ 1978
+Kardeşiniz, fakir ve muhtaç
+
+== 1979 (tekrar; ÇEVRİLMEYECEK) Âsım
+
+== 1981 (tekrar; ÇEVRİLMEYECEK) (Vezirzade Mustafa'nın fıkrasıdır)
+
+== 1982 (tekrar; ÇEVRİLMEYECEK) Üstadım!
+
+@@ 1983
+Beş vakit namazdan sonra, hakk-ı fâzılanelerinize duacıyım ve duanızı rica ediyorum. Mesleğinize ve neşrettiğiniz Risale-i Nur'a karşı hissiyatımı, dilimle beyan edemiyorum. Ben ümmiyim, sair kardeşlerim gibi ifade-i meram edemem. Fakat felillahilhamd, kalb ve ruhum Risale-i Nur'un tesiratıyla intibaha gelmişler. Kalbimin intibahını rü'yalarımla anlıyorum. Zâten bu gaflet ve zulmet zamanının yakaza âlemini, ağır bir uyku âlemi ve uyku âlemini ise, bir derece yakaza âlemi görüyorum. Onun için siz üstadıma karşı rü'yalarımla size arzediyorum.
+
+@@ 1984
+İşte, bu rü'yamın hülâsası şudur ki: Bir câmi'de sizinle beraber bulunuyoruz. Avlusunda bazı talebe arkadaşlarımla temizlik yapıyoruz. Bir otomobil zuhur etti. Mescidin yakınında duruyor. İçinde Resul-i Ekrem Aleyhissalâtü Vesselâm bulunuyor. Sonra bir dere açıldı, fasıla verdi. Tabirini siz üstadıma havale ediyorum. Yalnız ben bundan hissediyorum ki: Resul-i Ekrem Aleyhissalâtü Vesselâm'ın Sünnet-i Seniyesini ihyaya çalışan ve neşreden Risale-i Nur, Resul-i Ekrem Aleyhissalâtü Vesselâm'ın takdir ve tahsinine mazhar olmuş ki, imdad-ı ruhanî ile câmimiz olan bu vilayete manevî teşrif etti. Fakat ehl-i dalalet desiseleriyle, Sünnet-i Seniye hizmetkârlarını müşevveş ediyorlar. Üstadlarıyla görüşmemek için maniler teşkil ediyorlar.
+
+@@ 1985
+İkinci rü'yamın hülâsası şudur ki: Bir mezaristanın nihayetlerinde kesretli harmancıların buğday savurduğunu ve ileride iki kapılı muhkem bir kal'a gibi yapılmış bir saray içinde Hazret-i Gavs-ı Geylanî oturmuş, gayet kalabalık insanlar varmış, gördüm. Ziyaret ettim. Tabirini siz üstadıma havale edip fakat bundan hissediyorum ki, mezaristan geçmiş zamandır. O harmanlardaki kesretli buğdayları savuran, bu zamandaki Risale-i Nur'un naşirleri ve talebeleridir ki, ruhların manevî rızkını yetiştiriyorlar. Hakikat tanelerini evham ve hayalât samanlarından tasfiye ediyorlar. Bu talebelerin üstadının en mühim bir üstadı olan Hazret-i Gavs-ı Geylanî, muhkem kal'a gibi bir sarayda oturduğunu ve onlara üstadlık ettiğini ve o etrafındaki kalabalık da ve kendi fazla meşguliyeti, keramet-i Gavsiyesiyle ⟦P240⟧ izhar ettiği gibi, Risale-i Nur talebelerine karşı himmet ve duasıyla fazla meşgul olduğunu fehmediyorum.
+
+@@ 1986
+Ümmi talebeniz
+
+== 1987 (tekrar; ÇEVRİLMEYECEK) Mustafa
+
+== 1989 (tekrar; ÇEVRİLMEYECEK) (Hâfız Ali'nin fıkrasıdır)
+
+== 1990 (tekrar; ÇEVRİLMEYECEK) Muhterem Üstadım!
+
+## Sonraki bağlam (çevrilmeyecek)
+Birinci, İkinci Sözler çok ellerde dolaştıkları için, okunmaz bir halde idiler. Keza istinsah ettim. Kalbime geldi ki: "Acaba şu İslâm ve iman hücceti olan Sözler'de bir sırr-ı tevafuk var mı?" diye baktım, gördüm, اَلْحَمْدُ لِلّٰهِ هٰذَا مِنْ فَضْلِ رَبّ۪ى [Meali: Elhamdü lillah, bu Rabbimin bir i
+Hâfız Ali

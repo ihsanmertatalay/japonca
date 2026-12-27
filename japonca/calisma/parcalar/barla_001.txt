@@ -1,0 +1,804 @@
+# PARÇA barla_001 — Barla Lâhikası (sayfa 4–31)
+
+## Terimler (bu parçada geçenler; bağlayıcı)
+cenab i hak → 至高なるアッラー  ※Cenab-ı Hak(k)
+cenab i erhamurrahimin → 慈悲する者のうち最も慈悲深き御方
+allah u zulcelal → 威厳あふれるアッラー
+sani → 造り主  ※Sâni' (masnu' = 御作品, san'at = 匠の技・御業)
+hakim i rahim → 英明にして慈愛深き御方
+rahman → 慈悲あまねく御方（ラフマーン）
+erhamurrahimin → 慈悲する者のうち最も慈悲深き御方
+hafiz → 守護し給う御方  ※Allah'ın ismi Hafîz; hâfız (şahıs): クルアーン暗誦者; unvan 「ハーフズ・アリ」
+ferd → 無二なる御方（ファルド）  ※İsm-i Ferd
+esma i husna → 最も美しき御名（美名）
+tecelli → 顕現
+tecelliyat → 諸々の顕現
+kemal → 完全性  ※kemal-i intizam: 完全なる秩序; kemalât: 諸々の完成・完全性
+uluhiyet → 神性（ウルーヒーヤ）
+kudret → 御力  ※insan/mahluk için 力
+hikmet → 叡智  ※felsefe/tabiî ilim manasında 哲学・学問; "hikmet-i beşeriye" 人間の哲学
+inayet → 恩顧
+lutuf → 恩恵
+rahmet → 慈悲
+sefkat → 慈愛
+kader → 定命（カダル）
+kitab i mubin → 明白なる書
+kuran i hakim → 英知に満ちたクルアーン
+kur an i mu ciz → 奇跡の語りなるクルアーン  ※Kur'an-ı Mu'ciz-ül Beyan
+kuran i azimussan → いと偉大なるクルアーン
+kuran i mubin → 明白なるクルアーン
+furkan → 識別の書（フルカーン）
+mucize → 奇跡  ※mu'cizat 諸奇跡
+ayet → 御言葉（アーヤ）  ※Kur'an âyeti; kevnî delil manasında 徴; sayı verirken 節
+sure → 章  ※sure adı §7
+ilham → 霊感（イルハーム）
+tefsir → 解釈（タフスィール）  ※eser için 注釈書
+seyyid ul murselin → 使徒たちの長
+peygamber → 預言者
+risalet → 使徒性
+sahs i manevi → 精神的共同人格  ※bir şahıs hakkında 霊的人格
+mirac → 昇天（ミウラージュ）
+sunnet → スンナ
+bid a → ビドア（後代の逸脱）
+ummet → 共同体（ウンマ）
+mezheb → 法学派
+kebair → 大罪
+namaz → 礼拝
+ramazan → ラマダーン月
+dua → 祈願  ※du'a
+tesbih → 讃美（タスビーフ）  ※alet ise 数珠
+hamd → 称讃
+fikir → 思索・考え
+tefekkur → 省察（タファックル）
+sukur → 感謝
+iman i tahkiki → 究明に基づく信仰
+iman → 信仰（イーマーン）  ※parantez yalnız ilk geçişte
+erkan i imaniye → 信仰の柱
+hakaik i imaniye → 信仰の諸真理
+hakikat → 真理  ※bir şeyin iç yüzü manasında 真実相・実相
+hakaik → 諸真理
+tevhid → 唯一性の信仰（タウヒード）
+kufr u mutlak → 絶対的不信仰
+kufur → 不信仰
+dalalet → 迷誤
+hidayet → 導き
+gafil → 無自覚な者
+dinsiz → 無宗教の  ※dinsizlik 無宗教
+ilhad → 背信  ※ehl-i ilhad 背信の徒, mülhid 背信者
+ahiret → 来世
+hayat i bakiye → 永続する生
+ruhani → 霊的存在  ※ruhaniyat 霊的存在たち; sıfat ise 霊的な
+seytan → シャイターン
+dunya → 現世  ※yerküre/âlem manasında 世界
+fani → はかない・滅びゆく
+baki → 永続する
+fena → 消滅  ※kötü manasında 悪い; tasavvufta 滅却（ファナー）
+ezeli → 無始の
+ebedi → 永遠の
+sermedi → 常久の
+mahlukat → 被造物
+kainat → 万有  ※bağlama göre 宇宙
+alem → 世界
+tabiiyyun → 自然主義者
+maddiyyun → 唯物論者
+devr → 循環と無限遡及  ※kelâm terimi devr ve teselsül
+temsil → 譬え
+nefis → ナフス（自我）  ※bölümde ilk geçişten sonra ナフス; "nefsinde/nefs-i emirde" gibi deyimlere dikkat
+kalb → 心  ※organ ise 心臓
+ruh → 魂  ※霊魂; "Ruh-ul Kudüs" 聖なる霊
+vicdan → 良心
+mahiyet → 本質
+istidad → 素質
+fitrat → 天性（フィトラ）  ※yaratılış manasında 創造
+acz → 無力  ※âciz 無力なる
+fakr → 貧しさ（欠乏）
+ihlas → 至誠（イフラース）
+uhuvvet → 同胞愛
+muhabbet → 愛
+adavet → 敵意
+sabir → 忍耐
+kanaat → 足るを知ること  ※kanaat-ı kat'iye ise 確信
+nev i beser → 人類
+tarikat → タリーカ（スーフィー教団の道）
+velayet → 聖者性（ワラーヤ）
+mursid → 導師（ムルシド）
+ehl i iman → 信仰の徒
+ehl i islam → イスラームの民
+nasara → キリスト教徒
+alem i islam → イスラーム世界
+risale i nur → 『リサーレイ・ヌール』  ※kitap külliyatı; 『』ile
+risalet un nur → 『リサーレトゥン・ヌール』
+nur risale → 『ヌール』の諸論考
+nurlar → 『ヌール』の諸書  ※Risale-i Nur kasdediliyorsa; değilse 光
+risale → 論考
+risaleler → 諸論考
+kulliyat → 全集
+bediuzzaman → ベディウッザマン  ※(時代の比類なき人)
+said nursi → サイード・ヌルスィー
+said → サイード
+ustad → 師  ※hitapta わが師よ／師; Üstadımız われらの師
+sozler → 『言葉集』  ※tek söz: 第〜の言葉
+soz → 言葉  ※Yirminci Söz: 第二十の言葉
+mektubat → 『書簡集』  ※mektubat-ı Samedaniye ise サマドなる御方の書簡
+mektub → 書簡  ※Yirminci Mektub: 第二十の書簡; sıradan mektup: 手紙
+sualar → 『光線集』
+sua → 光線  ※Yedinci Şua: 第七の光線
+barla lahika → 『バルラ書簡集補遺』
+kastamonu lahika → 『カスタモヌ書簡集補遺』
+emirdag lahika → 『エミルダー書簡集補遺』
+lahika → 補遺書簡（ラーヒカ）
+zerre → 微粒子
+genclik rehberi → 『青年の導き』
+lemaat → 『閃耀（レメアート）』
+zeyl → 補遺
+hizmet i kuraniye → クルアーンへの奉仕
+hizmet i nuriye → 『ヌール』への奉仕
+hizmet → 奉仕
+hulusi → フルースィ
+sabri → サブリ
+refet → レフェト
+tahiri → ターヒリ
+zubeyr → ズベイル
+sungur → スングル
+bayram → バイラム  ※dinî bayram: 祭り（イード）
+husnu → ヒュスニュ
+abdurrahman → アブドゥルラフマン
+hakki → ハック
+emin → エミン
+hoca → 師（ホジャ）
+bey → ベイ
+efendi → エフェンディ
+isparta → ウスパルタ
+barla → バルラ
+kastamonu → カスタモヌ
+emirdag → エミルダー
+eskisehir → エスキシェヒル
+denizli → デニズリ
+afyon → アフヨン
+nurs → ヌルス
+istanbul → イスタンブル
+ankara → アンカラ
+anadolu → アナトリア
+sam → ダマスカス
+harb i umumi → 世界大戦  ※Birinci: 第一次世界大戦
+heyet i vekile → 内閣
+beraet → 無罪判決
+hakim → 英明なる御方（ハキーム）  ※Hakîm (hikmet sahibi); Hâkim (hükmeden) ise 統治者・裁定者; mahkeme hâkimi 裁判官; felsefeci "hakîm/hükema" 哲人
+rahim → 慈愛深き御方（ラヒーム）
+kadir → 全能なる御方  ※Kadîr; Leyle-i Kadir ayrıdır
+ism i → 御名  ※İsm-i Rahman: 「慈悲あまねく御方」の御名
+hak → 真理・権利・正当  ※bağlama göre; ihkak-ı hak 権利の実現
+vucud → 存在  ※beden manasında 身体
+bismillahirrahmanirrahim → ビスミッラーヒッラフマーニッラヒーム（慈悲あまねく慈愛深きアッラーの御名によって）
+bereket → 祝福（バラカ）
+zevk → 内なる味わい（ザウク）  ※manevî
+tercuman → 代弁者  ※mecazî
+mazhar → 顕れの場
+ziya → 光輝  ※nur'dan ayrı
+mesreb → 流儀
+marifetullah → アッラーを知ること（マアリファトゥッラー）
+kabiliyet → 受容力
+meslek → 道筋  ※velayet mesleği
+nesir → ナスル（鷲）  ※hamele-i arş meleği
+yezdan → ヤズダーン
+futur → 倦怠
+idam i ebedi → 永遠の処刑
+sadaka → 施し（サダカ）
+hisset → 吝嗇
+deha → 天才的知性  ※kör, bir gözlü dehâ
+dustur → 規範
+fazilet → 徳
+tevfik → 御助け（タウフィーク）
+ihtira → 無からの創出（イフティラー）
+munavi feyzul kadir → ムナーウィー『ファイドゥル・カディール』
+acluni kesful hafa → アジュルーニー『カシュフル・ハファー』
+rica → 希望  ※İhtiyarlar Risalesi bölümü
+dellal → 触れ役  ※Kur'an dellâlı
+ashab i kehf → 洞窟の人々
+hassa → 特質  ※hayatın hâssaları
+tanzim → 秩序づけ  ※fiil-i tanzim
+mertebe → 位階  ※Lem'a-i Arabiye
+kull → 全体（クッル）
+kulli → 普遍なるもの（クッリー）
+cuzi → 個別なるもの（ジュズイー）
+camiiyet → 包括性
+takriz → 推賛の辞（タクリーズ）
+fikra → 小節（第六の小節）  ※Yirminci Mektub, İkinci Makam
+bari → 創り出し給う御方（バーリウ）
+zaruret → やむを得ぬ必要  ※fıkhî
+ahiret kardesi → 来世の兄弟
+vazife i fitriye → 天性に備わる務め
+el munavi feyzul kadir → ムナーウィー『ファイドゥル・カディール』
+vekil → 委ねられる御方（ワキール）  ※ni'mel vekil
+yedi kebair → 七つの大罪
+feyz → 霊的な恵み（ファイズ）
+muaraza → 対抗
+aziz → 威力並びなき御方（アズィーズ）  ※esmâ
+mevcud → 存在し給う御方（マウジュード）  ※isim
+kelime → 句（第一の句…第十一の句）  ※Yirminci Mektub'un onbir kelimesi
+sahsiyet → 人格
+varis → すべてを受け継ぎ給う御方（ワーリス）  ※ism-i İlahî
+marifet → 知（マアリファ）
+tasdik → 真実と認めること（タスディーク）  ※tasavvur mukabili
+asir → 一くだり（アシュル）
+niyaz → 懇願（ニヤーズ）
+riza → 満悦（リダー）  ※makam
+bedi → ベディー（比類なく斬新にして美しきもの）  ※Süryanice Celcelutiye'nin manası
+inayet i seba → 七つの恩顧
+munasebet → 結びつき  ※kelimeler/harfler arası
+muktezi → 要請する事由
+anarsistlik → 無政府主義
+seyyid → サイイド（預言者の子孫）  ※sıfat
+mecmua → 集成  ※Nur mecmuaları
+nokta → 『ヌクタ（点）』  ※risale adı
+habib → 愛されし者（ハビーブ）
+fazl → 恵み
+iltifat → 転換（イルティファート）  ※belâgatta gaybetten hitaba geçiş
+gayret → 峻厳さ（ガイラ）  ※İlahî izzet ve gayret
+suret → 様相  ※Onuncu Söz'deki On İki Suret
+meyve → 『果実の論考』  ※Risalesi
+hicab → 帳
+ikaz → 警醒  ※Yirmibirinci Söz'ün beş ikazı
+merhem → 膏薬
+mukellef → 責務を課された者（ムカッラフ）
+firak i dalle → 迷誤の諸派
+medar → 根拠  ※Birinci Medar
+lillah → リッラー（アッラーのために）
+kafi → すべてを満ち足らわせ給う御方  ※esmâ
+istiyak → 慕情
+sehamet i imaniye → 信仰の剛勇
+ukul → 諸々の知性体（ウクール）  ※felsefî akıllar
+itikad → 信条（イウティカード）  ※ilim mertebesi
+huda → 導き（フダー）  ※dehânın mukabili
+
+## Önceki bağlam (çevrilmeyecek)
+
+
+## BİRİMLER
+
+@@ 1 [başlık]
+BARLA LAHİKASI
+
+== 2 (tekrar; ÇEVRİLMEYECEK) Müellifi
+   → 著者
+
+== 3 (tekrar; ÇEVRİLMEYECEK) Bedîüzzaman Said Nursî
+   → ベディウッザマン・サイード・ヌルスィー
+
+@@ 4 [başlık]
+TAKDİM
+
+@@ 5
+Bu lâhika mektubları -ki "Yirmiyedinci Mektub'dur- Risale-i Nur'un ilk te'lifi ile başlayıp devam edegelmiştir. Risaleler Barla'da te'lif edilmeye başlanıp Isparta ve civarındaki kıymetdar talebeleri bu risaleleri okumak ve yazmak suretiyle istifade ve istifaza ettiklerinde hissiyatlarını, iştiyak ve ihtiramlarını bir şükran borcu olarak muhterem müellifi Hazret-i Üstad'a mektublarla takdim etmişler. Bazı müşkilâtlarının ve suallerinin halledilmesini rica etmişler; böylece hem Hazret-i Üstad'ın, hem talebelerin mektubları ile "Barla", "Kastamonu" ve "Emirdağ" lâhika mektubları vücuda gelmiştir.
+
+@@ 6
+Barla Lâhikaları:
+
+@@ 7
+Risale-i Nur'un Barla'da te'lif edildiği ve kalemle istinsah edilerek neşre başlandığından Eskişehir hapsi zamanına kadar olan devrede Nur'un ilk müştak talebelerinin, Nurların hemen te'lifi zamanında, ilk okuyup yazdıklarında duydukları samimî hissiyat, kalbî ve ruhî istifade ve istifazalarını dile getiren fıkralarını ve Hazret-i Üstad'ın da bazı mektublarını ihtiva etmektedir.
+
+@@ 8
+Kastamonu Lâhikaları ise:
+
+@@ 9
+Eskişehir hapsinden tahliyeden sonra Nur Müellifi Kastamonu'ya nefyedilmiş, Denizli hapsi zamanına kadar orada ikamete mecbur edilmiş; bu müddet zarfında Nur Müellifi Isparta'daki talebeleri ile daimî muhabere ederek Nurların hatt-ı Kur'an'la yazılıp çoğalması, neşri ve inkişafı ve eski yazı bilmeyen gençlerin istifadesi için de, Risale-i Nur Külliyatı'ndan bazı bahislerin daktilo ile çoğaltılması hususunda şedid alâka göstermiş ve Risale-i Nur'un mahiyeti, kıymeti, deruhde ettiği kudsî vazife-i imaniyesi ve mazhariyeti; hem talebelerinin tarz-ı hizmetleri, mütecaviz dinsizler karşısında sebat ve metanetleri ve ehl-i İslâm'ın birbiri ile muamelâtında takib edecekleri ihlaslı hareketleri gibi, dâhilî ve haricî bir çok mes'elelere temas etmiştir. Bu itibarla Kastamonu Lâhika mektubları bilhâssa yazıldığı zaman itibariyle de büyük ehemmiyet kesbeden bir devrin mahsulü olması ve birçok içtimaî mes'eleleri ve küllî imanî bir nazar-ı hakikatla mütalaa, mülahaza ve küllîleşmesi gibi cihetlerde büyük kıymeti haizdir.
+
+@@ 10
+Emirdağ Lâhika Mektubları, birinci kısmı:
+
+@@ 11
+15 Haziran 1944'de Denizli hapsinden beraet ile tahliyeden sonra Heyet-i Vekile kararıyla Emirdağı'nda ⟦P6⟧ ikamete memur edilen Risale-i Nur müellifi Said Nursî Hazretleri 1947 sonlarına kadar, yani üçüncü büyük hapis olan Afyon hapsine kadar Emirdağı'nda ikamet ettiği müddetçe Isparta, Kastamonu, İstanbul, Ankara ve Üniversite talebeleri ve Anadolu'da Nurların neşre başlandığı yerlerdeki talebelerine hizmete müteallik bazı mektub ve suallerine cevaben yazdığı mektublardır.
+
+== 12 (tekrar; ÇEVRİLMEYECEK) İkinci kısım ise:
+   → 第二の部類は、次のとおりである。
+
+@@ 13
+1948-1949 Afyon Cezaevi'nde yirmi ay mevkufen kalıp tahliyeden sonra tekrar Emirdağı'na avdet edip orada bir müddet kaldıktan sonra 1951 yılında Eskişehir'de iki ay ikameti müteakib, oradan da "Gençlik Rehberi" mahkemesi münasebetiyle iki defa İstanbul'a gelip üçer ay İstanbul'da kaldığı 1952-1953 tarihlerinde ve daha sonra yine Emirdağı'nda iken talebelerine yazdığı mektublar ve mahkemelere ve davalara temas eden mes'elelere dair müteaddid bahislerdir. 1953'ten sonra ikamet eylediği Isparta'da da arasıra yazdığı mektublar da vardır.
+
+@@ 14
+Eskişehir, Denizli ve Afyon Cezaevleri'nde iken hapisteki talebelerine yazdığı pek kıymetdar hapishane mektubları ise, yine müellif-i muhterem Hazret-i Üstad'ın neşrini tensibiyle Şualar Mecmuası'nda aynen neşredilmiştir. Bu lâhikalarda geçen talebelerin mektubları, Nurlardan aldıkları feyz-i iman, ihlas ve sadakatlarını, şehamet-i imaniyelerini ifade ile üstadlarına arzetmek ve teşekküratlarını bildirmekle bu zamanda zuhur eden bu ders-i Kur'aniyenin muhatabları olduklarını izhar ediyor. Ve Risale-i Nur'un hakkaniyetine ve Hazret-i Üstad'ın davasına birer şahid hükmünde bulunuyor.
+
+@@ 15
+Risale-i Nur'un te'lifi ve neşriyle beraber bu lâhika mektublarının zuhuru, devamı ve neşri, bizzât muhterem müellifi tarafından yapılması ve tensib edilmesi ve müteaddid mektublarda da bu lâhikaların kıymetini ifade buyurmaları ve nazara vermeleri, herhalde bu lâhikaların ehemmiyetini tebarüze kâfidir.
+
+@@ 16
+Evet Risale-i Nur'un te'lifi, zuhuru ve neşri ile beraber hizmet-i Nuriyenin ve ders-i Kur'aniyenin taliminde ve îfasında ve meslek-i Nuriyenin taallümünde ve uzun bir zamandaki hizmetin devamında vaki' olacak binler ahval ve hücuma maruz talebelerin cereyanlar karşısında sebat, metanet ve ihlasla hareketlerinde onlara yol gösterecek, hizmet-i Kur'aniyenin inkişafında sühulete medar olacak ikaz ve ihtarlara elbette ihtiyaç zarurîdir, kat'îdir, bedihîdir.
+
+@@ 17
+İşte Hazret-i Üstad'ın bu gibi şübhe götürmez hakikatlara ve mes'elelere isabetle parmak basıp dikkati çekmesi, talebelerini ikazda bulunması, elbette bu hizmet-i kudsiyenin ehemmiyeti iktizasındandır. Hem bu lâhikaların bir kısmı, ihtiyaca binaen yazılmış ve yazdırılmış ihtarlar olması ve aynı ihtiyacın her zaman tekerrürü melhuz bulunduğundan, daima müracaat olunacak hikmetleri ve düsturları muhtevidir. Nitekim yüzer vakıalar, hâdiseler ve mes'elelerde bu ihtiyaç, kendini göstermiştir.
+
+@@ 18
+Nurların birinci talebesi Hulusi Bey, Hazret-i Üstad'a arzettiği bir mektubunda "Dünyayı unutmak isteseniz başka hiçbir sebeb olmasa dahi, yalnız bu mübarek Sözler'le rabıta peyda eden insanların rica edecekleri izahatı vermek isteyecek ve cevabsız bırakmayacaksınız... Allah için sizi sevenlere ve sizden istizahta bulunanlara yazdığınız pek kıymetli yazılarla meclis-i ilmînizde takrir buyurduğunuz mütenevvi ve Sözler'e bile geçmeyen mesail, kat'iyyetle gösteriyorlar ki; ihtiyaç da, hizmet de bitmemiştir." demekte ve Nurların hizmetinde, ikaz, ihtar ve irşadlara ihtiyaç bulunacağını ifade etmektedir ki, ondan sonra zuhur eden ihtiyaca muvafık lâhikalar o mübarek zâtın isabetli sözünü teyid etmiştir.
+
+@@ 19
+Bu lâhikalarda görüleceği gibi, Nur Müellifi Aziz Üstadımız Risale-i Nur'un neşri, okunup yazılması gibi bizzât Nurlarla iştigale ehemmiyet vermekte, talebelerini daima teşvik etmektedir. Bunun lüzum ve hikmeti ise, şübhesiz izahtan vârestedir. Zira asrımızda kâinat fenleri ve maddî ilimler revaçta olup, yeni yetişen nesiller bu ilim ve fenleri okudukları; hem tabiiyyun ve maddiyyunun din ve maneviyat aleyhindeki neşriyatı; hem küfr-ü mutlak cereyanı ki, hiçbir din ve maneviyatı tanımayan ve Allah'a iman hakikatına karşı muaraza ederek dinsizliği neşreden, İslâmî fikri zedeleyen ve bütün beşeriyeti tehdid eden, yeni nesillere ve gençliğe imansızlık fikr-i küfrîsini aşılamak isteyen kitab, broşür, gazete gibi neşir vasıtalarının İslâm ve iman düşmanlarınca ön plâna alındığı böyle acib ve dehşetli bir zamanda elbette Risale-i Nur'a, okunmasına, neşredilmesine şiddetle ihtiyaç ve zaruret var.
+
+@@ 20
+Çünki Risale-i Nur, Kur'an-ı Hakîm'in bir mu'cize-i maneviyesi ve bu zamanın dinsizliğine karşı manevî atom bombası olarak solculuk cereyanlarının maneviyat-ı kalbiyeyi tahribine mukabil, maneviyat-ı kalbiyeyi tamir edip ferden ferda iman-ı tahkikîden gelen muazzam bir kuvvet ve kudrete istinadı okuyucuların kalblerine kazandırıyor. Ve bu vazifeyi de yine mukaddes Kur'anımızın ilham ve irşadıyla ve dersiyle îfa ediyor. Tefekkür-ü imanî dersiyle tabiiyyun ve maddiyyunun boğulduğu ⟦P8⟧ aynı mes'elelerde tevhid nurunu gösteriyor; iman hakikatlerini madde âleminden temsiller ve deliller göstererek izah ediyor. Liselerde, üniversitelerde okutulan ilim ve fenlerin aynı mes'elelerinde iman hakikatlerinin isbatını güneş zuhurunda gösteriyor. Bu gibi çok cihetlerle Risale-i Nur, bu zamanda ehl-i iman ve İslâm için ön plânda ele alınması îcabeden, ehl-i iman elinde manevî elmas bir kılınçtır. Asrın idrakine, zamanın tefehhümüne, anlayışına hitab eden, ihtiyaca en muvafık tarzı gösteren, ders veren ve doğrudan doğruya feyz ü ilham tarîkıyla âyetlerin yıldızlarından gelen ders-i Kur'anîdir, küllî marifetullah bürhanlarıdır.
+
+@@ 21
+Asrımızın efkârının anlayışına ve idrakine hitab edici mahiyeti ve Kur'an-ı Hakîm'in bu zamanın fehmine bir dersi olması noktasından Nur Risaleleri, bilhâssa bu memlekette büyük ehemmiyet kazanmıştır. Asırlarca Kur'an'a bayraktarlık yapan ve dünyayı diyanetiyle ışıklandıran bu necib millet, yine dünyaya örnek, ahlâk ve fazilette üstad olarak insanlığın geçirdiği müdhiş buhranlardan halas için çare-i necatı göstermektedir. Beşeriyeti dehşetli sadmelere uğratan, tehdid eden anarşiliğin ifsad ve tahribin yegâne çaresi ancak ve ancak İlahî, semavî bir dinin ezelî ve ebedî hakikatlarıdır, hakikat-ı İslâmiyettir. Risale-i Nur, hakikat-ı İslâmiye ve Kur'aniyeyi müsbet ve müdellel bir şekilde insanlığın nazar-ı tahkikine arz u ifade etmektedir.
+
+@@ 22
+Hem Nur Müellifi bir mektubunda "Dâhilde tarafgirane adavet ve münakaşalara vesile olan füruatı değil, belki bütün nev'-i beşerin en ehemmiyetli mes'elesi olan erkân-ı imaniyeyi ve beşerin medar-ı saadeti ve umum İslâm'ın esas ve rabıta-i uhuvveti bulunan Kur'anın hakaik-i imaniyesini bulmak ve muhtaçlara buldurmaya hayatımı vakfettim" demek suretiyle hizmet-i İslâmiyenin ve mesail-i diniyenin umumunu tazammun eden vüs'at ve câmiiyeti haiz bulunduğunu; dinî hizmetlerin her nev'ini teyid ve teşvik ettiğini ve bir cadde-i kübra-yı Kur'aniye olan Risale-i Nur dairesinin umum ehl-i iman ve İslâma şamil bulunduğunu ifade ediyor. Ve yine aynı mektubunda devamla "Hattâ değil Müslümanlarla, belki dindar Hristiyanlarla dahi dost olup adaveti bırakmağa çalışıyorum. Harb-i Umumî ve komünizm altındaki anarşistlik tehlike ve tahribatlarının lisan-ı haliyle "Dünya fânidir, firaklarla doludur. Ey insanlar adaveti bırakınız, Kur'an dersini dinleyip birleşiniz; yoksa sizi mahvedeceğiz." diye beyanıyla bu zamanın şartları ve îcabları karşısında tarz-ı hizmeti yine Kur'anın nuruyla göstererek hakîmane irşadın ve tevfik-i İlahiyeye muvafık hareketle isabetli hizmetin îfası gibi noktalardan Risale-i Nur'un lüzum ve ehemmiyetini tebarüz ettiriyor.
+
+@@ 23
+İşte Lâhika mektubları bu gibi hususlara da işaret ediyor. Değişen dünya hâdiseleri, geniş ve küllî mes'eleler ve şartlar altında isabetli hizmet-i Kur'aniyenin esaslarını ders veriyor.
+
+@@ 24
+Bedîüzzaman Said Nursî Hazretleri'nin Hizmetkârları
+
+@@ 25
+Tahirî, Zübeyr, Hüsnü Bayram, Mustafa Sungur, Bayram
+
+@@ 26
+(Haşiye): Barla Lâhikası evvelce hatt-ı Kur'an'la elyazması defterler halinde tertib ve tanzim edilmiş olup, bunlardan bazıları bizzât Hazret-i Üstadımız tarafından tashih edilmiştir.
+
+@@ 27
+Elimizde mevcud olan nüshalarda Hazret-i Üstad, tashihle beraber ehemmiyetlerine işareten de mektubların üzerine iki, üç, dört ve daha ziyade işaretler koymuşlardır.
+
+@@ 28
+Ayrıca Üstadımızın tensibiyle 1956'da İstanbul'da teksirle neşredilen ve baş tarafına Mektubat'tan "İnayet-i Seb'a"nın konulduğu küçük bir Barla Lâhikası dahi vardır ki; mezkûr elyazma nüshalardaki mektublar ve Emirdağı Lâhikalarından da birkaç mektub dâhil edilmiştir.
+
+@@ 29
+Şimdi neşredilen bu Barla Lâhikası; yukarıda zikredilen ve Hazret-i Üstadımızın tashihinden geçen elyazma nüshalar ve teksirle neşredilen kısım, esas alınarak hazırlanmıştır.
+
+@@ 30
+Umumiyetle elyazma nüshalardaki tertib ve tanzim birbirine muvafıktır. Hemen hemen aynı mektublar aynı sırayla birbirini takib etmektedirler.
+
+@@ 31
+Ancak son kısımlara doğru, elyazmalarda bulunmayan Hulusi ve Re'fet Ağabeyler gibi kıymetdar Nur erkânı talebelerine Hazret-i Üstadımızın yazdıkları hususî bir kısım mektubları dahi ehemmiyetlerine ve ihtiva ettikleri ilmî hakikatlarla, Nur'un ilk talebeleri olan o kıymetdar zâtların hürmetlerine binaen neşredilmiş bulunuyor. Bu hususa dair Emirdağ Lâhikası-I'de bir mektubda Hazret-i Üstadımız, bu mektubların neşrini temenni etmiş bulunmaktadırlar:
+
+@@ 32
+"Re'fet kardeş! Sen de çok safalar geldin ve Risale-i Nur yazısı ile meşguliyetin beni cidden sevindirdi. Hulusi ve Sabri gibi senin de suallerinin Risale-i Nur'da ehemmiyetli neticeleri ve tatlı meyveleri var. Senin yanında bulunan ve risalelerde kaydedilmeyen ilmî parçaları münasib yerlerde veya Lâhika'da yazarsınız."
+
+@@ 33
+(Yirmisekizinci Mektub'dan)
+
+== 34 (tekrar; ÇEVRİLMEYECEK) Yedinci Risale olan Yedinci Mes'ele
+   → 第七の論考である第七の問題
+
+== 35 (tekrar; ÇEVRİLMEYECEK) بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ 
+   → بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ［「慈悲あまねく慈愛深きアッラーの御名によって」］
+
+== 36 (tekrar; ÇEVRİLMEYECEK) قُلْ بِفَضْلِ اللّٰهِ وَبِرَحْمَتِهِ فَبِذٰلِكَ فَلْيَفْرَحُوا هُوَ خَيْرٌ مِمَّا يَجْمَعُونَ 
+   → قُلْ بِفَضْلِ اللّٰهِ وَبِرَحْمَتِه۪ فَبِذٰلِكَ فَلْيَفْرَحُوا هُوَ خَيْرٌ مِمَّا يَجْمَعُونَ［「言え、『アッラーの恩寵とその慈悲とによって、まさに…
+
+== 37 (tekrar; ÇEVRİLMEYECEK) Şu mes'ele "Yedi İşaret"tir.
+   → この問題は、「七つの示唆」から成る。
+
+== 38 (tekrar; ÇEVRİLMEYECEK) Evvelâ tahdis-i nimet suretinde birkaç sırr-ı inayeti izhar eden "Yedi Sebeb"i beyan ederiz:
+   → まず、授かった恵みを語り伝えることとして、恩顧の幾つかの秘義を明らかにする、「七つの理由」を述べよう。
+
+== 39 (tekrar; ÇEVRİLMEYECEK) Birinci Sebeb:
+   → 第一の理由：
+
+== 40 (tekrar; ÇEVRİLMEYECEK) Eski Harb-i Umumî'den evvel ve evâilinde, bir vakıa-i sadıkada görüyorum ki: Ararat Dağı denilen meşhur Ağrı Dağı'nın altındayım. Birden o dağ, müdhiş infilâk e…
+   → 先の世界大戦の前、そしてその初めのころ、私は、ある真実の幻視のうちに見た。アララト山と呼ばれる、名高いアール山の麓に、私はいる。突然、その山が、恐るべき大爆発を起こした。山々のような破片を、世界のあらゆる方角へと撒き散らした。その恐怖のなか…
+
+== 41 (tekrar; ÇEVRİLMEYECEK) Madem i'caz-ı Kur'anı bir derece beyan, Sözler'le oldu. Elbette o i'cazın hesabına geçen ve onun reşehatı ve berekâtı nev'inden olan hizmetimizdeki inayatı izha…
+   → クルアーンの奇跡性は、ある程度、『言葉集』によって述べ明かされた。そうである以上、その奇跡性の側に数えられるもの、その滴りと祝福との類いである、われわれの奉仕における諸々の恩顧を明らかにすることは、必ずや、その奇跡性への助けとなるのであり、…
+
+== 42 (tekrar; ÇEVRİLMEYECEK) İkinci Sebeb:
+   → 第二の原因
+
+== 43 (tekrar; ÇEVRİLMEYECEK) Madem Kur'an-ı Hakîm mürşidimizdir, üstadımızdır, imamımızdır, herbir âdâbda rehberimizdir; O, kendi kendini medhediyor. Biz de onun dersine ittibaan, onun tefs…
+   → 英知に満ちたクルアーンは、われわれの導師（ムルシド）であり、われわれの師であり、われわれのイマーム（先導者）であり、あらゆる作法において、われわれの道しるべである。そして、クルアーンは、みずからをみずから讃えている。そうである以上、われわれ…
+
+== 44 (tekrar; ÇEVRİLMEYECEK) Hem madem yazılan Sözler onun bir nevi tefsiridir ve o risalelerdeki hakaik, Kur'anın malıdır ve hakikatlarıdır. Ve madem Kur'an-ı Hakîm ekser surelerde, hususa…
+   → また、書かれた『言葉集』は、クルアーンの一種の解釈であり、それらの論考にある諸真理は、クルアーンの財産であり、クルアーンの真理である。そして、英知に満ちたクルアーンは、多くの章において、とりわけالٓرٰ［アリフ・ラーム・ラー（ユーヌス章1…
+
+== 45 (tekrar; ÇEVRİLMEYECEK) Üçüncü Sebeb:
+   → 第三の原因
+
+== 46 (tekrar; ÇEVRİLMEYECEK) Sözler hakkında tevazu suretinde demiyorum; belki bir hakikatı beyan etmek için derim ki: Sözler'deki hakaik ve kemalât, benim değil Kur'anındır ve Kur'andan te…
+   → 『言葉集』について、謙遜として言うのではない。むしろ、一つの真理を述べ明かすために、こう言うのである。『言葉集』にある諸真理と諸々の完全性とは、私のものではなく、クルアーンのものであり、クルアーンから滴り出たものである。現に、第十の言葉は、…
+
+== 47 (tekrar; ÇEVRİLMEYECEK) Dördüncü Sebeb:
+   → 第四の理由：
+
+== 48 (tekrar; ÇEVRİLMEYECEK) Bazan tevazu', küfran-ı nimeti istilzam ediyor; belki küfran-ı nimet olur. Bazan da tahdis-i nimet, iftihar olur. İkisi de zarardır. Bunun çare-i yegânesi ki; n…
+   → 時として、謙遜は、恩恵への忘恩を必然として伴う。いや、恩恵への忘恩そのものとなる。また時として、授かった恵みを語り伝えることが、自慢となる。どちらも害である。恩恵への忘恩も生ぜず、自慢ともならぬための唯一の方策は、こうである。諸々の美質と完…
+
+== 49 (tekrar; ÇEVRİLMEYECEK) İşte fahrden, küfrandan kurtulmak için demeli ki: "Evet ben güzelleştim, fakat güzellik libasındır ve dolayısıyla libası bana giydirenindir, benim değildir."
+   → さて、自慢からも忘恩からも免れるためには、こう言うべきである。「そうだ、私は美しくなった。しかし、その美しさは衣のものであり、したがって、その衣を私に着せた方のものであって、私のものではない」。
+
+== 50 (tekrar; ÇEVRİLMEYECEK) İşte bunun gibi, ben de sesim yetişse, bütün Küre-i Arz'a bağırarak derim ki: Sözler güzeldirler, hakikattırlar; fakat benim değildirler, Kur'an-ı Kerim'in haka…
+   → これと同じように、私もまた、もし声が届くならば、地球全体に向かって叫び、こう言おう。『言葉集』は美しい。真理である。しかし、それは私のものではない。⟦P370⟧尊きクルアーンの諸真理から輝き出た光線である。
+
+== 51 (tekrar; ÇEVRİLMEYECEK) وَ مَا مَدَحْتُ مُحَمَّدًا بِمَقَالَت۪ى ٭ وَ لٰكِنْ مَدَحْتُ مَقَالَت۪ى بِمُحَمَّدٍ  düsturuyla derim ki:
+
+== 52 (tekrar; ÇEVRİLMEYECEK) وَ مَا مَدَحْتُ الْقُرْاٰنَ بِكَلِمَات۪ى ٭ وَ لٰكِنْ مَدَحْتُ كَلِمَات۪ى بِالْقُرْاٰنِ yani: "Kur'anın hakaik-i i'cazını ben güzelleştiremedim, güzel gösteremed…
+   → وَ مَا مَدَحْتُ الْقُرْاٰنَ بِكَلِمَات۪ى ٭ وَ لٰكِنْ مَدَحْتُ كَلِمَات۪ى بِالْقُرْاٰنِ、すなわち、「クルアーンの奇跡性の諸真理を、私が美しくすることはでき…
+
+== 53 (tekrar; ÇEVRİLMEYECEK) Beşinci Sebeb:
+   → 第五の理由：
+
+== 54 (tekrar; ÇEVRİLMEYECEK) Çok zaman evvel bir ehl-i velayetten işittim ki; o zât, eski velilerin gaybî işaretlerinden istihrac etmiş ve kanaatı gelmiş ki: "Şark tarafından bir nur zuhur …
+   → ずっと以前、私は、ある聖者性（ワラーヤ）の徒から、こう聞いた。その人は、昔の聖者（ワリー）たちの残した不可視界（ガイブ）よりの示唆から読み取って、「東の方から一つの光が現れ、ビドア（後代の逸脱）の暗闇を散らすであろう」と確信するに至っていた…
+
+== 55 (tekrar; ÇEVRİLMEYECEK) Altıncı Sebeb:
+   → 第六の理由：
+
+== 56 (tekrar; ÇEVRİLMEYECEK) Sözler'in te'lifi vasıtasıyla Kur'ana hizmetimize bir mükâfat-ı âcile ve bir vasıta-i teşvik olan inayat-ı Rabbaniye, bir muvaffakıyettir. Muvaffakıyet ise, izh…
+   → 『言葉集』の著述を通じてわれわれがクルアーンに捧げる奉仕への、速やかなる報いであり、励ましの手立てでもある主の御恩顧の数々は、授けられた成功である。そして、授けられた成功は、表に示されるものである。もし成功の域を越えるならば、それはアッラー…
+
+== 57 (tekrar; ÇEVRİLMEYECEK) Yedinci Sebeb:
+   → 第七の理由：
+
+== 58 (tekrar; ÇEVRİLMEYECEK) Nev'-i insanın yüzde sekseni ehl-i tahkik değildir ki, hakikata nüfuz etsin ve hakikatı hakikat tanıyıp kabul etsin. Belki surete, hüsn-ü zanna binaen, makbul v…
+   → 人類の八割は究明の学徒ではないから、真理の奥へと踏み入り、真理を真理と認めて受け入れることができるわけではない。彼らはむしろ、外形と好意的な見方とに基づいて、世に認められ信頼されている人々から聞いた事柄を、模倣によって受け入れる。それどころ…
+
+== 59 (tekrar; ÇEVRİLMEYECEK) İşte geçmiş yedi esbaba binaen, küllî birkaç inayet-i Rabbaniyeye işaret edeceğiz.
+   → かくして、以上の七つの理由に基づき、主の包括的な御恩顧のいくつかを指し示すことにしよう。
+
+== 60 (tekrar; ÇEVRİLMEYECEK) Birinci İşaret:
+   → 第一の示唆
+
+== 61 (tekrar; ÇEVRİLMEYECEK) Yirmisekizinci Mektub'un Sekizinci Mes'elesinin Birinci Nüktesi'nde beyan edilmiştir ki, "tevafukat"tır. Ezcümle: Mu'cizat-ı Ahmediye Mektubatında, Üçüncü İşare…
+   → 第二十八の書簡の第八の問題の第一の機微において述べられているところであるが、それは「諸々の符合（タワーフク）」である。たとえば、『アフマドの奇跡』の書簡においては、その第三の示唆から第十八の示唆に至るまでの六十頁にわたって、ある写字生が、何…
+
+== 62 (tekrar; ÇEVRİLMEYECEK) İkinci İşaret:
+   → 第二の示唆
+
+== 63 (tekrar; ÇEVRİLMEYECEK) Hizmet-i Kur'aniyeye ait inayat-ı Rabbaniyenin ikincisi şudur ki: Cenab-ı Hak, benim gibi kalemsiz, yarım ümmi, diyar-ı gurbette, kimsesiz, ihtilattan men'edilm…
+   → クルアーンへの奉仕に関わる主の御恩顧の第二は、次のことである。至高なるアッラーは、筆も立たず、半ば読み書きを知らず、異郷にあって身寄りもなく、人との交わりを禁じられた境遇にある私のような者に、強力で、真剣で、誠実で、熱意にあふれ、献身的で、…
+
+== 64 (tekrar; ÇEVRİLMEYECEK) İşte ey kardeşlerim ve ey hizmet-i Kur'anda arkadaşlarım! Bir kal'ayı fetheden bir bölüğün çavuşuna bütün şerefi ve bütün ganîmeti vermek nasıl zulümdür, bir ha…
+   → されば、わが兄弟たちよ、クルアーンへの奉仕におけるわが仲間たちよ！　一つの城塞を攻め落とした中隊の軍曹に、すべての名誉とすべての戦利品とを与えることが、いかに不当であり、一つの過ちであることか。それと同じように、あなた方の精神的共同人格の力…
+
+== 65 (tekrar; ÇEVRİLMEYECEK) Üçüncü İşaret:
+   → 第三の示唆
+
+== 66 (tekrar; ÇEVRİLMEYECEK) Risale-i Nur eczaları, bütün mühim hakaik-i imaniye ve Kur'aniyeyi hattâ en muannide karşı dahi parlak bir surette ⟦P15⟧ isbatı, çok kuvvetli bir işaret-i gaybi…
+   → 『リサーレイ・ヌール』の諸篇が、信仰とクルアーンの重要な諸真理のすべてを、最も頑迷な者に対してさえ輝かしいかたちで証明していることは、きわめて強力な、不可視界よりの示唆であり、アッラーの御恩顧である。なぜなら、信仰とクルアーンの諸真理の中に…
+
+== 67 (tekrar; ÇEVRİLMEYECEK) Hem meselâ: Sırr-ı Kader ve cüz'-i ihtiyarînin halli için, koca Sa'd-ı Taftazanî gibi bir allâme; kırk-elli sahifede, meşhur Mukaddemat-ı İsna Aşer namıyla Telv…
+   → また、たとえば、定命（カダル）の秘義と限られた自由意志との問題を解くために、かの偉大なるタフターザーニーのような大碩学が、名高い「十二の前提」の名のもとに、『タルウィーフ』という書において四、五十頁を費やして、ようやく解き明かし、しかもただ…
+
+== 68 (tekrar; ÇEVRİLMEYECEK) Hem bütün ukûlü hayrette bırakan ve hiçbir felsefenin eliyle keşfedilemeyen ve sırr-ı hilkat-i âlem ve tılsım-ı kâinat denilen ve Kur'an-ı Azîmüşşan'ın i'cazıyl…
+   → また、あらゆる理性を驚嘆と戸惑いのうちに立ち尽くさせ、いかなる哲学の手によっても明らかにされえず、「世界創造の秘義」とも「万有の謎（ティルスム）」とも呼ばれ、いと偉大なるクルアーンの奇跡性によって解き明かされた、かの難題を解く鍵なる秘密と、…
+
+== 69 (tekrar; ÇEVRİLMEYECEK) Hem sırr-ı ehadiyet ile, şeriksiz vahdet-i rububiyeti; hem nihayetsiz kurbiyet-i İlahiye ile, nihayetsiz bu'diyetimiz olan hayretengiz hakikatları kemal-i vuzuh…
+   → また、独一性（アハディーヤ）の秘義とともに、同位者なき主性（ルブービーヤ）の一性を、さらに、アッラーの限りない近さとともに、われわれの限りない遠さを――これらの驚嘆すべき諸真理を、第十六の言葉と第三十二の言葉とは、完全なる明瞭さをもって説き…
+
+== 70 (tekrar; ÇEVRİLMEYECEK) Hem hakaik-i imaniye ve Kur'aniyede öyle bir genişlik var ki, en büyük zekâ-i beşerî ihata edemediği halde; benim gibi zihni müşevveş, vaziyeti perişan, müracaa…
+   → また、信仰とクルアーンの諸真理には、人間の最大の知性をもってしても包み込みえないほどの広がりがある。それにもかかわらず、私のように頭は混乱し、境遇は乱れ、参照すべき書もなく、苦しみのうちに、しかも急いで書く者において、それらの諸真理の圧倒的…
+
+== 71 (tekrar; ÇEVRİLMEYECEK) Dördüncü İşaret:
+   → 第四の示唆
+
+== 72 (tekrar; ÇEVRİLMEYECEK) Elli-altmış risaleler
+   → 五、六十に及ぶ論考は、
+
+== 73 (tekrar; ÇEVRİLMEYECEK) {(*): Şimdi 130'dur.} öyle bir tarzda ihsan edilmiş ki; değil benim gibi az düşünen ve zuhurata tebaiyet eden ve tedkike vakit bulamayan bir insanın; belki büyü…
+   → 〔原注：現在は百三十である。〕まことに次のような仕方で恵与されたものである。すなわち、私のように、考えることも少なく、心への現出に従うばかりで、精査する時間も見いだせない人間はもとより、大いなる知性の持ち主たちから成る精査の学徒の一団が力を…
+
+== 74 (tekrar; ÇEVRİLMEYECEK) İşte en uzak hakikatları, en yakın bir tarzda, en âmi bir adama ders verecek derecede; benim gibi Türkçesi az, sözleri muğlak, çoğu anlaşılmaz ve zahir hakikatl…
+   → さて、最も遠い諸真理を、最も身近なかたちで、最も平凡な人にさえ教え授けるほどの、この驚くべき平易さと説明の容易さとが、私のような者の手に現れた。トルコ語に乏しく、言葉は難解で、その大半は理解できず、明白な真理さえも難しくしてしまう、と古くか…
+
+== 75 (tekrar; ÇEVRİLMEYECEK) Beşinci İşaret:
+   → 第五の示唆
+
+== 76 (tekrar; ÇEVRİLMEYECEK) Risaleler umumiyetle pek çok intişar ettiği halde, en büyük âlimden tut, tâ en âmi adama kadar ve ehl-i kalb büyük bir veliden tut, tâ en muannid dinsiz bir fey…
+   → 諸論考は、総じてきわめて広く行き渡り、最も偉大な学者から最も平凡な人に至るまで、また、心の徒である偉大な聖者から、最も頑迷な無宗教の哲学者に至るまでの、あらゆる階層の人々と諸集団とが、それらの論考を目にし、読み、その一部の者はそこから平手打…
+
+== 77 (tekrar; ÇEVRİLMEYECEK) Evet ekser kardeşlerim ve yanımdaki umum arkadaşlarım ve müstensihler biliyorlar ki; Ondokuzuncu Mektub'un beş parçası, birkaç gün zarfında her gün iki-üç saatt…
+   → しかり、わが兄弟たちの大半も、私の傍らにいるすべての仲間たちも、写字生たちも、知っているとおり、第十九の書簡の五つの部分は、数日のうちに、日に二、三時間ずつ、合わせて十二時間で、いかなる書物にも当たることなく書かれた。それどころか、最も重要…
+
+== 78 (tekrar; ÇEVRİLMEYECEK) Hem hangi kitab olursa olsun, böyle hakaik-i İlahiyeden ve imaniyeden bahsetmiş ise, alâküllihal bir kısım mesaili, bir kısım insanlara zarar verir ve zarar ver…
+   → また、いかなる書であれ、このようにアッラーに関わる諸真理と信仰の諸真理とを論じたものであれば、必ずやその問題の一部は、一部の人々に害を与える。そして、害を与えるがゆえに、すべての問題がすべての人に向けて広められてきたわけではない。ところが、…
+
+== 79 (tekrar; ÇEVRİLMEYECEK) Altıncı İşaret:
+   → 第六の示唆
+
+== 80 (tekrar; ÇEVRİLMEYECEK) Şimdi bence kat'iyyet peyda etmiştir ki; ekser hayatım ihtiyar ve iktidarımın, şuur ve tedbirimin haricinde öyle bir tarzda geçmiş ve öyle garib bir surette ona…
+   → 今や、私にとって、次のことは確かなものとなった。私の生涯の大半は、私の意志と能力、意識と配慮の外で、ある仕方で過ぎてゆき、実に不思議なかたちでその流れを与えられてきた。それは、英知に満ちたクルアーンに奉仕することとなるこの種の諸論考を、結果…
+
+== 81 (tekrar; ÇEVRİLMEYECEK) Hem yazılan eserler, risaleler, -ekseriyet-i mutlakası- hariçten hiçbir sebeb gelmeyerek, ruhumdan tevellüd eden bir hacete binaen, âni ve def'î olarak ihsan ed…
+   → また、書かれた著作、諸論考は――その圧倒的大部分が――外からは何の原因も加わることなく、私の魂から生まれた一つの必要に基づいて、突如として、一挙に恵与されたものである。その後、幾人かの友人に見せると、彼らは、「これは、この時代の傷への薬です…
+
+== 82 (tekrar; ÇEVRİLMEYECEK) İşte ihtiyar ve şuurumun dairesi haricinde, mezkûr haletler ve sergüzeşt-i hayatım ve ulûmların enva'larındaki hilaf-ı âdet ihtiyarsız tetebbuatım; böyle bir ne…
+   → さて、私の意志と意識の圏外にある、上に述べた諸々のありさまと、わが生涯の遍歴と、諸学のさまざまな分野における、常ならぬ、意図せざる探究とが、このような聖なる結果へと行き着くための、アッラーの強力な御恩顧であり、主の恩賜であることについて、私…
+
+== 83 (tekrar; ÇEVRİLMEYECEK) Yedinci İşaret:
+   → 第七の示唆
+
+== 84 (tekrar; ÇEVRİLMEYECEK) Bu hizmetimiz zamanında, beş-altı sene zarfında, bilâ-mübalağa yüz eser-i ikram-ı İlahî ve inayet-i Rabbaniye ve keramet-i Kur'aniyeyi gözümüzle gördük. Bir kıs…
+   → われわれのこの奉仕の期間に、五、六年のうちに、誇張なしに百に及ぶ、アッラーの恩賜と主の御恩顧とクルアーンの奇瑞との跡を、われわれはこの目で見た。その一部は、第十六の書簡において示唆し、一部は、第二十六の書簡の第四の論題の「さまざまな問題」に…
+
+== 85 (tekrar; ÇEVRİLMEYECEK) Hem maişet hususunda o kadar şefkatle besleniyoruz ki; en küçük bir arzu-yu kalbimizi, bizi istihdam eden sahib-i inayet tatmin etmek için; fevkalme'mul bir sur…
+   → また、暮らしの糧のことにおいても、われわれはまことに深い慈愛をもって養われている。われわれを用いておられる、恩顧を賜う御方は、われわれの心の最も小さな望みをも満たすために、期待をはるかに越えたかたちで恵与してくださる。そのほかも同様である……
+
+== 86 (tekrar; ÇEVRİLMEYECEK) اَلْحَمْدُ لِلّٰهِ هٰذَا مِنْ فَضْلِ رَبّ۪ى 
+   → اَلْحَمْدُ لِلّٰهِ هٰذَا مِنْ فَضْلِ رَبّ۪ى［称讃はアッラーに属す。「これはわが主の恩恵によるものである」（蟻章27:40）］
+
+== 87 (tekrar; ÇEVRİLMEYECEK) سُبْحَانَكَ لَا عِلْمَ لَنَٓا اِلَّا مَا عَلَّمْتَنَٓا اِنَّكَ اَنْتَ الْعَل۪يمُ الْحَك۪يمُ 
+   → سُبْحَانَكَ لَا عِلْمَ لَنَٓا اِلَّا مَا عَلَّمْتَنَٓا اِنَّكَ اَنْتَ الْعَل۪يمُ الْحَك۪يمُ［「あなたに讃えあれ。あなたがわれらに教え給うたもののほか…
+
+== 88 (tekrar; ÇEVRİLMEYECEK) اَللّٰهُمَّ صَلِّ عَلٰى سَيِّدِنَا مُحَمَّدٍ صَلَاةً تَكُونُ لَكَ رِضَٓاءً وَ لِحَقِّه۪ اَدَٓاءً وَ عَلٰٓى اٰلِه۪ وَ صَحْبِه۪ وَ سَلِّمْ تَسْل۪يمًا كَث۪يرًا اٰم…
+
+== 90 (tekrar; ÇEVRİLMEYECEK) Mahrem bir suale cevabdır
+
+== 91 (tekrar; ÇEVRİLMEYECEK) [Şu sırr-ı inayet eskiden mahremce yazılmış, Ondördüncü Söz'ün âhirine ilhak edilmişti. Her nasılsa ekser müstensihler unutup yazmamışlardı. Demek münasib ve lâ…
+   → （この恩顧の秘義は、かつて内密に書かれ、第十四の言葉の末尾に付け加えられていた。ところが、どうしたわけか、大半の写字生は忘れて書き写さなかった。つまり、そのふさわしく適切な場所はここであったがゆえに、隠れたままになっていたのである。）
+
+== 92 (tekrar; ÇEVRİLMEYECEK) Benden sual ediyorsun:
+   → あなたは、私に問うている。
+
+== 93 (tekrar; ÇEVRİLMEYECEK) "Neden senin Kur'andan yazdığın Sözler'de bir kuvvet, bir tesir var ki, müfessirlerin ve âriflerin sözlerinde nâdiren bulunur. Bazan bir satırda, bir sahife kad…
+   → 「どうして、あなたがクルアーンから書いた『言葉集』には、啓典解釈の学者たちや知者（アーリフ）たちの言葉にはまれにしか見いだされない、力と影響力とがあるのか。時には、一行に一頁ほどの力があり、一頁に一冊の書ほどの影響力が見いだされるのだが」
+
+== 94 (tekrar; ÇEVRİLMEYECEK) Elcevab:
+   → 答：
+
+== 95 (tekrar; ÇEVRİLMEYECEK) -Güzel bir cevabdır- Şeref, i'caz-ı Kur'ana ait olduğundan ve bana ait olmadığından, bilâ-perva derim: Ekseriyet itibariyle öyledir. Çünki:
+   → ――見事な答えである――その誉れはクルアーンの奇跡性に属し、私に属するものではないから、はばかることなく言おう。大部分において、そのとおりである。なぜなら、書かれた『言葉集』は、思い描くことではなく、真実と認めること（タスディーク）である。…
+
+== 98 (tekrar; ÇEVRİLMEYECEK) Elhasıl: Yazılarımda ne kadar güzellik ve tesir bulunsa, ancak temsilât-ı Kur'aniyenin lemaatındandır. Benim hissem; yalnız şiddet-i ihtiyacımla talebdir ve gay…
+
+== 100 (tekrar; ÇEVRİLMEYECEK) بِاسْمِهِ وَاِنْ مِنْ شَيْءٍ اِلَّا يُسَبِّحُ بِحَمْدِه۪ 
+
+== 101 (tekrar; ÇEVRİLMEYECEK) Mukaddeme
+   → 序論
+
+@@ 102
+Hulusi Bey ve Sabri Efendi'nin mektublarında Risale-i Nur hakkındaki fıkralarının, bir mektub suretinde Risale-i Nur eczaları içinde idhal edilmesinin beş sebebi var:
+
+== 103 (tekrar; ÇEVRİLMEYECEK) Birincisi:
+   → 第一は、
+
+@@ 104
+Hulusi ise, âhirdeki Sözler'in ve ekser Mektubat'ın yazılmasına onun gayreti ve ciddiyeti en mühim sebeb olması... Ve Sabri'nin dahi Ondokuzuncu Mektub gibi bir sülüs-ü Mektubat'ın yazılmasına sebeb, onun samimî ve ciddî iştiyakı olmasıdır.
+
+== 105 (tekrar; ÇEVRİLMEYECEK) İkinci Sebeb:
+   → 第二の原因
+
+@@ 106
+Bu iki zât bilmiyorlardı ki; bir vakit şu fıkralar neşredilecek. Bilmedikleri için gayet samimî, tasannu'suz, hâlisane ve derece-i zevklerini ve o hakaika karşı şevklerini ifade etmek için, hususî bir surette yazmışlar. Onun için o takdiratları takriz nev'inden değil, doğrudan doğruya mübalağasız bir surette, gördükleri ve zevkettikleri hakikatı ifade etmeleridir.
+
+== 107 (tekrar; ÇEVRİLMEYECEK) Üçüncü Sebeb:
+   → 第三の原因
+
+@@ 108
+Bu iki zât hakikî talebelerimden ve ciddî arkadaşlarımdan... Ve hizmet-i Kur'an'da arkadaşlarım içinde talebelik ve kardeşlik ve arkadaşlığın üç hâssası var ki, bu iki zât üçünde de birinciliği kazanmışlar.
+
+@@ 109
+Birinci Hâssa:
+
+@@ 110
+Bana mensub her şeye malları gibi tesahub ediyorlar. Bir Söz yazılsa, kendileri yazmış ve te'lif etmiş gibi zevk alıyorlar, Allah'a şükrediyorlar. Âdeta cesedleri muhtelif, ruhları bir hükmünde hakikî manevî vereselerdir.
+
+@@ 111
+İkinci Hâssa:
+
+@@ 112
+Bütün makasıd-ı hayatiye içinde en büyük, en mühim maksadları, o nurlu Sözler vasıtasıyla Kur'an'a hizmet biliyorlar. Dünya hayatının netice-i hakikiyesinin ve dünyaya gelmekteki vazife-i fıtriyelerinin en mühimmi, hakaik-i imaniyeye hizmet olduğunu telakkileridir.
+
+@@ 113
+Üçüncü Hâssa:
+
+@@ 114
+Ben kendi nefsimde tecrübe ettiğim ve eczahane-i mukaddese-i Kur'aniyeden aldığım ilâçları, onlar da kendi yaralarını hissedip o ilâçları merhem suretinde tecrübe ediyorlar. Aynı hissiyatımla mütehassis oluyorlar. Ve ehl-i imanın imanlarını muhafaza etmek gayreti, en yüksek derecede taşımaları ve ehl-i imanın kalbine gelen şübehat ve evhamdan hasıl olan yaraları tedavi etmek iştiyakı, yüksek bir derece-i şefkatte hissetmeleridir.
+
+== 115 (tekrar; ÇEVRİLMEYECEK) Dördüncü Sebeb:
+   → 第四の理由：
+
+@@ 116
+Hulusi Bey benim yegâne manevî evlâdım ve medar-ı tesellim ve hakikî vârisim ve bir dehâ-yı nuranî sahibi olacağı muhtemel olan biraderzadem Abdurrahman'ın vefatından sonra, Hulusi aynen yerine geçip o merhumdan beklediğim hizmeti, onun gibi îfaya başlamasıyla.. ve ben onu görmeden epey zaman evvel Sözler'i yazarken, onun aynı vazifesiyle muvazzaf bir şahs-ı manevî bana muhatab olmuşçasına, ekseriyet-i mutlaka ile temsilâtım onun vazifesine ve mesleğine göre olmuştur. Demek oluyor ki, bu şahsı Cenab-ı Hak bana hizmet-i Kur'an ve imanda bir talebe, bir muin tayin etmiş. Ben de bilmeyerek onunla onu görmeden evvel konuşuyormuşum, ders veriyormuşum.
+
+@@ 117
+Sabri ise fıtraten bende mevcud has bir nişan var. Bütün gezdiğim yerde kimsede görmedim. Sabri'de aynı nişan-ı fıtrî var. Bütün talebelerim içinde, karabet-i nesliyeden daha ziyade bir karabet kendinde hissetmiş. Ve şu havalide en az ümid ettiğim ve o da geç uyandığı halde en ileri gittiği bir işarettir ki; o da bir Hulusi-i Sânidir, müntehabdır. Cenab-ı Hak tarafından bana talebe ve hizmet-i Kur'anda arkadaş tayin edilmiştir.
+
+== 118 (tekrar; ÇEVRİLMEYECEK) Beşinci Sebeb:
+   → 第五の理由：
+
+@@ 119
+Ben kendi şahsıma ait takdirat ve medhi kabul etmem. Çünki manen büyük zarar gördüm. Onun için şahsıma karşı takdirat, fahr u gurura medar olduğu için şiddetle nefret edip korkuyorum. Fakat Kur'an-ı Hakîm'in dellâlı ve hizmetkârı olmaklığım cihetinden ve o vazife-i kudsiye noktasında takdirat ve medih bana ait olmayıp, nurlu Sözler'e ve belki doğrudan doğruya hakaik-i imaniyeye ve esrar-ı Kur'aniyeye ait olduğu için onu müftehirane değil, Cenab-ı Hakk'a karşı müteşekkirane kabul ediyorum. İşte bu iki şahıs, bu hakikatı herkesten ziyade anladıkları için, onlar bilmeyerek vicdanlarının sevkiyle yazdıkları takdirat ve medihlerini, Risale-i Nur eczaları içinde dercedilmeye sebeb olmuştur.
+
+@@ 120
+Cenab-ı Hak bunların emsalini ziyade etsin ve onları da muvaffak etsin ve tarîk-ı haktan ayırmasın, âmîn.
+
+@@ 121
+⟦A1: اَللّٰهُمَّ وَفِّقْنَا وَ اِيَّاهُمَا وَ اَمْثَالَهُمَا مِنْ اِخْوَانِنَا لِخِدْمَةِ الْقُرْاٰنِ وَ اْلا۪يمَانِ كَمَا تُحِبُّ وَ تَرْضٰى بِحَقِّ مَنْ اَنْزَلْتَ عَلَيْهِ الْقُرْاٰنَ عَلَيْهِ اَفْضَلُ الصَّلَاةِ وَ اَتَمُّ التَّسْل۪يمَاتِ مَا اخْتَلَفَ الْمَلَوَانِ وَ مَا دَارَ الْقَمَرَانِ⟧ [Meali: Allahım, bizi ve bu ikisini ve kardeşlerimizden onların emsallerini, Kurân ve iman hizmetinde, Senin muhabbet ve rızanı celb edecek şekilde muvaffak et—kendisine Kurânı indirdiğin o zât hürmetine ki, gece gündüz değiştikçe ve güneş ve ay döndükçe salât ve selâmın en üstünü onun üzerine olsun.]
+
+== 122 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+@@ 123 [başlık]
+Yirmiyedinci Mektub ve Zeyilleri
+
+@@ 124
+Otuzüçüncü Söz'ün Yirmiyedinci Mektubudur ki: Mektubat-ün Nur'un birinci muhatabı olan Hulusi Bey'in hususî mektublarından Risalet-ün Nur hakkındaki takdiratını gösteren fıkralardır.
+
+@@ 125
+Yirmiyedinci Mektub'un ikinci kısmı olan "Zeyl"i dahi elhak bir Hulusi-i Sâni olan Sabri Efendi'nin Risalet-ün Nur hakkındaki takdiratını gösteren hususî mektublarındaki fıkralardır.
+
+@@ 126
+{(*): Üstadımız Yirmiyedinci Mektub'u ilk defa bu şekilde tensib buyurmuşlar, sonradan ikinci, üçüncü, dördüncü zeyiller eklemek suretiyle genişletmişlerdir. En son şeklinde ise; Kastamonu ve Emirdağ Lâhikaları da Üstadımız tarafından Yirmiyedinci Mektub'a idhal edilerek, Yirmiyedinci Mektub ikmal edilmiştir. Bu itibarla Hulusi Bey ve Sabri Efendi'nin mektubları, Yirmiyedinci Mektub'un başlangıcını teşkil etmiştir.}
+
+== 127 (tekrar; ÇEVRİLMEYECEK) بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ 
+   → بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ［「慈悲あまねく慈愛深きアッラーの御名によって」］
+
+== 128 (tekrar; ÇEVRİLMEYECEK) بِاسْمِهِ وَاِنْ مِنْ شَيْءٍ اِلَّا يُسَبِّحُ بِحَمْدِه۪ 
+
+@@ 129
+⟦A1: اَلسَّلَامُ عَلَيْكُمْ وَ رَحْمَةُ اللّٰهِ وَ بَرَكَاتُهُ بِعَدَدِ ذَرَّاتِ الْكَائِنَاتِ اَبَدًا⟧ [Meali: Allahın selâmı, rahmeti ve bereketi, kâinatın zerreleri adedince ebediyyen üzerinize olsun.]
+
+@@ 130
+(Hulusi'nin birinci fıkrasıdır)
+
+@@ 131
+Eyyühe-l Üstad-ül Muhterem!
+
+@@ 132
+Kendilerini fakir ve hakir görmekte zevk alan zevat-ı âliye gibi değil, belki olduğu gibi görünmek isteyen ve talebem, kardeşim, biraderzadem ünvanlarıyla taltif buyurduğunuz bendeniz, hakikatte manen düşkün bir vaziyette ve cidden duanıza muhtaç bir haldeyim. Serapa Nur olan Kur'an-ı Mu'ciz-ül Beyan'ın hak ve hakikatını, bu asır insanlarının bilhâssa fırak-ı dâllenin gözlerine sokacak derecede bazı Kur'an lemaatının zahir olmasına murad-ı İlahî taalluk etmiş ve bu emr-i mühimme felillahilhamd muhterem üstadımız vasıta olmuştur.
+
+@@ 133
+İşte hiç ender hiç olan bu talebenize de yine lütuf ve fazl ve inayet-i İlahî ile bu âlî memuriyetini îfa eden aziz ve muhterem hocasına ve Hazret-i Kur'an hesabına pek cüz'î bir hademelik yaptırılmıştır. Bundan dolayı ne kadar şükretsem azdır, fahre zerre kadar hakkım yoktur. Belki şu hademelikte yapmış olmaklığım muhtemel hatiat ve kusurattan dolayı afvımı niyaz ve istirham ediyorum. Fena şahsiyetimi tarif eylemekliğim gerçi manasızdır. Fakat mürasele ve mülâkatta bu bâbda pek çok büyük iltifatlarınızı gördüğümden mütehassıl hicab sevkiyle ufak bir tasdi'de bulundum.
+
+@@ 134
+Son iki mektubunuzda sual buyurulan hususa cevab vermekliğim ısrar ile emir buyuruldu.
+
+@@ 135
+⟦A1: سَمِعْنَا وَاَطَعْنَا⟧ [Meali: "İşittik ve itaat ettik." Bakara Sûresi, 2:285.]
+
+@@ 136
+Fakat bu ağır suale, acz u fakrın en ⟦P26⟧ müntehasında bulunan bu kardeşiniz hak ve hakikata muvafık ve mutabık bir cevab verebilmek için inayet ve kerem-i İlahî ve meded-i ruhaniyet-i Peygamberîye iltica eyledi. Şöyle ki:
+
+@@ 137
+Mübarek Sözler şübhesiz Kitab-ı Mübin'in nurlu lemaatıdır. İçinde izaha muhtaç yerler eksik olmamakla beraber küll halinde kusursuz ve noksansızdır. Beşerin her tabakası kendi fıtrî anlayışları nisbetinde hissemend ve faidemend olurlar. Şimdiye kadar tenkid olunmaması, her meslek ve mezheb ve meşreb ehline hoş gelmesi ve mülhidlerin dil uzatamayıp ebkem kalmaları, kanaatımızın sıhhatine delalet etmeğe kâfidirler.
+
+@@ 138
+Vazifenizin bitmediğine dair düşünebildiğim bürhanlar:
+
+== 139 (tekrar; ÇEVRİLMEYECEK) Evvelâ:
+   → 第一に、
+
+@@ 140
+Bid'atların çoğaldığı bir zamanda ülemanın sükût etmemeleri lâzım geldiğine dair beyan buyurulan hadîsteki emir ve zecr.
+
+== 141 (tekrar; ÇEVRİLMEYECEK) Sâniyen:
+   → 第二に、
+
+@@ 142
+Peygamberimizin ittibaına mükellef olduğunuzdan onlar gibi müddet-i hayatınızca vazifeye devam mecburiyeti olduğu.
+
+== 143 (tekrar; ÇEVRİLMEYECEK) Sâlisen:
+   → 第三に、
+
+@@ 144
+Madem bu hizmet münhasıran re'yinizle değil, istihdam olunuyorsunuz; nasıl Mübelliğ-i Kur'an, Fahr-i Cihan, Habib-i Yezdan Sallallahu Aleyhi ve Sellem Efendimiz Hazretleri bir gün ⟦A1: اَلْيَوْمَ اَكْمَلْتُ لَكُمْ د۪ينَكُمْ⟧ [Meali: "Bugün sizin dininizi kemâle erdirdim." Mâide Sûresi, 5:3.] ferman-ı celilini tebliğ buyurmakla aynı zamanda vazife-i risaletinin hitamına remzen işaret eylemişti. Muhterem Üstadın da hizmeti kâfi görülürse, bildirilir kanaatındayım.
+
+== 145 (tekrar; ÇEVRİLMEYECEK) Râbian:
+   → 第四に、
+
+@@ 146
+Sözler hakkında bugüne kadar sükût edilmesi ve tenkide cür'et edilmemesi, ilâ-nihaye bu hâlin devam edeceğine delil olamaz. Hâl-i hayatınızda muhtemel hücumlara evvelen ve bizzât zât-ı fâzılaneleri cevab vereceksiniz.
+
+== 147 (tekrar; ÇEVRİLMEYECEK) Hâmisen:
+   → 第五に、
+
+@@ 148
+Dünyayı unutmak isteseniz, başka hiçbir sebeb olmasa dahi yalnız bu mübarek Sözler'le rabıta peyda eden insanların rica edecekleri izahatı vermek isteyecek ve cevabsız bırakmayacaksınız.
+~~ (bu parçadaki @@ 18 ile kısmen aynı; ortak kısımların çevirisi aynı olsun)
+
+== 149 (tekrar; ÇEVRİLMEYECEK) Sâdisen:
+   → 第六に、
+
+@@ 150
+Allah için sizi sevenlere ve sizden istizahta bulunanlara yazdığınız pek kıymetli yazılarla meclis-i ilminizde takrir buyurduğunuz mütenevvi ve Sözler'e bile geçmeyen mesail kat'iyyetle gösteriyorlar ki; ihtiyaç da, hizmet de bitmemiştir.
+~~ (bu parçadaki @@ 18 ile kısmen aynı; ortak kısımların çevirisi aynı olsun)
+
+@@ 151
+Birkaç maruzat:
+
+@@ 152
+Nurlu Sözler'i cemaate okumak nasîb olduğu zamanlarda, bende bazı hissiyat hasıl oluyordu; şurada arza müsaadenizi rica edeceğim.
+
+== 153 (tekrar; ÇEVRİLMEYECEK) Evvelâ:
+   → 第一に、
+
+@@ 154
+Muhterem Üstadıma maruzatta bulunmak için kalemi elime aldığım zaman ruhumda büyük bir inkişaf hissediyor ve ihtiyarsız kalemim o andaki muvakkat duygularıma tercüman olduğunu görüyorum.
+
+== 155 (tekrar; ÇEVRİLMEYECEK) Sâniyen:
+   → 第二に、
+
+@@ 156
+Şöyle düşünüyordum; eğer yalnız adüvv-i ekber olan nefsin hilesinden ve cinn ü ins ve şeytanların mekrinden emin olayım diye herkes başını karanlığa çekse ve kendisi köşe-i nisyana çekilse veya çekilmek istese ve âlem-i insan ve âlem-i İslâm mühmel kalacak, kimsenin kimseye faidesi olmayacak bir zaman olsa; ben din kardeşlerime bu nurlu hakikatleri iblağ edeyim de Allah-u Zülcelal nasıl şe'n-i uluhiyetine yaraşırsa öyle muamele eylesin. Nefsimi düşünmekten kat'-ı nazar etmeyi yine o zamanlarda çok faideli görüyordum. Bundaki hikmet nedir?
+
+== 157 (tekrar; ÇEVRİLMEYECEK) Sâlisen:
+   → 第三に、
+
+@@ 158
+Esma-i hüsnadan Rahman ve Rahîm isimleri en a'zam mertebede olduklarından mı, yoksa başka sebeb ve hikmetle mi "Bismillahirrahmanirrahîm" kelimesi içine dâhil olmuşlardır? Bu da şu mektubu yazarken kalbime geldi, ben de soruyorum.
+
+@@ 159
+Aziz ve muhterem Üstadım, sizin vücudunuza yalnız bizler değil, bütün âlem-i İslâm muhtaçtır. Çünki mü'minlerin imanına kuvvet veren, gafilleri uyandıran, dalalete düşenlere râh-ı hidayeti gösteren, hükema-yı felasifeyi beht ü hayrette bırakan Kur'an-ı Mübin'den nebean ve lemaan eden o kudsî Sözler'in vücuduna vasıta oldunuz. Hemen Cenab-ı Erhamürrâhimîn aziz üstadımızı sıhhat ve âfiyette daim ve ümmet-i Muhammed üzere kaim buyursun, âmîn bihürmeti Seyyid-il Mürselîn.
+
+== 160 (tekrar; ÇEVRİLMEYECEK) Hulusi
+
+@@ 162
+Risale-i Nur mektublarından bu mektubunuzun bendeki tesirlerini hülâsaten arzedeyim:
+
+@@ 163
+Sıhhat ve âfiyetinizin devamı, şükrümü; bu gibi mesailin hallini isteyenlerin vücudu, ümidimi; nazarımda ilim sayılacak her şeyi sizden öğrendiğim için, bu vesile ile hakikat sahasındaki malûmatımı; hasb-el beşeriye fütur hasıl oluyorsa, şevkimi; hasta bir talebeniz olduğumdan Kur'an'ın eczahanesinden verdiğiniz bu ilâçlarınızla sıhhatimi, matbaha-i Kur'an'dan intihab buyurduğunuz bu gıdalarla bütün hâsselerimin kuvvetini, hayatın beş derecesini de talim, mevtin itibarî bir keyfiyet olduğunu tefhim, i'dam-ı ebedînin mutasavver olamayacağına kalbimi takvim buyurduktan sonra, Allah için muhabbetin her halde bu hayat derecelerinde de devam ederek hayat-ı bâkiyede bâki meyvesini vereceğini işaret buyurmakla müddet-i hayatımı nihayetsiz artırmağa sebeb olmuştur.
+
+@@ 164
+Risale-i Nur ile ihdâ buyurduğunuz dualar, zâten her gün sevgili Üstadı düşünmeğe kâfi gelmektedir. Kur'an'ın nihayetsiz füyuzatından, tükenmez hazinesinden inayet-i Hak'la edindiğiniz ve tebliğe me'zun olduğunuz manaları, cevherleri göstermekle, bildirmekle de bu bîçare ve müştak talebe ve kardeşinize sonuna kadar ders vermek istediğinizi izhar ediyorsunuz ki; bu suretle de ebeden ve teşekkürle gözümün önünden, hayalimden ayrılmamaklığınız temin edilmiş oluyor.
+
+== 165 (tekrar; ÇEVRİLMEYECEK) اَلْحَمْدُ لِلّٰهِ هٰذَا مِنْ فَضْلِ رَبّ۪ى 
+   → اَلْحَمْدُ لِلّٰهِ هٰذَا مِنْ فَضْلِ رَبّ۪ى［称讃はアッラーに属す。「これはわが主の恩恵によるものである」（蟻章27:40）］
+
+== 166 (tekrar; ÇEVRİLMEYECEK) Hulusi
+
+@@ 168
+Muvasalatımın ilk gecesi pederimin misafirlerine tahsis eylediği odaya devam eden zevata; mütevekkilen alallah, akşam ile yatsı arasında Risale-i Nur'u okumağa başladım.
+
+@@ 169
+Sevgili Üstadım! Evvelce arzettiğim vechile ben artık birşey için yaşadığımı zannediyorum. O da, üstadım olan dellâl-ı Kur'an'ın vazife-i memure-i maneviyesini îfada kendilerine pek cüz'î bir yardım ve Kur'an hesabına cüz'î bir hizmetkârlıktan ibarettir. Orada bulunduğunuz müddetçe Hazret-i Kur'an'dan hakikat-ı iman ve İslâm hesabına vaki' olacak istihrac ve tecelliyattan mahrum bırakılmamaklığımı hâssaten istirham ediyorum.
+
+@@ 170
+İnşâallah müstecab olan duanızla Allah-u Zülcelal, Risale-i Nur hizmetinde ümid ve arzu ettiğim neticeye vâsıl, merhum ve mağfur Abdurrahman gibi âhir nefeste iman ve tevfik ve saadet-i bâkiyede iki cihan serveri Nebiyy-i Ekremimiz Muhammeden-il Mustafa (Sallallahu Teâlâ Aleyhi ve Sellem) Efendimize ve siz muhterem üstadımın arkasında ve yakınında komşuluk vermek suretiyle âmâl-i hakikiyeye nâil buyurur.
+
+@@ 171
+Risale-i Nur gerçi zahiren sizin eserinizdir, fakat nasılki Kur'an-ı Mübin Allah'ın kelâmı iken Seyyid-i Kâinat, Eşref-i Mahlukat Efendimiz nâsa tebliğe vasıta olmuştur; siz de bu asırda yine o Furkan-ı Azîm'in nurlarından bugünün karmakarışık sarhoş insanlarına emr-i Hak'la hitab ediyorsunuz. Öyle ise; O Hakîm-i Rahîm, size bu eseri yaptırtan, o Nurları ayak altında bıraktırmaz. Elbette ve elbette fânilerden belki de hiç ümid edilmediklerden sahibler, hâfızlar, ikinci üçüncü hattâ onuncu derecede mübelliğler, naşirler halk buyurur itikadındayım.
+
+== 172 (tekrar; ÇEVRİLMEYECEK) Hulusi
+
+@@ 174
+Evet İslâmiyet gibi bir âlî tarîkatım, acz u fakrı Allah'a karşı bilmek gibi bir meşrebim, Seyyid-ül Mürselîn gibi bir rehberim, Kur'an-ı Azîmüşşan gibi bir mürşidim, bir dakikada mertebe-i velayete erişmek gibi ulvî bir netice almak mümkün olan askerlik gibi bir mesleğim var.
+
+@@ 175
+Üstadım bana ve dinleyen her zevi-l ukûle, "Tarîkat zamanı değil, imanı kurtarmak zamanıdır, beş vakit namazını hakkıyla eda et, namazın nihayetindeki tesbihleri yap, ittiba'-ı sünnet et, yedi kebairi işleme!" dersini vermiştir. Ben gerek bu derse, gerek Risalet-ün Nur ile verilen derslere, Kur'an'dan istinbat buyurarak gösterdiği hakikatlere karşı Allah'ın tevfikiyle can u dilden belî dedim, tasdik ettim. Ve bana böylece hakikat dersini veren bu zâta da ömrümde ilk defa olarak Üstad dedim. Hata etmedim, isabet ettim.
+
+== 176 (tekrar; ÇEVRİLMEYECEK) Hulusi
+
+@@ 178
+Bu kerre irsal buyurulan Mektubat-ün Nur zeyilleri, emsali gibi hoş, güzel ve bedî'dir. Eserlerin Nur ism-i azîminin tecellisi olduğuna, ihtiyaca ve hâl-i âleme göre yazdırıldığına bence asla şübhe ⟦P30⟧ kalmamıştır. Bunu küçük bir misal ile teyid etmek isterim. Mülhidler çok ileri gidiyorlar. Meselâ:...... ilâ âhir.
+
+@@ 179
+İşte bu ahmakların hezeyanına ve her nevi iğfallerine ve zahiren süslü lâflarına kanmayarak, iman ve itikadlarında sabit-kadem olmaları için erbab-ı imana kuvvet ve zümre-i tuğyana kahr u şiddetle ders-i ibret verecek pek münasebetli sözler, mevzubahis âsârda ayân-beyan görülmektedir.
+
+@@ 180
+Hayfâ ki, bu Nurlar şimdilik
+
+@@ 181
+{(Haşiye): Bundan otuzbeş sene evvel.} lihikmetin pek mahdud sahada ve ancak mü'minler içinde neşredilebilir.
+
+@@ 182
+⟦A1: اَلصَّبْرُ مِفْتَاحُ الْفَرَجِ ٭ اِنَّ اللّٰهَ مَعَ الصَّابِر۪ينَ⟧ [Meali: "Sabır, ferahlık ve genişliğin anahtarıdır." el-Münâvî, Feyzül-Kadîr, 6:298; Aclûnî, Keşfül-Hafâ, 2:21. "Şüphesiz ki Allah sabredenlerle beraberdir." Bakara Sûresi, 2:153.]
+
+== 183 (tekrar; ÇEVRİLMEYECEK) Hulusi
+
+@@ 185
+Otuzikinci Söz'ün Üçüncü Mevkıfını da Hakkı Efendi kardeşimizle merak ve dikkatle okuduk. Cidden çok âlî mefhumu var. Tavsife bu âcizin kudreti olsa, belki bu ikinci nokta için pek ziyade rahatsız etmeğe cesaret ederdim. Heyhat ki, diğer hususatta olduğu gibi, bunda da sıfr-ul yed bulunuyorum. Yalnız hulus ve safiyetle ve kısaca derim: Belki diğer bütün Sözler'in daha fevkinde parlayan bir necm-i nur-efşandır.
+
+@@ 186
+(Doktordan Mi'rac'ı nasıl bulduğunu sordum. Doktor Kemal der: "Eserin pek büyük kıymetini takdir etmek için İslâm olmağa bile lüzum yok, insan olmak kâfi." cevabını verdi.)
+
+== 187 (tekrar; ÇEVRİLMEYECEK) Hulusi
+
+@@ 189
+Bizler ki, elhamdülillahi teâlâ âhiret kardeşiniz, Kur'an hizmetinde âciz hizmetkârınız, esrar-ı Kur'aniyenin beyanında, eşşükrü lillahi teâlâ "Ashab-ı Kehf" gibi musahibiniziz. Liyakat ve kifayetimizin çok fevkinde mahza bir lütuf ve inayet-i Samedanî olarak talebeniz bulunuyoruz. Bundaki niam-ı Sübhaniyeye hamd ve şükürden âciz bulunuyoruz.
+
+== 190 (tekrar; ÇEVRİLMEYECEK) Hulusi
+
+@@ 192
+Otuzikinci Söz'ün Birinci Mevkıfını, Ramazan hediyesini ikmale muvaffak oldum. Tevfik-i Huda yoldaşım olursa diğerlerini de inşâallah emir buyurduğunuz müddette yazarım. Bu kadar kıymetli ve nurlu Sözler'in en hüsünlü hatt ile ve hattâ altun ile yazılması lâyık ve muktezi iken, hasb-el kader bu bîçare kardeşinizin perişan ve belki ancak okunabilir, hatalı hattı ile yazılması da, hamd ve şükrümü artırmağa vesile oluyor. Ve her vasıta ile aldığım meserretbahş selâm ve iltifatat-ı fâzılanelerinin ve her biri Risale-i Nur'a bir zeyl ve tefsir ve haşiye makamındaki cihandeğer emirname-i ârifanelerinden maddeten dûr bulunacağımdan dolayı çok müteessir olacağım.
+
+@@ 193
+Fakat manevî ciheti böyle düşünmüyorum ve nerede bulunursam bulunayım, inayet-i Bâri ile aldığım dersi dinletecek bir muhatab bulmağa çalışacak ve neşr-i hakikat yolunda acz u fakrıma bakmayarak, duanızla elimden gelen her çareye başvuracağım için müteselli oluyorum.
+
+@@ 194
+Yalnız, dünyevî vazifeler ile uğraşmak ise, fıtraten hoşlandığım ve hakaikına meclub olduğum nurlu Sözler'le iştigalime kısmen mani' oluyor. İşte buna müteessifim, fakat elimden bir şey gelmiyor. Her geçen gün dünyanın fena ve fâni yüzünü daha ziyade üryanlığıyla göstermekte ve bu hayatta bâki ve sermedî hayat için bir şey kazanılmadan geçen vakitlere teessür hasıl ettirmektedir. Sureten ayrıldığımıza o kadar müteessir değilim. Bilhâssa sevgili Üstadın son dersi, bu fâni dünyanın en zevkli halinden pek çok yukarı derecede bir bâki hayat olduğunu kat'iyyetle müjde etmektedir.
+
+== 195 (tekrar; ÇEVRİLMEYECEK) Hulusi
+
+@@ 197
+Gönül isterdi ki, o muazzam Sözler'e sönük yazılarımla biraz uzun cevab yazayım. Fakat buna muvaffak olamıyorum. Kabiliyetimin azlığı, istidadımın kısalığı, iktidarımın noksanlığıyla beraber uhdeme verilmiş olan birkaç maddî vazifelerin taht-ı tesirinde dimağım meşgul ve âdeta meşbu' olduğundan, o mübarek cevherlerinize mukabil âdi boncuk bile ibraz edemeyeceğim.
+
+## Sonraki bağlam (çevrilmeyecek)
+Biliyorsunuz ki, çok ifadelerimde sizi taklid ettiğim birinci sebebi, merbutiyet-i hâlisanemin; ikinci sebebi, kudret-i kalemiyemin kifayetsizliğidir. Fakat mübarek Yirmidördüncü Söz'de misali geçen ⟦P32⟧ fakir gibi, ben de derim: Ey sevgili Üstadım, eğer gücüm yetse, elimden gelse bütün o nurlu Söz
+Hulusi

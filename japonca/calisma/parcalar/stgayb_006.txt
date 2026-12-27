@@ -1,0 +1,595 @@
+# PARÇA stgayb_006 — Sikke-i Tasdik-i Gaybî (sayfa 146–162)
+
+## Terimler (bu parçada geçenler; bağlayıcı)
+cenab i hak → 至高なるアッラー  ※Cenab-ı Hak(k)
+mahbub → 愛される者  ※Mahbub-u Hakikî: 真に愛さるべき御方
+hafiz → 守護し給う御方  ※Allah'ın ismi Hafîz; hâfız (şahıs): クルアーン暗誦者; unvan 「ハーフズ・アリ」
+ferd → 無二なる御方（ファルド）  ※İsm-i Ferd
+tecelli → 顕現
+kemal → 完全性  ※kemal-i intizam: 完全なる秩序; kemalât: 諸々の完成・完全性
+kudret → 御力  ※insan/mahluk için 力
+hikmet → 叡智  ※felsefe/tabiî ilim manasında 哲学・学問; "hikmet-i beşeriye" 人間の哲学
+inayet i ilahiye → アッラーの御恩顧
+inayet → 恩顧
+ikram → 厚遇・恩賜  ※ikram-ı İlahî アッラーの恩賜
+lutuf → 恩恵
+rahmet → 慈悲
+sefkat → 慈愛
+izn i ilahi → アッラーのお許し
+emr i ilahi → アッラーの御命令
+kuran i hakim → 英知に満ちたクルアーン
+i caz → 奇跡性（イウジャーズ）  ※i'caz 模倣を許さぬ奇跡性; îcaz (kısalık) ise 簡潔さ
+mucize → 奇跡  ※mu'cizat 諸奇跡
+ayet → 御言葉（アーヤ）  ※Kur'an âyeti; kevnî delil manasında 徴; sayı verirken 節
+sure → 章  ※sure adı §7
+vahy → 啓示（ワフイ）
+ilham → 霊感（イルハーム）
+tefsir → 解釈（タフスィール）  ※eser için 注釈書
+resul i ekrem → 最も高貴なる使徒
+zat i ahmediye → アフマドの御方
+resul → 使徒
+risalet → 使徒性
+sahs i manevi → 精神的共同人格  ※bir şahıs hakkında 霊的人格
+al i beyt → 預言者家（アフル・アルバイト）
+hadis → ハディース
+seriat → シャリーア（聖法）
+evrad → 日課の唱念（ウィルド）
+dua → 祈願  ※du'a
+munacat → 密やかな祈願（ムナージャート）
+teslim → 帰順  ※silah/evrak teslimi vb. ise bağlama göre
+fikir → 思索・考え
+sukur → 感謝
+ubudiyet → しもべとしての務め（ウブーディーヤ）
+iman → 信仰（イーマーン）  ※parantez yalnız ilk geçişte
+hakikat → 真理  ※bir şeyin iç yüzü manasında 真実相・実相
+kafir → 不信仰者
+gaflet → 無自覚（ガフラ）  ※アッラーを忘れた状態
+gafil → 無自覚な者
+hasir → 復活（ハシュル）  ※haşr-i cismanî 肉体の復活, haşr-i a'zam 最大の復活
+hesab → 清算  ※âhiret hesabı
+cennet → 楽園  ※cennet-i a'lâ 至高の楽園, Firdevs フィルダウス
+melaike → 天使
+ecel → 定められた寿命（アジャル）
+gayb → 不可視（ガイブ）  ※gaybî 不可視界よりの
+dunya → 現世  ※yerküre/âlem manasında 世界
+fena → 消滅  ※kötü manasında 悪い; tasavvufta 滅却（ファナー）
+ebedi → 永遠の
+alem → 世界
+esbab → 諸原因  ※sebeb 原因
+tesaduf → 偶然
+muhal → 不可能  ※farz-ı muhal: 不可能を仮定するならば
+yakin → 確信  ※mekân/zaman yakınlığına dikkat
+vehhabi → ワッハーブ派
+ahirzaman → 終末の世
+nefs i emmare → 悪を命ずるナフス（ナフス・アンマーラ）
+nefis → ナフス（自我）  ※bölümde ilk geçişten sonra ナフス; "nefsinde/nefs-i emirde" gibi deyimlere dikkat
+enaniyet → 我執
+kalb → 心  ※organ ise 心臓
+ruh → 魂  ※霊魂; "Ruh-ul Kudüs" 聖なる霊
+akil → 理性
+sirr i → 秘義  ※latife olarak sır: 秘奥（スィッル）
+istidad → 素質
+acz → 無力  ※âciz 無力なる
+fakr → 貧しさ（欠乏）
+nokta i istinad → 拠り所
+ihlas → 至誠（イフラース）
+muhabbet → 愛
+hamiyet → 義侠心  ※hamiyet-i milliye 民族への義侠心, -diniye 宗教への義侠心
+musibet → 災厄
+bela → 試練・災い
+sabir → 忍耐
+kanaat → 足るを知ること  ※kanaat-ı kat'iye ise 確信
+nev i beser → 人類
+tarikat → タリーカ（スーフィー教団の道）
+ehl i tarikat → タリーカの徒
+velayet → 聖者性（ワラーヤ）
+veli → 聖者（ワリー）  ※evliya 聖者たち
+gavs i azam → 最大の救援者（ガウス・アーザム）  ※Abdülkadir Geylanî
+gavs → 救援者（ガウス）
+keramet → 聖者の奇瑞（カラーマ）
+keramet i gavsiye → ガウスの奇瑞
+murid → 弟子（ムリード）
+muceddid → 革新者（ムジャッディド）
+naksi → ナクシュバンディー  ※şah-ı nakşibend シャー・ナクシュバンド
+istigrak → 没入
+ebced → アブジャド数価
+cifir → ジフル（文字の数秘学）
+tevafuk → 符合（タワーフク）
+ihbar i gaybi → 不可視事の告知
+ehl i hakikat → 真理の徒
+ehl i dunya → 現世の徒
+risale i nur → 『リサーレイ・ヌール』  ※kitap külliyatı; 『』ile
+risalet un nur → 『リサーレトゥン・ヌール』
+nurlar → 『ヌール』の諸書  ※Risale-i Nur kasdediliyorsa; değilse 光
+risale → 論考
+risaleler → 諸論考
+bediuzzaman → ベディウッザマン  ※(時代の比類なき人)
+eski said → 旧サイード
+yeni said → 新サイード
+said → サイード
+ustad → 師  ※hitapta わが師よ／師; Üstadımız われらの師
+sozler → 『言葉集』  ※tek söz: 第〜の言葉
+soz → 言葉  ※Yirminci Söz: 第二十の言葉
+mektubat → 『書簡集』  ※mektubat-ı Samedaniye ise サマドなる御方の書簡
+mektub → 書簡  ※Yirminci Mektub: 第二十の書簡; sıradan mektup: 手紙
+isarat ul i caz → 『奇跡性の示唆』
+katre → 『雫（カトラ）』
+hizb ul kuran → 『ヒズブル・クルアーン』  ※"Kur'an'ın cemaati" manasında クルアーンの党
+virdi azam → 日課の唱念（ウィルド）
+hizmet i kuraniye → クルアーンへの奉仕
+hizmet → 奉仕
+husrev → フスレヴ
+hulusi → フルースィ
+sabri → サブリ
+refet → レフェト
+suleyman → スレイマン  ※peygamber/Kanuni: スライマーン／スレイマン1世
+hafiz ali → ハーフズ・アリ
+molla → モッラー
+bekir → ベキル
+galib → ガーリプ
+hakki → ハック
+seyh → シェイフ  ※Arap/klasik: シャイフ
+efendi → エフェンディ
+imam i rabbani → イマーム・ラッバーニー
+abdulkadir i geylani → アブドゥルカーディル・ジーラーニー
+sah i geylani → シャイフ・ジーラーニー
+mevlana celaleddin → マウラーナー・ジャラールッディーン・ルーミー
+mevlana → マウラーナー  ※Rumî
+buhari → ブハーリー
+muslim → ムスリム（ハディース学者）  ※Buharî ve Müslim: 『ブハーリー』『ムスリム』の両正伝集
+tirmizi → ティルミズィー
+adem → アーダム  ※aleyhisselâm; "adem" (yokluk) ise 無
+davud → ダーウード
+isa → イーサー
+van → ヴァン
+bitlis → ビトリス
+nurs → ヌルス
+istanbul → イスタンブル
+avrupa → ヨーロッパ
+asya → アジア
+rus → ロシア人  ※Rusya ロシア
+kurd → クルド人
+harb i umumi → 世界大戦  ※Birinci: 第一次世界大戦
+hurriyet → 自由  ※Hürriyetin ilanı/devri: 立憲自由（1908年）
+dar ul hikmet → イスラーム叡智院（ダールルヒクメ）
+mesihat i islamiye → イスラーム長老府
+seyhulislam → シェイヒュルイスラーム
+hakim → 英明なる御方（ハキーム）  ※Hakîm (hikmet sahibi); Hâkim (hükmeden) ise 統治者・裁定者; mahkeme hâkimi 裁判官; felsefeci "hakîm/hükema" 哲人
+latif → 精妙なる御方  ※Allah'ın ismi Latîf; sıfat ise 麗しい・精妙な
+hak → 真理・権利・正当  ※bağlama göre; ihkak-ı hak 権利の実現
+adem i → 〜の無・〜しないこと  ※adem-i kabul 受け入れないこと, kabul-ü adem 無を肯定すること
+bereket → 祝福（バラカ）
+dergah → 御許  ※-ı İlahî
+vesselam → 平安あれ（ワッサラーム）
+musned → 『ムスナド』
+mazhar → 顕れの場
+ziya → 光輝  ※nur'dan ayrı
+suluk → 霊的な旅路（スルーク）
+mesreb → 流儀
+kesret → 多
+meslek → 道筋  ※velayet mesleği
+masadak → （意味の）当てはまるもの
+fitne → 騒乱（フィトナ）  ※sahabe devri
+mucahede → 奮闘（ムジャーハダ）
+lillahilhamd → リッラーヒル・ハムド（称讃はアッラーにこそ属す）
+himmet → 霊的な助力（ヒンマ）  ※Gavs'ın himmeti
+hafiz halid → ハーフズ・ハーリド
+kaside → 頌詩（カスィーダ）
+hisset → 吝嗇
+malik → 所有し給う御方（マーリク）  ※ism-i İlahî
+dustur → 規範
+fena fi s seyh → シェイフのうちへの滅却
+fena fi r resul → 使徒のうちへの滅却
+hodfurusluk → 自己の売り込み
+zuhd → 禁欲（ズフド）
+fazilet → 徳
+isar → イーサール（他者を己に優先させること）
+tevfik → 御助け（タウフィーク）
+minare → 尖塔（ミナレット）
+varsova → ワルシャワ
+gavs i geylani → 救援者（ガウス）ジーラーニー
+futuh ul gayb → 『フトゥーフ・アル・ガイブ（不可視の開示）』
+van kalasi → ヴァンの城塞
+hamiyet i islamiye → イスラームの義侠心
+sadik → サードゥク  ※şahıs
+vehhab → 惜しみなく授け給う御方（ワッハーブ）
+mertebe → 位階  ※Lem'a-i Arabiye
+ferdiyet → 無二性（ファルディーヤ）
+kull → 全体（クッル）
+kulli → 普遍なるもの（クッリー）
+ahmed i faruki → アフマド・ファールーキー
+fikra → 小節（第六の小節）  ※Yirminci Mektub, İkinci Makam
+sultan ul evliya → 聖者たちの王者
+bida → ビドア（後代の逸脱）
+asire → 極微の瞬間（アーシラ）
+havl u kuvvet → 御威力と強さ
+tahdis i nimet → 授かった恵みを語り伝えること
+tecerrud → （物質からの）超脱  ※maddeden
+mudur → 行政長  ※nahiye müdürü
+mevzu → 捏造（マウドゥーウ）  ※hadis
+mevcud → 存在し給う御方（マウジュード）  ※isim
+intak i bilhak → 真理なる御方（アッラー）によって語らしめられること
+kelime → 句（第一の句…第十一の句）  ※Yirminci Mektub'un onbir kelimesi
+tesahhus → 個体としての姿
+tefeul → 吉兆を求めること（タファーウル）
+sadi i sirazi → サアディー・シーラーズィー
+mahbubiyet → 愛される者たること（マフブービーヤ）  ※ünvan
+muvaffakiyet → （授けられた）成功
+tasdik → 真実と認めること（タスディーク）  ※tasavvur mukabili
+asir → 一くだり（アシュル）
+varta → 陥穽
+niyaz → 懇願（ニヤーズ）
+silsile → 系譜（スィルスィラ）  ※tarîkat
+hulagu → フラグ
+munasebet → 結びつき  ※kelimeler/harfler arası
+seair → 標章  ※saltanat-ı rububiyetin
+tasavvur → 表象（タサウウル）  ※ilim mertebesi
+sedde → 重子音の符号（シャッダ）
+seyyid → サイイド（預言者の子孫）  ※sıfat
+mecmua → 集成  ※Nur mecmuaları
+niyet → 意図（ニーヤ）
+nokta → 『ヌクタ（点）』  ※risale adı
+makam → 語りの場  ※belâgat
+fazl → 恵み
+nazm → 構成（ナズム）  ※Kur'an nazmı
+edeb → 礼節（アダブ）
+gayret → 峻厳さ（ガイラ）  ※İlahî izzet ve gayret
+imtisal → 命令への服従
+suret → 様相  ※Onuncu Söz'deki On İki Suret
+ikaz → 警醒  ※Yirmibirinci Söz'ün beş ikazı
+mukellef → 責務を課された者（ムカッラフ）
+kulliyet → 全体に及ぶこと  ※mantık
+bulbul → 夜鳴鳥（ナイチンゲール）
+selamet → 健全さ  ※kelâmda
+medar → 根拠  ※Birinci Medar
+hale → ハレー彗星  ※kuyruklu yıldız
+lillah → リッラー（アッラーのために）
+kafi → すべてを満ち足らわせ給う御方  ※esmâ
+huda → 導き（フダー）  ※dehânın mukabili
+
+## Önceki bağlam (çevrilmeyecek)
+Rüşdü, Hüsrev
+Said kendi söylüyor:
+
+## BİRİMLER
+
+@@ 973
+Hazret-i Şeyh-i Geylanî, hizmet-i Kur'aniyeye nazar-ı dikkati celbetmek ve o hizmet-i Kur'aniye âhirzamanda dağ gibi büyük bir hâdise olduğuna işaret için, kerametkârane şu hizmette istidad ve liyakatımın pek fevkinde bulunması ve fedakâr, çalışkan kardeşlerimle çalıştığımıza fazilet noktasından değil, belki sebkatiyet noktasından ismimi bir derece göstermesi beni epey zamandır düşündürüyordu. Acaba bunun izharında manevî bir zarar bana terettüb eder, bir gurur, bir hodfüruşluk getirir diye sekiz-on senedir tevakkuf ettim. Bugünlerde izhara bir ihtar hissettim.
+
+@@ 974
+Hem kalbime geldi ki: Hazret-i Şeyh bana bir pâye vermedi. Belki Said isminde bir müridim mühim bir hizmette bulunacak, fitne ve belalardan izn-i İlahî ile ve Şeyh'in duasıyla ve himmetiyle mahfuz kalacak.
+
+@@ 975
+Hem uzak yerde taşlar görünmez, dağlar görünür. Demek sekiz yüz sene bir mesafede görünen, hizmet-i Kur'aniyenin şâhikasıdır; yoksa Said gibi karıncalar değil. Madem bu keramet-i Gavsiyeyi ilân ve izharından, Kur'an şakirdlerinin ve hizmetkârlarının şevki artıyor, elbette arkalarında Şeyh-i Geylanî gibi kahramanlar kahramanı zâtlar himmet ve dualarıyla ve izn-i İlahî ile himaye ettiklerini bilseler, şevk ve gayretleri daha artar.
+
+== 976 (tekrar; ÇEVRİLMEYECEK) Elhasıl:
+   → 要するに
+
+@@ 977
+Bunu, kardeşlerimi fazla şevke ve ziyade gayrete getirmek için izhar ettim. Eğer kusur etmiş isem, Cenab-ı Hak afvetsin.
+
+@@ 978
+⟦A1: اِنَّمَا الْاَعْمَالُ بِالنِّيَّاتِ⟧ [Meali: "Ameller niyetlere göredir." Buharî, Bedül-Vahy:1, İman: 41, Nikâh: 5, Talâk: 11, Menâkıbul-Ensâr: 45, Itk: 6, Eymân: 23, Hıyel: 1; Müslim, İmâra: 155; Ebû Dâvud, Talâk: 11; Tirmizî, Fedâilül-Cihâd: 16; Neseî, Tahâret: 59, Talâk: 24, Eymân: 19; İbn-iMâce, Zühd: 26; Müsned, 1:25, 43.] .........
+
+@@ 979
+⟦A1: فَيَا مُنْشِدًا نَظْم۪ى⟧ fıkrasında dahi Hazret-i Şeyh'in (R.A.) muhatabı şübhesiz Bedîüzzaman Molla Said'dir (R.A.).
+
+== 980 (tekrar; ÇEVRİLMEYECEK) Elhasıl:
+   → 要するに
+
+@@ 981
+Şu acib kasidesinin âhirindeki şu beş beyitte beş kelime, medar-ı nazar-ı Şeyh ve mahall-i hitab-ı Gavsî'dir. Ve o beş kelime ise, ⟦A1: لِمُر۪يد۪ى وَ مُر۪يد۪ى وَ مُنْشِدًا وَ قَادِر۪ى وَ سَع۪يدًا⟧ lafızlarıdır.
+
+@@ 982
+Said'in dahi iki lakabı olan "Nursî", "El-Kürdî"; iki ismi "Molla Said", "Bedîüzzaman" bu beş kelimede bulunur. Hazret-i Gavs'ın medar-ı teveccüh ve hitabı olan şu beş kelimesinde, aşikâr bir surette, mezkûr iki isim ve lakab, ilm-i cifir kaidesinde makam-ı ebced ile görünmesi şübhe bırakmıyor ki, Hazret-i Şeyh kasidesinin âhirinde onunla konuşuyor, ona teselli verip teşci' ediyor.
+
+@@ 983
+⟦A1: وَالْعَاقِبَةُ لِلْمُتَّق۪ينَ⟧ [Meali: "Akıbet, Allahın emir ve yasaklarına karşı gelmekten sakınanlarındır." Kasas Sûresi, 28:83.] sırrıyla muvaffakıyetine teminat veriyor.
+
+== 984 (sonra çevrilecek, ATLA) لَا يَعْلَمُ الْغَيْبَ اِلَّا اللّٰهُ ٭ وَاللّٰهُ اَعْلَمُ بِالصَّوَابِ…
+
+@@ 985
+⟦A1: فَيَا مُنْشِدًا نَظْم۪ى⟧ fıkrasında, ⟦A2: نَظْم۪ى⟧ kelimesi, makam-ı ebcedîsi bin (1000) olup;
+
+@@ 986
+⟦A1: رِسَالَةُ النُّورِ⟧ [Meali: Risaletün-Nurun eczâlarını yazmak için harcadığınız zaman dakikalarının âşireleri sayısınca, Allahın selâmı, rahmeti ve bereketi üzerinize olsun] iki farkla, ⟦A2: رَسَٓائِلُ كِتَابِ النُّورِ⟧ un (iki medde sayılmazsa ve şedde de lâm sayılsa) makam-ı ebcedîsi yine bindir. Demek ⟦A3: فَيَا مُنْشِدًا نَظْم۪ى فَقُلْهُ وَلَا تَخَفْ⟧ fıkrasının meal-i gaybîsi şudur ki:
+
+@@ 987
+⟦A1: يَا مُؤَلِّفَ رِسَالَةِ النُّورِ جَاهِدْ بِهَا فَقُلْ وَلَا تَخَفْ⟧ [Meali: Ey Risaletün-Nurun müellifi, mücahede et, korkma sözlerini söyle!] yani "Korkma, sözlerini söyle, neşrine çalış."
+
+== 988 (tekrar; ÇEVRİLMEYECEK) وَالْعِلْمُ عِنْدَ اللّٰهِ 
+   → وَالْعِلْمُ عِنْدَ اللّٰهِ［知はアッラーの御許にある］
+
+@@ 989
+Amma ⟦A1: فَقُلْهُ وَلَا تَخَفْ⟧ [Meali: Onu söyle! Korkma!] fıkrasında şâyan-ı hayret bir tevafuk var ki: İlm-i Cifir kaidesiyle makam-ı ebcedîsi bin üçyüz otuziki (1332) eder. Şu halde ⟦A2: يَا مُنْشِدًا نَظْم۪ى فَقُلْهُ وَلَا تَخَفْ⟧ meal-i gaybîsi "Yâ Risalet-ün Nur ve Sözler sahibi! Bana bak. Gafil davranma! Bin üçyüz otuzikide mücahedeye başla; Sözleri korkma yaz, söyle!" Filhakika Said (R.A.) Hürriyetten sonra az bir zamanda mücahedesinde tevakkuf etmiş ise, bin üçyüz otuzikide İşarat-ül İ'caz'ı te'lif ile beraber Eski Said'den sıyrılmak niyet edip, Yeni Said suretinde bütün kuvvetiyle mücahede-i maneviyeye başlayıp, iki-üç sene sonra ⟦P148⟧ da Dâr-ül Hikmet-il İslâmiye'de bir-iki sene Hazret-i Gavs-ı Geylanî'nin şu vasiyetini ve emrini imtisal ederek envâr-ı Kur'aniyeyi neşretmiş. Lillahilhamd, şimdiye kadar devam ediyor.
+
+@@ 990
+Bu şâyan-ı hayret fıkrada cây-ı dikkat şu nokta var ki; Hazret-i Gavs, doğrudan doğruya altıncı asırdan şu asrımıza bakıyor. O altıncı asrın âhirlerinde Hülâgu felâketi gibi feci', dehşetli meşhur fitnenin çok elîm ve feci' ve kuburdaki emvatı ağlattıracak derecede dehşetli bir nev'i, şu ondördüncü asırda bulunuyor. Bu iki asır birbirine tevafuk ediyor ki, Hazret-i Şeyh ondan buna bakıyor.
+
+== 991 (tekrar; ÇEVRİLMEYECEK) Risale-i Nur talebeleri namına
+
+@@ 992
+Re'fet, Hüsrev, Hâfız Ali, Sabri
+
+@@ 994
+Şu Keramet-i Gavsiye münasebetiyle üç nokta beyan edilecek:
+
+== 995 (tekrar; ÇEVRİLMEYECEK) Birinci Nokta:
+   → 第一の論点
+
+@@ 996
+Hazret-i Gavs'ın kasidesinin başında bu beş satırdan evvel, acib, pek garib, çok belig, nazdarane tahdis-i nimet suretinde bir dava-yı iftiharkârane ifade eden iki sahifelik kasidesindeki hârika davasına delil olarak bir keramet-i bahireyi âdeta mu'cizeye yakın bir hârikayı göstermek lâzım geliyordu. İşte o akılları hayrette bırakan mertebeye lâyık olduğunu gösterir bir keramet izhar etti ki; sekizyüz sene bir mesafede Cenab-ı Hakk'ın izniyle, i'lamıyla zamanımızı tafsilatıyla görür tarzında, bizim gibi âciz, zaîf talebelerine ders verip teşvik eder. İşte Hazret-i Gavs'ın davasına bu ihbar-ı gaybîsi en bahir bürhan olduğu gibi, Risale-i Nur'un eczalarının hakkaniyet ve ulviyetine bir hüccet-i katıa hükmündedir. Evet Hazret-i Şeyh, bu kasidesiyle Sözler'in hakkaniyetini imza ediyor.
+
+== 997 (tekrar; ÇEVRİLMEYECEK) İkinci Nokta:
+   → 第二の論点
+
+@@ 998
+Ehl-i tarîkat ve hakikatça müttefekun aleyh bir esas var ki: Tarîk-ı Hak'ta sülûk eden bir insan, nefs-i emmaresinin enaniyetini ve serkeşliğini kırmak için lâzım gelir ki; nazarını nefsinden kaldırıp şeyhine hasr-ı nazar ede ede tâ fena fi-ş şeyh hükmüne gelir. "Ben" dediği vakit, şeyhinin hissiyatiyle konuşur ve hâkeza.. tâ fena fi-r resul, fena fillaha kadar gider. Meselâ: Nasılki gayet fedakâr ve sadık bir hizmetkâr, bir yaver, efendisinin hissiyatıyla güya kendisi kendisinin efendisidir ve padişahıdır gibi konuşur. "Ben böyle istiyorum" der; yani "Benim seyyidim, üstadım, sultanım böyle istiyor." Çünki kendini unutmuş, yalnız onu düşünüyor. "Böyle emrediyor" der. Öyle de Gavs-ı Geylanî, o hârika kasidesinin tazammun ettiği ezvak-ı fevkalâde, Hazret-i Şeyh'in sırr-ı azîm-i Ehl-i Beyt'in irsiyetiyle Âl-i Beyt'in şahs-ı manevîsinin makamı noktasında ve Zât-ı Ahmediye Aleyhissalâtü Vesselâm'ın verasetiyle Hakikat-ı Muhammediyyesinde (A.S.M.) kendini gördüğü gibi, fena-yı mutlak ile Cenab-ı Hakk'ın tecelli-i zâtîsine mazhariyet noktasında, kasidesinde o sözleri söylemiş. Onun gibi olmayan ve o makama yetişmeyen onu söyleyemez; söylese mes'uldür.
+
+@@ 999
+Hazret-i Şeyh veraset-i mutlaka noktasında, Resul-i Ekrem Aleyhissalâtü Vesselâm'ın kadem-i mübarekini omuzunda gördüğü için, kendi kademini evliyanın omuzuna o sırdan bırakıyor. Kasidesinde zahir görünen temeddüh ve iftihar değil, belki tahdis-i nimet ve âlî bir şükürdür. Yalnız bu kadar var ki, muhibbiyet makamı olan makam-ı niyazdan mahbubiyet makamı olan nazdarlık makamına çıkmış. Yani tarîk-ı acz ve fakrdan, meşreb-i aşk ve istiğraka girmiş. Ve kendine olan niam-ı azîme-i İlahiyeyi yâdedip, bihakkın müftehirane şükretmiştir.
+
+== 1000 (tekrar; ÇEVRİLMEYECEK) Üçüncü Nokta:
+   → 第三の論点：
+
+@@ 1001
+Keramet, mu'cize gibi Cenab-ı Hakk'ın fiilidir, hediyesidir, ihsanıdır ve ikramıdır; beşerin fiili değildir. O keramete mazhar olan zât ise bazan biliyor, bazan bilmiyor -vukuundan sonra bilir-. Keramete mazhariyetini kabl-el vuku' bilen ve ikram-ı İlahîye ihtiyarıyla tevfik-i hareket eden kısım, eğer enaniyetten bütün bütün tecerrüd etmiş ise ve Hazret-i Gavs gibi kudsiyet kesbetmiş ise, Cenab-ı Hakk'ın izniyle, o kerametin her tarafını bilerek kendisi sahib çıkar, bilir ve bildirir. Fakat bununla beraber, madem o keramet ikramdır; bütün tafsilatıyla keramet sahibine de meşhud olmak lâzım değildir. Bu sırra binaen Hazret-i Şeyh i'lam-ı Rabbanî ve izn-i İlahî ile bu asrı görmüş ve hizmet-i Kur'aniyenin etrafında bizleri müşahede edip nazar-ı şefkatiyle bakmış. O beş satır, sırf bir keramet ve intak-ı bilhak ve bir ikram-ı İlahî ve veraset-i Nebeviye itibariyle zuhur ettiğinden; mu'cizevari, kudret-i beşer fevkinde bir şekil almış. Sun'î, irade-i Şeyh ile olduğu değildir. Çünki intaktır. Ruh-u kudsîsi hissetmiş, görmüş. İrade ve ihtiyar yetişemiyor. Akıl ise ruhun harekâtını ihata edemez. Lisan, ne kadar aklın dekaik-ı tasavvuratının tercümesinde âciz ise, ihtiyar dahi ruhun dekaik-ı harekâtının derkinde o derece âcizdir.
+
+@@ 1002
+Hazret-i Gavs, o derece yüksek bir mertebeye mâlik ve o derece hârika bir keramete mazhardır ki, kâfirlerin bir kısmı demiş: "Biz İslâmiyeti kabul edemiyoruz; fakat Abdülkadir-i Geylanî'yi de inkâr edemiyoruz." Hem evliyayı inkâr eden Vehhabî'nin müfrit kısmı dahi, Hazret-i Şeyh'i inkâr edemiyorlar. Evliya onun derece-i celaletine yetişmediği, bütün ehl-i tarîkatça teslim edilmiştir.
+
+@@ 1003
+İşte böyle güneş gibi bir mu'cize-i Muhammediye (Aleyhissalâtü Vesselâm), yüksek ve sönmez bir bârika-i İslâmiyet olan bir zât-ı ⟦P151⟧ nuranînin gayb-aşina nazarıyla asrımızı görüp, böyle bir keramet izharıyla teselli verip teşci' etmek şe'nindendir. Acaba hiç mümkün müdür ki; "Sultan-ül Evliya" makamını ihraz etmiş ve hamiyet-i İslâmiye ile zamanındaki padişahları titretmiş ve kuvve-i kudsiye ile mazi ve müstakbeli hazır gibi izn-i İlahî ile görmüş ve mematında dahi hayatındaki gibi daimî tasarrufu bulunduğu tasdik edilmiş olan bir kahraman-ı velayet, bu asrımıza ve bu asır içindeki kemal-i acz ve za'f ile Kur'anın hizmetinde çalışan ve insafsız düşmanların hücumuna maruz ve teselli ve temine muhtaç bîçare Kur'anın hâdimlerine ve talebelerine lâkayd kalabilir mi? Hiç mümkün müdür ki, bizimle münasebetdar olmasın? Sekiz, dokuz, belki onbeş kuvvetli delilden kat'-ı nazar, edna bir işaret kelâmında bulunsa, bize baktığına delalet eder; hafî bir işaret etse kâfidir. Çünki makam iktiza ediyor, mutabık-ı mukteza-yı haldir ve münasebet kavîdir.
+
+@@ 1004
+Ey benimle beraber Hazret-i Şeyh'in teveccüh ve duasına mazhar kardeşlerim! Şu üstadımız, bizi istikbalde adem zulümatı içinde düşünüp bizimle meşgul olurken, biz o mazide mevcud ve nur perdeleri içinde üstadımızı ve üstadımızın üstadı ve ceddi olan Fahr-ül Âlemîn Aleyhissalâtü Vesselâm Efendimizin teveccühlerinden gaflet etmek, onlara istinad etmemek lâyık mıdır? Madem onlar bizi düşünüyorlar; biz de bütün kuvvet ve ruhumuzla onlara itimad edip ve emirlerine bilâ kayd u şart itaat etmeliyiz.
+
+@@ 1005
+Ehl-i dünyanın telsiz telgraf ve telefonları şarktan garba gittiği gibi, işte ehl-i hakikatın da maziden, dokuzyüz sene mesafe-i azîmeden müstakbele böyle manevî telefonları işleyebilir ve manevî teleskopları görebilir. Malûmdur ki zaîf emareler içtima' ettikçe kuvvet bulur, delil hükmüne geçer. İncecik ipler, içtima' ettikçe kopmaz halat olur. Küllî umumî kayıdlar, içtima' ettikçe hususiyet peyda edip taayyün eder. Bu sırra binaen, Hazret-i Şeyh'in bu beş satırında sekiz-dokuz kuvvetli işaretin içtimaında hiç şekk ve şübhe bırakmadı ki; Hazret-i Şeyh, şimdiki Kur'an-ı Hakîm'in şakirdlerine biiznillah üstadlık ediyor, bihavlillah şefkati altında himaye ediyor.
+
+@@ 1006
+Cem'-i kutbiyet ve ferdiyet ve gavsiyet
+
+@@ 1007
+İle üç sütun üzerine durur
+
+@@ 1008
+Râyet-i ulviyet-i şeyh-i hakkanîdir hitab-ı Abdülkadir
+
+@@ 1009
+İlham-ı Huda, kitab-ı Abdülkadir
+
+@@ 1010
+Bâz-ül eşheb ferd-i ferîd-i deveran
+
+@@ 1011
+Gavs-ı A'zam Cenab-ı Abdülkadir.
+
+== 1012 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+== 1014 (tekrar; ÇEVRİLMEYECEK) Risale-i Nur şakirdlerinin bir fıkrasıdır
+   → 『リサーレイ・ヌール』の学徒たちのうち
+
+== 1015 (tekrar; ÇEVRİLMEYECEK) وَكُنْ قَادِرِىَّ الْوَقْتِ لِلّٰهِ مُخْلِصًا ٭ تَعِيشُ سَع۪يدًا صَادِقًا بِمُحَبَّت۪ى 
+
+@@ 1016
+İlm-i cifir ile manası:
+
+@@ 1017
+"Ey Said! Sen, zamanın Abdülkadir'i ol, ihlas-ı tâmmı kazan, fakrınla beraber maişetini düşünme, nâstan minnet alma, ismin "Said" olduğu gibi maişette de mes'ud olacaksın! Muhabbetimde sadık olduğundan ve ihlasa çalıştığından, Hulusi gibi muhlis talebeler ve yardımcılar ve Süleyman, Bekir gibi sadık hizmetkârlar ve Sabri gibi tam takdir edici ve ciddî müştak talebeler size verilmiş." Evet lillahilhamd, Gavs'ın sarahat derecesinde ihbar ettiği hal vuku' bulmuştur. Gavs-ı A'zam, "Said" namıyla tesmiye ettiği müridinin tarihçe-i hayatında en mühim noktaları beyan etmekle beraber, İlm-i Cifir esrarıyla sekiz-dokuz cihette Said'in başına parmağını basıyor. Beyitlerin mana-yı zahirîsi ile maânî-i cifriyesi birbirine çok yakın olmakla, dokuz vecihteki işaretler birbirini teyid ettiğinden sarahat derecesine çıkmış.
+
+== 1018 (tekrar; ÇEVRİLMEYECEK) اَنَا لِمُر۪يد۪ى حَافِظًا مَا يَخَافُهُ ٭ وَاَحْرُسُهُ ف۪ى كُلِّ شَرٍّ وَ فِتْنَةٍ
+
+== 1019 (tekrar; ÇEVRİLMEYECEK) İlm-i cifir ile manası:
+
+@@ 1020
+"Ondördüncü asırda "El-Kürdî" lakabıyla yâdedilen Molla Said, benim müridimdir. O fitne ve bela asrının her şer ve fitnesinden, Allah'ın izniyle ve havl-ü kuvvetiyle onun muhafızıyım."
+
+@@ 1021
+Evet Hürriyetten yirmi-otuz sene sonraya kadar, yirmi fitne-i azîme içinde fevkalâde bir surette Gavs'ın o müridi mahfuz kalmıştır. Korktuğu şer ve mehalikten bir hıfz-ı gaybî ile kurtulmuştur.
+
+== 1022 (tekrar; ÇEVRİLMEYECEK) مُر۪يد۪ى اِذَا مَا كَانَ شَرْقًا وَ مَغْرِبًا ٭ اَغِثْهُ اِذَا مَا سَارَ ف۪ى اَىِّ بَلْدَةٍ 
+
+== 1023 (tekrar; ÇEVRİLMEYECEK) İlm-i cifir ile manası:
+
+@@ 1024
+"O Gavs'ın müridi olan Said-ül Kürdî, Rusya'da esaretle Asya'nın şark-ı şimalîsinde ve ehl-i bid'anın eliyle Asya'nın garbına nefyolunarak kaldığı mikdarca ve Sibirya taraflarından firar edip fevkalâde çok bilâdı seyr ü seyahat etmeğe mecbur olduğu zaman, Allah'ın izniyle, havl ü kuvvet-i Rabbanî ile ona imdad etmişim ve istimdadına yetişmişim." Evet Hazret-i Gavs'ın müridi ünvanıyla irade ettiği Said (R.A.), üç sene esaretle Asya'nın şark-ı şimalîsinde mehalik içinde mahfuz kalıp, üç-dört aylık mesafeyi firar suretiyle kat'ederek çok şehirleri gezip Gavs'ın dediği gibi mahfuz kalmıştır.
+
+== 1025 (tekrar; ÇEVRİLMEYECEK) فَيَا مُنْشِدًا نَظْم۪ى فَقُلْهُ وَلَا تَخَفْ ٭ فَاِنَّكَ مَحْرُوسٌ بِعَيْنِ الْعِنَايَةِ
+
+@@ 1026
+İlm-i Cifirle manası:
+
+@@ 1027
+Bedîüzzaman Molla Said namıyla yâdolunan ve evrad-ı muntazamasını okuyan müridine der ki: "Benim nazmımı, yani meslek ve meşrebimi ve mücahedatımı gösteren makalâtımı söyle. Yani nazmımdan murad, senin Risalelerin ve Sözlerin ve Mektubatındır.
+
+@@ 1028
+⟦A1: فَقُلْهُ وَ لَا تَخَفْ⟧ [Meali: Onu söyle! Korkma!]
+
+@@ 1029
+Bin üçyüz otuzikide (1332) o Sözler ile mücahedeye başla. Sen inayet-i İlahiyenin hıfzındasın."
+
+@@ 1030
+Evet
+
+@@ 1031
+⟦A1: مُنْشِدًا⟧
+
+@@ 1032
+İlm-i Cifirle "Molla Said"i gösterdiği gibi;
+
+@@ 1033
+⟦A1: نَظْم۪ى , ظ⟧ ile Risalet-ün Nur'u gösterir ve ⟦A2: مِى⟧ ile hem Mektubat'ı hem ⟦A3: كَلِمَاتُ سَع۪يدِ الْكُرْد۪ى⟧ gösterir. "Kelimat" Sözler demektir.
+
+@@ 1034
+⟦A1: فَقُلْهُ وَ لَا تَخَفْ⟧ [Meali: Onu söyle! Korkma!] bin üçyüz otuzikiyi (1332) gösterir. O tarih, mebde-i cihadıdır. O tarihte İşarat-ül İ'caz Tefsirinin neşriyle mücahedeye başlamış.
+
+@@ 1036
+Keramet-i Gaybiye-i Gavsiye'nin işaratını teyid eden üç remiz:
+
+== 1037 (tekrar; ÇEVRİLMEYECEK) Birinci Remiz:
+   → 第一の暗示
+
+@@ 1038
+⟦A1: اَنَا لِمُر۪يد۪ى حَافِظًا⟧ [Meali: Allahın izniyle ve havl-i kuvvetiyle müridimin muhafızıyım.]
+
+@@ 1039
+İlm-i Cifir itibariyle, makam-ı ebcedî hesabıyla, bin üçyüz otuzaltıyı (1336) gösterir. Demek Hazret-i Gavs, bu tarihte istikbalde gelecek müridini emr-i İlahî ile muhafaza edecek diyor. Evet bu bîçare Said dahi diyor: Nev'-i beşere gelen en büyük bir musibet Harb-i Umumî hengâmında, çok tehlikelere maruz kaldım. Hazret-i Gavs'ın gösterdiği arabî tarihte veya az evvel, hârika bir surette kurtuldum. Hattâ bir defa, bir dakikada üç gülle öldürecek yere mukabil bana isabet ettiği halde tesir etmediler. Bitlis'in sukutunda, bir mikdar talebelerimle Rus askerlerinin bir taburu içine düştük. Bizi sardılar, her tarafta el ele ateş edildi. Dört tanesi müstesna, bütün arkadaşlarım şehid olduktan sonra, taburun dört sıralarını yardık; yine onların içinde bir yere girdik. Onlar üstümüzde, etrafımızda sesimizi, öksürüğümüzü işittikleri halde bizi görmüyordular. Otuz saat, o halde çamur içinde, ben yaralı iken hıfz-ı İlahî ile istirahat-ı kalb içinde muhafaza edildim.
+
+@@ 1040
+Bunun gibi müteaddid tehlikede Hazret-i Gavs'ın gösterdiği tarih-i arabî itibariyle, hakikaten bir hıfz-ı İlahî içinde bulunduğumu hissediyordum. Demek Cenab-ı Hak o kudsî üstadımı, bir melaike-i sıyanet gibi bana muhafız kılmış.
+
+@@ 1041
+İşte bu ⟦A1: اَنَا لِمُر۪يد۪ى حَافِظًا⟧ [Meali: Allahın izniyle ve havl-i kuvvetiyle müridimin muhafızıyım.] fıkrası, bu fakirin mühim sergüzeştlerine işaret ettiği gibi, bu fakirin etrafında hizmet-i Kur'aniye işinde ⟦P155⟧ toplanan arkadaşlarından dokuz talebesini "Hâfız" ismiyle işaret ediyor.
+
+@@ 1042
+⟦A1: وَاَحْرُسُهُ ف۪ى كُلِّ شَرٍّ وَ فِتْنَةٍ⟧ [Meali: O fitne ve belâ asrının her şer ve fitnesinden, Allahın izniyle ve havl-i kuvvetiyle onun muhafızıyım.] fıkrasında iki hüküm var. Biri şerden, diğeri fitnedendir. Demek ikincisi ⟦A2: اَحْرُسُهُ ف۪ى كُلِّ فِتْنَةٍ⟧ [Meali: O fitne ve belâ asrının her şer ve fitnesinden, Allahın izniyle onu korurum.] ve bu cümle ⟦A3: كُلِّ⟧ [Meali: Her, hep] deki şedde sayılmazsa bin üçyüz kırkdört (1344) eder. Evet, bu tarihten şimdiye kadar çok fitne-i mühimmeden, bir himayet-i gaybî ile mahfuz kaldığımı "tahdîsen linni'me" ilân ediyorum.
+
+== 1043 (tekrar; ÇEVRİLMEYECEK) İkinci Remiz:
+   → 第二の暗示
+
+@@ 1044
+⟦A1: مُر۪يد۪ى اِذَا مَا كَانَ شَرْقًا وَ مَغْرِبًا ٭ اَغِثْهُ اِذَا مَا سَارَ ف۪ى اَىِّ بَلْدَةٍ⟧ [Meali: Doğuda, batıda ve hangi beldede olursa olsun, Allahın izniyle ve kuvvetiyle müridimin imdadına yetişirim.] fıkrasında bahsettiği ve konuştuğu müridi ise, şarka esareten gittiği tarihi gösterdiği gibi, garba nefy olduğu tarihi de gösterir. Şöyle ki:
+
+@@ 1045
+Şu fıkranın hakikî tabiri ⟦A1: اِذَا مَا كَانَ مُر۪يد۪ى اَس۪يرًا ف۪ى شَرْقٍ⟧ [Meali: Müridim, şarkta (doğuda, Rusyada) esarette olduğu zaman…] oluyor. Demek zaman-ı esaret ⟦A2: مَا كَانَ مُر۪يد۪ى اَس۪يرًا ف۪ى شَرْقٍ⟧ [Meali: Müridim, şarkta (doğuda, Rusyada) esarette olduğu zaman…] de çıkıyor. Ve bin üçyüz otuzyedi (1337) ediyor. İşte bu fakir, o tarih-i arabîde Rus esaretinde, tek başımla Petrograd'dan bir ay şimal-i şark tarafından firar edip, çok enva'-ı mehalik varken, Rusça bilmediğim halde, bir muhafaza-i gaybiye altında pek çok bilâdı seyr ü seyahat ettim. Tâ Varşova, Avusturya tarîkiyle İstanbul'a gelip uzun bir daire-i arzda seyahat ettim. Hazret-i Gavs'ın dediği gibi, o esaret-i şarkıye ve o seyr-i bilâd-ı kesîre içinde izn-i İlahî ile istigaseme meded görüyordum. Demek izn-i İlahî ile Hazret-i Gavs, melek gibi bu vazifeyi duasıyla yapmış.
+
+@@ 1046
+Amma ⟦A1: مَا كَانَ مَغْرِبًا⟧ [Meali: Batıda iken.] kaydı, tarih-i arabî olarak bin üçyüz ellibir (1351) ⟦P156⟧ meşhur Rumi tarihiyle iki sene fark var. İşte -Hazret-i Gavs'ın dediği gibi- bu fakir, tarih-i Arabî ile bin üçyüz ellibirde (1351), şeair-i İslâm içinde mühim tahavvülât zamanında bütün kuvvetimle şeairin muhafazasına hizmetle mükellef olduğum halde, o manevî herc ü mercdeki fırtınalar bizi sarsmadı.
+
+@@ 1047
+Hem ⟦A1: مَغْرِبًا⟧ [Meali: Batı.] kelimesi, âhirdeki tenvin ile beraber bin ikiyüz doksaniki (1292) eder ki, bu fakirin dünyaya gelmesinden bir sene evvel veyahut rahm-ı maderdeki tarihe işaretle beraber, ⟦A2: كَانَ مَغْرِبًا⟧ bin üçyüz ondört (1314) eder. Bin üçyüz ondört senelerinde mevzu-u bahis olan müridi, mühim vartadan kurtulmasına Gavs (R.A.) işaret ediyor, onun imdadına yetiştim diyor. Hayatta olan eski talebelerim biliyorlar ki; bin üçyüz ondört, bin üçyüz onbeş-onaltı senelerinde, Van kal'ası ki, iki minare yüksekliğinde sırf dağ gibi bir taştan ibarettir, eskiden kalma oda gibi bir in kapısına gidiyorduk. Ayağımdan kunduralar kaydı, iki ayağım birden kaydı. Tehlike yüzde yüz... Başkaca nokta-i istinad kalmadığı halde, büyük bir istinada basmış gibi üç metrelik bir kavisle o mağaranın kapısına atılmışım. Hem ben, hem beraberimdeki orada hazır arkadaşlarım, ecel gelmediği için sırf bir hıfz-ı İlahî, hârika bir imdad-ı gaybî telakki ettik.
+
+@@ 1048
+İşte Hazret-i Gavs, madem bu kasidesinde sergüzeşt-i hayatımın mühim noktalarına işaret ediyor; elbette bu acib ve en tehlikeli bir sergüzeşt-i hayatıma şu cümlesiyle işaret ediyor denilebilir.
+
+== 1049 (tekrar; ÇEVRİLMEYECEK) Elhasıl:
+   → 要するに
+
+@@ 1050
+Hazret-i Gavs'ın mezkûr kelimatları, bu fakirin tarih-i hayatımda geçen en mühim noktaları manasıyla ifade ettikleri gibi, hesab-ı ebced makamıyla mühim noktaların tarih-i vukularına tevafukları, elbette tesadüfî ve tesadüf işi olamaz. Sair işaratın kuvveti, kat'iyyeti, tesadüfü muhal derecesine getirmiştir. Madem bu beş satır kasidesi, bir keramettir; keramet ise mu'cize gibi Cenab-ı Hak tarafındandır, intak-ı bilhak nev'indendir, daha beyan etmediğimiz çok esrarı hâvidir, ihtiyar-ı beşer yetişemez. .........
+
+== 1051 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+@@ 1052
+Latif bir tefe'ül
+
+@@ 1053
+Şeyh Sa'dî-i Şirazî'nin "Bostan"ından Sözler hakkında ben, Hâfız Hâlid, Galib, Süleyman niyet edip açtık. Tefe'ül bu çıktı:
+
+@@ 1054
+⟦A1: نِگَرْ تَا گُلِسْتَان مَعْنَا شُگُفْت ٭ بَرُو ه۪يچْ بُلْبُلْ چُن۪ينْ خُوشْ نَگُفْت⟧
+
+@@ 1055
+⟦A1: عَجَبْ گَرْ بِم۪يرَدْ چُنِينْ بُلْبُلِى ٭ كِه اَزْ اُسْتُخَوانَشْ نَرُويَدْ گُل۪ى⟧
+
+== 1056 (tekrar; ÇEVRİLMEYECEK) Meali:
+   → その意味：
+
+@@ 1057
+Yani "Gel, bak, güller bağı şeklinde hakikat gülleri açılmış. Böyle hakikat bahçesinde hiçbir bülbül, böyle şirin, hoş nağme etmemiştir. Nasıl oluyor ki, böyle bir bülbül öldükten sonra onun kemiklerinden güller açılmasın."
+
+@@ 1058
+Bu meal, maksadımıza o kadar yakındır ki tabire lüzum yoktur. Yalnız gülistanımız; ebedî Kur'an cennetindendir, ondan gelmiştir.
+
+@@ 1059
+Mehmed Tevfik, Galib, Süleyman, Hâfız Hâlid, Said (R.A.)
+
+== 1061 (tekrar; ÇEVRİLMEYECEK) بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ 
+   → بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ［「慈悲あまねく慈愛深きアッラーの御名によって」］
+
+@@ 1062
+Gavs, meşhur kasidesinde -sarahat derecesinde- bizlerden, yani hizb-ül Kur'an'dan haber verdiği gibi, daha birkaç yerde yine işarî bir tarzda haber veriyor. Ezcümle, o kasidenin arkasında "Mecmuat-ül Ahzab"ın 563'üncü sahifesinde, yine o malûm müridinden bahsediyor ve beytinde diyor ki:
+
+@@ 1063
+⟦A1: فَمُر۪يد۪ى اِذَا دَعَان۪ى بِشَرْقٍ اَوْ بِغَرْبٍ اَوْ غَارٍ فِى بَحْرِ طَام۪ى اَغِثْهُ⟧
+
+@@ 1064
+"Garbda beni çağırdığı vakit, onun imdadına yetişeceğim." Evet doğrudur. Arabî tarih ile bin üçyüz otuzdokuzda (1339) müdhiş bir buhran-ı ruhî ve dehşetli bir heyecan-ı kalbî ve dağdağalı bir ⟦P158⟧ teşevvüş-ü fikrî geçirdiğim sıralarda, pek şiddetli bir surette Hazret-i Gavs'tan istimdad eyledim. Bir-iki yerde bahsettiğim gibi, Fütuh-ul Gayb kitabı ile ve dua ve himmetiyle imdadıma yetişti ve o buhranı geçirdim. İşte o müridi ise, bîçare Said-ül Kürdî olduğunu meşhur kasidesinde kat'î gösterdiği gibi, bu kasidede de ⟦A1: فَمُر۪يد۪ى⟧ den murad odur. Çünki ⟦A2: دَعَان۪ى بِغَرْبٍ⟧ [Meali: Batıda beni çağırdı.] ebced hesabıyla bin üçyüz otuzdokuz (1339) eder. O zaman memleketime nisbeten garb sayılan İstanbul'da idim.
+
+@@ 1065
+⟦A1: دَعَان۪ى بِغَرْبٍ⟧ [Meali: Batıda beni çağırdı.] makam-ı ebcedîsi zaman-ı istimdadıma tevafuk ediyor. Hesabda ⟦A2: اِذَا⟧ [Meali: Zaman.] lafzı dâhil olmaz. Çünki ⟦A3: اِذَا⟧ [Meali: Zaman.] zamanı gösteriyor, ⟦A4: دَعَان۪ى بِغَرْبٍ⟧ [Meali: Batıda beni çağırdı.] cümlesi o mübhem zamanı tayin ediyor.
+
+@@ 1066
+Hem ezcümle, "Mecmuat-ül Ahzab"ın ikinci cildinin 379'uncu sahifesinde Hazret-i Gavs'ın "Vird-ül İşâ" namındaki münacatında şu fıkra var:
+
+@@ 1067
+⟦A1: فَالْوَاصِلُ⟧
+
+== 1068 (tekrar; ÇEVRİLMEYECEK) {(Haşiye):
+   → 〔原注：
+
+@@ 1069
+⟦A1: فَالْوَاصِلُ⟧ kelimesi müteaddî olmak cihetiyle, Sözleriyle selâmete îsal edici demektir.}
+
+@@ 1070
+⟦A1: اِلٰى سَاحِلِ السَّلَامَةِ هُوَ السَّع۪يدُ الْمُقَرَّبُ⟧
+
+@@ 1071
+{(Haşiye-1):
+
+@@ 1072
+⟦A1: اَلْمُقَرَّبُ⟧ müşedded râ bir sayılsa, Üstadımızın lakabı olan "En-Nursî" kelimesinin aynıdır. Yalnız atf için "vav" var. Tam tevafukla, mukarrebden murad Nurslu olduğunu gösteriyor.
+
+@@ 1073
+⟦A1: اَلْمُقَرَّبُ⟧ de şeddeli râ iki sayılsa "Bedîüzzaman Nursî" ya-i muhaffefle aynıdır. Yalnız iki fark var. İki hemze-i vasl sayılsa, tam tamına tevafukla ⟦A2: اَلْمُقَرَّبُ⟧ doğrudan doğruya ona işaret ediyor. Şamlı Tevfik, Süleyman, Ali}
+
+@@ 1074
+⟦A1: وَ ذُو الْهَلَاكِ هُوَ الشَّقِىُّ الْمُبَعَّدُ وَ الْمُعَذَّبُ⟧ [Meali: Kurtuluşa eren ve başkasını da selâmet sahiline ulaştıran kimse, Allahın kendine yakın kıldığı mutlu (sâîd) kimsedir.]
+
+@@ 1075
+İşte Gavs'ın şu fıkrası, ⟦A1: فَمِنْهُمْ شَقِىٌّ وَ سَع۪يدٌ⟧ [Meali: "O gün insanlardan şakîler ve saidler vardır." Hûd Sûresi, 11:105.] âyetinin bir nevi tefsiridir. Şu küllî âyetin bir kısım efradını, altıncı asır ve ondördüncü asırda âyetin külliyetinde dâhil bir kısım efrad-ı mahsusayı irae ettiğine müteaddid emareler var. Âyetin külliyetinde ⟦P159⟧ {(Haşiye): Âyetin külliyetinde saadet noktasında mazhariyetine mâsadak olmak için milyarlar dereceden yalnız bir derece murad olduğumuzu anlasak, ebede kadar şükretsek o nimetlerin hakkını eda edemeyiz. Hazret-i Gavs'ın işaretinden anlaşılıyor ki, o muhit âyetin denizinden bir katre kadar hissemiz var.
+
+@@ 1076
+⟦A1: اَلْحَمْدُ لِلّٰهِ هٰذَا مِنْ فَضْلِ رَبّ۪ى⟧ [Meali: Elhamdü lillah, bu Rabbimin bir ihsânıdır.] } tevafuk sırrıyla ⟦A2: فَمِنْهُمْ شَقِىٌّ⟧ [Meali: Onlardan bedbaht (şakî) olan.] kelimesinde bu zamanın en büyük şakîlerinden üçüne cifirce tevafuk etmesi, o küllî âyette bunlar dahi kasden murad olduklarına emaredir, belki işarettir. İşte Hazret-i Gavs bu âyetteki bu emareden, bu zamana bakmış. Mezkûr fıkrasını küllî âyete bir nevi hususî tefsir yaparak, kasidesinde kerametkârane bahsettiği fitne-i âhirzaman içindeki şakirdlerini görüp, o zamanın şakîlerinin şerrinden muhafaza edildiği ve burada münacatında dahi o kasidenin mealine bakıyor.
+
+@@ 1077
+Şu fıkra-i Gavsiyede bir îma var. Buradaki "Said" lafzında, meşhur kasidesindeki ⟦A1: تَع۪يشُ سَع۪يدًا⟧ [Meali: Geçiminde mesud olacaksın.] kelimesine hafî bir işaret olduğu gibi;
+
+@@ 1078
+⟦A1: ذُو الْهَلَاكِ هُوَ الشَّقِىُّ الْمُبَعَّدُ⟧ [Meali: Helâk olanlar ise, Allahın hayırdan uzaklaştırdığı azaba atılacak olan bedbaht (şâki) kimselerdir.] fıkrasıyla kendisinden sonra vuku'bulan ve ulûm-u İslâmiyeyi mahvetmek niyetiyle kütübhaneleri Dicle ve Fırat nehrine atan Hülâgu felâketini haber vermekle beraber; Hülâgu gibi ulûm-u İslâmiyeye perde çeken şakîleri dahi, mezkûr âyete istinaden haber veriyor.
+
+@@ 1079
+Evet ⟦A1: فَالْوَاصِلُ اِلٰى سَاحِلِ السَّلَامَةِ⟧ [Meali: Kurtuluşa eren ve başkasını da selâmet sahiline ulaştıran kimse.] fıkrasıyla Hizb-ül Kur'ana işaret ettiği gibi, ⟦A2: ذُو الْهَلَاكِ هُوَ الشَّقِىُّ الْمُبَعَّدُ وَ الْمُعَذَّبُ⟧ [Meali: Helâk olanlar ise, Allahın hayırdan uzaklaştırdığı, azaba atılacak olan bedbaht (şakî) kimselerdir.] fıkrasıyla ulûm-u İslâmiyeyi imha niyetiyle Hülâgu ve vüzerası gibi davranan bazı malûm insanların isimleri ilm-i cifirce dahi mezkûr âyetin işaretine istinaden tam tevafuk ediyor, gösteriyor.
+
+@@ 1080
+Malûmdur ki tevafuk, ilm-i cifrin anahtarlarından mühim bir anahtardır. Eğer bir tevafuk ise, delalet denilmez; fakat hafî bir îma olur. Eğer iki cihet ile aynı mes'eleye tevafuk gelse, ⟦P160⟧ îmadan remiz derecesine çıkar. Eğer iki-üç cihetle aynı mes'eleye gelse işaret olur. Eğer maânî-i elfaz işarat-ı harfiyeye münasib gelse ve işaretle bahsedilen insanların ahvali o manaya mutabık ve muvafık olsa, o işaret o vakit delalet derecesine çıkar. Eğer altı-yedi vecihle tevafukla beraber, mana-yı kelimat işaret-i harfiyeye muvafık gelse ve mukteza-yı hale de mutabık olsa, o delalet o vakit sarahat derecesine çıkar. İşte bu düstura binaen, Şeyh-i Geylanî o meşhur kasidesinde sarahat derecesinde Hizb-ül Kur'andan bahsettiği gibi, ⟦A1: وِرْدُ الْعِشَاءِ⟧ münacatında dahi mezkûr âyete istinaden Hizb-ül Kur'anın bir hâdimini tasrihen ve arkadaşlarını da işaret derecesinde haber veriyor.
+
+@@ 1081
+Gavs-ı A'zam'ın istikbalden haber verdiği nev'inden, meşhur Şeyhülislâm Ahmed-i Camî dahi İmam-ı Rabbanî (R.A.) olan Ahmed-i Farukî'den haber verdiği gibi, Celaleddin-i Rumî Nakşibendîlerden haber vermiş. Daha bu nevi'den çok evliyalar, vakıa mutabık haber vermişler. Fakat onların bir kısmı sarahata yakın haber vermişler, diğer bir kısmı haberleri çendan bir derece mübhem, mutlaktır; fakat bahsettikleri zâtlar makam sahibi ve büyük olduklarından, büyüklükleri ve taayyünleri cihetiyle o mübhem ihbar-ı gaybîyi bil'istihkak kendilerine almışlar. Meselâ: Ahmed-i Camî (K.S.) demiş ki: "Her dörtyüz sene başında mühim bir Ahmed gelir. Bin tarihi başındaki Ahmed en mühimmidir." Yani o elfin müceddididir. İşte böyle mutlak bir surette söylediği halde, İmam-ı Rabbanî'nin (K.S.) büyüklüğü ve teşahhusu, o haber-i gaybîyi kat'iyyen kendine almış. Hazret-i Mevlâna Celaleddin-i Rumî de (K.S.) Nakşibendî'den mübhem bir surette bahsetmiş; fakat Nakşîlerin büyüklüğü ve yüksekliği ve teşahhusları, o haberi de bil'istihkak kendilerine almışlar.
+
+@@ 1082
+İşte bu kerametkârane ihbar-ı gaybî nev'inden Gavs-ı A'zam (K.S.) dahi, Hizb-ül Kur'andan -işarî bir surette- haber verdiği gibi; Hizb-ül Kur'anın bir hâdimi olan bu bîçare Said'i (R.A.) iki yerde sarahaten haber veriyor. Mübhem ve mutlak bırakmadığının sırrı budur ki: Bu bîçare Said, makam sahibi olmamış iken ve büyük değil iken ve mutlak tabiri teşhis edecek bir teşahhus yokken, lütf-u İlahî ile büyük bir makamın hizmetinde bulunmasıdır. Âdeta ⟦P161⟧ bir nefer iken, müşiriyet makamı hizmetinde bulunmasıdır. İşte küçüklüğü ve ehemmiyetsizliği içindir ki, Hazret-i Gavs öteki evliyaya muhalif olarak yalnız işaretle kalmayıp -sarahat derecesinde- parmağını onun başına basıyor.
+
+@@ 1083
+Sergüzeşt-i hayatımda geçen ve çoğunu gizlediğim çok hârika vakıalar vardı. Kendimi hiçbir vecihle keramete lâyık görmediğim için onları bazan tesadüfe, bazan da başka esbaba isnad ediyordum. Şimdi kanaatım geliyor ki, o hârikalar, Gavs-ı A'zam'ın bir silsile-i kerametini teşkil ederler. Demek onun duasıyla, himmetiyle, ona kerameten ve bize ikram nev'inden, bir nevi inayet-i İlahiyeye mazhar olmuşuz.
+
+== 1084 (tekrar; ÇEVRİLMEYECEK) Ezcümle:
+   → たとえば、
+
+@@ 1085
+Ben menfî olarak İstanbul'a getirildiğim vakit, bir zaman Meşihat-ı İslâmiye dairesinde bulunan Dâr-ül Hikmet-il İslâmiye'deki hizmet-i Kur'aniyeye çalıştığım için, o alâkadarlık cihetinde "Meşihat dairesi ne haldedir?" diye sordum. Eyvah! Öyle bir cevab aldım ki; ruhum, kalbim ve fikrim titrediler ve ağladılar. Sorduğum adam dedi ki: "Yüzer sene envâr-ı şeriatın mazharı olmuş olan o daire, şimdi büyük kızların lisesi ve mel'abegâhıdır." İşte o vakit öyle bir halet-i ruhiyeye giriftar oldum ki, dünya başıma yıkılmış gibi oldu. Kuvvetim yok, kerametim yok, kemal-i me'yusiyetle âh vâh diyerek dergâh-ı İlahiyeye müteveccih oldum. Ve bizim gibi kalbleri yanan çok zâtların hararetli âhları, benim âhıma iltihak ettiler. Hatırıma gelmiyor ki, acaba Şeyh-i Geylanî'nin duasını ve himmetini, duamıza yardım için istedim mi, istemedim mi bilmiyorum. Fakat her halde o eskiden beri nurlar yeri olmuş bir yeri zulmetten kurtarmak için, bizim gibilerin âhlarını ateşlendiren onun duasıdır ve himmetidir. İşte o gece Meşihat kısmen yandı. Herkes vâ-esefâ dedi. Ben ve benim gibi yananlar, Elhamdülillah dedik. Zannederim ki, bu fakir millete ikiyüz milyon zarar veren adliye dairesindeki yangında böyle bir mana var. İnşâallah bu da bir ikaz ve intibahı verecektir. Ateş bazan sudan ziyade temizlik yapar.
+
+@@ 1086
+Hakikatlı bir latife:
+
+@@ 1087
+Sultan Süleyman-ı Kanunî, kesretli kırk çeşme sularını İstanbul'a getirdiği vakit, Şeyhülislâm Zenbilli Ali Efendi ona demiş: "Hilaf-ı şeriat kanunları Avrupa'dan getirdiğin cihetle, İstanbul'a öyle bir bok sıçtın ki; o getirdiğin suların cümlesi üzerinden akıp geçse, yüz senede temizleyemez."
+
+== 1088 (tekrar; ÇEVRİLMEYECEK) Sual:
+   → 問：
+
+@@ 1089
+Gavs-ı A'zam gibi büyük veliler, bazı evkatta, mazi ve müstakbeli hazır gibi müşahede ederler. Neden maziye ait cihette sarahat suretinde haber veriyorlar da, istikbalden hafî remizlerle, gizli işaretlerle bahsediyorlar?
+
+== 1090 (tekrar; ÇEVRİLMEYECEK) Elcevab:
+   → 答：
+
+@@ 1091
+⟦A1: لَا يَعْلَمُ الْغَيْبَ اِلَّا اللّٰهُ⟧ [Meali: Gerçek ilim ancak Allah katındadır.] âyetiyle ⟦A2: عَالِمُ الْغَيْبِ فَلَا يُظْهِرُعَلٰى غَيْبِه۪ٓ اَحَدًا ٭ اِلَّا مَنِ ارْتَضٰى مِنْ رَسُولٍ⟧ âyeti ifade ettikleri kudsî yasağa karşı ubudiyetkârane bir hüsn-ü edeb takınmak için tasrihten işaret mesleğine girmişler. Tâ ki işaretler ile, remz ile anlaşılsın ki, ihtiyarsız niyetsiz bir surette talim-i İlahî ile olmuştur. Çünki istikbalî olan gaybiyat, niyet ve ihtiyar ile verilmediği gibi niyet ile de müdahale etmek, o yasağa karşı adem-i itaatı işmam ediyor.
+
+## Sonraki bağlam (çevrilmeyecek)
+Hazret-i Gavs'ın keramet-i gaybiyesini teyid eden bir âyetin işaratındaki bir nükte-i i'caziyedir
+Kur'andan tereşşuh eden o Sözler ve risaleler, Kur'an-ı Hakîm'in bir nevi müstakim tefsiri ve hakaik-i imaniyenin istikametli ve kuvvetli delilleri olduğundan; o risaleler ve Sözler'e gelen şeref ve takdir ve tahsin, Kur'ana ve hakaik-i imana aittir. Madem öyledir bilâ-perva derim ki:
