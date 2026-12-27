@@ -235,6 +235,10 @@ menfi → 流刑者  ※sürgün
 asayis → 治安
 evvel → 最初の御方（アウワル）  ※ism-i İlahî
 safahat → 『サファハート』
+makale → 論文（第一の論文・第二の論文・第三の論文）  ※Muhakemat'ın üç makalesi
+nazilli → ナズィッリ
+kurdculuk → クルド主義
+bolsevik → ボルシェヴィキ
 
 ## Önceki bağlam (çevrilmeyecek)
 Said Nursî
@@ -257,7 +261,7 @@ Bu sarahate rağmen ve bugüne kadar bütün mahkeme ve ehl-i vukufların tedkik
 ~~ BENZER emirdag2:01571
 ~~ KAYNAK FARKLARI (benzer → bu): “müddeiumumîlerin otuz seneden beri” → “ehl-i vukufların tedkikleri neticesi,”; “edememelerine mukabil,” → “edememeleri gösteriyor ki:”; “dine lâkayd hattâ aleyhindeki” → “”; “lehine” → “lehinde”; “edecektir. Ve” → “edecek,”
 ~~ bu birimde ortak kısım: “bütün mahkeme ve ehl-i vukufların … ittibaen Nur şakirdlerini tebrie edeceklerdir.”; benzer metinde ortak kısım: “bütün mahkeme ve müddeiumumîlerin otuz … ittibaen Nur şakirdlerini tebrie edeceklerdir.”
-~~ MEVCUT ÇEVİRİSİ: このような明白さがあり、すべての裁判所と検察官とが、三十年来、タリーカの件についてごくわずかな証拠さえ見いだすことができずにいるのに対して、宗教を消し去ろうとし、今日のイスラームの伸展をどうしても受け入れることのできない、宗教に無関心な、さらには宗教に敵対する一味は、イスラームの真理にタリーカの名を着せ、この祖国に、自分たちの思想に有利な地盤を整えようとしているのです。必ずや、これまでのどの時とも同じように、隠れた無宗教の者たちの陰謀と企みとによって引き起こされたこの事件は、この祖国と国民とに⟦P218⟧有利なものとなって現れるでありましょう。そして、アイドゥンとナズィッリの裁判所もまた、先立つ公正な諸法廷に倣って、ヌールの学徒たちを無罪とするでありましょう。
+~~ MEVCUT ÇEVİRİSİ: このような明白さがあり、すべての裁判所と検察官とが、三十年来、タリーカの件についてごくわずかな証拠さえ見いだすことができずにいるのに対して、宗教を消し去ろうとし、今日のイスラームの伸展をどうしても受け入れることのできない、宗教に無関心な、さらには宗教に敵対する一味は、イスラームの真理にタリーカの名を着せ、この祖国に、自分たちの思想に有利な地盤を整えようとしているのです。必ずや、これまで常にそうであったように、隠れた無宗教の者たちの陰謀と企みとによって引き起こされたこの事件は、この祖国と国民とに⟦P218⟧有利なものとなって現れるでありましょう。そして、アイドゥンとナズィッリの裁判所もまた、先立つ公正な諸法廷に倣って、ヌールの学徒たちを無罪とするでありましょう。
 
 @@ 822
 Risale-i Nur'un bütün vatan sathında ve hattâ âlem-i İslâm ve Avrupa'nın pekçok yerlerinde hüsn-ü kabule mazhar olması ve Türkleri âlem-i İslâmla eski ittihada muvaffak edecek dünyevî bir semereyi Nur şakirdlerinin niyetlerinde olmadan netice vermesi ve hükûmetin bizzât İslâmiyete, dine ve vicdan hürriyetine tam kıymet verip ve eski hükûmetin tahribatlarını tamire çalışması ⟦P226⟧ ve mukaddesata tecavüz edenlerin tenkili hakkında bir kanun çıkarmaya teşebbüsü gibi müsbet ve ferahlatıcı pekçok hâdisatın aynı anında bu asılsız mes'elenin ihdası, hükûmetin ve İslâmiyet'in aleyhinde olanların mahsulü olduğunda aslâ şübhe etmiyoruz.
@@ -296,7 +300,7 @@ Halkı Demokrat hükûmet aleyhine geçirmek plânlarını takib eden muhalif ga
 Nazilli'ye hiç gitmemiş olan ve orada bir kimseyi tanımayan ve kırk seneden beri "Eûzü billahi mineşşeytani vessiyase" deyip, siyasetle alâkasını kesen, yalnız ve yalnız Kur'an ve iman hakikatlarıyla imanı kurtarmak davasına ömrünü hasreden, bunun haricinde dünyevî şeylerle alâkadar olmayan, seksenyedi yaşında ve daima yatakta olan, zehirli hastalıkların tesiratıyla ölüm nöbetleri geçirip "Kabir kapısındayım" diyen ve sükûnet ve istirahata pek muhtaç olan Said Nursî gibi bir İslâm müellifini öyle siyasî maksadlar peşinde koşuyor gibi iftiralarla mevzubahs etmek; çok vecihlerle vicdansızlıktır ve müdhiş bir gaddarlıktır, âdi bir yalancılık derekesine sukuttur.
 ~~ BENZER emirdag2:01578
 ~~ KAYNAK FARKLARI (benzer → bu): “” → “ve”; “” → “ve”; “” → “ve”; “böyle” → “öyle”; “” → “maksadlar peşinde koşuyor gibi”; “” → “ve”
-~~ MEVCUT ÇEVİRİSİ: サイード・ヌルスィーは、ナズィッリに行ったことは一度もなく、かの地に知る者は一人もおられません。四十年来、「アウーズ・ビッラーヒ・ミナッシャイターニ・ワッスィヤーサ（シャイターンと政治とから、アッラーに御加護を求める）」と言って、政治とのかかわりを断ち、ただひたすら、クルアーンと信仰との諸真理によって信仰を救うという大義に生涯を捧げ、それ以外の現世の事柄には関心を寄せられません。八十七歳で、常に床にあり、毒による病の影響で幾度も死の発作に見舞われ、「私は墓の戸口にいる」と言われる、安静と休息とをこの上なく必要とする方です。このようなイスラームの一著述家を、かくのごとき政治的な中傷をもって取り沙汰することは、多くの面において、良心を欠いた行いであり、恐るべき残忍であり、卑しい虚言の低みへの転落です。
+~~ MEVCUT ÇEVİRİSİ: サイード・ヌルスィーは、ナズィッリに行ったことは一度もなく、かの地に知る者は一人もおられません。四十年来、「アウーズ・ビッラーヒ・ミナッシャイターニ・ワッスィヤーサ（シャイターンと政治とから、アッラーに御加護を求める）」と言って、政治とのかかわりを断ち、ただひたすら、クルアーンと信仰との諸真理によって信仰を救うという大義に生涯を捧げ、それ以外の現世の事柄には関心を寄せられません。八十七歳で、常に床にあり、毒による病の影響で幾度も死の発作に見舞われ、「私は墓の戸口にいる」と言われる、安静と休息とをこの上なく必要とする方です。このようなイスラームの一著述家を、かくのごとき政治的な中傷をもって取り沙汰することは、多くの面において、良心を欠いた行いであり、恐るべき残忍な仕打ちであり、卑しい虚言の低みへの転落です。
 
 @@ 829
 Herhangi bir din âlimine, bir bahane ile peygamberlik isnadını yapmak, doğrudan doğruya İslâmiyete taarruz ve Kur'ana bir ihanettir.
@@ -315,7 +319,7 @@ Herhangi bir din âlimine, bir bahane ile peygamberlik isnadını yapmak, doğru
 Bu hâdisenin bir sebebi de şu olması kavîdir ki: Risale-i Nur, aile hayatına büyük bir faide verip hanımların iffet ve namus ve ismetle ve saadetle hayat geçirmelerini temin ettiğinden, kadınlar Risale-i Nur'a çoklukla rağbet göstermektedirler. Buna bir hüsn-ü misal, hanımların neşrolunan birkaç makalesini din düşmanları görmüşler ve bolşeviklik hesabına bir takım uydurma bahanelerle hücuma geçmişlerdir. Fakat aslâ muvaffak ⟦P230⟧ olamayacaklardır. Onların maksadlarının tam aksine olarak, Risale-i Nur'un neşriyatı erkekler ve kadınlar arasında hârika bir tarzda inkişaf etmektedir ve edecektir.
 ~~ BENZER emirdag2:01581
 ~~ KAYNAK FARKLARI (benzer → bu): “” → “de”; “olmak” → “olması”; “olarak” → “”; “erkek” → “erkekler”
-~~ MEVCUT ÇEVİRİSİ: この出来事の一つの原因は、次のことである見込みが強いのです。『リサーレイ・ヌール』は、家庭生活に大きな益をもたらし、婦人たちが、貞潔と、貞節と、清らかさと、幸福とをもって生涯を送ることを確かなものとするので、婦人たちは、『リサーレイ・ヌール』に、数多く心を寄せています。その一つのよき例として⟦P220⟧刊行された、婦人たちのいくつかの文章を、宗教の敵たちは目にし、ボルシェヴィズムのために、種々のでっち上げの口実をもって、攻撃に転じたのです。しかし、彼らが成功することは決してありません。彼らの目的とはまったく逆に、『リサーレイ・ヌール』の普及は、男性と婦人たちとのあいだに、驚くべきさまで広がっており、これからも広がってゆくことでしょう。
+~~ MEVCUT ÇEVİRİSİ: この出来事の一つの原因は、次のことである可能性が、きわめて強いのです。『リサーレイ・ヌール』は、家庭生活に大きな益をもたらし、婦人たちが、貞潔と、貞節と、清らかさと、幸福とをもって生涯を送ることを確かなものとするので、婦人たちは、『リサーレイ・ヌール』に、数多く心を寄せています。その一つのよき例として⟦P220⟧刊行された、婦人たちのいくつかの文章を、宗教の敵たちは目にし、ボルシェヴィズムのために、種々のでっち上げの口実をもって、攻撃に転じたのです。しかし、彼らが成功することは決してありません。彼らの目的とはまったく逆に、『リサーレイ・ヌール』の刊行と普及は、男性と婦人たちとのあいだに、驚くべきさまで伸展しており、これからも伸展してゆくことでしょう。
 
 @@ 832
 Tahirî, Zübeyr, Ceylan, Sungur, Bayram, Rüşdü

@@ -1,0 +1,436 @@
+[
+ {
+  "baslik": "考究（ムハーケマート）",
+  "sayfa": 4,
+  "seviye": 0,
+  "yol": "考究（ムハーケマート）",
+  "asil_baslik": "MUHAKEMAT"
+ },
+ {
+  "baslik": "ベディウッザマンの考究",
+  "sayfa": 5,
+  "seviye": 0,
+  "yol": "ベディウッザマンの考究",
+  "asil_baslik": "Bedîüzzaman'ın Muhakematı"
+ },
+ {
+  "baslik": "序論",
+  "sayfa": 12,
+  "seviye": 0,
+  "yol": "序論",
+  "asil_baslik": "Mukaddeme"
+ },
+ {
+  "baslik": "第一の論文",
+  "sayfa": 12,
+  "seviye": 0,
+  "yol": "第一の論文",
+  "asil_baslik": "Birinci Makale"
+ },
+ {
+  "baslik": "第一の前提",
+  "sayfa": 12,
+  "seviye": 1,
+  "yol": "第一の論文 > 第一の前提",
+  "asil_baslik": "Birinci Mukaddeme"
+ },
+ {
+  "baslik": "第一は、",
+  "sayfa": 13,
+  "seviye": 2,
+  "yol": "第一の論文 > 第一の前提 > 第一は、",
+  "asil_baslik": "Birincisi"
+ },
+ {
+  "baslik": "第二は、",
+  "sayfa": 13,
+  "seviye": 2,
+  "yol": "第一の論文 > 第一の前提 > 第二は、",
+  "asil_baslik": "İkincisi"
+ },
+ {
+  "baslik": "第三は、",
+  "sayfa": 13,
+  "seviye": 2,
+  "yol": "第一の論文 > 第一の前提 > 第三は、",
+  "asil_baslik": "Üçüncüsü"
+ },
+ {
+  "baslik": "第四は、",
+  "sayfa": 14,
+  "seviye": 2,
+  "yol": "第一の論文 > 第一の前提 > 第四は、",
+  "asil_baslik": "Dördüncüsü"
+ },
+ {
+  "baslik": "第二の前提",
+  "sayfa": 16,
+  "seviye": 1,
+  "yol": "第一の論文 > 第二の前提",
+  "asil_baslik": "İkinci Mukaddeme"
+ },
+ {
+  "baslik": "第三の前提",
+  "sayfa": 18,
+  "seviye": 1,
+  "yol": "第一の論文 > 第三の前提",
+  "asil_baslik": "Üçüncü Mukaddeme"
+ },
+ {
+  "baslik": "第四の前提",
+  "sayfa": 23,
+  "seviye": 1,
+  "yol": "第一の論文 > 第四の前提",
+  "asil_baslik": "Dördüncü Mukaddeme"
+ },
+ {
+  "baslik": "第五の前提",
+  "sayfa": 25,
+  "seviye": 1,
+  "yol": "第一の論文 > 第五の前提",
+  "asil_baslik": "Beşinci Mukaddeme"
+ },
+ {
+  "baslik": "第六の前提",
+  "sayfa": 28,
+  "seviye": 1,
+  "yol": "第一の論文 > 第六の前提",
+  "asil_baslik": "Altıncı Mukaddeme"
+ },
+ {
+  "baslik": "第七の前提",
+  "sayfa": 31,
+  "seviye": 1,
+  "yol": "第一の論文 > 第七の前提",
+  "asil_baslik": "Yedinci Mukaddeme"
+ },
+ {
+  "baslik": "第八の前提",
+  "sayfa": 35,
+  "seviye": 1,
+  "yol": "第一の論文 > 第八の前提",
+  "asil_baslik": "Sekizinci Mukaddeme"
+ },
+ {
+  "baslik": "第九の前提",
+  "sayfa": 40,
+  "seviye": 1,
+  "yol": "第一の論文 > 第九の前提",
+  "asil_baslik": "Dokuzuncu Mukaddeme"
+ },
+ {
+  "baslik": "第十の序論",
+  "sayfa": 44,
+  "seviye": 1,
+  "yol": "第一の論文 > 第十の序論",
+  "asil_baslik": "Onuncu Mukaddeme"
+ },
+ {
+  "baslik": "第十一の序論",
+  "sayfa": 47,
+  "seviye": 1,
+  "yol": "第一の論文 > 第十一の序論",
+  "asil_baslik": "Onbirinci Mukaddeme"
+ },
+ {
+  "baslik": "第十二の序論",
+  "sayfa": 49,
+  "seviye": 1,
+  "yol": "第一の論文 > 第十二の序論",
+  "asil_baslik": "Onikinci Mukaddeme"
+ },
+ {
+  "baslik": "第一の問題",
+  "sayfa": 56,
+  "seviye": 1,
+  "yol": "第一の論文 > 第一の問題",
+  "asil_baslik": "Birinci Mes'ele"
+ },
+ {
+  "baslik": "第二の問題",
+  "sayfa": 59,
+  "seviye": 1,
+  "yol": "第一の論文 > 第二の問題",
+  "asil_baslik": "İkinci Mes'ele"
+ },
+ {
+  "baslik": "第三の問題",
+  "sayfa": 63,
+  "seviye": 1,
+  "yol": "第一の論文 > 第三の問題",
+  "asil_baslik": "Üçüncü Mes'ele"
+ },
+ {
+  "baslik": "第四の問題",
+  "sayfa": 66,
+  "seviye": 1,
+  "yol": "第一の論文 > 第四の問題",
+  "asil_baslik": "Dördüncü Mes'ele"
+ },
+ {
+  "baslik": "第五の問題",
+  "sayfa": 70,
+  "seviye": 1,
+  "yol": "第一の論文 > 第五の問題",
+  "asil_baslik": "Beşinci Mes'ele"
+ },
+ {
+  "baslik": "第六の問題",
+  "sayfa": 72,
+  "seviye": 1,
+  "yol": "第一の論文 > 第六の問題",
+  "asil_baslik": "Altıncı Mes'ele"
+ },
+ {
+  "baslik": "第七の問題",
+  "sayfa": 74,
+  "seviye": 1,
+  "yol": "第一の論文 > 第七の問題",
+  "asil_baslik": "Yedinci Mes'ele"
+ },
+ {
+  "baslik": "第八の問題",
+  "sayfa": 75,
+  "seviye": 1,
+  "yol": "第一の論文 > 第八の問題",
+  "asil_baslik": "Sekizinci Mes'ele"
+ },
+ {
+  "baslik": "第二の論文",
+  "sayfa": 86,
+  "seviye": 0,
+  "yol": "第二の論文",
+  "asil_baslik": "İkinci Makale"
+ },
+ {
+  "baslik": "第一の問題",
+  "sayfa": 86,
+  "seviye": 1,
+  "yol": "第二の論文 > 第一の問題",
+  "asil_baslik": "Birinci Mes'ele"
+ },
+ {
+  "baslik": "第二の問題",
+  "sayfa": 89,
+  "seviye": 1,
+  "yol": "第二の論文 > 第二の問題",
+  "asil_baslik": "İkinci Mes'ele"
+ },
+ {
+  "baslik": "第三の問題",
+  "sayfa": 90,
+  "seviye": 1,
+  "yol": "第二の論文 > 第三の問題",
+  "asil_baslik": "Üçüncü Mes'ele"
+ },
+ {
+  "baslik": "第四の問題",
+  "sayfa": 93,
+  "seviye": 1,
+  "yol": "第二の論文 > 第四の問題",
+  "asil_baslik": "Dördüncü Mes'ele"
+ },
+ {
+  "baslik": "第五の問題",
+  "sayfa": 94,
+  "seviye": 1,
+  "yol": "第二の論文 > 第五の問題",
+  "asil_baslik": "Beşinci Mes'ele"
+ },
+ {
+  "baslik": "第六の問題",
+  "sayfa": 97,
+  "seviye": 1,
+  "yol": "第二の論文 > 第六の問題",
+  "asil_baslik": "Altıncı Mes'ele"
+ },
+ {
+  "baslik": "第七の問題",
+  "sayfa": 102,
+  "seviye": 1,
+  "yol": "第二の論文 > 第七の問題",
+  "asil_baslik": "Yedinci Mes'ele"
+ },
+ {
+  "baslik": "第八の問題",
+  "sayfa": 103,
+  "seviye": 1,
+  "yol": "第二の論文 > 第八の問題",
+  "asil_baslik": "Sekizinci Mes'ele"
+ },
+ {
+  "baslik": "第九の問題",
+  "sayfa": 104,
+  "seviye": 1,
+  "yol": "第二の論文 > 第九の問題",
+  "asil_baslik": "Dokuzuncu Mes'ele"
+ },
+ {
+  "baslik": "第十の問題",
+  "sayfa": 107,
+  "seviye": 1,
+  "yol": "第二の論文 > 第十の問題",
+  "asil_baslik": "Onuncu Mes'ele"
+ },
+ {
+  "baslik": "第十一の問題",
+  "sayfa": 108,
+  "seviye": 1,
+  "yol": "第二の論文 > 第十一の問題",
+  "asil_baslik": "Onbirinci Mes'ele"
+ },
+ {
+  "baslik": "第十二の問題",
+  "sayfa": 109,
+  "seviye": 1,
+  "yol": "第二の論文 > 第十二の問題",
+  "asil_baslik": "Onikinci Mes'ele"
+ },
+ {
+  "baslik": "第三の論文",
+  "sayfa": 115,
+  "seviye": 0,
+  "yol": "第三の論文",
+  "asil_baslik": "Üçüncü Makale"
+ },
+ {
+  "baslik": "示唆",
+  "sayfa": 116,
+  "seviye": 1,
+  "yol": "第三の論文 > 示唆",
+  "asil_baslik": "İşaret"
+ },
+ {
+  "baslik": "序論",
+  "sayfa": 117,
+  "seviye": 1,
+  "yol": "第三の論文 > 序論",
+  "asil_baslik": "Mukaddeme"
+ },
+ {
+  "baslik": "第一の主旨",
+  "sayfa": 117,
+  "seviye": 1,
+  "yol": "第三の論文 > 第一の主旨",
+  "asil_baslik": "Birinci Maksad"
+ },
+ {
+  "baslik": "示唆",
+  "sayfa": 118,
+  "seviye": 2,
+  "yol": "第三の論文 > 第一の主旨 > 示唆",
+  "asil_baslik": "İşaret"
+ },
+ {
+  "baslik": "警告",
+  "sayfa": 118,
+  "seviye": 2,
+  "yol": "第三の論文 > 第一の主旨 > 警告",
+  "asil_baslik": "Tenbih"
+ },
+ {
+  "baslik": "妄想と警告",
+  "sayfa": 123,
+  "seviye": 2,
+  "yol": "第三の論文 > 第一の主旨 > 妄想と警告",
+  "asil_baslik": "Vehim ve tenbih"
+ },
+ {
+  "baslik": "妄想と警告",
+  "sayfa": 126,
+  "seviye": 2,
+  "yol": "第三の論文 > 第一の主旨 > 妄想と警告",
+  "asil_baslik": "Vehim ve Tenbih"
+ },
+ {
+  "baslik": "妄想と警告",
+  "sayfa": 127,
+  "seviye": 2,
+  "yol": "第三の論文 > 第一の主旨 > 妄想と警告",
+  "asil_baslik": "Vehim ve Tenbih"
+ },
+ {
+  "baslik": "第二の主旨",
+  "sayfa": 135,
+  "seviye": 1,
+  "yol": "第三の論文 > 第二の主旨",
+  "asil_baslik": "İkinci Maksad"
+ },
+ {
+  "baslik": "序論",
+  "sayfa": 135,
+  "seviye": 2,
+  "yol": "第三の論文 > 第二の主旨 > 序論",
+  "asil_baslik": "Mukaddeme"
+ },
+ {
+  "baslik": "示唆",
+  "sayfa": 137,
+  "seviye": 2,
+  "yol": "第三の論文 > 第二の主旨 > 示唆",
+  "asil_baslik": "İşaret"
+ },
+ {
+  "baslik": "示唆と教導",
+  "sayfa": 143,
+  "seviye": 2,
+  "yol": "第三の論文 > 第二の主旨 > 示唆と教導",
+  "asil_baslik": "İşaret ve İrşad"
+ },
+ {
+  "baslik": "序論",
+  "sayfa": 144,
+  "seviye": 2,
+  "yol": "第三の論文 > 第二の主旨 > 序論",
+  "asil_baslik": "Mukaddeme"
+ },
+ {
+  "baslik": "第一の立場",
+  "sayfa": 145,
+  "seviye": 2,
+  "yol": "第三の論文 > 第二の主旨 > 第一の立場",
+  "asil_baslik": "Birinci Meslek"
+ },
+ {
+  "baslik": "第二の立場",
+  "sayfa": 148,
+  "seviye": 2,
+  "yol": "第三の論文 > 第二の主旨 > 第二の立場",
+  "asil_baslik": "İkinci Meslek"
+ },
+ {
+  "baslik": "第三の立場",
+  "sayfa": 150,
+  "seviye": 2,
+  "yol": "第三の論文 > 第二の主旨 > 第三の立場",
+  "asil_baslik": "Üçüncü Meslek"
+ },
+ {
+  "baslik": "結び",
+  "sayfa": 158,
+  "seviye": 2,
+  "yol": "第三の論文 > 第二の主旨 > 結び",
+  "asil_baslik": "Hâtime"
+ },
+ {
+  "baslik": "第五の立場",
+  "sayfa": 164,
+  "seviye": 2,
+  "yol": "第三の論文 > 第二の主旨 > 第五の立場",
+  "asil_baslik": "Beşinci Meslek"
+ },
+ {
+  "baslik": "警告",
+  "sayfa": 165,
+  "seviye": 2,
+  "yol": "第三の論文 > 第二の主旨 > 警告",
+  "asil_baslik": "Tenbih"
+ },
+ {
+  "baslik": "第三の主旨",
+  "sayfa": 167,
+  "seviye": 1,
+  "yol": "第三の論文 > 第三の主旨",
+  "asil_baslik": "Üçüncü Maksad"
+ }
+]

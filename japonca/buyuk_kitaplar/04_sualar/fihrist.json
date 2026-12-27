@@ -1,0 +1,2207 @@
+[
+ {
+  "baslik": "光線集",
+  "sayfa": 4,
+  "seviye": 0,
+  "yol": "光線集",
+  "asil_baslik": "ŞUÂLAR"
+ },
+ {
+  "baslik": "第二の光線",
+  "sayfa": 5,
+  "seviye": 0,
+  "yol": "第二の光線",
+  "asil_baslik": "İkinci Şua"
+ },
+ {
+  "baslik": "注意",
+  "sayfa": 5,
+  "seviye": 1,
+  "yol": "第二の光線 > 注意",
+  "asil_baslik": "İhtar"
+ },
+ {
+  "baslik": "yedinci nükte-i a'zam",
+  "sayfa": 6,
+  "seviye": 1,
+  "yol": "第二の光線 > yedinci nükte-i a'zam",
+  "asil_baslik": "yedinci nükte-i a'zam"
+ },
+ {
+  "baslik": "第一部",
+  "sayfa": 7,
+  "seviye": 1,
+  "yol": "第二の光線 > 第一部",
+  "asil_baslik": "Birinci Makam"
+ },
+ {
+  "baslik": "第一の部の第一の果実",
+  "sayfa": 7,
+  "seviye": 2,
+  "yol": "第二の光線 > 第一部 > 第一の部の第一の果実",
+  "asil_baslik": "Birinci Makam'ın Birinci Meyvesi"
+ },
+ {
+  "baslik": "唯一性の信仰の第二の果実",
+  "sayfa": 12,
+  "seviye": 2,
+  "yol": "第二の光線 > 第一部 > 唯一性の信仰の第二の果実",
+  "asil_baslik": "Tevhidin İkinci Meyvesi"
+ },
+ {
+  "baslik": "第三の果実",
+  "sayfa": 15,
+  "seviye": 2,
+  "yol": "第二の光線 > 第一部 > 第三の果実",
+  "asil_baslik": "Üçüncü Meyve"
+ },
+ {
+  "baslik": "第二の部",
+  "sayfa": 18,
+  "seviye": 1,
+  "yol": "第二の光線 > 第二の部",
+  "asil_baslik": "İkinci Makam"
+ },
+ {
+  "baslik": "第一は、",
+  "sayfa": 18,
+  "seviye": 2,
+  "yol": "第二の光線 > 第二の部 > 第一は、",
+  "asil_baslik": "Birincisi"
+ },
+ {
+  "baslik": "唯一性を必然とする第二の理由",
+  "sayfa": 22,
+  "seviye": 2,
+  "yol": "第二の光線 > 第二の部 > 唯一性を必然とする第二の理由",
+  "asil_baslik": "Vahdaniyetin ikinci muktezisi"
+ },
+ {
+  "baslik": "唯一性の信仰を必然とする第三の理由",
+  "sayfa": 26,
+  "seviye": 2,
+  "yol": "第二の光線 > 第二の部 > 唯一性の信仰を必然とする第三の理由",
+  "asil_baslik": "Tevhidin üçüncü muktezisi"
+ },
+ {
+  "baslik": "第三の部",
+  "sayfa": 28,
+  "seviye": 1,
+  "yol": "第二の光線 > 第三の部",
+  "asil_baslik": "Üçüncü Makam"
+ },
+ {
+  "baslik": "Birinci Alâmet ve Hüccet",
+  "sayfa": 28,
+  "seviye": 2,
+  "yol": "第二の光線 > 第三の部 > Birinci Alâmet ve Hüccet",
+  "asil_baslik": "Birinci Alâmet ve Hüccet"
+ },
+ {
+  "baslik": "İkinci Alâmet ve Hüccet",
+  "sayfa": 29,
+  "seviye": 2,
+  "yol": "第二の光線 > 第三の部 > İkinci Alâmet ve Hüccet",
+  "asil_baslik": "İkinci Alâmet ve Hüccet"
+ },
+ {
+  "baslik": "問いの第一の項",
+  "sayfa": 30,
+  "seviye": 3,
+  "yol": "第二の光線 > 第三の部 > İkinci Alâmet ve Hüccet > 問いの第一の項",
+  "asil_baslik": "Sualin Birinci Şıkkı"
+ },
+ {
+  "baslik": "問いの第二の項",
+  "sayfa": 31,
+  "seviye": 3,
+  "yol": "第二の光線 > 第三の部 > İkinci Alâmet ve Hüccet > 問いの第二の項",
+  "asil_baslik": "Sualin ikinci şıkkı"
+ },
+ {
+  "baslik": "第三の明証にして徴",
+  "sayfa": 32,
+  "seviye": 2,
+  "yol": "第二の光線 > 第三の部 > 第三の明証にして徴",
+  "asil_baslik": "Üçüncü Hüccet ve Alâmet"
+ },
+ {
+  "baslik": "結び",
+  "sayfa": 36,
+  "seviye": 1,
+  "yol": "第二の光線 > 結び",
+  "asil_baslik": "Hâtime"
+ },
+ {
+  "baslik": "第一の問題",
+  "sayfa": 37,
+  "seviye": 2,
+  "yol": "第二の光線 > 結び > 第一の問題",
+  "asil_baslik": "Birinci Mes'ele"
+ },
+ {
+  "baslik": "第二の問題",
+  "sayfa": 37,
+  "seviye": 2,
+  "yol": "第二の光線 > 結び > 第二の問題",
+  "asil_baslik": "İkinci Mes'ele"
+ },
+ {
+  "baslik": "第三の問題",
+  "sayfa": 37,
+  "seviye": 2,
+  "yol": "第二の光線 > 結び > 第三の問題",
+  "asil_baslik": "Üçüncü Mes'ele"
+ },
+ {
+  "baslik": "さて、第四の問題",
+  "sayfa": 38,
+  "seviye": 2,
+  "yol": "第二の光線 > 結び > さて、第四の問題",
+  "asil_baslik": "Amma bir dördüncü mes'ele"
+ },
+ {
+  "baslik": "唯一性の信仰を湛えた一つの密やかな祈願（ムナージャート）と、その序論",
+  "sayfa": 41,
+  "seviye": 1,
+  "yol": "第二の光線 > 唯一性の信仰を湛えた一つの密やかな祈願（ムナージャート）と、その序論",
+  "asil_baslik": "Tevhidî bir münacat ve mukaddimesi"
+ },
+ {
+  "baslik": "第三の光線",
+  "sayfa": 42,
+  "seviye": 0,
+  "yol": "第三の光線",
+  "asil_baslik": "Üçüncü Şua"
+ },
+ {
+  "baslik": "序論",
+  "sayfa": 42,
+  "seviye": 1,
+  "yol": "第三の光線 > 序論",
+  "asil_baslik": "Mukaddime"
+ },
+ {
+  "baslik": "密やかな祈願（ムナージャート）",
+  "sayfa": 43,
+  "seviye": 1,
+  "yol": "第三の光線 > 密やかな祈願（ムナージャート）",
+  "asil_baslik": "Münacat"
+ },
+ {
+  "baslik": "第四の光線",
+  "sayfa": 60,
+  "seviye": 0,
+  "yol": "第四の光線",
+  "asil_baslik": "Dördüncü Şua"
+ },
+ {
+  "baslik": "光に満ちたハスビーヤの第一の段階",
+  "sayfa": 61,
+  "seviye": 1,
+  "yol": "第四の光線 > 光に満ちたハスビーヤの第一の段階",
+  "asil_baslik": "Birinci Mertebe-i Nuriye-i Hasbiye"
+ },
+ {
+  "baslik": "光に満ちたハスビーヤの第二の段階",
+  "sayfa": 64,
+  "seviye": 1,
+  "yol": "第四の光線 > 光に満ちたハスビーヤの第二の段階",
+  "asil_baslik": "İkinci Mertebe-i Nuriye-i Hasbiye"
+ },
+ {
+  "baslik": "光に満ちたハスビーヤの第三の段階",
+  "sayfa": 66,
+  "seviye": 1,
+  "yol": "第四の光線 > 光に満ちたハスビーヤの第三の段階",
+  "asil_baslik": "Üçüncü Mertebe-i Nuriye-i Hasbiye"
+ },
+ {
+  "baslik": "光に満ちたハスビーヤの第四の段階",
+  "sayfa": 69,
+  "seviye": 1,
+  "yol": "第四の光線 > 光に満ちたハスビーヤの第四の段階",
+  "asil_baslik": "Dördüncü Mertebe-i Nuriye-i Hasbiye"
+ },
+ {
+  "baslik": "光に満ちたハスビーヤの第五の段階",
+  "sayfa": 71,
+  "seviye": 1,
+  "yol": "第四の光線 > 光に満ちたハスビーヤの第五の段階",
+  "asil_baslik": "Beşinci Mertebe-i Nuriye-i Hasbiye"
+ },
+ {
+  "baslik": "第一の問題",
+  "sayfa": 71,
+  "seviye": 2,
+  "yol": "第四の光線 > 光に満ちたハスビーヤの第五の段階 > 第一の問題",
+  "asil_baslik": "Birinci Mes'ele"
+ },
+ {
+  "baslik": "第二の問題",
+  "sayfa": 71,
+  "seviye": 2,
+  "yol": "第四の光線 > 光に満ちたハスビーヤの第五の段階 > 第二の問題",
+  "asil_baslik": "İkinci Mes'ele"
+ },
+ {
+  "baslik": "第三の問題",
+  "sayfa": 72,
+  "seviye": 2,
+  "yol": "第四の光線 > 光に満ちたハスビーヤの第五の段階 > 第三の問題",
+  "asil_baslik": "Üçüncü Mes'ele"
+ },
+ {
+  "baslik": "第一の側面",
+  "sayfa": 72,
+  "seviye": 3,
+  "yol": "第四の光線 > 光に満ちたハスビーヤの第五の段階 > 第三の問題 > 第一の側面",
+  "asil_baslik": "Birinci Vecih"
+ },
+ {
+  "baslik": "第二の側面",
+  "sayfa": 72,
+  "seviye": 3,
+  "yol": "第四の光線 > 光に満ちたハスビーヤの第五の段階 > 第三の問題 > 第二の側面",
+  "asil_baslik": "İkinci Vecih"
+ },
+ {
+  "baslik": "第三の側面",
+  "sayfa": 72,
+  "seviye": 3,
+  "yol": "第四の光線 > 光に満ちたハスビーヤの第五の段階 > 第三の問題 > 第三の側面",
+  "asil_baslik": "Üçüncü Vecih"
+ },
+ {
+  "baslik": "第四の問題",
+  "sayfa": 73,
+  "seviye": 2,
+  "yol": "第四の光線 > 光に満ちたハスビーヤの第五の段階 > 第四の問題",
+  "asil_baslik": "Dördüncü Mes'ele"
+ },
+ {
+  "baslik": "光に満ちたハスビーヤの第六の段階",
+  "sayfa": 73,
+  "seviye": 1,
+  "yol": "第四の光線 > 光に満ちたハスビーヤの第六の段階",
+  "asil_baslik": "Altıncı Mertebe-i Nuriye-i Hasbiye"
+ },
+ {
+  "baslik": "第一の論証",
+  "sayfa": 74,
+  "seviye": 2,
+  "yol": "第四の光線 > 光に満ちたハスビーヤの第六の段階 > 第一の論証",
+  "asil_baslik": "Birinci Bürhan"
+ },
+ {
+  "baslik": "第二の論証",
+  "sayfa": 75,
+  "seviye": 2,
+  "yol": "第四の光線 > 光に満ちたハスビーヤの第六の段階 > 第二の論証",
+  "asil_baslik": "İkinci Bürhan'ın"
+ },
+ {
+  "baslik": "第一の論点",
+  "sayfa": 76,
+  "seviye": 3,
+  "yol": "第四の光線 > 光に満ちたハスビーヤの第六の段階 > 第二の論証 > 第一の論点",
+  "asil_baslik": "Birinci Nokta"
+ },
+ {
+  "baslik": "第二の論点",
+  "sayfa": 76,
+  "seviye": 3,
+  "yol": "第四の光線 > 光に満ちたハスビーヤの第六の段階 > 第二の論証 > 第二の論点",
+  "asil_baslik": "İkinci Nokta"
+ },
+ {
+  "baslik": "第三の論点",
+  "sayfa": 76,
+  "seviye": 3,
+  "yol": "第四の光線 > 光に満ちたハスビーヤの第六の段階 > 第二の論証 > 第三の論点",
+  "asil_baslik": "Üçüncü Nokta"
+ },
+ {
+  "baslik": "第四の論点",
+  "sayfa": 76,
+  "seviye": 3,
+  "yol": "第四の光線 > 光に満ちたハスビーヤの第六の段階 > 第二の論証 > 第四の論点",
+  "asil_baslik": "Dördüncü Nokta"
+ },
+ {
+  "baslik": "第五の論点",
+  "sayfa": 78,
+  "seviye": 3,
+  "yol": "第四の光線 > 光に満ちたハスビーヤの第六の段階 > 第二の論証 > 第五の論点",
+  "asil_baslik": "Beşinci Nokta"
+ },
+ {
+  "baslik": "第三の論証",
+  "sayfa": 79,
+  "seviye": 2,
+  "yol": "第四の光線 > 光に満ちたハスビーヤの第六の段階 > 第三の論証",
+  "asil_baslik": "Üçüncü Bürhan'ın"
+ },
+ {
+  "baslik": "第一の機微",
+  "sayfa": 79,
+  "seviye": 3,
+  "yol": "第四の光線 > 光に満ちたハスビーヤの第六の段階 > 第三の論証 > 第一の機微",
+  "asil_baslik": "Birinci Nükte"
+ },
+ {
+  "baslik": "第二の機微",
+  "sayfa": 80,
+  "seviye": 3,
+  "yol": "第四の光線 > 光に満ちたハスビーヤの第六の段階 > 第三の論証 > 第二の機微",
+  "asil_baslik": "İkinci Nükte"
+ },
+ {
+  "baslik": "第三の機微",
+  "sayfa": 80,
+  "seviye": 3,
+  "yol": "第四の光線 > 光に満ちたハスビーヤの第六の段階 > 第三の論証 > 第三の機微",
+  "asil_baslik": "Üçüncü Nükte"
+ },
+ {
+  "baslik": "第六の光線",
+  "sayfa": 92,
+  "seviye": 0,
+  "yol": "第六の光線",
+  "asil_baslik": "Altıncı Şua"
+ },
+ {
+  "baslik": "第一の問",
+  "sayfa": 92,
+  "seviye": 1,
+  "yol": "第六の光線 > 第一の問",
+  "asil_baslik": "Birinci Sual"
+ },
+ {
+  "baslik": "第二の問",
+  "sayfa": 95,
+  "seviye": 1,
+  "yol": "第六の光線 > 第二の問",
+  "asil_baslik": "İkinci Sual"
+ },
+ {
+  "baslik": "第一の側面",
+  "sayfa": 95,
+  "seviye": 2,
+  "yol": "第六の光線 > 第二の問 > 第一の側面",
+  "asil_baslik": "Birinci Cihet"
+ },
+ {
+  "baslik": "第二の側面",
+  "sayfa": 96,
+  "seviye": 2,
+  "yol": "第六の光線 > 第二の問 > 第二の側面",
+  "asil_baslik": "İkinci Cihet"
+ },
+ {
+  "baslik": "第三の側面",
+  "sayfa": 96,
+  "seviye": 2,
+  "yol": "第六の光線 > 第二の問 > 第三の側面",
+  "asil_baslik": "Üçüncü Cihet"
+ },
+ {
+  "baslik": "第七の光線",
+  "sayfa": 98,
+  "seviye": 0,
+  "yol": "第七の光線",
+  "asil_baslik": "Yedinci Şua"
+ },
+ {
+  "baslik": "序論",
+  "sayfa": 100,
+  "seviye": 1,
+  "yol": "第七の光線 > 序論",
+  "asil_baslik": "Mukaddeme"
+ },
+ {
+  "baslik": "『最大の徴』",
+  "sayfa": 105,
+  "seviye": 1,
+  "yol": "第七の光線 > 『最大の徴』",
+  "asil_baslik": "Âyet-ül Kübra"
+ },
+ {
+  "baslik": "1.Mertebe@Bu âyet-i",
+  "sayfa": 105,
+  "seviye": 2,
+  "yol": "第七の光線 > 『最大の徴』 > 1.Mertebe@Bu âyet-i",
+  "asil_baslik": "1.Mertebe@Bu âyet-i"
+ },
+ {
+  "baslik": "2.Mertebe@Sonra, dünya",
+  "sayfa": 106,
+  "seviye": 2,
+  "yol": "第七の光線 > 『最大の徴』 > 2.Mertebe@Sonra, dünya",
+  "asil_baslik": "2.Mertebe@Sonra, dünya"
+ },
+ {
+  "baslik": "3.Mertebe@Sonra o seyahat",
+  "sayfa": 110,
+  "seviye": 2,
+  "yol": "第七の光線 > 『最大の徴』 > 3.Mertebe@Sonra o seyahat",
+  "asil_baslik": "3.Mertebe@Sonra o seyahat"
+ },
+ {
+  "baslik": "4.Mertebe@Sonra o mütefekkir",
+  "sayfa": 111,
+  "seviye": 2,
+  "yol": "第七の光線 > 『最大の徴』 > 4.Mertebe@Sonra o mütefekkir",
+  "asil_baslik": "4.Mertebe@Sonra o mütefekkir"
+ },
+ {
+  "baslik": "5.Mertebe@Sonra dağlar",
+  "sayfa": 113,
+  "seviye": 2,
+  "yol": "第七の光線 > 『最大の徴』 > 5.Mertebe@Sonra dağlar",
+  "asil_baslik": "5.Mertebe@Sonra dağlar"
+ },
+ {
+  "baslik": "6.Mertebe@Sonra, o yolcu",
+  "sayfa": 114,
+  "seviye": 2,
+  "yol": "第七の光線 > 『最大の徴』 > 6.Mertebe@Sonra, o yolcu",
+  "asil_baslik": "6.Mertebe@Sonra, o yolcu"
+ },
+ {
+  "baslik": "7.Mertebe@Sonra, seyahat",
+  "sayfa": 116,
+  "seviye": 2,
+  "yol": "第七の光線 > 『最大の徴』 > 7.Mertebe@Sonra, seyahat",
+  "asil_baslik": "7.Mertebe@Sonra, seyahat"
+ },
+ {
+  "baslik": "8.Mertebe@Sonra o mütefekkir",
+  "sayfa": 117,
+  "seviye": 2,
+  "yol": "第七の光線 > 『最大の徴』 > 8.Mertebe@Sonra o mütefekkir",
+  "asil_baslik": "8.Mertebe@Sonra o mütefekkir"
+ },
+ {
+  "baslik": "9.Mertebe@Sonra imanın",
+  "sayfa": 119,
+  "seviye": 2,
+  "yol": "第七の光線 > 『最大の徴』 > 9.Mertebe@Sonra imanın",
+  "asil_baslik": "9.Mertebe@Sonra imanın"
+ },
+ {
+  "baslik": "10.Mertebe@Sonra, imanın",
+  "sayfa": 119,
+  "seviye": 2,
+  "yol": "第七の光線 > 『最大の徴』 > 10.Mertebe@Sonra, imanın",
+  "asil_baslik": "10.Mertebe@Sonra, imanın"
+ },
+ {
+  "baslik": "11.Mertebe@Sonra kema",
+  "sayfa": 120,
+  "seviye": 2,
+  "yol": "第七の光線 > 『最大の徴』 > 11.Mertebe@Sonra kema",
+  "asil_baslik": "11.Mertebe@Sonra kema"
+ },
+ {
+  "baslik": "12-13.Mertebe@Sonra, pür",
+  "sayfa": 121,
+  "seviye": 2,
+  "yol": "第七の光線 > 『最大の徴』 > 12-13.Mertebe@Sonra, pür",
+  "asil_baslik": "12-13.Mertebe@Sonra, pür"
+ },
+ {
+  "baslik": "14-15.Mertebe@Sonra âlem",
+  "sayfa": 123,
+  "seviye": 2,
+  "yol": "第七の光線 > 『最大の徴』 > 14-15.Mertebe@Sonra âlem",
+  "asil_baslik": "14-15.Mertebe@Sonra âlem"
+ },
+ {
+  "baslik": "16.Mertebe@Sonra o dünya",
+  "sayfa": 127,
+  "seviye": 2,
+  "yol": "第七の光線 > 『最大の徴』 > 16.Mertebe@Sonra o dünya",
+  "asil_baslik": "16.Mertebe@Sonra o dünya"
+ },
+ {
+  "baslik": "17.Mertebe@Sonra, bu",
+  "sayfa": 133,
+  "seviye": 2,
+  "yol": "第七の光線 > 『最大の徴』 > 17.Mertebe@Sonra, bu",
+  "asil_baslik": "17.Mertebe@Sonra, bu"
+ },
+ {
+  "baslik": "18.Mertebe@Sonra, bir",
+  "sayfa": 140,
+  "seviye": 2,
+  "yol": "第七の光線 > 『最大の徴』 > 18.Mertebe@Sonra, bir",
+  "asil_baslik": "18.Mertebe@Sonra, bir"
+ },
+ {
+  "baslik": "19.Mertebe@Sonra, dünyaya",
+  "sayfa": 144,
+  "seviye": 2,
+  "yol": "第七の光線 > 『最大の徴』 > 19.Mertebe@Sonra, dünyaya",
+  "asil_baslik": "19.Mertebe@Sonra, dünyaya"
+ },
+ {
+  "baslik": "第二の章",
+  "sayfa": 150,
+  "seviye": 1,
+  "yol": "第七の光線 > 第二の章",
+  "asil_baslik": "İkinci Bâb"
+ },
+ {
+  "baslik": "Birinci menzil@Beraber gittiler",
+  "sayfa": 150,
+  "seviye": 2,
+  "yol": "第七の光線 > 第二の章 > Birinci menzil@Beraber gittiler",
+  "asil_baslik": "Birinci menzil@Beraber gittiler"
+ },
+ {
+  "baslik": "Birinci Hakikat",
+  "sayfa": 150,
+  "seviye": 3,
+  "yol": "第七の光線 > 第二の章 > Birinci menzil@Beraber gittiler > Birinci Hakikat",
+  "asil_baslik": "Birinci Hakikat"
+ },
+ {
+  "baslik": "第二の真理",
+  "sayfa": 151,
+  "seviye": 3,
+  "yol": "第七の光線 > 第二の章 > Birinci menzil@Beraber gittiler > 第二の真理",
+  "asil_baslik": "İkinci Hakikat"
+ },
+ {
+  "baslik": "第三の真理",
+  "sayfa": 151,
+  "seviye": 3,
+  "yol": "第七の光線 > 第二の章 > Birinci menzil@Beraber gittiler > 第三の真理",
+  "asil_baslik": "Üçüncü Hakikat"
+ },
+ {
+  "baslik": "第四の真理",
+  "sayfa": 152,
+  "seviye": 3,
+  "yol": "第七の光線 > 第二の章 > Birinci menzil@Beraber gittiler > 第四の真理",
+  "asil_baslik": "Dördüncü Hakikat"
+ },
+ {
+  "baslik": "Ef'a ve Âsâr menzili@Sonra o sük",
+  "sayfa": 153,
+  "seviye": 2,
+  "yol": "第七の光線 > 第二の章 > Ef'a ve Âsâr menzili@Sonra o sük",
+  "asil_baslik": "Ef'a ve Âsâr menzili@Sonra o sük"
+ },
+ {
+  "baslik": "第一は、",
+  "sayfa": 154,
+  "seviye": 3,
+  "yol": "第七の光線 > 第二の章 > Ef'a ve Âsâr menzili@Sonra o sük > 第一は、",
+  "asil_baslik": "Birincisi"
+ },
+ {
+  "baslik": "第二の真理",
+  "sayfa": 155,
+  "seviye": 3,
+  "yol": "第七の光線 > 第二の章 > Ef'a ve Âsâr menzili@Sonra o sük > 第二の真理",
+  "asil_baslik": "İkinci Hakikat"
+ },
+ {
+  "baslik": "第三の真理",
+  "sayfa": 157,
+  "seviye": 3,
+  "yol": "第七の光線 > 第二の章 > Ef'a ve Âsâr menzili@Sonra o sük > 第三の真理",
+  "asil_baslik": "Üçüncü Hakikat"
+ },
+ {
+  "baslik": "第一の秘義",
+  "sayfa": 158,
+  "seviye": 4,
+  "yol": "第七の光線 > 第二の章 > Ef'a ve Âsâr menzili@Sonra o sük > 第三の真理 > 第一の秘義",
+  "asil_baslik": "Birinci Sır"
+ },
+ {
+  "baslik": "第二の秘義",
+  "sayfa": 159,
+  "seviye": 4,
+  "yol": "第七の光線 > 第二の章 > Ef'a ve Âsâr menzili@Sonra o sük > 第三の真理 > 第二の秘義",
+  "asil_baslik": "İkinci Sır"
+ },
+ {
+  "baslik": "第四の真理",
+  "sayfa": 161,
+  "seviye": 3,
+  "yol": "第七の光線 > 第二の章 > Ef'a ve Âsâr menzili@Sonra o sük > 第四の真理",
+  "asil_baslik": "Dördüncü Hakikat"
+ },
+ {
+  "baslik": "第五の真理",
+  "sayfa": 162,
+  "seviye": 3,
+  "yol": "第七の光線 > 第二の章 > Ef'a ve Âsâr menzili@Sonra o sük > 第五の真理",
+  "asil_baslik": "Beşinci Hakikat"
+ },
+ {
+  "baslik": "Üçüncü menzil@Sonra, o",
+  "sayfa": 166,
+  "seviye": 2,
+  "yol": "第七の光線 > 第二の章 > Üçüncü menzil@Sonra, o",
+  "asil_baslik": "Üçüncü menzil@Sonra, o"
+ },
+ {
+  "baslik": "Birinci Hakikat",
+  "sayfa": 166,
+  "seviye": 3,
+  "yol": "第七の光線 > 第二の章 > Üçüncü menzil@Sonra, o > Birinci Hakikat",
+  "asil_baslik": "Birinci Hakikat"
+ },
+ {
+  "baslik": "第二の真理",
+  "sayfa": 168,
+  "seviye": 3,
+  "yol": "第七の光線 > 第二の章 > Üçüncü menzil@Sonra, o > 第二の真理",
+  "asil_baslik": "İkinci Hakikat"
+ },
+ {
+  "baslik": "第三の真理",
+  "sayfa": 170,
+  "seviye": 3,
+  "yol": "第七の光線 > 第二の章 > Üçüncü menzil@Sonra, o > 第三の真理",
+  "asil_baslik": "Üçüncü Hakikat"
+ },
+ {
+  "baslik": "第四の真理",
+  "sayfa": 172,
+  "seviye": 3,
+  "yol": "第七の光線 > 第二の章 > Üçüncü menzil@Sonra, o > 第四の真理",
+  "asil_baslik": "Dördüncü Hakikat"
+ },
+ {
+  "baslik": "第九の光線",
+  "sayfa": 180,
+  "seviye": 0,
+  "yol": "第九の光線",
+  "asil_baslik": "Dokuzuncu Şua"
+ },
+ {
+  "baslik": "序論",
+  "sayfa": 182,
+  "seviye": 1,
+  "yol": "第九の光線 > 序論",
+  "asil_baslik": "Mukaddeme"
+ },
+ {
+  "baslik": "第一の論点",
+  "sayfa": 182,
+  "seviye": 2,
+  "yol": "第九の光線 > 序論 > 第一の論点",
+  "asil_baslik": "Birinci Nokta"
+ },
+ {
+  "baslik": "第一は、",
+  "sayfa": 182,
+  "seviye": 3,
+  "yol": "第九の光線 > 序論 > 第一の論点 > 第一は、",
+  "asil_baslik": "Birincisi"
+ },
+ {
+  "baslik": "第二の証拠",
+  "sayfa": 182,
+  "seviye": 3,
+  "yol": "第九の光線 > 序論 > 第一の論点 > 第二の証拠",
+  "asil_baslik": "İkinci delil"
+ },
+ {
+  "baslik": "第三の証拠",
+  "sayfa": 183,
+  "seviye": 3,
+  "yol": "第九の光線 > 序論 > 第一の論点 > 第三の証拠",
+  "asil_baslik": "Üçüncü delil"
+ },
+ {
+  "baslik": "第四の証拠",
+  "sayfa": 183,
+  "seviye": 3,
+  "yol": "第九の光線 > 序論 > 第一の論点 > 第四の証拠",
+  "asil_baslik": "Dördüncü delil"
+ },
+ {
+  "baslik": "第二の論点",
+  "sayfa": 184,
+  "seviye": 2,
+  "yol": "第九の光線 > 序論 > 第二の論点",
+  "asil_baslik": "İkinci Nokta"
+ },
+ {
+  "baslik": "第十一の光線",
+  "sayfa": 192,
+  "seviye": 0,
+  "yol": "第十一の光線",
+  "asil_baslik": "Onbirinci Şua"
+ },
+ {
+  "baslik": "果実の論考",
+  "sayfa": 193,
+  "seviye": 1,
+  "yol": "第十一の光線 > 果実の論考",
+  "asil_baslik": "Meyve Risalesi"
+ },
+ {
+  "baslik": "第一は、",
+  "sayfa": 193,
+  "seviye": 2,
+  "yol": "第十一の光線 > 果実の論考 > 第一は、",
+  "asil_baslik": "Birincisi"
+ },
+ {
+  "baslik": "第二の問題の要旨",
+  "sayfa": 195,
+  "seviye": 2,
+  "yol": "第十一の光線 > 果実の論考 > 第二の問題の要旨",
+  "asil_baslik": "İkinci Mes'elenin Hülâsası"
+ },
+ {
+  "baslik": "第三の問題",
+  "sayfa": 198,
+  "seviye": 2,
+  "yol": "第十一の光線 > 果実の論考 > 第三の問題",
+  "asil_baslik": "Üçüncü Mes'ele"
+ },
+ {
+  "baslik": "第四の問題",
+  "sayfa": 202,
+  "seviye": 2,
+  "yol": "第十一の光線 > 果実の論考 > 第四の問題",
+  "asil_baslik": "Dördüncü Mes'ele"
+ },
+ {
+  "baslik": "第五の問題",
+  "sayfa": 204,
+  "seviye": 2,
+  "yol": "第十一の光線 > 果実の論考 > 第五の問題",
+  "asil_baslik": "Beşinci Mes'ele"
+ },
+ {
+  "baslik": "第六の問題",
+  "sayfa": 205,
+  "seviye": 2,
+  "yol": "第十一の光線 > 果実の論考 > 第六の問題",
+  "asil_baslik": "Altıncı Mes'ele"
+ },
+ {
+  "baslik": "第七の問題",
+  "sayfa": 209,
+  "seviye": 2,
+  "yol": "第十一の光線 > 果実の論考 > 第七の問題",
+  "asil_baslik": "Yedinci Mes'ele"
+ },
+ {
+  "baslik": "第八の問題の一つの要約",
+  "sayfa": 222,
+  "seviye": 2,
+  "yol": "第十一の光線 > 果実の論考 > 第八の問題の一つの要約",
+  "asil_baslik": "Sekizinci Mes'elenin Bir Hülâsası"
+ },
+ {
+  "baslik": "第一は、",
+  "sayfa": 222,
+  "seviye": 3,
+  "yol": "第十一の光線 > 果実の論考 > 第八の問題の一つの要約 > 第一は、",
+  "asil_baslik": "Birincisi"
+ },
+ {
+  "baslik": "その第二の果実、個人としての生にかかわる一つの益",
+  "sayfa": 223,
+  "seviye": 3,
+  "yol": "第十一の光線 > 果実の論考 > 第八の問題の一つの要約 > その第二の果実、個人としての生にかかわる一つの益",
+  "asil_baslik": "İkinci meyvesi ve hayat-ı şahsiyeye bakan bir faidesi"
+ },
+ {
+  "baslik": "個人としての生にかかわる第三の益",
+  "sayfa": 223,
+  "seviye": 3,
+  "yol": "第十一の光線 > 果実の論考 > 第八の問題の一つの要約 > 個人としての生にかかわる第三の益",
+  "asil_baslik": "Hayat-ı şahsiyeye ait üçüncü bir faidesi"
+ },
+ {
+  "baslik": "第四の益、人間の社会生活にかかわるもの",
+  "sayfa": 224,
+  "seviye": 3,
+  "yol": "第十一の光線 > 果実の論考 > 第八の問題の一つの要約 > 第四の益、人間の社会生活にかかわるもの",
+  "asil_baslik": "Dördüncü bir faidesi ki, insanın hayat-ı içtimaiyesine bakıyor"
+ },
+ {
+  "baslik": "第一の機微",
+  "sayfa": 229,
+  "seviye": 3,
+  "yol": "第十一の光線 > 果実の論考 > 第八の問題の一つの要約 > 第一の機微",
+  "asil_baslik": "Birinci Nükte"
+ },
+ {
+  "baslik": "第二の機微",
+  "sayfa": 230,
+  "seviye": 3,
+  "yol": "第十一の光線 > 果実の論考 > 第八の問題の一つの要約 > 第二の機微",
+  "asil_baslik": "İkinci Nükte"
+ },
+ {
+  "baslik": "第九の問題",
+  "sayfa": 237,
+  "seviye": 2,
+  "yol": "第十一の光線 > 果実の論考 > 第九の問題",
+  "asil_baslik": "Dokuzuncu Mes'ele"
+ },
+ {
+  "baslik": "第一の論点",
+  "sayfa": 238,
+  "seviye": 3,
+  "yol": "第十一の光線 > 果実の論考 > 第九の問題 > 第一の論点",
+  "asil_baslik": "Birinci Nokta"
+ },
+ {
+  "baslik": "第二の論点",
+  "sayfa": 241,
+  "seviye": 3,
+  "yol": "第十一の光線 > 果実の論考 > 第九の問題 > 第二の論点",
+  "asil_baslik": "İkinci Nokta"
+ },
+ {
+  "baslik": "第三の論点",
+  "sayfa": 242,
+  "seviye": 3,
+  "yol": "第十一の光線 > 果実の論考 > 第九の問題 > 第三の論点",
+  "asil_baslik": "Üçüncü Nokta"
+ },
+ {
+  "baslik": "第十の問題",
+  "sayfa": 243,
+  "seviye": 2,
+  "yol": "第十一の光線 > 果実の論考 > 第十の問題",
+  "asil_baslik": "Onuncu Mes'ele"
+ },
+ {
+  "baslik": "この第十の問題の結びとしての二つの原注",
+  "sayfa": 253,
+  "seviye": 3,
+  "yol": "第十一の光線 > 果実の論考 > 第十の問題 > この第十の問題の結びとしての二つの原注",
+  "asil_baslik": "Bu Onuncu Mes'eleye bir hâtime olarak iki haşiyedir"
+ },
+ {
+  "baslik": "第一は、",
+  "sayfa": 253,
+  "seviye": 4,
+  "yol": "第十一の光線 > 果実の論考 > 第十の問題 > この第十の問題の結びとしての二つの原注 > 第一は、",
+  "asil_baslik": "Birincisi"
+ },
+ {
+  "baslik": "第二の原注",
+  "sayfa": 253,
+  "seviye": 4,
+  "yol": "第十一の光線 > 果実の論考 > 第十の問題 > この第十の問題の結びとしての二つの原注 > 第二の原注",
+  "asil_baslik": "İkinci Haşiye"
+ },
+ {
+  "baslik": "第十一の問題",
+  "sayfa": 257,
+  "seviye": 2,
+  "yol": "第十一の光線 > 果実の論考 > 第十一の問題",
+  "asil_baslik": "Onbirinci Mes'ele"
+ },
+ {
+  "baslik": "結び",
+  "sayfa": 266,
+  "seviye": 2,
+  "yol": "第十一の光線 > 果実の論考 > 結び",
+  "asil_baslik": "Hâtime"
+ },
+ {
+  "baslik": "一つの注意",
+  "sayfa": 268,
+  "seviye": 3,
+  "yol": "第十一の光線 > 果実の論考 > 結び > 一つの注意",
+  "asil_baslik": "Bir İhtar"
+ },
+ {
+  "baslik": "心に浮かびうる一つの問いへの答え",
+  "sayfa": 268,
+  "seviye": 3,
+  "yol": "第十一の光線 > 果実の論考 > 結び > 心に浮かびうる一つの問いへの答え",
+  "asil_baslik": "Hatıra gelebilen bir sualin cevabıdır"
+ },
+ {
+  "baslik": "第十一の問題の原注への、一つの付録（ラーヒカ）",
+  "sayfa": 270,
+  "seviye": 3,
+  "yol": "第十一の光線 > 果実の論考 > 結び > 第十一の問題の原注への、一つの付録（ラーヒカ）",
+  "asil_baslik": "Onbirinci Mes'elenin Haşiyesinin Bir Lâhikasıdır."
+ },
+ {
+  "baslik": "第十二の光線",
+  "sayfa": 278,
+  "seviye": 0,
+  "yol": "第十二の光線",
+  "asil_baslik": "Onikinci Şua"
+ },
+ {
+  "baslik": "次に来る部分は、きわめて重要である",
+  "sayfa": 286,
+  "seviye": 1,
+  "yol": "第十二の光線 > 次に来る部分は、きわめて重要である",
+  "asil_baslik": "Bu gelen kısım çok ehemmiyetlidir"
+ },
+ {
+  "baslik": "ある重要な問いに対する、真理に満ちた答え",
+  "sayfa": 289,
+  "seviye": 1,
+  "yol": "第十二の光線 > ある重要な問いに対する、真理に満ちた答え",
+  "asil_baslik": "Mühim Bir Suale Hakikatlı Bir Cevabdır."
+ },
+ {
+  "baslik": "このたびの小さな弁明のなかで、私はこう述べた",
+  "sayfa": 292,
+  "seviye": 1,
+  "yol": "第十二の光線 > このたびの小さな弁明のなかで、私はこう述べた",
+  "asil_baslik": "Bu defaki küçük müdafaatımda demiştim"
+ },
+ {
+  "baslik": "第十三の光線",
+  "sayfa": 293,
+  "seviye": 0,
+  "yol": "第十三の光線",
+  "asil_baslik": "Onüçüncü Şua"
+ },
+ {
+  "baslik": "第十四の光線",
+  "sayfa": 347,
+  "seviye": 0,
+  "yol": "第十四の光線",
+  "asil_baslik": "Ondördüncü Şua"
+ },
+ {
+  "baslik": "わが陳述への、ごく短い一つの補足",
+  "sayfa": 347,
+  "seviye": 1,
+  "yol": "第十四の光線 > わが陳述への、ごく短い一つの補足",
+  "asil_baslik": "İfademin Kısacık Bir Tetimmesi"
+ },
+ {
+  "baslik": "アフヨンの検察官、ならびに裁判長と陪席判事たちへ",
+  "sayfa": 357,
+  "seviye": 1,
+  "yol": "第十四の光線 > アフヨンの検察官、ならびに裁判長と陪席判事たちへ",
+  "asil_baslik": "Afyon Müddeiumumîsi ve Mahkeme Reisi ve A'zâlarına"
+ },
+ {
+  "baslik": "アフヨン裁判所がわれらを告発したことに対する異議申立書の補足",
+  "sayfa": 368,
+  "seviye": 1,
+  "yol": "第十四の光線 > アフヨン裁判所がわれらを告発したことに対する異議申立書の補足",
+  "asil_baslik": "Afyon Mahkemesinin bizi ittiham etmesine karşı itiraznamenin tetimmesidir"
+ },
+ {
+  "baslik": "アフヨンの政府と法廷、ならびに治安当局に、なお申し述べたき数点",
+  "sayfa": 376,
+  "seviye": 1,
+  "yol": "第十四の光線 > アフヨンの政府と法廷、ならびに治安当局に、なお申し述べたき数点",
+  "asil_baslik": "Afyon hükûmet ve mahkemesine ve zabıtasına daha birkaç nokta maruzatım var"
+ },
+ {
+  "baslik": "アンカラの六つの官庁とアフヨン重罪裁判所とに提出された弁明の、異議申立書としての補足と補遺",
+  "sayfa": 381,
+  "seviye": 1,
+  "yol": "第十四の光線 > アンカラの六つの官庁とアフヨン重罪裁判所とに提出された弁明の、異議申立書としての補足と補遺",
+  "asil_baslik": "Ankara'nın altı makamatına ve Afyon Ağır Ceza Mahkemesine verilen müdafaanın itirazname tetimmesi ve lâhikasıdır"
+ },
+ {
+  "baslik": "起訴状には、私に関して四つの原則が挙げられている",
+  "sayfa": 383,
+  "seviye": 1,
+  "yol": "第十四の光線 > 起訴状には、私に関して四つの原則が挙げられている",
+  "asil_baslik": "İddianamede benim hakkımda dört esas var"
+ },
+ {
+  "baslik": "起訴状における告発の理由、第二の問題",
+  "sayfa": 385,
+  "seviye": 1,
+  "yol": "第十四の光線 > 起訴状における告発の理由、第二の問題",
+  "asil_baslik": "İddianamede sebeb-i ittiham İkinci Mes'ele"
+ },
+ {
+  "baslik": "起訴状に対してアフヨンの法廷に提出された、異議申立書の補足への一つの補遺",
+  "sayfa": 393,
+  "seviye": 1,
+  "yol": "第十四の光線 > 起訴状に対してアフヨンの法廷に提出された、異議申立書の補足への一つの補遺",
+  "asil_baslik": "Afyon Mahkemesine iddianameye karşı verilen itirazname tetimmesinin bir zeylidir"
+ },
+ {
+  "baslik": "内閣に送られた請願書――内閣に対して、私にはきわめて重要なお願いがある",
+  "sayfa": 399,
+  "seviye": 1,
+  "yol": "第十四の光線 > 内閣に送られた請願書――内閣に対して、私にはきわめて重要なお願いがある",
+  "asil_baslik": "Heyet-i Vekile'ye gönderilmiş bir istidadır. Heyet-i Vekile'ye gayet ehemmiyetli bir ricam var"
+ },
+ {
+  "baslik": "鑑定委員会の公正な師（ホジャ）たちに対して、私には三つの問いがある",
+  "sayfa": 403,
+  "seviye": 1,
+  "yol": "第十四の光線 > 鑑定委員会の公正な師（ホジャ）たちに対して、私には三つの問いがある",
+  "asil_baslik": "Ehl-i vukufun insaflı hocalarından üç sualim var"
+ },
+ {
+  "baslik": "正誤表の補遺",
+  "sayfa": 422,
+  "seviye": 1,
+  "yol": "第十四の光線 > 正誤表の補遺",
+  "asil_baslik": "Hata-Savab Cedvelinin Zeylidir"
+ },
+ {
+  "baslik": "破毀院院長へ",
+  "sayfa": 446,
+  "seviye": 1,
+  "yol": "第十四の光線 > 破毀院院長へ",
+  "asil_baslik": "Temyiz Mahkemesi Riyasetine"
+ },
+ {
+  "baslik": "『リサーレイ・ヌール』の正当性を示す一例",
+  "sayfa": 460,
+  "seviye": 1,
+  "yol": "第十四の光線 > 『リサーレイ・ヌール』の正当性を示す一例",
+  "asil_baslik": "Risale-i Nur'un hakkaniyetine bir nümune"
+ },
+ {
+  "baslik": "私が願い出ない理由の第八",
+  "sayfa": 476,
+  "seviye": 1,
+  "yol": "第十四の光線 > 私が願い出ない理由の第八",
+  "asil_baslik": "Adem-i müracaatımın sebeblerinden sekizincisi"
+ },
+ {
+  "baslik": "『青年の導き』への小さな原注",
+  "sayfa": 479,
+  "seviye": 1,
+  "yol": "第十四の光線 > 『青年の導き』への小さな原注",
+  "asil_baslik": "Gençlik Rehberi'nin küçük bir haşiyesi"
+ },
+ {
+  "baslik": "所長をはじめとする獄の管理部に対し、うわべは取るに足りないが、私にとってはきわめて重要な、一つの申し述べたいことがある",
+  "sayfa": 483,
+  "seviye": 1,
+  "yol": "第十四の光線 > 所長をはじめとする獄の管理部に対し、うわべは取るに足りないが、私にとってはきわめて重要な、一つの申し述べたいことがある",
+  "asil_baslik": "Başta müdür olarak hapsin heyet-i idaresine sureten ehemmiyetsiz, fakat bence çok ehemmiyetli bir maruzatım var."
+ },
+ {
+  "baslik": "吉報を告げ、その夢解きの現れ出た、一つの麗しき夢",
+  "sayfa": 488,
+  "seviye": 1,
+  "yol": "第十四の光線 > 吉報を告げ、その夢解きの現れ出た、一つの麗しき夢",
+  "asil_baslik": "Müjdeli ve tabiri çıkmış latif bir rü'ya"
+ },
+ {
+  "baslik": "首相府、司法省、内務省へ",
+  "sayfa": 495,
+  "seviye": 1,
+  "yol": "第十四の光線 > 首相府、司法省、内務省へ",
+  "asil_baslik": "Başbakanlığa, Adliye Bakanlığına, Dâhiliye Bakanlığına"
+ },
+ {
+  "baslik": "第二の種類の解釈は、",
+  "sayfa": 516,
+  "seviye": 1,
+  "yol": "第十四の光線 > 第二の種類の解釈は、",
+  "asil_baslik": "İkinci kısım tefsir ise"
+ },
+ {
+  "baslik": "理性を驚嘆させる、ベディウッザマンの気高き品格の一つ",
+  "sayfa": 524,
+  "seviye": 1,
+  "yol": "第十四の光線 > 理性を驚嘆させる、ベディウッザマンの気高き品格の一つ",
+  "asil_baslik": "Bedîüzzaman'ın akıllara hayret veren bir seciyesi"
+ },
+ {
+  "baslik": "ムスタファ・スングルの上告趣意書",
+  "sayfa": 556,
+  "seviye": 1,
+  "yol": "第十四の光線 > ムスタファ・スングルの上告趣意書",
+  "asil_baslik": "Mustafa Sungur'un Temyiz Layihasıdır"
+ },
+ {
+  "baslik": "第五の光線",
+  "sayfa": 578,
+  "seviye": 0,
+  "yol": "第五の光線",
+  "asil_baslik": "Beşinci Şua"
+ },
+ {
+  "baslik": "第一の論点",
+  "sayfa": 579,
+  "seviye": 1,
+  "yol": "第五の光線 > 第一の論点",
+  "asil_baslik": "Birinci Nokta"
+ },
+ {
+  "baslik": "第二の論点",
+  "sayfa": 579,
+  "seviye": 1,
+  "yol": "第五の光線 > 第二の論点",
+  "asil_baslik": "İkinci Nokta"
+ },
+ {
+  "baslik": "第三の論点",
+  "sayfa": 579,
+  "seviye": 1,
+  "yol": "第五の光線 > 第三の論点",
+  "asil_baslik": "Üçüncü Nokta"
+ },
+ {
+  "baslik": "第一は、",
+  "sayfa": 579,
+  "seviye": 2,
+  "yol": "第五の光線 > 第三の論点 > 第一は、",
+  "asil_baslik": "Birincisi"
+ },
+ {
+  "baslik": "第二は、",
+  "sayfa": 580,
+  "seviye": 2,
+  "yol": "第五の光線 > 第三の論点 > 第二は、",
+  "asil_baslik": "İkincisi"
+ },
+ {
+  "baslik": "第四の論点",
+  "sayfa": 580,
+  "seviye": 1,
+  "yol": "第五の光線 > 第四の論点",
+  "asil_baslik": "Dördüncü Nokta"
+ },
+ {
+  "baslik": "第五の論点",
+  "sayfa": 581,
+  "seviye": 1,
+  "yol": "第五の光線 > 第五の論点",
+  "asil_baslik": "Beşinci Nokta"
+ },
+ {
+  "baslik": "第五の光線の第二の部とその諸問題",
+  "sayfa": 583,
+  "seviye": 1,
+  "yol": "第五の光線 > 第五の光線の第二の部とその諸問題",
+  "asil_baslik": "Beşinci Şua'ın İkinci Makamı ve Mes'eleleri"
+ },
+ {
+  "baslik": "第一の問題",
+  "sayfa": 583,
+  "seviye": 2,
+  "yol": "第五の光線 > 第五の光線の第二の部とその諸問題 > 第一の問題",
+  "asil_baslik": "Birinci Mes'ele"
+ },
+ {
+  "baslik": "第二の問題",
+  "sayfa": 583,
+  "seviye": 2,
+  "yol": "第五の光線 > 第五の光線の第二の部とその諸問題 > 第二の問題",
+  "asil_baslik": "İkinci Mes'ele"
+ },
+ {
+  "baslik": "第三の問題",
+  "sayfa": 583,
+  "seviye": 2,
+  "yol": "第五の光線 > 第五の光線の第二の部とその諸問題 > 第三の問題",
+  "asil_baslik": "Üçüncü Mes'ele"
+ },
+ {
+  "baslik": "第四の問題",
+  "sayfa": 584,
+  "seviye": 2,
+  "yol": "第五の光線 > 第五の光線の第二の部とその諸問題 > 第四の問題",
+  "asil_baslik": "Dördüncü Mes'ele"
+ },
+ {
+  "baslik": "第五の問題",
+  "sayfa": 584,
+  "seviye": 2,
+  "yol": "第五の光線 > 第五の光線の第二の部とその諸問題 > 第五の問題",
+  "asil_baslik": "Beşinci Mes'ele"
+ },
+ {
+  "baslik": "第六の問題",
+  "sayfa": 584,
+  "seviye": 2,
+  "yol": "第五の光線 > 第五の光線の第二の部とその諸問題 > 第六の問題",
+  "asil_baslik": "Altıncı Mes'ele"
+ },
+ {
+  "baslik": "第七の問題",
+  "sayfa": 585,
+  "seviye": 2,
+  "yol": "第五の光線 > 第五の光線の第二の部とその諸問題 > 第七の問題",
+  "asil_baslik": "Yedinci Mes'ele"
+ },
+ {
+  "baslik": "第八の問題",
+  "sayfa": 585,
+  "seviye": 2,
+  "yol": "第五の光線 > 第五の光線の第二の部とその諸問題 > 第八の問題",
+  "asil_baslik": "Sekizinci Mes'ele"
+ },
+ {
+  "baslik": "第九の問題",
+  "sayfa": 585,
+  "seviye": 2,
+  "yol": "第五の光線 > 第五の光線の第二の部とその諸問題 > 第九の問題",
+  "asil_baslik": "Dokuzuncu Mes'ele"
+ },
+ {
+  "baslik": "第十の問題",
+  "sayfa": 585,
+  "seviye": 2,
+  "yol": "第五の光線 > 第五の光線の第二の部とその諸問題 > 第十の問題",
+  "asil_baslik": "Onuncu Mes'ele"
+ },
+ {
+  "baslik": "第十一の問題",
+  "sayfa": 586,
+  "seviye": 2,
+  "yol": "第五の光線 > 第五の光線の第二の部とその諸問題 > 第十一の問題",
+  "asil_baslik": "Onbirinci Mes'ele"
+ },
+ {
+  "baslik": "第十二の問題",
+  "sayfa": 586,
+  "seviye": 2,
+  "yol": "第五の光線 > 第五の光線の第二の部とその諸問題 > 第十二の問題",
+  "asil_baslik": "Onikinci Mes'ele"
+ },
+ {
+  "baslik": "第十三の問題",
+  "sayfa": 587,
+  "seviye": 2,
+  "yol": "第五の光線 > 第五の光線の第二の部とその諸問題 > 第十三の問題",
+  "asil_baslik": "Onüçüncü Mes'ele"
+ },
+ {
+  "baslik": "第十四の問題",
+  "sayfa": 587,
+  "seviye": 2,
+  "yol": "第五の光線 > 第五の光線の第二の部とその諸問題 > 第十四の問題",
+  "asil_baslik": "Ondördüncü Mes'ele"
+ },
+ {
+  "baslik": "第十五の問題",
+  "sayfa": 588,
+  "seviye": 2,
+  "yol": "第五の光線 > 第五の光線の第二の部とその諸問題 > 第十五の問題",
+  "asil_baslik": "Onbeşinci Mes'ele"
+ },
+ {
+  "baslik": "第十六の問題",
+  "sayfa": 588,
+  "seviye": 2,
+  "yol": "第五の光線 > 第五の光線の第二の部とその諸問題 > 第十六の問題",
+  "asil_baslik": "Onaltıncı Mes'ele"
+ },
+ {
+  "baslik": "第十七の問題",
+  "sayfa": 589,
+  "seviye": 2,
+  "yol": "第五の光線 > 第五の光線の第二の部とその諸問題 > 第十七の問題",
+  "asil_baslik": "Onyedinci Mes'ele"
+ },
+ {
+  "baslik": "第十八の問題",
+  "sayfa": 589,
+  "seviye": 2,
+  "yol": "第五の光線 > 第五の光線の第二の部とその諸問題 > 第十八の問題",
+  "asil_baslik": "Onsekizinci Mes'ele"
+ },
+ {
+  "baslik": "第十九の問題",
+  "sayfa": 590,
+  "seviye": 2,
+  "yol": "第五の光線 > 第五の光線の第二の部とその諸問題 > 第十九の問題",
+  "asil_baslik": "Ondokuzuncu Mes'ele"
+ },
+ {
+  "baslik": "第二十の問題",
+  "sayfa": 591,
+  "seviye": 2,
+  "yol": "第五の光線 > 第五の光線の第二の部とその諸問題 > 第二十の問題",
+  "asil_baslik": "Yirminci Mes'ele"
+ },
+ {
+  "baslik": "bir tetimme olarak üç küçük mes'eledir.",
+  "sayfa": 593,
+  "seviye": 2,
+  "yol": "第五の光線 > 第五の光線の第二の部とその諸問題 > bir tetimme olarak üç küçük mes'eledir.",
+  "asil_baslik": "bir tetimme olarak üç küçük mes'eledir."
+ },
+ {
+  "baslik": "第一の問題",
+  "sayfa": 593,
+  "seviye": 3,
+  "yol": "第五の光線 > 第五の光線の第二の部とその諸問題 > bir tetimme olarak üç küçük mes'eledir. > 第一の問題",
+  "asil_baslik": "Birinci Mes'ele"
+ },
+ {
+  "baslik": "第二の問題",
+  "sayfa": 593,
+  "seviye": 3,
+  "yol": "第五の光線 > 第五の光線の第二の部とその諸問題 > bir tetimme olarak üç küçük mes'eledir. > 第二の問題",
+  "asil_baslik": "İkinci Mes'ele"
+ },
+ {
+  "baslik": "第三の小さな問題",
+  "sayfa": 595,
+  "seviye": 3,
+  "yol": "第五の光線 > 第五の光線の第二の部とその諸問題 > bir tetimme olarak üç küçük mes'eledir. > 第三の小さな問題",
+  "asil_baslik": "Üçüncü Küçük Mes'ele"
+ },
+ {
+  "baslik": "第十五の光線",
+  "sayfa": 597,
+  "seviye": 0,
+  "yol": "第十五の光線",
+  "asil_baslik": "Onbeşinci Şua"
+ },
+ {
+  "baslik": "『輝ける明証』",
+  "sayfa": 597,
+  "seviye": 1,
+  "yol": "第十五の光線 > 『輝ける明証』",
+  "asil_baslik": "Elhüccetüzzehra"
+ },
+ {
+  "baslik": "第一部",
+  "sayfa": 597,
+  "seviye": 2,
+  "yol": "第十五の光線 > 『輝ける明証』 > 第一部",
+  "asil_baslik": "Birinci Makam"
+ },
+ {
+  "baslik": "三つの部分から成る",
+  "sayfa": 597,
+  "seviye": 3,
+  "yol": "第十五の光線 > 『輝ける明証』 > 第一部 > 三つの部分から成る",
+  "asil_baslik": "Üç Kısımdır"
+ },
+ {
+  "baslik": "第一の語句",
+  "sayfa": 598,
+  "seviye": 4,
+  "yol": "第十五の光線 > 『輝ける明証』 > 第一部 > 三つの部分から成る > 第一の語句",
+  "asil_baslik": "Birinci Kelime"
+ },
+ {
+  "baslik": "第二の語句",
+  "sayfa": 599,
+  "seviye": 4,
+  "yol": "第十五の光線 > 『輝ける明証』 > 第一部 > 三つの部分から成る > 第二の語句",
+  "asil_baslik": "İkinci Kelime"
+ },
+ {
+  "baslik": "第三の語句",
+  "sayfa": 599,
+  "seviye": 4,
+  "yol": "第十五の光線 > 『輝ける明証』 > 第一部 > 三つの部分から成る > 第三の語句",
+  "asil_baslik": "Üçüncü Kelime"
+ },
+ {
+  "baslik": "第四の語句",
+  "sayfa": 600,
+  "seviye": 4,
+  "yol": "第十五の光線 > 『輝ける明証』 > 第一部 > 三つの部分から成る > 第四の語句",
+  "asil_baslik": "Dördüncü Kelime"
+ },
+ {
+  "baslik": "第五の語句",
+  "sayfa": 600,
+  "seviye": 4,
+  "yol": "第十五の光線 > 『輝ける明証』 > 第一部 > 三つの部分から成る > 第五の語句",
+  "asil_baslik": "Beşinci Kelime"
+ },
+ {
+  "baslik": "第六の語句",
+  "sayfa": 601,
+  "seviye": 4,
+  "yol": "第十五の光線 > 『輝ける明証』 > 第一部 > 三つの部分から成る > 第六の語句",
+  "asil_baslik": "Altıncı Kelime"
+ },
+ {
+  "baslik": "第七の語句",
+  "sayfa": 601,
+  "seviye": 4,
+  "yol": "第十五の光線 > 『輝ける明証』 > 第一部 > 三つの部分から成る > 第七の語句",
+  "asil_baslik": "Yedinci Kelime"
+ },
+ {
+  "baslik": "第八の語句",
+  "sayfa": 602,
+  "seviye": 4,
+  "yol": "第十五の光線 > 『輝ける明証』 > 第一部 > 三つの部分から成る > 第八の語句",
+  "asil_baslik": "Sekizinci Kelime"
+ },
+ {
+  "baslik": "第九の語句",
+  "sayfa": 603,
+  "seviye": 4,
+  "yol": "第十五の光線 > 『輝ける明証』 > 第一部 > 三つの部分から成る > 第九の語句",
+  "asil_baslik": "Dokuzuncu Kelime"
+ },
+ {
+  "baslik": "第十の語句",
+  "sayfa": 605,
+  "seviye": 4,
+  "yol": "第十五の光線 > 『輝ける明証』 > 第一部 > 三つの部分から成る > 第十の語句",
+  "asil_baslik": "Onuncu Kelime"
+ },
+ {
+  "baslik": "第十一の語句",
+  "sayfa": 606,
+  "seviye": 4,
+  "yol": "第十五の光線 > 『輝ける明証』 > 第一部 > 三つの部分から成る > 第十一の語句",
+  "asil_baslik": "Onbirinci Kelime"
+ },
+ {
+  "baslik": "尊き開端章の、簡潔なる要約",
+  "sayfa": 608,
+  "seviye": 3,
+  "yol": "第十五の光線 > 『輝ける明証』 > 第一部 > 尊き開端章の、簡潔なる要約",
+  "asil_baslik": "Fatiha-i Şerife'nin Bir Muhtasar Hülâsası"
+ },
+ {
+  "baslik": "第一の語句",
+  "sayfa": 608,
+  "seviye": 4,
+  "yol": "第十五の光線 > 『輝ける明証』 > 第一部 > 尊き開端章の、簡潔なる要約 > 第一の語句",
+  "asil_baslik": "Birinci Kelime"
+ },
+ {
+  "baslik": "第二の語句",
+  "sayfa": 609,
+  "seviye": 4,
+  "yol": "第十五の光線 > 『輝ける明証』 > 第一部 > 尊き開端章の、簡潔なる要約 > 第二の語句",
+  "asil_baslik": "İkinci Kelime"
+ },
+ {
+  "baslik": "第三の語句",
+  "sayfa": 609,
+  "seviye": 4,
+  "yol": "第十五の光線 > 『輝ける明証』 > 第一部 > 尊き開端章の、簡潔なる要約 > 第三の語句",
+  "asil_baslik": "Üçüncü Kelime"
+ },
+ {
+  "baslik": "第四の語句",
+  "sayfa": 611,
+  "seviye": 4,
+  "yol": "第十五の光線 > 『輝ける明証』 > 第一部 > 尊き開端章の、簡潔なる要約 > 第四の語句",
+  "asil_baslik": "Dördüncü Kelime"
+ },
+ {
+  "baslik": "第五の語句",
+  "sayfa": 612,
+  "seviye": 4,
+  "yol": "第十五の光線 > 『輝ける明証』 > 第一部 > 尊き開端章の、簡潔なる要約 > 第五の語句",
+  "asil_baslik": "Beşinci Kelime"
+ },
+ {
+  "baslik": "第六の語句",
+  "sayfa": 615,
+  "seviye": 4,
+  "yol": "第十五の光線 > 『輝ける明証』 > 第一部 > 尊き開端章の、簡潔なる要約 > 第六の語句",
+  "asil_baslik": "Altıncı Kelime"
+ },
+ {
+  "baslik": "第七の語句",
+  "sayfa": 615,
+  "seviye": 4,
+  "yol": "第十五の光線 > 『輝ける明証』 > 第一部 > 尊き開端章の、簡潔なる要約 > 第七の語句",
+  "asil_baslik": "Yedinci Kelime"
+ },
+ {
+  "baslik": "第八の語句",
+  "sayfa": 617,
+  "seviye": 4,
+  "yol": "第十五の光線 > 『輝ける明証』 > 第一部 > 尊き開端章の、簡潔なる要約 > 第八の語句",
+  "asil_baslik": "Sekizinci Kelime"
+ },
+ {
+  "baslik": "第九の語句",
+  "sayfa": 618,
+  "seviye": 4,
+  "yol": "第十五の光線 > 『輝ける明証』 > 第一部 > 尊き開端章の、簡潔なる要約 > 第九の語句",
+  "asil_baslik": "Dokuzuncu Kelime"
+ },
+ {
+  "baslik": "〔第三のユースフの学び舎（獄）における、ただ一つの講義の第三部分〕",
+  "sayfa": 620,
+  "seviye": 3,
+  "yol": "第十五の光線 > 『輝ける明証』 > 第一部 > 〔第三のユースフの学び舎（獄）における、ただ一つの講義の第三部分〕",
+  "asil_baslik": "Üçüncü Medrese-i Yusufiye'nin tek bir dersinin Üçüncü Kısmı"
+ },
+ {
+  "baslik": "序論",
+  "sayfa": 620,
+  "seviye": 4,
+  "yol": "第十五の光線 > 『輝ける明証』 > 第一部 > 〔第三のユースフの学び舎（獄）における、ただ一つの講義の第三部分〕 > 序論",
+  "asil_baslik": "Mukaddime"
+ },
+ {
+  "baslik": "第一の示唆",
+  "sayfa": 621,
+  "seviye": 4,
+  "yol": "第十五の光線 > 『輝ける明証』 > 第一部 > 〔第三のユースフの学び舎（獄）における、ただ一つの講義の第三部分〕 > 第一の示唆",
+  "asil_baslik": "Birinci İşaret"
+ },
+ {
+  "baslik": "第二の示唆",
+  "sayfa": 621,
+  "seviye": 4,
+  "yol": "第十五の光線 > 『輝ける明証』 > 第一部 > 〔第三のユースフの学び舎（獄）における、ただ一つの講義の第三部分〕 > 第二の示唆",
+  "asil_baslik": "İkinci İşaret"
+ },
+ {
+  "baslik": "第一は、",
+  "sayfa": 622,
+  "seviye": 4,
+  "yol": "第十五の光線 > 『輝ける明証』 > 第一部 > 〔第三のユースフの学び舎（獄）における、ただ一つの講義の第三部分〕 > 第一は、",
+  "asil_baslik": "Birincisi"
+ },
+ {
+  "baslik": "İkinci Şehadet",
+  "sayfa": 623,
+  "seviye": 4,
+  "yol": "第十五の光線 > 『輝ける明証』 > 第一部 > 〔第三のユースフの学び舎（獄）における、ただ一つの講義の第三部分〕 > İkinci Şehadet",
+  "asil_baslik": "İkinci Şehadet"
+ },
+ {
+  "baslik": "Üçüncü Küllî Şehadet",
+  "sayfa": 623,
+  "seviye": 4,
+  "yol": "第十五の光線 > 『輝ける明証』 > 第一部 > 〔第三のユースフの学び舎（獄）における、ただ一つの講義の第三部分〕 > Üçüncü Küllî Şehadet",
+  "asil_baslik": "Üçüncü Küllî Şehadet"
+ },
+ {
+  "baslik": "Dördüncü Şehadet",
+  "sayfa": 624,
+  "seviye": 4,
+  "yol": "第十五の光線 > 『輝ける明証』 > 第一部 > 〔第三のユースフの学び舎（獄）における、ただ一つの講義の第三部分〕 > Dördüncü Şehadet",
+  "asil_baslik": "Dördüncü Şehadet"
+ },
+ {
+  "baslik": "第五、第六、第七、第八の普遍的なる証言",
+  "sayfa": 625,
+  "seviye": 4,
+  "yol": "第十五の光線 > 『輝ける明証』 > 第一部 > 〔第三のユースフの学び舎（獄）における、ただ一つの講義の第三部分〕 > 第五、第六、第七、第八の普遍的なる証言",
+  "asil_baslik": "Beşinci, Altıncı, Yedinci, Sekizinci Küllî Şehadetler"
+ },
+ {
+  "baslik": "第九は、",
+  "sayfa": 627,
+  "seviye": 4,
+  "yol": "第十五の光線 > 『輝ける明証』 > 第一部 > 〔第三のユースフの学び舎（獄）における、ただ一つの講義の第三部分〕 > 第九は、",
+  "asil_baslik": "Dokuzuncusu"
+ },
+ {
+  "baslik": "第十は、",
+  "sayfa": 627,
+  "seviye": 4,
+  "yol": "第十五の光線 > 『輝ける明証』 > 第一部 > 〔第三のユースフの学び舎（獄）における、ただ一つの講義の第三部分〕 > 第十は、",
+  "asil_baslik": "Onuncusu"
+ },
+ {
+  "baslik": "第十一の者",
+  "sayfa": 627,
+  "seviye": 4,
+  "yol": "第十五の光線 > 『輝ける明証』 > 第一部 > 〔第三のユースフの学び舎（獄）における、ただ一つの講義の第三部分〕 > 第十一の者",
+  "asil_baslik": "Onbirincisi"
+ },
+ {
+  "baslik": "第十二の者",
+  "sayfa": 628,
+  "seviye": 4,
+  "yol": "第十五の光線 > 『輝ける明証』 > 第一部 > 〔第三のユースフの学び舎（獄）における、ただ一つの講義の第三部分〕 > 第十二の者",
+  "asil_baslik": "Onikincisi"
+ },
+ {
+  "baslik": "第十三の証言",
+  "sayfa": 628,
+  "seviye": 4,
+  "yol": "第十五の光線 > 『輝ける明証』 > 第一部 > 〔第三のユースフの学び舎（獄）における、ただ一つの講義の第三部分〕 > 第十三の証言",
+  "asil_baslik": "Onüçüncü Şehadet"
+ },
+ {
+  "baslik": "第十四の証言",
+  "sayfa": 629,
+  "seviye": 4,
+  "yol": "第十五の光線 > 『輝ける明証』 > 第一部 > 〔第三のユースフの学び舎（獄）における、ただ一つの講義の第三部分〕 > 第十四の証言",
+  "asil_baslik": "Ondördüncü Şehadet"
+ },
+ {
+  "baslik": "第十五の証言",
+  "sayfa": 631,
+  "seviye": 4,
+  "yol": "第十五の光線 > 『輝ける明証』 > 第一部 > 〔第三のユースフの学び舎（獄）における、ただ一つの講義の第三部分〕 > 第十五の証言",
+  "asil_baslik": "Onbeşinci Şehadet"
+ },
+ {
+  "baslik": "『輝ける明証』の第二の部",
+  "sayfa": 635,
+  "seviye": 2,
+  "yol": "第十五の光線 > 『輝ける明証』 > 『輝ける明証』の第二の部",
+  "asil_baslik": "Elhüccetüzzehra'nın İkinci Makamı"
+ },
+ {
+  "baslik": "十五の証拠の第一",
+  "sayfa": 646,
+  "seviye": 3,
+  "yol": "第十五の光線 > 『輝ける明証』 > 『輝ける明証』の第二の部 > 十五の証拠の第一",
+  "asil_baslik": "Onbeş Delilden Birincisi"
+ },
+ {
+  "baslik": "第二の証拠",
+  "sayfa": 646,
+  "seviye": 3,
+  "yol": "第十五の光線 > 『輝ける明証』 > 『輝ける明証』の第二の部 > 第二の証拠",
+  "asil_baslik": "İkinci Delil"
+ },
+ {
+  "baslik": "第三の証拠",
+  "sayfa": 647,
+  "seviye": 3,
+  "yol": "第十五の光線 > 『輝ける明証』 > 『輝ける明証』の第二の部 > 第三の証拠",
+  "asil_baslik": "Üçüncü Delil"
+ },
+ {
+  "baslik": "第四の証拠",
+  "sayfa": 647,
+  "seviye": 3,
+  "yol": "第十五の光線 > 『輝ける明証』 > 『輝ける明証』の第二の部 > 第四の証拠",
+  "asil_baslik": "Dördüncü Delil"
+ },
+ {
+  "baslik": "注意",
+  "sayfa": 648,
+  "seviye": 3,
+  "yol": "第十五の光線 > 『輝ける明証』 > 『輝ける明証』の第二の部 > 注意",
+  "asil_baslik": "İhtar"
+ },
+ {
+  "baslik": "第五と第六の証拠",
+  "sayfa": 648,
+  "seviye": 3,
+  "yol": "第十五の光線 > 『輝ける明証』 > 『輝ける明証』の第二の部 > 第五と第六の証拠",
+  "asil_baslik": "Beşinci ve Altıncı Delil"
+ },
+ {
+  "baslik": "第七と第八の証拠",
+  "sayfa": 649,
+  "seviye": 3,
+  "yol": "第十五の光線 > 『輝ける明証』 > 『輝ける明証』の第二の部 > 第七と第八の証拠",
+  "asil_baslik": "Yedinci, Sekizinci Delil"
+ },
+ {
+  "baslik": "第九と第十の証拠",
+  "sayfa": 650,
+  "seviye": 3,
+  "yol": "第十五の光線 > 『輝ける明証』 > 『輝ける明証』の第二の部 > 第九と第十の証拠",
+  "asil_baslik": "Dokuzuncu, Onuncu Delil"
+ },
+ {
+  "baslik": "Onbirinci Delil",
+  "sayfa": 651,
+  "seviye": 3,
+  "yol": "第十五の光線 > 『輝ける明証』 > 『輝ける明証』の第二の部 > Onbirinci Delil",
+  "asil_baslik": "Onbirinci Delil"
+ },
+ {
+  "baslik": "第一の光線",
+  "sayfa": 685,
+  "seviye": 0,
+  "yol": "第一の光線",
+  "asil_baslik": "Birinci Şua"
+ },
+ {
+  "baslik": "第一の問",
+  "sayfa": 685,
+  "seviye": 1,
+  "yol": "第一の光線 > 第一の問",
+  "asil_baslik": "Birinci Sual"
+ },
+ {
+  "baslik": "第二の問",
+  "sayfa": 685,
+  "seviye": 1,
+  "yol": "第一の光線 > 第二の問",
+  "asil_baslik": "İkinci Sual"
+ },
+ {
+  "baslik": "第一は、",
+  "sayfa": 687,
+  "seviye": 2,
+  "yol": "第一の光線 > 第二の問 > 第一は、",
+  "asil_baslik": "Birincisi"
+ },
+ {
+  "baslik": "『リサーレイ・ヌール』に目を向ける、その第一の文",
+  "sayfa": 687,
+  "seviye": 3,
+  "yol": "第一の光線 > 第二の問 > 第一は、 > 『リサーレイ・ヌール』に目を向ける、その第一の文",
+  "asil_baslik": "Risale-i Nur'a bakan Birinci Cümlesi"
+ },
+ {
+  "baslik": "その第二の文",
+  "sayfa": 688,
+  "seviye": 3,
+  "yol": "第一の光線 > 第二の問 > 第一は、 > その第二の文",
+  "asil_baslik": "İkinci cümlesi"
+ },
+ {
+  "baslik": "その第三の文",
+  "sayfa": 688,
+  "seviye": 3,
+  "yol": "第一の光線 > 第二の問 > 第一は、 > その第三の文",
+  "asil_baslik": "Üçüncü Cümlesi"
+ },
+ {
+  "baslik": "その第四の文",
+  "sayfa": 688,
+  "seviye": 3,
+  "yol": "第一の光線 > 第二の問 > 第一は、 > その第四の文",
+  "asil_baslik": "Dördüncü Cümlesi"
+ },
+ {
+  "baslik": "その第五の文",
+  "sayfa": 689,
+  "seviye": 3,
+  "yol": "第一の光線 > 第二の問 > 第一は、 > その第五の文",
+  "asil_baslik": "Beşinci Cümlesi"
+ },
+ {
+  "baslik": "警告",
+  "sayfa": 691,
+  "seviye": 3,
+  "yol": "第一の光線 > 第二の問 > 第一は、 > 警告",
+  "asil_baslik": "Tenbih"
+ },
+ {
+  "baslik": "『リサーレイ・ヌール』の諸論考を指し示す第二の御言葉",
+  "sayfa": 692,
+  "seviye": 2,
+  "yol": "第一の光線 > 第二の問 > 『リサーレイ・ヌール』の諸論考を指し示す第二の御言葉",
+  "asil_baslik": "Resail-in Nur'a işaret eden İkinci Âyet"
+ },
+ {
+  "baslik": "第三の名高き御言葉",
+  "sayfa": 693,
+  "seviye": 2,
+  "yol": "第一の光線 > 第二の問 > 第三の名高き御言葉",
+  "asil_baslik": "Üçüncü Âyet-i Meşhure"
+ },
+ {
+  "baslik": "第四の名高き御言葉",
+  "sayfa": 693,
+  "seviye": 2,
+  "yol": "第一の光線 > 第二の問 > 第四の名高き御言葉",
+  "asil_baslik": "Dördüncü Âyet-i Meşhure"
+ },
+ {
+  "baslik": "第五の御言葉",
+  "sayfa": 694,
+  "seviye": 2,
+  "yol": "第一の光線 > 第二の問 > 第五の御言葉",
+  "asil_baslik": "Beşinci Âyet"
+ },
+ {
+  "baslik": "第六の御言葉（アーヤ）",
+  "sayfa": 698,
+  "seviye": 2,
+  "yol": "第一の光線 > 第二の問 > 第六の御言葉（アーヤ）",
+  "asil_baslik": "Altıncı Âyet"
+ },
+ {
+  "baslik": "第七の御言葉",
+  "sayfa": 699,
+  "seviye": 2,
+  "yol": "第一の光線 > 第二の問 > 第七の御言葉",
+  "asil_baslik": "Yedinci Âyet"
+ },
+ {
+  "baslik": "第八の御言葉",
+  "sayfa": 699,
+  "seviye": 2,
+  "yol": "第一の光線 > 第二の問 > 第八の御言葉",
+  "asil_baslik": "Sekizinci Âyet"
+ },
+ {
+  "baslik": "第九の御言葉",
+  "sayfa": 700,
+  "seviye": 2,
+  "yol": "第一の光線 > 第二の問 > 第九の御言葉",
+  "asil_baslik": "Dokuzuncu Âyet"
+ },
+ {
+  "baslik": "第十の御言葉",
+  "sayfa": 700,
+  "seviye": 2,
+  "yol": "第一の光線 > 第二の問 > 第十の御言葉",
+  "asil_baslik": "Onuncu Âyet"
+ },
+ {
+  "baslik": "第十一の御言葉",
+  "sayfa": 700,
+  "seviye": 2,
+  "yol": "第一の光線 > 第二の問 > 第十一の御言葉",
+  "asil_baslik": "Onbirinci Âyet"
+ },
+ {
+  "baslik": "第十二の御言葉",
+  "sayfa": 700,
+  "seviye": 2,
+  "yol": "第一の光線 > 第二の問 > 第十二の御言葉",
+  "asil_baslik": "Onikinci Âyet"
+ },
+ {
+  "baslik": "第十三の御言葉",
+  "sayfa": 701,
+  "seviye": 2,
+  "yol": "第一の光線 > 第二の問 > 第十三の御言葉",
+  "asil_baslik": "Onüçüncü Âyet"
+ },
+ {
+  "baslik": "第十四の御言葉",
+  "sayfa": 701,
+  "seviye": 2,
+  "yol": "第一の光線 > 第二の問 > 第十四の御言葉",
+  "asil_baslik": "Ondördüncü Âyet"
+ },
+ {
+  "baslik": "第十五の御言葉",
+  "sayfa": 703,
+  "seviye": 2,
+  "yol": "第一の光線 > 第二の問 > 第十五の御言葉",
+  "asil_baslik": "Onbeşinci Âyet"
+ },
+ {
+  "baslik": "第十六の御言葉",
+  "sayfa": 703,
+  "seviye": 2,
+  "yol": "第一の光線 > 第二の問 > 第十六の御言葉",
+  "asil_baslik": "Onaltıncı Âyet"
+ },
+ {
+  "baslik": "第十七の御言葉",
+  "sayfa": 704,
+  "seviye": 2,
+  "yol": "第一の光線 > 第二の問 > 第十七の御言葉",
+  "asil_baslik": "Onyedinci Âyet"
+ },
+ {
+  "baslik": "第十八の御言葉",
+  "sayfa": 705,
+  "seviye": 2,
+  "yol": "第一の光線 > 第二の問 > 第十八の御言葉",
+  "asil_baslik": "Onsekizinci Âyet"
+ },
+ {
+  "baslik": "第十九の御言葉",
+  "sayfa": 705,
+  "seviye": 2,
+  "yol": "第一の光線 > 第二の問 > 第十九の御言葉",
+  "asil_baslik": "Ondokuzuncu Âyet"
+ },
+ {
+  "baslik": "第二十の御言葉",
+  "sayfa": 706,
+  "seviye": 2,
+  "yol": "第一の光線 > 第二の問 > 第二十の御言葉",
+  "asil_baslik": "Yirminci Âyet"
+ },
+ {
+  "baslik": "第二十一の御言葉、あるいは諸々の御言葉",
+  "sayfa": 706,
+  "seviye": 2,
+  "yol": "第一の光線 > 第二の問 > 第二十一の御言葉、あるいは諸々の御言葉",
+  "asil_baslik": "Yirmibirinci Âyet veya Âyetler"
+ },
+ {
+  "baslik": "第二十二の御言葉（アーヤ）、ならびに一連の御言葉",
+  "sayfa": 709,
+  "seviye": 2,
+  "yol": "第一の光線 > 第二の問 > 第二十二の御言葉（アーヤ）、ならびに一連の御言葉",
+  "asil_baslik": "Yirmiikinci Âyet ve Âyetler"
+ },
+ {
+  "baslik": "第二十三の御言葉",
+  "sayfa": 710,
+  "seviye": 2,
+  "yol": "第一の光線 > 第二の問 > 第二十三の御言葉",
+  "asil_baslik": "Yirmiüçüncü Âyet"
+ },
+ {
+  "baslik": "第二十四の御言葉、ならびに一連の御言葉",
+  "sayfa": 710,
+  "seviye": 2,
+  "yol": "第一の光線 > 第二の問 > 第二十四の御言葉、ならびに一連の御言葉",
+  "asil_baslik": "Yirmidördüncü Âyet ve Âyetler"
+ },
+ {
+  "baslik": "第二十五の御言葉",
+  "sayfa": 714,
+  "seviye": 2,
+  "yol": "第一の光線 > 第二の問 > 第二十五の御言葉",
+  "asil_baslik": "Yirmibeşinci Âyet"
+ },
+ {
+  "baslik": "第二十六の御言葉",
+  "sayfa": 716,
+  "seviye": 2,
+  "yol": "第一の光線 > 第二の問 > 第二十六の御言葉",
+  "asil_baslik": "Yirmialtıncı Âyet"
+ },
+ {
+  "baslik": "第二十七の御言葉",
+  "sayfa": 718,
+  "seviye": 2,
+  "yol": "第一の光線 > 第二の問 > 第二十七の御言葉",
+  "asil_baslik": "Yirmiyedinci Âyet"
+ },
+ {
+  "baslik": "第二十八の御言葉",
+  "sayfa": 719,
+  "seviye": 2,
+  "yol": "第一の光線 > 第二の問 > 第二十八の御言葉",
+  "asil_baslik": "Yirmisekizinci Âyet"
+ },
+ {
+  "baslik": "第二十九の御言葉",
+  "sayfa": 720,
+  "seviye": 2,
+  "yol": "第一の光線 > 第二の問 > 第二十九の御言葉",
+  "asil_baslik": "Yirmidokuzuncu Âyet"
+ },
+ {
+  "baslik": "第二十九の御言葉における思い違いについての詳細",
+  "sayfa": 723,
+  "seviye": 2,
+  "yol": "第一の光線 > 第二の問 > 第二十九の御言葉における思い違いについての詳細",
+  "asil_baslik": "Yirmidokuzuncu Âyetin sehvine dair tafsilât"
+ },
+ {
+  "baslik": "第三の御言葉",
+  "sayfa": 724,
+  "seviye": 3,
+  "yol": "第一の光線 > 第二の問 > 第二十九の御言葉における思い違いについての詳細 > 第三の御言葉",
+  "asil_baslik": "Üçüncü Âyet"
+ },
+ {
+  "baslik": "第四の御言葉",
+  "sayfa": 725,
+  "seviye": 3,
+  "yol": "第一の光線 > 第二の問 > 第二十九の御言葉における思い違いについての詳細 > 第四の御言葉",
+  "asil_baslik": "Dördüncü Âyetin"
+ },
+ {
+  "baslik": "第五の御言葉",
+  "sayfa": 726,
+  "seviye": 3,
+  "yol": "第一の光線 > 第二の問 > 第二十九の御言葉における思い違いについての詳細 > 第五の御言葉",
+  "asil_baslik": "Beşinci Âyette"
+ },
+ {
+  "baslik": "第八の光線",
+  "sayfa": 727,
+  "seviye": 0,
+  "yol": "第八の光線",
+  "asil_baslik": "Sekizinci Şua"
+ },
+ {
+  "baslik": "第一は、",
+  "sayfa": 728,
+  "seviye": 1,
+  "yol": "第八の光線 > 第一は、",
+  "asil_baslik": "Birincisi"
+ },
+ {
+  "baslik": "第二の暗示",
+  "sayfa": 731,
+  "seviye": 1,
+  "yol": "第八の光線 > 第二の暗示",
+  "asil_baslik": "İkinci Remz"
+ },
+ {
+  "baslik": "第三の暗示",
+  "sayfa": 733,
+  "seviye": 1,
+  "yol": "第八の光線 > 第三の暗示",
+  "asil_baslik": "Üçüncü Remz"
+ },
+ {
+  "baslik": "第一は、",
+  "sayfa": 734,
+  "seviye": 2,
+  "yol": "第八の光線 > 第三の暗示 > 第一は、",
+  "asil_baslik": "Birincisi"
+ },
+ {
+  "baslik": "第二は、",
+  "sayfa": 734,
+  "seviye": 2,
+  "yol": "第八の光線 > 第三の暗示 > 第二は、",
+  "asil_baslik": "İkincisi"
+ },
+ {
+  "baslik": "第三は、",
+  "sayfa": 734,
+  "seviye": 2,
+  "yol": "第八の光線 > 第三の暗示 > 第三は、",
+  "asil_baslik": "Üçüncüsü"
+ },
+ {
+  "baslik": "第四の暗示",
+  "sayfa": 737,
+  "seviye": 1,
+  "yol": "第八の光線 > 第四の暗示",
+  "asil_baslik": "Dördüncü Remz"
+ },
+ {
+  "baslik": "第五の暗示",
+  "sayfa": 740,
+  "seviye": 1,
+  "yol": "第八の光線 > 第五の暗示",
+  "asil_baslik": "Beşinci Remz"
+ },
+ {
+  "baslik": "第六の暗示",
+  "sayfa": 742,
+  "seviye": 1,
+  "yol": "第八の光線 > 第六の暗示",
+  "asil_baslik": "Altıncı Remz"
+ },
+ {
+  "baslik": "第七の暗示",
+  "sayfa": 744,
+  "seviye": 1,
+  "yol": "第八の光線 > 第七の暗示",
+  "asil_baslik": "Yedinci Remz"
+ },
+ {
+  "baslik": "第八の暗示",
+  "sayfa": 748,
+  "seviye": 1,
+  "yol": "第八の光線 > 第八の暗示",
+  "asil_baslik": "Sekizinci Remz"
+ },
+ {
+  "baslik": "第一の問",
+  "sayfa": 748,
+  "seviye": 2,
+  "yol": "第八の光線 > 第八の暗示 > 第一の問",
+  "asil_baslik": "Birinci Sual"
+ },
+ {
+  "baslik": "第二の問",
+  "sayfa": 749,
+  "seviye": 2,
+  "yol": "第八の光線 > 第八の暗示 > 第二の問",
+  "asil_baslik": "İkinci Sual"
+ },
+ {
+  "baslik": "第一は、",
+  "sayfa": 749,
+  "seviye": 2,
+  "yol": "第八の光線 > 第八の暗示 > 第一は、",
+  "asil_baslik": "Birincisi"
+ },
+ {
+  "baslik": "第二は、",
+  "sayfa": 750,
+  "seviye": 2,
+  "yol": "第八の光線 > 第八の暗示 > 第二は、",
+  "asil_baslik": "İkincisi"
+ },
+ {
+  "baslik": "第三は、",
+  "sayfa": 750,
+  "seviye": 2,
+  "yol": "第八の光線 > 第八の暗示 > 第三は、",
+  "asil_baslik": "Üçüncüsü"
+ },
+ {
+  "baslik": "第二十九の閃光より、第二の章",
+  "sayfa": 753,
+  "seviye": 1,
+  "yol": "第八の光線 > 第二十九の閃光より、第二の章",
+  "asil_baslik": "Yirmidokuzuncu Lem'adan İkinci Bâb"
+ },
+ {
+  "baslik": "第一の論点",
+  "sayfa": 753,
+  "seviye": 2,
+  "yol": "第八の光線 > 第二十九の閃光より、第二の章 > 第一の論点",
+  "asil_baslik": "Birinci Nokta"
+ },
+ {
+  "baslik": "第二の論点",
+  "sayfa": 755,
+  "seviye": 2,
+  "yol": "第八の光線 > 第二十九の閃光より、第二の章 > 第二の論点",
+  "asil_baslik": "İkinci Nokta"
+ },
+ {
+  "baslik": "第三の論点",
+  "sayfa": 756,
+  "seviye": 2,
+  "yol": "第八の光線 > 第二十九の閃光より、第二の章 > 第三の論点",
+  "asil_baslik": "Üçüncü Nokta"
+ },
+ {
+  "baslik": "第四の論点",
+  "sayfa": 756,
+  "seviye": 2,
+  "yol": "第八の光線 > 第二十九の閃光より、第二の章 > 第四の論点",
+  "asil_baslik": "Dördüncü Nokta"
+ },
+ {
+  "baslik": "第五の論点",
+  "sayfa": 757,
+  "seviye": 2,
+  "yol": "第八の光線 > 第二十九の閃光より、第二の章 > 第五の論点",
+  "asil_baslik": "Beşinci Nokta"
+ },
+ {
+  "baslik": "第六の論点",
+  "sayfa": 757,
+  "seviye": 2,
+  "yol": "第八の光線 > 第二十九の閃光より、第二の章 > 第六の論点",
+  "asil_baslik": "Altıncı Nokta"
+ },
+ {
+  "baslik": "第七の論点",
+  "sayfa": 758,
+  "seviye": 2,
+  "yol": "第八の光線 > 第二十九の閃光より、第二の章 > 第七の論点",
+  "asil_baslik": "Yedinci Nokta"
+ },
+ {
+  "baslik": "第八の論点",
+  "sayfa": 759,
+  "seviye": 2,
+  "yol": "第八の光線 > 第二十九の閃光より、第二の章 > 第八の論点",
+  "asil_baslik": "Sekizinci Nokta"
+ },
+ {
+  "baslik": "第九の論点",
+  "sayfa": 760,
+  "seviye": 2,
+  "yol": "第八の光線 > 第二十九の閃光より、第二の章 > 第九の論点",
+  "asil_baslik": "Dokuzuncu Nokta"
+ },
+ {
+  "baslik": "目次",
+  "sayfa": 763,
+  "seviye": 0,
+  "yol": "目次",
+  "asil_baslik": "İÇİNDEKİLER"
+ }
+]

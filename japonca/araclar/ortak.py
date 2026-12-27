@@ -11,8 +11,14 @@ AR_RUN = re.compile(r'[﴿%s](?:[%s\s﴿﴾٭،؟,.…\-:]*[%s﴾])?' % (AR, AR,
 MEAL = re.compile(r'\[Meali:.*?\](?=\s|$|[,.;:!?)}"”»\'’]|⟦)')
 PISARET = re.compile(r'\s*⟦P(\d+)⟧\s*')
 
+# Arapçası farklı olduğu için otomatik eşlemesi elle değiştirilen birimler: {id: [yeni ref] | null (kendi çevirisi var)}
+_RD = os.path.join(CAL, 'ref_duzelt.json')
+REF_DUZELT = json.load(open(_RD, encoding='utf-8')) if os.path.exists(_RD) else {}
 def birimler(kod):
-    return [json.loads(l) for l in open(os.path.join(P_BIRIM, kod + '.jsonl'))]
+    U = [json.loads(l) for l in open(os.path.join(P_BIRIM, kod + '.jsonl'))]
+    for u in U:
+        if u['id'] in REF_DUZELT: u['ref'] = REF_DUZELT[u['id']]
+    return U
 
 def ayikla(metin):
     """Arapça ibareleri ⟦A#: …⟧ yapar; (işaretli metin, arapça listesi) döner"""

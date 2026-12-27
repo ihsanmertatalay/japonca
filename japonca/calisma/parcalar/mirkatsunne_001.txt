@@ -227,6 +227,7 @@ evvel → 最初の御方（アウワル）  ※ism-i İlahî
 sekva → 『訴え（シェクヴァー）』  ※eser
 sems i hakikat → 真理の太陽
 kubra → 大前提  ※mantık
+bedevi → ベデヴィー（遊牧の民／未開の者）
 
 ## Önceki bağlam (çevrilmeyecek)
 
@@ -706,12 +707,12 @@ Evet denilir. Çünki Resul-i Ekrem'in bir şiarı olan Aleyhissalâtü Vesselâ
 
 @@ 794
 Kardeşlerimizden birisinin namaz tesbihatında tekâsül göstermesine binaen dedim: Namazdan sonraki tesbihatlar, tarîkat-ı Muhammediye'dir (A.S.M.) ve velayet-i Ahmediye'nin (A.S.M.) bir evradıdır. O noktadan ehemmiyeti büyüktür. Sonra, bu kelimenin hakikatı böyle inkişaf etti: Nasılki risalete inkılab eden velayet-i Ahmediye (A.S.M.) bütün velayetlerin fevkindedir; öyle de, o velayetin tarîkatı ve o velayet-i kübranın evrad-ı mahsusası olan namazın akabindeki tesbihat, o derece sair tarîkatların ve evradların fevkindedir. Bu sır dahi şöyle inkişaf etti ki:
-~~ BENZER stgayb:01151
-~~ KAYNAK FARKLARI (benzer → bu): “tekâsülüne” → “tekâsül göstermesine”; “(A.M.)” → “(A.S.M.)”; “(A.M.)” → “(A.S.M.)”; “nokta-i nazarda” → “noktadan”; “(A.M.)” → “(A.S.M.)”; “farz namazların” → “namazın”; “Ve” → “”
-~~ bu birimde ortak kısım: “Kardeşlerimizden birisinin namaz tesbihatında tekâsül … sır dahi şöyle inkişaf etti”
-~~ MEVCUT ÇEVİRİSİ: われらの兄弟の一人が、礼拝の讃美の唱念を怠りがちであったことにもとづいて、私はこう言った。礼拝の後の讃美の唱念は、ムハンマド（彼に祝福と平安あれ）のタリーカ（道）であり、アフマド（彼に祝福と平安あれ）の聖者性（ワラーヤ）の、一つの日課の唱念である。その観点からすれば、その重要性は大きい、と。その後、この言葉の真理は、次のように開き示された。使徒性へと転じた、アフマド（彼に祝福と平安あれ）の聖者性は、すべての聖者性の上にある。それと同じように、その聖者性のタリーカであり、その最大の聖者性に固有の日課の唱念である、義務（ファルド）の礼拝の直後の讃美の唱念は、それほどまでに、ほかの諸々のタリーカと日課の唱念との上にあるのである。そして、この秘義もまた、次のように開き示された。
+~~ BENZER kastamonu:00790
+~~ KAYNAK FARKLARI (benzer → bu): “(A.M.)” → “(A.S.M.)”; “(A.M.)” → “(A.S.M.)”; “(A.M.)” → “(A.S.M.)”
+~~ MEVCUT ÇEVİRİSİ: われらの兄弟の一人が、礼拝の讃美の唱念を怠りがちであったことにもとづいて、私はこう言った。礼拝の後の讃美の唱念は、ムハンマド（彼に祝福と平安あれ）のタリーカ（道）であり、アフマド（彼に祝福と平安あれ）の聖者性（ワラーヤ）の、一つの日課の唱念である。その点からして、その重要性は大きい、と。その後、この言葉の真理は、次のように開き示された。使徒性へと転じた、アフマド（彼に祝福と平安あれ）の聖者性は、すべての聖者性の上にある。それと同じように、その聖者性のタリーカであり、その最大の聖者性に固有の日課の唱念である、礼拝の直後の讃美の唱念は、それほどまでに、ほかの諸々のタリーカと日課の唱念との上にあるのである。この秘義もまた、次のように開き示された。
 
 == 795 (tekrar; ÇEVRİLMEYECEK) Nasıl zikir dairesinde bir mecliste veyahut hatme-i Nakşîde bir mescidde birbiriyle alâkadar heyet-i mecmuada nuranî bir vaziyet hissediliyor. Kalbi hüşyar bir …
+   → 唱念の輪をなす一つの集いにおいて、あるいはナクシュバンディーの通誦の行われる一つのモスクにおいて、互いに結ばれた人々の全体のうちに、光に満ちた一つのありさまが感じられる。心の目覚めた人は、礼拝の後に「スブハーナッラー（アッラーに讃えあれ）、…
 
 == 797 (tekrar; ÇEVRİLMEYECEK) İ'lem Eyyühel-Aziz!
    → 知れ、親愛なる者よ！

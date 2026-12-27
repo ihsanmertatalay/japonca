@@ -1,0 +1,807 @@
+[
+ {
+  "baslik": "光のマスナヴィー",
+  "sayfa": 4,
+  "seviye": 0,
+  "yol": "光のマスナヴィー",
+  "asil_baslik": "MESNEVİ-İ NURİYE"
+ },
+ {
+  "baslik": "お詫び",
+  "sayfa": 5,
+  "seviye": 0,
+  "yol": "お詫び",
+  "asil_baslik": "İtizar"
+ },
+ {
+  "baslik": "mukaddemesi",
+  "sayfa": 7,
+  "seviye": 0,
+  "yol": "mukaddemesi",
+  "asil_baslik": "mukaddemesi"
+ },
+ {
+  "baslik": "第一の論点",
+  "sayfa": 7,
+  "seviye": 1,
+  "yol": "mukaddemesi > 第一の論点",
+  "asil_baslik": "Birinci Nokta"
+ },
+ {
+  "baslik": "第二の論点",
+  "sayfa": 7,
+  "seviye": 1,
+  "yol": "mukaddemesi > 第二の論点",
+  "asil_baslik": "İkinci Nokta"
+ },
+ {
+  "baslik": "第三の論点",
+  "sayfa": 8,
+  "seviye": 1,
+  "yol": "mukaddemesi > 第三の論点",
+  "asil_baslik": "Üçüncü Nokta"
+ },
+ {
+  "baslik": "第四の論点",
+  "sayfa": 8,
+  "seviye": 1,
+  "yol": "mukaddemesi > 第四の論点",
+  "asil_baslik": "Dördüncü Nokta"
+ },
+ {
+  "baslik": "第五の論点",
+  "sayfa": 9,
+  "seviye": 1,
+  "yol": "mukaddemesi > 第五の論点",
+  "asil_baslik": "Beşinci Nokta"
+ },
+ {
+  "baslik": "閃光集",
+  "sayfa": 10,
+  "seviye": 0,
+  "yol": "閃光集",
+  "asil_baslik": "Lem'alar"
+ },
+ {
+  "baslik": "警告",
+  "sayfa": 11,
+  "seviye": 1,
+  "yol": "閃光集 > 警告",
+  "asil_baslik": "TENBİH"
+ },
+ {
+  "baslik": "第一の閃光",
+  "sayfa": 12,
+  "seviye": 1,
+  "yol": "閃光集 > 第一の閃光",
+  "asil_baslik": "BİRİNCİ LEM'A"
+ },
+ {
+  "baslik": "第二の閃光",
+  "sayfa": 12,
+  "seviye": 1,
+  "yol": "閃光集 > 第二の閃光",
+  "asil_baslik": "İKİNCİ LEM'A"
+ },
+ {
+  "baslik": "第三の閃光",
+  "sayfa": 13,
+  "seviye": 1,
+  "yol": "閃光集 > 第三の閃光",
+  "asil_baslik": "ÜÇÜNCÜ LEM'A"
+ },
+ {
+  "baslik": "第四の閃光",
+  "sayfa": 14,
+  "seviye": 1,
+  "yol": "閃光集 > 第四の閃光",
+  "asil_baslik": "DÖRDÜNCÜ LEM'A"
+ },
+ {
+  "baslik": "第五の閃光",
+  "sayfa": 14,
+  "seviye": 1,
+  "yol": "閃光集 > 第五の閃光",
+  "asil_baslik": "BEŞİNCİ LEM'A"
+ },
+ {
+  "baslik": "第六の閃光",
+  "sayfa": 15,
+  "seviye": 1,
+  "yol": "閃光集 > 第六の閃光",
+  "asil_baslik": "ALTINCI LEM'A"
+ },
+ {
+  "baslik": "第七の閃光",
+  "sayfa": 16,
+  "seviye": 1,
+  "yol": "閃光集 > 第七の閃光",
+  "asil_baslik": "YEDİNCİ LEM'A"
+ },
+ {
+  "baslik": "第八の閃光",
+  "sayfa": 17,
+  "seviye": 1,
+  "yol": "閃光集 > 第八の閃光",
+  "asil_baslik": "SEKİZİNCİ LEM'A"
+ },
+ {
+  "baslik": "第九の閃光",
+  "sayfa": 17,
+  "seviye": 1,
+  "yol": "閃光集 > 第九の閃光",
+  "asil_baslik": "DOKUZUNCU LEM'A"
+ },
+ {
+  "baslik": "第十の閃光",
+  "sayfa": 17,
+  "seviye": 1,
+  "yol": "閃光集 > 第十の閃光",
+  "asil_baslik": "ONUNCU LEM'A"
+ },
+ {
+  "baslik": "第十一の閃光",
+  "sayfa": 18,
+  "seviye": 1,
+  "yol": "閃光集 > 第十一の閃光",
+  "asil_baslik": "ONBİRİNCİ LEM'A"
+ },
+ {
+  "baslik": "第十二の閃光",
+  "sayfa": 19,
+  "seviye": 1,
+  "yol": "閃光集 > 第十二の閃光",
+  "asil_baslik": "ONİKİNCİ LEM'A"
+ },
+ {
+  "baslik": "第十三の閃光",
+  "sayfa": 19,
+  "seviye": 1,
+  "yol": "閃光集 > 第十三の閃光",
+  "asil_baslik": "ONÜÇÜNCÜ LEM'A"
+ },
+ {
+  "baslik": "第十四の閃光",
+  "sayfa": 20,
+  "seviye": 1,
+  "yol": "閃光集 > 第十四の閃光",
+  "asil_baslik": "ONDÖRDÜNCÜ LEM'A"
+ },
+ {
+  "baslik": "露（ラシュハ）の数々",
+  "sayfa": 21,
+  "seviye": 0,
+  "yol": "露（ラシュハ）の数々",
+  "asil_baslik": "Reşhalar"
+ },
+ {
+  "baslik": "第一の露",
+  "sayfa": 21,
+  "seviye": 1,
+  "yol": "露（ラシュハ）の数々 > 第一の露",
+  "asil_baslik": "BİRİNCİ REŞHA"
+ },
+ {
+  "baslik": "第二の露",
+  "sayfa": 22,
+  "seviye": 1,
+  "yol": "露（ラシュハ）の数々 > 第二の露",
+  "asil_baslik": "İKİNCİ REŞHA"
+ },
+ {
+  "baslik": "第三の露",
+  "sayfa": 23,
+  "seviye": 1,
+  "yol": "露（ラシュハ）の数々 > 第三の露",
+  "asil_baslik": "ÜÇÜNCÜ REŞHA"
+ },
+ {
+  "baslik": "第四の露",
+  "sayfa": 23,
+  "seviye": 1,
+  "yol": "露（ラシュハ）の数々 > 第四の露",
+  "asil_baslik": "DÖRDÜNCÜ REŞHA"
+ },
+ {
+  "baslik": "第五の露",
+  "sayfa": 24,
+  "seviye": 1,
+  "yol": "露（ラシュハ）の数々 > 第五の露",
+  "asil_baslik": "BEŞİNCİ REŞHA"
+ },
+ {
+  "baslik": "第六の露",
+  "sayfa": 25,
+  "seviye": 1,
+  "yol": "露（ラシュハ）の数々 > 第六の露",
+  "asil_baslik": "ALTINCI REŞHA"
+ },
+ {
+  "baslik": "第七の露",
+  "sayfa": 25,
+  "seviye": 1,
+  "yol": "露（ラシュハ）の数々 > 第七の露",
+  "asil_baslik": "YEDİNCİ REŞHA"
+ },
+ {
+  "baslik": "第八の露",
+  "sayfa": 26,
+  "seviye": 1,
+  "yol": "露（ラシュハ）の数々 > 第八の露",
+  "asil_baslik": "SEKİZİNCİ REŞHA"
+ },
+ {
+  "baslik": "第九の露",
+  "sayfa": 26,
+  "seviye": 1,
+  "yol": "露（ラシュハ）の数々 > 第九の露",
+  "asil_baslik": "DOKUZUNCU REŞHA"
+ },
+ {
+  "baslik": "第十の露",
+  "sayfa": 27,
+  "seviye": 1,
+  "yol": "露（ラシュハ）の数々 > 第十の露",
+  "asil_baslik": "ONUNCU REŞHA"
+ },
+ {
+  "baslik": "第十一の露",
+  "sayfa": 28,
+  "seviye": 1,
+  "yol": "露（ラシュハ）の数々 > 第十一の露",
+  "asil_baslik": "ONBİRİNCİ REŞHA"
+ },
+ {
+  "baslik": "第十二の露",
+  "sayfa": 29,
+  "seviye": 1,
+  "yol": "露（ラシュハ）の数々 > 第十二の露",
+  "asil_baslik": "ONİKİNCİ REŞHA"
+ },
+ {
+  "baslik": "「ラー・スィイヤマー（とりわけ）」の諸節",
+  "sayfa": 33,
+  "seviye": 0,
+  "yol": "「ラー・スィイヤマー（とりわけ）」の諸節",
+  "asil_baslik": "Lâsiyyemalar"
+ },
+ {
+  "baslik": "雫（カトラ）",
+  "sayfa": 50,
+  "seviye": 0,
+  "yol": "雫（カトラ）",
+  "asil_baslik": "Katre"
+ },
+ {
+  "baslik": "著述の趣意",
+  "sayfa": 50,
+  "seviye": 1,
+  "yol": "雫（カトラ） > 著述の趣意",
+  "asil_baslik": "İFADE-İ MERAM"
+ },
+ {
+  "baslik": "序論",
+  "sayfa": 51,
+  "seviye": 1,
+  "yol": "雫（カトラ） > 序論",
+  "asil_baslik": "Mukaddeme"
+ },
+ {
+  "baslik": "第一の言明",
+  "sayfa": 52,
+  "seviye": 2,
+  "yol": "雫（カトラ） > 序論 > 第一の言明",
+  "asil_baslik": "Birinci Kelâm"
+ },
+ {
+  "baslik": "第二の言明",
+  "sayfa": 52,
+  "seviye": 2,
+  "yol": "雫（カトラ） > 序論 > 第二の言明",
+  "asil_baslik": "İkinci Kelâm"
+ },
+ {
+  "baslik": "第三の言明",
+  "sayfa": 52,
+  "seviye": 2,
+  "yol": "雫（カトラ） > 序論 > 第三の言明",
+  "asil_baslik": "Üçüncü Kelâm"
+ },
+ {
+  "baslik": "第四の言明",
+  "sayfa": 52,
+  "seviye": 2,
+  "yol": "雫（カトラ） > 序論 > 第四の言明",
+  "asil_baslik": "Dördüncü Kelâm"
+ },
+ {
+  "baslik": "第一章",
+  "sayfa": 53,
+  "seviye": 1,
+  "yol": "雫（カトラ） > 第一章",
+  "asil_baslik": "Birinci Bâb"
+ },
+ {
+  "baslik": "推賛の辞（タクリーズ）",
+  "sayfa": 64,
+  "seviye": 1,
+  "yol": "雫（カトラ） > 推賛の辞（タクリーズ）",
+  "asil_baslik": "TAKRİZ"
+ },
+ {
+  "baslik": "結び",
+  "sayfa": 65,
+  "seviye": 1,
+  "yol": "雫（カトラ） > 結び",
+  "asil_baslik": "Hâtime"
+ },
+ {
+  "baslik": "第一の病",
+  "sayfa": 65,
+  "seviye": 2,
+  "yol": "雫（カトラ） > 結び > 第一の病",
+  "asil_baslik": "Birinci Hastalık"
+ },
+ {
+  "baslik": "第二の病",
+  "sayfa": 65,
+  "seviye": 2,
+  "yol": "雫（カトラ） > 結び > 第二の病",
+  "asil_baslik": "İkinci Hastalık"
+ },
+ {
+  "baslik": "第三の病",
+  "sayfa": 66,
+  "seviye": 2,
+  "yol": "雫（カトラ） > 結び > 第三の病",
+  "asil_baslik": "Üçüncü Hastalık"
+ },
+ {
+  "baslik": "第四の病",
+  "sayfa": 66,
+  "seviye": 2,
+  "yol": "雫（カトラ） > 結び > 第四の病",
+  "asil_baslik": "Dördüncü Hastalık"
+ },
+ {
+  "baslik": "第一の真理",
+  "sayfa": 67,
+  "seviye": 2,
+  "yol": "雫（カトラ） > 結び > 第一の真理",
+  "asil_baslik": "Birinci Hakikat"
+ },
+ {
+  "baslik": "第二の真理",
+  "sayfa": 67,
+  "seviye": 2,
+  "yol": "雫（カトラ） > 結び > 第二の真理",
+  "asil_baslik": "İkinci Hakikat"
+ },
+ {
+  "baslik": "第三の真理",
+  "sayfa": 68,
+  "seviye": 2,
+  "yol": "雫（カトラ） > 結び > 第三の真理",
+  "asil_baslik": "Üçüncü Hakikat"
+ },
+ {
+  "baslik": "第四の真理",
+  "sayfa": 68,
+  "seviye": 2,
+  "yol": "雫（カトラ） > 結び > 第四の真理",
+  "asil_baslik": "Dördüncü Hakikat"
+ },
+ {
+  "baslik": "『雫（カトラ）』の補遺",
+  "sayfa": 76,
+  "seviye": 0,
+  "yol": "『雫（カトラ）』の補遺",
+  "asil_baslik": "Katre'nin Zeyli"
+ },
+ {
+  "baslik": "『泡沫（フバーブ）』",
+  "sayfa": 84,
+  "seviye": 0,
+  "yol": "『泡沫（フバーブ）』",
+  "asil_baslik": "Hubab"
+ },
+ {
+  "baslik": "『泡沫（フバーブ）』補遺",
+  "sayfa": 107,
+  "seviye": 0,
+  "yol": "『泡沫（フバーブ）』補遺",
+  "asil_baslik": "Zeyl-ül Hubab"
+ },
+ {
+  "baslik": "『種粒（ハッバ）』",
+  "sayfa": 116,
+  "seviye": 0,
+  "yol": "『種粒（ハッバ）』",
+  "asil_baslik": "Habbe"
+ },
+ {
+  "baslik": "『種粒（ハッバ）』の補遺",
+  "sayfa": 134,
+  "seviye": 0,
+  "yol": "『種粒（ハッバ）』の補遺",
+  "asil_baslik": "Zeyl-ül Habbe"
+ },
+ {
+  "baslik": "補遺の補遺",
+  "sayfa": 143,
+  "seviye": 0,
+  "yol": "補遺の補遺",
+  "asil_baslik": "Zeyl-üz Zeyl"
+ },
+ {
+  "baslik": "『花（ズフラ）』",
+  "sayfa": 149,
+  "seviye": 0,
+  "yol": "『花（ズフラ）』",
+  "asil_baslik": "Zühre"
+ },
+ {
+  "baslik": "序論",
+  "sayfa": 149,
+  "seviye": 1,
+  "yol": "『花（ズフラ）』 > 序論",
+  "asil_baslik": "Mukaddeme"
+ },
+ {
+  "baslik": "第一の覚え書き",
+  "sayfa": 150,
+  "seviye": 1,
+  "yol": "『花（ズフラ）』 > 第一の覚え書き",
+  "asil_baslik": "BİRİNCİ NOTA"
+ },
+ {
+  "baslik": "第二の覚え書き",
+  "sayfa": 150,
+  "seviye": 1,
+  "yol": "『花（ズフラ）』 > 第二の覚え書き",
+  "asil_baslik": "İKİNCİ NOTA"
+ },
+ {
+  "baslik": "第三の覚え書き",
+  "sayfa": 150,
+  "seviye": 1,
+  "yol": "『花（ズフラ）』 > 第三の覚え書き",
+  "asil_baslik": "ÜÇÜNCÜ NOTA"
+ },
+ {
+  "baslik": "第四の覚え書き",
+  "sayfa": 151,
+  "seviye": 1,
+  "yol": "『花（ズフラ）』 > 第四の覚え書き",
+  "asil_baslik": "DÖRDÜNCÜ NOTA"
+ },
+ {
+  "baslik": "第五の覚え書き",
+  "sayfa": 151,
+  "seviye": 1,
+  "yol": "『花（ズフラ）』 > 第五の覚え書き",
+  "asil_baslik": "BEŞİNCİ NOTA"
+ },
+ {
+  "baslik": "第六の覚え書き",
+  "sayfa": 158,
+  "seviye": 1,
+  "yol": "『花（ズフラ）』 > 第六の覚え書き",
+  "asil_baslik": "ALTINCI NOTA"
+ },
+ {
+  "baslik": "第七の覚え書き",
+  "sayfa": 159,
+  "seviye": 1,
+  "yol": "『花（ズフラ）』 > 第七の覚え書き",
+  "asil_baslik": "YEDİNCİ NOTA"
+ },
+ {
+  "baslik": "第八の覚え書き",
+  "sayfa": 161,
+  "seviye": 1,
+  "yol": "『花（ズフラ）』 > 第八の覚え書き",
+  "asil_baslik": "SEKİZİNCİ NOTA"
+ },
+ {
+  "baslik": "第九の覚え書き",
+  "sayfa": 165,
+  "seviye": 1,
+  "yol": "『花（ズフラ）』 > 第九の覚え書き",
+  "asil_baslik": "DOKUZUNCU NOTA"
+ },
+ {
+  "baslik": "第十の覚え書き",
+  "sayfa": 166,
+  "seviye": 1,
+  "yol": "『花（ズフラ）』 > 第十の覚え書き",
+  "asil_baslik": "ONUNCU NOTA"
+ },
+ {
+  "baslik": "第十一の覚え書き",
+  "sayfa": 167,
+  "seviye": 1,
+  "yol": "『花（ズフラ）』 > 第十一の覚え書き",
+  "asil_baslik": "ONBİRİNCİ NOTA"
+ },
+ {
+  "baslik": "第十二の覚え書き",
+  "sayfa": 168,
+  "seviye": 1,
+  "yol": "『花（ズフラ）』 > 第十二の覚え書き",
+  "asil_baslik": "ONİKİNCİ NOTA"
+ },
+ {
+  "baslik": "第十三の覚書",
+  "sayfa": 170,
+  "seviye": 1,
+  "yol": "『花（ズフラ）』 > 第十三の覚書",
+  "asil_baslik": "ONÜÇÜNCÜ NOTA"
+ },
+ {
+  "baslik": "第一は、",
+  "sayfa": 170,
+  "seviye": 2,
+  "yol": "『花（ズフラ）』 > 第十三の覚書 > 第一は、",
+  "asil_baslik": "Birincisi"
+ },
+ {
+  "baslik": "第二の問題",
+  "sayfa": 171,
+  "seviye": 2,
+  "yol": "『花（ズフラ）』 > 第十三の覚書 > 第二の問題",
+  "asil_baslik": "İkinci Mes'ele"
+ },
+ {
+  "baslik": "第三の問題",
+  "sayfa": 172,
+  "seviye": 2,
+  "yol": "『花（ズフラ）』 > 第十三の覚書 > 第三の問題",
+  "asil_baslik": "Üçüncü Mes'ele"
+ },
+ {
+  "baslik": "第四の問題",
+  "sayfa": 173,
+  "seviye": 2,
+  "yol": "『花（ズフラ）』 > 第十三の覚書 > 第四の問題",
+  "asil_baslik": "Dördüncü Mes'ele"
+ },
+ {
+  "baslik": "第五の問題",
+  "sayfa": 175,
+  "seviye": 2,
+  "yol": "『花（ズフラ）』 > 第十三の覚書 > 第五の問題",
+  "asil_baslik": "Beşinci Mes'ele"
+ },
+ {
+  "baslik": "第十四の覚書",
+  "sayfa": 175,
+  "seviye": 1,
+  "yol": "『花（ズフラ）』 > 第十四の覚書",
+  "asil_baslik": "ONDÖRDÜNCÜ NOTA"
+ },
+ {
+  "baslik": "第一の暗示",
+  "sayfa": 175,
+  "seviye": 2,
+  "yol": "『花（ズフラ）』 > 第十四の覚書 > 第一の暗示",
+  "asil_baslik": "Birinci Remiz"
+ },
+ {
+  "baslik": "第二の暗示",
+  "sayfa": 176,
+  "seviye": 2,
+  "yol": "『花（ズフラ）』 > 第十四の覚書 > 第二の暗示",
+  "asil_baslik": "İkinci Remiz"
+ },
+ {
+  "baslik": "第三の暗示",
+  "sayfa": 177,
+  "seviye": 2,
+  "yol": "『花（ズフラ）』 > 第十四の覚書 > 第三の暗示",
+  "asil_baslik": "Üçüncü Remiz"
+ },
+ {
+  "baslik": "第四の暗示",
+  "sayfa": 177,
+  "seviye": 2,
+  "yol": "『花（ズフラ）』 > 第十四の覚書 > 第四の暗示",
+  "asil_baslik": "Dördüncü Remiz"
+ },
+ {
+  "baslik": "第十五の覚書",
+  "sayfa": 178,
+  "seviye": 1,
+  "yol": "『花（ズフラ）』 > 第十五の覚書",
+  "asil_baslik": "ONBEŞİNCİ NOTA"
+ },
+ {
+  "baslik": "第一の問題",
+  "sayfa": 178,
+  "seviye": 2,
+  "yol": "『花（ズフラ）』 > 第十五の覚書 > 第一の問題",
+  "asil_baslik": "Birinci Mes'ele"
+ },
+ {
+  "baslik": "『微粒子（ザッラ）』",
+  "sayfa": 180,
+  "seviye": 0,
+  "yol": "『微粒子（ザッラ）』",
+  "asil_baslik": "Zerre"
+ },
+ {
+  "baslik": "『香り（シェンメ）』",
+  "sayfa": 192,
+  "seviye": 0,
+  "yol": "『香り（シェンメ）』",
+  "asil_baslik": "Şemme"
+ },
+ {
+  "baslik": "第十の論考",
+  "sayfa": 204,
+  "seviye": 0,
+  "yol": "第十の論考",
+  "asil_baslik": "Onuncu Risale"
+ },
+ {
+  "baslik": "ONDÖRDÜNCÜ REŞHA",
+  "sayfa": 230,
+  "seviye": 0,
+  "yol": "ONDÖRDÜNCÜ REŞHA",
+  "asil_baslik": "ONDÖRDÜNCÜ REŞHA"
+ },
+ {
+  "baslik": "第一の雫",
+  "sayfa": 230,
+  "seviye": 1,
+  "yol": "ONDÖRDÜNCÜ REŞHA > 第一の雫",
+  "asil_baslik": "BİRİNCİ KATRE"
+ },
+ {
+  "baslik": "第二の雫",
+  "sayfa": 230,
+  "seviye": 1,
+  "yol": "ONDÖRDÜNCÜ REŞHA > 第二の雫",
+  "asil_baslik": "İKİNCİ KATRE"
+ },
+ {
+  "baslik": "第三の雫",
+  "sayfa": 230,
+  "seviye": 1,
+  "yol": "ONDÖRDÜNCÜ REŞHA > 第三の雫",
+  "asil_baslik": "ÜÇÜNCÜ KATRE"
+ },
+ {
+  "baslik": "第一の論点",
+  "sayfa": 230,
+  "seviye": 2,
+  "yol": "ONDÖRDÜNCÜ REŞHA > 第三の雫 > 第一の論点",
+  "asil_baslik": "Birinci Nokta"
+ },
+ {
+  "baslik": "第二の論点",
+  "sayfa": 231,
+  "seviye": 2,
+  "yol": "ONDÖRDÜNCÜ REŞHA > 第三の雫 > 第二の論点",
+  "asil_baslik": "İkinci Nokta"
+ },
+ {
+  "baslik": "第三の論点",
+  "sayfa": 231,
+  "seviye": 2,
+  "yol": "ONDÖRDÜNCÜ REŞHA > 第三の雫 > 第三の論点",
+  "asil_baslik": "Üçüncü Nokta"
+ },
+ {
+  "baslik": "第四の論点",
+  "sayfa": 231,
+  "seviye": 2,
+  "yol": "ONDÖRDÜNCÜ REŞHA > 第三の雫 > 第四の論点",
+  "asil_baslik": "Dördüncü Nokta"
+ },
+ {
+  "baslik": "第五の論点",
+  "sayfa": 232,
+  "seviye": 2,
+  "yol": "ONDÖRDÜNCÜ REŞHA > 第三の雫 > 第五の論点",
+  "asil_baslik": "Beşinci Nokta"
+ },
+ {
+  "baslik": "第六の論点",
+  "sayfa": 232,
+  "seviye": 2,
+  "yol": "ONDÖRDÜNCÜ REŞHA > 第三の雫 > 第六の論点",
+  "asil_baslik": "Altıncı Nokta"
+ },
+ {
+  "baslik": "第四の雫",
+  "sayfa": 232,
+  "seviye": 1,
+  "yol": "ONDÖRDÜNCÜ REŞHA > 第四の雫",
+  "asil_baslik": "DÖRDÜNCÜ KATRE"
+ },
+ {
+  "baslik": "第六の雫",
+  "sayfa": 234,
+  "seviye": 1,
+  "yol": "ONDÖRDÜNCÜ REŞHA > 第六の雫",
+  "asil_baslik": "ALTINCI KATRE"
+ },
+ {
+  "baslik": "『炎（シュウラ）』",
+  "sayfa": 236,
+  "seviye": 0,
+  "yol": "『炎（シュウラ）』",
+  "asil_baslik": "Şu'le"
+ },
+ {
+  "baslik": "『炎（シュウラ）』補遺",
+  "sayfa": 243,
+  "seviye": 0,
+  "yol": "『炎（シュウラ）』補遺",
+  "asil_baslik": "Şu'le'nin Zeyli"
+ },
+ {
+  "baslik": "論点",
+  "sayfa": 245,
+  "seviye": 0,
+  "yol": "論点",
+  "asil_baslik": "Nokta"
+ },
+ {
+  "baslik": "著述の趣意",
+  "sayfa": 245,
+  "seviye": 1,
+  "yol": "論点 > 著述の趣意",
+  "asil_baslik": "İFADE-İ MERAM"
+ },
+ {
+  "baslik": "第一の論証",
+  "sayfa": 246,
+  "seviye": 1,
+  "yol": "論点 > 第一の論証",
+  "asil_baslik": "Birinci Bürhan"
+ },
+ {
+  "baslik": "第二の論証",
+  "sayfa": 246,
+  "seviye": 1,
+  "yol": "論点 > 第二の論証",
+  "asil_baslik": "İkinci Bürhan"
+ },
+ {
+  "baslik": "第三の論証",
+  "sayfa": 246,
+  "seviye": 1,
+  "yol": "論点 > 第三の論証",
+  "asil_baslik": "Üçüncü Bürhan"
+ },
+ {
+  "baslik": "第四の論証",
+  "sayfa": 246,
+  "seviye": 1,
+  "yol": "論点 > 第四の論証",
+  "asil_baslik": "Dördüncü Bürhan"
+ },
+ {
+  "baslik": "解明",
+  "sayfa": 257,
+  "seviye": 0,
+  "yol": "解明",
+  "asil_baslik": "TENVİR"
+ },
+ {
+  "baslik": "収録内容について",
+  "sayfa": 259,
+  "seviye": 0,
+  "yol": "収録内容について",
+  "asil_baslik": "MÜNDERECAT HAKKINDA"
+ },
+ {
+  "baslik": "目録",
+  "sayfa": 260,
+  "seviye": 0,
+  "yol": "目録",
+  "asil_baslik": "Fihrist"
+ }
+]

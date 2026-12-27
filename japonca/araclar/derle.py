@@ -22,9 +22,16 @@ def sinirlar(t):
             S.add(j)
     return sorted(S)
 
+ISK = lambda x: re.sub(r'[^\u0621-\u064A]', '', x).translate(str.maketrans('آأإىئؤة', 'اااييوه', 'ء'))
+def ar_uyarla(ja, kaynak):
+    """yapıştırılan çevirideki Arapça ibareleri, harfleri aynıysa hedef kitabın kendi imlasıyla (hareke) değiştirir"""
+    K = {}
+    for a in AR_RUN.findall(re.sub(r'\[Meali:.*?\]', '', PISARET.sub(' ', kaynak), flags=re.S)): K.setdefault(ISK(a), a)
+    return AR_RUN.sub(lambda m: K.get(ISK(m.group(0)), m.group(0)) if ISK(m.group(0)) else m.group(0), ja)
+
 def grup_yapistir(G, jas):
     """G: hedef birimler (kaynak metinli); jas: yapıştırılacak çeviriler → [(sayfa|None, metin)]"""
-    ja = '\n\n'.join(PISARET.sub('', x) for x in jas)
+    ja = ar_uyarla('\n\n'.join(PISARET.sub('', x) for x in jas), '\n'.join(u['metin'] for u in G))
     kirik = []; w = 0; say = G[0]['sayfa']
     for u in G:
         if u['sayfa'] != say and u['sayfa'] > say: kirik.append((w, u['sayfa'])); say = u['sayfa']

@@ -1,6 +1,7 @@
 # PARÇA ramazan_001 — Ramazan İktisad Şükür (sayfa 4–94)
 
 ## Terimler (bu parçada geçenler; bağlayıcı)
+cenab i hak → 至高なるアッラー  ※Cenab-ı Hak(k)
 zat i hayy → 永生にして自存なる御方  ※Zât-ı Hayy-u Kayyum
 hayy → 永生なる御方（ハイイ）
 rahman → 慈悲あまねく御方（ラフマーン）
@@ -22,7 +23,9 @@ ayet → 御言葉（アーヤ）  ※Kur'an âyeti; kevnî delil manasında 徴
 oruc → 断食
 ramazan i serif → 尊きラマダーン月
 ramazan → ラマダーン月
+leyle i kadir → 御稜威の夜（ライラトゥル・カドル）
 hatme → 通誦（ハトム）
+dua → 祈願  ※du'a
 hamd → 称讃
 sukur → 感謝
 ubudiyet → しもべとしての務め（ウブーディーヤ）
@@ -53,6 +56,7 @@ iktisad → 節度・倹約
 israf → 浪費
 rizk → 糧（リズク）
 risale i nur → 『リサーレイ・ヌール』  ※kitap külliyatı; 『』ile
+nur talebe → ヌールの学徒
 risale → 論考
 risaleler → 諸論考
 bediuzzaman → ベディウッザマン  ※(時代の比類なき人)
@@ -81,12 +85,14 @@ malik → 所有し給う御方（マーリク）  ※ism-i İlahî
 ihtira → 無からの創出（イフティラー）
 insa → 築き上げること（インシャー）
 tiryak → 霊薬
+sadik → サードゥク  ※şahıs
 mertebe → 位階  ※Lem'a-i Arabiye
 zaruret → やむを得ぬ必要  ※fıkhî
 latifeler → 精妙なる諸機能（ラターイフ）  ※insandaki
 dirhem → ディルハム
 sukr u manevi → 内なる感謝
 iltifat i rahmani → 慈悲あまねく御方の御厚情
+niyaz → 懇願（ニヤーズ）
 nahiye → 郷
 rezzak i rahim → 慈愛深き、糧を授け給う御方
 zat i hayy ve muhyi → 永生にして生を与え給う御方
@@ -94,6 +100,7 @@ dest i gaybi → 不可視の手
 ism i hak → 「真理なる御方（ハック）」の御名
 okka → オッカ
 hikmet i amme → あまねき叡智
+niyet → 意図（ニーヤ）
 iltifat → 転換（イルティファート）  ※belâgatta gaybetten hitaba geçiş
 suret → 様相  ※Onuncu Söz'deki On İki Suret
 saltanat i rububiyet → 主性の王権
@@ -180,9 +187,21 @@ Ramazan Risalesi
 == 49 (tekrar; ÇEVRİLMEYECEK) اَلسَّلَامُ عَلَيْكُمْ وَ رَحْمَةُ اللّٰهِ وَ بَرَكَاتُهُ اَبَدًا دَٓائِمًا 
    → اَلسَّلَامُ عَلَيْكُمْ وَ رَحْمَةُ اللّٰهِ وَ بَرَكَاتُهُ اَبَدًا دَائِمًا［あなたがたの上に、平安と、アッラーの慈悲と、その祝福とが、永遠に、絶えることなくあらんこと…
 
-== (… arada 3 tekrar birimi daha …)
+== 50 (tekrar; ÇEVRİLMEYECEK) Aziz sıddık kardeşlerim!
+   → 親愛なる、誠実なる兄弟たちよ！
+
+@@ 51
+Evvelâ: Sizin Leyle-i Berat'ınızı ve gelecek bayramınızı tebrik eder ve bu gelecek Leyle-i Kadr'i hakkınızda ve hakkımızda bin aydan daha hayırlı olmasını ve defter-i a'malinize böyle geçmesini Cenab-ı Hak'tan niyaz ediyoruz ve böylece, bayrama kadar ⟦A1: اَللّٰهُمَّ اجْعَلْ لَيْلَةَ قَدْرِنَا ف۪ى هٰذَا الرَّمَضَانَ خَيْرًا مِنْ اَلْفِ شَهْرٍ لَنَا وَ لِطَلَبَةِ الرَّسَٓائِلِ النُّورِ الصَّادِق۪ينَ⟧ [Meali: Allah'ım! Bu Ramazan'da Leyle-i Kadrimizi bize ve sadık Risale-i Nur talebelerine bin aydan daha hayırlı kıl.] duasını etmeye niyet ettik.
+~~ BENZER kastamonu:00684
+~~ KAYNAK FARKLARI (benzer → bu): “Ramazanınızı” → “bayramınızı”; “a'malimize” → “a'malinize”
+~~ bu birimde ortak kısım: “Sizin Leyle-i Berat'ınızı ve gelecek … ⟨Arapça⟩ duasını etmeye niyet ettik.”
+~~ MEVCUT ÇEVİRİSİ: あなたがたの赦免の夜と、来たるラマダーン月とを祝い、この来たるべき御稜威の夜が、あなたがたにとっても、われらにとっても、千の月よりも優れたものとなり、われらの行いの記録簿にそのように記されることを、至高なるアッラーに懇願する。そして、このようにして、祭り（イード）の日まで、⟨Arapça⟩［アッラーよ、このラマダーン月におけるわれらの御稜威の夜を、われらと、『リサーレイ・ヌール』の諸論考の忠実なる学徒たちとにとって、千の月よりも優れたものとなし給え］という祈願を捧げる意図（ニーヤ）を、われらは立てた。
+
+== 52 (tekrar; ÇEVRİLMEYECEK) Hem sizin iki mu'cizeli Kur'anı bizlere bu mübarek aylarda göndermeniz, inşâallah o derece medar-ı bereket ve sevab ve hasenat ve fütuhat olacak ki; hakkımızda …
+   → また、あなたがたが、奇跡を帯びた二部のクルアーンを、この祝福された月々にわれらに送ってくれたことは、インシャーアッラー、大いなる祝福（バラカ）と報奨と善と勝利の開けとのよすがとなり、その度合いは、このラマダーン月の一日一日が、われらにとって…
 
 == 53 (tekrar; ÇEVRİLMEYECEK) Şimdiden biz tedbir ettik ki: İki Kur'an'ı, Risale-i Nur'un buradaki has talebeleri Ramazan-ı Şerif'te, herbiri her günde bir cüz'ünü sizin ile beraber okumak i…
+   → われらは今から、次のように手はずを整えた。その二部のクルアーンを、ここにいる『リサーレイ・ヌール』の選り抜きの学徒たちが、尊きラマダーン月に、各自が毎日その一巻（ジュズ）を、あなたがたとともに読むことによって、ラマダーン月の一日ごとに、一回…
 
 == 54 (tekrar; ÇEVRİLMEYECEK) Said Nursî
    → サイード・ヌルスィー

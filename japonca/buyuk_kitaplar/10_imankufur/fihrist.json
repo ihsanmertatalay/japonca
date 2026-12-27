@@ -1,0 +1,548 @@
+[
+ {
+  "baslik": "信仰と不信仰",
+  "sayfa": 4,
+  "seviye": 0,
+  "yol": "信仰と不信仰",
+  "asil_baslik": "İman ve Küfür"
+ },
+ {
+  "baslik": "この世紀における、第二の恐るべき状態",
+  "sayfa": 10,
+  "seviye": 0,
+  "yol": "この世紀における、第二の恐るべき状態",
+  "asil_baslik": "Bu asırda ikinci dehşetli hal"
+ },
+ {
+  "baslik": "第一の言葉",
+  "sayfa": 13,
+  "seviye": 0,
+  "yol": "第一の言葉",
+  "asil_baslik": "Birinci Söz"
+ },
+ {
+  "baslik": "第二の言葉",
+  "sayfa": 16,
+  "seviye": 0,
+  "yol": "第二の言葉",
+  "asil_baslik": "İkinci Söz"
+ },
+ {
+  "baslik": "第三の言葉",
+  "sayfa": 19,
+  "seviye": 0,
+  "yol": "第三の言葉",
+  "asil_baslik": "Üçüncü Söz"
+ },
+ {
+  "baslik": "第四の言葉",
+  "sayfa": 22,
+  "seviye": 0,
+  "yol": "第四の言葉",
+  "asil_baslik": "Dördüncü Söz"
+ },
+ {
+  "baslik": "第五の言葉",
+  "sayfa": 25,
+  "seviye": 0,
+  "yol": "第五の言葉",
+  "asil_baslik": "Beşinci Söz"
+ },
+ {
+  "baslik": "第六の言葉",
+  "sayfa": 28,
+  "seviye": 0,
+  "yol": "第六の言葉",
+  "asil_baslik": "Altıncı Söz"
+ },
+ {
+  "baslik": "第七の言葉",
+  "sayfa": 34,
+  "seviye": 0,
+  "yol": "第七の言葉",
+  "asil_baslik": "Yedinci Söz"
+ },
+ {
+  "baslik": "第八の言葉",
+  "sayfa": 40,
+  "seviye": 0,
+  "yol": "第八の言葉",
+  "asil_baslik": "Sekizinci Söz"
+ },
+ {
+  "baslik": "第十二の言葉",
+  "sayfa": 49,
+  "seviye": 0,
+  "yol": "第十二の言葉",
+  "asil_baslik": "Onikinci Söz"
+ },
+ {
+  "baslik": "第二の原則",
+  "sayfa": 49,
+  "seviye": 1,
+  "yol": "第十二の言葉 > 第二の原則",
+  "asil_baslik": "İKİNCİ ESAS"
+ },
+ {
+  "baslik": "第三の原則",
+  "sayfa": 50,
+  "seviye": 1,
+  "yol": "第十二の言葉 > 第三の原則",
+  "asil_baslik": "ÜÇÜNCÜ ESAS"
+ },
+ {
+  "baslik": "第十三の言葉の第二の部",
+  "sayfa": 51,
+  "seviye": 0,
+  "yol": "第十三の言葉の第二の部",
+  "asil_baslik": "Onüçüncü Sözün İkinci Makamı"
+ },
+ {
+  "baslik": "第十七の言葉",
+  "sayfa": 72,
+  "seviye": 0,
+  "yol": "第十七の言葉",
+  "asil_baslik": "Onyedinci Söz"
+ },
+ {
+  "baslik": "心にペルシア語で浮かんだ、一つの密やかな祈願（ムナージャート）",
+  "sayfa": 77,
+  "seviye": 1,
+  "yol": "第十七の言葉 > 心にペルシア語で浮かんだ、一つの密やかな祈願（ムナージャート）",
+  "asil_baslik": "Kalbe Farisî Olarak Tahattur Eden Bir Münacat"
+ },
+ {
+  "baslik": "第一の画幅",
+  "sayfa": 91,
+  "seviye": 1,
+  "yol": "第十七の言葉 > 第一の画幅",
+  "asil_baslik": "Birinci Levha"
+ },
+ {
+  "baslik": "第二の画幅",
+  "sayfa": 92,
+  "seviye": 1,
+  "yol": "第十七の言葉 > 第二の画幅",
+  "asil_baslik": "İkinci Levha"
+ },
+ {
+  "baslik": "第二十三の言葉",
+  "sayfa": 93,
+  "seviye": 0,
+  "yol": "第二十三の言葉",
+  "asil_baslik": "Yirmiüçüncü Söz"
+ },
+ {
+  "baslik": "第一の論題",
+  "sayfa": 93,
+  "seviye": 1,
+  "yol": "第二十三の言葉 > 第一の論題",
+  "asil_baslik": "Birinci Mebhas"
+ },
+ {
+  "baslik": "第一の論点",
+  "sayfa": 93,
+  "seviye": 2,
+  "yol": "第二十三の言葉 > 第一の論題 > 第一の論点",
+  "asil_baslik": "Birinci Nokta"
+ },
+ {
+  "baslik": "第二の論点",
+  "sayfa": 95,
+  "seviye": 2,
+  "yol": "第二十三の言葉 > 第一の論題 > 第二の論点",
+  "asil_baslik": "İkinci Nokta"
+ },
+ {
+  "baslik": "第三の論点",
+  "sayfa": 98,
+  "seviye": 2,
+  "yol": "第二十三の言葉 > 第一の論題 > 第三の論点",
+  "asil_baslik": "Üçüncü Nokta"
+ },
+ {
+  "baslik": "第四の論点",
+  "sayfa": 99,
+  "seviye": 2,
+  "yol": "第二十三の言葉 > 第一の論題 > 第四の論点",
+  "asil_baslik": "Dördüncü Nokta"
+ },
+ {
+  "baslik": "第五の論点",
+  "sayfa": 101,
+  "seviye": 2,
+  "yol": "第二十三の言葉 > 第一の論題 > 第五の論点",
+  "asil_baslik": "Beşinci Nokta"
+ },
+ {
+  "baslik": "第二の論題",
+  "sayfa": 105,
+  "seviye": 1,
+  "yol": "第二十三の言葉 > 第二の論題",
+  "asil_baslik": "İkinci Mebhas"
+ },
+ {
+  "baslik": "Birinci Nükte",
+  "sayfa": 105,
+  "seviye": 2,
+  "yol": "第二十三の言葉 > 第二の論題 > Birinci Nükte",
+  "asil_baslik": "Birinci Nükte"
+ },
+ {
+  "baslik": "第二の機微",
+  "sayfa": 108,
+  "seviye": 2,
+  "yol": "第二十三の言葉 > 第二の論題 > 第二の機微",
+  "asil_baslik": "İkinci Nükte"
+ },
+ {
+  "baslik": "第三の機微",
+  "sayfa": 111,
+  "seviye": 2,
+  "yol": "第二十三の言葉 > 第二の論題 > 第三の機微",
+  "asil_baslik": "Üçüncü Nükte"
+ },
+ {
+  "baslik": "第四の機微",
+  "sayfa": 117,
+  "seviye": 2,
+  "yol": "第二十三の言葉 > 第二の論題 > 第四の機微",
+  "asil_baslik": "Dördüncü Nükte"
+ },
+ {
+  "baslik": "第五の機微",
+  "sayfa": 119,
+  "seviye": 2,
+  "yol": "第二十三の言葉 > 第二の論題 > 第五の機微",
+  "asil_baslik": "Beşinci Nükte"
+ },
+ {
+  "baslik": "（第二十四の言葉より）",
+  "sayfa": 123,
+  "seviye": 0,
+  "yol": "（第二十四の言葉より）",
+  "asil_baslik": "Yirmidördüncü Söz'den"
+ },
+ {
+  "baslik": "第五の枝",
+  "sayfa": 123,
+  "seviye": 1,
+  "yol": "（第二十四の言葉より） > 第五の枝",
+  "asil_baslik": "Beşinci Dal"
+ },
+ {
+  "baslik": "第一の果実",
+  "sayfa": 123,
+  "seviye": 2,
+  "yol": "（第二十四の言葉より） > 第五の枝 > 第一の果実",
+  "asil_baslik": "Birinci Meyve"
+ },
+ {
+  "baslik": "第二の果実",
+  "sayfa": 126,
+  "seviye": 2,
+  "yol": "（第二十四の言葉より） > 第五の枝 > 第二の果実",
+  "asil_baslik": "İkinci Meyve"
+ },
+ {
+  "baslik": "第三の果実",
+  "sayfa": 129,
+  "seviye": 2,
+  "yol": "（第二十四の言葉より） > 第五の枝 > 第三の果実",
+  "asil_baslik": "Üçüncü Meyve"
+ },
+ {
+  "baslik": "第四の果実",
+  "sayfa": 130,
+  "seviye": 2,
+  "yol": "（第二十四の言葉より） > 第五の枝 > 第四の果実",
+  "asil_baslik": "Dördüncü Meyve"
+ },
+ {
+  "baslik": "第五の果実",
+  "sayfa": 131,
+  "seviye": 2,
+  "yol": "（第二十四の言葉より） > 第五の枝 > 第五の果実",
+  "asil_baslik": "Beşinci Meyve"
+ },
+ {
+  "baslik": "Yirmibeşinci Söz'den İkinci Cilve@İkinci Cilve",
+  "sayfa": 133,
+  "seviye": 0,
+  "yol": "Yirmibeşinci Söz'den İkinci Cilve@İkinci Cilve",
+  "asil_baslik": "Yirmibeşinci Söz'den İkinci Cilve@İkinci Cilve"
+ },
+ {
+  "baslik": "Meyve Risalesinden 10.meselenin hatimesi iki haşiye@Onuncu mes'elenin",
+  "sayfa": 141,
+  "seviye": 0,
+  "yol": "Meyve Risalesinden 10.meselenin hatimesi iki haşiye@Onuncu mes'elenin",
+  "asil_baslik": "Meyve Risalesinden 10.meselenin hatimesi iki haşiye@Onuncu mes'elenin"
+ },
+ {
+  "baslik": "（第二十六の言葉より）",
+  "sayfa": 144,
+  "seviye": 0,
+  "yol": "（第二十六の言葉より）",
+  "asil_baslik": "Yirmialtıncı Söz'den"
+ },
+ {
+  "baslik": "Üçüncü Mebhas'ın sonu",
+  "sayfa": 144,
+  "seviye": 1,
+  "yol": "（第二十六の言葉より） > Üçüncü Mebhas'ın sonu",
+  "asil_baslik": "Üçüncü Mebhas'ın sonu"
+ },
+ {
+  "baslik": "第四の論題",
+  "sayfa": 145,
+  "seviye": 1,
+  "yol": "（第二十六の言葉より） > 第四の論題",
+  "asil_baslik": "DÖRDÜNCÜ MEBHAS"
+ },
+ {
+  "baslik": "結び",
+  "sayfa": 147,
+  "seviye": 1,
+  "yol": "（第二十六の言葉より） > 結び",
+  "asil_baslik": "Hâtime"
+ },
+ {
+  "baslik": "Otuzuncu Söz'den Birinci Maksad@Birinci Maksad",
+  "sayfa": 149,
+  "seviye": 0,
+  "yol": "Otuzuncu Söz'den Birinci Maksad@Birinci Maksad",
+  "asil_baslik": "Otuzuncu Söz'den Birinci Maksad@Birinci Maksad"
+ },
+ {
+  "baslik": "Otuzikinci Söz'den İkinci Nokta'nın İkinci Mebhası@İkinci Nokta",
+  "sayfa": 166,
+  "seviye": 0,
+  "yol": "Otuzikinci Söz'den İkinci Nokta'nın İkinci Mebhası@İkinci Nokta",
+  "asil_baslik": "Otuzikinci Söz'den İkinci Nokta'nın İkinci Mebhası@İkinci Nokta"
+ },
+ {
+  "baslik": "第一の閃光",
+  "sayfa": 176,
+  "seviye": 0,
+  "yol": "第一の閃光",
+  "asil_baslik": "Birinci Lem'a"
+ },
+ {
+  "baslik": "Onyedinci Lem'adan Beşinci Nota@Beşinci Nota",
+  "sayfa": 180,
+  "seviye": 0,
+  "yol": "Onyedinci Lem'adan Beşinci Nota@Beşinci Nota",
+  "asil_baslik": "Onyedinci Lem'adan Beşinci Nota@Beşinci Nota"
+ },
+ {
+  "baslik": "第二十四の閃光",
+  "sayfa": 190,
+  "seviye": 0,
+  "yol": "第二十四の閃光",
+  "asil_baslik": "Yirmidördüncü Lem'a"
+ },
+ {
+  "baslik": "第一の叡智",
+  "sayfa": 190,
+  "seviye": 1,
+  "yol": "第二十四の閃光 > 第一の叡智",
+  "asil_baslik": "Birinci Hikmet"
+ },
+ {
+  "baslik": "第二の叡智",
+  "sayfa": 192,
+  "seviye": 1,
+  "yol": "第二十四の閃光 > 第二の叡智",
+  "asil_baslik": "İkinci Hikmet"
+ },
+ {
+  "baslik": "第三の叡智",
+  "sayfa": 193,
+  "seviye": 1,
+  "yol": "第二十四の閃光 > 第三の叡智",
+  "asil_baslik": "Üçüncü Hikmet"
+ },
+ {
+  "baslik": "第一の書簡の第四の問い",
+  "sayfa": 197,
+  "seviye": 0,
+  "yol": "第一の書簡の第四の問い",
+  "asil_baslik": "Birinci Mektub'un Dördüncü Suali"
+ },
+ {
+  "baslik": "Dokuzuncu Mektub'dan",
+  "sayfa": 200,
+  "seviye": 0,
+  "yol": "Dokuzuncu Mektub'dan",
+  "asil_baslik": "Dokuzuncu Mektub'dan"
+ },
+ {
+  "baslik": "Yirmidokuzuncu Mektub'dan Beşinci Risale olan Beşinci Kısım@Beşinci Risale",
+  "sayfa": 204,
+  "seviye": 0,
+  "yol": "Yirmidokuzuncu Mektub'dan Beşinci Risale olan Beşinci Kısım@Beşinci Risale",
+  "asil_baslik": "Yirmidokuzuncu Mektub'dan Beşinci Risale olan Beşinci Kısım@Beşinci Risale"
+ },
+ {
+  "baslik": "（『青年の導き』より）",
+  "sayfa": 209,
+  "seviye": 0,
+  "yol": "（『青年の導き』より）",
+  "asil_baslik": "Gençlik Rehberi'nden"
+ },
+ {
+  "baslik": "突如として心に告げ知らされた、重要な一問題",
+  "sayfa": 213,
+  "seviye": 0,
+  "yol": "突如として心に告げ知らされた、重要な一問題",
+  "asil_baslik": "Birden ihtar edilen bir mes'ele-i mühimme"
+ },
+ {
+  "baslik": "（『果実の論考』より）",
+  "sayfa": 215,
+  "seviye": 0,
+  "yol": "（『果実の論考』より）",
+  "asil_baslik": "Meyve Risalesi'nden"
+ },
+ {
+  "baslik": "第二の問題の要旨",
+  "sayfa": 215,
+  "seviye": 1,
+  "yol": "（『果実の論考』より） > 第二の問題の要旨",
+  "asil_baslik": "İkinci Mes'elenin Hülâsası"
+ },
+ {
+  "baslik": "第三の問題",
+  "sayfa": 220,
+  "seviye": 1,
+  "yol": "（『果実の論考』より） > 第三の問題",
+  "asil_baslik": "Üçüncü Mes'ele"
+ },
+ {
+  "baslik": "第四の問題",
+  "sayfa": 225,
+  "seviye": 1,
+  "yol": "（『果実の論考』より） > 第四の問題",
+  "asil_baslik": "Dördüncü Mes'ele"
+ },
+ {
+  "baslik": "第八の問題の一つの要約",
+  "sayfa": 228,
+  "seviye": 1,
+  "yol": "（『果実の論考』より） > 第八の問題の一つの要約",
+  "asil_baslik": "Sekizinci Mes'elenin Bir Hülâsası"
+ },
+ {
+  "baslik": "第一は、",
+  "sayfa": 228,
+  "seviye": 2,
+  "yol": "（『果実の論考』より） > 第八の問題の一つの要約 > 第一は、",
+  "asil_baslik": "Birincisi"
+ },
+ {
+  "baslik": "その第二の果実、個人としての生にかかわる一つの益",
+  "sayfa": 229,
+  "seviye": 2,
+  "yol": "（『果実の論考』より） > 第八の問題の一つの要約 > その第二の果実、個人としての生にかかわる一つの益",
+  "asil_baslik": "İkinci meyvesi ve hayat-ı şahsiyeye bakan bir faidesi"
+ },
+ {
+  "baslik": "個人としての生にかかわる第三の益",
+  "sayfa": 230,
+  "seviye": 2,
+  "yol": "（『果実の論考』より） > 第八の問題の一つの要約 > 個人としての生にかかわる第三の益",
+  "asil_baslik": "Hayat-ı şahsiyeye ait üçüncü bir faidesi"
+ },
+ {
+  "baslik": "第四の益、人間の社会生活にかかわるもの",
+  "sayfa": 231,
+  "seviye": 2,
+  "yol": "（『果実の論考』より） > 第八の問題の一つの要約 > 第四の益、人間の社会生活にかかわるもの",
+  "asil_baslik": "Dördüncü bir faidesi ki, insanın hayat-ı içtimaiyesine bakıyor"
+ },
+ {
+  "baslik": "『輝ける明証』の第二の部",
+  "sayfa": 236,
+  "seviye": 0,
+  "yol": "『輝ける明証』の第二の部",
+  "asil_baslik": "Elhüccetüzzehra'nın İkinci Makamı"
+ },
+ {
+  "baslik": "Yirmidokuzuncu Lem'adan İkinci Bâb@İkinci Bâb",
+  "sayfa": 243,
+  "seviye": 0,
+  "yol": "Yirmidokuzuncu Lem'adan İkinci Bâb@İkinci Bâb",
+  "asil_baslik": "Yirmidokuzuncu Lem'adan İkinci Bâb@İkinci Bâb"
+ },
+ {
+  "baslik": "第一の論点",
+  "sayfa": 243,
+  "seviye": 1,
+  "yol": "Yirmidokuzuncu Lem'adan İkinci Bâb@İkinci Bâb > 第一の論点",
+  "asil_baslik": "Birinci Nokta"
+ },
+ {
+  "baslik": "第二の論点",
+  "sayfa": 246,
+  "seviye": 1,
+  "yol": "Yirmidokuzuncu Lem'adan İkinci Bâb@İkinci Bâb > 第二の論点",
+  "asil_baslik": "İkinci Nokta"
+ },
+ {
+  "baslik": "第三の論点",
+  "sayfa": 247,
+  "seviye": 1,
+  "yol": "Yirmidokuzuncu Lem'adan İkinci Bâb@İkinci Bâb > 第三の論点",
+  "asil_baslik": "Üçüncü Nokta"
+ },
+ {
+  "baslik": "第四の論点",
+  "sayfa": 248,
+  "seviye": 1,
+  "yol": "Yirmidokuzuncu Lem'adan İkinci Bâb@İkinci Bâb > 第四の論点",
+  "asil_baslik": "Dördüncü Nokta"
+ },
+ {
+  "baslik": "第五の論点",
+  "sayfa": 248,
+  "seviye": 1,
+  "yol": "Yirmidokuzuncu Lem'adan İkinci Bâb@İkinci Bâb > 第五の論点",
+  "asil_baslik": "Beşinci Nokta"
+ },
+ {
+  "baslik": "第六の論点",
+  "sayfa": 249,
+  "seviye": 1,
+  "yol": "Yirmidokuzuncu Lem'adan İkinci Bâb@İkinci Bâb > 第六の論点",
+  "asil_baslik": "Altıncı Nokta"
+ },
+ {
+  "baslik": "第七の論点",
+  "sayfa": 250,
+  "seviye": 1,
+  "yol": "Yirmidokuzuncu Lem'adan İkinci Bâb@İkinci Bâb > 第七の論点",
+  "asil_baslik": "Yedinci Nokta"
+ },
+ {
+  "baslik": "第八の論点",
+  "sayfa": 251,
+  "seviye": 1,
+  "yol": "Yirmidokuzuncu Lem'adan İkinci Bâb@İkinci Bâb > 第八の論点",
+  "asil_baslik": "Sekizinci Nokta"
+ },
+ {
+  "baslik": "第九の論点",
+  "sayfa": 252,
+  "seviye": 1,
+  "yol": "Yirmidokuzuncu Lem'adan İkinci Bâb@İkinci Bâb > 第九の論点",
+  "asil_baslik": "Dokuzuncu Nokta"
+ },
+ {
+  "baslik": "（『閃耀（レメアート）』より）",
+  "sayfa": 253,
+  "seviye": 0,
+  "yol": "（『閃耀（レメアート）』より）",
+  "asil_baslik": "Lemaat'tan"
+ }
+]
