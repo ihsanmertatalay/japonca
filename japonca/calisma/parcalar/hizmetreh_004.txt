@@ -1,0 +1,582 @@
+# PARÇA hizmetreh_004 — Hizmet Rehberi (sayfa 83–108)
+
+## Terimler (bu parçada geçenler; bağlayıcı)
+cenab i hak → 至高なるアッラー  ※Cenab-ı Hak(k)
+rahman → 慈悲あまねく御方（ラフマーン）
+vahdet → 一性  ※çokluğun mukabili; bağlama göre 統一・唯一性
+esma i ilahiye → アッラーの御名
+sifat → 属性  ※Allah için 御属性
+hikmet → 叡智  ※felsefe/tabiî ilim manasında 哲学・学問; "hikmet-i beşeriye" 人間の哲学
+inayet → 恩顧
+rahmet → 慈悲
+riza yi ilahi → アッラーのご満悦
+emr i ilahi → アッラーの御命令
+sikke → 刻印
+kuran i hakim → 英知に満ちたクルアーン
+furkan → 識別の書（フルカーン）
+mucize → 奇跡  ※mu'cizat 諸奇跡
+ayat → 御言葉・徴
+sure → 章  ※sure adı §7
+ilham → 霊感（イルハーム）
+peygamber → 預言者
+resul → 使徒
+sahs i manevi → 精神的共同人格  ※bir şahıs hakkında 霊的人格
+sahabe → 教友（サハーバ）
+hadis → ハディース
+sunnet → スンナ
+kebair → 大罪
+takva → 敬畏（タクワー）
+ramazan → ラマダーン月
+leyle i kadir → 御稜威の夜（ライラトゥル・カドル）
+cevsen ul kebir → 『ジャウシャン・アルカビール』（大いなる鎧）  ※kısa: 『ジャウシャン』
+evrad → 日課の唱念（ウィルド）
+dua → 祈願  ※du'a
+istigfar → 赦しを請うこと（イスティグファール）
+tevekkul → 委託（タワックル）
+tesbih → 讃美（タスビーフ）  ※alet ise 数珠
+zikir → 唱念（ズィクル）  ※"söz etme" manasında 言及
+ubudiyet → しもべとしての務め（ウブーディーヤ）
+ibadet → 崇拝行為（イバーダ）
+iman i tahkiki → 究明に基づく信仰
+iman → 信仰（イーマーン）  ※parantez yalnız ilk geçişte
+hakaik i imaniye → 信仰の諸真理
+hakikat → 真理  ※bir şeyin iç yüzü manasında 真実相・実相
+hakaik → 諸真理
+tevhid → 唯一性の信仰（タウヒード）
+kafir → 不信仰者
+dalalet → 迷誤
+ehl i dalalet → 迷誤の徒
+hidayet → 導き
+ehl i hidayet → 導かれし人々
+zindik → 隠れたる背教者（ズィンディーク）
+dinsiz → 無宗教の  ※dinsizlik 無宗教
+mizan → 秤（ミーザーン）  ※düzen/ölçü manasında 均衡・尺度
+kabir → 墓
+ahiret → 来世
+hayat i dunyeviye → 現世の生
+hayat i ictimaiye → 社会生活
+melaike → 天使
+seytan → シャイターン
+gayb → 不可視（ガイブ）  ※gaybî 不可視界よりの
+dunya → 現世  ※yerküre/âlem manasında 世界
+fani → はかない・滅びゆく
+baki → 永続する
+fena → 消滅  ※kötü manasında 悪い; tasavvufta 滅却（ファナー）
+kainat → 万有  ※bağlama göre 宇宙
+alem → 世界
+esbab → 諸原因  ※sebeb 原因
+yakin → 確信  ※mekân/zaman yakınlığına dikkat
+nefs i emmare → 悪を命ずるナフス（ナフス・アンマーラ）
+nefis → ナフス（自我）  ※bölümde ilk geçişten sonra ナフス; "nefsinde/nefs-i emirde" gibi deyimlere dikkat
+ene → 「我」（アナー）
+enaniyet → 我執
+kalb → 心  ※organ ise 心臓
+akil → 理性
+fakr → 貧しさ（欠乏）
+ihlas → 至誠（イフラース）
+riya → 見せかけ（リヤー）
+hubb u cah → 名誉欲
+haset → 妬み
+uhuvvet → 同胞愛
+muhabbet → 愛
+adavet → 敵意
+izzet → 尊厳
+musibet → 災厄
+kanaat → 足るを知ること  ※kanaat-ı kat'iye ise 確信
+iktisad → 節度・倹約
+tarikat → タリーカ（スーフィー教団の道）
+ehl i tarikat → タリーカの徒
+velayet → 聖者性（ワラーヤ）
+veli → 聖者（ワリー）  ※evliya 聖者たち
+gavs i azam → 最大の救援者（ガウス・アーザム）  ※Abdülkadir Geylanî
+gavs → 救援者（ガウス）
+kesf → 霊的開示（カシュフ）  ※fennî keşif: 発見
+murid → 弟子（ムリード）
+naksi → ナクシュバンディー  ※şah-ı nakşibend シャー・ナクシュバンド
+isaret i gaybiye → 不可視界よりの示唆
+ehl i iman → 信仰の徒
+ehl i hakikat → 真理の徒
+ehl i hak → 真理の民
+ehl i dunya → 現世の徒
+ehl i siyaset → 政治家たち
+risale i nur → 『リサーレイ・ヌール』  ※kitap külliyatı; 『』ile
+nur talebe → ヌールの学徒
+risale → 論考
+sozler → 『言葉集』  ※tek söz: 第〜の言葉
+soz → 言葉  ※Yirminci Söz: 第二十の言葉
+mektubat → 『書簡集』  ※mektubat-ı Samedaniye ise サマドなる御方の書簡
+mektub → 書簡  ※Yirminci Mektub: 第二十の書簡; sıradan mektup: 手紙
+lem alar → 『閃光集』
+lem a → 閃光  ※Otuzuncu Lem'a: 第三十の閃光
+sualar → 『光線集』
+sua → 光線  ※Yedinci Şua: 第七の光線
+mesnevi i nuriye → 『光のマスナヴィー』
+sikke i tasdik i gaybi → 『不可視界よりの承認の刻印』
+tarihce i hayat → 『生涯史』  ※genel isim ise 生涯の歴史
+kastamonu lahika → 『カスタモヌ書簡集補遺』
+lahika → 補遺書簡（ラーヒカ）
+zerre → 微粒子
+virdi azam → 日課の唱念（ウィルド）
+hizmet i kuraniye → クルアーンへの奉仕
+hizmet i nuriye → 『ヌール』への奉仕
+hizmet → 奉仕
+hakki → ハック
+seyh → シェイフ  ※Arap/klasik: シャイフ
+imam i ali → アリー  ※İmam-ı Ali: イマーム・アリー
+firavun → フィルアウン
+isparta → ウスパルタ
+kastamonu → カスタモヌ
+denizli → デニズリ
+inebolu → イネボル
+sam → ダマスカス
+mudafaa → 弁明  ※müdafaat 諸弁明（法廷弁論）
+kure i arz → 地球
+hakim → 英明なる御方（ハキーム）  ※Hakîm (hikmet sahibi); Hâkim (hükmeden) ise 統治者・裁定者; mahkeme hâkimi 裁判官; felsefeci "hakîm/hükema" 哲人
+alim → 全知なる御方  ※Alîm; âlim/ülema (şahıs): 学者
+kadir → 全能なる御方  ※Kadîr; Leyle-i Kadir ayrıdır
+hak → 真理・権利・正当  ※bağlama göre; ihkak-ı hak 権利の実現
+tercuman → 代弁者  ※mecazî
+mazhar → 顕れの場
+ziya → 光輝  ※nur'dan ayrı
+mesreb → 流儀
+inikas → 反映
+meslek → 道筋  ※velayet mesleği
+fitne → 騒乱（フィトナ）  ※sahabe devri
+sadaka → 施し（サダカ）
+hirs → 貪欲
+tama → 強欲
+teveccuh u nas → 人々の注目と好意
+illet → 原因  ※hikmet mukabili
+ille i gaiye → 究極の目的
+aktab → 枢軸（クトゥブ）たる大聖者たち
+selef i salihin → 敬虔なる先人たち（サラフ）
+dustur → 規範
+fena fi s seyh → シェイフのうちへの滅却
+fena fi r resul → 使徒のうちへの滅却
+fena fi l ihvan → 兄弟たちのうちへの滅却
+haliliye → ハリーリーヤ（アッラーの親しき友イブラーヒームの道）
+hillet → フッラ（深き友愛）
+hodfurusluk → 自己の売り込み
+teveccuh u amme → 世の人々の好意
+fazilet → 徳
+nefisperest → ナフスに仕える者
+musbet hareket → 建設的に行動すること
+rabita i vahdet → 統一の絆
+el hubbu fillah → アル＝フッブ・フィッラー（アッラーのための愛）
+ihtira → 無からの創出（イフティラー）
+insa → 築き上げること（インシャー）
+sadik → サードゥク  ※şahıs
+mulk → 外的王国（ムルク）  ※melekût mukabili
+batman → バトマン
+livechillah → アッラーの御顔を求めて（リワジュヒッラー）
+dirhem → ディルハム
+muvazene → 均衡
+sahsiyet i maneviye → 霊的人格  ※Hz. Peygamber
+insaniyet i kubra → 最大の人間性
+mureccih → 後押しするもの  ※teşri bahsinde
+tecerrud → （物質からの）超脱  ※maddeden
+sikk → シック  ※kâhin
+tarafgirlik → 党派心
+inad → 強情
+nifak ve sikak → 不和と分裂
+kin ve adavet → 怨恨と敵意
+garazkarane → 私怨に駆られた
+tesadum u efkar → 考えの衝突
+barika i hakikat → 真理の閃光
+sahsiyet → 人格
+iltifat i rahmani → 慈悲あまねく御方の御厚情
+muvaffakiyet → （授けられた）成功
+tasdik → 真実と認めること（タスディーク）  ※tasavvur mukabili
+riza → 満悦（リダー）  ※makam
+munasebet → 結びつき  ※kelimeler/harfler arası
+sah i naksibend → シャー・ナクシュバンド
+iltizam → 固執（イルティザーム）  ※ilim mertebesi
+teavun → 助け合い
+hayat i sahsiye → 個人の生（個人生活）
+inkilab → 変転
+niyet → 意図（ニーヤ）
+nokta → 『ヌクタ（点）』  ※risale adı
+menba → 源泉  ※Birinci Menba'
+makam → 語りの場  ※belâgat
+fazl → 恵み
+iltifat → 転換（イルティファート）  ※belâgatta gaybetten hitaba geçiş
+edeb → 礼節（アダブ）
+suret → 様相  ※Onuncu Söz'deki On İki Suret
+meyve → 『果実の論考』  ※Risalesi
+ikaz → 警醒  ※Yirmibirinci Söz'ün beş ikazı
+merhem → 膏薬
+heva → 我欲  ※nefis ve heva
+medar → 根拠  ※Birinci Medar
+kafi → すべてを満ち足らわせ給う御方  ※esmâ
+mesnevi → マスナヴィー  ※tür
+nahnu → 「われら」（ナフヌ）
+nazar → まなざし（ナザル）
+haber → 述語（ハバル）  ※nahiv
+helal → 合法（ハラール）
+hadi → 導き給う御方（ハーディー）
+tahkik → 究明（タフキーク）  ※iman
+luzum → 必然の結びつき  ※mantık
+mecaz → 比喩（マジャーズ）
+esas → 事件番号  ※numarası
+ifrat ve tefrit → 過度と不足
+istikamet → まっすぐであること（イスティカーマ）
+sirket i maneviye → 精神的な共同事業
+sahib → 持ち主なる御方（サーヒブ）  ※ism-i İlahî
+sahid → 証人なる御方（シャーヒド）  ※ism-i İlahî
+zaif → 弱い（ダイーフ）  ※hadis
+nuriye → ヌーリイェ
+izhar → 『イズハール』  ※kitap
+milas → ミラス
+tahsin → タフスィン
+cadde i kubra yi kuraniye → クルアーンの最も大いなる大道
+kars → カルス
+vazife i ilahiye → アッラーの務め
+yildiz → ユルドゥズ（星）の宮殿  ※sarayı
+mucize i maneviye → 精神的な奇跡
+sirket i maneviye i uhreviye → 来世のための精神的な共同事業
+tekelluf → わざとらしい気取り
+nuri → ヌーリ  ※hizmetkâr
+menfi → 流刑者  ※sürgün
+zulum → 不義
+evvel → 最初の御方（アウワル）  ※ism-i İlahî
+kubra → 大前提  ※mantık
+sikke i tasdik → 『承認の刻印』  ※kısa ad
+caliskan → チャルシュカン  ※Emirdağlı
+efkar i amme → 世論
+tarihce → 『生涯史』  ※Tarihçe-i Hayat
+sevk → 熱意
+alaka → 凝血  ※yaratılış safhası
+sened → 伝承の経路（イスナード）  ※muan'an sened
+cadde i kubra → 大道
+nifak → 偽信  ※itikadî
+nur sakirdleri → ヌールの学徒たち
+imam → 導師（イマーム）  ※namaz imamı
+hafiye → 密偵
+
+## Önceki bağlam (çevrilmeyecek)
+Hadîs-i sahihle, âhirzamanda İsevîlerin hakikî dindarları ehl-i Kur'an ile ittifak edip, müşterek düşmanları olan zındıkaya karşı dayanacakları gibi; şu zamanda dahi ehl-i diyanet ve ehl-i hakikat, değil yalnız dindaşı, meslekdaşı, kardeşi olanlarla samimî ittifak etmek, belki Hristiyanların hakikî dindar ruhanîleri ile dahi, medar-ı ihtilaf ⟦P83⟧ noktaları muvakkaten medar-ı münakaşa ve niza' etmeyerek müşterek düşmanları olan mütecaviz dinsizlere karşı ittifaka muhtaçtırlar... (Lem'alar 151)
+
+## BİRİMLER
+
+@@ 370
+Evet dünyevî ve hazır lezzet ve menfaat etrafında aşağı, kalbsiz nefisperestler samimî ittifak ve ittihad ediyorlar. Ehl-i hidayet, âhirete ait ve ileriye müteallik semerat-ı uhreviyeye ve kemalâta, kalb ve aklın yüksek düsturlarıyla müteveccih oldukları için, esaslı bir istikamet ve tam bir ihlas ve gayet fedakârane bir ittihad ve ittifak olabilirken; enaniyetten tecerrüd edemedikleri için, ifrat ve tefrit yüzünden, ulvî bir menba-ı kuvvet olan ittifakı kaybedip, ihlas da kırılır ve vazife-i uhreviye de zedelenir. Kolayca rıza-yı İlahî de elde edilmez. Bu mühim marazın merhemi ve ilâcı: "El-hubbu fillah" sırrıyla, tarîk-ı hakta gidenlere refakatla iftihar etmek ve arkalarından gitmek ve imamlık şerefini onlara bırakmak ve o Hak yolunda kim olursa olsun kendinden daha iyi olduğunun ihtimaliyle enaniyetinden vazgeçip ihlası kazanmak ve ihlas ile bir dirhem amel, ihlassız batmanlar ile amellere racih olduğunu bilmekle ve tâbiiyeti dahi sebeb-i mes'uliyet ve hatarlı olan metbuiyete tercih etmekle o marazdan kurtulur ⟦P84⟧ ve ihlası kazanır, vazife-i uhreviyesini hakkıyla yapabilir... (Lem'alar 153)
+~~ BENZER lemalar:01024
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “Evet dünyevî ve hazır lezzet … rıza-yı İlahî de elde edilmez.”; benzer metinde ortak kısım: “Evet dünyevî ve hazır lezzet … rıza-yı İlahî de elde edilmez.”
+~~ MEVCUT ÇEVİRİSİ (yalnız ilgili bölge; %KOPYA tam metni getirir): 迷誤の徒はといえば、ナフスと欲望との影響のもと、盲目で、結末を見ず、目の前の一ディルハムの快楽を、先にある一バトマンの快楽よりも好む感情の求めるところに従って、互いに心から、即座の利益と目の前の快楽のために、激しく団結する。まことに、現世の目の前の快楽と利益とをめぐって、卑しく、心をもたぬ、ナフスに仕える者たちは、心から団結し、結束している。導かれし人々は、来世に属し、先のことにかかわる、来世の諸々の果実と完成とに、心と理性との高い原則をもって向かっているのであるから、揺るぎなきまっすぐさと、完全な至誠と、きわめて献身的な結束と団結とがありうるはずであるのに、我執を脱することができないために、行き過ぎと不足とのゆえに、崇高なる力の源泉である団結を失い、至誠もまた挫かれ、来世のための務めも損なわれる。アッラーのご満悦もまた、たやすくは得られない。
+~~ BENZER lemalar:01025
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “Bu mühim marazın merhemi ve … kazanır, vazife-i uhreviyesini hakkıyla yapabilir...”
+~~ MEVCUT ÇEVİRİSİ: この重大な病の膏薬にして薬は、「アル＝フッブ・フィッラー（アッラーのための愛）」の秘義によって、真理の道を行く人々に伴うことを誇りとし、そのあとに従って歩み、導き手（イマーム）の栄誉を彼らに譲り、また、その真理の道にあっては、誰であろうとも己よりすぐれているかもしれぬと考えて、己の我執を捨て、至誠を得ることである。そして、至誠をもってなす一ディルハムの行いは、至誠のない幾バトマンもの行いにまさることを知り、また、従われる者であることは、責任を招き、危険をはらむものであるから、それよりも、従う者であることのほうを選ぶことである。それによって人は、その病から救われ、至誠を得て、来世のための務めをしかるべく果たすことができる。
+
+== 372 (tekrar; ÇEVRİLMEYECEK) Ey ehl-i hak! Ey hakperest ehl-i şeriat ve ehl-i hakikat ve ehl-i tarîkat! Bu müdhiş maraz-ı ihtilafa karşı birbirinizin kusurunu görmeyerek, yekdiğerinizin ayı…
+   → おお、真理の民よ！　おお、真理に忠実なる、シャリーア（聖法）の徒、真理の徒、タリーカの徒よ！　この恐るべき不和の病に対して、互いの欠点を見ることなく、互いの落ち度には目をつぶれ！
+
+@@ 373
+⟦A1: وَاِذَا مَرُّوا بِاللَّغْوِ مَرُّوا كِرَامًا⟧ [Meali: "Boş sözlerle, çirkin davranışlarla karşılaştıkları zaman, izzet ve şereflerini muhâfaza ederek oradan geçip giderler." Furkan Sûresi, 25:72.] edeb-i Furkanî ile edebleniniz! Ve haricî düşmanın hücumunda dâhilî münakaşatı terketmek ve ehl-i hakkı sukuttan ve zilletten kurtarmayı en birinci ve en mühim bir vazife-i uhreviye telakki edip, yüzer âyât ve ehadîs-i Nebeviyenin şiddetle emrettikleri uhuvvet, muhabbet ve teavünü yapıp; bütün hissiyatınızla ehl-i dünyadan daha şiddetli bir surette meslekdaşlarınızla ve dindaşlarınızla ittifak ediniz.. yani, ihtilafa düşmeyiniz. (Lem'alar 155)
+~~ BENZER lemalar:01039
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “⟨Arapça⟩ edeb-i Furkanî ile edebleniniz! … ittifak ediniz.. yani, ihtilafa düşmeyiniz.”
+~~ MEVCUT ÇEVİRİSİ: ⟨Arapça⟩［「虚しいことに行き合えば、気高く通り過ぎる」（識別章25:72）］という、識別の書（フルカーン）の礼節を身につけよ！　そして、外なる敵が襲いかかる時には、内なる論争を捨て、真理の民を転落と屈辱とから救うことを、第一の、最も重要な来世のための務めと見なし、何百もの御言葉と預言者のハディースとが厳しく命じている、同胞愛と愛と助け合いとを実践し、あなたがたのあらゆる感情をもって、現世の徒よりもなお激しく、道筋を同じくする者たち、宗教を同じくする者たちと団結せよ……すなわち、不和に陥ってはならない。
+
+== 375 (tekrar; ÇEVRİLMEYECEK) Cây-ı teessüf bir halet-i içtimaiye ve kalb-i İslâmı ağlatacak müdhiş bir maraz-ı hayat-ı içtimaî:
+   → 嘆かわしい一つの社会のありさま、そして、イスラームの心を泣かせるほどの、社会生活の恐るべき病——
+
+== 376 (tekrar; ÇEVRİLMEYECEK) "Haricî düşmanların zuhur ve tehacümünde dâhilî adavetleri unutmak ve bırakmak" olan bir maslahat-ı içtimaiyeyi en bedevi kavimler dahi takdir edip yaptıkları h…
+   → 「外敵が現れ、襲い来るとき、内なる敵意を忘れ、捨て去る」という社会の公益は、最も素朴な遊牧の民でさえ、その価値を認めて実行している。それなのに、このイスラームの共同体に奉仕すると唱える者たちは、いったいどうしたことか。次々と襲いかかる構えを…
+
+== 377 (tekrar; ÇEVRİLMEYECEK) İşte ey mü'minler! Ehl-i iman aşiretine karşı tecavüz vaziyetini almış ne kadar aşiret hükmünde düşmanlar olduğunu bilir misiniz? Birbiri içindeki daireler gibi…
+   → さあ、信者たちよ！　信仰の徒という部族に対して、攻め寄せる構えをとった、それぞれ一つの部族にも等しい敵が、どれほどいるかを知っているか。幾重にも重なり合う輪のように、百を超える輪があるのである。その一つ一つに対して、互いに支え合い、手に手を…
+
+== 378 (tekrar; ÇEVRİLMEYECEK) Ehadîs-i şerifede gelmiş ki: "Âhirzamanın Süfyan ve Deccal gibi nifak ve zındıka başına geçecek eşhas-ı müdhişe-i muzırraları, İslâm'ın ve beşerin hırs ve şikak…
+   → 尊きハディースに伝えられるところによれば、終末の世において、スフヤーンやダッジャールのように、偽信と隠れたる背教との先頭に立つ、恐るべき有害な人物たちは、イスラームの民と人類との貪欲と分裂とにつけ込み、わずかな力をもって人類を混乱に陥れ、広…
+
+@@ 379
+Ey ehl-i iman! Zillet içinde esaret altına girmemek isterseniz, aklınızı başınıza alınız! İhtilafınızdan istifade eden zalimlere karşı ⟦A1: اِنَّمَا الْمُؤْمِنُونَ اِخْوَةٌ⟧ [Meali: "Mü'minler kardeştirler." Hucurât Sûresi, 49:10.] kal'a-i kudsiyesi içine giriniz; tahassun ediniz. Yoksa ne hayatınızı muhafaza ve ne de hukukunuzu müdafaa edebilirsiniz. Malûmdur ki; iki kahraman birbiriyle boğuşurken; bir çocuk, ikisini de döğebilir. Bir mizanda iki dağ birbirine karşı müvazenede bulunsa; bir küçük taş, müvazenelerini bozup onlarla oynayabilir; birini yukarı, birini aşağı indirir. İşte ey ehl-i iman! İhtiraslarınızdan ve husumetkârane tarafgirliklerinizden kuvvetiniz hiçe iner, az bir kuvvetle ezilebilirsiniz...
+~~ BENZER mektubat:02188
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ benzer metinde ortak kısım: “Ey ehl-i iman! Zillet içinde … iner, az bir kuvvetle ezilebilirsiniz.”
+~~ MEVCUT ÇEVİRİSİ: 信仰の徒よ！　屈辱のうちに隷属の身に落ちたくないのなら、正気に返れ！　あなたがたの相違につけ込む不義の者たちに対して、⟨Arapça⟩［「信者たちは、まさに兄弟である」（部屋章49:10）］という聖なる砦の中に入り、立てこもれ。さもなくば、あなたがたは、自らの生命を守ることも、自らの権利を護ることもできない。周知のとおり、二人の勇士が互いに組み打ちしているとき、一人の子供が、その二人をともに打ちのめすことができる。一つの秤（ミーザーン）の上で、二つの山が互いに釣り合っているとき、一つの小石が、その釣り合いを崩して二つの山を弄び、一方を上げ、他方を下げることができる。さあ、信仰の徒よ！　あなたがたの激しい欲望と、敵対心に満ちた党派心とによって、あなたがたの力は無に帰し、わずかな力によっても押しつぶされかねない。もしあなたがたが、自らの社会生活を気にかけるのなら、⟨Arapça⟩［「信者にとって信者とは、その各部が互いを支え合う、堅固に築かれた建物のようなものである」（ブハーリー、礼拝の書: 88、礼節の書: 36、不義の書: 5；ムスリム、孝行の書: 65；ティルミズィー、孝行の書: 18；ナサーイー、浄財の書: 67；『ムスナド』4:405、409）］という崇高な規範を、生の規範となせ。そして、現世の惨めさと、来世の不幸とから救われよ！
+
+@@ 380
+Hayat-ı maneviye ve sıhhat-ı ubudiyet, adavet ve inad ile sarsılır. Çünki vasıta-i halas ve vesile-i necat olan "ihlas" zayi' olur. Zira tarafgir bir muannid, kendi a'mal-i hayriyesinde ⟦P87⟧ hasmına tefevvuk ister. Hâlisen livechillah amele pek de muvaffak olamaz. Hem hüküm ve muamelâtında tarafgirini tercih eder, adalet edemez. İşte ef'al ve a'mal-i hayriyenin esasları olan "ihlas" ve "adalet" husumet ve adavetle kaybolur... (Mektubat 269)
+~~ BENZER mektubat:02190
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “Hayat-ı maneviye ve sıhhat-ı ubudiyet, … "adalet" husumet ve adavetle kaybolur...”; benzer metinde ortak kısım: “Hayat-ı maneviye ve sıhhat-ı ubudiyet, … "adalet", husumet ve adavetle kaybolur.”
+~~ MEVCUT ÇEVİRİSİ: 霊的な生も、しもべとしての務め（ウブーディーヤ）の健やかさも、敵意と頑なさとによって揺らぐ。なぜなら、解放の手だてであり、救いの仲立ちである「至誠（イフラース）」が失われるからである。というのも、党派心に駆られた頑なな者は、自らの善行において相手に優越することを望み、純粋に、ただアッラーの御ために行うことを、なかなか成し遂げられない。また、判断を下すときにも人に接するときにも、自分の側につく者を優先させ、公正であることができない。かくして、善き行為と善行との原則である「至誠」と「公正」とは、反目と敵意とによって失われてしまうのである。この第六の側面は、きわめて長い。しかし、この場の許す余地は狭いので、短く切り上げることにする。
+
+== 382 (tekrar; ÇEVRİLMEYECEK) Sonra bizim hizmetimiz itibariyle bizde zaîf damar sayılan, fakat hakikat noktasında herkesin makbulü ve her şahıs onu kazanmağa müştak olan manevî makam sahibi…
+   → その後に残るのは、われらの奉仕の面からは、われらにおける弱い急所と見なされるが、真理の点においては、万人に受け入れられ、だれもがそれを得ようと慕うもの、すなわち、精神的な位の持ち主となること、聖者性の諸位階を昇ってゆくこと、そしてアッラーの…
+
+== 384 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+@@ 385
+(Tarihçe-i Hayat 515)
+
+@@ 387
+Hem bilirsiniz ki, hapiste size yazdığım gibi, benim i'damıma hükmeden adamlar, beni işkenceyle tazib edenler, Risale-i Nur ile imanlarını kurtarsalar, şahid olunuz ki, ben onları helâl ediyorum. Ve tarafgirlik damarıyla ihlasa zarar gelmemek için, bu iki-üç senede dâhilden ve hariçten gelen fırtınalı cereyanlara hiç temas etmedik ve kardeşlerimi de bir derece ikaz ettim...
+~~ BENZER tarihce:03083
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ benzer metinde ortak kısım: “Hem bilirsiniz ki, hapiste size … de bir derece ikaz ettim.”
+~~ MEVCUT ÇEVİRİSİ (yalnız ilgili bölge; %KOPYA tam metni getirir): また、この二十二年の責め苦に満ちた囚われの身において、党派心と政治とに触れないために、また『ヌール』にある至誠に害が及ばないために、私の諸弁明のほかには、己の安楽のために、まったく願い出なかったことを、あなたがたは知っている。また、獄中であなたがたに書いたとおり、私の死刑を宣する者たち、私を責め苛む者たちが、もし『リサーレイ・ヌール』によってその信仰を救うならば、証人となれ、私は彼らを赦す。このことも、あなたがたは知っている。そして、党派心の性情によって至誠に害が及ばないために、この二、三年のあいだ、国の内と外とから来る嵐のような諸潮流には、われらは一切触れなかったし、わが兄弟たちにも、ある程度警醒を促したのである。
+
+@@ 388
+Bilirsiniz ki, kendim sadaka ve yardımları kabul etmediğim gibi, öyle yardımlara da vesile olamadığımdan, kendi elbisemi ve lüzumlu eşyamı satıp o para ile kendi kitablarımı, yazan kardeşlerimden satın alıyordum. Tâ Risale-i Nur'un ihlasına dünya menfaatleri girmesin, bir zarar vermesin ve başka kardeşler de ibret alıp hiçbir şeye âlet edilmesin. Nur'un hakikî şakirdlerine Nur kâfidir. Onlar da kanaat etsin, başka şereflere veya manevî, maddî menfaatlere gözünü dikmesin... (Tarihçe-i Hayat 522)
+~~ BENZER tarihce:03084
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “Bilirsiniz ki, kendim sadaka ve … manevî, maddî menfaatlere gözünü dikmesin...”
+~~ MEVCUT ÇEVİRİSİ: あなたがたの知るとおり、私は、自ら施しと援助とを受け取らないのと同じように、そのような援助の仲立ちともなれないので、自分の衣服と必要な持ち物とを売り、その金で、私自身の本を、それを書き写す兄弟たちから買い取っていた。それは、『リサーレイ・ヌール』の至誠に、現世の利益が入り込まず、害を及ぼすことのないように、また、ほかの兄弟たちも教訓を得て、それがいかなるものの道具ともされないように、とのためである。『ヌール』の真の学徒たちには、『ヌール』で十分である。彼らもまた、それで足れりとし、ほかの栄誉や、精神的、物質的な利益に、目を向けてはならない。
+
+@@ 390
+Mesleğimizin esası uhuvvettir. Peder ile evlâd, şeyh ile mürid mabeynindeki vasıta değildir. Belki hakikî kardeşlik vasıtalarıdır. Olsa olsa bir üstadlık ortaya girer. Mesleğimiz "Haliliye" olduğu için, meşrebimiz "hıllet"tir. Hıllet ise, en yakın dost ve en fedakâr arkadaş ve en güzel takdir edici yoldaş ⟦P89⟧ ve en civanmerd kardeş olmak iktiza eder. Bu hılletin üss-ül esası, samimî ihlastır. Samimî ihlası kıran adam, bu hılletin gayet yüksek kulesinin başından sukut eder. Gayet derin bir çukura düşmek ihtimali var. Ortada tutunacak yer bulamaz.
+~~ BENZER lemalar:01071
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ benzer metinde ortak kısım: “mesleğimizin esası uhuvvettir. Peder ile … var. Ortada tutunacak yer bulamaz.”
+~~ MEVCUT ÇEVİRİSİ (yalnız ilgili bölge; %KOPYA tam metni getirir): しかし、彼らのこの規範は、われらの道筋においては、「兄弟たちのうちへの滅却」という形で、一つの美しい規範となる。兄弟たちのあいだでは、これは「タファーニー（相互の滅却）」と呼ばれる。すなわち、互いのうちに自らを滅し去ることである。つまり、ナフスに由来する自らの感情を忘れ、兄弟たちの長所と感情とをもって、思いのうちに生きることである。そもそも、われらの道筋の原則は同胞愛である。父と子、シェイフと弟子（ムリード）のあいだにあるような結びつきではない。そうではなく、真の兄弟としての結びつきである。せいぜい、師としての務めがそのあいだに加わるにすぎない。われらの道筋は「ハリーリーヤ（アッラーの親しき友イブラーヒームの道）」であるから、われらの流儀は「フッラ（深き友愛）」である。このフッラは、最も近しい友、最も献身的な仲間、最も美しく真価を認める道連れ、最も気高く寛やかな兄弟であることを求める。このフッラの根本の礎は、心からの至誠である。心からの至誠を打ち砕く者は、このフッラのきわめて高い塔の頂から転落する。きわめて深い穴に落ちるおそれがある。その中途には、しがみつくところを見いだせない。
+
+@@ 391
+Evet yol iki görünüyor. Cadde-i Kübra-yı Kur'aniye olan şu mesleğimizden şimdi ayrılanlar, bize düşman olan dinsizlik kuvvetine bilmeyerek yardım etmek ihtimali var... (Lem'alar 162)
+~~ BENZER lemalar:01072
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “Evet yol iki görünüyor. Cadde-i … bilmeyerek yardım etmek ihtimali var...”; benzer metinde ortak kısım: “Evet yol iki görünüyor. Cadde-i … bilmeyerek yardım etmek ihtimali var.”
+~~ MEVCUT ÇEVİRİSİ: 然り、道は二つ見えている。クルアーンの最も偉大なる大道であるわれらのこの道筋から、いま離れていく者たちは、われらに敵対する無宗教の勢力を、それと知らずに助けることになるおそれがある。インシャーアッラー、『リサーレイ・ヌール』の道によって、奇跡の語りなるクルアーンの聖なる領域に入る者たちは、つねに光に、至誠に、信仰に力を与え、そのような穴へと転落することはないであろう。
+
+@@ 393
+Mü'minlerde nifak ve şikak, kin ve adavete sebebiyet veren tarafgirlik ve inad ve hased; hakikatça ve hikmetçe ve insaniyet-i kübra olan İslâmiyetçe ve hayat-ı şahsiyece ve hayat-ı içtimaiyece ve hayat-ı maneviyece çirkin ve merduddur, muzır ve zulümdür ve hayat-ı beşeriye için zehirdir... (Mektubat 262)
+~~ BENZER mektubat:02121
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “Mü'minlerde nifak ve şikak, kin … ve hayat-ı beşeriye için zehirdir...”; benzer metinde ortak kısım: “Mü'minlerde nifak ve şikak, kin … ve hayat-ı beşeriye için zehirdir.”
+~~ MEVCUT ÇEVİRİSİ: 信者たちの間に不和と分裂、怨恨と敵意をもたらす、党派心と強情と妬みとは、真理に照らしても、叡智に照らしても、最大の人間性たるイスラームに照らしても、また、個人の生活、社会生活、精神の生活のいずれに照らしても、醜く、斥けられるべきものであり、有害にして不義であり、人間の生にとって毒である。この真理のきわめて多くの側面のうちから、六つの側面を説き明かそう。
+
+@@ 395
+İmanın verdiği nur ve şuur ile ve sana gösterdiği ve bildirdiği esma-i İlahiye adedince vahdet alâkaları ve ittifak rabıtaları ve uhuvvet münasebetleri var. Meselâ:
+~~ BENZER mektubat:02131
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ benzer metinde ortak kısım: “imanın verdiği nur ve şuur … ve uhuvvet münasebetleri var. Meselâ:”
+~~ MEVCUT ÇEVİRİSİ (yalnız ilgili bölge; %KOPYA tam metni getirir): 同じ司令官の指揮のもとにともにいることで、⟦P264⟧仲間としてのつながりを感じ取る。また、同じ郷国にともにいることで、兄弟のような間柄を感じる。しかるに、信仰の与える光と意識とによって、しかも、信仰がおまえに示し、知らせるアッラーの御名の数だけ、一つであることのつながりと、一致の結びつきと、同胞愛の間柄とがあるのである。たとえば——
+
+@@ 396
+Her ikinizin Hâlıkınız bir, Mâlikiniz bir, Mabudunuz bir, Râzıkınız bir.. bir bir, bine kadar bir bir. Hem Peygamberiniz bir, dininiz bir, kıbleniz bir.. bir bir, yüze kadar bir bir. Sonra köyünüz bir, devletiniz ⟦P90⟧ bir, memleketiniz bir.. ona kadar bir bir. Bu kadar bir birler vahdet ve tevhidi, vifak ve ittifakı, muhabbet ve uhuvveti iktiza ettiği ve kâinatı ve küreleri birbirine bağlayacak manevî zincirler bulundukları halde; şikak ve nifaka, kin ve adavete sebebiyet veren örümcek ağı gibi ehemmiyetsiz ve sebatsız şeyleri tercih edip mü'mine karşı hakikî adavet etmek ve kin bağlamak; ne kadar o rabıta-i vahdete bir hürmetsizlik ve o esbab-ı muhabbete karşı bir istihfaf ve o münasebat-ı uhuvvete karşı ne derece bir zulüm ve i'tisaf olduğunu; kalbin ölmemiş ise, aklın sönmemiş ise anlarsın!... (Mektubat 264)
+~~ BENZER mektubat:02132
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “Her ikinizin Hâlıkınız bir, Mâlikiniz … ise, aklın sönmemiş ise anlarsın!...”
+~~ MEVCUT ÇEVİRİSİ: おまえたち二人の創造主は一なる御方、所有主も一なる御方、崇拝すべき御方も一なる御方、糧を授け給う御方も一なる御方……一つ、また一つと、千に至るまで、みな一つである。また、預言者は一人、宗教は一つ、キブラも一つ……一つ、また一つと、百に至るまで、みな一つである。さらに、村は一つ、国家は一つ、郷国も一つ……十に至るまで、一つ、また一つである。これほど多くの「一つ」が、統一と一体、和合と一致、愛と同胞愛とを必然とし、万有と諸々の天体とを互いに結び合わせるほどの精神的な鎖となっている。それなのに、分裂と不和、怨恨と敵意をもたらす、蜘蛛の巣のように取るに足らぬ脆いもののほうを選び取り、信者に対して真の敵意をもち、怨恨を抱くことが、その一体の結びつきに対するいかに大きな不敬であり、その愛の諸原因に対するいかに大きな侮りであり、その同胞愛の間柄に対するいかに甚だしい不義と横暴であるかを、心が死んでいないなら、理性の灯が消えていないなら、おまえは悟るであろう！
+
+== 398 (tekrar; ÇEVRİLMEYECEK) Sen, mesleğini ve efkârını hak bildiğin vakit; "Mesleğim haktır veya daha güzeldir" demeye hakkın var. Fakat, "Yalnız hak benim mesleğimdir." demeye hakkın yokt…
+   → 自らの道筋と考えとを真理であると認めるとき、おまえには、「私の道筋は真理である」、あるいは「よりすぐれている」と言う権利がある。だが、「真理は、ただ私の道筋のみである」と言う権利はない。
+
+@@ 399
+Adavet etmek istersen, kalbindeki adavete adavet et; onun ref'ine çalış. Hem en ziyade sana zarar veren nefs-i emmarene ve heva-i nefsine adavet et, ıslahına çalış. O muzır nefsin hatırı için, mü'minlere adavet etme. Eğer düşmanlık etmek istersen; kâfirler, zındıklar çoktur; onlara adavet et. Evet nasılki muhabbet sıfatı, muhabbete ⟦P91⟧ lâyıktır; öyle de adavet hasleti, her şeyden evvel kendisi adavete lâyıktır... (Mektubat 265)
+~~ BENZER mektubat:02145
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “Adavet etmek istersen, kalbindeki adavete … şeyden evvel kendisi adavete lâyıktır...”
+~~ MEVCUT ÇEVİRİSİ: 敵意を抱きたいのなら、自らの心にある敵意に敵意を抱け。それを取り除くことに努めよ。また、おまえに最も多く害を与えている、おまえ自身の悪を命ずるナフス（ナフス・アンマーラ）と、ナフスの欲望とに敵意を抱き、それを正すことに努めよ。その有害なナフスのために、信者たちに敵意を抱いてはならない。もし敵対したいのなら、不信仰者たち、隠れたる背教者（ズィンディーク）たちが数多くいる。彼らに敵意を抱け。しかり、愛という属性が愛に値するように、敵意という性質は、何よりもまず、それ自身が敵意に値するのである。
+
+@@ 401
+Hadîsteki ihtilaf ise, müsbet ihtilaftır. Yani: Herbiri kendi mesleğinin tamir ve revacına sa'yeder. Başkasının tahrib ve ibtaline değil, belki tekmil ve ıslahına çalışır. Amma menfî ihtilaf ise ki: Garazkârane, adavetkârane birbirinin tahribine çalışmaktır; hadîsin nazarında merduddur. Çünki birbiriyle boğuşanlar, müsbet hareket edemezler...
+~~ BENZER mektubat:02171
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ benzer metinde ortak kısım: “Hadîsteki ihtilaf ise, müsbet ihtilaftır. … birbiriyle boğuşanlar, müsbet hareket edemezler.”
+~~ MEVCUT ÇEVİRİSİ: 第一の問いに対しては、こう言おう。ハディースにいう相違とは、建設的な相違である。すなわち、各々が、自らの道筋を修復し、広めることに努める。他の者の道筋を打ち壊し、無に帰せしめることにではなく、むしろ、それを完成させ、正すことに努めるのである。これに対して、否定的な相違とは、私怨に駆られ、敵意をもって、互いを打ち壊そうと努めることであり、ハディースの目から見て、斥けられるべきものである。なぜなら、互いに組み打ちする者たちは、建設的に行動することができないからである。
+
+== 402 (tekrar; ÇEVRİLMEYECEK) Tarafgirlik eğer hak namına olsa, haklılara melce' olabilir. Fakat şimdiki gibi garazkârane, nefis hesabına olan tarafgirlik, haksızlara melce'dir ki; onlara no…
+   → 党派心は、もし正しきものの名においてなされるならば、正しい者たちの避難所となりうる。だが、今日のように、私怨に駆られ、ナフスのためになされる党派心は、正しくない者たちの避難所であり、彼らの拠り所となる。なぜなら、私怨に駆られて党派心に走る者…
+
+@@ 403
+Hak namına, hakikat hesabına olan tesadüm-ü efkâr ise; maksadda ve esasta ittifak ile beraber, vesailde ihtilaf eder. Hakikatın her köşesini izhar edip, hakka ve hakikata hizmet eder. Fakat tarafgirane ve garazkârane, firavunlaşmış nefs-i emmare ⟦P92⟧ hesabına hodfüruşluk, şöhretperverane bir tarzdaki tesadüm-ü efkârdan bârika-i hakikat değil, belki fitne ateşleri çıkıyor. Çünki maksadda ittifak lâzım gelirken, öylelerin efkârının Küre-i Arz'da dahi nokta-i telakisi bulunmaz. Hak namına olmadığı için, nihayetsiz müfritane gider. Kabil-i iltiyam olmayan inşikaklara sebebiyet verir. Hâl-i âlem buna şahiddir... (Mektubat 268)
+~~ BENZER mektubat:02175
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “Hak namına, hakikat hesabına olan … verir. Hâl-i âlem buna şahiddir...”
+~~ MEVCUT ÇEVİRİSİ: 正しきものの名において、真理のためになされる考えの衝突は、目的と根本とにおいて一致しながら、手段において相違する。それは、真理のあらゆる隅々を明るみに出し、正しきものと真理とに奉仕する。だが、党派心と私怨とに駆られ、フィルアウンと化した悪を命ずるナフスのために、自らをひけらかし、名声を求めるような形でなされる考えの衝突からは、真理の閃光ではなく、むしろ争乱の火が立ちのぼる。なぜなら、目的において一致しなければならないのに、そのような者たちの考えには、地球上のどこにも、交わる一点さえ見いだされないからである。それは、正しきものの名においてなされないがゆえに、限りなく極端へと走る。癒し合わせることのできない亀裂をもたらす。世界のありさまが、このことの証人である。
+
+== 405 (tekrar; ÇEVRİLMEYECEK) Görüyorum ki: Şu dünya hayatında en bahtiyar odur ki: Dünyayı bir misafirhane-i askerî telakki etsin ve öyle de iz'an etsin ve ona göre hareket etsin. Ve o tela…
+   → 私の見るところ、この現世の生において最も幸福な者とは、現世を軍の客舎と見なし、そのとおりに得心し、それに従って行動する者である。そしてその見方によって、最大の位階である、アッラーのご満悦（リダー）の位階を、速やかに手に入れることができる。や…
+
+== 406 (tekrar; ÇEVRİLMEYECEK) Aşk, şiddetli bir muhabbettir; fâni mahbublara müteveccih olduğu vakit ya o aşk kendi sahibini daimî bir azab ve elemde bırakır veyahut o mecazî mahbub, o şidde…
+   → 熱愛とは、激しい愛である。それが、滅びゆく愛される者たちに向けられるとき、その熱愛は、その持ち主を絶え間ない苦しみと痛みのうちに置くか、さもなくば、その仮の愛される者が、かくも激しい愛の代価に値しないために、永続する愛される者を探し求めさせ…
+
+== 407 (tekrar; ÇEVRİLMEYECEK) İşte insanda binlerle hissiyat var. Herbirisinin aşk gibi iki mertebesi var. Biri mecazî, biri hakikî. Meselâ: Endişe-i istikbal hissi herkeste var; şiddetli bi…
+   → さて、人間には幾千もの感情がある。その一つ一つに、熱愛と同じように、二つの位階がある。一つは仮のもの、一つは真のものである。たとえば、将来を案ずる感情は誰にでもある。激しく案ずるとき、人は気づく。その案じている将来にまで生き延びるという証文…
+
+@@ 408
+Hem meselâ: Şiddetli bir inad ile; ehemmiyetsiz, zâil, fâni umûrlara karşı hissiyatını sarfeder. Bakar ki, bir dakika inada değmeyen birşey'e, bir sene inad ediyor. Hem zararlı, zehirli bir şey'e inad namına sebat eder. Bakar ki, bu kuvvetli his, böyle şeyler için verilmemiş. Onu onlara sarfetmek, hikmet ve hakikata münafîdir. O şiddetli inadı, o lüzumsuz umûr-u zâileye vermeyip, âlî ve bâki olan hakaik-i imaniyeye ve esasat-ı İslâmiyeye ve hidemat-ı uhreviyeye sarfeder. O haslet-i rezile olan inad-ı mecazî, güzel ve âlî bir haslet olan hakikî inada, -yani hakta şiddetli sebata- inkılab eder... (Mektubat 33)
+~~ BENZER mektubat:00225
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “Hem meselâ: Şiddetli bir inad … hakta şiddetli sebata- inkılab eder...”
+~~ MEVCUT ÇEVİRİSİ: また、たとえば、人は激しい強情をもって、取るに足りぬ、消えゆく、滅びゆく事柄に、その感情を費やす。だが、やがて気づく。一分の強情にも値しないもののために、一年も強情を張っていることに。また、害あり、毒あるものに、強情の名において固執する。だが、やがて気づく。この強い感情は、このようなもののために授けられたのではないことに。それをそうしたものに⟦P34⟧費やすことは、叡智と真理に反することに。そこで、その激しい強情を、かの不要な、消えゆく事柄には向けず、高く、永続するものである、信仰の諸真理と、イスラームの諸原則と、来世のための諸々の奉仕とに費やす。かくして、卑しき性質である仮の強情は、美しく高き性質である真の強情――すなわち、真理における激しい堅忍――へと転ずるのである。
+
+== 410 (tekrar; ÇEVRİLMEYECEK) Risale-i Nur dünya işlerine âlet olamaz, dünya işlerinde siper edilmez. Çünki, ehemmiyetli bir ibadet-i tefekküriye olduğu cihetle, dünyevî maksadlar onunla kas…
+   → 『リサーレイ・ヌール』は、現世の事柄の道具とはなりえず、現世の事柄において盾とされることもない。なぜなら、それは、省察（タファックル）による重要な崇拝行為（イバーダ）であるがゆえに、現世の目的が、意図してそれによって求められることはないから…
+
+== 411 (tekrar; ÇEVRİLMEYECEK) Evet dünyaya ait hârika neticeler bazı evrad-ı mühimme gibi, Risale-i Nur'a çokça terettüb ediyor. Fakat onlar istenilmez, belki veriliyor. İllet olamaz, bir fa…
+   → 然り、現世に関わる驚くべき諸々の成果が、いくつかの重要な日課の唱念（ウィルド）と同じように、『リサーレイ・ヌール』にも数多く伴って生じている。しかし、それらは求められるのではなく、与えられるのである。それらは、原因とはなりえないが、一つの益…
+
+== 412 (tekrar; ÇEVRİLMEYECEK) Evet Risale-i Nur'un o kadar dehşetli muannidlere karşı galibane mukavemeti, sırr-ı ihlastan ve hiçbir şeye âlet edilmemesinden ve doğrudan doğruya saadet-i ebe…
+   → 然り、『リサーレイ・ヌール』が、これほど恐るべき頑迷な反抗者たちに対して、勝利を収めつつ抵抗しているのは、至誠の秘義によるのであり、何ものの道具ともされず、まっすぐに永遠の幸福に目を向け、信仰への奉仕のほかにはいかなる目的も追わず、また、タ…
+
+== 413 (tekrar; ÇEVRİLMEYECEK) Evet Risale-i Nur'un bu dehşetli zamanda kazandırdığı iki netice-i muhakkakası ⟦P96⟧ herşeyin fevkindedir, başka şeylere ve makamlara ihtiyaç bırakmıyor.
+   → 然り、『リサーレイ・ヌール』が、この恐るべき時代に得させる、確証された二つの成果は、あらゆるものにまさり、ほかのものや位階を必要とさせない。
+
+@@ 414
+Birinci neticesi: Sadakat ve kanaatla Risale-i Nur dairesine giren, imanla kabre gireceğine gayet kuvvetli senedler var.
+
+@@ 415
+İkinci neticesi: Risale-i Nur dairesinde, ihtiyarımız olmadan, haberimiz yokken takarrur ve tahakkuk eden şirket-i maneviye-i uhreviye cihetiyle herbir hakikî sadık şakirdi; binler diller ile, kalbler ile dua etmek, istiğfar etmek, ibadet etmek ve bazı melaike gibi kırk bin lisan ile tesbih etmektir. Ve Ramazan-ı Şerif'teki hakikat-ı Leyle-i Kadir gibi kudsî ve ulvî hakikatları, yüzbin el ile aramaktır. İşte bu gibi netice içindir ki; Risale-i Nur şakirdleri, hizmet-i nuriyeyi velayet makamına tercih eder; keşf ü keramatı aramaz; ve âhiret meyvelerini dünyada koparmaya çalışmaz; ve vazife-i İlahiye olan muvaffakıyet ve halka kabul ettirmek ve revaç vermek ve galebe ettirmek ve müstehak oldukları şan ü şeref ve ezvak ve inayetlere mazhar etmek gibi kendi vazifelerinin haricinde bulunan şeylere karışmaz ve harekâtını onlara bina etmezler. Hâlisen, muhlisen çalışırlar, "Vazifemiz hizmettir. O yeter" derler. (Kastamonu Lâhikası 262)
+~~ BENZER kastamonu:02105
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “Risale-i Nur dairesinde, ihtiyarımız olmadan, … "Vazifemiz hizmettir. O yeter" derler.”
+~~ MEVCUT ÇEVİRİSİ: 『リサーレイ・ヌール』の圏において、われらの意志によることなく、われらの知らぬ間に定まり、実現した、来世のための精神的な共同事業によって、真に忠実な学徒の一人ひとりが、幾千の舌と心とをもって、祈願し、赦しを請い（イスティグファール）、崇拝行為を行い、ある天使たちのように、四万の舌をもって讃美を捧げることである。そしてまた、尊きラマダーン月における御稜威の夜（ライラトゥル・カドル）の真理のような、聖にして崇高なる諸真理を、十万の手をもって探し求めることである。まさにこのような成果のためにこそ、『リサーレイ・ヌール』の学徒たちは、『ヌール』への奉仕を、聖者性（ワラーヤ）の位階よりも選び取り、霊的開示や奇瑞を求めない。また、来世の果実を現世で摘み取ろうとはしない。そして、成功を授けること、人々に受け入れさせること、広く行き渡らせること、勝利を得させること、また、受けるに値する誉れと栄光と、諸々の味わいと恩顧との顕れの場とならせることといった、アッラーの務めであって、己の務めの外にある事柄には介入せず、その行動をそれらの上に築くこともしない。彼らは、純真に、至誠をもって働き、「われらの務めは奉仕である。それで足りる」と言うのである。
+
+== 417 (tekrar; ÇEVRİLMEYECEK) [Tarîk-ı hakta çalışan ve mücahede edenler, yalnız kendi vazifelerini düşünmek lâzım gelirken, Cenab-ı Hakk'a ait vazifeyi düşünüp, harekâtını ona bina ederek h…
+   → 真理の道において努め、奮闘する者たちは、ただ己の務めのみを考えるべきであるのに、至高なるアッラーに属する務めのことを考え、己の行動をその上に築いて、誤りに陥る。『宗教と現世の作法』という論考に、次のような話がある。あるとき、シャイターンが、…
+
+== 419 (tekrar; ÇEVRİLMEYECEK) اِنَّ لِلّٰهَ اَنْ يَخْتَبِرَ عَبْدَهُ وَ لَيْسَ لِلْعَبْدِ اَنْ يَخْتَبِرَ رَبَّهُ 
+   → اِنَّ لِلّٰهِ اَنْ يَخْتَبِرَ عَبْدَهُ وَ لَيْسَ لِلْعَبْدِ اَنْ يَخْتَبِرَ رَبَّهُ［「アッラーには、そのしもべを試し給う権能がある。しかし、しもべには、その…
+
+== (… arada 2 tekrar birimi daha …)
+
+== 422 (tekrar; ÇEVRİLMEYECEK) Meşhurdur ki: Bir zaman İslâm kahramanlarından ve Cengiz'in ordusunu müteaddid defa mağlub eden Celaleddin-i Harzemşah harbe giderken, vüzerası ve etbaı ona dem…
+   → 世に名高い話がある。かつて、イスラームの英雄の一人であり、チンギス・ハーンの軍を幾度も打ち破ったジャラールッディーン・ホラズムシャーが、戦に赴こうとしたとき、その大臣たちと従者たちが彼に言った。「あなたは勝利を収められるでしょう。至高なるア…
+
+== 425 (tekrar; ÇEVRİLMEYECEK) Evet insanın elindeki cüz'-i ihtiyarî ile işledikleri ef'allerinde, Cenab-ı Hakk'a ait netaici düşünmemek gerektir. Meselâ: Kardeşlerimizden bir kısım zâtlar, h…
+   → まことに、人間は、その手にある限られた自由意志をもって行う行為において、至高なるアッラーに属する結果のことを考えてはならない。たとえば、われらの兄弟のうちの一部の人々にとっては、人々が『リサーレイ・ヌール』に加わることが、その熱意を増し、奮…
+
+@@ 426
+İkinci Mes'ele: Ubudiyet, emr-i İlahîye ve rıza-yı İlahîye bakar. Ubudiyetin dâîsi emr-i İlahî ve neticesi rıza-yı Hak'tır. Semeratı ve fevaidi, uhreviyedir. Fakat ille-i gaiye olmamak, hem kasden istenilmemek şartıyla, dünyaya ait faideler ve kendi kendine terettüb eden ve istenilmeyerek verilen semereler, ubudiyete münafî olmaz. Belki zaîfler için müşevvik ve müreccih hükmüne geçerler. Eğer o dünyaya ait faideler ve menfaatlar; o ubudiyete, o virde veya o zikre illet veya illetin bir cüz'ü olsa; o ubudiyeti kısmen ibtal eder. Belki o hâsiyetli virdi akîm bırakır, netice vermez. İşte bu sırrı anlamayanlar, meselâ yüz hâsiyeti ve faidesi bulunan Evrad-ı Kudsiye-i Şah-ı Nakşibendî'yi veya bin hâsiyeti bulunan ⟦P100⟧ Cevşen-ül Kebir'i, o faidelerin bazılarını maksud-u bizzât niyet ederek okuyorlar. O faideleri göremiyorlar ve göremeyecekler ve görmeye de hakları yoktur. Çünki o faideler, o evradların illeti olamaz ve ondan, onlar kasden ve bizzât istenilmeyecek. Çünki onlar fazlî bir surette, o hâlis virde talebsiz terettüb eder. Onları niyet etse, ihlası bir derece bozulur. Belki ubudiyetten çıkar ve kıymetten düşer. Yalnız bu kadar var ki; böyle hâsiyetli evradı okumak için zaîf insanlar bir müşevvik ve müreccihe muhtaçtırlar. O faideleri düşünüp, şevke gelip; evradı sırf rıza-yı İlahî için, âhiret için okusa zarar vermez. Hem de makbuldür. Bu hikmet anlaşılmadığından; çoklar, aktabdan ve selef-i sâlihînden mervî olan faideleri görmediklerinden şübheye düşer, hattâ inkâr da eder...(Lem'Ë×­r 130)
+~~ BENZER lemalar:00876
+~~ KAYNAK FARKLARI (benzer → bu): “menfaatler;” → “menfaatlar;”
+~~ bu birimde ortak kısım: “Ubudiyet, emr-i İlahîye ve rıza-yı … şübheye düşer, hattâ inkâr da”; benzer metinde ortak kısım: “Ubudiyet, emr-i İlahîye ve rıza-yı … şübheye düşer, hattâ inkâr da”
+~~ MEVCUT ÇEVİRİSİ: しもべとしての務めは、アッラーの御命令とアッラーのご満悦とに向けられている。しもべとしての務めへと呼びかけるものはアッラーの御命令であり、その結果はアッラーのご満悦である。その果実と益とは、来世に属する。しかし、究極の目的とならず、また意図して求められることもないという条件のもとでならば、現世に属する益や、おのずから生じ、求められることなくして与えられる果実は、しもべとしての務めに反するものではない。それどころか、弱い者たちにとっては、励ましとなり、それを選び取る後押しとなる。もし、その現世に属する益や⟦P132⟧利得が、そのしもべとしての務めの、その日課の唱念（ウィルド）の、あるいはその唱念（ズィクル）の原因となり、または原因の一部となるならば、そのしもべとしての務めを部分的に無効にする。それどころか、効能あるその日課の唱念を不毛なものにし、結果をもたらさなくする。この秘義を理解しない者たちは、たとえば、百の効能と益とをもつ、シャー・ナクシュバンドの『聖なる日課の唱念（アウラード・クドスィーヤ）』や、千の効能をもつ『ジャウシャン・アルカビール』（大いなる鎧）を、それらの益のいくつかをそれ自体の目的として意図しながら読む。彼らはその益を見ることができず、これからも見ることはできないであろう。また、見る権利もない。なぜなら、その益は、それらの日課の唱念の原因とはなりえず、また、意図して、それ自体を目当てとして唱念から求められるべきものではないからである。それらは、恩寵として、その純粋な日課の唱念に、求められることなくしておのずから伴い生じるものなのである。それらを意図するならば、至誠（イフラース）はいくらか損なわれる。いや、しもべとしての務めではなくなり、価値を失ってしまう。ただし、これだけは言える。このような効能ある日課の唱念を読むために、弱い人間は、励ましとなり、それを選び取らせるものを必要とする。それらの益を思って熱意を起こし、その日課の唱念を、ひたすらアッラーのご満悦のために、来世のために読むならば、害はない。そればかりか、嘉納されるものである。この叡智が理解されないために、多くの者は、枢軸（クトゥブ）たる大聖者たちや、敬虔なる先人たち（サラフ）から伝えられている益を目にしないと、疑いに陥り、果ては否定さえするのである。
+
+== 428 (tekrar; ÇEVRİLMEYECEK) Riyaya insanları sevkeden esbabın
+   → 人々を見せかけへと駆り立てる諸原因のうち、
+
+@@ 429
+Birincisi: Za'f-ı imandır. Allah'ı düşünmeyen, esbaba perestiş eder, halklara hodfüruşlukla riyakârane vaziyet alır. Risale-i Nur şakirdleri, Risale-i Nur'dan aldıkları kuvvetli iman-ı tahkikî dersiyle; esbaba ve nâsa ubudiyet noktasında bir kıymet, bir ehemmiyet vermiyor ki, ubudiyetlerinde onlara gösterişle riya etsinler.
+~~ BENZER kastamonu:01487
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “Za'f-ı imandır. Allah'ı düşünmeyen, esbaba … ubudiyetlerinde onlara gösterişle riya etsinler.”
+~~ MEVCUT ÇEVİRİSİ: 信仰の弱さである。アッラーを思わない者は、諸原因を崇め、自己の売り込みをもって、人々に対して見せかけの構えを取る。『リサーレイ・ヌール』の学徒たちは、『リサーレイ・ヌール』から受けた、力強い、究明に基づく信仰の教えによって、しもべとしての務め（ウブーディーヤ）という点では、諸原因にも人々にも、いかなる価値も、いかなる重要性も与えない。それゆえ、そのしもべとしての務めにおいて、彼らに見せびらかして、見せかけをなすことなどありえようか。
+
+@@ 430
+İkinci Sebeb: Hırs u tama', za'f u fakr noktasında teveccüh-ü nâsı celbine medar riyakârane vaziyet almaya sevkediyor. Risale-i Nur'un şakirdleri, iktisad ve kanaat ve tevekkül ve kısmetine rıza gibi, Risale-i Nur'un dersinden aldıkları izzet-i imaniye, inşâallah onları riyadan ve dünya menfaatleri için hodfüruşluktan men'eder.
+~~ BENZER kastamonu:01489
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “Hırs u tama', za'f u … dünya menfaatleri için hodfüruşluktan men'eder.”
+~~ MEVCUT ÇEVİRİSİ: 貪欲と強欲とは、弱さと貧しさ（欠乏）という点において、人々の注目と好意とを引き寄せるためのよすがとなる、見せかけの構えを取るように駆り立てる。『リサーレイ・ヌール』の学徒たちが、『リサーレイ・ヌール』の教えから受けた、節度・倹約と、足るを知ることと、委託（タワックル）と、己の分け前に満足することのような、信仰に由来する尊厳は、インシャーアッラー、彼らを、見せかけから、また現世の利益のための自己の売り込みから、遠ざけるであろう。
+
+@@ 431
+Üçüncü Sebeb: Hırs-ı şöhret, hubb-u câh, makam sahibi olmak, emsaline tefevvuk etmek gibi hisler ve insanlara iyi görünmek, tasannu'kârane haddinden fazla kendine ehemmiyet verdirmek ve tekellüfkârane lâyık olmadığı yüksek makamlarda görünmek tarzını takınmak ile riya eder. Risale-i Nur şakirdleri ene'yi nahnü'ye tebdil ettikleri, yani enaniyeti bırakıp, Risale-i Nur dairesinin şahs-ı manevîsinin hesabına çalışması, ben yerine biz demeleri ve ehl-i tarîkatın "fena fi-ş şeyh" ve "fena fi-r resul" ve nefs-i emmareyi öldürmek gibi riyadan kurtaran vasıtaların bu zamanda birisi de "fena fi-l ihvan" yani şahsiyetini kardeşlerinin şahs-ı manevîsi içinde eritip öyle davrandığı için, inşâallah ehl-i hakikatın riyadan kurtulmaları gibi, bu sır ile onlar da kurtulurlar.
+~~ BENZER kastamonu:01491
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “Hırs-ı şöhret, hubb-u câh, makam … sır ile onlar da kurtulurlar.”
+~~ MEVCUT ÇEVİRİSİ: 名声への貪欲、名誉欲、地位を得ようとすること、同輩を凌ごうとすること、というような感情であり、また、人々によく見られようとすることである。人は、取り繕って、己を分に過ぎて重んじさせ、⟦P185⟧わざとらしい気取りをもって、己のふさわしくない高い位にあるように見せる態度を身にまとうことによって、見せかけをなすのである。『リサーレイ・ヌール』の学徒たちは、「我」（アナー）を「われら」（ナフヌ）へと変えた。すなわち、我執を捨て、『リサーレイ・ヌール』の圏の精神的共同人格のために働いており、「私」の代わりに「われら」と言う。また、タリーカの徒の「シェイフのうちへの滅却」や「使徒のうちへの滅却」、悪を命ずるナフス（ナフス・アンマーラ）を殺すことのような、見せかけから救う諸々の手立ての一つとして、この時代には、「兄弟たちのうちへの滅却」、すなわち、己の人格を兄弟たちの精神的共同人格のうちに溶かし、そのように振る舞うことがある。それゆえ、インシャーアッラー、真理の徒が見せかけから救われるのと同じように、この秘義によって、彼らもまた救われるのである。
+
+@@ 432
+Üçüncü Nokta: Vazife-i diniye itibariyle, nâsa hüsn-ü kabul ettirmek, o makamın iktiza ⟦P102⟧ ettiği yüksek tavırlar ve vaziyetler, hodfüruşluk ve riya sayılmaz ve sayılmamalı. Meğer o adam, o vazifeyi kendi enaniyetine tâbi' edip istimal ede.
+~~ BENZER kastamonu:01493
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “Vazife-i diniye itibariyle, nâsa hüsn-ü … enaniyetine tâbi' edip istimal ede.”
+~~ MEVCUT ÇEVİRİSİ: 宗教上の務めという点から、人々に快く受け入れさせること、また、その地位が求める高い態度や構えは、自己の売り込みとも、見せかけとも見なされないし、また見なされてはならない。ただし、その人が、その務めを己の我執に従わせて利用するのであれば、別である。
+
+== 433 (tekrar; ÇEVRİLMEYECEK) Evet bir imam imamet vazifesinde tesbihatları izhar eder, isma' eder; hiçbir cihetle riya olamaz. Fakat vazife haricinde, o tesbihatları aşikâre halklara işitti…
+   → 然り、一人の導師（イマーム）は、導師の務めにおいて、讃美の唱念（タスビーハート）を顕わにし、人に聞かせる。それは、いかなる面からも、見せかけとはなりえない。しかし、その務めの外にあって、それらの讃美の唱念をあからさまに人々に聞かせることには…
+
+@@ 434
+Risale-i Nur'un hakikî şakirdleri, neşriyat-ı diniyelerinde ve ittiba-ı sünnetteki ibadetlerinde ve içtinab-ı kebairdeki takvalarında, Kur'an hesabına vazifedar sayılırlar. İnşâallah riya olmaz. Meğer ki, Risale-i Nur'a başka bir maksad-ı dünyeviye için girmiş ola... (Kastamonu Lâhikası 184)
+~~ BENZER kastamonu:01495
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “Risale-i Nur'un hakikî şakirdleri, neşriyat-ı … maksad-ı dünyeviye için girmiş ola...”
+~~ MEVCUT ÇEVİRİSİ: 『リサーレイ・ヌール』の真の学徒たちは、宗教にかかわるその刊行において、スンナに従うことにおける崇拝行為において、また、大罪を避けることにおける敬畏において、クルアーンのために務めを負う者と見なされる。インシャーアッラー、それは見せかけとはならない。ただし、何か別の、現世の目的のために『リサーレイ・ヌール』に加わったのであれば、別である。
+
+== 436 (tekrar; ÇEVRİLMEYECEK) بِاسْمِهِ سُبْحَانَهُ 
+   → بِاسْمِهِ سُبْحَانَهُ［あらゆる欠如から超絶し給うアッラーの御名によって］
+
+== 437 (tekrar; ÇEVRİLMEYECEK) Aziz, sıddık, vefadar ve şefkatli kardeşlerim!
+   → 親愛なる、誠実なる、忠実なる、慈愛深き兄弟たちよ！
+
+== 438 (tekrar; ÇEVRİLMEYECEK) İki gündür hem başımda, hem a'sabımda tesirli bir nezle ağrısı var. Böyle hallerde bir derece dostlarla görüşmekten teselli ve ünsiyet almağa ihtiyacım içinde a…
+   → この二日、頭にも神経にも、風邪の痛みが強くこたえている。このようなとき、友らと会うことから、いくらかの慰めと親しみとを得たいという必要を覚えるなかで、奇怪な隔離と、孤独の寂寥とが、私を締めつけた。すると、次のような一種の嘆きが心に浮かんだ。…
+
+== 440 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+@@ 441
+(Şualar 522)
+
+@@ 443
+Risale-i Nur'un hakikî ihlasına ve hiçbir şeye, hattâ manevî ve uhrevî makamata dahi âlet olmamasına bir cihette zarar verdiği gibi, ehl-i siyaseti de evhama düşürüp Risale-i Nur'un neşrine zarar gelir. Bu zaman, şahs-ı manevî zamanı olduğu için, böyle büyük ve bâki hakikatlar, fâni ve âciz ve sukut edebilir şahsiyetlere bina edilmez!...(Sikke-i Tasdik-i Gaybî 10)
+~~ BENZER stgayb:00033
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “Risale-i Nur'un hakikî ihlasına ve … ve sukut edebilir şahsiyetlere bina”; benzer metinde ortak kısım: “Risale-i Nur'un hakikî ihlasına ve … ve sukut edebilir şahsiyetlere bina”
+~~ MEVCUT ÇEVİRİSİ (yalnız ilgili bölge; %KOPYA tam metni getirir): 彼らは、はかなく、論難によって覆され得る一個の人格を、いくつかの側面において第一の務めの先駆けをなしているヌールの学徒たちの、その精神的共同人格を代表する、あの無力なる兄弟に当てはめているのである。ところが、この二つの混同はいずれも、『リサーレイ・ヌール』の真の至誠と、それが何ものの道具にも、精神的な位階や来世の位階の道具にさえもならないということとを、ある面において損なうとともに、政治家たちをも疑心暗鬼に陥らせ、『リサーレイ・ヌール』の刊行に害が及ぶのである。今の時代は、精神的共同人格の時代であるから、このような大いなる、永続する真理は、はかなく、無力で、転落することのあり得る個人の人格の上には、打ち立てられないのである！
+
+@@ 445
+Hem aynı bu hengâmlarda, en ziyade hayat-ı dünyeviyedeki vazifemi düşünüp vefatımdan sonra şakirdler bu dehşetli zamanda benim bedelime de o vazifeyi yapacaklar mı diye çok merak ederken; birden Denizli, Milas, Isparta, İnebolu, ümidimin yüz derece fevkinde öyle sahabetkârane ve iltizamperverane o vazifeye koşup başkaları da ve muallim ve âlimleri koşturdular ki, beni hayret hayret içinde bıraktılar...(Sikke-i Tasdik-i Gaybî 68)
+~~ BENZER stgayb:00488
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “Hem aynı bu hengâmlarda, en … ki, beni hayret hayret içinde”; benzer metinde ortak kısım: “Hem aynı bu hengâmlarda, en … ki; beni hayret hayret içinde”
+~~ MEVCUT ÇEVİRİSİ: また、まさにこの折々に、私は何よりも、現世の生における私の務めのことを思い、私の死後、この恐るべき時代に、学徒たちは私に代わってその務めをも果たすであろうかと、しきりに気にかけていた。そのとき突如として、デニズリ、ミラス、ウスパルタ、イネボルは、私の望みを百倍も超えて、わがものとして守り、進んで固く引き受けるかたちで、その務めへと馳せつけ、ほかの人々をも、また教師たちや学者たちをも馳せ参じさせ、私を驚嘆に次ぐ驚嘆のうちに置いたのである。
+
+@@ 447
+Bu hizmet-i Kur'aniyede bulunan kardeşlerinizi tenkid etmemek ve onların üstünde faziletfüruşluk nev'inden gıbta damarını tahrik etmemektir...(Lem'alar 160)
+~~ BENZER lemalar:01063
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “Bu hizmet-i Kur'aniyede bulunan kardeşlerinizi … faziletfüruşluk nev'inden gıbta damarını tahrik”; benzer metinde ortak kısım: “Bu hizmet-i Kur'aniyede bulunan kardeşlerinizi … faziletfüruşluk nev'inden gıbta damarını tahrik”
+~~ MEVCUT ÇEVİRİSİ (yalnız ilgili bölge; %KOPYA tam metni getirir): このクルアーンへの奉仕に携わる兄弟たちを批判せず、また、彼らの上に立って己の徳をひけらかすようなことをして、羨望の念を掻き立てないことである。というのも、たとえば、人間の片方の手はもう片方の手と競い合わず、片方の目はもう片方の目を批判せず、舌は耳に異を唱えず、心は魂の欠点を見とがめない。
+
+@@ 449
+İşte ey musibetzede ve ihtilafa düşmüş ehl-i hak ve ashab-ı hakikat! Bu musibet zamanında ihlası kaçırdığınızdan ve rıza-yı ⟦P105⟧ İlahîyi münhasıran gaye-i maksad yapmadığınızdan, ehl-i hakkın bu zillet ve mağlubiyetine sebebiyet verdiniz. Umûr-u diniye ve uhreviyede rekabet, gıbta, hased ve kıskançlık olmamalı ve hakikat nokta-i nazarında olamaz...(Lem'alar 156)
+~~ BENZER lemalar:01043
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “İşte ey musibetzede ve ihtilafa … olmamalı ve hakikat nokta-i nazarında”; benzer metinde ortak kısım: “İşte ey musibetzede ve ihtilafa … olmamalı ve hakikat nokta-i nazarında”
+~~ MEVCUT ÇEVİRİSİ (yalnız ilgili bölge; %KOPYA tam metni getirir): さあ、災厄に見舞われ、不和に陥った、真理の民、真理の人々よ！　この災厄の時代に、あなたがたは至誠を取り逃がし、アッラーのご満悦をひとえに究極の目的とすることをしなかったがゆえに、真理の民のこの屈辱と敗北の原因となった。宗教と来世とにかかわる事柄においては、競争、羨望、妬み、嫉妬があってはならず、また、真理の観点からすれば、ありえない。なぜなら、嫉妬と妬みの原因は、ただ一つのものに多くの手が伸び、ただ一つの地位に多くの目が注がれ、ただ一つのパンを多くの胃が求めることから、せめぎ合い、論争、競い合いによって、人々が羨望に、次いで嫉妬に陥ることにあるからである。
+
+@@ 451
+Hakka hizmet, büyük ve ağır bir defineyi taşımak ve muhafaza etmek gibidir. O defineyi omuzunda taşıyanlara ne kadar kuvvetli eller yardıma koşsalar daha ziyade sevinir, memnun olurlar. Kıskanmak şöyle dursun, gayet samimî bir muhabbetle o gelenlerin kendilerinden daha ziyade olan kuvvetlerini ve daha ziyade tesirlerini ve yardımlarını müftehirane alkışlamak lâzım gelirken, nedendir ki rekabetkârane o hakikî kardeşlere ve fedakâr yardımcılara bakılıyor ve o hal ile ihlas kaçıyor...(Lem'alar 157)
+~~ BENZER lemalar:01047
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “Hakka hizmet, büyük ve ağır … ve o hal ile ihlas”; benzer metinde ortak kısım: “Hakka hizmet, büyük ve ağır … ve o hal ile ihlas”
+~~ MEVCUT ÇEVİRİSİ (yalnız ilgili bölge; %KOPYA tam metni getirir): おお、真理とタリーカの徒よ！　真理への奉仕は、大きく重い宝を運び、守るようなものである。その宝を肩に担う者たちは、強き手が助けに馳せ参ずれば参ずるほど、いっそう喜び、満足する。嫉妬するどころか、きわめて心からの愛をもって、⟦P158⟧来た人々の、己にまさる力と、己にまさる影響力と援助とを、誇らしく称えるべきであるのに、いったいなぜ、それら真の兄弟たち、献身的な助け手たちを競争心の目で見て、そのありさまによって至誠が失われるのか。かくして、あなたがたは己の務めにおいて咎めを受ける身となり、迷誤の徒の目に、宗教によって現世を得、真理の学によって生計を立て、欲心と貪欲の道において競争するというような、あなたがたとあなたがたの道筋からすれば百段も低い事柄をなす者と映り、恐るべき嫌疑にさらされているのである。
+
+@@ 453
+Teveccüh-ü âmmeye mazhar olmak ve halkların nazarında şöhret kazanmak, benim gibi adamlara zarardır zannederim. Benim ile temas edenler beni bilirler ki; şahsıma karşı hürmet istemiyorum, belki nefret ediyorum. Hattâ kıymetdar mühim bir dostumu, fazla hürmeti için belki elli defa tekdir etmişim. Eğer beni çürütmek ve efkâr-ı âmmeden düşürtmek, ıskat ettirmekten ⟦P106⟧ muradları, tercümanlık ettiğim hakaik-i imaniye ve Kur'aniyeye ait ise beyhudedir. Zira Kur'an yıldızlarına perde çekilmez. Gözünü kapayan yalnız kendi görmez, başkasına gece yapamaz...(Mektubat 65)
+~~ BENZER mektubat:00486
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “Teveccüh-ü âmmeye mazhar olmak ve … yalnız kendi görmez, başkasına gece”; benzer metinde ortak kısım: “teveccüh-ü âmmeye mazhar olmak ve … yalnız kendi görmez, başkasına gece”
+~~ MEVCUT ÇEVİRİSİ (yalnız ilgili bölge; %KOPYA tam metni getirir): 私はそれを、威力並びなく、すべてを従え給う御方（アズィーズ・ジャッバール）にお任せする。もし、根も葉もなく、見せかけの原因となり、至誠（イフラース）を損なう偽りの名声を打ち砕くために、私に寄せられる世人の好意を壊すことが狙いであるなら、彼らに慈悲があるように。なぜなら、世人の好意を集め、人々の目に名声を得ることは、私のような人間には害であると思うからである。私に接する人々は、私を知っている。私は、私個人に対する敬意を望まない。それどころか、嫌悪する。大切な、重きをなす一人の友人を、敬意が過ぎるというので、おそらく五十回も叱責したほどである。もし、私の信用を失わせ、世論の前に貶め、失墜させようとする彼らの狙いが、私が代弁者を務めている信仰とクルアーンの諸真理に関わるものであるなら、それは徒労である。⟦P66⟧クルアーンの星々に幕を引くことはできないからである。目を閉じる者は、ただ自分が見えなくなるだけで、ほかの人のために夜をもたらすことはできない。
+
+@@ 455
+Ücret alındığı zaman veya mükâfat tevzi edildiği vakit, rekabet, kıskançlık mikrobu oynamaya başlar. Fakat iş zamanında, hizmet vaktinde o mikrobun haberi olmuyor. Hattâ tenbel olan adam çalışkanı sever. Zaîf olan kavîyi takdir ve tahsin eder. Fakat çalışmasını ister ki, iş hafif olsun, zahmetten kurtulsun... (Mesnevi-i Nuriye 227)
+~~ BENZER mesnevi:01727
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “Ücret alındığı zaman veya mükâfat … iş hafif olsun, zahmetten kurtulsun...”
+~~ MEVCUT ÇEVİRİSİ: 報酬を受け取るとき、あるいは褒賞が分け与えられるとき、競い合いと嫉妬との病菌がうごめきはじめる。しかし、仕事の時、奉仕の時には、その病菌は気配すら見せない。それどころか、怠け者は働き者を好む。弱い者は、強い者を高く評価し、称える。ただし、強い者が働いてくれることを望んでのことである。仕事が軽くなり、己が労苦を免れるように、と。
+
+@@ 457
+İnsanın Cenab-ı Hak'tan hiçbir hakkı taleb etmeye hakkı yoktur. Bilakis daima ona şükretmeye medyundur. Çünki mülk onundur. İnsan onun memluküdür... (Mesnevi-i Nuriye 229)
+~~ BENZER mesnevi:01743
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “İnsanın Cenab-ı Hak'tan hiçbir hakkı … mülk onundur. İnsan onun memluküdür...”
+~~ MEVCUT ÇEVİRİSİ: 人間には、至高なるアッラーに対して、いかなる権利をも要求する権利はない。それどころか、常にかれに感謝を捧げる負い目を負っている。なぜなら、王国はかれのものだからである。人間は、かれの所有に属するしもべである。
+
+== 459 (tekrar; ÇEVRİLMEYECEK) İnsanda, ekseriyet itibariyle hubb-u câh denilen hırs-ı şöhret ve hodfüruşluk ve şan ü şeref denilen riyakârane halklara görünmek ve nazar-ı âmmede mevki sahibi…
+   → 人間には、多くの場合、名誉欲と呼ばれる、名声への渇望と自己顕示があり、また、栄誉と呼ばれる、見せかけ（リヤー）をもって人々の目に立とうとし、衆目のなかで地位を占めようとする願望があって、それは現世の徒の誰のうちにも、大なり小なり存在する。そ…
+
+@@ 460
+Ey kardeşlerim ve ey hizmet-i Kur'anda arkadaşlarım! Bu hubb-u câh cihetinden gelen dessas ehl-i dünyanın hafiyelerine veya ehl-i dalaletin propagandacılarına veya şeytanın şakirdlerine deyiniz ki: "Evvelâ rıza-yı İlahî ve iltifat-ı Rahmanî ve kabul-ü Rabbanî öyle bir makamdır ki; insanların teveccühü ve istihsanı, ona nisbeten bir zerre hükmündedir. Eğer teveccüh-ü rahmet varsa, yeter. İnsanların teveccühü; o teveccüh-ü rahmetin in'ikası ve gölgesi olmak cihetiyle makbuldür, yoksa arzu edilecek bir şey değildir.. çünki kabir kapısında söner, beş para etmez!" ...(Mektubat 412)
+~~ BENZER mektubat:03331
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “Ey kardeşlerim ve ey hizmet-i … kapısında söner, beş para etmez!"”
+~~ MEVCUT ÇEVİRİSİ: わが同胞たちよ、クルアーンへの奉仕におけるわが仲間たちよ！　この名誉欲の側から近づいてくる、策謀に長けた現世の徒の密偵たちに、あるいは迷誤の徒の宣伝者たちに、あるいはシャイターンの弟子たちに、こう言うがよい。「何よりもまず、アッラーのご満悦と、慈悲あまねく御方の御厚情と、主に受け入れられることとは、人々の注目と称賛とが、それに比べれば一つの微粒子に等しいほどの、高き位である。もし慈悲の御顧みがあるなら、それで足りる。人々の注目は、その慈悲の御顧みの反映であり影であるという点において受け入れられるのであって、さもなければ、望むに値するものではない。なぜなら、それは墓の扉で消え失せ、一文の値打ちもないからだ！」
+
+@@ 462
+Risale-i Nur'un hakikatı ve şakirdlerinin şahs-ı manevîsi, bu zaman ve zeminde o şiddetli ihtiyacın yüzünü kendine çevirmiş. Benim ⟦P108⟧ şahsımın -hizmet itibariyle binden bir hissesi ancak bulunduğu halde- o hârika hakikatın ve o hâlis muhlis şahsiyetin bir mümessili zannedip o teveccühü gösteriyorlar. Gerçi bu teveccüh hem bana zarar, hem ağır geliyor. Hem de hakkım olmadığı halde hakikat-ı Nuriyenin ve şahsiyet-i maneviyesinin hesabına sükût edip o manevî zararlara razı olurdum. Hattâ İmam-ı Ali (R.A.) ve Gavs-ı A'zam (K.S.) gibi bazı evliyanın ilham-ı İlahî ile bu zamanımızda Kur'an-ı Hakîm'in mu'cize-i maneviyesinin bir âyinesi olan Risale-i Nur'un hakikatına ve hâlis talebelerinin şahs-ı manevîsine işaret-i gaybiye ile haber verdikleri içinde benim ehemmiyetsiz şahsımı o hakikata hizmetim cihetiyle nazara almışlar... (Tarihçe-i Hayat 575)
+~~ BENZER sualar:02037
+~~ KAYNAK FARKLARI (benzer → bu): “bu” → “”; “şahsımı” → “şahsımın”; “oluyorum.” → “olurdum.”
+~~ bu birimde ortak kısım: “Risale-i Nur'un hakikatı ve şakirdlerinin … hakikata hizmetim cihetiyle nazara almışlar...”; benzer metinde ortak kısım: “Risale-i Nur'un hakikatı ve şakirdlerinin … hakikata hizmetim cihetiyle nazara almışlar.”
+~~ MEVCUT ÇEVİRİSİ: 『リサーレイ・ヌール』の真理と、その学徒たちの精神的共同人格とが、この時代、この地において、その激しい必要の顔を、己のほうへと向けさせた。人々は、わが身を、――奉仕の点では、その千分の一の分け前しか持っていないというのに――その驚嘆すべき真理と、その純粋にして至誠なる人格との、一人の代表者と思い込んで、その好意を示しているのである。もっとも、この好意は、私にとって害でもあり、重荷でもある。しかも、私にはその権利がないにもかかわらず、『ヌール』の真理とその精神的共同人格とのために、私は沈黙して、その精神的な害に甘んじている。イマーム・アリー（アッラーのご満悦が彼にあれ）や最大の救援者（ガウス・アーザム）（その秘奥が聖められんことを）のような幾人かの聖者（ワリー）たちは、アッラーの霊感（イルハーム）によって、われらのこの時代において、英知に満ちたクルアーンの精神的な奇跡の一つの鏡である『リサーレイ・ヌール』の真理と、その純粋なる学徒たちの精神的共同人格とについて、不可視界よりの示唆をもって告げ知らせた。その中で、取るに足りないわが身をも、その真理への私の奉仕という面から、目に留めてくださったのである。私は過ちを犯した。わが身に関わる彼らのほんのわずかな顧みを、ある箇所では、釈義をほどこして『リサーレイ・ヌール』へと振り向けることをしなかったのである。この過ちの理由は、わが弱さである。また、私を助ける者たちを怖じ気づかせる原因を増やさず、わが言葉への信頼を得るために、外見のうえで、その一部をわが身に受け入れておいたからである。
+
+## Sonraki bağlam (çevrilmeyecek)
+Âdi, müflis şahsıma karşı medh ü senalarını, asıl mal sahibi ve bir manevî mu'cize-i Kur'aniye olan Risale-i Nur'a ve has şakirdlerinin şahsiyet-i maneviyesine çeviriyordum. Benim haddimden yüz derece ziyade hisse veriyorsunuz diye, bir cihette hatırlarını kırıyordum. (Şualar 452)
