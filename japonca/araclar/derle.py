@@ -8,7 +8,7 @@ KJA = {l.split('\t')[0]: l.rstrip('\n').split('\t')[1] for l in open(os.path.joi
 FJA_YOL = os.path.join(CAL, 'fihrist_ja.json')
 FJA = json.load(open(FJA_YOL)) if os.path.exists(FJA_YOL) else {}
 
-def sinirlar(t):
+def sinirlar(t, SON='。！？'):
     """metinde sayfa kırığının konabileceği konumlar (paragraf başı / cümle sonu, ayraç dışı)"""
     S = {0}
     der = 0
@@ -16,7 +16,7 @@ def sinirlar(t):
         if c in '［〔': der += 1
         elif c in '］〕': der = max(0, der - 1)
         if c == '\n': S.add(i + 1)
-        elif c in '。！？' and der == 0:
+        elif c in SON and der == 0:
             j = i + 1
             while j < len(t) and t[j] in '」』）〕］': j += 1
             S.add(j)
@@ -43,7 +43,11 @@ def grup_yapistir(G, jas):
     S = sinirlar(ja); out = ja; ek = []
     for ww, p in kirik:
         h = ww / max(1, w) * len(ja)
-        ek.append((min(S, key=lambda s: abs(s - h)), p))
+        ps = min(S, key=lambda s: abs(s - h))
+        if ps <= (ek[-1][0] if ek else 0) or ps >= len(ja):      # sayfa boş kalacaksa virgülden böl
+            S2 = [s for s in sinirlar(ja, '。！？、') if (ek[-1][0] if ek else 0) < s < len(ja)]
+            if S2: ps = min(S2, key=lambda s: abs(s - h))
+        ek.append((ps, p))
     for pos, p in reversed(ek): out = out[:pos].rstrip('\n') + '⟦P%d⟧' % p + ('\n\n' if out[:pos].endswith('\n') else '') + out[pos:]
     return out
 

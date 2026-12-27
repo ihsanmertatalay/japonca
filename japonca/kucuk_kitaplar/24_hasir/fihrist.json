@@ -1,0 +1,275 @@
+[
+ {
+  "baslik": "復活の論考",
+  "sayfa": 4,
+  "seviye": 0,
+  "yol": "復活の論考",
+  "asil_baslik": "HAŞİR RİSALESİ"
+ },
+ {
+  "baslik": "復活についての論",
+  "sayfa": 5,
+  "seviye": 0,
+  "yol": "復活についての論",
+  "asil_baslik": "Haşir Bahsi"
+ },
+ {
+  "baslik": "第一の様相",
+  "sayfa": 8,
+  "seviye": 0,
+  "yol": "第一の様相",
+  "asil_baslik": "Birinci Suret"
+ },
+ {
+  "baslik": "第二の様相",
+  "sayfa": 9,
+  "seviye": 0,
+  "yol": "第二の様相",
+  "asil_baslik": "İkinci Suret"
+ },
+ {
+  "baslik": "第三の様相",
+  "sayfa": 10,
+  "seviye": 0,
+  "yol": "第三の様相",
+  "asil_baslik": "Üçüncü Suret"
+ },
+ {
+  "baslik": "第四の様相",
+  "sayfa": 10,
+  "seviye": 0,
+  "yol": "第四の様相",
+  "asil_baslik": "Dördüncü Suret"
+ },
+ {
+  "baslik": "第五の様相",
+  "sayfa": 12,
+  "seviye": 0,
+  "yol": "第五の様相",
+  "asil_baslik": "Beşinci Suret"
+ },
+ {
+  "baslik": "第六の様相",
+  "sayfa": 14,
+  "seviye": 0,
+  "yol": "第六の様相",
+  "asil_baslik": "Altıncı Suret"
+ },
+ {
+  "baslik": "第七の様相",
+  "sayfa": 16,
+  "seviye": 0,
+  "yol": "第七の様相",
+  "asil_baslik": "Yedinci Suret"
+ },
+ {
+  "baslik": "第八の様相",
+  "sayfa": 17,
+  "seviye": 0,
+  "yol": "第八の様相",
+  "asil_baslik": "Sekizinci Suret"
+ },
+ {
+  "baslik": "第九の様相",
+  "sayfa": 18,
+  "seviye": 0,
+  "yol": "第九の様相",
+  "asil_baslik": "Dokuzuncu Suret"
+ },
+ {
+  "baslik": "第十の様相",
+  "sayfa": 19,
+  "seviye": 0,
+  "yol": "第十の様相",
+  "asil_baslik": "Onuncu Suret"
+ },
+ {
+  "baslik": "第十一の様相",
+  "sayfa": 21,
+  "seviye": 0,
+  "yol": "第十一の様相",
+  "asil_baslik": "Onbirinci Suret"
+ },
+ {
+  "baslik": "第十二の様相",
+  "sayfa": 23,
+  "seviye": 0,
+  "yol": "第十二の様相",
+  "asil_baslik": "Onikinci Suret"
+ },
+ {
+  "baslik": "序論",
+  "sayfa": 28,
+  "seviye": 0,
+  "yol": "序論",
+  "asil_baslik": "Mukaddime"
+ },
+ {
+  "baslik": "第一の示唆",
+  "sayfa": 28,
+  "seviye": 0,
+  "yol": "第一の示唆",
+  "asil_baslik": "BİRİNCİ İŞARET"
+ },
+ {
+  "baslik": "第二の示唆",
+  "sayfa": 32,
+  "seviye": 0,
+  "yol": "第二の示唆",
+  "asil_baslik": "İKİNCİ İŞARET"
+ },
+ {
+  "baslik": "第三の示唆",
+  "sayfa": 36,
+  "seviye": 0,
+  "yol": "第三の示唆",
+  "asil_baslik": "ÜÇÜNCÜ İŞARET"
+ },
+ {
+  "baslik": "第四の示唆",
+  "sayfa": 37,
+  "seviye": 0,
+  "yol": "第四の示唆",
+  "asil_baslik": "DÖRDÜNCÜ İŞARET"
+ },
+ {
+  "baslik": "第一の真理",
+  "sayfa": 37,
+  "seviye": 1,
+  "yol": "第四の示唆 > 第一の真理",
+  "asil_baslik": "Birinci Hakikat"
+ },
+ {
+  "baslik": "第二の真理",
+  "sayfa": 38,
+  "seviye": 1,
+  "yol": "第四の示唆 > 第二の真理",
+  "asil_baslik": "İkinci Hakikat"
+ },
+ {
+  "baslik": "第三の真理",
+  "sayfa": 42,
+  "seviye": 1,
+  "yol": "第四の示唆 > 第三の真理",
+  "asil_baslik": "Üçüncü Hakikat"
+ },
+ {
+  "baslik": "第四の真理",
+  "sayfa": 46,
+  "seviye": 1,
+  "yol": "第四の示唆 > 第四の真理",
+  "asil_baslik": "Dördüncü Hakikat"
+ },
+ {
+  "baslik": "第五の真理",
+  "sayfa": 51,
+  "seviye": 1,
+  "yol": "第四の示唆 > 第五の真理",
+  "asil_baslik": "Beşinci Hakikat"
+ },
+ {
+  "baslik": "第六の真理",
+  "sayfa": 59,
+  "seviye": 1,
+  "yol": "第四の示唆 > 第六の真理",
+  "asil_baslik": "Altıncı Hakikat"
+ },
+ {
+  "baslik": "第七の真理",
+  "sayfa": 67,
+  "seviye": 1,
+  "yol": "第四の示唆 > 第七の真理",
+  "asil_baslik": "Yedinci Hakikat"
+ },
+ {
+  "baslik": "第八の真理",
+  "sayfa": 72,
+  "seviye": 1,
+  "yol": "第四の示唆 > 第八の真理",
+  "asil_baslik": "Sekizinci Hakikat"
+ },
+ {
+  "baslik": "第九の真理",
+  "sayfa": 74,
+  "seviye": 1,
+  "yol": "第四の示唆 > 第九の真理",
+  "asil_baslik": "Dokuzuncu Hakikat"
+ },
+ {
+  "baslik": "第十の真理",
+  "sayfa": 81,
+  "seviye": 1,
+  "yol": "第四の示唆 > 第十の真理",
+  "asil_baslik": "Onuncu Hakikat"
+ },
+ {
+  "baslik": "第十一の真理",
+  "sayfa": 89,
+  "seviye": 1,
+  "yol": "第四の示唆 > 第十一の真理",
+  "asil_baslik": "Onbirinci Hakikat"
+ },
+ {
+  "baslik": "第十二の真理",
+  "sayfa": 93,
+  "seviye": 1,
+  "yol": "第四の示唆 > 第十二の真理",
+  "asil_baslik": "Onikinci Hakikat"
+ },
+ {
+  "baslik": "結び",
+  "sayfa": 96,
+  "seviye": 1,
+  "yol": "第四の示唆 > 結び",
+  "asil_baslik": "Hâtime"
+ },
+ {
+  "baslik": "ONUNCU SÖZ'ÜN MÜHİM BİR ZEYLİ",
+  "sayfa": 102,
+  "seviye": 0,
+  "yol": "ONUNCU SÖZ'ÜN MÜHİM BİR ZEYLİ",
+  "asil_baslik": "ONUNCU SÖZ'ÜN MÜHİM BİR ZEYLİ"
+ },
+ {
+  "baslik": "第一の論点",
+  "sayfa": 105,
+  "seviye": 1,
+  "yol": "ONUNCU SÖZ'ÜN MÜHİM BİR ZEYLİ > 第一の論点",
+  "asil_baslik": "BİRİNCİ NOKTA"
+ },
+ {
+  "baslik": "第二の論点",
+  "sayfa": 110,
+  "seviye": 1,
+  "yol": "ONUNCU SÖZ'ÜN MÜHİM BİR ZEYLİ > 第二の論点",
+  "asil_baslik": "İKİNCİ NOKTA"
+ },
+ {
+  "baslik": "補遺の第二篇",
+  "sayfa": 127,
+  "seviye": 0,
+  "yol": "補遺の第二篇",
+  "asil_baslik": "Zeylin İkinci Parçası"
+ },
+ {
+  "baslik": "補遺の第三篇",
+  "sayfa": 139,
+  "seviye": 0,
+  "yol": "補遺の第三篇",
+  "asil_baslik": "Zeylin Üçüncü Parçası"
+ },
+ {
+  "baslik": "補遺の第四篇",
+  "sayfa": 144,
+  "seviye": 0,
+  "yol": "補遺の第四篇",
+  "asil_baslik": "Zeylin Dördüncü Parçası"
+ },
+ {
+  "baslik": "補遺の第五の断片",
+  "sayfa": 151,
+  "seviye": 0,
+  "yol": "補遺の第五の断片",
+  "asil_baslik": "Zeylin Beşinci Parçası"
+ }
+]

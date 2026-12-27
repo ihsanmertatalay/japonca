@@ -1,0 +1,177 @@
+[
+ {
+  "baslik": "小さな言葉",
+  "sayfa": 4,
+  "seviye": 0,
+  "yol": "小さな言葉",
+  "asil_baslik": "KÜÇÜK SÖZLER"
+ },
+ {
+  "baslik": "第一の言葉",
+  "sayfa": 6,
+  "seviye": 0,
+  "yol": "第一の言葉",
+  "asil_baslik": "Birinci Söz"
+ },
+ {
+  "baslik": "第二の言葉",
+  "sayfa": 11,
+  "seviye": 0,
+  "yol": "第二の言葉",
+  "asil_baslik": "İkinci Söz"
+ },
+ {
+  "baslik": "第三の言葉",
+  "sayfa": 15,
+  "seviye": 0,
+  "yol": "第三の言葉",
+  "asil_baslik": "Üçüncü Söz"
+ },
+ {
+  "baslik": "第四の言葉",
+  "sayfa": 20,
+  "seviye": 0,
+  "yol": "第四の言葉",
+  "asil_baslik": "Dördüncü Söz"
+ },
+ {
+  "baslik": "第五の言葉",
+  "sayfa": 24,
+  "seviye": 0,
+  "yol": "第五の言葉",
+  "asil_baslik": "Beşinci Söz"
+ },
+ {
+  "baslik": "第六の言葉",
+  "sayfa": 29,
+  "seviye": 0,
+  "yol": "第六の言葉",
+  "asil_baslik": "Altıncı Söz"
+ },
+ {
+  "baslik": "第七の言葉",
+  "sayfa": 38,
+  "seviye": 0,
+  "yol": "第七の言葉",
+  "asil_baslik": "Yedinci Söz"
+ },
+ {
+  "baslik": "第八の言葉",
+  "sayfa": 46,
+  "seviye": 0,
+  "yol": "第八の言葉",
+  "asil_baslik": "Sekizinci Söz"
+ },
+ {
+  "baslik": "第九の言葉",
+  "sayfa": 58,
+  "seviye": 0,
+  "yol": "第九の言葉",
+  "asil_baslik": "Dokuzuncu Söz"
+ },
+ {
+  "baslik": "第一の機微",
+  "sayfa": 59,
+  "seviye": 1,
+  "yol": "第九の言葉 > 第一の機微",
+  "asil_baslik": "Birinci Nükte"
+ },
+ {
+  "baslik": "第二の機微",
+  "sayfa": 59,
+  "seviye": 1,
+  "yol": "第九の言葉 > 第二の機微",
+  "asil_baslik": "İkinci Nükte"
+ },
+ {
+  "baslik": "第三の機微",
+  "sayfa": 60,
+  "seviye": 1,
+  "yol": "第九の言葉 > 第三の機微",
+  "asil_baslik": "Üçüncü Nükte"
+ },
+ {
+  "baslik": "第四の機微",
+  "sayfa": 61,
+  "seviye": 1,
+  "yol": "第九の言葉 > 第四の機微",
+  "asil_baslik": "Dördüncü Nükte"
+ },
+ {
+  "baslik": "第五の機微",
+  "sayfa": 63,
+  "seviye": 1,
+  "yol": "第九の言葉 > 第五の機微",
+  "asil_baslik": "Beşinci Nükte"
+ },
+ {
+  "baslik": "第二十一の言葉",
+  "sayfa": 74,
+  "seviye": 0,
+  "yol": "第二十一の言葉",
+  "asil_baslik": "Yirmibirinci Söz"
+ },
+ {
+  "baslik": "第一部",
+  "sayfa": 74,
+  "seviye": 1,
+  "yol": "第二十一の言葉 > 第一部",
+  "asil_baslik": "Birinci Makam"
+ },
+ {
+  "baslik": "第一の警醒",
+  "sayfa": 75,
+  "seviye": 2,
+  "yol": "第二十一の言葉 > 第一部 > 第一の警醒",
+  "asil_baslik": "Birinci ikaz"
+ },
+ {
+  "baslik": "第二の警醒",
+  "sayfa": 75,
+  "seviye": 2,
+  "yol": "第二十一の言葉 > 第一部 > 第二の警醒",
+  "asil_baslik": "İkinci ikaz"
+ },
+ {
+  "baslik": "第三の警醒",
+  "sayfa": 76,
+  "seviye": 2,
+  "yol": "第二十一の言葉 > 第一部 > 第三の警醒",
+  "asil_baslik": "Üçüncü ikaz"
+ },
+ {
+  "baslik": "第四の警醒",
+  "sayfa": 78,
+  "seviye": 2,
+  "yol": "第二十一の言葉 > 第一部 > 第四の警醒",
+  "asil_baslik": "Dördüncü ikaz"
+ },
+ {
+  "baslik": "第五の警醒",
+  "sayfa": 79,
+  "seviye": 2,
+  "yol": "第二十一の言葉 > 第一部 > 第五の警醒",
+  "asil_baslik": "Beşinci ikaz"
+ },
+ {
+  "baslik": "結び",
+  "sayfa": 85,
+  "seviye": 0,
+  "yol": "結び",
+  "asil_baslik": "Hâtime"
+ },
+ {
+  "baslik": "序論",
+  "sayfa": 90,
+  "seviye": 0,
+  "yol": "序論",
+  "asil_baslik": "Mukaddime"
+ },
+ {
+  "baslik": "崇拝行為が、個人としての完成の因であることの説明",
+  "sayfa": 94,
+  "seviye": 0,
+  "yol": "崇拝行為が、個人としての完成の因であることの説明",
+  "asil_baslik": "İbadetin şahsî kemalâta sebeb olduğunun izahı"
+ }
+]

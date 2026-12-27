@@ -1,0 +1,436 @@
+[
+ {
+  "baslik": "『輝ける明証』",
+  "sayfa": 4,
+  "seviye": 0,
+  "yol": "『輝ける明証』",
+  "asil_baslik": "ELHÜCCETÜZZEHRA"
+ },
+ {
+  "baslik": "［二つの部から成る］",
+  "sayfa": 5,
+  "seviye": 0,
+  "yol": "［二つの部から成る］",
+  "asil_baslik": "İki Makamdır"
+ },
+ {
+  "baslik": "第一部",
+  "sayfa": 6,
+  "seviye": 0,
+  "yol": "第一部",
+  "asil_baslik": "Birinci Makam"
+ },
+ {
+  "baslik": "三つの部分から成る",
+  "sayfa": 6,
+  "seviye": 1,
+  "yol": "第一部 > 三つの部分から成る",
+  "asil_baslik": "Üç Kısımdır"
+ },
+ {
+  "baslik": "第一の語句",
+  "sayfa": 8,
+  "seviye": 2,
+  "yol": "第一部 > 三つの部分から成る > 第一の語句",
+  "asil_baslik": "Birinci Kelime"
+ },
+ {
+  "baslik": "第二の語句",
+  "sayfa": 9,
+  "seviye": 2,
+  "yol": "第一部 > 三つの部分から成る > 第二の語句",
+  "asil_baslik": "İkinci Kelime"
+ },
+ {
+  "baslik": "第三の語句",
+  "sayfa": 10,
+  "seviye": 2,
+  "yol": "第一部 > 三つの部分から成る > 第三の語句",
+  "asil_baslik": "Üçüncü Kelime"
+ },
+ {
+  "baslik": "第四の語句",
+  "sayfa": 11,
+  "seviye": 2,
+  "yol": "第一部 > 三つの部分から成る > 第四の語句",
+  "asil_baslik": "Dördüncü Kelime"
+ },
+ {
+  "baslik": "第五の語句",
+  "sayfa": 12,
+  "seviye": 2,
+  "yol": "第一部 > 三つの部分から成る > 第五の語句",
+  "asil_baslik": "Beşinci Kelime"
+ },
+ {
+  "baslik": "第六の語句",
+  "sayfa": 13,
+  "seviye": 2,
+  "yol": "第一部 > 三つの部分から成る > 第六の語句",
+  "asil_baslik": "Altıncı Kelime"
+ },
+ {
+  "baslik": "第七の語句",
+  "sayfa": 14,
+  "seviye": 2,
+  "yol": "第一部 > 三つの部分から成る > 第七の語句",
+  "asil_baslik": "Yedinci Kelime"
+ },
+ {
+  "baslik": "第八の語句",
+  "sayfa": 16,
+  "seviye": 2,
+  "yol": "第一部 > 三つの部分から成る > 第八の語句",
+  "asil_baslik": "Sekizinci Kelime"
+ },
+ {
+  "baslik": "第九の語句",
+  "sayfa": 17,
+  "seviye": 2,
+  "yol": "第一部 > 三つの部分から成る > 第九の語句",
+  "asil_baslik": "Dokuzuncu Kelime"
+ },
+ {
+  "baslik": "第十の語句",
+  "sayfa": 20,
+  "seviye": 2,
+  "yol": "第一部 > 三つの部分から成る > 第十の語句",
+  "asil_baslik": "Onuncu Kelime"
+ },
+ {
+  "baslik": "第十一の語句",
+  "sayfa": 23,
+  "seviye": 2,
+  "yol": "第一部 > 三つの部分から成る > 第十一の語句",
+  "asil_baslik": "Onbirinci Kelime"
+ },
+ {
+  "baslik": "尊き開端章の、簡潔なる要約",
+  "sayfa": 27,
+  "seviye": 1,
+  "yol": "第一部 > 尊き開端章の、簡潔なる要約",
+  "asil_baslik": "Fatiha-i Şerife'nin Bir Muhtasar Hülâsası"
+ },
+ {
+  "baslik": "第一の語句",
+  "sayfa": 28,
+  "seviye": 2,
+  "yol": "第一部 > 尊き開端章の、簡潔なる要約 > 第一の語句",
+  "asil_baslik": "Birinci Kelime"
+ },
+ {
+  "baslik": "第二の語句",
+  "sayfa": 29,
+  "seviye": 2,
+  "yol": "第一部 > 尊き開端章の、簡潔なる要約 > 第二の語句",
+  "asil_baslik": "İkinci Kelime"
+ },
+ {
+  "baslik": "第三の語句",
+  "sayfa": 30,
+  "seviye": 2,
+  "yol": "第一部 > 尊き開端章の、簡潔なる要約 > 第三の語句",
+  "asil_baslik": "Üçüncü Kelime"
+ },
+ {
+  "baslik": "第四の語句",
+  "sayfa": 33,
+  "seviye": 2,
+  "yol": "第一部 > 尊き開端章の、簡潔なる要約 > 第四の語句",
+  "asil_baslik": "Dördüncü Kelime"
+ },
+ {
+  "baslik": "第五の語句",
+  "sayfa": 35,
+  "seviye": 2,
+  "yol": "第一部 > 尊き開端章の、簡潔なる要約 > 第五の語句",
+  "asil_baslik": "Beşinci Kelime"
+ },
+ {
+  "baslik": "第六の語句",
+  "sayfa": 42,
+  "seviye": 2,
+  "yol": "第一部 > 尊き開端章の、簡潔なる要約 > 第六の語句",
+  "asil_baslik": "Altıncı Kelime"
+ },
+ {
+  "baslik": "第七の語句",
+  "sayfa": 44,
+  "seviye": 2,
+  "yol": "第一部 > 尊き開端章の、簡潔なる要約 > 第七の語句",
+  "asil_baslik": "Yedinci Kelime"
+ },
+ {
+  "baslik": "第八の語句",
+  "sayfa": 45,
+  "seviye": 2,
+  "yol": "第一部 > 尊き開端章の、簡潔なる要約 > 第八の語句",
+  "asil_baslik": "Sekizinci Kelime"
+ },
+ {
+  "baslik": "第九の語句",
+  "sayfa": 48,
+  "seviye": 2,
+  "yol": "第一部 > 尊き開端章の、簡潔なる要約 > 第九の語句",
+  "asil_baslik": "Dokuzuncu Kelime"
+ },
+ {
+  "baslik": "序論",
+  "sayfa": 50,
+  "seviye": 1,
+  "yol": "第一部 > 序論",
+  "asil_baslik": "Mukaddeme"
+ },
+ {
+  "baslik": "第一の示唆",
+  "sayfa": 51,
+  "seviye": 2,
+  "yol": "第一部 > 序論 > 第一の示唆",
+  "asil_baslik": "Birinci İşaret"
+ },
+ {
+  "baslik": "第二の示唆",
+  "sayfa": 53,
+  "seviye": 2,
+  "yol": "第一部 > 序論 > 第二の示唆",
+  "asil_baslik": "İkinci İşaret"
+ },
+ {
+  "baslik": "第一は、",
+  "sayfa": 54,
+  "seviye": 3,
+  "yol": "第一部 > 序論 > 第二の示唆 > 第一は、",
+  "asil_baslik": "Birincisi"
+ },
+ {
+  "baslik": "İkinci Şehadet",
+  "sayfa": 56,
+  "seviye": 3,
+  "yol": "第一部 > 序論 > 第二の示唆 > İkinci Şehadet",
+  "asil_baslik": "İkinci Şehadet"
+ },
+ {
+  "baslik": "Üçüncü Küllî Şehadet",
+  "sayfa": 57,
+  "seviye": 3,
+  "yol": "第一部 > 序論 > 第二の示唆 > Üçüncü Küllî Şehadet",
+  "asil_baslik": "Üçüncü Küllî Şehadet"
+ },
+ {
+  "baslik": "Dördüncü Şehadet",
+  "sayfa": 59,
+  "seviye": 3,
+  "yol": "第一部 > 序論 > 第二の示唆 > Dördüncü Şehadet",
+  "asil_baslik": "Dördüncü Şehadet"
+ },
+ {
+  "baslik": "第五、第六、第七、第八の普遍的なる証言",
+  "sayfa": 60,
+  "seviye": 3,
+  "yol": "第一部 > 序論 > 第二の示唆 > 第五、第六、第七、第八の普遍的なる証言",
+  "asil_baslik": "Beşinci, Altıncı, Yedinci, Sekizinci Küllî Şehadetler"
+ },
+ {
+  "baslik": "第九、第十、第十一、第十二の証言を指し示す一節",
+  "sayfa": 63,
+  "seviye": 3,
+  "yol": "第一部 > 序論 > 第二の示唆 > 第九、第十、第十一、第十二の証言を指し示す一節",
+  "asil_baslik": "Dokuzuncu, Onuncu, Onbirinci, Onikinci Şehadetlere işaret eden"
+ },
+ {
+  "baslik": "第十三の証言",
+  "sayfa": 66,
+  "seviye": 3,
+  "yol": "第一部 > 序論 > 第二の示唆 > 第十三の証言",
+  "asil_baslik": "Onüçüncü Şehadet"
+ },
+ {
+  "baslik": "第十四の証言",
+  "sayfa": 69,
+  "seviye": 3,
+  "yol": "第一部 > 序論 > 第二の示唆 > 第十四の証言",
+  "asil_baslik": "Ondördüncü Şehadet"
+ },
+ {
+  "baslik": "第十五の証言",
+  "sayfa": 71,
+  "seviye": 3,
+  "yol": "第一部 > 序論 > 第二の示唆 > 第十五の証言",
+  "asil_baslik": "Onbeşinci Şehadet"
+ },
+ {
+  "baslik": "『輝ける明証』の第二の部",
+  "sayfa": 77,
+  "seviye": 0,
+  "yol": "『輝ける明証』の第二の部",
+  "asil_baslik": "Elhüccetüzzehra'nın İkinci Makamı"
+ },
+ {
+  "baslik": "Sure-i Nur'da seyahât-ı hayaliye@Birinci âyet-i nur",
+  "sayfa": 77,
+  "seviye": 1,
+  "yol": "『輝ける明証』の第二の部 > Sure-i Nur'da seyahât-ı hayaliye@Birinci âyet-i nur",
+  "asil_baslik": "Sure-i Nur'da seyahât-ı hayaliye@Birinci âyet-i nur"
+ },
+ {
+  "baslik": "İlim Bahsi@İşte o seyyahın",
+  "sayfa": 85,
+  "seviye": 1,
+  "yol": "『輝ける明証』の第二の部 > İlim Bahsi@İşte o seyyahın",
+  "asil_baslik": "İlim Bahsi@İşte o seyyahın"
+ },
+ {
+  "baslik": "İlm-i muhiti gösteren arabî parçanın meali@Şimdi sabıkan",
+  "sayfa": 97,
+  "seviye": 2,
+  "yol": "『輝ける明証』の第二の部 > İlim Bahsi@İşte o seyyahın > İlm-i muhiti gösteren arabî parçanın meali@Şimdi sabıkan",
+  "asil_baslik": "İlm-i muhiti gösteren arabî parçanın meali@Şimdi sabıkan"
+ },
+ {
+  "baslik": "1.Delil@Onbeş Delilden",
+  "sayfa": 98,
+  "seviye": 2,
+  "yol": "『輝ける明証』の第二の部 > İlim Bahsi@İşte o seyyahın > 1.Delil@Onbeş Delilden",
+  "asil_baslik": "1.Delil@Onbeş Delilden"
+ },
+ {
+  "baslik": "2.Delil@İkinci Delil",
+  "sayfa": 98,
+  "seviye": 2,
+  "yol": "『輝ける明証』の第二の部 > İlim Bahsi@İşte o seyyahın > 2.Delil@İkinci Delil",
+  "asil_baslik": "2.Delil@İkinci Delil"
+ },
+ {
+  "baslik": "3.Delil@Üçüncü Delil",
+  "sayfa": 99,
+  "seviye": 2,
+  "yol": "『輝ける明証』の第二の部 > İlim Bahsi@İşte o seyyahın > 3.Delil@Üçüncü Delil",
+  "asil_baslik": "3.Delil@Üçüncü Delil"
+ },
+ {
+  "baslik": "4.Delil@Dördüncü Delil",
+  "sayfa": 100,
+  "seviye": 2,
+  "yol": "『輝ける明証』の第二の部 > İlim Bahsi@İşte o seyyahın > 4.Delil@Dördüncü Delil",
+  "asil_baslik": "4.Delil@Dördüncü Delil"
+ },
+ {
+  "baslik": "5. ve 6. Delil@Beşinci ve Altıncı",
+  "sayfa": 102,
+  "seviye": 2,
+  "yol": "『輝ける明証』の第二の部 > İlim Bahsi@İşte o seyyahın > 5. ve 6. Delil@Beşinci ve Altıncı",
+  "asil_baslik": "5. ve 6. Delil@Beşinci ve Altıncı"
+ },
+ {
+  "baslik": "7. ve 8. Delil@Yedinci, Sekizinci",
+  "sayfa": 103,
+  "seviye": 2,
+  "yol": "『輝ける明証』の第二の部 > İlim Bahsi@İşte o seyyahın > 7. ve 8. Delil@Yedinci, Sekizinci",
+  "asil_baslik": "7. ve 8. Delil@Yedinci, Sekizinci"
+ },
+ {
+  "baslik": "9. ve 10. Delil@Dokuzuncu, Onuncu",
+  "sayfa": 105,
+  "seviye": 2,
+  "yol": "『輝ける明証』の第二の部 > İlim Bahsi@İşte o seyyahın > 9. ve 10. Delil@Dokuzuncu, Onuncu",
+  "asil_baslik": "9. ve 10. Delil@Dokuzuncu, Onuncu"
+ },
+ {
+  "baslik": "11.Delil@Beş küllî",
+  "sayfa": 106,
+  "seviye": 2,
+  "yol": "『輝ける明証』の第二の部 > İlim Bahsi@İşte o seyyahın > 11.Delil@Beş küllî",
+  "asil_baslik": "11.Delil@Beş küllî"
+ },
+ {
+  "baslik": "İrade Bahsi@Şimdi hülâsat",
+  "sayfa": 109,
+  "seviye": 1,
+  "yol": "『輝ける明証』の第二の部 > İrade Bahsi@Şimdi hülâsat",
+  "asil_baslik": "İrade Bahsi@Şimdi hülâsat"
+ },
+ {
+  "baslik": "Kudret Bahsi@Kudrete dair",
+  "sayfa": 113,
+  "seviye": 1,
+  "yol": "『輝ける明証』の第二の部 > Kudret Bahsi@Kudrete dair",
+  "asil_baslik": "Kudret Bahsi@Kudrete dair"
+ },
+ {
+  "baslik": "1.Basamak@İşte mezkûr",
+  "sayfa": 116,
+  "seviye": 2,
+  "yol": "『輝ける明証』の第二の部 > Kudret Bahsi@Kudrete dair > 1.Basamak@İşte mezkûr",
+  "asil_baslik": "1.Basamak@İşte mezkûr"
+ },
+ {
+  "baslik": "2.Basamak@İkinci Basamak",
+  "sayfa": 118,
+  "seviye": 2,
+  "yol": "『輝ける明証』の第二の部 > Kudret Bahsi@Kudrete dair > 2.Basamak@İkinci Basamak",
+  "asil_baslik": "2.Basamak@İkinci Basamak"
+ },
+ {
+  "baslik": "3.Basamak@Üçüncü Basamak",
+  "sayfa": 122,
+  "seviye": 2,
+  "yol": "『輝ける明証』の第二の部 > Kudret Bahsi@Kudrete dair > 3.Basamak@Üçüncü Basamak",
+  "asil_baslik": "3.Basamak@Üçüncü Basamak"
+ },
+ {
+  "baslik": "4. ve 5. Basamak@Dördüncü ve",
+  "sayfa": 127,
+  "seviye": 2,
+  "yol": "『輝ける明証』の第二の部 > Kudret Bahsi@Kudrete dair > 4. ve 5. Basamak@Dördüncü ve",
+  "asil_baslik": "4. ve 5. Basamak@Dördüncü ve"
+ },
+ {
+  "baslik": "6.Basamak@Altıncı Basamak",
+  "sayfa": 128,
+  "seviye": 2,
+  "yol": "『輝ける明証』の第二の部 > Kudret Bahsi@Kudrete dair > 6.Basamak@Altıncı Basamak",
+  "asil_baslik": "6.Basamak@Altıncı Basamak"
+ },
+ {
+  "baslik": "7.Basamak@Yedinci Basamak",
+  "sayfa": 129,
+  "seviye": 2,
+  "yol": "『輝ける明証』の第二の部 > Kudret Bahsi@Kudrete dair > 7.Basamak@Yedinci Basamak",
+  "asil_baslik": "7.Basamak@Yedinci Basamak"
+ },
+ {
+  "baslik": "8.Basamak@Sekizinci Basamak",
+  "sayfa": 131,
+  "seviye": 2,
+  "yol": "『輝ける明証』の第二の部 > Kudret Bahsi@Kudrete dair > 8.Basamak@Sekizinci Basamak",
+  "asil_baslik": "8.Basamak@Sekizinci Basamak"
+ },
+ {
+  "baslik": "9.Basamak@Dokuzuncu Basamak",
+  "sayfa": 133,
+  "seviye": 2,
+  "yol": "『輝ける明証』の第二の部 > Kudret Bahsi@Kudrete dair > 9.Basamak@Dokuzuncu Basamak",
+  "asil_baslik": "9.Basamak@Dokuzuncu Basamak"
+ },
+ {
+  "baslik": "〔『リサーレイ・ヌール』とは何か、また、諸真理に照らして、『リサーレイ・ヌール』とその代弁者とがいかなる本質のものであるか、についての推賛の辞（タクリーズ）である〕",
+  "sayfa": 137,
+  "seviye": 0,
+  "yol": "〔『リサーレイ・ヌール』とは何か、また、諸真理に照らして、『リサーレイ・ヌール』とその代弁者とがいかなる本質のものであるか、についての推賛の辞（タクリーズ）である〕",
+  "asil_baslik": "Risale-i Nur nedir ve hakikatlar müvacehesinde Risale-i Nur ve Tercümanı ne mahiyettedirler diye bir takriznamedir"
+ },
+ {
+  "baslik": "『リサーレイ・ヌール』とその代弁者について言えば",
+  "sayfa": 139,
+  "seviye": 0,
+  "yol": "『リサーレイ・ヌール』とその代弁者について言えば",
+  "asil_baslik": "Risale-i Nur ve Tercümanına Gelince"
+ },
+ {
+  "baslik": "『ダマスカスの説教（アル・フトバトゥッシャーミーヤ）』という名の、アラビア語による教えの翻訳に付された序論である",
+  "sayfa": 146,
+  "seviye": 0,
+  "yol": "『ダマスカスの説教（アル・フトバトゥッシャーミーヤ）』という名の、アラビア語による教えの翻訳に付された序論である",
+  "asil_baslik": "El-Hutbet-üş Şâmiye namındaki Arabî dersin tercümesinin mukaddimesidir."
+ }
+]

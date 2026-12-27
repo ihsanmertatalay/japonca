@@ -1,0 +1,184 @@
+[
+ {
+  "baslik": "第二十三の言葉",
+  "sayfa": 4,
+  "seviye": 0,
+  "yol": "第二十三の言葉",
+  "asil_baslik": "Yirmiüçüncü Söz"
+ },
+ {
+  "baslik": "第一の論題",
+  "sayfa": 5,
+  "seviye": 0,
+  "yol": "第一の論題",
+  "asil_baslik": "Birinci Mebhas"
+ },
+ {
+  "baslik": "第一の論点",
+  "sayfa": 5,
+  "seviye": 1,
+  "yol": "第一の論題 > 第一の論点",
+  "asil_baslik": "Birinci Nokta"
+ },
+ {
+  "baslik": "第二の論点",
+  "sayfa": 8,
+  "seviye": 1,
+  "yol": "第一の論題 > 第二の論点",
+  "asil_baslik": "İkinci Nokta"
+ },
+ {
+  "baslik": "第三の論点",
+  "sayfa": 12,
+  "seviye": 1,
+  "yol": "第一の論題 > 第三の論点",
+  "asil_baslik": "Üçüncü Nokta"
+ },
+ {
+  "baslik": "第四の論点",
+  "sayfa": 14,
+  "seviye": 1,
+  "yol": "第一の論題 > 第四の論点",
+  "asil_baslik": "Dördüncü Nokta"
+ },
+ {
+  "baslik": "第五の論点",
+  "sayfa": 17,
+  "seviye": 1,
+  "yol": "第一の論題 > 第五の論点",
+  "asil_baslik": "Beşinci Nokta"
+ },
+ {
+  "baslik": "第二の論題",
+  "sayfa": 23,
+  "seviye": 0,
+  "yol": "第二の論題",
+  "asil_baslik": "İkinci Mebhas"
+ },
+ {
+  "baslik": "第一の機微",
+  "sayfa": 23,
+  "seviye": 1,
+  "yol": "第二の論題 > 第一の機微",
+  "asil_baslik": "Birinci Nükte"
+ },
+ {
+  "baslik": "第二の機微",
+  "sayfa": 27,
+  "seviye": 1,
+  "yol": "第二の論題 > 第二の機微",
+  "asil_baslik": "İkinci Nükte"
+ },
+ {
+  "baslik": "第三の機微",
+  "sayfa": 32,
+  "seviye": 1,
+  "yol": "第二の論題 > 第三の機微",
+  "asil_baslik": "Üçüncü Nükte"
+ },
+ {
+  "baslik": "第四の機微",
+  "sayfa": 40,
+  "seviye": 1,
+  "yol": "第二の論題 > 第四の機微",
+  "asil_baslik": "Dördüncü Nükte"
+ },
+ {
+  "baslik": "第五の機微",
+  "sayfa": 44,
+  "seviye": 1,
+  "yol": "第二の論題 > 第五の機微",
+  "asil_baslik": "Beşinci Nükte"
+ },
+ {
+  "baslik": "第二十の書簡",
+  "sayfa": 49,
+  "seviye": 0,
+  "yol": "第二十の書簡",
+  "asil_baslik": "Yirminci Mektub"
+ },
+ {
+  "baslik": "第一の語句",
+  "sayfa": 51,
+  "seviye": 1,
+  "yol": "第二十の書簡 > 第一の語句",
+  "asil_baslik": "BİRİNCİ KELİME"
+ },
+ {
+  "baslik": "第二の語句",
+  "sayfa": 52,
+  "seviye": 1,
+  "yol": "第二十の書簡 > 第二の語句",
+  "asil_baslik": "İKİNCİ KELİME"
+ },
+ {
+  "baslik": "第三の語句",
+  "sayfa": 53,
+  "seviye": 1,
+  "yol": "第二十の書簡 > 第三の語句",
+  "asil_baslik": "ÜÇÜNCÜ KELİME"
+ },
+ {
+  "baslik": "第四の語句",
+  "sayfa": 54,
+  "seviye": 1,
+  "yol": "第二十の書簡 > 第四の語句",
+  "asil_baslik": "DÖRDÜNCÜ KELİME"
+ },
+ {
+  "baslik": "第五の語句",
+  "sayfa": 55,
+  "seviye": 1,
+  "yol": "第二十の書簡 > 第五の語句",
+  "asil_baslik": "BEŞİNCİ KELİME"
+ },
+ {
+  "baslik": "第六の語句",
+  "sayfa": 56,
+  "seviye": 1,
+  "yol": "第二十の書簡 > 第六の語句",
+  "asil_baslik": "ALTINCI KELİME"
+ },
+ {
+  "baslik": "第七の語句",
+  "sayfa": 57,
+  "seviye": 1,
+  "yol": "第二十の書簡 > 第七の語句",
+  "asil_baslik": "YEDİNCİ KELİME"
+ },
+ {
+  "baslik": "第八の語句",
+  "sayfa": 57,
+  "seviye": 1,
+  "yol": "第二十の書簡 > 第八の語句",
+  "asil_baslik": "SEKİZİNCİ KELİME"
+ },
+ {
+  "baslik": "第九の語句",
+  "sayfa": 58,
+  "seviye": 1,
+  "yol": "第二十の書簡 > 第九の語句",
+  "asil_baslik": "DOKUZUNCU KELİME"
+ },
+ {
+  "baslik": "第十の語句",
+  "sayfa": 59,
+  "seviye": 1,
+  "yol": "第二十の書簡 > 第十の語句",
+  "asil_baslik": "ONUNCU KELİME"
+ },
+ {
+  "baslik": "第十一の語句",
+  "sayfa": 61,
+  "seviye": 1,
+  "yol": "第二十の書簡 > 第十一の語句",
+  "asil_baslik": "ONBİRİNCİ KELİME"
+ },
+ {
+  "baslik": "Konferanstan bir parça",
+  "sayfa": 64,
+  "seviye": 0,
+  "yol": "Konferanstan bir parça",
+  "asil_baslik": "Konferanstan bir parça"
+ }
+]

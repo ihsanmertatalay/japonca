@@ -1,0 +1,121 @@
+[
+ {
+  "baslik": "『自然の論考』",
+  "sayfa": 2,
+  "seviye": 0,
+  "yol": "『自然の論考』",
+  "asil_baslik": "TABİAT RİSALESİ"
+ },
+ {
+  "baslik": "さて、第一の道について",
+  "sayfa": 8,
+  "seviye": 0,
+  "yol": "さて、第一の道について",
+  "asil_baslik": "AMMA BİRİNCİ YOL Kİ"
+ },
+ {
+  "baslik": "第一は、",
+  "sayfa": 8,
+  "seviye": 1,
+  "yol": "さて、第一の道について > 第一は、",
+  "asil_baslik": "BİRİNCİSİ"
+ },
+ {
+  "baslik": "第二の不可能",
+  "sayfa": 10,
+  "seviye": 1,
+  "yol": "さて、第一の道について > 第二の不可能",
+  "asil_baslik": "İKİNCİ MUHAL"
+ },
+ {
+  "baslik": "第三の不可能",
+  "sayfa": 11,
+  "seviye": 1,
+  "yol": "さて、第一の道について > 第三の不可能",
+  "asil_baslik": "ÜÇÜNCÜ MUHAL"
+ },
+ {
+  "baslik": "さて、第二の問題について",
+  "sayfa": 12,
+  "seviye": 0,
+  "yol": "さて、第二の問題について",
+  "asil_baslik": "AMMA İKİNCİ MES'ELE"
+ },
+ {
+  "baslik": "第一は、",
+  "sayfa": 13,
+  "seviye": 1,
+  "yol": "さて、第二の問題について > 第一は、",
+  "asil_baslik": "BİRİNCİSİ"
+ },
+ {
+  "baslik": "第二の不可能",
+  "sayfa": 14,
+  "seviye": 1,
+  "yol": "さて、第二の問題について > 第二の不可能",
+  "asil_baslik": "İKİNCİ MUHAL"
+ },
+ {
+  "baslik": "第三の不可能",
+  "sayfa": 15,
+  "seviye": 1,
+  "yol": "さて、第二の問題について > 第三の不可能",
+  "asil_baslik": "ÜÇÜNCÜ MUHAL"
+ },
+ {
+  "baslik": "第三の語句",
+  "sayfa": 17,
+  "seviye": 0,
+  "yol": "第三の語句",
+  "asil_baslik": "ÜÇÜNCÜ KELİME"
+ },
+ {
+  "baslik": "第一は、",
+  "sayfa": 17,
+  "seviye": 1,
+  "yol": "第三の語句 > 第一は、",
+  "asil_baslik": "BİRİNCİSİ"
+ },
+ {
+  "baslik": "第二の不可能",
+  "sayfa": 18,
+  "seviye": 1,
+  "yol": "第三の語句 > 第二の不可能",
+  "asil_baslik": "İKİNCİ MUHAL"
+ },
+ {
+  "baslik": "第三の不可能",
+  "sayfa": 23,
+  "seviye": 1,
+  "yol": "第三の語句 > 第三の不可能",
+  "asil_baslik": "ÜÇÜNCÜ MUHAL"
+ },
+ {
+  "baslik": "結び",
+  "sayfa": 35,
+  "seviye": 0,
+  "yol": "結び",
+  "asil_baslik": "Hâtime"
+ },
+ {
+  "baslik": "第一の問",
+  "sayfa": 35,
+  "seviye": 1,
+  "yol": "結び > 第一の問",
+  "asil_baslik": "Birinci Sual"
+ },
+ {
+  "baslik": "第二の問",
+  "sayfa": 38,
+  "seviye": 1,
+  "yol": "結び > 第二の問",
+  "asil_baslik": "İkinci Sual"
+ },
+ {
+  "baslik": "第三の問",
+  "sayfa": 43,
+  "seviye": 1,
+  "yol": "結び > 第三の問",
+  "asil_baslik": "Üçüncü Sual"
+ }
+]

@@ -1,0 +1,128 @@
+[
+ {
+  "baslik": "我と微粒子の論考",
+  "sayfa": 4,
+  "seviye": 0,
+  "yol": "我と微粒子の論考",
+  "asil_baslik": "ENE VE ZERRE RİSALESİ"
+ },
+ {
+  "baslik": "第一の主旨",
+  "sayfa": 5,
+  "seviye": 0,
+  "yol": "第一の主旨",
+  "asil_baslik": "Birinci Maksad"
+ },
+ {
+  "baslik": "たとえば、",
+  "sayfa": 19,
+  "seviye": 1,
+  "yol": "第一の主旨 > たとえば、",
+  "asil_baslik": "Meselâ"
+ },
+ {
+  "baslik": "第二の例",
+  "sayfa": 19,
+  "seviye": 1,
+  "yol": "第一の主旨 > 第二の例",
+  "asil_baslik": "İkinci Misal"
+ },
+ {
+  "baslik": "第三の例",
+  "sayfa": 20,
+  "seviye": 1,
+  "yol": "第一の主旨 > 第三の例",
+  "asil_baslik": "Üçüncü Misal"
+ },
+ {
+  "baslik": "第四の例",
+  "sayfa": 21,
+  "seviye": 1,
+  "yol": "第一の主旨 > 第四の例",
+  "asil_baslik": "Dördüncü Misal"
+ },
+ {
+  "baslik": "第二の主旨",
+  "sayfa": 30,
+  "seviye": 0,
+  "yol": "第二の主旨",
+  "asil_baslik": "İkinci Maksad"
+ },
+ {
+  "baslik": "序論",
+  "sayfa": 30,
+  "seviye": 1,
+  "yol": "第二の主旨 > 序論",
+  "asil_baslik": "Mukaddime"
+ },
+ {
+  "baslik": "第一の論点",
+  "sayfa": 34,
+  "seviye": 1,
+  "yol": "第二の主旨 > 第一の論点",
+  "asil_baslik": "BİRİNCİ NOKTA"
+ },
+ {
+  "baslik": "第一の論題",
+  "sayfa": 34,
+  "seviye": 2,
+  "yol": "第二の主旨 > 第一の論点 > 第一の論題",
+  "asil_baslik": "Birinci Mebhas"
+ },
+ {
+  "baslik": "第二の論題",
+  "sayfa": 38,
+  "seviye": 2,
+  "yol": "第二の主旨 > 第一の論点 > 第二の論題",
+  "asil_baslik": "İkinci Mebhas"
+ },
+ {
+  "baslik": "第一は、",
+  "sayfa": 38,
+  "seviye": 3,
+  "yol": "第二の主旨 > 第一の論点 > 第二の論題 > 第一は、",
+  "asil_baslik": "Birincisi"
+ },
+ {
+  "baslik": "第二は、",
+  "sayfa": 39,
+  "seviye": 3,
+  "yol": "第二の主旨 > 第一の論点 > 第二の論題 > 第二は、",
+  "asil_baslik": "İkincisi"
+ },
+ {
+  "baslik": "第三は、",
+  "sayfa": 39,
+  "seviye": 3,
+  "yol": "第二の主旨 > 第一の論点 > 第二の論題 > 第三は、",
+  "asil_baslik": "Üçüncüsü"
+ },
+ {
+  "baslik": "第四は、",
+  "sayfa": 40,
+  "seviye": 3,
+  "yol": "第二の主旨 > 第一の論点 > 第二の論題 > 第四は、",
+  "asil_baslik": "Dördüncüsü"
+ },
+ {
+  "baslik": "第五は、",
+  "sayfa": 41,
+  "seviye": 3,
+  "yol": "第二の主旨 > 第一の論点 > 第二の論題 > 第五は、",
+  "asil_baslik": "Beşincisi"
+ },
+ {
+  "baslik": "第二の論点",
+  "sayfa": 42,
+  "seviye": 1,
+  "yol": "第二の主旨 > 第二の論点",
+  "asil_baslik": "İKİNCİ NOKTA"
+ },
+ {
+  "baslik": "第三の論点",
+  "sayfa": 45,
+  "seviye": 1,
+  "yol": "第二の主旨 > 第三の論点",
+  "asil_baslik": "ÜÇÜNCÜ NOKTA"
+ }
+]

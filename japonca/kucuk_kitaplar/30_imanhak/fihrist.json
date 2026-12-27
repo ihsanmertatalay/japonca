@@ -1,0 +1,394 @@
+[
+ {
+  "baslik": "信仰の諸真理",
+  "sayfa": 4,
+  "seviye": 0,
+  "yol": "信仰の諸真理",
+  "asil_baslik": "İMAN HAKİKATLERİ"
+ },
+ {
+  "baslik": "第四の言葉",
+  "sayfa": 5,
+  "seviye": 0,
+  "yol": "第四の言葉",
+  "asil_baslik": "Dördüncü Söz"
+ },
+ {
+  "baslik": "第九の言葉",
+  "sayfa": 9,
+  "seviye": 0,
+  "yol": "第九の言葉",
+  "asil_baslik": "Dokuzuncu Söz"
+ },
+ {
+  "baslik": "第一の機微",
+  "sayfa": 10,
+  "seviye": 1,
+  "yol": "第九の言葉 > 第一の機微",
+  "asil_baslik": "Birinci Nükte"
+ },
+ {
+  "baslik": "第二の機微",
+  "sayfa": 10,
+  "seviye": 1,
+  "yol": "第九の言葉 > 第二の機微",
+  "asil_baslik": "İkinci Nükte"
+ },
+ {
+  "baslik": "第三の機微",
+  "sayfa": 12,
+  "seviye": 1,
+  "yol": "第九の言葉 > 第三の機微",
+  "asil_baslik": "Üçüncü Nükte"
+ },
+ {
+  "baslik": "第四の機微",
+  "sayfa": 12,
+  "seviye": 1,
+  "yol": "第九の言葉 > 第四の機微",
+  "asil_baslik": "Dördüncü Nükte"
+ },
+ {
+  "baslik": "第五の機微",
+  "sayfa": 15,
+  "seviye": 1,
+  "yol": "第九の言葉 > 第五の機微",
+  "asil_baslik": "Beşinci Nükte"
+ },
+ {
+  "baslik": "第二十一の言葉",
+  "sayfa": 27,
+  "seviye": 0,
+  "yol": "第二十一の言葉",
+  "asil_baslik": "Yirmibirinci Söz"
+ },
+ {
+  "baslik": "第一の警醒",
+  "sayfa": 28,
+  "seviye": 1,
+  "yol": "第二十一の言葉 > 第一の警醒",
+  "asil_baslik": "Birinci ikaz"
+ },
+ {
+  "baslik": "第二の警醒",
+  "sayfa": 28,
+  "seviye": 1,
+  "yol": "第二十一の言葉 > 第二の警醒",
+  "asil_baslik": "İkinci ikaz"
+ },
+ {
+  "baslik": "第三の警醒",
+  "sayfa": 30,
+  "seviye": 1,
+  "yol": "第二十一の言葉 > 第三の警醒",
+  "asil_baslik": "Üçüncü ikaz"
+ },
+ {
+  "baslik": "第四の警醒",
+  "sayfa": 32,
+  "seviye": 1,
+  "yol": "第二十一の言葉 > 第四の警醒",
+  "asil_baslik": "Dördüncü ikaz"
+ },
+ {
+  "baslik": "第五の警醒",
+  "sayfa": 33,
+  "seviye": 1,
+  "yol": "第二十一の言葉 > 第五の警醒",
+  "asil_baslik": "Beşinci ikaz"
+ },
+ {
+  "baslik": "第十三の閃光",
+  "sayfa": 39,
+  "seviye": 0,
+  "yol": "第十三の閃光",
+  "asil_baslik": "Onüçüncü Lem'a"
+ },
+ {
+  "baslik": "第一の示唆　問",
+  "sayfa": 40,
+  "seviye": 1,
+  "yol": "第十三の閃光 > 第一の示唆　問",
+  "asil_baslik": "BİRİNCİ İŞARET Sual"
+ },
+ {
+  "baslik": "第二の示唆　問",
+  "sayfa": 41,
+  "seviye": 1,
+  "yol": "第十三の閃光 > 第二の示唆　問",
+  "asil_baslik": "İKİNCİ İŞARET Sual"
+ },
+ {
+  "baslik": "第三の示唆　問",
+  "sayfa": 44,
+  "seviye": 1,
+  "yol": "第十三の閃光 > 第三の示唆　問",
+  "asil_baslik": "ÜÇÜNCÜ İŞARET Sual"
+ },
+ {
+  "baslik": "第四の示唆",
+  "sayfa": 46,
+  "seviye": 1,
+  "yol": "第十三の閃光 > 第四の示唆",
+  "asil_baslik": "DÖRDÜNCÜ İŞARET"
+ },
+ {
+  "baslik": "第五の示唆",
+  "sayfa": 48,
+  "seviye": 1,
+  "yol": "第十三の閃光 > 第五の示唆",
+  "asil_baslik": "BEŞİNCİ İŞARET"
+ },
+ {
+  "baslik": "第六の示唆",
+  "sayfa": 51,
+  "seviye": 1,
+  "yol": "第十三の閃光 > 第六の示唆",
+  "asil_baslik": "ALTINCI İŞARET"
+ },
+ {
+  "baslik": "第七の示唆　問",
+  "sayfa": 54,
+  "seviye": 1,
+  "yol": "第十三の閃光 > 第七の示唆　問",
+  "asil_baslik": "YEDİNCİ İŞARET Sual"
+ },
+ {
+  "baslik": "第八の示唆　問",
+  "sayfa": 60,
+  "seviye": 1,
+  "yol": "第十三の閃光 > 第八の示唆　問",
+  "asil_baslik": "SEKİZİNCİ İŞARET Sual"
+ },
+ {
+  "baslik": "第九の示唆　問",
+  "sayfa": 65,
+  "seviye": 1,
+  "yol": "第十三の閃光 > 第九の示唆　問",
+  "asil_baslik": "DOKUZUNCU İŞARET Sual"
+ },
+ {
+  "baslik": "第十の示唆",
+  "sayfa": 69,
+  "seviye": 1,
+  "yol": "第十三の閃光 > 第十の示唆",
+  "asil_baslik": "ONUNCU İŞARET"
+ },
+ {
+  "baslik": "第十一の示唆",
+  "sayfa": 73,
+  "seviye": 1,
+  "yol": "第十三の閃光 > 第十一の示唆",
+  "asil_baslik": "ONBİRİNCİ İŞARET"
+ },
+ {
+  "baslik": "第十二の示唆",
+  "sayfa": 75,
+  "seviye": 1,
+  "yol": "第十三の閃光 > 第十二の示唆",
+  "asil_baslik": "ONİKİNCİ İŞARET"
+ },
+ {
+  "baslik": "第十三の示唆",
+  "sayfa": 82,
+  "seviye": 1,
+  "yol": "第十三の閃光 > 第十三の示唆",
+  "asil_baslik": "ONÜÇÜNCÜ İŞARET"
+ },
+ {
+  "baslik": "第一の論点",
+  "sayfa": 82,
+  "seviye": 2,
+  "yol": "第十三の閃光 > 第十三の示唆 > 第一の論点",
+  "asil_baslik": "Birinci Nokta"
+ },
+ {
+  "baslik": "İkinci Nokta",
+  "sayfa": 84,
+  "seviye": 2,
+  "yol": "第十三の閃光 > 第十三の示唆 > İkinci Nokta",
+  "asil_baslik": "İkinci Nokta"
+ },
+ {
+  "baslik": "第三の論点",
+  "sayfa": 85,
+  "seviye": 2,
+  "yol": "第十三の閃光 > 第十三の示唆 > 第三の論点",
+  "asil_baslik": "Üçüncü Nokta"
+ },
+ {
+  "baslik": "第十七の閃光",
+  "sayfa": 90,
+  "seviye": 0,
+  "yol": "第十七の閃光",
+  "asil_baslik": "Onyedinci Lem'a"
+ },
+ {
+  "baslik": "第一の覚え書き",
+  "sayfa": 91,
+  "seviye": 1,
+  "yol": "第十七の閃光 > 第一の覚え書き",
+  "asil_baslik": "BİRİNCİ NOTA"
+ },
+ {
+  "baslik": "第二の覚え書き",
+  "sayfa": 92,
+  "seviye": 1,
+  "yol": "第十七の閃光 > 第二の覚え書き",
+  "asil_baslik": "İKİNCİ NOTA"
+ },
+ {
+  "baslik": "第三の覚え書き",
+  "sayfa": 93,
+  "seviye": 1,
+  "yol": "第十七の閃光 > 第三の覚え書き",
+  "asil_baslik": "ÜÇÜNCÜ NOTA"
+ },
+ {
+  "baslik": "第四の覚え書き",
+  "sayfa": 94,
+  "seviye": 1,
+  "yol": "第十七の閃光 > 第四の覚え書き",
+  "asil_baslik": "DÖRDÜNCÜ NOTA"
+ },
+ {
+  "baslik": "第五の覚え書き",
+  "sayfa": 95,
+  "seviye": 1,
+  "yol": "第十七の閃光 > 第五の覚え書き",
+  "asil_baslik": "BEŞİNCİ NOTA"
+ },
+ {
+  "baslik": "第六の覚え書き",
+  "sayfa": 110,
+  "seviye": 1,
+  "yol": "第十七の閃光 > 第六の覚え書き",
+  "asil_baslik": "ALTINCI NOTA"
+ },
+ {
+  "baslik": "第七の覚え書き",
+  "sayfa": 113,
+  "seviye": 1,
+  "yol": "第十七の閃光 > 第七の覚え書き",
+  "asil_baslik": "YEDİNCİ NOTA"
+ },
+ {
+  "baslik": "第八の覚え書き",
+  "sayfa": 116,
+  "seviye": 1,
+  "yol": "第十七の閃光 > 第八の覚え書き",
+  "asil_baslik": "SEKİZİNCİ NOTA"
+ },
+ {
+  "baslik": "第九の覚え書き",
+  "sayfa": 126,
+  "seviye": 1,
+  "yol": "第十七の閃光 > 第九の覚え書き",
+  "asil_baslik": "DOKUZUNCU NOTA"
+ },
+ {
+  "baslik": "第十の覚え書き",
+  "sayfa": 129,
+  "seviye": 1,
+  "yol": "第十七の閃光 > 第十の覚え書き",
+  "asil_baslik": "ONUNCU NOTA"
+ },
+ {
+  "baslik": "第十一の覚え書き",
+  "sayfa": 130,
+  "seviye": 1,
+  "yol": "第十七の閃光 > 第十一の覚え書き",
+  "asil_baslik": "ONBİRİNCİ NOTA"
+ },
+ {
+  "baslik": "第十二の覚え書き",
+  "sayfa": 131,
+  "seviye": 1,
+  "yol": "第十七の閃光 > 第十二の覚え書き",
+  "asil_baslik": "ONİKİNCİ NOTA"
+ },
+ {
+  "baslik": "第十三の覚書",
+  "sayfa": 136,
+  "seviye": 1,
+  "yol": "第十七の閃光 > 第十三の覚書",
+  "asil_baslik": "ONÜÇÜNCÜ NOTA"
+ },
+ {
+  "baslik": "第一は、",
+  "sayfa": 136,
+  "seviye": 2,
+  "yol": "第十七の閃光 > 第十三の覚書 > 第一は、",
+  "asil_baslik": "Birincisi"
+ },
+ {
+  "baslik": "第二の問題",
+  "sayfa": 138,
+  "seviye": 2,
+  "yol": "第十七の閃光 > 第十三の覚書 > 第二の問題",
+  "asil_baslik": "İkinci Mes'ele"
+ },
+ {
+  "baslik": "第三の問題",
+  "sayfa": 140,
+  "seviye": 2,
+  "yol": "第十七の閃光 > 第十三の覚書 > 第三の問題",
+  "asil_baslik": "Üçüncü Mes'ele"
+ },
+ {
+  "baslik": "第四の問題",
+  "sayfa": 142,
+  "seviye": 2,
+  "yol": "第十七の閃光 > 第十三の覚書 > 第四の問題",
+  "asil_baslik": "Dördüncü Mes'ele"
+ },
+ {
+  "baslik": "第五の問題",
+  "sayfa": 146,
+  "seviye": 2,
+  "yol": "第十七の閃光 > 第十三の覚書 > 第五の問題",
+  "asil_baslik": "Beşinci Mes'ele"
+ },
+ {
+  "baslik": "第十四の覚書",
+  "sayfa": 148,
+  "seviye": 1,
+  "yol": "第十七の閃光 > 第十四の覚書",
+  "asil_baslik": "ONDÖRDÜNCÜ NOTA"
+ },
+ {
+  "baslik": "第一の暗示",
+  "sayfa": 148,
+  "seviye": 2,
+  "yol": "第十七の閃光 > 第十四の覚書 > 第一の暗示",
+  "asil_baslik": "Birinci Remiz"
+ },
+ {
+  "baslik": "第二の暗示",
+  "sayfa": 149,
+  "seviye": 2,
+  "yol": "第十七の閃光 > 第十四の覚書 > 第二の暗示",
+  "asil_baslik": "İkinci Remiz"
+ },
+ {
+  "baslik": "第三の暗示",
+  "sayfa": 150,
+  "seviye": 2,
+  "yol": "第十七の閃光 > 第十四の覚書 > 第三の暗示",
+  "asil_baslik": "Üçüncü Remiz"
+ },
+ {
+  "baslik": "第四の暗示",
+  "sayfa": 151,
+  "seviye": 2,
+  "yol": "第十七の閃光 > 第十四の覚書 > 第四の暗示",
+  "asil_baslik": "Dördüncü Remiz"
+ },
+ {
+  "baslik": "第十五の覚書",
+  "sayfa": 153,
+  "seviye": 1,
+  "yol": "第十七の閃光 > 第十五の覚書",
+  "asil_baslik": "ONBEŞİNCİ NOTA"
+ }
+]

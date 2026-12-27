@@ -1,0 +1,695 @@
+[
+ {
+  "baslik": "『スンナの階梯、ならびにビドア（後代の逸脱）という病の解毒剤』の論考",
+  "sayfa": 4,
+  "seviye": 0,
+  "yol": "『スンナの階梯、ならびにビドア（後代の逸脱）という病の解毒剤』の論考",
+  "asil_baslik": "MİRKATÜSSÜNNET VE TİRYAK-U MARAZ-IL BİD'A RİSALESİ"
+ },
+ {
+  "baslik": "第一の閃光",
+  "sayfa": 5,
+  "seviye": 0,
+  "yol": "第一の閃光",
+  "asil_baslik": "Birinci Lem'a"
+ },
+ {
+  "baslik": "第二の閃光",
+  "sayfa": 11,
+  "seviye": 0,
+  "yol": "第二の閃光",
+  "asil_baslik": "İkinci Lem'a"
+ },
+ {
+  "baslik": "第一の機微",
+  "sayfa": 12,
+  "seviye": 1,
+  "yol": "第二の閃光 > 第一の機微",
+  "asil_baslik": "BİRİNCİ NÜKTE"
+ },
+ {
+  "baslik": "第二の機微",
+  "sayfa": 14,
+  "seviye": 1,
+  "yol": "第二の閃光 > 第二の機微",
+  "asil_baslik": "İKİNCİ NÜKTE"
+ },
+ {
+  "baslik": "第三の機微",
+  "sayfa": 16,
+  "seviye": 1,
+  "yol": "第二の閃光 > 第三の機微",
+  "asil_baslik": "ÜÇÜNCÜ NÜKTE"
+ },
+ {
+  "baslik": "第四の機微",
+  "sayfa": 17,
+  "seviye": 1,
+  "yol": "第二の閃光 > 第四の機微",
+  "asil_baslik": "DÖRDÜNCÜ NÜKTE"
+ },
+ {
+  "baslik": "第五の機微",
+  "sayfa": 20,
+  "seviye": 1,
+  "yol": "第二の閃光 > 第五の機微",
+  "asil_baslik": "BEŞİNCİ NÜKTE"
+ },
+ {
+  "baslik": "第一の問題",
+  "sayfa": 20,
+  "seviye": 2,
+  "yol": "第二の閃光 > 第五の機微 > 第一の問題",
+  "asil_baslik": "Birinci Mes'ele"
+ },
+ {
+  "baslik": "第二の問題",
+  "sayfa": 21,
+  "seviye": 2,
+  "yol": "第二の閃光 > 第五の機微 > 第二の問題",
+  "asil_baslik": "İkinci Mes'ele"
+ },
+ {
+  "baslik": "第三の問題",
+  "sayfa": 23,
+  "seviye": 2,
+  "yol": "第二の閃光 > 第五の機微 > 第三の問題",
+  "asil_baslik": "Üçüncü Mes'ele"
+ },
+ {
+  "baslik": "結び",
+  "sayfa": 23,
+  "seviye": 1,
+  "yol": "第二の閃光 > 結び",
+  "asil_baslik": "Hâtime"
+ },
+ {
+  "baslik": "第三の閃光",
+  "sayfa": 25,
+  "seviye": 0,
+  "yol": "第三の閃光",
+  "asil_baslik": "Üçüncü Lem'a"
+ },
+ {
+  "baslik": "第一の機微",
+  "sayfa": 26,
+  "seviye": 1,
+  "yol": "第三の閃光 > 第一の機微",
+  "asil_baslik": "BİRİNCİ NÜKTE"
+ },
+ {
+  "baslik": "第二の機微",
+  "sayfa": 28,
+  "seviye": 1,
+  "yol": "第三の閃光 > 第二の機微",
+  "asil_baslik": "İKİNCİ NÜKTE"
+ },
+ {
+  "baslik": "第三の機微",
+  "sayfa": 30,
+  "seviye": 1,
+  "yol": "第三の閃光 > 第三の機微",
+  "asil_baslik": "ÜÇÜNCÜ NÜKTE"
+ },
+ {
+  "baslik": "要するに",
+  "sayfa": 34,
+  "seviye": 1,
+  "yol": "第三の閃光 > 要するに",
+  "asil_baslik": "Elhasıl"
+ },
+ {
+  "baslik": "第四の閃光",
+  "sayfa": 36,
+  "seviye": 0,
+  "yol": "第四の閃光",
+  "asil_baslik": "Dördüncü Lem'a"
+ },
+ {
+  "baslik": "第一の機微",
+  "sayfa": 37,
+  "seviye": 1,
+  "yol": "第四の閃光 > 第一の機微",
+  "asil_baslik": "BİRİNCİ NÜKTE"
+ },
+ {
+  "baslik": "第二の機微",
+  "sayfa": 37,
+  "seviye": 1,
+  "yol": "第四の閃光 > 第二の機微",
+  "asil_baslik": "İKİNCİ NÜKTE"
+ },
+ {
+  "baslik": "第三の機微",
+  "sayfa": 40,
+  "seviye": 1,
+  "yol": "第四の閃光 > 第三の機微",
+  "asil_baslik": "ÜÇÜNCÜ NÜKTE"
+ },
+ {
+  "baslik": "第四の機微",
+  "sayfa": 43,
+  "seviye": 1,
+  "yol": "第四の閃光 > 第四の機微",
+  "asil_baslik": "DÖRDÜNCÜ NÜKTE"
+ },
+ {
+  "baslik": "第十七の言葉の第二の部にある、密やかな祈願（ムナージャート）",
+  "sayfa": 53,
+  "seviye": 0,
+  "yol": "第十七の言葉の第二の部にある、密やかな祈願（ムナージャート）",
+  "asil_baslik": "Onyedinci Söz'ün İkinci Makamı'ndaki münacat"
+ },
+ {
+  "baslik": "第十一の閃光",
+  "sayfa": 71,
+  "seviye": 0,
+  "yol": "第十一の閃光",
+  "asil_baslik": "Onbirinci Lem'a"
+ },
+ {
+  "baslik": "第一の機微",
+  "sayfa": 71,
+  "seviye": 1,
+  "yol": "第十一の閃光 > 第一の機微",
+  "asil_baslik": "BİRİNCİ NÜKTE"
+ },
+ {
+  "baslik": "第二の機微",
+  "sayfa": 73,
+  "seviye": 1,
+  "yol": "第十一の閃光 > 第二の機微",
+  "asil_baslik": "İKİNCİ NÜKTE"
+ },
+ {
+  "baslik": "第三の機微",
+  "sayfa": 73,
+  "seviye": 1,
+  "yol": "第十一の閃光 > 第三の機微",
+  "asil_baslik": "ÜÇÜNCÜ NÜKTE"
+ },
+ {
+  "baslik": "第四の機微",
+  "sayfa": 74,
+  "seviye": 1,
+  "yol": "第十一の閃光 > 第四の機微",
+  "asil_baslik": "DÖRDÜNCÜ NÜKTE"
+ },
+ {
+  "baslik": "第五の機微",
+  "sayfa": 77,
+  "seviye": 1,
+  "yol": "第十一の閃光 > 第五の機微",
+  "asil_baslik": "BEŞİNCİ NÜKTE"
+ },
+ {
+  "baslik": "第六の機微",
+  "sayfa": 79,
+  "seviye": 1,
+  "yol": "第十一の閃光 > 第六の機微",
+  "asil_baslik": "ALTINCI NÜKTE"
+ },
+ {
+  "baslik": "第七の機微",
+  "sayfa": 81,
+  "seviye": 1,
+  "yol": "第十一の閃光 > 第七の機微",
+  "asil_baslik": "YEDİNCİ NÜKTE"
+ },
+ {
+  "baslik": "第八の機微",
+  "sayfa": 83,
+  "seviye": 1,
+  "yol": "第十一の閃光 > 第八の機微",
+  "asil_baslik": "SEKİZİNCİ NÜKTE"
+ },
+ {
+  "baslik": "第九の機微",
+  "sayfa": 86,
+  "seviye": 1,
+  "yol": "第十一の閃光 > 第九の機微",
+  "asil_baslik": "DOKUZUNCU NÜKTE"
+ },
+ {
+  "baslik": "第十の機微",
+  "sayfa": 87,
+  "seviye": 1,
+  "yol": "第十一の閃光 > 第十の機微",
+  "asil_baslik": "ONUNCU NÜKTE"
+ },
+ {
+  "baslik": "第一の論点",
+  "sayfa": 88,
+  "seviye": 2,
+  "yol": "第十一の閃光 > 第十の機微 > 第一の論点",
+  "asil_baslik": "Birinci Nokta"
+ },
+ {
+  "baslik": "第二の論点",
+  "sayfa": 91,
+  "seviye": 2,
+  "yol": "第十一の閃光 > 第十の機微 > 第二の論点",
+  "asil_baslik": "İkinci Nokta"
+ },
+ {
+  "baslik": "第三の論点",
+  "sayfa": 92,
+  "seviye": 2,
+  "yol": "第十一の閃光 > 第十の機微 > 第三の論点",
+  "asil_baslik": "Üçüncü Nokta"
+ },
+ {
+  "baslik": "第十一の機微",
+  "sayfa": 93,
+  "seviye": 1,
+  "yol": "第十一の閃光 > 第十一の機微",
+  "asil_baslik": "ONBİRİNCİ NÜKTE"
+ },
+ {
+  "baslik": "第一の問題",
+  "sayfa": 93,
+  "seviye": 2,
+  "yol": "第十一の閃光 > 第十一の機微 > 第一の問題",
+  "asil_baslik": "Birinci Mes'ele"
+ },
+ {
+  "baslik": "第二の問題",
+  "sayfa": 94,
+  "seviye": 2,
+  "yol": "第十一の閃光 > 第十一の機微 > 第二の問題",
+  "asil_baslik": "İkinci Mes'ele"
+ },
+ {
+  "baslik": "第三の問題",
+  "sayfa": 95,
+  "seviye": 2,
+  "yol": "第十一の閃光 > 第十一の機微 > 第三の問題",
+  "asil_baslik": "Üçüncü Mes'ele"
+ },
+ {
+  "baslik": "補遺",
+  "sayfa": 98,
+  "seviye": 1,
+  "yol": "第十一の閃光 > 補遺",
+  "asil_baslik": "Zeyl"
+ },
+ {
+  "baslik": "32. Sözden 3. MEVKIF@#105",
+  "sayfa": 105,
+  "seviye": 0,
+  "yol": "32. Sözden 3. MEVKIF@#105",
+  "asil_baslik": "32. Sözden 3. MEVKIF@#105"
+ },
+ {
+  "baslik": "第一の論題",
+  "sayfa": 105,
+  "seviye": 1,
+  "yol": "32. Sözden 3. MEVKIF@#105 > 第一の論題",
+  "asil_baslik": "BİRİNCİ MEBHAS"
+ },
+ {
+  "baslik": "（『光のマスナヴィー』より）",
+  "sayfa": 116,
+  "seviye": 0,
+  "yol": "（『光のマスナヴィー』より）",
+  "asil_baslik": "Mesnevî-i Nuriye'den"
+ },
+ {
+  "baslik": "第十九の言葉",
+  "sayfa": 124,
+  "seviye": 0,
+  "yol": "第十九の言葉",
+  "asil_baslik": "Ondokuzuncu Söz"
+ },
+ {
+  "baslik": "第一の露",
+  "sayfa": 124,
+  "seviye": 1,
+  "yol": "第十九の言葉 > 第一の露",
+  "asil_baslik": "BİRİNCİ REŞHASI"
+ },
+ {
+  "baslik": "第二の露",
+  "sayfa": 126,
+  "seviye": 1,
+  "yol": "第十九の言葉 > 第二の露",
+  "asil_baslik": "İKİNCİ REŞHA"
+ },
+ {
+  "baslik": "第三の露",
+  "sayfa": 126,
+  "seviye": 1,
+  "yol": "第十九の言葉 > 第三の露",
+  "asil_baslik": "ÜÇÜNCÜ REŞHA"
+ },
+ {
+  "baslik": "第四の露",
+  "sayfa": 127,
+  "seviye": 1,
+  "yol": "第十九の言葉 > 第四の露",
+  "asil_baslik": "DÖRDÜNCÜ REŞHA"
+ },
+ {
+  "baslik": "第五の露",
+  "sayfa": 128,
+  "seviye": 1,
+  "yol": "第十九の言葉 > 第五の露",
+  "asil_baslik": "BEŞİNCİ REŞHA"
+ },
+ {
+  "baslik": "第六の露",
+  "sayfa": 128,
+  "seviye": 1,
+  "yol": "第十九の言葉 > 第六の露",
+  "asil_baslik": "ALTINCI REŞHA"
+ },
+ {
+  "baslik": "第七の露",
+  "sayfa": 129,
+  "seviye": 1,
+  "yol": "第十九の言葉 > 第七の露",
+  "asil_baslik": "YEDİNCİ REŞHA"
+ },
+ {
+  "baslik": "第八の露",
+  "sayfa": 130,
+  "seviye": 1,
+  "yol": "第十九の言葉 > 第八の露",
+  "asil_baslik": "SEKİZİNCİ REŞHA"
+ },
+ {
+  "baslik": "第九の露",
+  "sayfa": 130,
+  "seviye": 1,
+  "yol": "第十九の言葉 > 第九の露",
+  "asil_baslik": "DOKUZUNCU REŞHA"
+ },
+ {
+  "baslik": "第十の露",
+  "sayfa": 131,
+  "seviye": 1,
+  "yol": "第十九の言葉 > 第十の露",
+  "asil_baslik": "ONUNCU REŞHA"
+ },
+ {
+  "baslik": "第十一の露",
+  "sayfa": 132,
+  "seviye": 1,
+  "yol": "第十九の言葉 > 第十一の露",
+  "asil_baslik": "ONBİRİNCİ REŞHA"
+ },
+ {
+  "baslik": "第十二の露",
+  "sayfa": 133,
+  "seviye": 1,
+  "yol": "第十九の言葉 > 第十二の露",
+  "asil_baslik": "ONİKİNCİ REŞHA"
+ },
+ {
+  "baslik": "第十三の露",
+  "sayfa": 135,
+  "seviye": 1,
+  "yol": "第十九の言葉 > 第十三の露",
+  "asil_baslik": "ONÜÇÜNCÜ REŞHA"
+ },
+ {
+  "baslik": "第十四の露",
+  "sayfa": 138,
+  "seviye": 1,
+  "yol": "第十九の言葉 > 第十四の露",
+  "asil_baslik": "ONDÖRDÜNCÜ REŞHA"
+ },
+ {
+  "baslik": "「アフマド（彼に祝福と平安あれ）の奇跡」補遺の一部",
+  "sayfa": 144,
+  "seviye": 0,
+  "yol": "「アフマド（彼に祝福と平安あれ）の奇跡」補遺の一部",
+  "asil_baslik": "Mu'cizat-ı Ahmediye (A.S.M.) Zeylinin Bir Parçasıdır"
+ },
+ {
+  "baslik": "第十九の機微ある示唆",
+  "sayfa": 154,
+  "seviye": 0,
+  "yol": "第十九の機微ある示唆",
+  "asil_baslik": "ONDOKUZUNCU NÜKTELİ İŞARET"
+ },
+ {
+  "baslik": "第一の原則",
+  "sayfa": 155,
+  "seviye": 1,
+  "yol": "第十九の機微ある示唆 > 第一の原則",
+  "asil_baslik": "Birinci Esas"
+ },
+ {
+  "baslik": "第二の原則",
+  "sayfa": 155,
+  "seviye": 1,
+  "yol": "第十九の機微ある示唆 > 第二の原則",
+  "asil_baslik": "İkinci Esas"
+ },
+ {
+  "baslik": "第三の原則",
+  "sayfa": 156,
+  "seviye": 1,
+  "yol": "第十九の機微ある示唆 > 第三の原則",
+  "asil_baslik": "Üçüncü Esas"
+ },
+ {
+  "baslik": "第四の原則",
+  "sayfa": 157,
+  "seviye": 1,
+  "yol": "第十九の機微ある示唆 > 第四の原則",
+  "asil_baslik": "Dördüncü Esas"
+ },
+ {
+  "baslik": "第五の原則",
+  "sayfa": 158,
+  "seviye": 1,
+  "yol": "第十九の機微ある示唆 > 第五の原則",
+  "asil_baslik": "Beşinci Esas"
+ },
+ {
+  "baslik": "第六の原則",
+  "sayfa": 158,
+  "seviye": 1,
+  "yol": "第十九の機微ある示唆 > 第六の原則",
+  "asil_baslik": "Altıncı Esas"
+ },
+ {
+  "baslik": "第七の原則",
+  "sayfa": 159,
+  "seviye": 1,
+  "yol": "第十九の機微ある示唆 > 第七の原則",
+  "asil_baslik": "Yedinci Esas"
+ },
+ {
+  "baslik": "第八の原則",
+  "sayfa": 160,
+  "seviye": 1,
+  "yol": "第十九の機微ある示唆 > 第八の原則",
+  "asil_baslik": "Sekizinci Esas"
+ },
+ {
+  "baslik": "第九の原則",
+  "sayfa": 160,
+  "seviye": 1,
+  "yol": "第十九の機微ある示唆 > 第九の原則",
+  "asil_baslik": "Dokuzuncu Esas"
+ },
+ {
+  "baslik": "第十の原則",
+  "sayfa": 161,
+  "seviye": 1,
+  "yol": "第十九の機微ある示唆 > 第十の原則",
+  "asil_baslik": "Onuncu Esas"
+ },
+ {
+  "baslik": "第十一の原則",
+  "sayfa": 161,
+  "seviye": 1,
+  "yol": "第十九の機微ある示唆 > 第十一の原則",
+  "asil_baslik": "Onbirinci Esas"
+ },
+ {
+  "baslik": "第十二の原則",
+  "sayfa": 161,
+  "seviye": 1,
+  "yol": "第十九の機微ある示唆 > 第十二の原則",
+  "asil_baslik": "Onikinci Esas"
+ },
+ {
+  "baslik": "第十三の原則",
+  "sayfa": 161,
+  "seviye": 1,
+  "yol": "第十九の機微ある示唆 > 第十三の原則",
+  "asil_baslik": "Onüçüncü Esas"
+ },
+ {
+  "baslik": "第十四の原則",
+  "sayfa": 161,
+  "seviye": 1,
+  "yol": "第十九の機微ある示唆 > 第十四の原則",
+  "asil_baslik": "Ondördüncü Esas"
+ },
+ {
+  "baslik": "第十五の原則",
+  "sayfa": 162,
+  "seviye": 1,
+  "yol": "第十九の機微ある示唆 > 第十五の原則",
+  "asil_baslik": "Onbeşinci Esas"
+ },
+ {
+  "baslik": "『最大の徴』の論考のうち、ムハンマドの使徒性について述べる第十六の段階",
+  "sayfa": 163,
+  "seviye": 0,
+  "yol": "『最大の徴』の論考のうち、ムハンマドの使徒性について述べる第十六の段階",
+  "asil_baslik": "Âyet-ül Kübra Risalesinin Risalet-i Ahmediyeden bahseden Onaltıncı Mertebesi"
+ },
+ {
+  "baslik": "第一は、",
+  "sayfa": 164,
+  "seviye": 1,
+  "yol": "『最大の徴』の論考のうち、ムハンマドの使徒性について述べる第十六の段階 > 第一は、",
+  "asil_baslik": "Birincisi"
+ },
+ {
+  "baslik": "第二は、",
+  "sayfa": 165,
+  "seviye": 1,
+  "yol": "『最大の徴』の論考のうち、ムハンマドの使徒性について述べる第十六の段階 > 第二は、",
+  "asil_baslik": "İkincisi"
+ },
+ {
+  "baslik": "第三は、",
+  "sayfa": 165,
+  "seviye": 1,
+  "yol": "『最大の徴』の論考のうち、ムハンマドの使徒性について述べる第十六の段階 > 第三は、",
+  "asil_baslik": "Üçüncüsü"
+ },
+ {
+  "baslik": "第四は、",
+  "sayfa": 168,
+  "seviye": 1,
+  "yol": "『最大の徴』の論考のうち、ムハンマドの使徒性について述べる第十六の段階 > 第四は、",
+  "asil_baslik": "Dördüncüsü"
+ },
+ {
+  "baslik": "第五は、",
+  "sayfa": 169,
+  "seviye": 1,
+  "yol": "『最大の徴』の論考のうち、ムハンマドの使徒性について述べる第十六の段階 > 第五は、",
+  "asil_baslik": "Beşincisi"
+ },
+ {
+  "baslik": "第六は、",
+  "sayfa": 169,
+  "seviye": 1,
+  "yol": "『最大の徴』の論考のうち、ムハンマドの使徒性について述べる第十六の段階 > 第六は、",
+  "asil_baslik": "Altıncısı"
+ },
+ {
+  "baslik": "第七は、",
+  "sayfa": 170,
+  "seviye": 1,
+  "yol": "『最大の徴』の論考のうち、ムハンマドの使徒性について述べる第十六の段階 > 第七は、",
+  "asil_baslik": "Yedincisi"
+ },
+ {
+  "baslik": "第八は、",
+  "sayfa": 170,
+  "seviye": 1,
+  "yol": "『最大の徴』の論考のうち、ムハンマドの使徒性について述べる第十六の段階 > 第八は、",
+  "asil_baslik": "Sekizincisi"
+ },
+ {
+  "baslik": "第九は、",
+  "sayfa": 171,
+  "seviye": 1,
+  "yol": "『最大の徴』の論考のうち、ムハンマドの使徒性について述べる第十六の段階 > 第九は、",
+  "asil_baslik": "Dokuzuncusu"
+ },
+ {
+  "baslik": "預言者性についての一篇",
+  "sayfa": 176,
+  "seviye": 0,
+  "yol": "預言者性についての一篇",
+  "asil_baslik": "Nübüvvet hakkında bir parçadır"
+ },
+ {
+  "baslik": "第四の問題",
+  "sayfa": 177,
+  "seviye": 1,
+  "yol": "預言者性についての一篇 > 第四の問題",
+  "asil_baslik": "Dördüncü Mes'ele"
+ },
+ {
+  "baslik": "第五の問題",
+  "sayfa": 179,
+  "seviye": 1,
+  "yol": "預言者性についての一篇 > 第五の問題",
+  "asil_baslik": "Beşinci Mes'ele"
+ },
+ {
+  "baslik": "第二十四の書簡の第一の補遺",
+  "sayfa": 192,
+  "seviye": 0,
+  "yol": "第二十四の書簡の第一の補遺",
+  "asil_baslik": "Yirmidördüncü Mektub'un Birinci Zeyli"
+ },
+ {
+  "baslik": "第一の機微",
+  "sayfa": 192,
+  "seviye": 1,
+  "yol": "第二十四の書簡の第一の補遺 > 第一の機微",
+  "asil_baslik": "BİRİNCİ NÜKTE"
+ },
+ {
+  "baslik": "第二の機微",
+  "sayfa": 194,
+  "seviye": 1,
+  "yol": "第二十四の書簡の第一の補遺 > 第二の機微",
+  "asil_baslik": "İKİNCİ NÜKTE"
+ },
+ {
+  "baslik": "第三の機微",
+  "sayfa": 197,
+  "seviye": 1,
+  "yol": "第二十四の書簡の第一の補遺 > 第三の機微",
+  "asil_baslik": "ÜÇÜNCÜ NÜKTE"
+ },
+ {
+  "baslik": "第四の機微",
+  "sayfa": 198,
+  "seviye": 1,
+  "yol": "第二十四の書簡の第一の補遺 > 第四の機微",
+  "asil_baslik": "DÖRDÜNCÜ NÜKTE"
+ },
+ {
+  "baslik": "第五の機微",
+  "sayfa": 198,
+  "seviye": 1,
+  "yol": "第二十四の書簡の第一の補遺 > 第五の機微",
+  "asil_baslik": "BEŞİNCİ NÜKTE"
+ },
+ {
+  "baslik": "Ondördüncü Lem'anın İkinci Makamı'ndan ALTINCI SIR@ALTINCI SIR",
+  "sayfa": 200,
+  "seviye": 0,
+  "yol": "Ondördüncü Lem'anın İkinci Makamı'ndan ALTINCI SIR@ALTINCI SIR",
+  "asil_baslik": "Ondördüncü Lem'anın İkinci Makamı'ndan ALTINCI SIR@ALTINCI SIR"
+ },
+ {
+  "baslik": "Yirmiüçüncü Söz'den Beşinci Nokta@Beşinci Nokta",
+  "sayfa": 202,
+  "seviye": 0,
+  "yol": "Yirmiüçüncü Söz'den Beşinci Nokta@Beşinci Nokta",
+  "asil_baslik": "Yirmiüçüncü Söz'den Beşinci Nokta@Beşinci Nokta"
+ },
+ {
+  "baslik": "（『光のマスナヴィー』より）",
+  "sayfa": 219,
+  "seviye": 0,
+  "yol": "（『光のマスナヴィー』より）",
+  "asil_baslik": "Mesnevî-i Nuriye'den"
+ }
+]
