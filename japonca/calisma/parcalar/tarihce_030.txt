@@ -180,6 +180,13 @@ hasene → 善（ハサナ）  ※sevab birimi
 medar → 根拠  ※Birinci Medar
 muddei → 主張者  ※şirk davacısı
 istiyak → 慕情
+nazar → まなざし（ナザル）
+rehber → 『青年の導き』  ※Gençlik Rehberi
+haber → 述語（ハバル）  ※nahiv
+nafi → 益を授け給う御方（ナーフィウ）  ※ism-i İlahî
+esas → 事件番号  ※numarası
+karar → 判決番号  ※numarası
+tevkif → 授け示されて定まったもの（タウキーフ）  ※esma
 
 ## Önceki bağlam (çevrilmeyecek)
 …ç şerait altında, kendi kendine ölüp gitmesi beklenmiştir. Hastalığı o kadar şiddetlenmiştir ki; günlerce birşey yiyememiş ve gıdasız kalmış ve çok zaîf bir vaziyete gelmiştir. Böyle olduğu ve çok sıkı bir tarassud ve tazyikat altında bulundurulduğu halde, Risale-i Nur'un te'lifinden geri kalmamış, her hapiste olduğu gibi, burada da gizli olarak eser te'lif etmiştir. Mahpuslar gizli gizli Risale-i Nur'u elleriyle yazıp çoğaltmışlar ve hapishaneden dışarı da çıkararak neşrini temin etmişlerdir. Bedîüzzaman hapiste olduğu günler dahi Risale-i Nur'un neşriyatı durmamış, perde altında yüz binlerce nüshaları eski yazı ile neşretmeye -Nur Kahramanı Hüsrev gibi- Nur talebeleri muvaffak olmuşlardır.
@@ -352,7 +359,7 @@ Ben de derim: "Dinsiz bir millet yaşayamaz" dünyaca ⟦P558⟧ bir umumî düs
 ~~ BENZER sualar:01791
 ~~ KAYNAK FARKLARI (benzer → bu): yok
 ~~ bu birimde ortak kısım: “"Dinsiz bir millet yaşayamaz" dünyaca … olmaz, bu memlekete yazık olur.”; benzer metinde ortak kısım: “"Dinsiz bir millet yaşayamaz" dünyaca … olmaz, bu memlekete yazık olur.”
-~~ MEVCUT ÇEVİRİSİ: 「無宗教の民は存続し得ない」とは、世界に通用する一つの普遍の規範である。とりわけ、それが絶対的不信仰であるならば、現世においてさえ、火獄にもまして痛ましい責め苦を与えるということを、『リサーレイ・ヌール』のうちの『青年の導き』が、きわめて決定的な形で立証している。その論考は、今や公に印刷された。一人のムスリムが――アッラーに庇護を求め奉る――もし背教するならば、絶対的不信仰に陥る。ある程度は人を生かしておく、疑いまじりの不信仰にとどまることはない。外国の無宗教の者たちのようにもならない。そして生の快楽という点において、過去も未来ももたない動物よりも、百段階も下へと落ちる。なぜなら、過ぎ去った存在物と来たるべき存在物との死と、その永遠の別離とが、彼の迷誤のゆえに、その心に、絶え間なく、限りない離別と苦痛とを降らせるからである。もし信仰が訪れて心に入るならば、その限りない友たちは、たちまちよみがえる。「われらは死んだのではない、滅び去ったのではない」と、彼らがあり様の言葉（無言の言葉）をもって告げ、その火獄のごときありさまは、楽園の快さへと変わる。真理がこうである以上、私はあなた方に警告する。クルアーンに拠って立つ『リサーレイ・ヌール』と争ってはならない。それは敗れることがない。この国にとって痛ましいことになる。〔原注：四度にわたり、争いの時に起こった恐るべき地震が、「痛ましいことになる」という断言の正しさを立証した。〕それは別の地へと赴き、そこでもまた照らすであろう。また、もし私に、頭にある髪の毛の⟦P352⟧数ほどの頭があって、日ごとにその一つが断ち切られるとしても、クルアーンの真理に捧げられたこの頭を、隠れたる背教（ザンダカ）と絶対的不信仰とに垂れることはない。そして、信仰への、また『ヌール』の、この奉仕を捨てはしないし、捨てることもできない。
+~~ MEVCUT ÇEVİRİSİ (yalnız ilgili bölge; %KOPYA tam metni getirir): 「無宗教の民は存続し得ない」とは、世界に通用する一つの普遍の規範である。とりわけ、それが絶対的不信仰であるならば、現世においてさえ、火獄にもまして痛ましい責め苦を与えるということを、『リサーレイ・ヌール』のうちの『青年の導き』が、きわめて決定的な形で立証している。その論考は、今や公に印刷された。一人のムスリムが――アッラーに庇護を求め奉る――もし背教するならば、絶対的不信仰に陥る。ある程度は人を生かしておく、疑いまじりの不信仰にとどまることはない。外国の無宗教の者たちのようにもならない。そして生の快楽という点において、過去も未来ももたない動物よりも、百段階も下へと落ちる。なぜなら、過ぎ去った存在物と来たるべき存在物との死と、その永遠の別離とが、彼の迷誤のゆえに、その心に、絶え間なく、限りない離別と苦痛とを降らせるからである。もし信仰が訪れて心に入るならば、その限りない友たちは、たちまちよみがえる。「われらは死んだのではない、滅び去ったのではない」と、彼らがあり様の言葉（無言の言葉）をもって告げ、その火獄のごときありさまは、楽園の快さへと変わる。真理がこうである以上、私はあなた方に警告する。クルアーンに拠って立つ『リサーレイ・ヌール』と争ってはならない。それは敗れることがない。この国にとって痛ましいことになる。〔原注：四度にわたり、争いの時に起こった恐るべき地震が、「痛ましいことになる」という断言の正しさを立証した。〕それは別の地へと赴き、そこでもまた照らすであろう。また、もし私に、頭にある髪の毛の⟦P352⟧数ほどの頭があって、日ごとにその一つが断ち切られるとしても、クルアーンの真理に捧げられたこの頭を、隠れたる背教（ザンダカ）と絶対的不信仰とに垂れることはない。
 
 @@ 3420
 {(Haşiye): Dört defa mübareze zamanında gelen dehşetli zelzeleler, "Yazık olur" hükmünü isbat ettiler.}

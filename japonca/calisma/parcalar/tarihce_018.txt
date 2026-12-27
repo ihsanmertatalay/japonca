@@ -5,9 +5,12 @@ cenab i hak → 至高なるアッラー  ※Cenab-ı Hak(k)
 cenab i erhamurrahimin → 慈悲する者のうち最も慈悲深き御方
 erhamurrahimin → 慈悲する者のうち最も慈悲深き御方
 hafiz → 守護し給う御方  ※Allah'ın ismi Hafîz; hâfız (şahıs): クルアーン暗誦者; unvan 「ハーフズ・アリ」
+ferd → 無二なる御方（ファルド）  ※İsm-i Ferd
 sifat → 属性  ※Allah için 御属性
 cilve → 顕れ
 azamet → 偉大さ
+kudret i ilahiye → アッラーの御力
+kudret → 御力  ※insan/mahluk için 力
 rahmet i ilahiye → アッラーの慈悲
 ihsan → 恵与  ※tasavvuf bağlamında 善美（イフサーン）
 rahmet → 慈悲
@@ -18,6 +21,7 @@ kur an i mu ciz → 奇跡の語りなるクルアーン  ※Kur'an-ı Mu'ciz-ü
 mucize → 奇跡  ※mu'cizat 諸奇跡
 ayet → 御言葉（アーヤ）  ※Kur'an âyeti; kevnî delil manasında 徴; sayı verirken 節
 sure → 章  ※sure adı §7
+belagat → 修辞の妙（バラーガ）  ※ilm-i belâgat 修辞学
 zat i ahmediye → アフマドの御方
 muhbir i sadik → 真実を告げる御方
 sahabe → 教友（サハーバ）
@@ -35,6 +39,7 @@ leyle i kadir → 御稜威の夜（ライラトゥル・カドル）
 suhur u selase → 聖なる三か月
 hatme → 通誦（ハトム）
 dua → 祈願  ※du'a
+istigfar → 赦しを請うこと（イスティグファール）
 teslim → 帰順  ※silah/evrak teslimi vb. ise bağlama göre
 tesbih → 讃美（タスビーフ）  ※alet ise 数珠
 hamd → 称讃
@@ -77,6 +82,7 @@ esbab → 諸原因  ※sebeb 原因
 felsefe → 哲学
 feylesof → 哲学者
 temsil → 譬え
+mana yi isari → 示唆的意味
 yakin → 確信  ※mekân/zaman yakınlığına dikkat
 mehdi → マフディー
 ye cuc → ヤアジュージュとマアジュージュ
@@ -106,6 +112,8 @@ gunah → 罪
 tarikat → タリーカ（スーフィー教団の道）
 velayet → 聖者性（ワラーヤ）
 veli → 聖者（ワリー）  ※evliya 聖者たち
+gavs i azam → 最大の救援者（ガウス・アーザム）  ※Abdülkadir Geylanî
+gavs → 救援者（ガウス）
 keramet → 聖者の奇瑞（カラーマ）
 kesf → 霊的開示（カシュフ）  ※fennî keşif: 発見
 ehl i velayet → 聖者性の徒
@@ -127,6 +135,7 @@ risale → 論考
 risaleler → 諸論考
 bediuzzaman → ベディウッザマン  ※(時代の比類なき人)
 eski said → 旧サイード
+yeni said → 新サイード
 said → サイード
 ustad → 師  ※hitapta わが師よ／師; Üstadımız われらの師
 soz → 言葉  ※Yirminci Söz: 第二十の言葉
@@ -137,10 +146,13 @@ medrese i nuriye → 光の学び舎（メドレセ・イ・ヌーリイェ）
 medreset uz zehra → メドレセトゥッ・ゼフラー（光輝の学院）
 medrese → メドレセ（イスラーム学院）
 hafiz ali → ハーフズ・アリ
+hoca → 師（ホジャ）
+imam i ali → アリー  ※İmam-ı Ali: イマーム・アリー
 ibrahim → イブラーヒーム  ※Türk şahıs: イブラヒム
 isa → イーサー
 zulkarneyn → ズルカルナイン
 isparta → ウスパルタ
+eskisehir → エスキシェヒル
 anadolu → アナトリア
 avrupa → ヨーロッパ
 harb i umumi → 世界大戦  ※Birinci: 第一次世界大戦
@@ -148,6 +160,8 @@ alem i insaniyet → 人類世界
 medeniyet → 文明
 kure i arz → 地球
 hakim → 英明なる御方（ハキーム）  ※Hakîm (hikmet sahibi); Hâkim (hükmeden) ise 統治者・裁定者; mahkeme hâkimi 裁判官; felsefeci "hakîm/hükema" 哲人
+vehim → 妄想・思い過ごし
+vesvese → 囁き（ワスワサ）・疑念
 hak → 真理・権利・正当  ※bağlama göre; ihkak-ı hak 権利の実現
 zevk → 内なる味わい（ザウク）  ※manevî
 tercuman → 代弁者  ※mecazî
@@ -157,18 +171,22 @@ mesreb → 流儀
 meslek → 道筋  ※velayet mesleği
 fitne → 騒乱（フィトナ）  ※sahabe devri
 mucahede → 奮闘（ムジャーハダ）
+mana yi sarih → 明示的意味
 ummi → 読み書きを学ばれなかった（ウンミー）
 futur → 倦怠
 safi → 癒し給う御方（シャーフィー）  ※ism-i İlahî
 sedd i zulkarneyn → ズルカルナインの障壁
 futuhat → 勝利の開け
 sadaka → 施し（サダカ）
+hisset → 吝嗇
 hirs → 貪欲
 illet → 原因  ※hikmet mukabili
 dustur → 規範
 istirak i amal → 行いの共有
 zindika → 隠れたる背教（ザンダカ）
+isar → イーサール（他者を己に優先させること）
 manevi kazanc → 精神的な稔り
+mahrem → 婚姻の禁じられた近親者（マフラム）  ※akraba
 insa → 築き上げること（インシャー）
 tiryak → 霊薬
 rica → 希望  ※İhtiyarlar Risalesi bölümü
@@ -204,16 +222,33 @@ makam → 語りの場  ※belâgat
 fazl → 恵み
 tatil → 創造主の否定（タアティール）  ※hâlıksızlık
 mukadderat → 定められた事ども
+istibad → あり得そうもないと見なすこと
 suret → 様相  ※Onuncu Söz'deki On İki Suret
 meyve → 『果実の論考』  ※Risalesi
 serzakir → 唱念（ズィクル）の導き手
 merhem → 膏薬
 tahattur → 想起
 asil → 根本（第〜の根本）  ※On İki Asıl başlıkları
+kulliyet → 全体に及ぶこと  ※mantık
+mucizekar → 奇跡の現し手
 selamet → 健全さ  ※kelâmda
 medar → 根拠  ※Birinci Medar
 kafi → すべてを満ち足らわせ給う御方  ※esmâ
 vafi → 約束を全うし給う御方  ※esmâ
+tenzil → 一方のものを他方のものの位に置いて語ること（タンズィール）  ※belâgatta; bir şeyi başka şey menzilesine koymak
+istida → 請願書
+nazar → まなざし（ナザル）
+karine → 傍証
+haber → 述語（ハバル）  ※nahiv
+basamak → 段  ※Âyet-ül Kübra
+gurur → 驕り
+benlik → 「我」の意識
+latife → 精妙な機能（ラティーファ）  ※insandaki
+nasir → 刊行者
+mukadder → 言外に想定されている  ※lafız
+tahkik → 究明（タフキーク）  ※iman
+luzum → 必然の結びつき  ※mantık
+esas → 事件番号  ※numarası
 
 ## Önceki bağlam (çevrilmeyecek)
 بِاسْمِه۪ سُبْحَانَهُ [Meali: Her türlü noksan sıfatlardan yüce olan Allahın adıyla.]
@@ -221,14 +256,28 @@ Bir hafta evvelki mektubunuza karşı hüsn-ü zannınızı bir derece cerheden 
 
 ## BİRİMLER
 
-== 1818 (sonra çevrilecek, ATLA) Bu zamanda öyle fevkalâde hâkim cereyanlar var ki, herşeyi kendi hesabına aldığı için, farazâ hakikî beklenilen ve bir asır sonra gelecek o zât dahi bu zamanda gelse idi, harekâtını o cereyanlara kapt…
+@@ 1818
+Bu zamanda öyle fevkalâde hâkim cereyanlar var ki, herşeyi kendi hesabına aldığı için, farazâ hakikî beklenilen ve bir asır sonra gelecek o zât dahi bu zamanda gelse idi, harekâtını o cereyanlara kaptırmamak için siyaset âlemindeki vaziyetten feragat edecek ve hedefini değiştirecek diye tahmin ediyorum.
+~~ BENZER stgayb:00340
+~~ KAYNAK FARKLARI (benzer → bu): “” → “ve bir asır sonra gelecek”; “” → “idi,”
+~~ MEVCUT ÇEVİRİSİ: この時代には、きわめて並外れた支配力をもつ諸潮流があって、あらゆるものを自らの勘定に取り込んでしまう。それゆえ、仮に、真に待ち望まれているかの人物がこの時代に来たとしても、自らの行動をそれらの潮流に奪われないために、政治の世界における立場を放棄し、その目標を改めるであろうと、私は推し量っている。
 
 == 1819 (tekrar; ÇEVRİLMEYECEK) Hem üç mes'ele var: Biri hayat, biri şeriat, biri iman. Hakikat noktasında ve en mühimmi ve en a'zamı, iman mes'elesidir. Fakat şimdiki umumun nazarında ve hal-…
+   → また、三つの問題がある。一つは生活、一つはシャリーア（聖法）、一つは信仰である。真理の観点からすれば、その最も重要にして最も大いなるものは、信仰の問題である。しかし今、すべての人々の眼差しと、世の情勢の迫る必要とにおいては、最も重要な問題は…
 
 @@ 1820
 Hem yirmi seneden beri tahribkârane eşedd-i zulüm altında o derece ahlâk bozulmuş ve metanet ve sadakat kaybolmuş ki, ondan belki yirmiden birisine itimad edilmez. Bu acib hâlâta karşı, fevkalâde sebat ve metanet ve sadakat ve hamiyet-i İslâmiye lâzımdır; yoksa akîm kalır, zarar verir.
+~~ BENZER stgayb:00342
+~~ KAYNAK FARKLARI (benzer → bu): “tahribkâr” → “tahribkârane”; “o derece” → “ve”; “çok” → “”; “” → “ve sadakat”
+~~ bu birimde ortak kısım: “yirmi seneden beri tahribkârane eşedd-i … yoksa akîm kalır, zarar verir.”; benzer metinde ortak kısım: “yirmi seneden beri tahribkâr eşedd-i … yoksa akîm kalır, zarar verir.”
+~~ MEVCUT ÇEVİRİSİ: そのうえ、二十年このかた、破壊をもたらすこの上なく激しい不義のもとで、道徳はそれほどまでに損なわれ、堅忍と忠誠とはそれほどまでに失われたので、十人に一人、いや、おそらく二十人に一人さえ信頼することができない。この驚くべき状況に対しては、きわめて並外れた不屈さと、堅忍と、イスラームの義侠心とが必要である。さもなければ、実を結ばずに終わり、害をもたらす。
 
-== 1821 (sonra çevrilecek, ATLA) Demek en hâlis ve en selâmetli ve en mühim ve en muvaffakıyetli hizmet, Risale-i Nur şakirdlerinin daireleri içindeki kudsî hizmettir.…
+@@ 1821
+Demek en hâlis ve en selâmetli ve en mühim ve en muvaffakıyetli hizmet, Risale-i Nur şakirdlerinin daireleri içindeki kudsî hizmettir.
+~~ BENZER stgayb:00343
+~~ KAYNAK FARKLARI (benzer → bu): “Risalet-ün” → “Risale-i”; “çalıştıkları daire” → “daireleri”
+~~ benzer metinde ortak kısım: “Demek en hâlis ve en … çalıştıkları daire içindeki kudsî hizmettir.”
+~~ MEVCUT ÇEVİRİSİ: つまり、最も至誠に満ち、最も安全で、最も重要で、最も成功に恵まれた奉仕は、『リサーレトゥン・ヌール』の学徒たちが働いている輪の中の、聖なる奉仕である。それはともかく……。今のところ、この問題にはこれで十分である。
 
 == 1822 (tekrar; ÇEVRİLMEYECEK) Said Nursî
    → サイード・ヌルスィー
@@ -347,10 +396,7 @@ Eğer o felâketi çekenler, mazlumların imdadına koşanlar ve istirahat-ı be
 == 1867 (tekrar; ÇEVRİLMEYECEK) بِاسْمِه۪ سُبْحَانَهُ 
    → بِاسْمِهِ سُبْحَانَهُ［あらゆる欠如から超絶し給うアッラーの御名によって］
 
-== 1868 (tekrar; ÇEVRİLMEYECEK) Aziz, sıddık, mübarek kardeşlerim!
-   → 親愛なる、誠実なる、祝福された兄弟たちよ！
-
-== 1869 (sonra çevrilecek, ATLA) Üç gün evvel, aynen nurlu hediyeniz Kastamonu'ya geleceği ânda rü'yada görüyordum ki; terfi-i makam ve rütbe için bizlere ferman-ı şahane manevî bir canibden geliyor, kemal-i hürmetle ellerinde tutup …
+== (… arada 2 tekrar birimi daha …)
 
 == 1870 (tekrar; ÇEVRİLMEYECEK) Şimdi tabiri ise; o fermanı temsil eden masumların kalemiyle manevî tefsir-i Kur'an'ı aldığımızdır. Bu rü'yanın şimdiki tabiri çıkmadan bir-iki saat evvel, Feyz…
 
@@ -500,25 +546,63 @@ Cenab-ı Hakk'a yüzbinler şükür olsun ki, Risale-i Nur kendi kendine tevess�
 == 1928 (tekrar; ÇEVRİLMEYECEK) بِاسْمِه۪ سُبْحَانَهُ  ...........
    → بِاسْمِهِ سُبْحَانَهُ［あらゆる欠如から超絶し給うアッラーの御名によって］
 
-== 1929 (sonra çevrilecek, ATLA) Hem o eski dost zâta hem ehl-i dikkate ve sizlere beyan ediyorum ki:…
+@@ 1929
+Hem o eski dost zâta hem ehl-i dikkate ve sizlere beyan ediyorum ki:
+~~ BENZER sualar:03974
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “o eski dost zâta hem … ve sizlere beyan ediyorum ki:”; benzer metinde ortak kısım: “o eski dost zâta, hem … ve sizlere beyan ediyorum ki:”
+~~ MEVCUT ÇEVİRİSİ (yalnız ilgili bölge; %KOPYA tam metni getirir): この無力なる、あなたがたの兄弟は、異議を唱えているかの旧友たる人物にも、また注意深い人々にも、あなたがたにも、次のことを説き明かす。奇跡の語りなるクルアーンの恩沢によって、新サイードは、信仰の諸真理について、論理の上でも真理の上でも、きわめて確かな論証を述べており、それは、ムスリムの学者たちのみならず、最も頑迷なヨーロッパの哲学者たちをさえ、認めざるをえなくさせるほどのものであり、現にそうさせている。
 
-== 1930 (sonra çevrilecek, ATLA) Kur'an-ı Mu'ciz-ül Beyan'ın feyziyle Yeni Said hakaik-i imaniyeye dair o derece mantıkî ve hakikatlı bürhanlar zikrediyor ki; değil müslüman üleması, belki en muannid Avrupa feylesoflarını da teslime …
+@@ 1930
+Kur'an-ı Mu'ciz-ül Beyan'ın feyziyle Yeni Said hakaik-i imaniyeye dair o derece mantıkî ve hakikatlı bürhanlar zikrediyor ki; değil müslüman üleması, belki en muannid Avrupa feylesoflarını da teslime mecbur ediyor ve etmektedir. Amma Risale-i Nur'un kıymet ve ehemmiyetine işarî ve remzî bir tarzda Hazret-i Ali (R.A.) ve Gavs-ı A'zam'ın (R.A.) ihbaratı nev'inden, Kur'an-ı Mu'ciz-ül Beyan'ın dahi bu zamanda bir mu'cize-i maneviyesi olan Risale-i Nur'a nazar-ı dikkati celbetmesi mana-yı işarî tabakasından remiz ve îmaları, i'cazının şe'nindendir ve o lisan-ı gaybînin belâgat-ı mu'cizekâranesinin muktezasıdır.
+~~ BENZER sualar:03974
+~~ KAYNAK FARKLARI (benzer → bu): “mantıkça” → “mantıkî”; “hakikatça” → “hakikatlı”; “Beyan” → “Beyan'ın”; “celbetmesine” → “celbetmesi”; “rumuz” → “remiz”; “gaybın” → “gaybînin”
+~~ benzer metinde ortak kısım: “Kur'an-ı Mu'ciz-ül Beyan'ın feyziyle Yeni … lisan-ı gaybın belâgat-ı mu'cizekâranesinin muktezasıdır.”
+~~ MEVCUT ÇEVİRİSİ: この無力なる、あなたがたの兄弟は、異議を唱えているかの旧友たる人物にも、また注意深い人々にも、あなたがたにも、次のことを説き明かす。奇跡の語りなるクルアーンの恩沢によって、新サイードは、信仰の諸真理について、論理の上でも真理の上でも、きわめて確かな論証を述べており、それは、ムスリムの学者たちのみならず、最も頑迷なヨーロッパの哲学者たちをさえ、認めざるをえなくさせるほどのものであり、現にそうさせている。また、『リサーレイ・ヌール』の価値と重要性とについては、アリー（アッラーのご満悦が彼にあれ）と最大の救援者（ガウス・アーザム）（アッラーのご満悦が彼にあれ）が、示唆と暗示との形で告げておられる。その類いのものとして、奇跡の語りなるクルアーンもまた、この時代における、その一つの精神的な奇跡である『リサーレイ・ヌール』へと、注意の眼差しを引き寄せるために、示唆的意味の層から、諸々の暗示とほのめかしとを与えている。それは、クルアーンの奇跡性の本来のありようから出ることであり、かの不可視界の舌の、奇跡のごとき修辞の妙（バラーガ）の求めるところである。
 
-== 1931 (sonra çevrilecek, ATLA) Evet Eskişehir hapishanesinde dehşetli bir zamanda, kudsî bir teselliye pek çok muhtaç olduğumuz hengâmda, manevî bir ihtarla: "Risale-i Nur'un makbuliyetine dair eski evliyalardan şahid gösteriyorsun…
+@@ 1931
+Evet Eskişehir hapishanesinde dehşetli bir zamanda, kudsî bir teselliye pek çok muhtaç olduğumuz hengâmda, manevî bir ihtarla: "Risale-i Nur'un makbuliyetine dair eski evliyalardan şahid gösteriyorsun. Halbuki ⟦A1: وَلَا رَطْبٍ وَلَا يَابِسٍٍ اِلَّا ف۪ى كِتَابٍ مُب۪ينٍٍ⟧ [Meali: "Yaş ve kuru ne varsa ap açık bir kitapta yazılmıştır." Enâm Sûresi, 6:59.] sırrıyla en ziyade bu mes'elede söz sahibi Kur'andır. Acaba Risale-i Nur'u Kur'an kabul eder mi? Ona ne nazarla bakıyor?" denildi. O acib sual karşısında bulundum. Ben de Kur'andan istimdad eyledim. Birden otuzüç âyetin mana-yı sarihinin teferruatı nev'indeki tabakatından mana-yı işarî tabakasında ve o mana-yı işarî külliyetinde dâhil bir ferdi Risale-i Nur olduğunu ve duhûlüne ve medar-ı imtiyazına bir kuvvetli karine bulunduğunu bir saat zarfında hissettim. Ve bir kısmını bir derece izahlı, bir kısmını mücmelen gördüm. Kanaatımca hiçbir şekk ve şübhe ve vehim ve vesvese kalmadı.
+~~ BENZER sualar:03975
+~~ KAYNAK FARKLARI (benzer → bu): “ve” → “”; “” → “pek”; “” → “dair”; “getiriyorsun.” → “gösteriyorsun.”; “tabakattan” → “tabakatından”; “tabakasından” → “tabakasında”; “birer” → “bir”; “bulunmasını” → “bulunduğunu”; “kısmı” → “kısmını”; “ve” → “”; “Kanaatıma” → “Kanaatımca”; “şek” → “şekk”
+~~ benzer metinde ortak kısım: “Evet Eskişehir hapishanesinde dehşetli bir … ve vehim ve vesvese kalmadı.”
+~~ MEVCUT ÇEVİRİSİ (yalnız ilgili bölge; %KOPYA tam metni getirir): まことに、エスキシェヒルの監獄において、恐るべき時に、聖なる⟦P682⟧慰めをこの上なく必要としていた折、精神的な告げ知らせによって、こう言われた。「あなたは、『リサーレイ・ヌール』が受け入れられていることについて、昔の聖者（ワリー）たちから証人を引いている。ところが、⟨Arapça⟩［「湿ったものも乾いたものも、明白なる書のうちにないものはない」（家畜章6:59）］の秘義によって、この問題において最も語る権利を有するのは、クルアーンである。はたして、クルアーンは『リサーレイ・ヌール』を受け入れるであろうか。それを、いかなる眼差しをもって見ているのか」。私は、この不思議な問いの前に立たされた。そこで私は、クルアーンに助けを求めた。すると突然、一時間のうちに、私は次のことを感じ取った。三十三の御言葉の、明示的意味から枝分かれした細目の類いである諸層のうちに、示唆的意味の層がある。その層の（そして、その示唆的意味の普遍性のうちに含まれる）個別の一例が、『リサーレイ・ヌール』であること、そして、それがそのうちに含まれることと、それが際立っている所以とについて、それぞれに有力な傍証があることである。また私は、その一部をある程度詳らかに、一部を概略として見た。私の確信には、いかなる懐疑も、疑いも、思い過ごしも、囁き（ワスワサ）も残らなかった。そこで私も、信仰の徒の信仰を『リサーレイ・ヌール』によって強めようという意図をもって、その決定的な確信を書き記し、秘密に保つという条件で、選り抜きの兄弟たちに渡した。その論考において、われらは、「諸々の御言葉の明示的意味はこれである」と言っているのではない。もしそう言ったのであれば、師（ホジャ）たちが⟨Arapça⟩［それには検討の余地がある］と言いもしよう。
 
-== 1932 (sonra çevrilecek, ATLA) Ben de ehl-i imanın imanını Risale-i Nur'la muhafaza niyetiyle o kat'î kanaatımı yazdım ve has kardeşlerime mahrem tutulmak şartıyla verdim. Ve o risalede biz demiyoruz ki; âyetin mana-yı sarihi budur…
+@@ 1932
+Ben de ehl-i imanın imanını Risale-i Nur'la muhafaza niyetiyle o kat'î kanaatımı yazdım ve has kardeşlerime mahrem tutulmak şartıyla verdim. Ve o risalede biz demiyoruz ki; âyetin mana-yı sarihi budur, tâ hocalar ⟦A1: ف۪يهِ نَظَرٌ⟧ desin. Hem dememişiz ki, mana-yı işarînin külliyeti budur. Belki diyoruz ki:
+~~ BENZER sualar:03975
+~~ KAYNAK FARKLARI (benzer → bu): “Nur ile takviye etmek” → “Nur'la muhafaza”; “âyâtın” → “âyetin”
+~~ benzer metinde ortak kısım: “ben de ehl-i imanın imanını … külliyeti budur. Belki diyoruz ki,”
+~~ MEVCUT ÇEVİRİSİ (yalnız ilgili bölge; %KOPYA tam metni getirir): 三十三の御言葉の、明示的意味から枝分かれした細目の類いである諸層のうちに、示唆的意味の層がある。その層の（そして、その示唆的意味の普遍性のうちに含まれる）個別の一例が、『リサーレイ・ヌール』であること、そして、それがそのうちに含まれることと、それが際立っている所以とについて、それぞれに有力な傍証があることである。また私は、その一部をある程度詳らかに、一部を概略として見た。私の確信には、いかなる懐疑も、疑いも、思い過ごしも、囁き（ワスワサ）も残らなかった。そこで私も、信仰の徒の信仰を『リサーレイ・ヌール』によって強めようという意図をもって、その決定的な確信を書き記し、秘密に保つという条件で、選り抜きの兄弟たちに渡した。その論考において、われらは、「諸々の御言葉の明示的意味はこれである」と言っているのではない。もしそう言ったのであれば、師（ホジャ）たちが⟨Arapça⟩［それには検討の余地がある］と言いもしよう。また、「示唆的意味の全体がこれである」と言ったのでもない。むしろ、われらはこう言っているのである。明示的意味の下には、数多くの層がある。その一つの層が、示唆的な、また暗示的な意味である。そして、その示唆的意味もまた、一つの普遍なるもの（クッリー）であって、それぞれの世紀に、個別なるもの（ジュズイー）をもつ。『リサーレイ・ヌール』もまた、この世紀における、その示唆的意味の層の普遍性のうちの、個別の一例である、と。そして、その一例が、意図をもって眼差しの向けられたところであり、重要な務めを果たすことになるということについては、古くから学者たちのあいだに行われてきた、ジフル（文字の数秘学）と数理との一つの規範によって、諸々の傍証が、いや、諸々の明証が示されている。
 
 == 1933 (tekrar; ÇEVRİLMEYECEK) Mana-yı sarihinin ⟦P306⟧ tahtında müteaddid tabakalar var. Bir tabakası da mana-yı işarî ve remzîdir ve o mana-yı işarî de bir küllîdir. Her asırda cüz'iyatları…
 
-== 1934 (sonra çevrilecek, ATLA) Amma benim gibi ehemmiyetsiz bir adamın elinde böyle ehemmiyetli bir eserin zuhur etmesini istiğrab ve istib'ad edip itiraz eden zât, eğer buğday tanesi kadar bir çam çekirdeğinden dağ gibi çam ağacın…
+@@ 1934
+Amma benim gibi ehemmiyetsiz bir adamın elinde böyle ehemmiyetli bir eserin zuhur etmesini istiğrab ve istib'ad edip itiraz eden zât, eğer buğday tanesi kadar bir çam çekirdeğinden dağ gibi çam ağacını halkeylemek azamet ve kudret-i İlahiyeye delil olduğunu düşünse, elbette bizim gibi acz-i mutlak fakr-ı mutlakta, ihtiyac-ı şedid zamanında böyle bir eserin zuhuru, vüs'at-i rahmet-i İlahiyeye delildir demeye mecbur olur.
+~~ BENZER sualar:03976
+~~ KAYNAK FARKLARI (benzer → bu): “böyle” → “”; “” → “bir”; “âciz-i” → “acz-i”; “ve fakir-i” → “fakr-ı”; “böyle” → “”; “eser” → “eserin”
+~~ benzer metinde ortak kısım: “Amma benim gibi ehemmiyetsiz bir … İlahiyeye delildir demeye mecbur olur.”
+~~ MEVCUT ÇEVİRİSİ (yalnız ilgili bölge; %KOPYA tam metni getirir): さて、私のような取るに足りない人間の手に、このように重要な著作が現れたことを、奇異に思い、ありえぬことと見なして、このように異議を唱えるその人物も、もし、小麦の粒ほどの松の種から、山のような松の樹を創造し給うことが、アッラーの偉大さと御力との証拠であることを考えるならば、われらのような、絶対的に無力で絶対的に貧しい者のもとに、これほど激しい必要の時に、このような著作が現れたことは、⟦P683⟧アッラーの慈悲の広大さの証拠である、と言わざるをえなくなるに違いない。私は、『リサーレイ・ヌール』の栄誉と尊厳とにかけて、あなたがたと、異議を唱える者たちとに保証する。これらの示唆と、聖者たちのほのめかしを帯びた知らせと、その諸々の暗示とは、常に私を、感謝と称讃とへ、そして己の過ちの赦しを請うこと（イスティグファール）へと向かわせてきた。
 
-== 1935 (sonra çevrilecek, ATLA) Ben sizi ve mu'terizleri Risale-i Nur'un şerefi ve haysiyetiyle temin ediyorum ki: Bu işaretler ve evliyanın îmalı haberleri, remizleri, beni daima şükre ve hamde ve kusurlarımdan istiğfara sevketmiş.…
+@@ 1935
+Ben sizi ve mu'terizleri Risale-i Nur'un şerefi ve haysiyetiyle temin ediyorum ki: Bu işaretler ve evliyanın îmalı haberleri, remizleri, beni daima şükre ve hamde ve kusurlarımdan istiğfara sevketmiş. Hiçbir dakika nefs-i emmareye medar-ı fahr u gurur olacak bir enaniyet ve benlik vermediğini, size bu yirmi senelik hayatımın göz önündeki tereşşuhatıyla isbat ediyorum.
+~~ BENZER sualar:03976
+~~ KAYNAK FARKLARI (benzer → bu): “şeref” → “şerefi”; “vakitte ve hiçbir” → “”; “emmareme” → “emmareye”; “sene” → “senelik”; “gözünüz önünde” → “göz önündeki”
+~~ benzer metinde ortak kısım: “Ben sizi ve mu'terizleri Risale-i … gözünüz önünde tereşşuhatıyla isbat ediyorum.”
+~~ MEVCUT ÇEVİRİSİ (yalnız ilgili bölge; %KOPYA tam metni getirir): さて、私のような取るに足りない人間の手に、このように重要な著作が現れたことを、奇異に思い、ありえぬことと見なして、このように異議を唱えるその人物も、もし、小麦の粒ほどの松の種から、山のような松の樹を創造し給うことが、アッラーの偉大さと御力との証拠であることを考えるならば、われらのような、絶対的に無力で絶対的に貧しい者のもとに、これほど激しい必要の時に、このような著作が現れたことは、⟦P683⟧アッラーの慈悲の広大さの証拠である、と言わざるをえなくなるに違いない。私は、『リサーレイ・ヌール』の栄誉と尊厳とにかけて、あなたがたと、異議を唱える者たちとに保証する。これらの示唆と、聖者たちのほのめかしを帯びた知らせと、その諸々の暗示とは、常に私を、感謝と称讃とへ、そして己の過ちの赦しを請うこと（イスティグファール）へと向かわせてきた。それらが、いかなる時にも、いかなる一分にも、わが悪を命ずるナフス（ナフス・アンマーラ）に、誇りと慢心との拠り所となるような我執と自我意識とを与えなかったことを、私は、あなたがたの目の前にある、この二十年の生涯から滲み出たところをもって、あなたがたに立証する。
 
 @@ 1936
 Evet bu hakikatla beraber insan kusurlardan, nisyandan, sehivden hâlî değil. Benim bilmediğim çok kusurlarım var. Belki de fikrim karışmış, risalede hatalar da olmuş.
 
 @@ 1937
 Bu zamanda gayet kuvvetli ve hakikatlı milyonlar fedakârları bulunan meşrebler, meslekler bu dehşetli dalalet hücumuna karşı zahiren mağlubiyete düştükleri halde; benim gibi yarım ümmi ve kimsesiz, mütemadiyen tarassud altında, karakol karşısında ve müdhiş, müteaddid cihetlerle aleyhimde propagandalar ve herkesi tenfir etmek vaziyetinde bulunan bir bîçare, o mesleklerden daha ileri, kuvvetli dayanan Risale-i Nur'a sahib değildir. O eser onun hüneri olamaz ve onunla iftihar edemez. Belki doğrudan doğruya Kur'an-ı Hakîm'in bu zamanda bir mu'cize-i maneviyesidir ve rahmet-i İlahiye tarafından ihsan edilmiştir. O adam, binler arkadaşıyla beraber o hediye-i Kur'aniyeye el atmış. Her nasılsa birinci tercümanlık vazifesi ona düşmüş. Onun fikri ve ilmi ve zekâsının eseri olmadığına delil, Risale-i ⟦P307⟧ Nur'un öyle parçaları var ki; bazı altı saatte, bazı iki saatte, bazı bir saatte ve bazı da on dakikada yazılan risaleler var. Ben yemin ile temin ediyorum ki, Eski Said'in kuvve-i hâfızası beraber olmak şartıyla o on dakikalık işi on saatte fikrimle yapamıyorum. O bir saatlik risaleyi, iki günde istidadımla, zihnimle yapamıyorum. O altı saatlik risale olan Otuzuncu Söz, ne ben, ne de en müdakkik dindar feylesoflar altı günde o tahkikatı yapamaz ve hâkeza...
+~~ BENZER sualar:03979
+~~ KAYNAK FARKLARI (benzer → bu): “atmışlar.” → “atmış.”; “Nur'da” → “Nur'un”; “parçalar” → “parçaları”; “” → “ve”; “” → “da”
+~~ bu birimde ortak kısım: “O adam, binler arkadaşıyla beraber … temin ediyorum ki, Eski Said'in”; benzer metinde ortak kısım: “O adam, binler arkadaşıyla beraber … temin ediyorum ki, Eski Said'in”
+~~ MEVCUT ÇEVİRİSİ: その人間は、幾千もの仲間たちとともに、クルアーンからのその贈り物に手を伸ばした。どういうわけか、第一の代弁者としての務めが、彼の身に落ちたのである。それが、彼の思索と、知識と、才知との所産ではないことの証拠に、『リサーレイ・ヌール』のうちには、あるいは六時間で、あるいは二時間で、あるいは一時間で、あるいは十分で書かれた論考の諸篇がある。私は、誓って保証する。旧サイード（アッラーのご満悦が彼にあれ）の
+~~ BENZER sualar:03978
+~~ KAYNAK FARKLARI (benzer → bu): “milyonlarla” → “milyonlar”; “tarîkatlar,” → “”; “ve” → “”; “benden” → “”; “adam,” → “bîçare,”; “daha” → “”; “ve” → “”; “” → “ve”; “nevi” → “”; “maneviyesi olarak” → “maneviyesidir ve”
+~~ bu birimde ortak kısım: “Bu zamanda gayet kuvvetli ve … rahmet-i İlahiye tarafından ihsan edilmiştir.”; benzer metinde ortak kısım: “Bu zamanda gayet kuvvetli ve … rahmet-i İlahiye tarafından ihsan edilmiştir.”
+~~ MEVCUT ÇEVİRİSİ: さらに加えて、次のことをも説き明かす。この時代に、きわめて力強く、真理に満ち、幾百万もの献身的な人々を擁する諸々の流儀と、道筋と、タリーカ（スーフィー教団の道）とが、この恐るべき迷誤の攻撃を前にして、表向きは敗北に陥っている。それにもかかわらず、私のような、読み書きも半ばしか学ばず、身寄りもなく、絶えず監視のもとに置かれ、警察署の向かいにあって、恐るべき多くの面から、私に敵対する宣伝がなされ、誰もが私を忌み嫌うように仕向けられている、そのような境遇にある人間は、それらの道筋よりもさらに進んで、さらに力強く持ちこたえている『リサーレイ・ヌール』の持ち主ではない。その著作は、彼の手腕の成果ではありえず、彼はそれを誇ることもできない。むしろそれは、まさしく、英知に満ちたクルアーンの、この時代における一種の精神的な奇跡として、アッラーの慈悲によって恵与されたものなのである。
 
 @@ 1938
 Demek biz müflis olduğumuz halde, zengin bir mücevherat dükkânının dellâlı ve bir hizmetçisi olmuşuz.

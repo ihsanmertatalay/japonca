@@ -239,6 +239,26 @@ huda → 導き（フダー）  ※dehânın mukabili
 darulfunun → 大学（ダーリュルフュヌーン）
 muhakkikin → 究明の学者たち
 hutbe → 説教（フトバ）
+ihata → 包括性
+tedbir → 差配すること  ※fiil-i İlahî
+ifade i meram → 趣意の表明
+istida → 請願書
+nazar → まなざし（ナザル）
+vakif → 寄進財（ワクフ）  ※mal
+haber → 述語（ハバル）  ※nahiv
+ittihadcilar → 「統一と進歩」派の人々
+ihtisas → 専属  ※lâm-ı ihtisas
+terakki → 上昇  ※belâgat, tedelli zıddı
+pasinler → パスィンレル
+tahkik → 究明（タフキーク）  ※iman
+miftah → 『鍵（ミフターフ）』  ※Sekkakî
+hamza → ハムザ  ※Eski Said'in talebesi
+luzum → 必然の結びつき  ※mantık
+esas → 事件番号  ※numarası
+karar → 判決番号  ※numarası
+takib → 間を置かずに続くこと（タアキーブ）  ※fâ-i takibiye
+telahuk u efkar → 思想の積み重ね
+fetva → ファトワー（法的見解）
 
 ## Önceki bağlam (çevrilmeyecek)
 Bütün hayatımda, hayat-ı içtimaiye-i beşeriyeden kat'î bildiğim ve tahkikatların bana verdiği netice şudur ki:
@@ -421,7 +441,7 @@ Sâlisen: Eski Said, en dakik ve en ince olan nazm-ı Kur'anda îcazlı olan i'c
 ~~ BENZER isarat:00016
 ~~ KAYNAK FARKLARI (benzer → bu): “Kur'andaki” → “Kur'anda”; “âliyesi,” → “ilmiyesi,”; “keffaret-i” → “bir keffaret-üz”; “de” → “”
 ~~ bu birimde ortak kısım: “Eski Said, en dakik ve … bu tefsiri tam anlayacak adamları”; benzer metinde ortak kısım: “Eski Said, en dakik ve … tefsiri de tam anlayacak adamları”
-~~ MEVCUT ÇEVİRİSİ: 旧サイードは、クルアーンの構成（ナズム）のうちにある、最も精緻にして最も繊細なる、簡潔さをそなえた奇跡性（イウジャーズ）を説き明かしたがゆえに、その記述は短く、繊細なものとなった。しかし今、私は新サイードの眼差しをもって、これを読み返した。まことに、旧サイードのあらゆる過ちにもかかわらず、この注釈書における高度な精査は、彼の一つの傑作である。執筆の当時、つねに殉教者となる覚悟を整えていたがゆえに、純粋な意図をもって書き、また、修辞の妙（バラーガ）の諸法則と、アラビア語諸学の諸規範とに照らし合わせて書いたがゆえに、私はその何一つをも論駁することができなかった。それどころか、至高なるアッラーは、この著作を彼にとっての罪の償い（カッファーラ）となし給い、この注釈書を完全に理解する人々をも育て給うであろう、インシャーアッラー（アッラーの御心ならば）。
+~~ MEVCUT ÇEVİRİSİ: 旧サイードは、クルアーンの構成（ナズム）のうちにある、最も精緻にして最も繊細なる、簡潔さをそなえた奇跡性（イウジャーズ）を説き明かしたがゆえに、その記述は短く、繊細なものとなった。しかし今、私は新サイードの眼差しをもって、これを読み返した。まことに、旧サイードのあらゆる過ちにもかかわらず、この注釈書における高度な精査は、彼の一つの傑作である。執筆の当時、つねに殉教者となる覚悟を整えていたがゆえに、純粋な意図をもって書き、また、修辞の妙（バラーガ）の諸法則と、アラビア語諸学の諸規範とに照らし合わせて書いたがゆえに、私はその何一つをも論駁することができなかった。おそらく、至高なるアッラーは、この著作を彼にとっての罪の償い（カッファーラ）となし給い、この注釈書を完全に理解する人々をも育て給うであろう、インシャーアッラー（アッラーの御心ならば）。
 ~~ BENZER isarat:00017
 ~~ KAYNAK FARKLARI (benzer → bu): “hakaik-i tefsiriyeyi” → “tefsir hakikatlarını”; “cüz'-i” → “cüz'-ü”; “ve altmışaltı aded, belki” → “”; “” → “ve "Lem'alar"”
 ~~ bu birimde ortak kısım: “Eğer Birinci Harb-i Umumî gibi … bir tefsir-i Kur'anî yazsın, inşâallah.”
@@ -446,7 +466,7 @@ Bu hârika tefsirin başındaki "İfade-i Meram"ı tefsir hakkında ⟦P108⟧ b
 Bu itibarla zamanca, mekânca, ihtisasça daire-i ihatası pek dar olan bir ferdin fehminden, ⟦P109⟧ karihasından çıkan bir tefsir, bihakkın Kur'an-ı Azîmüşşan'a tefsir olamaz. Çünki Kur'anın hitabına muhatab olan milletlerin, insanların ahval-i ruhiyelerine, maddiyatına ve câmi' bulunduğu ince fenlere, ilimlere bir ferd vâkıf ve sahib-i ihtisas olamaz ki, ona göre bir tefsir yapabilsin. Maahâza; bir ferdin mesleği, meşrebi, taassubdan hâlî olamaz ki, hakaik-i Kur'aniyeyi görsün, bîtarafane beyan etsin. Maahâza; ferdin fehminden çıkan bir dava, kendisine has olup, başkası o davanın kabulüne davet edilemez. Meğer ki bir nevi icmaın tasdikine mazhar ola.
 ~~ BENZER isarat:00042
 ~~ KAYNAK FARKLARI (benzer → bu): “ve” → “”; “” → “maddiyatına”; “maddiyatlarına,” → “”; “Hem” → “Maahâza;”; “ve” → “”; “Hem bir” → “Maahâza;”
-~~ MEVCUT ÇEVİRİSİ: この観点から、時代においても、場所においても、専門においても、その包み込む範囲のきわめて狭い一個人の、理解と才知とから生まれた注釈書は、真の意味で、いと偉大なるクルアーンの注釈書とはなりえない。なぜなら、クルアーンの語りかけの相手である諸民族と人々との、精神の状態と物質的な事柄とに、また、クルアーンが併せ含んでいる精緻な諸科学と諸学問とに、一個人が通暁し、専門家となって、それに応じた注釈をなすことなど、できないからである。また、一個人の道筋と流儀とは、偏執を免れえないがゆえに、クルアーンの諸真理を見て、それを公平に説き明かすことができない。また、一個人の理解から生まれた主張は、その人に固有のものであって、他の人をその主張の受け入れへと招くことはできない。ただし、一種の合意（イジュマー）によって真実と認められるならば、その限りではない。
+~~ MEVCUT ÇEVİRİSİ: この観点から、時代においても、場所においても、専門においても、その包み込む範囲のきわめて狭い一個人の、理解と才知とから生まれた注釈書は、真の意味で、いと偉大なるクルアーンの注釈書とはなりえない。なぜなら、クルアーンの語りかけの相手である諸民族と人々との、精神の状態と物質的な事柄とに、また、クルアーンが併せ含んでいる精緻な諸科学と諸学問とに、一個人が通暁し、専門家となって、それに応じた注釈をなすことなど、できないからである。また、一個人の道筋と流儀とは偏執を免れえないがゆえに、その人は、クルアーンの諸真理を見て、それを公平に説き明かすことができない。また、一個人の理解から生まれた主張は、その人に固有のものであって、他の人をその主張の受け入れへと招くことはできない。ただし、一種の合意（イジュマー）によって真実と認められるならば、その限りではない。
 
 @@ 846
 Binaenaleyh Kur'anın ince manalarının ve tefsirlerde dağınık bir surette bulunan mehasininin ve zamanın tecrübesiyle fennin keşfi sayesinde tecelli eden hakikatlarının tesbitiyle, herbiri birkaç fende mütehassıs olmak üzere muhakkikîn-i ülemadan yüksek bir heyetin tedkikatıyla, tahkikatıyla bir tefsirin yapılması lâzımdır. Nitekim kanunî hükümlerin tanzim ve ıttıradı, bir ferdin fikrinden değil, yüksek bir heyetin nazar-ı dikkat ve tedkikatından geçmesi lâzımdır ki, umumî bir emniyeti ve cumhur-u nâsın itimadını kazanmak üzere millete karşı bir kefalet-i zımniye husule gelsin ve icma-ı ümmet hücceti elde edebilsin.
@@ -477,7 +497,7 @@ Evet Kur'an-ı Azîmüşşan'ın müfessiri, yüksek bir dehâ sahibi ve nafiz b
 ~~ BENZER isarat:00048
 ~~ KAYNAK FARKLARI (benzer → bu): “o şeyi” → “”; “dağ” → “dağlarına”; “tebdiline cevaz verilmediği” → “tebdili”
 ~~ bu birimde ortak kısım: “"Bir şey tamamıyla elde edilemediği … Şimdi de razı değildir. Çünki,”; benzer metinde ortak kısım: “"Bir şey tamamıyla elde edilemediği … Şimdi de razı değildir, çünki”
-~~ MEVCUT ÇEVİRİSİ: 「あるものを完全には手に入れることができない場合に、そのものを完全に捨て去ることは許されない」という準則にもとづいて、私は、己の無力と至らなさとにもかかわらず、クルアーンの幾つかの真理と、その構成における奇跡性とに関する幾つかの示唆を、独りで書きとめ始めた。しかし、第一次世界大戦の勃発によって、われらは、エルズルムの、パスィンレルの山々と谷々とに身を置くこととなった。あの終末（キヤーマ）さながらの日々に、それらの山と丘とで、機会を見いだすごとに、心に浮かんだものを、互いに調和しない文言をもって、あの恐るべき、さまざまな状況のなかで書いていた。その当時、そのような場所で、参照すべき注釈書や書物のあることは不可能であったので、私の書いたものは、ただ心に訪れた閃きだけから成るものにとどまった。これらの閃きが、もし諸注釈書に合致するならば、光の上に光である。もし相反する点があるならば、それは私の過ちに帰せられるべきものである。まことに、正すべき箇所はある。しかし、戦線において、大いなる至誠をもって、殉教者たちの間で書かれ、着せられた、あの破れ綻びた文言を取り替えることを――殉教者たちの血と衣とを取り替えることが許されていないのと同じように――私は許すことができず、わが心も承知しなかった。今もなお承知していない。なぜなら、あの時の至誠と純真とを、今は見いだすことができないからである。
+~~ MEVCUT ÇEVİRİSİ: 「あるものを完全には手に入れることができない場合に、そのものを完全に捨て去ることは許されない」という準則にもとづいて、私は、己の無力と至らなさとにもかかわらず、クルアーンの幾つかの真理と、その構成における奇跡性とに関する幾つかの示唆を、独りで書きとめ始めた。しかし、第一次世界大戦の勃発によって、われらは、エルズルムの、パスィンレルの山々と谷々とに身を置くこととなった。あの終末（キヤーマ）さながらの日々に、それらの山と丘とで、機会を見いだすごとに、心に浮かんだものを、互いに調和しない文言をもって、あの恐るべき、さまざまな状況のなかで書いていた。その当時、そのような場所で、参照すべき注釈書や書物を手にすることは不可能であったので、私の書いたものは、ただ心に訪れた閃きだけから成るものにとどまった。これらの閃きが、もし諸注釈書に合致するならば、光の上に光である。もし相反する点があるならば、それは私の至らなさに帰せられうるものである。まことに、正すべき箇所はある。しかし、戦線において、大いなる至誠をもって、殉教者たちの間で書かれ、着せられた、あの破れ綻びた文言を取り替えることを――殉教者たちの血と衣とを取り替えることが許されていないのと同じように――私は許すことができず、わが心も承知しなかった。今もなお承知していない。なぜなら、あの時の至誠と純真とを、今は見いだすことができないからである。
 
 == 850 (tekrar; ÇEVRİLMEYECEK) Maahâza kaleme aldığım şu İşarat-ül İ'caz adlı eserimi, hakikî bir tefsir niyetiyle yapmadım; ancak ülema-yı İslâmdaki ehl-i tahkikin takdirlerine mazhar olduğu…
    → とはいえ、筆をとって記した、『奇跡性の示唆』という名のこのわが著作を、私は、真の注釈書とする意図をもって作ったのではない。ただ、イスラームの学者たちのうち、究明の学徒の称賛を受けるならば、遠い未来になされるであろう高き注釈書のための、一つの…

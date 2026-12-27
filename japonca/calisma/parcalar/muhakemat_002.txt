@@ -1,0 +1,463 @@
+# PARÇA muhakemat_002 — Muhakemat (sayfa 27–44)
+
+## Terimler (bu parçada geçenler; bağlayıcı)
+sani i zulcelal → 威厳あふれる造り主
+sani i hakim → 英明なる造り主
+sani → 造り主  ※Sâni' (masnu' = 御作品, san'at = 匠の技・御業)
+hakim i mutlak → 絶対的に英明なる御方  ※Hakîm-i Mutlak; Hâkim-i Mutlak ise 絶対的統治者
+rahman → 慈悲あまねく御方（ラフマーン）
+nakkas → 彩りの匠
+musemma → 御名の主  ※isim için 名指されるもの
+sifat → 属性  ※Allah için 御属性
+tecelli → 顕現
+kemal → 完全性  ※kemal-i intizam: 完全なる秩序; kemalât: 諸々の完成・完全性
+kudret → 御力  ※insan/mahluk için 力
+mesiet → 御意
+kelam i ezeli → 無始の御言葉
+hikmet i ilahiye → アッラーの叡智
+hikmet → 叡智  ※felsefe/tabiî ilim manasında 哲学・学問; "hikmet-i beşeriye" 人間の哲学
+inayet → 恩顧
+merhamet → 憐れみ
+kader → 定命（カダル）
+sikke → 刻印
+furkan → 識別の書（フルカーン）
+mucize → 奇跡  ※mu'cizat 諸奇跡
+ayet → 御言葉（アーヤ）  ※Kur'an âyeti; kevnî delil manasında 徴; sayı verirken 節
+ayat → 御言葉・徴
+sure → 章  ※sure adı §7
+nuzul → 啓示の降下
+tefsir → 解釈（タフスィール）  ※eser için 注釈書
+belagat → 修辞の妙（バラーガ）  ※ilm-i belâgat 修辞学
+peygamber → 預言者
+nubuvvet → 預言者性
+sakk i kamer → 月の分裂
+hadis → ハディース
+seriat → シャリーア（聖法）
+seriat i garra → 輝かしきシャリーア
+fikih → 法学（フィクフ）
+muctehid → 法解釈者（ムジュタヒド）
+mezheb → 法学派
+farz → 義務（ファルド）  ※farz-ı kifaye 連帯義務, farz-ı ayn 個人義務
+zekat → 浄財（ザカート）
+hac → 巡礼（ハッジ）
+teslim → 帰順  ※silah/evrak teslimi vb. ise bağlama göre
+fikir → 思索・考え
+tefekkur → 省察（タファックル）
+hakikat → 真理  ※bir şeyin iç yüzü manasında 真実相・実相
+hakaik → 諸真理
+tevhid → 唯一性の信仰（タウヒード）
+dalalet → 迷誤
+hidayet → 導き
+gaflet → 無自覚（ガフラ）  ※アッラーを忘れた状態
+sefahet → 放蕩
+dinsiz → 無宗教の  ※dinsizlik 無宗教
+hasir → 復活（ハシュル）  ※haşr-i cismanî 肉体の復活, haşr-i a'zam 最大の復活
+kiyamet → 終末（キヤーマ）  ※kıyamet günü 復活の日
+mahkeme i kubra → 最大の法廷
+ahiret → 来世
+saadet i ebediye → 永遠の幸福
+cennet → 楽園  ※cennet-i a'lâ 至高の楽園, Firdevs フィルダウス
+cehennem → 火獄
+melaike → 天使
+dunya → 現世  ※yerküre/âlem manasında 世界
+baki → 永続する
+fena → 消滅  ※kötü manasında 悪い; tasavvufta 滅却（ファナー）
+ezeli → 無始の
+ebedi → 永遠の
+imkan → 可能性（イムカーン）  ※kelâm; mümkinat 可能的存在
+kainat → 万有  ※bağlama göre 宇宙
+alem → 世界
+nizam → 秩序
+intizam → 整然たる秩序
+kanun u → 法則
+tabiat → 自然
+felsefe → 哲学
+tesaduf → 偶然
+temsil → 譬え
+nefis → ナフス（自我）  ※bölümde ilk geçişten sonra ナフス; "nefsinde/nefs-i emirde" gibi deyimlere dikkat
+enaniyet → 我執
+akil → 理性
+vicdan → 良心
+sirr i → 秘義  ※latife olarak sır: 秘奥（スィッル）
+mahiyet → 本質
+istidad → 素質
+fitrat → 天性（フィトラ）  ※yaratılış manasında 創造
+acz → 無力  ※âciz 無力なる
+fakr → 貧しさ（欠乏）
+riya → 見せかけ（リヤー）
+giybet → 陰口（ギーバ）
+uhuvvet → 同胞愛
+muhabbet → 愛
+adavet → 敵意
+hamiyet → 義侠心  ※hamiyet-i milliye 民族への義侠心, -diniye 宗教への義侠心
+bela → 試練・災い
+kanaat → 足るを知ること  ※kanaat-ı kat'iye ise 確信
+nev i beser → 人類
+kesf → 霊的開示（カシュフ）  ※fennî keşif: 発見
+ehl i hak → 真理の民
+ehl i dunya → 現世の徒
+avam → 一般の人々
+nasara → キリスト教徒
+sozler → 『言葉集』  ※tek söz: 第〜の言葉
+soz → 言葉  ※Yirminci Söz: 第二十の言葉
+lem a → 閃光  ※Otuzuncu Lem'a: 第三十の閃光
+hizmet → 奉仕
+medrese → メドレセ（イスラーム学院）
+husnu → ヒュスニュ
+galib → ガーリプ
+hakki → ハック
+efendi → エフェンディ
+imam i gazali → ガザーリー  ※İmam-ı: イマーム・ガザーリー
+muslim → ムスリム（ハディース学者）  ※Buharî ve Müslim: 『ブハーリー』『ムスリム』の両正伝集
+adem → アーダム  ※aleyhisselâm; "adem" (yokluk) ise 無
+zulkarneyn → ズルカルナイン
+avrupa → ヨーロッパ
+asya → アジア
+ermeni → アルメニア人
+hurriyet → 自由  ※Hürriyetin ilanı/devri: 立憲自由（1908年）
+mesrutiyet → 立憲制
+istibdad → 専制
+medeniyet → 文明
+hakim → 英明なる御方（ハキーム）  ※Hakîm (hikmet sahibi); Hâkim (hükmeden) ise 統治者・裁定者; mahkeme hâkimi 裁判官; felsefeci "hakîm/hükema" 哲人
+rahim → 慈愛深き御方（ラヒーム）
+latif → 精妙なる御方  ※Allah'ın ismi Latîf; sıfat ise 麗しい・精妙な
+mudebbir → 差配し給う御方
+lisan i hal → あり様の言葉（無言の言葉）
+taklid → 模倣
+hilkat → 創造
+hak → 真理・権利・正当  ※bağlama göre; ihkak-ı hak 権利の実現
+batil → 虚偽・偽り
+adem i → 〜の無・〜しないこと  ※adem-i kabul 受け入れないこと, kabul-ü adem 無を肯定すること
+vucud → 存在  ※beden manasında 身体
+vesselam → 平安あれ（ワッサラーム）
+mazhar → 顕れの場
+ziya → 光輝  ※nur'dan ayrı
+timsal → 写し像  ※güneşin
+kesret → 多
+meslek → 道筋  ※velayet mesleği
+tevatur → 多数一致伝承（タワートゥル）
+himmet → 霊的な助力（ヒンマ）  ※Gavs'ın himmeti
+idam i ebedi → 永遠の処刑
+safi → 癒し給う御方（シャーフィー）  ※ism-i İlahî
+sedd i zulkarneyn → ズルカルナインの障壁
+hirs → 貪欲
+elif → アリフ
+selef i salihin → 敬虔なる先人たち（サラフ）
+dustur → 規範
+fazilet → 徳
+tevfik → 御助け（タウフィーク）
+deva → 薬  ※Hastalar Lem'ası
+insa → 築き上げること（インシャー）
+seriat i fitriye → 創造におけるシャリーア（聖法）
+sadik → サードゥク  ※şahıs
+hassa → 特質  ※hayatın hâssaları
+tanzim → 秩序づけ  ※fiil-i tanzim
+tezyin → 飾りつけ
+kull → 全体（クッル）
+kulli → 普遍なるもの（クッリー）
+cuzi → 個別なるもの（ジュズイー）
+icma ve tevatur → 合意（イジュマー）と多数一致伝承（タワートゥル）
+zaruret → やむを得ぬ必要  ※fıkhî
+dirhem → ディルハム
+muvazene → 均衡
+terkib → 組み合わせること（タルキーブ）
+sema → 旋舞（サマーウ）  ※Mevlevî
+adil → 公正なる御方（アーディル）  ※ism-i İlahî
+icma → 合意（イジュマー）
+insaniyet i kubra → 最大の人間性
+sikk → シック  ※kâhin
+muhakkik → 究明の学者／究明を極めた
+mevzu → 捏造（マウドゥーウ）  ※hadis
+adalet i mahza → 純粋な正義
+kelime → 句（第一の句…第十一の句）  ※Yirminci Mektub'un onbir kelimesi
+hukuk u umumiye → 公の権利
+marifet → 知（マアリファ）
+tasdik → 真実と認めること（タスディーク）  ※tasavvur mukabili
+asir → 一くだり（アシュル）
+riza → 満悦（リダー）  ※makam
+muktezi → 要請する事由
+iltizam → 固執（イルティザーム）  ※ilim mertebesi
+teavun → 助け合い
+tasavvur → 表象（タサウウル）  ※ilim mertebesi
+inkilab → 変転
+tevil → 深意の読み解き（タアウィール）
+nokta → 『ヌクタ（点）』  ※risale adı
+tergib ve terhib → 勧奨と威嚇
+mufessir → クルアーン注釈者（ムファッスィル）
+sari → 聖法を定め給うた御方
+imtisal → 命令への服従
+suret → 様相  ※Onuncu Söz'deki On İki Suret
+vuzuh → 明快さ
+temessul → 映現（タマッスル）
+hicab → 帳
+usul ul fikih → 法学基礎論
+zahirperest → 外面のみを崇める
+asil → 根本（第〜の根本）  ※On İki Asıl başlıkları
+mucazefe → 大言
+hasene → 善（ハサナ）  ※sevab birimi
+kulliyet → 全体に及ぶこと  ※mantık
+heva → 我欲  ※nefis ve heva
+tenasub → 均斉
+nakil → 伝えられた教え（ナクル）  ※akla mukabil
+selamet → 健全さ  ※kelâmda
+tecavub → 呼応
+kafi → すべてを満ち足らわせ給う御方  ※esmâ
+ukul → 諸々の知性体（ウクール）  ※felsefî akıllar
+itikad → 信条（イウティカード）  ※ilim mertebesi
+huda → 導き（フダー）  ※dehânın mukabili
+musellemat → 疑う余地なき定説
+muhakkikin → 究明の学者たち
+tasarruf → 行使（タサッルフ）  ※meyelandaki
+ihata → 包括性
+tenzil → 一方のものを他方のものの位に置いて語ること（タンズィール）  ※belâgatta; bir şeyi başka şey menzilesine koymak
+istida → 請願書
+nazar → まなざし（ナザル）
+cerbeze → 詭弁の狡知
+delalet → 証し  ※remiz ve işaretten kuvvetli derece
+gurur → 驕り
+kevn → 万有（カウン）
+mutevatir → 多数一致伝承（タワートゥル）によって伝えられた
+dar i ahiret → 来世の館
+murakabe → 観想（ムラーカバ）
+kavaid i usuliye → 原理の学（ウスール）の諸原則
+latife → 精妙な機能（ラティーファ）  ※insandaki
+tasfiye → （心の）純化（タスフィヤ）
+cevher → 実体（ジャウハル）  ※kelâm
+terakki → 上昇  ※belâgat, tedelli zıddı
+zaman i saadet → 至福の時代
+meleke → 習熟・身についた習性（マラカ）
+marife → 定形（マアリファ）
+esas → 事件番号  ※numarası
+mugalata → 詭弁
+ifrat ve tefrit → 過度と不足
+saltanat → 王権（の実質）  ※mana-yı saltanat
+katl → 殺すこと（カトル）
+telahuk u efkar → 思想の積み重ね
+
+## Önceki bağlam (çevrilmeyecek)
+Ey benim şu müşevveş sözlerimden usanmayan zât! Bu mukaddemeye dahi dikkat et. Bir hurdebîn ile bak. Zira bu asıl üzerine pek çok hurafat ve hilafat tevellüd ederler. Mantığı ve belâgatı rehber etmek gerektir.
+Hâtime
+Mana-yı hakikînin bir sikkesi olmak gerektir. O sikkeyi teşhis eden, makasıd-ı şeriatın müvazenesinden hasıl olan hüsn-ü mücerreddir. Mecazın cevazı ise, belâgatın şeraiti tahtında olmak gerektir. Yoksa mecazı hakikat ve hakikatı mecaz suretiyle görmek, göstermek; cehlin istibdadına kuvvet vermektir. Evet herşeyi zahire hamlettire ettire nihayet Zahiriyyun meslek-i müteassifesini tevlid etmek şanında olan meyl-üt tefrit ne derecede muzır ise; öyle de herşeye mecaz nazarıyla baktıra baktıra nihayette Bâtıniyyunun mezheb-i bâtılasını intac etmek şe'ninde olan hubb-u ifrat dahi çok derece daha muzırdır.
+
+## BİRİMLER
+
+@@ 99
+Hadd-i evsatı gösterecek, ifrat ve tefriti kıracak yalnız felsefe-i şeriatla belâgat ve mantık ile hikmettir. Evet hikmet derim, çünki hayr-ı kesîrdir. Şerri vardır; fakat cüz'îdir. Usûl-i müsellemedendir ki: Şerr-i cüz'î için hayr-ı kesîri tazammun eden emri terk etmek, şerr-i kesîri işlemek demektir. Ehven-üş şerri ihtiyar elzemdir. Evet eski hikmetin hayrı az, hurafatı çok, ezhan istidadsız, efkâr taklid ile mukayyed, cehl avamda hükümferma olduklarından selef bir derece hikmetten nehyettiler. Fakat şimdiki hikmet ona nisbeten maddî cihetinde hayrı çok, yalanı az; efkâr dahi hür, marifet hükümfermadır. Zâten her zamanın bir hükmü olmak gerektir.
+
+== 101 (tekrar; ÇEVRİLMEYECEK) Altıncı Mukaddeme
+   → 第六の前提：
+
+@@ 102
+Meselâ: Tefsirde mezkûr olan herbir emir, tefsirden olmak lâzım gelmez. İlim ilme kuvvet verir. Tahakküm etmemek şarttır. Şöyle müsellemattandır ki: Hendese gibi bir san'atta mahir olan zât, tıb gibi başka san'atta âmi ve tufeylî ve dahîl olabilir. Ve kavaid-i usûliyedendir ki: Fakîh olmayan, velev ki usûl-ül fıkıhta müçtehid olsa, icma-ı fukahada muteber değildir. Zira o, onlara nisbeten âmidir.
+
+@@ 103
+Hem de hakaik-i tarihiyedendir ki: Bir şahıs çok fenlerde meleke sahibi ve mütehassıs olamaz. Ancak ferîd bir adam, dört veya beş fenlerde mütehassıs olabilir. Umuma el atmak, umumu terk etmek demektir. Bir fende meleke, o fennin suret-i hakikiyesidir. Onunla temessül etmek gerektir. Zira bir fende mütehassıs ve malûmat-ı sairesini mütemmime ve meded verici etmez ise malûmat-ı perişanından bir suret-i acibe temessül edecektir.
+
+@@ 104
+Tenvir için bir latife-i faraziyedir:
+
+@@ 105
+Nasılki başka âlemden bu küreye gelen tasvirci bir nakkaş farz olunsa; halbuki ne insanı ve ne insanın gayrısı, tam suretini görmemiş belki herbirisinden bazı a'zâsını görmekle insanın tasviri veyahut gördüğü eşyanın umumundan bir sureti tasvir etmek isterse; meselâ: İnsandan gördüğü bir el, bir ayak, bir göz, bir kulak, yarı yüz ve burun ve amame gibi şeylerin terkibiyle bir insanın timsali; yahut nazarına tesadüf eden atın kuyruğu, devenin boynunu; insanın yüzünü, arslanın başı bir hayvanın sureti yapsa; nasılki imtizacsızlıkla kabil-i hayat olmadığı için şerait-i hayat böyle u'cubelere müsaid ⟦P29⟧ değildir diyecekler ve nakkaşı müttehem edecekler. Şimdi bu kaide, fenlerde aynen cereyan eder. Çaresi odur ki: Bir fenni esas tutup sair malûmatını avzen
+
+@@ 106
+{1: Kürdçedir.} ve zenav gibi yapmaktır. Hem de âdât-ı müstemirredendir ki; kitab-ı vâhidde ulûm-u kesîre tezahüm eder. Zira ulûm birbirini intac ve birbirinin elini tutmakla teanuk ve tecavüb ettiklerinden o derecede iştibak hasıl olur ki; bir fende te'lif olunan bir kitabda o fennin mesaili o kitabın muhteviyatına nisbeti ancak zekatı çıkabilir. Bu sırdan gaflet iledir ki; bir şeriat veya bir tefsir kitabında istitraden derc olunmuş bir mes'eleyi gören bir zahirperest veya mugalatacı bir adam der ki: "Şeriat ve tefsir böyle" der. Eğer dost olsa diyecek: "Bunu kabul etmeyen müslüman değildir." Şayet düşman olsa, o bahane ile der: Şeriat veya tefsir (hâşâ) yanlış.
+
+@@ 107
+Ey ifrat ve tefrit sahibleri!.. Tefsir ve şeriat başkadır, tefsir ve şeriatta te'lif olunan kitab yine başkadır. Zira kitab daha geniştir. O dükkânda cevherden başka kıymetsiz şeyler dahi bulunur. Eğer bunu fehmedebildin; hayse beyseden kurtulacaksın. Dikkat et, nasılki bir evin levazım-ı mütenevviası yalnız bir san'atkârdan alınmaz, belki herbir hacette o san'atta mütehassıs olana müracaat olmak gerektir. Öyle de saadet-saray-ı kemalâtta o kanuna tatbik-i hareket etmek gerektir. Acaba görülmüyor mu ki; birinin saati kırılsa terziye saatimi dik dese; yuhadan başka cevab var mıdır?..
+
+@@ 108
+İşaret:
+
+@@ 109
+Bu mukaddemenin üss-ül esası budur ki: Sâni'-i Zülcelal'in hilkat-i âlemde cari ve taksim-ül a'mal ⟦P30⟧ kaidesinden akan kanun-u tekemmül ve terakkide mündemiç olan rıza ve işaretinin imtisali farz iken, itaat tamam edilmemiştir. Şöyle: Kaide-i taksim-ül a'mali muktezi olan hikmet-i İlahiyenin dest-i inayetiyle beşerin mahiyetinde ekmiş olduğu istidadat ve müyulatla şeriat-ı hilkatin farz-ül kifayesi hükmünde olan fünun ve sanayiin edasına bir emr-i manevî vermişken, sû'-i istimalimiz ile o istidaddan tevellüd eden meyle kuvvet ve meded verici olan şevki bu hırs-ı kâzib ve şu re's-i riya olan meyl-üt tefevvuk ile zayi' edip söndürdük. Elbette isyan eden, cehenneme müstehak olur. Biz de bu hilkat denilen şeriat-ı fıtriyenin evamirine imtisal edemediğimizden cehennem-i cehl ile muazzeb olduk. Bu azabdan bizi kurtaracak, taksim-ül a'mal kanunuyla amel etmektir. Zira seleflerimiz taksim-ül a'malin ameli ile cinan-ı ulûma dâhil olmuşlardır.
+
+== 110 (tekrar; ÇEVRİLMEYECEK) Hâtime
+   → 結び
+
+@@ 111
+Bir gayr-ı müslim yalnız mescide girmekle müslüman olmasına kâfi olmadığı gibi; tefsirin veya şeriatın kitablarına, hikmet veya coğrafya veya tarih gibi bir fennin mes'elesi girmesiyle tefsir veya şeriat olamaz. Hem de bir müfessir veya fakîh mütehassıs olmak şartıyla, hükmü yalnız nefs-i şeriat ve tefsirde hüccettir. Yoksa tufeylî olarak izinsiz tefsir, şeriat kitablarına girmiş emirlerde hüccet değildir. Zira onlarda tufeylî olabilir. Nâkile itab yoktur. Evet bir fende sözü hüccet olanın sair fenlerde nakil veya dava cihetiyle hükmünü hüccet tutmak, taksim-ül mehasin ve tefrik-ül mesaî olan kanun-u İlahîsine vech-i rıza göstermemek demektir.
+
+@@ 112
+Hem de mantıkça müsellemdir ki: Hüküm, mevzu ile mahmulün yalnız vechün-mâ ile tasavvurlarını iktiza eder. Ve onların teşrihat-ı sairesi ise, o fenden değildir. Başka fennin mesailinden olmak gerektir.
+
+@@ 113
+Hem de mukarrerdir ki; âmm, hassa delalat-ı selâsenin hiçbirisi ile delalet etmez. Meselâ: Tefsir-i Beyzavî'de ⟦A1: بَيْنَ الصَّدَفَيْنِ⟧ [Meali: "İki dağın arası." Kehf Sûresi, 18:96.] olan âyetinde Ermeniye ve Azerbaycan Dağlarının mabeyninde olan teviline nazar-ı kat'î ile bakmak, en büyük mantıksızlıktır. Zira esasen nakildir. Hem de tayini Kur'an'ın medlûlü değildir. Tefsirden sayılmaz. Zira o tevil, âyetin bir kaydının başka fenne istinaden bir teşrihidir. Binaenaleyh o müfessir-i celilin tefsirdeki meleke-i rasihasına böyle zayıf noktaları bahane tutmak, şübheleri îras etmek, insafsızlıktır. İşte asıl hakaik-i tefsir ve şeriat meydandadır. Yıldızlar gibi parlıyor. O hakaikteki vuzuh ve kuvvettir, benim gibi bir âcize cesaret veriyor. Ben de dava ederim: Tefsirin ve şeriatın ne kadar hakaik-i esasiyesi varsa birer birer nazar-ı tedkike getirilse, görülür ki; hakikatten çıkıp hikmet ile tartılıp hak olarak hakka munsarıftır. Ne kadar şübheli noktalar varsa; umumen cerbezeli zihinlerden çıkıp sonra da onlara karışmış. Kimin asl-ı hakikatlerine bir şübhesi varsa; işte meydan kendini izhar etsin!..
+
+@@ 115 [başlık]
+Yedinci Mukaddeme
+
+@@ 116
+Mübalağa ihtilâlcidir. Şöyle ki: Beşerin seciyelerindendir, telezzüz ettiği şeyde meyl-üt tezeyyüd ve vasfettiği ⟦P32⟧ şeyde meyl-ül mücazefe ve hikâye ettiği şeyde meyl-ül mübalağa ile, hayali hakikata karıştırmaktır. Bu seciye-i seyyie ile iyilik etmek, fenalık etmek demektir. Bilmediği halde tezyidinden noksan, ıslahından fesad, medhinden zemm, tahsininden kubh tevellüd eder. Zira müvazenet ve tenasübden naşi olan hüsnü, ⟦A1: مِنْ حَيْثُ لَا يَشْعُرُ⟧ ihlâl eder. Nasılki bir ilâcı istihsan edip izdiyad etmek, devayı dâ'e inkılab etmektir. Öyle de hiçbir vakit hak ona muhtaç olmayan mübalağalı tergib ve terhib ile, gıybeti katle müsavi veya ayakta bevletmek zina derecesinde göstermek veya bir dirhemi tasadduk etmek hacca mukabil tutmak gibi müvazenesiz sözler, katl ve zinayı tahfif ve haccın kıymetini tenzil ediyorlar. Bu sırra binaen: Vaiz hem hakîm, hem muhakemeli olmalıdır. Evet müvazenesiz vaizler, çok hakaik-i neyyire-i diniyenin husufuna sebeb olmuşlardır. Meselâ: İnşikak-ı Kamer olan mu'cize-i mütevatire-i bahireyi, meyl-ül mücazefe ile, arza nüzul ile peygamberin cebine girip çıkmış olan ilâve, o güneş-misal mu'cizeyi Süha yıldızı gibi mahfî ve kamer-misal olan bürhan-ı nübüvveti münhasif ettiği gibi münkirlerinin bahanelerine kapılar açtı.
+
+== 117 (tekrar; ÇEVRİLMEYECEK) Hasıl-ı kelâm:
+   → 言葉の要は、こうである。
+
+@@ 118
+Her muhibb-i dine ve âşık-ı hakikata lâzımdır: Herşeyin kıymetine kanaat etmek ve mücazefe ve tecavüz etmemektir. Zira mücazefe kudrete iftiradır ve "Daire-i imkânda daha ahsen yoktur" olan sözü, İmam-ı Gazalî'ye dediren hilkatteki kemal ve hüsne adem-i kanaattır ve istihfaf demektir.
+
+@@ 119
+Ey muhatab efendi! Bazan bürhanın hizmetini temsil de görüyor. Öyleyse bak nasıl elmas, altun, gümüş, rasas, hadîd ilh... herbirinin birer kıymet ve hâsiyet-i mahsusası vardır ve mütehaliftir. Öyle de: Dinin makasıdı, kıymet ve edillece mütefavittir. Birinin yeri hayal olsa, ötekinin vicdandır. Beriki, sırrın sırrındadır. Evet ticarette bir fels veya on para yerinde bir elmas veya bir altunu verse, nasıl sefahetine hüküm ve tasarruftan haczolunur. Aks-i kaziyye ile olsa, pek yerinde yuha işitecek. Ve tüccar olmaya bedel, hayyal bir maskara olduğu gibi. Kezalik hakaik-i diniyeyi temyiz etmeyen ve herbirisine müstehak olduğu hak ve itibarı vermeyen ve her hükümde şeriatın sikkesini tanımayan, hattâ o fabrika-i muazzamadaki eczalar, herbiri mihveri üzerinde hareketine sekte veren gayr-ı mümeyyizler, herbiri bir acemî adama benzer ki; gayet muntazam ve cesîm bir makine içinde küçük ve latif bir çarkı görüyor ki, hareket ve vaziyette büyük çarklara nazar-ı sathîsince münasib görünmediğinden, makine fenninde behresizliğiyle beraber, gurur-u nefs nazar-ı sathîsini iğfal ile aldatarak, ıslah niyetiyle vaz'-ı muntazamadan tağyire teşebbüs edip bilmediği halde fabrikayı herc ü merc eder, başını yer...
+
+== 120 (tekrar; ÇEVRİLMEYECEK) Elhasıl:
+   → 要するに
+
+@@ 121
+Şeriatın herbir hükmünde Şâri'in bir sikke-i itibarı vardır. O sikkeyi okumak lâzımdır. Sikkenin kıymetinden başka o hüküm herşeyden müstağnidir. Hem de lafz-perdazane ve mübalağa-cûyane ve ifratperveranelerin tezyin ve tasarruflarından bin derece müstağnidir. Dikkat olunsun ki, böyle mücazifler nasihat ettikleri vakitte nazar-ı hakikatte ne derece çirkin oluyorlar. Ezcümle: Bunlardan birisi bir mecma'-ı azîmde müskirattan tenfir ⟦P34⟧ yolunda zecr-i şer'î ile kanaat etmeden öyle birşey demiş ki, yazmasından ben hicab ettim. Yazdıktan sonra çizdim. Ey herif!. Bu sözlerinle şeriata adavet ediyorsun. Farazâ sadîk olsan, sadîk-ı ahmak olursun. Adüvv-üd dinden daha muzırsın.
+
+== 122 (tekrar; ÇEVRİLMEYECEK) Hâtime
+   → 結び
+
+@@ 123
+Ey hariçten ve uzaktan İslâmiyeti tenkid etmeye çalışan insafsızlar! Aldanmayın.. muhakeme edin.. nazar-ı sathî ile iktifa etmeyiniz... Zira şu sizin bahanelerinize sebeb olanlar, lisan-ı şeriatta ülema-i sû' ile müsemmadırlar. Onların müvazenesizlik, zahirperestliklerinden neş'et eden hicabın mâverasına bakınız. Göreceksiniz ki: Herbir hakikat-ı İslâmiye necm-i münir gibi bürhan-ı neyyirdir. Nakş-ı ezel ve ebed üzerinde görünüyor. Evet kelâm-ı ezelîden gelen ebede gidecektir. Fakat esefâ! Hubb-u nefis ve tarafdar-ı nefis ve acz ve enaniyetten neş'et eden teberri-i nefs ile kendi kabahatini başkasına atıyor. Şöyle yanlışa muhtemel olan sözünü veya hataya kabil olan fiilini, bir büyük zâta veyahut muteber bir kitaba, hattâ bazan dine, çok defa hadîse, en nihayet kadere isnad etmekle, kendini teberri etmek istiyor. Hâşâ sümme hâşâ... Nurdan zulmet gelmez. Kendi âyinesinde görülen yıldızları setretse de, semadaki yıldızları setredemez. Fakat kendi göremez.
+
+@@ 124
+Ey mu'teriz ağa!.. Ağlamak isteyen çocuk gibi veya intikam isteyen kînedar düşman gibi bahane mahane aramakla hilaf-ı şeriatla vücuda gelen ahvali ve sû'-i tefehhümden neş'et eden şübehatı sened tutmak, İslâmiyete leke getirmek pek büyük insafsızlıktır. Zira bir müslimin herbir sıfatı İslâmiyetten neş'et etmek lâzım gelmez.
+
+@@ 126 [başlık]
+Sekizinci Mukaddeme
+
+@@ 127
+Temhid:
+
+@@ 128
+Şu gelen uzun mukaddemeden usanma. Zira nihayeti, nihayet derecede mühimdir. Hem de şu gelen mukaddeme, her kemali mahveden ye'si öldürür. Ve herbir saadetin mayesi olan ümidi hayatlandırır. Ve mazi başkalara ve istikbal bize olacağına beşaret verir. Taksime razıyız. İşte mevzuu: Ebna-yı maziyle ebna-yı müstakbeli müvazene etmektir. Hem de mekatib-i âliyede elif ve bâ okunmuyor. Mahiyet-i ilim bir dahi olsa, suret-i tedrisi başkadır. Evet mazi denilen mekteb-i hissiyatla, istikbal denilen medrese-i efkâr bir tarzda değildir. Evvelâ: Ebna-yı maziden muradım, İslâmların gayrısından onuncu asırdan evvel olan kurûn-u vustâ ve ûlâdır. Amma millet-i İslâm, üçyüz seneye kadar mümtaz ve serfiraz ve beşyüz seneye kadar filcümle mazhar-ı kemaldir. Beşinci asırdan onikinci asra kadar ben maziyle tabir ederim, ondan sonra müstakbel derim. Bundan sonra malûmdur ki: İnsanda müdebbir-i galib, ya akıl veya basardır. Tabir-i diğer ile ya efkâr veya hissiyattır. Veyahut ya haktır veya kuvvettir. Veyahut ya hikmet veya hükûmettir. Veyahut ya müyulat-ı kalbiyedir veya temayülat-ı akliyedir. Veyahut ya heva veya hüdadır. Buna binaen görüyoruz ki: Ebna-yı mazinin bir derece safi olan ahlâk ve hâlis olan hissiyatları galebe çalarak gayr-ı münevver olan efkârlarını istihdam ederek şahsiyat ve ihtilafat meydanı aldı. Fakat ebna-yı müstakbelin bir derece münevver olan efkârları heves ve şehvetle muzlim olan hissiyatlarına galebe ederek emrine müsahhar eylediğinden, hukuk-u umumiyenin hükümferma olacağı muhakkak oldu. İnsaniyet bir derece tecelli etti. Beşaret veriyor ki: Asıl insaniyet-i kübra ⟦P36⟧ olan İslâmiyet, sema-i müstakbelde ve Asya'nın cinanı üzerinde bulutsuz güneş gibi pertev-efşan olacaktır.
+
+@@ 129
+Vakta ki mazi derelerinde hükümferma olan garaz ve husumet ve meyl-üt tefevvuku tevlid eden hissiyat ve müyulat ve kuvvet idi. O zamanın ehlini irşad için iknaiyat-ı hitabiye kâfi idi. Zira hissiyatı okşayan ve müyulata tesir ettiren, müddeayı müzeyyene ve şaşaalandırmak veyahut hâile veya kuvve-i belâgatla hayale me'nus kılmak, bürhanın yerini tutar idi. Fakat bizi onlara kıyas etmek, hareket-i ric'iyye ile o zamanın köşelerine sokmak demektir. Herbir zamanın bir hükmü var. Biz delil isteriz, tasvir-i müddea ile aldanmayız.
+
+@@ 130
+Vakta ki hal sahrasında istikbal dağlarına daima yağmur veren hakaik-i hikmetin maden-i tebahhuratı efkâr ve akıl ve hak ve hikmet olduklarından ve yeni tevellüde başlayan meyl-i taharri-i hakikat ve aşk-ı hak ve menfaat-ı umumiyeyi menfaat-ı şahsiyeye tercih ve meyl-i insaniyetkâraneyi intac eyleyen berahin-i katıadan başka isbat-ı müddea birşeyle olmaz... Biz ehl-i haliz, namzed-i istikbaliz. Tasvir ve tezyin-i müddea, zihnimizi işba' etmiyor. Bürhan isteriz.
+
+@@ 131
+Biraz da iki sultan hükmünde olan mazi ve istikbalin hasenat ve seyyiatlarını zikredelim. Mazi ülkesinde ekseriyetle hükümferma, kuvvet ve heva ve tabiat ve müyulat ve hissiyat olduğundan; seyyiatından biri, herbir emirde, -velev filcümle olsun- istibdad ve tahakküm var idi. Hem de meslek-i gayra husumete, kendi mesleğine iltizam ve muhabbetten daha ziyade ihtimam olunur idi. Hem de bir şahsa husumetin, başkasının muhabbeti suretinde ⟦P37⟧ tezahürü idi. Hem de keşf-i hakikata mani olan iltizam ve taassub ve tarafdarlığın müdahaleleri idi.
+
+@@ 132
+Hasıl-ı kelâm: Müyulat muhtelife olduklarından tarafdarlık hissi, herşeye parmak vurmak ile ihtilafatla ihtilâl çıkarıldığından, hakikat ise kaçıp gizlenirdi. Hem de istibdad-ı hissiyatın seyyielerindendir ki: Mesalik ve mezahibi ikame edecek, galiben taassub veya tadlil-i gayr veya safsata idi. Halbuki üçü de nazar-ı şeriatta mezmum ve uhuvvet-i İslâmiyeye ve nisbet-i hemcinsiyeye ve teavün-ü fıtrîye münafîdir. Hattâ o derece oluyor; bunlardan biri taassub ve safsatasını terkederek nâsın icma' ve tevatürünü tasdik ettiği gibi, birden mezheb ve mesleğini tebdil etmeye muztar kalıyor. Halbuki taassub yerinde hak ve safsata yerinde bürhan ve tadlil-i gayr yerinde tevfik ve tatbik ve istişare ederse, dünya birleşse hak olan mezheb ve mesleğini bir parça tebdil edemez. Nasılki zaman-ı saadette ve selef-i sâlihîn zamanlarında hükümferma hak ve bürhan ve akıl ve meşveret olduklarından, şükûk ve şübehatın hükümleri olmaz idi. Kezalik görüyoruz ki: Fennin himmetiyle, zaman-ı halde filcümle, inşâallah istikbalde bitamamihi hükümferma kuvvete bedel hak ve safsataya bedel bürhan ve tab'a bedel akıl ve hevaya bedel hüda ve taassuba bedel metanet ve garaza bedel hamiyet ve müyulat-ı nefsaniyeye bedel temayülat-ı ukûl ve hissiyata bedel efkâr olacaklardır; karn-ı evvel ve sâni ve sâlis'teki gibi ve beşinci karn'a kadar filcümle olduğu gibi. Beşinci asırdan şimdiye kadar kuvvet hakkı mağlub eylemiş idi.
+
+@@ 133
+Saltanat-ı efkârın icra-yı hasenesindendir ki: Hakaik-i İslâmiyetin güneşi, evham ve hayalât bulutlarından kurtulmuş, ⟦P38⟧ her yeri tenvire başlamıştır. Hattâ dinsizlik bataklığında taaffün eden adamlar dahi o ziya ile istifadeye başlamıştırlar. Hem de meşveret-i efkârın mehasinindendir ki: Makasıd ve mesalik, bürhan-ı katı' üzerine teessüs ve her kemale mümidd olan hakk-ı sabit ile hakaiki rabteylemesidir. Bunun neticesi; bâtıl, hak suretini giymekle efkârı aldatmaz.
+
+@@ 134
+Ey ihvan-ı müslimîn!.. Hal, lisan-ı hal ile bize beşaret veriyor ki: Sırr-ı ⟦A1: قَدْ جَاءَ الْحَقُّ وَ زَهَقَ الْبَاطِلُ⟧ boynunu kaldırmış, el ile istikbale işaret edip, yüksek ses ile ilân ediyor ki: Dehre ve tabayi'-i beşere, damen-i kıyamete kadar hâkim olacak, yalnız âlem-i kevnde adalet-i ezeliyenin tecelli ve timsali olan hakikat-ı İslâmiyettir ki, asıl insaniyet-i kübra denilen şey odur.
+
+@@ 135
+İnsaniyet-i suğra denilen mehasin-i medeniyet, onun mukaddemesidir. Görülmüyor mu ki: Telahuktan neş'et eden tenevvür-ü efkâr ile toprağa benzeyen evham ve hayalâtı hakaik-i İslâmiyenin omuzu üzerinden hafifleştirmiştir. Bu hal gösteriyor ki: Nücum-u sema-yı hidayet olan o hakaik tamamen inkişaf ve tele'lü' ve lem'a-nisar olacaktır.
+
+@@ 136
+⟦A1: عَلٰى رَغْمِ اُنُوفِ الْاَعْدَاءِ⟧ [Meali: Düşmanların engellemelerine rağmen.]
+
+@@ 137
+Eğer istersen istikbal içine gir, bak! Hakikatlerin meydanında hikmetin taht-ı nezaret ve murakabesinde teslis içinde tevhidi arayanlar, safsata ederek asıl tevhid-i mahz ve itikad-ı kâmil ve akl-ı selim kabul ettiği akide-i hak ile mücehhez ve seyf-i bürhan ile mütekallid olanlarla mübareze ve muharebe ederse; nasıl birden mağlub ve münhezim oluyor...
+
+@@ 138
+Kur'an'ın üslûb-u hakîmanesine yemin ederim ki: Nasara'yı ve emsalini havalandırarak dalalet derelerine atan, yalnız aklı azl ve bürhanı tard ve ruhbanı taklid etmektir. Hem de İslâmiyeti daima tecelli ve inbisat-ı efkâr nisbetinde hakaiki inkişaf ettiren, yalnız İslâmiyetin hakikat üzerinde olan teessüs ve bürhan ile takallüdü ve akıl ile meşvereti ve taht-ı hakikat üstünde bulunması ve ezelden ebede müteselsil olan hikmetin desatirine mutabakat ve muhakâtıdır. Acaba görülmüyor: Âyâtın ekser fevatih ve havatiminde nev'-i beşeri vicdana havale ve aklın istişaresine hamlettiriyor. Diyor:
+
+@@ 139
+⟦A1: اَفَلَا يَنْظُرُونَ⟧ [Meali: "Bakmazlar mı?" Gàşiye Sûresi, 88:17.] ve ⟦A2: فَانْظُرُوا⟧ ve ⟦A3: اَفَلَا يَتَدَبَّرُونَ⟧ [Meali: "Gereği gibi düşünmezler mi?" Nisâ Sûresi, 4:82.] ve ⟦A4: اَفَلَا يَتَذَكَّرُونَ⟧ [Meali: "Tefekkür etmez misiniz?" Enâm Sûresi, 6:50.] ve ⟦A5: تَفَكَّرُوا⟧ ve ⟦A6: مَا يَشْعُرُونَ⟧ [Meali: "Farkında değiller." Bakara Sûresi, 2:9; Âl-i İmrân Sûresi, 3:69; Enâm Sûresi, 6:26, 123; Nahl Sûresi, 16:2.] ve ⟦A7: يَعْقِلُونَ⟧ [Meali: "Aklını kullanıyorlar." Bakara Sûresi, 2:164; Rad Sûresi, 13:4; Nahl Sûresi, 16:12, 67; Hac Sûresi, 22:46; Furkân Sûresi, 25:44; Ankebût Sûresi, 29:35; Rum Sûresi, 30:24, 28; Câsiye Sûresi, 45:5.] ve ⟦A8: مَايَعْقِلُونَ⟧ ve ⟦A9: يَعْلَمُونَ⟧ [Meali: Onlar bilirler.] ve
+
+@@ 140
+⟦A1: فَاعْتَبِرُوا يَٓا اُولِى الْاَلْبَابِ⟧ [Meali: "Bundan ibret alın, ey akıl sahipleri!" bk. Haşir Sûresi, 59:2.]
+
+@@ 141
+Ben dahi derim:
+
+== 142 (tekrar; ÇEVRİLMEYECEK) فَاعْتَبِرُوا يَٓا اُولِى الْاَلْبَابِ 
+
+== 143 (tekrar; ÇEVRİLMEYECEK) Hâtime
+   → 結び
+
+== 144 (tekrar; ÇEVRİLMEYECEK) فَاعْتَبِرُوا يَٓا اُولِى الْاَلْبَابِ 
+
+@@ 145
+Zahirden ubûr ediniz! Hakikat sizi bekliyor. Fakat gördüğünüz vakit incitmeyiniz. Esah ve lâzım...
+
+@@ 147 [başlık]
+Dokuzuncu Mukaddeme
+
+@@ 148
+Ukûl-ü selime yanında muhakkaktır ki: Hilkatte hayır asıl, şer ise tebaîdir. Hayır küllî, şer cüz'îdir. Şöyle görünüyor ki: Âlemin herbir nev'ine dair bir fen teşekkül etmiş ve etmektedir. Fen ise, kavaid-i külliyeden ibarettir. Külliyet-i kaide ise, o nev'de olan hüsn-ü intizamına keşşaftır. Demek cemi' fünun, hüsn-ü intizama birer şahid-i sadıktır. Evet külliyet intizama delildir. Zira birşeyde intizam olmazsa, hüküm külliyetiyle cereyan edemez. Çok istisnaâtıyla perişan oluyor. Bu şahidleri tezkiye eden, nazar-ı hikmetle istikra-i tâmmdır. Fakat bazan intizam görülmüyor. Çünki dairesi, ufk-u nazardan daha geniş, tamamen tasavvur ve ihata olunmadığı için, nizamın tasvir-i bîmisali kendini gösteremiyor. Binaenaleyh umum fünunun şehadetleriyle ve nazar-ı hikmetten neş'et eden istikra-i tâmmın tasdikıyla sabittir ki: Hilkat-i âlemde maksud-u bizzât ve galib-i mutlak, yalnız hüsün ve hayr ve hak ve kemaldir. Amma şer ve kubh ve bâtıl ise; tebaiye ve mağlube ve mağmuredirler. Eğer çendan savlet etseler de muvakkattır. Hem de sabittir ki: Ekrem-i halk benî-Âdemdir. İstidadı ve san'atı buna şahiddir. Hem de benî-Âdemin en eşrefi, ehl-i hak ve hakikat olan doğru Müslümanlardır. Hakaik-i İslâmiyet buna şehadet ettiği gibi istikbalin vukuatı da tasdik edecektir. Hem de sabittir ki: Ekmel-i küll Muhammed'dir (Aleyhissalâtü Vesselâm). Mu'cizatı ve ahlâk-ı kâmilesi şehadet ettiği gibi, muhakkikîn-i nev'-i beşer de tasdik ederler. Hattâ a'dası da teslim ediyorlar ve etmeye mecburdurlar.
+
+@@ 149
+Vakta ki bu böyle, şu şöyle ve o öyledir. Acaba nev'-i beşer şekavetiyle o fünunların şehadetini cerh ve istikra-i ⟦P41⟧ tâmmı nakz ve ibtal ve meşiet-i İlahiyesinin karşısında temerrüd, taannüde muktedir olacak mıdır? Kellâ, muktedir olmaz ve olamaz. Âdil ve Hakîm-i Mutlak'ın Rahman ve Rahîm ismine kasem ederim: Nev'-i beşer, şer ve kubh ve bâtılı, zahmetsiz yani (biselâmet-il emr) ile hazmedemeyecektir. Hem de hikmet-i İlahiye müsaade etmeyecektir.
+
+@@ 150
+Evet hukuk-u umumiye-i kâinata cinayet eden afvolunmaz, râh-ı adem verilmez. Evet binler sene şerrin galebesi yalnız bu dünyada en ekall bin sene mağlubiyet-i mutlaka ile netice verecektir. Âlem-i uhrada hayır, şerri i'dam-ı ebedî ile mahkûm edecektir. Yoksa âlemin muntazama ve mükemmele ve evamir-i İlahiyeye mutia olan sair enva' ve ecnas; bu perişan ve şekavetçi olan nev'-i beşeri kendileri içinde kabul etmeyerek, hukuk-u vücuddan ıskat ve zulmethane-i ademe nefy ve vazife-i hilkatten tardetmek, iktiza ve arz-ı hal edeceklerdir. Bu ise bütün istidadat-ı beşeriyeyi ve âlemde saltanat sürmek ve âhirette saadet-i ebediyeye mazhar olmak için mücehhez edilen kabiliyatı ve müyulatı abes ve beyhude olmaklığı istilzam eder. Abes ise istikra-i tâmma münakız olduğu gibi Sâni'-i Hakîm'in hikmetine dahi muarız ve Nebiyy-i Sadık'ın hükmüne de muhaliftir. Evet istikbal bu davaların bir kısmını tasfiye edecektir. Fakat tamam tasfiyesi ise âhirette görülecektir. Şöyle: Eşhastan kat'-ı nazar, nev'î ve umumî hüsn ve hakkın meydan-ı galebesi istikbaldir. Biz ölsek, milletimiz bâkidir. Kırk sene ile razı değiliz. En ekall bin sene galebeyi isteriz. Lâkin hem şahsî, hem umumî, hem cüz'î, hem küllî olan hüsn, hak ve hayır ve kemalin meydan-ı galebesi ve mahkeme-i kübrası; ve beşeri, sair ihvanı olan kâinat-ı ⟦P42⟧ muntazama gibi tanzim ve istidadıyla mütenasib tecziye ve mükâfat veren, yalnız dâr-ı âhirettir. Zira onda hak ve adalet-i mahza tecelli edecektir. Evet bu dar dünya, beşerin cevherinde mündemiç olan istidadat-ı gayr-ı mahdude ve ebed için mahluk olan müyulat ve arzularının sünbüllenmesine müsaid değildir. Beslemek ve terbiye için başka âleme gönderilecektir. İnsanın cevheri büyüktür, mahiyeti âliyedir, cinayeti dahi azîmdir. İntizamı da mühimdir, sair kâinata benzemez; intizamsız olamaz. Evet ebede namzed olan büyüktür; mühmel kalamaz, abes olamaz. Fena-i mutlak ile mahkûm olamaz. Adem-i sırfa kaçamaz. Cehennem ağzını, Cennet dahi ağuş-u nazendaranesini açıp bekliyorlar.
+
+== 151 (tekrar; ÇEVRİLMEYECEK) Hâtime
+   → 結び
+
+@@ 152
+İslâm'ın ve Asya'nın istikbali, uzaktan gayet parlak görünüyor. Çünki Asya'nın hâkim-i evvel ve âhiri olan İslâmiyetin galebesi için dört-beş mukavemet-sûz kuvvetler ittifak ve ittihad etmektedirler.
+
+@@ 153
+Birinci Kuvvet:
+
+@@ 154
+Maarif ve medeniyet ile mücehhez olan İslâmiyetin kuvvet-i hakikiyesidir.
+
+== 155 (tekrar; ÇEVRİLMEYECEK) İkincisi:
+   → 第二は、
+
+@@ 156
+Tekemmül-ü mebadi ve vesaitle mücehhez olan ihtiyac-ı şediddir.
+
+== 157 (tekrar; ÇEVRİLMEYECEK) Üçüncüsü:
+   → 第三は、
+
+@@ 158
+Asya'yı gayet sefalette, başka yerleri nihayet refahette görmekten neş'et eden tenebbüh-ü tâm ve teyakkuz-u kâmil ile mücehhez olan gıbta ve rekabet ve kin-i muzmerdir.
+
+== 159 (tekrar; ÇEVRİLMEYECEK) Dördüncüsü:
+   → 第四は、
+
+@@ 160
+Ehl-i tevhidin düsturu olan tevhid-i kelime ve zeminin hâsiyeti olan itidal ve ta'dil-i mizac ve zamanın ziyası olan tenevvür-ü ezhan ve medeniyetin kanunu ⟦P43⟧ olan telahuk-u efkâr ve bedeviyetin lâzımı olan selâmet-i fıtrat ve zaruretin semeresi olan hafiflik ve cür'et-i teşebbüs ile mücehhez olan istidad-ı fıtrîdir.
+
+== 161 (tekrar; ÇEVRİLMEYECEK) Beşincisi:
+   → 第五は、
+
+@@ 162
+Bu zamanda maddeten terakkiye mütevakkıf olan i'la-yı kelimetullah; İslâmiyetin emriyle ve zamanın ilcaatıyla ve fakr-ı şedidin icbarı ile ve her arzuyu öldüren ye'sin ölmesiyle hayat bulan ümid ile mücehhez olan arzu-yu medeniyet ve meyl-i teceddüddür. Ve bu kuvvetlere yardım etmek için ecanib içine ihtilâl veren ve medeniyetleri ihtiyarlandıran mesavi-i medeniyetin mehasinine galebesidir. Ve sa'yin sefahete adem-i kifayetidir. Bunun iki sebebi vardır:
+
+== 163 (tekrar; ÇEVRİLMEYECEK) Birincisi:
+   → 第一は、
+
+@@ 164
+Din ve fazileti düstur-u medeniyet etmemeklikten neş'et eden müsaade-i sefahet ve muvafakat-ı şehvet-i nefistir.
+
+== 165 (tekrar; ÇEVRİLMEYECEK) İkincisi:
+   → 第二は、
+
+@@ 166
+Hubb-üş şehevat ve diyanetsizliğin neticesi olan merhametsizlikten neş'et eden maişetteki müdhiş müsavatsızlıktır. Evet şu diyanetsizlik Avrupa medeniyetinin içyüzünü öyle karıştırmış ki; o kadar fırak-ı fesadiyeyi ve ihtilâliyeyi tevlid etmiş. Farazâ habl-ül metin-i İslâmiye ve sedd-i Zülkarneyn gibi şeriat-ı garranın hakikatına iltica ve tahassun edilmezse, bu fırak-ı fesadiye, onların âlem-i medeniyetlerini zîr ü zeber edeceklerdir. Nasılki şimdiden tehdid ediyorlar.
+
+@@ 167
+Acaba hakikat-ı İslâmiyenin binler mesailinden yalnız zekat mes'elesi, düstur-u medeniyet ve muavenet olursa, bu belaya ve yılanın yuvası olan maişetteki müdhiş müsavatsızlığa deva-i şâfî olmayacak mıdır? Evet en mükemmel ve bozulmaz bir deva olacaktır.
+
+== 168 (tekrar; ÇEVRİLMEYECEK) Eğer denilse:
+   → もし、次のように言われるならば――
+
+@@ 169
+Şimdiye kadar Avrupa'yı galib ettiren sebeb, bundan sonra neden etmesin?
+
+== 170 (tekrar; ÇEVRİLMEYECEK) Cevab:
+   → 答：
+
+@@ 171
+Bu kitabın mukaddemesini mütalaa et. Sonra buna da dikkat et. Sebeb-i terakkisi, herşeyi geç almak ve geç de bırakmak ve metanet etmek şe'ninde olan bürudet-i memleket ve mekân ve meskenin darlığı ve sâkinlerin kesretinden neş'et eden fikr-i marifet ve arzu-yu san'at ve deniz ve maden ve sair vesaitin müsaadesiyle hasıl olan teavün ve telahuk idi. Fakat şimdi tekemmül-ü vesait-i nakliye ile âlem bir şehr-i vâhid hükmüne geçtiği gibi, matbuat ve telgraf gibi vesait-i muhabere ve müdavele ile ehl-i dünya bir meclisin ehli hükmündedir. Velhasıl: Onların yükleri ağır, bizimki hafif olduğundan yetişip geçeceğiz. Eğer tevfik refik ola...
+
+@@ 172
+Hâtimenin Hâtimesi
+
+@@ 173
+Asya'nın bahtını, İslâmiyetin taliini açacak yalnız meşrutiyet ve hürriyettir. Fakat şeriat-ı garranın terbiyesinde kalmak şartıyla...
+
+== 174 (tekrar; ÇEVRİLMEYECEK) Tenbih:
+   → 警告
+
+@@ 175
+Mehasin-i medeniyet denilen emirler, şeriatın başka şekle çevrilmiş birer mes'elesidir...
+
+## Sonraki bağlam (çevrilmeyecek)
+Onuncu Mukaddeme
+Bir kelâmda, her fehme gelen şeylerde mütekellim muahaze olunmaz. Zira mesûk-u lehülkelâmdan başka mefhumlar irade ile deruhde eder. İrade etmezse, itab olunmaz. Fakat garaz ve maksada mutlaka zâmindir. Fenn-i beyanda mukarrerdir: Sıdk ve kizb, mütekellimin kasd ve garazının arkasında gidiyorlar. De

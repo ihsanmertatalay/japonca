@@ -220,6 +220,19 @@ kafi → すべてを満ち足らわせ給う御方  ※esmâ
 istiyak → 慕情
 divan → 詩集（ディーワーン）  ※şiir
 darulfunun → 大学（ダーリュルフュヌーン）
+istida → 請願書
+nazar → まなざし（ナザル）
+serasker → 総司令官
+haber → 述語（ハバル）  ※nahiv
+helal → 合法（ハラール）
+benlik → 「我」の意識
+terakki → 上昇  ※belâgat, tedelli zıddı
+marife → 定形（マアリファ）
+bismark → ビスマルク
+luzum → 必然の結びつき  ※mantık
+esas → 事件番号  ※numarası
+karar → 判決番号  ※numarası
+takib → 間を置かずに続くこと（タアキーブ）  ※fâ-i takibiye
 
 ## Önceki bağlam (çevrilmeyecek)
 Dördüncüsü: Senin mektubunda benim istirahatimi ve eğer iktidarım olsa, benim Şam ve Hicaz tarafına gitmeme dair sizin hükûmet-i hazıraya müracaat maddesi ise:
@@ -333,20 +346,29 @@ Umum kardeşlerimize birer birer selâm ve gelecek Leyle-i Kadir herbir Nurcu ha
 == 3055 (tekrar; ÇEVRİLMEYECEK) Aziz, sıddık kardeşlerim!
    → 親愛なる、誠実なる兄弟たちよ！
 
-== 3056 (sonra çevrilecek, ATLA) Evvelâ: Leyle-i Kadir'de kalbe gelen pek uzun ve geniş bir hakikata pek kısaca bir işaret edeceğiz. Şöyle ki:…
+@@ 3056
+Evvelâ: Leyle-i Kadir'de kalbe gelen pek uzun ve geniş bir hakikata pek kısaca bir işaret edeceğiz. Şöyle ki:
+~~ BENZER stgayb:00015
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “Leyle-i Kadir'de kalbe gelen pek … bir işaret edeceğiz. Şöyle ki:”
+~~ MEVCUT ÇEVİRİSİ: 御稜威の夜に心に到来した、きわめて長く広い一つの真理について、ごく手短に、一つの示唆をすることにする。それはこうである。
 
 @@ 3057
 Nev'-i beşer bu son harb-i umumînin eşedd-i zulüm ve istibdadı ile ve merhametsiz tahribatı ile ve bir düşmanın yüzünden yüzer masumu perişan etmesiyle ve mağlubların dehşetli me'yusiyetleriyle ve galiblerin dehşetli telaş ve hâkimiyetlerini muhafaza ve büyük tahribatlarını tamir edememelerinden gelen dehşetli vicdan azablarıyla ve dünya hayatının bütün bütün fâni ve muvakkat olması ve medeniyet fantaziyelerinin aldatıcı ve uyutucu olması umuma görünmesiyle ve fıtrat-ı beşeriyedeki yüksek istidadatın, mahiyet-i insaniyesinin umumî bir surette dehşetli yaralanmasıyla ve ebedperest hissiyat-ı bâkiye ve fıtrî aşk-ı insaniyenin heyecan içinde uyanmasıyla ve gaflet ve dalaletin, en sert, sağır olan tabiatın, Kur'anın elmas kılıncı altında parçalanmasıyla ve gaflet ve dalaletin en boğucu, aldatıcı en geniş perdesi olan siyasetin rûy-i zeminde pek çirkin, pek gaddarane hakikî sureti görünmesiyle ve elbette hiçbir şübhe yok ki: Şimalde, garbda, Amerika'da emareleri göründüğüne binaen nev'-i beşerin maşuk-u mecazîsi olan hayat-ı dünyeviyesi böyle çirkin ve geçici olmasından, fıtrat-ı beşerin hakikî sevdiği ve aradığı hayat-ı bâkiyeyi bütün kuvvetiyle arayacak. Ve elbette hiç şübhe yok ki: Bin üçyüzaltmış senede, her asırda üçyüzelli ⟦P517⟧ milyon şakirdi bulunan ve her hükmüne ve davasına milyonlar ehl-i hakikat tasdik ile imza basan ve her dakikada milyonlar hâfızların kalbinde kudsiyet ile bulunup lisanlarıyla beşere ders veren ve hiçbir kitabda emsali bulunmayan bir tarzda, beşer için hayat-ı bâkiyeyi ve saadet-i ebediyeyi müjde verip bütün beşerin yaralarını tedavi eden Kur'an-ı Mu'ciz-ül Beyan'ın şiddetli, kuvvetli ve tekrarlı binler âyâtıyla, belki sarihan ve işareten onbinler defa dava edip haber verip sarsılmaz kat'î deliller ile, şübhe getirmez hadsiz hüccetlerle hayat-ı bâkiyeyi kat'iyyetle müjde ve saadet-i ebediyeyi ders vermesi, elbette nev'-i beşer, bütün bütün aklını kaybetmezse ve maddî ve manevî bir kıyamet başlarında kopmazsa; İsveç, Norveç, Finlandiya ve İngiltere'nin Kur'anı kabule çalışan meşhur hatibleri ve din-i hakkı arayan Amerika'nın çok ehemmiyetli dinî cem'iyeti gibi rûy-i zeminin kıt'aları ve hükûmetleri Kur'an-ı Mu'ciz-ül Beyan'ı arayacaklar ve hakikatlerini anladıktan sonra bütün ruh u canlarıyla sarılacaklar. Çünki bu hakikat noktasında kat'iyyen Kur'anın misli yoktur ve olamaz ve hiçbir şey bu mu'cize-i ekberin yerini tutamaz.
-~~ BENZER sozler:00833
-~~ KAYNAK FARKLARI (benzer → bu): “eşedd-i” → “”; “tek” → “”; “olduğu” → “olması”; “ve” → “”; “” → “ebedperest hissiyat-ı bâkiye ve fıtrî aşk-ı insaniyenin heyecan içinde uyanmasıyla ve”; “” → “en”; “ve” → “”; “siyaset-i” → “siyasetin”; “zeminin” → “zeminde”; “elbette” → “”; “hiç” → “hiçbir”; “dünyeviye,” → “dünyeviyesi”; “” → “ve”; “veren ve” → “verip”; “veren ve” → “verip”; “delillerle,” → “deliller ile,”; “hüccetleriyle” → “hüccetlerle”; “” → “ve”; “veya” → “ve”; “başlarına” → “başlarında”; “kabul etmeğe” → “kabule”; “Amerika'nın” → “”; “” → “Amerika'nın çok”; “” → “dinî”; “geniş” → “”; “büyük” → “”
-~~ MEVCUT ÇEVİRİSİ: 人類は、今次の世界大戦の、極度の不正と極度の専制とにより、その無慈悲な破壊により、ただ一人の敵のために幾百もの罪なき人々を悲惨に陥れたことにより、敗者たちの恐るべき絶望により、勝者たちの、恐るべき焦燥と、その統治を守ることができず、その大いなる破壊を償うことができないことから来る恐るべき良心の責め苦とにより、また、現世の生がまったくはかなく一時のものであり、文明の華美が人を欺き眠らせるものであることが、万人の目に明らかになったことにより、人間の天性にある高い素質と、人間の本質とが、全般にわたって恐るべき傷を負ったことにより、無自覚と迷誤とが、そして硬く耳の聞こえぬ自然が、クルアーンのダイヤモンドの剣のもとに打ち砕かれたことにより、さらに、無自覚と迷誤との、最も息を詰まらせ、人を欺く、最も広い帳である地表の政治の、まことに醜く、まことに残酷な、その真の姿が露わになったことにより、もはや断じて断じて、いささかの疑いもない。すなわち、北方に、西方に、アメリカに、その徴が現れていることからすれば、人類の仮初めの恋人である現世の生が、これほどまでに醜く過ぎ去りゆくものであるがゆえに、人類は、人間の天性が真に愛し、探し求めている永続する生を、その全力をもって探し求めるであろう。そしてまた、断じていささかの疑いもないことがある。千三百六十年にわたり、各世紀に三億五千万の学徒をもち、その規定と主張との一つひとつに、幾百万の真理の徒が承認をもって署名を押し、一分ごとに、幾百万の暗誦者（ハーフィズ）たちの心の中に聖性をもって宿り、その舌を通して人類に教えを授け、いかなる書物にも類例のない仕方で、人類に永続する生と永遠の幸福との吉報を告げ、全人類の傷を癒す、奇跡の語りなるクルアーンが、その激しく、力強く、繰り返される幾千もの御言葉によって、それどころか、明示的に、また示唆的に、幾万回となく主張し、告げ知らせている。そして、揺るぎなき確固たる証拠と、疑いの余地なき限りない明証とをもって、永続する生の吉報を確かさをもって告げ、永遠の幸福を教えているのである。それゆえに、人類が、⟦P155⟧まったくその理性を失うのでないかぎり、また、物質的な、あるいは精神的な終末（キヤーマ）が彼らの頭上に襲いかかるのでないかぎり、必ずや、クルアーンを受け入れようと努めているスウェーデン、ノルウェー、フィンランド、そしてイギリスの名高い説教者たちや、真の教えを探し求めるアメリカの重要な団体のように、地表の広大な諸大陸も、大いなる諸政府も、奇跡の語りなるクルアーンを探し求め、その諸真理を理解したのち、魂と命のすべてをもって、それにすがりつくであろう。なぜなら、この真理の点において、クルアーンに並ぶものは断じてなく、また、あり得ず、いかなるものも、この最大の奇跡の代わりを務めることはできないからである。
+~~ BENZER stgayb:00016
+~~ KAYNAK FARKLARI (benzer → bu): “istibdad” → “istibdadı”; “tahribat” → “tahribatı”; “elbette” → “”; “dünyeviye” → “dünyeviyesi”; “fıtraten” → “fıtrat-ı”; “delillerle,” → “deliller ile,”; “Kur'anın kabulüne” → “Kur'anı kabule”; “” → “dinî”
+~~ MEVCUT ÇEVİRİSİ: 人類は、今次の世界大戦の、極度の不正と専制とにより、その無慈悲な破壊により、一人の敵のために幾百もの罪なき人々を悲惨に陥れたことにより、敗者たちの恐るべき絶望により、勝者たちの、恐るべき焦燥と、その統治を守ることができず、その大いなる破壊を償うことができないことから来る恐るべき良心の責め苦とにより、また、現世の生がまったくはかなく一時のものであり、文明の華美が人を欺き眠らせるものであることが、万人の目に明らかになったことにより、人間の天性にある高い素質と、人間の本質とが、全般にわたって恐るべき傷を負ったことにより、永遠を恋い慕う、永続を求める感情と、天性にそなわる人間の愛とが、高ぶりのうちに目覚めたことにより、無自覚と迷誤とが、そして最も硬く耳の聞こえぬ自然が、クルアーンのダイヤモンドの剣のもとに打ち砕かれたことにより、さらに、無自覚と迷誤との、最も息を詰まらせ、人を欺く、最も広い帳である政治の、地表における、まことに醜く、まことに残酷な、その真の姿が露わになったことにより、もはや断じて断じて、いささかの疑いもない。すなわち、北方に、西方に、アメリカに、⟦P7⟧その徴が現れていることからすれば、人類の仮初めの恋人である現世の生が、これほどまでに醜く過ぎ去りゆくものであるがゆえに、人類は、人間がその天性において真に愛し、探し求めている永続する生を、その全力をもって探し求めるであろう。そしてまた、断じていささかの疑いもないことがある。千三百六十年にわたり、各世紀に三億五千万の学徒をもち、その規定と主張との一つひとつに、幾百万の真理の徒が承認をもって署名を押し、一分ごとに、幾百万の暗誦者（ハーフィズ）たちの心の中に聖性をもって宿り、その舌を通して人類に教えを授け、いかなる書物にも類例のない仕方で、人類に永続する生と永遠の幸福との吉報を告げ、全人類の傷を癒す、奇跡の語りなるクルアーンが、その激しく、力強く、繰り返される幾千もの御言葉によって、それどころか、明示的に、また示唆的に、幾万回となく主張し、告げ知らせている。そして、揺るぎなき確固たる証拠と、疑いの余地なき限りない明証とをもって、永続する生の吉報を確かさをもって告げ、永遠の幸福を教えているのである。それゆえに、人類が、まったくその理性を失うのでないかぎり、また、物質的な、そして精神的な終末（キヤーマ）が彼らの頭上に襲いかかるのでないかぎり、必ずや、クルアーンが受け入れられるよう努めているスウェーデン、ノルウェー、フィンランド、そしてイギリスの名高い説教者たちや、真の教えを探し求めるアメリカのきわめて重要な団体のように、地表の諸大陸も、諸政府も、奇跡の語りなるクルアーンを探し求め、その諸真理を理解したのち、魂と命のすべてをもって、それにすがりつくであろう。なぜなら、この真理の点において、クルアーンに並ぶものは断じてなく、また、あり得ず、いかなるものも、この最大の奇跡の代わりを務めることはできないからである。
 
 @@ 3058
 Sâniyen: Madem Risale-i Nur o mu'cize-i kübranın elinde bir elmas kılınç hükmünde hizmetini göstermiş ve en muannid düşmanları teslime mecbur etmiş. Hem kalbi, hem ruhu, hattâ hissiyatı tam tenvir edecek ve ilâçlarını verecek bir tarzda hazine-i Kur'aniyenin dellâllığını yapan ve ondan başka me'haz ve mercii olmayan bir mu'cize-i maneviyesi bulunan Risale-i Nur o vazifeyi yapıyor ve aleyhinde dehşetli propagandalar ve gayet muannid zındıklara tam galebe çalmış ve dalaletin en kalın ve boğucu ve geniş daire-i âfâkında ve fennin en geniş perdelerinde Asâ-yı Musa'daki Meyve'nin Altıncı Mes'elesi ve Birinci ve İkinci, Üçüncü ve Sekizinci Hüccetleriyle gayet parlak bir tarzda gafleti dağıtıp nur-u tevhidi göstermiş; elbette bizlere lâzım ve millete elzemdir ki; şimdi resmen izin verilen din tedrisatı için hususî dershaneler açılmasına ve izin verilmesine binaen, Nur şakirdleri mümkün olduğu kadar her yerde küçücük bir dershane-i Nuriye açmak lâzımdır. Gerçi herkes kendi kendine bir derece istifade eder, fakat herkes herbir mes'elesini tam anlamaz. Hem iman hakikatlarının izahı olduğu için; hem ilim, hem marifetullah, hem ibadettir. Eski medreselerde beş-on seneye mukabil, inşâallah Nur medreseleri ⟦P518⟧ beş-on haftada aynı neticeyi temin edecek ve yirmi senedir ediyor. Ve hem hükûmet ve millet ve vatan, hem hayat-ı dünyeviyesine ve siyasiyesine ve uhreviyesine pek çok faidesi bulunan bu Kur'an lemaatlarına ve dellâlı bulunan Risale-i Nur'a değil ilişmek, tamamıyla terviç ve neşrine çalışmaları elzemdir ki; geçen dehşetli günahlara keffaret ve gelecek müdhiş belalara ve anarşistliğe bir sed olabilsin.
-~~ BENZER sozler:00835
-~~ KAYNAK FARKLARI (benzer → bu): “bu” → “o”; “” → “en”; “düşmanlarını” → “düşmanları”; “hem” → “hattâ”; “me'hazı” → “me'haz”; “ve” → “”; “tam” → “”; “aleyhindeki” → “aleyhinde”; “propagandalara” → “propagandalar”; “en sert kuvvetli kal'ası olan tabiatı, Tabiat Risalesi'yle parça parça etmiş ve gafletin” → “”; “” → “ve”; “” → “ve”
-~~ bu birimde ortak kısım: “Madem Risale-i Nur o mu'cize-i … gafleti dağıtıp nur-u tevhidi göstermiş;”
-~~ MEVCUT ÇEVİRİSİ: 『リサーレイ・ヌール』が、この最大の奇跡の手にある一振りのダイヤモンドの剣として、その奉仕を示し、頑迷な敵たちをも降伏せざるを得なくさせたのである以上、心をも、魂をも、感情をも、十全に照らし、その薬を与える仕方で、クルアーンの宝庫の触れ役を務め、クルアーン以外に典拠も拠り所ももたず、しかも一つの精神的な奇跡をそなえたこの『リサーレイ・ヌール』は、その任務を十全に果たしているのである。そして、それに敵対する恐るべき宣伝と、きわめて頑迷な隠れたる背教者（ズィンディーク）たちとに完全に打ち勝ち、迷誤の最も堅く強固な砦である自然を、『自然の論考』によって粉々に打ち砕き、また、無自覚の最も厚く、息を詰まらせる、広大な外界の輪において、そして科学の最も広い諸々の帳のうちに、『ムーサーの杖』にある『果実の論考』の第六の問題と、第一、第二、第三、第八の明証とによって、まことに輝かしい仕方で無自覚を散らし、唯一性の信仰（タウヒード）の光を示したのである。
+~~ BENZER stgayb:00018
+~~ KAYNAK FARKLARI (benzer → bu): “propagandalara” → “propagandalar”; “en sert ve kuvvetli kal'ası olan tabiatı, "Tabiat Risalesi"yle parça parça etmiş ve gafletin” → “”; “” → “ve”; “” → “bir”
+~~ bu birimde ortak kısım: “Madem Risale-i Nur o mu'cize-i … izahı olduğu için; hem ilim,”
+~~ MEVCUT ÇEVİRİSİ: 『リサーレイ・ヌール』が、かの最大の奇跡の手にある一振りのダイヤモンドの剣として、その奉仕を示し、最も頑迷な敵たちをも降伏せざるを得なくさせたのである以上、心をも、魂をも、さらには感情までをも、十全に照らし、その薬を与える仕方で、クルアーンの宝庫の触れ役を務め、クルアーン以外に典拠も拠り所ももたず、しかも一つの精神的な奇跡をそなえたこの『リサーレイ・ヌール』は、その任務を果たしているのである。そして、それに敵対する恐るべき宣伝と、きわめて頑迷な隠れたる背教者（ズィンディーク）たちとに完全に打ち勝ち、迷誤の最も堅く強固な砦である自然を、『自然の論考』によって粉々に打ち砕き、また、無自覚の最も厚く、息を詰まらせる、広大な外界の輪において、そして科学の最も広い諸々の帳のうちに、『ムーサーの杖』にある『果実の論考』の第六の問題と、第一、第二、第三、第八の明証とによって、まことに輝かしい仕方で無自覚を散らし、唯一性の信仰（タウヒード）の光を示したのである。それゆえ、われらにとってまさしく必要であり、国民にとってはこの上なく必要なことがある。すなわち、今や公式に許された宗教教育のために、私設の教場を開くことが認められ、その許可が与えられているのであるから、ヌールの学徒たちは、できるかぎり至るところに、小さな⟦P8⟧ヌールの教場を開かねばならない。たしかに、誰でも、自分一人で、ある程度は益を得る。しかし、誰もが、その一つひとつの問題を余すところなく理解するわけではない。また、それは信仰（イーマーン）の諸真理の解き明かしであるから、学問でもあり、
+~~ BENZER stgayb:00019
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “hem ibadettir. Eski medreselerde beş-on … ve anarşistliğe bir sed olabilsin.”; benzer metinde ortak kısım: “hem ibadettir. Eski medreselerde beş-on … ve anarşistliğe bir sed olabilsin.”
+~~ MEVCUT ÇEVİRİSİ (yalnız ilgili bölge; %KOPYA tam metni getirir): 〔原注：もしある人が、すでに知っていて、学ぶ必要がないとしても、その人は崇拝行為（イバーダ）を必要とし、あるいは知（マアリファ）を切に慕い、あるいは御前にあるという自覚（フズール）を求める。それゆえ、これは万人に必要な教えなのである。〕知でもあり、崇拝行為でもある。昔のメドレセ（イスラーム学院）における五年、十年に代えて、ヌールのメドレセは、インシャーアッラー（アッラーの御心ならば）、五週、十週のうちに同じ成果をもたらすであろう。そしてこの二十年来、現にもたらしているのである。そしてまた、政府と国民と祖国とは、その現世の生にも、政治の営みにも、来世の生にも、きわめて多くの益をもたらす、クルアーンのこの閃耀と、その触れ役である『リサーレイ・ヌール』とに、手出しをするどころか、その普及と刊行とに全力を挙げて努めることが、この上なく必要である。それが、過ぎ去った恐るべき罪の数々の償い（カッファーラ）となり、来たるべきすさまじい災いと無政府主義とを防ぐ一つの堰となり得るように。
 
 @@ 3059
 Kardeşlerim! Merak etmeyiniz ve Nur'un fevkalâde perde altındaki fütuhatına kanaat ediniz. Şimdiye kadar hiçbir eserin böyle ağır şerait altında bu derece tesirli intişarını tarih göstermiyor. Hem tam serbestiyet verilmemesinin sebebi ve hikmeti: Nurların fevkalâde kuvvetinden korkuyorlar. Belki sarsıntı verecek diye, tam takdir ve kabul etmek ile beraber, şimdilik resmen intişarından telaş ettiklerini, Diyanet Reisi büyük reisle görüşmesinde haber alınmış. Eski gibi hücum yok, belki musalaha istiyorlar. Fakat Nurlar lehinde kuvvetli cereyanlar, inşâallah o telaşı iştiyakla resmen neşrine çevirecek. Hem çok enaniyetliler, eserlerini terviç etmek için, Nurların meydana çıkmalarına kıskanmak damarıyla tarafdar olmuyorlar.
@@ -398,6 +420,10 @@ Evvelâ: Umum Nurcuların mübarek bayramlarını ve hacc-ül ekberde bulunan Nu
 
 @@ 3077
 Sâniyen: İstanbul'da, Re'fet Bey'in ve Mustafa Oruc'un yazdıklarına göre, çok zaman İslâm ordusunu idare eden ve sonra dârülfünuna inkılab eden Harbiye Nezareti ve Bâb-ı Seraskerî, o muazzam binanın alnında ⟦A1: اِنَّا فَتَحْنَالَكَ فَتْحًا مُب۪ينًا ٭ وَ يَنْصُرَكَ اللّٰهُ نَصْرًا عَز۪يزًا⟧ [Meali: "Biz sana ap açık bir fetih yolu açtık. Ve Allah sana pek şerefli bir zaferle yardım etsin." Fetih Sûresi, 48:1, 3.] hatt-ı Kur'an ile o manidar Kur'an âyeti yazılmışken, sonra da mermer taşlarla üzeri kapatılıp o nurları gizlemişlerdi. Şimdi yeniden hatt-ı Kur'aniyeye bir nümune-i müsaade ve Risale-i Nur'un takib ettiği maksadına bir vesile ve Üniversite ileride bir Nur Medresesi olmasına bir işaret olduğu gibi, Denizli Nurcularından Ahmed'lerin meşhur âlim ve akılca ondokuzuncu asrın en büyüğü ve içtimaî feylesofların en ilerisi Bismark'ın eserinden aldıkları bir fıkrada, o yüksek Bismark eserinde diyor ki: Kur'anı her cihetle tedkik ettim, her kelimesinde büyük bir hikmet gördüm. Bunun misli ve beşeriyeti idare edecek hiçbir eser yoktur ve gelemez." Ve Peygamber'e hitaben der:
+~~ BENZER sualar:02357
+~~ KAYNAK FARKLARI (benzer → bu): “Nezareti'nin kapısındaki” → “Nezareti ve Bâb-ı Seraskerî, o muazzam binanın alnında”; “Kur'anînin üzeri” → “Kur'an ile o manidar Kur'an âyeti yazılmışken, sonra da”; “kapatılmışken meydana çıkarılması,” → “üzeri kapatılıp o nurları gizlemişlerdi.”; “Kur'anîye” → “Kur'aniyeye”; “üniversitenin” → “Üniversite ileride”
+~~ bu birimde ortak kısım: “dârülfünuna inkılab eden Harbiye Nezareti … ileride bir Nur Medresesi olmasına”; benzer metinde ortak kısım: “Dârülfünuna inkılab eden Harbiye Nezareti'nin … üniversitenin bir Nur Medresesi olmasına”
+~~ MEVCUT ÇEVİRİSİ: サイード・ヌルスィーの署名のある一通の手紙には、大学に転用された陸軍省の門にある、⟨Arapça⟩［「まことにわれらは、あなたに明らかな勝利を授けた」「そしてアッラーは、力強き助けをもってあなたを助け給うであろう」（勝利章48:1、3）］というクルアーンの文字の銘文が、大理石の板で覆い隠されていたのに、ふたたび現れ出たことが、今や改めてクルアーンの文字が許されることの一つの見本であり、『リサーレイ・ヌール』の追い求める目的への一つのよすがであり、大学が一つの『ヌール』のメドレセ（学院）となることへの示唆であるとして、示されている。
 
 @@ 3078
 "Yâ Muhammed! Sana muasır olamadığımdan çok müteessirim. Beşeriyet senin gibi mümtaz bir kudreti bir defa görmüş, bâdema göremeyecektir. Binaenaleyh, senin huzurunda kemal-i hürmetle eğilirim."
@@ -443,10 +469,6 @@ Siz hiç merak etmeyiniz... Bu yirmi sene yüzer tecrübe ile inayet-i İlahiye 
 
 @@ 3094
 Bu hâdisenin on vecihle kanunsuz olduğunu beyan ediyorum:
-~~ BENZER sualar:01891
-~~ KAYNAK FARKLARI (benzer → bu): yok
-~~ bu birimde ortak kısım: “hâdisenin on vecihle kanunsuz olduğunu … vecihle kanunsuz olduğunu beyan ediyorum:”; benzer metinde ortak kısım: “hâdisenin on vecihle kanunsuz olduğunu … vecihle kanunsuz olduğunu beyan ediyorum.]”
-~~ MEVCUT ÇEVİRİSİ: 〔デニズリでの無罪判決の後、三年のあいだ、私は隠遁し、政治とは何の関わりもなかった。それにもかかわらず、アフヨンの獄という結果をもたらしたこの新たな事件が、十の側面から不法であることを説き明かす。〕
 
 == 3095 (tekrar; ÇEVRİLMEYECEK) Birincisi:
    → 第一は、

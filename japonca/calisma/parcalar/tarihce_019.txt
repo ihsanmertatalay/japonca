@@ -2,10 +2,13 @@
 
 ## Terimler (bu parçada geçenler; bağlayıcı)
 cenab i hak → 至高なるアッラー  ※Cenab-ı Hak(k)
+sani → 造り主  ※Sâni' (masnu' = 御作品, san'at = 匠の技・御業)
 feyyaz i mutlak → 絶対的な恩恵の注ぎ手なる御方
 hafiz → 守護し給う御方  ※Allah'ın ismi Hafîz; hâfız (şahıs): クルアーン暗誦者; unvan 「ハーフズ・アリ」
+ferd → 無二なる御方（ファルド）  ※İsm-i Ferd
 kemal → 完全性  ※kemal-i intizam: 完全なる秩序; kemalât: 諸々の完成・完全性
 hakimiyet → 統治・主権
+azamet → 偉大さ
 hikmet → 叡智  ※felsefe/tabiî ilim manasında 哲学・学問; "hikmet-i beşeriye" 人間の哲学
 inayet → 恩顧
 rahmet → 慈悲
@@ -14,6 +17,7 @@ merhamet → 憐れみ
 ars i azam → 至大なる玉座（アルシュ）
 ars → 玉座（アルシュ）
 kuran i hakim → 英知に満ちたクルアーン
+kur an i mu ciz → 奇跡の語りなるクルアーン  ※Kur'an-ı Mu'ciz-ül Beyan
 kuran i azimussan → いと偉大なるクルアーン
 furkan → 識別の書（フルカーン）
 mucizat i ahmediye → アフマド（彼に祝福と平安あれ）の奇跡  ※(A.S.M.) kaynakta yoksa dua ibaresini ekleme
@@ -27,6 +31,7 @@ nubuvvet → 預言者性
 sahs i manevi → 精神的共同人格  ※bir şahıs hakkında 霊的人格
 sunnet → スンナ
 seriat → シャリーア（聖法）
+seair i islamiye → イスラームの標章
 ictihad → 独自の法解釈の努力（イジュティハード）
 namaz → 礼拝
 zekat → 浄財（ザカート）
@@ -51,8 +56,11 @@ iman → 信仰（イーマーン）  ※parantez yalnız ilk geçişte
 hakaik i imaniye → 信仰の諸真理
 hakikat → 真理  ※bir şeyin iç yüzü manasında 真実相・実相
 hakaik → 諸真理
+kufur → 不信仰
 munafik → 偽信者
+fisk → 背徳
 gaflet → 無自覚（ガフラ）  ※アッラーを忘れた状態
+sefahet → 放蕩
 zindik → 隠れたる背教者（ズィンディーク）
 dinsiz → 無宗教の  ※dinsizlik 無宗教
 berzah → 中間界（バルザフ）
@@ -69,6 +77,8 @@ fena → 消滅  ※kötü manasında 悪い; tasavvufta 滅却（ファナー�
 ebedi → 永遠の
 kainat → 万有  ※bağlama göre 宇宙
 alem → 世界
+devr → 循環と無限遡及  ※kelâm terimi devr ve teselsül
+mana yi isari → 示唆的意味
 yakin → 確信  ※mekân/zaman yakınlığına dikkat
 alevi → アレヴィー  ※soy manasında アリー家の
 nefs i emmare → 悪を命ずるナフス（ナフス・アンマーラ）
@@ -100,6 +110,7 @@ gavs → 救援者（ガウス）
 keramet → 聖者の奇瑞（カラーマ）
 kesf → 霊的開示（カシュフ）  ※fennî keşif: 発見
 muceddid → 革新者（ムジャッディド）
+makam i cifri → ジフルによる数値  ※makam-ı ebcedî: アブジャドによる数値
 ehl i iman → 信仰の徒
 ehl i ilim → 学識者
 ehl i dunya → 現世の徒
@@ -117,6 +128,7 @@ ustad → 師  ※hitapta わが師よ／師; Üstadımız われらの師
 sozler → 『言葉集』  ※tek söz: 第〜の言葉
 soz → 言葉  ※Yirminci Söz: 第二十の言葉
 mektub → 書簡  ※Yirminci Mektub: 第二十の書簡; sıradan mektup: 手紙
+lem a → 閃光  ※Otuzuncu Lem'a: 第三十の閃光
 ayet ul kubra → 『最大の徴』  ※âyet-i kübra 最大の徴; Âyet-ül Kürsî: 玉座の節
 zerre → 微粒子
 hizmet i imaniye → 信仰への奉仕
@@ -137,6 +149,8 @@ huseyin → フサイン  ※Türk şahıs: ヒュセイン
 isparta → ウスパルタ
 kastamonu → カスタモヌ
 istanbul → イスタンブル
+harb i umumi → 世界大戦  ※Birinci: 第一次世界大戦
+hurriyet → 自由  ※Hürriyetin ilanı/devri: 立憲自由（1908年）
 iddianame → 起訴状
 mudafaa → 弁明  ※müdafaat 諸弁明（法廷弁論）
 haps i munferid → 独房拘禁
@@ -202,24 +216,39 @@ iftikar → 欠乏
 riza → 満悦（リダー）  ※makam
 munasebet → 結びつき  ※kelimeler/harfler arası
 ism i hak → 「真理なる御方（ハック）」の御名
+seair → 標章  ※saltanat-ı rububiyetin
+sedde → 重子音の符号（シャッダ）
 itirazname → 異議申立書
 cemiyetcilik → 結社活動
+inkilab → 変転
 niyet → 意図（ニーヤ）
 haram → 禁じられたこと（ハラーム）
 nokta → 『ヌクタ（点）』  ※risale adı
 makam → 語りの場  ※belâgat
 fazl → 恵み
 mutekellim → 語り給う御方（ムタカッリム）  ※ism-i İlahî
+mefhum u muhalif → 反対の含意
 emanet → 信託  ※Ahzâb 72
 suret → 様相  ※Onuncu Söz'deki On İki Suret
 hodbin → 己れにのみ眼差しを向ける（者）  ※Hudabin karşıtı
 meyve → 『果実の論考』  ※Risalesi
 ism i nur → 「光（ヌール）」の御名
+kulliyet → 全体に及ぶこと  ※mantık
 heva → 我欲  ※nefis ve heva
 selamet → 健全さ  ※kelâmda
 medar → 根拠  ※Birinci Medar
 lillah → リッラー（アッラーのために）
 allame → 大学者（アッラーマ）
+rehber → 『青年の導き』  ※Gençlik Rehberi
+iffet → 貞潔
+haber → 述語（ハバル）  ※nahiv
+helal → 合法（ハラール）
+tahkik → 究明（タフキーク）  ※iman
+atif → 接続（アトフ）  ※nahiv
+esas → 事件番号  ※numarası
+takib → 間を置かずに続くこと（タアキーブ）  ※fâ-i takibiye
+saltanat → 王権（の実質）  ※mana-yı saltanat
+fetva → ファトワー（法的見解）
 
 ## Önceki bağlam (çevrilmeyecek)
 بِاسْمِه۪ سُبْحَانَهُ [Meali: Her türlü noksan sıfatlardan yüce olan Allahın adıyla.]
@@ -261,18 +290,7 @@ Aziz, sıddık, müdakkik, müstakim kardeşlerim!
 
 == 1956 (sonra çevrilecek, ATLA) لَا يَعْلَمُ الْغَيْبَ اِلَّا اللّٰهُ  sırrıyla ehl-i velayet, gaybî olan şeyleri bildirilmezse bilmezler. En büyük bir veli dahi, hasmının hakikî halini bilmedikleri için, haksız olarak mübareze etme…
 
-== 1957 (tekrar; ÇEVRİLMEYECEK) Çünki bu zamanda enaniyet çok ileri gitmiş. Herkes, kameti mikdarında bir buz parçası olan enaniyetini eritmeyip, bozmuyor; kendini mazur biliyor, ondan niza çı…
-
-== 1958 (sonra çevrilecek, ATLA) Malûm itiraz hâdisesi îma ediyor ki; ileride, meşrebini çok beğenen bazı zâtlar ve hodgâm bazı sofi-meşrebler ve nefs-i emmaresini tam öldürmeyen ve hubb-u câh vartasından kurtulmayan bazı ehl-i irşad…
-
-== 1959 (tekrar; ÇEVRİLMEYECEK) Fâş etmek hatırıma gelmeyen bir sırrı fâş etmeye mecbur oldum. Şöyle ki:
-
-== 1960 (sonra çevrilecek, ATLA) Risale-i Nur'un şahs-ı manevîsi ve o şahs-ı manevîyi temsil eden has şakirdlerinin şahs-ı manevîsi "Ferîd" makamına mazhar oldukları için, değil hususî bir memleketin kutbu, belki ekseriyetle Hicaz'da…
-
-== 1961 (sonra çevrilecek, ATLA) Ey kardeşlerim; bu zamanda öyle dehşetli cereyanlar ve hayatı ve cihanı sarsacak hâdiseler içinde, hadsiz bir metanet ve itidal-i dem ve nihayetsiz bir fedakârlık taşımak gerektir. Evet يَسْتَحِبُّونَ…
-
-== 1962 (tekrar; ÇEVRİLMEYECEK) Said Nursî
-   → サイード・ヌルスィー
+== (… arada 6 tekrar birimi daha …)
 
 == 1964 (tekrar; ÇEVRİLMEYECEK) بِاسْمِه۪ سُبْحَانَهُ 
    → بِاسْمِهِ سُبْحَانَهُ［あらゆる欠如から超絶し給うアッラーの御名によって］
@@ -427,6 +445,7 @@ Seksen küsur sene kıymetinde bulunan ve Ramazan-ı Şerif'in mecmuunda gizlene
    → サイード・ヌルスィー
 
 == 2023 (tekrar; ÇEVRİLMEYECEK) Karadağ'ın Bir Meyvesi
+   → カラダー山の一つの果実
 
 == 2024 (tekrar; ÇEVRİLMEYECEK) بِاسْمِه۪ سُبْحَانَهُ 
    → بِاسْمِهِ سُبْحَانَهُ［あらゆる欠如から超絶し給うアッラーの御名によって］
@@ -434,16 +453,28 @@ Seksen küsur sene kıymetinde bulunan ve Ramazan-ı Şerif'in mecmuunda gizlene
 == 2025 (tekrar; ÇEVRİLMEYECEK) Aziz, sıddık kardeşlerim!
    → 親愛なる、誠実なる兄弟たちよ！
 
-== 2026 (sonra çevrilecek, ATLA) Bu defa mektub yerinde bu meyveyi gönderiyoruz. Bir âyetin mana-yı işarîsinin külliyetinden bir ferdi, Hürriyetten bu âna kadardır. ⟦P317⟧ Teşrin-i sâni otuzuncu gün, bin üçyüz ellisekizde (1358), Kar…
+@@ 2026
+Bu defa mektub yerinde bu meyveyi gönderiyoruz. Bir âyetin mana-yı işarîsinin külliyetinden bir ferdi, Hürriyetten bu âna kadardır. ⟦P317⟧ Teşrin-i sâni otuzuncu gün, bin üçyüz ellisekizde (1358), Karadağ başına çıkıyordum. "İnsanların, hususan Müslümanların bu teselsül eden helâketleri ve hasaretleri ne vakitten başladı ve ne vakte kadardır?" hatıra geldi. Birden, her müşkilimi halleden Kur'an-ı Mu'ciz-ül Beyan, Sure-i Ve'l-Asrı'yı karşıma çıkardı. "Bak!" dedi: Baktım. Her asra hitab ettiği gibi, bu asrımıza da daha ziyade bakan ⟦A1: وَ الْعَصْرِ اِنَّ اْلاِنْسَانَ لَف۪ى خُسْرٍ⟧ [Meali: "Yemin olsun Asra. İnsan muhakkak hüsrandadır." Asr Sûresi, 103:1-2.] âyetindeki ⟦A2: اِنَّ اْلاِنْسَانَ لَف۪ى خُسْرٍ⟧ [Meali: "Yemin olsun Asra. İnsan muhakkak hüsrandadır." Asr Sûresi, 103:2.] makam-ı cifrîsi bin üçyüz yirmidört (1324) edip, hürriyet inkılabıyla başlayan tebeddül-ü saltanat ve Balkan ve İtalyan Harbleri ve Birinci Harb-i Umumî mağlubiyetleri ve muahedeleri ve şeair-i İslâmiyenin sarsılmaları ve bu memleketin zelzeleleri ve yangınları ve İkinci Harb-i Umumî'nin zemin yüzünde fırtınaları gibi, semavî ve arzî musibetler ile hasaret-i insaniye ile ⟦A3: اِنَّ اْلاِنْسَانَ لَف۪ى خُسْرٍ⟧ [Meali: "Yemin olsun Asra. İnsan muhakkak hüsrandadır." Asr Sûresi, 103:2.] âyetinin bu asırda dahi bir hakikatı, maddeten aynı tarihiyle gösterip, bir lem'a-i i'cazını gösteriyor.
+~~ BENZER stgayb:00360
+~~ KAYNAK FARKLARI (benzer → bu): “1358'de” → “bin üçyüz ellisekizde (1358),”; “” → “ve”; “kadar..."” → “kadardır?"”; “İtalya” → “İtalyan”; “musibetlerle” → “musibetler ile”; “asra” → “asırda”
+~~ bu birimde ortak kısım: “Bir âyetin mana-yı işarîsinin külliyetinden … gösterip, bir lem'a-i i'cazını gösteriyor.”
+~~ MEVCUT ÇEVİRİSİ: ある御言葉（アーヤ）の示唆的意味がもつ普遍性のうちの一つの個例は、立憲自由（1908年）から今この時に至るまでの時期である。1358年［訳注：以下に挙げられる年代は、西暦ではなく、ヒジュラ暦またはルーミー暦による］の十一月三十日、私はカラダー山の頂へと登っていた。「人々の、とりわけムスリムたちの、この打ち続く破滅と損失とは、いつの時から始まったのか、いつの時まで……」という思いが、心に浮かんだ。すると突然、私のあらゆる難問を解いてくれる奇跡の語りなるクルアーンが、「時（ワル・アスル）」の章、すなわち時間章を、私の前に差し出し、「見よ！」と言った。私は見た。あらゆる世紀に語りかけるのと同じように、われらのこの世紀にも、いっそう多く目を向けている⟨Arapça⟩［「時（アスル＝時・世紀）にかけて。まことに人間は、損失のうちにある」（時間章103:1-2）］という御言葉のうちの、⟨Arapça⟩［「まことに人間は、損失のうちにある」（時間章103:2）］のジフル（文字の数秘学）による数値は、1324となる。そして、立憲自由の変革とともに始まった、帝位の交代と、バルカン戦争とイタリアとの戦争と、第一次世界大戦の敗北と諸条約と、イスラームの標章の動揺と、この国の地震と火災と、地上における第二次世界大戦の嵐のような、天と地との諸々の災厄により、また人間の損失によって、⟨Arapça⟩という御言葉がもつ一つの真理を、この世紀に対しても、⟦P53⟧現実の出来事のうえで、まさにその年代をもって示し、その奇跡性（イウジャーズ）の一つの閃光を示しているのである。
 
 @@ 2027
 ⟦A1: اِلَّا الَّذ۪ينَ اٰمَنُوا وَ عَمِلُوا الصَّالِحَاتِ⟧ [Meali: "Ancak îmân eden ve güzel işler yapanlar müstesnâ." Asr Sûresi, 103:3.]
 
-== 2028 (sonra çevrilecek, ATLA) (âhirdeki ت, ه۫ sayılır, şedde sayılır ise) makam-ı cifrîsi bin üçyüz ellisekiz ve dokuz olan bu senenin ve gelecek senenin aynı tarihini göstermekle o hasaretlerden bâhusus manevî hasaretlerden kurtu…
+@@ 2028
+(âhirdeki ⟦A1: ت, ه۫⟧ sayılır, şedde sayılır ise) makam-ı cifrîsi bin üçyüz ellisekiz ve dokuz olan bu senenin ve gelecek senenin aynı tarihini göstermekle o hasaretlerden bâhusus manevî hasaretlerden kurtulmanın çare-i yegânesi, iman ve a'mal-i sâliha olduğu gibi ve mefhum-u muhalifiyle, o hasaretin de sebeb-i yegânesi küfr ü küfran, şükürsüzlük yani imansızlık ve fısk u sefahet olduğunu gösterdi. Sure-i ⟦A2: وَ الْعَصْرِ⟧ [Meali: "Yemin olsun asra." Asr Sûresi, 103:1-2.] ın azamet ve kudsiyetini ve kısalığıyla beraber gayet geniş ve uzun hakaikın hazinesi olduğunu tasdik ederek, Cenab-ı Hakk'a şükrettik.
+~~ BENZER stgayb:00361
+~~ KAYNAK FARKLARI (benzer → bu): “sayılmaz)” → “sayılır ise) makam-ı cifrîsi”; “(1358)” → “ve dokuz”; “” → “ve”
+~~ benzer metinde ortak kısım: “(âhirdeki ⟨Arapça⟩ sayılır, şedde sayılmaz) … tasdik ederek, Cenab-ı Hakk'a şükrettik.”
+~~ MEVCUT ÇEVİRİSİ: 一方、⟨Arapça⟩［「ただし、信仰し、善行をなす者たちは別である」（時間章103:3）］は、そのジフルによる数値（末尾の文字⟨Arapça⟩は、「ター」を「ハー」として数え、重子音の符号（シャッダ）は数えない）が、1358であるこの年と、来たる年との、まさにその年代を示すことによって、それらの損失から、とりわけ精神的な損失から救われる唯一の手立ては、信仰（イーマーン）と善行とであることを示した。それと同じように、その反対の含意によって、その損失の唯一の原因もまた、不信仰と忘恩、感謝なきこと、すなわち信仰なきことと、背徳と放蕩とであることを示した。われらは、⟨Arapça⟩［「時にかけて」（時間章103:1）］の章の偉大さと聖性とを、また、その短さにもかかわらず、きわめて広く長大な諸真理の宝庫であることを、真実と認めて、至高なるアッラーに感謝を捧げた。
 
 == 2029 (tekrar; ÇEVRİLMEYECEK) Evet Âlem-i İslâm'ın, bu asrın hasareti olan bu dehşetli İkinci Harb-i Umumî'den kurtulmasının sebebi: Kur'andan gelen iman ve a'mal-i sâliha olduğu gibi; fakir…
+   → しかり、イスラーム世界が、この世紀の損失である、この恐るべき第二次世界大戦から救われたことの原因は、クルアーンから来る信仰と善行とである。それと同じように、貧しい人々に訪れた苦い飢えと飢饉との原因は、断食の甘い飢えを引き受けなかったことであ…
 
 == 2030 (tekrar; ÇEVRİLMEYECEK) اِلَّا الَّذ۪ينَ اٰمَنُوا  kelime-i kudsiyesinin hakikatını fevkalâde bir surette yüzbin insanların kalblerine tahkikî bir tarzda ders veren Risale-i Nur olduğu…
+   → اِلَّا الَّذ۪ينَ اٰمَنُوا［「ただし、信仰する者たちは別である」（時間章103:3）］という聖なる言葉の真理を、並外れた仕方で、十万の人々の心に、究明に基づくかたちで教え授けている、『リサーレイ・ヌール』である。この…
 
 == 2032 (tekrar; ÇEVRİLMEYECEK) RİSALE-İ NURUN KÜÇÜK VE MASUM ŞAKİRDLERİ
 
@@ -462,32 +493,7 @@ Elhasıl: Masumların ve ümmi ihtiyarların noksan yazılarında iki faide var:
 
 == 2038 (sonra çevrilecek, ATLA) İkincisi: O masumane ve hâlisane, samimî ve tatlı dillerinden, derslerinden Risale-i Nur'un şirin ve derin mes'elelerini lezzetli bir hayretle dinlemek, ders almaktır.…
 
-== 2039 (tekrar; ÇEVRİLMEYECEK) Said Nursî
-   → サイード・ヌルスィー
-
-== 2041 (tekrar; ÇEVRİLMEYECEK) ISPARTA'YA GÖNDERİLEN BİR MEKTUB
-
-== 2042 (tekrar; ÇEVRİLMEYECEK) Aziz, sıddık kardeşlerim!
-   → 親愛なる、誠実なる兄弟たちよ！
-
-== 2043 (sonra çevrilecek, ATLA) Namaz tesbihatının sırrına göre: Nasılki namazdan sonra tesbih ve zikir ve tehlil ile hatme-i muazzama-i Muhammediye ve zikir ve tesbih eden ve rûy-i zemin kadar geniş bir halka-i tahmidat-ı Ahmediye …
-
-== 2044 (sonra çevrilecek, ATLA) Geçen Ramazan-ı Şerif'te, hastalık münasebetiyle, herbir kardeşim benim hesabıma bir saat çalışmasının büyük bir neticesini aynelyakîn ve hakkalyakîn gördüğümden; böyle duaları reddedilmez masumların …
-
-== 2045 (tekrar; ÇEVRİLMEYECEK) اَلْبَاقِى هُوَ الْبَاقِى 
-   → اَلْبَاق۪ى هُوَ الْبَاق۪ى［永続なる御方、ただかれのみが永続し給う］
-
-== 2046 (tekrar; ÇEVRİLMEYECEK) Kardeşiniz
-   → あなたがたの兄弟
-
-== 2047 (tekrar; ÇEVRİLMEYECEK) Said Nursî
-   → サイード・ヌルスィー
-
-== 2049 (tekrar; ÇEVRİLMEYECEK) ISPARTA'YA GÖNDERİLEN BİR FIKRADIR
-
-== 2050 (sonra çevrilecek, ATLA) Risale-i Nur kendi sadık ve sebatkâr şakirdlerine kazandırdığı çok büyük kâr ve kazanç ve pek çok kıymetdar neticeye mukabil fiat olarak, o şakirdlerden tam ve hâlis bir sadakat ve daimî sarsılmaz bir…
-
-== 2051 (sonra çevrilecek, ATLA) Hem iştirak-i a'mal-i uhreviye düsturuyla, herbir şakirdinin, her bir günde binler hâlis lisanlarıyla edilen makbul duaları ve binler ehl-i salahatın işledikleri a'mal-i sâlihanın misil sevablarını ka…
+== (… arada 11 tekrar birimi daha …)
 
 == 2052 (sonra çevrilecek, ATLA) Madem hakikat budur. Risale-i Nur dairesinin yakınında bulunan ehl-i ilim ve ehl-i tarîkat ve sofi-meşreb zâtlar, onun cereyanına girmek ve ilim ve tarîkattan gelen sermayeleriyle ona kuvvet vermek ve…
 
@@ -524,10 +530,7 @@ Bu iddianameden anlaşıldı ki; hükûmetin bazı erkânını iğfal edip aleyh
 == 2060 (tekrar; ÇEVRİLMEYECEK) اَلسَّلَامُ عَلَيْكُمْ وَ رَحْمَةُ اللّٰهِ وَ بَرَكَاتُهُ اَبَدًا دَائِمًا 
    → اَلسَّلَامُ عَلَيْكُمْ وَ رَحْمَةُ اللّٰهِ وَ بَرَكَاتُهُ اَبَدًا دَائِمًا［あなたがたの上に、平安と、アッラーの慈悲と、その祝福とが、永遠に、絶えることなくあらんこと…
 
-== 2061 (tekrar; ÇEVRİLMEYECEK) Aziz, sıddık kardeşlerim!
-   → 親愛なる、誠実なる兄弟たちよ！
-
-== 2062 (sonra çevrilecek, ATLA) Sakın, sakın! Dünya cereyanları, hususan siyaset cereyanları ve bilhâssa harice bakan cereyanlar sizi tefrikaya atmasın. Karşınızda ittihad etmiş dalalet fırkalarına karşı sizi perişan etmesin!…
+== (… arada 2 tekrar birimi daha …)
 
 == 2063 (sonra çevrilecek, ATLA) اَلْحُبُّ فِى اللّٰهِ وَ الْبُغْضُ فِى اللّٰهِ  düstur-u Rahmanî yerine, اَلْحُبُّ فِى السِّيَاسَةِ وَ الْبُغْضُ لِلسِّيَاسَةِ  düstur-u şeytanî hükmederek, melek gibi bir hakikat kardeşine adavet ve …
 

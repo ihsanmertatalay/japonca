@@ -43,6 +43,7 @@ tevhid → 唯一性の信仰（タウヒード）
 munafik → 偽信者
 dalalet → 迷誤
 ehl i dalalet → 迷誤の徒
+hidayet → 導き
 zindik → 隠れたる背教者（ズィンディーク）
 dinsiz → 無宗教の  ※dinsizlik 無宗教
 hesab → 清算  ※âhiret hesabı
@@ -79,6 +80,7 @@ kanaat → 足るを知ること  ※kanaat-ı kat'iye ise 確信
 derd i maiset → 生計の苦労
 sevab → 報奨
 tarikat → タリーカ（スーフィー教団の道）
+veli → 聖者（ワリー）  ※evliya 聖者たち
 naksi → ナクシュバンディー  ※şah-ı nakşibend シャー・ナクシュバンド
 tevafuk → 符合（タワーフク）
 ehl i iman → 信仰の徒
@@ -183,6 +185,7 @@ maslahat → 福利
 ruhsat → 許容された緩和（ルフサ）
 vesika → 許可証  ※sürgün için
 aziz → 威力並びなき御方（アズィーズ）  ※esmâ
+mevcud → 存在し給う御方（マウジュード）  ※isim
 ehven us ser → より小さな悪
 kelime → 句（第一の句…第十一の句）  ※Yirminci Mektub'un onbir kelimesi
 sahsiyet → 人格
@@ -218,6 +221,18 @@ medar → 根拠  ※Birinci Medar
 hale → ハレー彗星  ※kuyruklu yıldız
 istiyak → 慕情
 itikad → 信条（イウティカード）  ※ilim mertebesi
+tasarruf → 行使（タサッルフ）  ※meyelandaki
+teshir → 従えること  ※fiil-i İlahî
+tenzil → 一方のものを他方のものの位に置いて語ること（タンズィール）  ※belâgatta; bir şeyi başka şey menzilesine koymak
+nazar → まなざし（ナザル）
+gizli cemiyet → 秘密結社
+misafirhane → 客舎
+haber → 述語（ハバル）  ※nahiv
+luzum → 必然の結びつき  ※mantık
+esas → 事件番号  ※numarası
+karar → 判決番号  ※numarası
+musavere → 相談（ムシャーワラ）
+saltanat → 王権（の実質）  ※mana-yı saltanat
 
 ## Önceki bağlam (çevrilmeyecek)
 بِاسْمِه۪ سُبْحَانَهُ [Meali: Her türlü noksan sıfatlardan yüce olan Allahın adıyla.]
@@ -341,11 +356,7 @@ Mücmel bir manevî ihtar ile bir mes'eleyi, kalbe geldiği gibi beyan edeceğim
 == 3639 (tekrar; ÇEVRİLMEYECEK) بِاسْمِه۪ سُبْحَانَهُ 
    → بِاسْمِهِ سُبْحَانَهُ［あらゆる欠如から超絶し給うアッラーの御名によって］
 
-== 3640 (tekrar; ÇEVRİLMEYECEK) Aziz, sıddık kardeşlerim!
-   → 親愛なる、誠実なる兄弟たちよ！
-
-== 3641 (tekrar; ÇEVRİLMEYECEK) Evvelâ:
-   → 第一に、
+== (… arada 2 tekrar birimi daha …)
 
 == 3642 (tekrar; ÇEVRİLMEYECEK) Receb-i Şerifinizi ve yarınki "Leyle-i Regaib"inizi ruh-u canımızla tebrik ederiz.
    → あなたがたの尊きラジャブ月と、明日の希求の夜（ラガーイブの夜）とを、われらの魂と命のすべてをもって祝う。
@@ -377,29 +388,7 @@ Bu mübarek aylarda ve sevabı ziyade bu çilehanede mümkün olduğu kadar bir 
 == 3652 (tekrar; ÇEVRİLMEYECEK) بِاسْمِه۪ سُبْحَانَهُ 
    → بِاسْمِهِ سُبْحَانَهُ［あらゆる欠如から超絶し給うアッラーの御名によって］
 
-== 3653 (tekrar; ÇEVRİLMEYECEK) Aziz, sıddık kardeşlerim!
-   → 親愛なる、誠実なる兄弟たちよ！
-
-== 3654 (tekrar; ÇEVRİLMEYECEK) Bu dünyada hususan bu zamanda, hususan musibete düşenlere ve bilhâssa Nur şakirdlerinde dehşetli sıkıntılara ve me'yusiyetlere karşı en tesirli çare, birbirine …
-   → この現世において、とりわけこの時代において、わけても災厄に陥った人々にとって、またことにヌールの学徒たちの身に及ぶ恐るべき苦しみと絶望とに対して、最も効き目のある手立ては、互いに慰めと晴れやかさとを与え合い、互いの精神力を強め合い、献身的な…
-
-== 3655 (tekrar; ÇEVRİLMEYECEK) Ey demir gibi sarsılmaz kardeşlerim! Bana yardım ediniz. Mes'elemiz çok naziktir. Ben sizlere çok güveniyordum ki, bütün vazifelerimi şahs-ı manevînize bırakmış…
-   → ああ、鉄のように揺るぎなき兄弟たちよ！　私を助けてほしい。われらの問題は、きわめて微妙なものである。私は、あなたがたを深く頼りにしていたからこそ、わが務めのすべてを、あなたがたの精神的共同人格に委ねていたのである。あなたがたもまた、全力を挙…
-
-== 3656 (tekrar; ÇEVRİLMEYECEK) Said Nursî
-   → サイード・ヌルスィー
-
-== 3658 (tekrar; ÇEVRİLMEYECEK) بِاسْمِه۪ سُبْحَانَهُ 
-   → بِاسْمِهِ سُبْحَانَهُ［あらゆる欠如から超絶し給うアッラーの御名によって］
-
-== 3659 (tekrar; ÇEVRİLMEYECEK) Aziz, sıddık kardeşlerim!
-   → 親愛なる、誠実なる兄弟たちよ！
-
-== 3660 (tekrar; ÇEVRİLMEYECEK) Leyle-i Mi'rac, ikinci bir Leyle-i Kadir hükmündedir. Bu gece ⟦P599⟧ mümkün oldukça çalışmakla kazanç birden bine çıkar. Şirket-i maneviye sırrıyla, inşâallah h…
-   → 昇天の夜は、第二の御稜威の夜にも等しい。この夜、できるかぎり励むことによって、得るところは一から千に上る。精神的な共同事業の秘義により、インシャーアッラー、あなたがたの一人一人は、四万の舌をもって讃美（タスビーフ）するある天使たちのように、…
-
-== 3661 (tekrar; ÇEVRİLMEYECEK) Said Nursî
-   → サイード・ヌルスィー
+== (… arada 8 tekrar birimi daha …)
 
 == 3663 (tekrar; ÇEVRİLMEYECEK) بِاسْمِه۪ سُبْحَانَهُ 
    → بِاسْمِهِ سُبْحَانَهُ［あらゆる欠如から超絶し給うアッラーの御名によって］
@@ -419,83 +408,7 @@ Bizler imkân dairesinde bütün kuvvetimizle Lem'a-i İhlas'ın düsturlarını
 == 3668 (tekrar; ÇEVRİLMEYECEK) بِاسْمِه۪ سُبْحَانَهُ 
    → بِاسْمِهِ سُبْحَانَهُ［あらゆる欠如から超絶し給うアッラーの御名によって］
 
-== 3669 (tekrar; ÇEVRİLMEYECEK) Aziz, sıddık kardeşlerim!
-   → 親愛なる、誠実なる兄弟たちよ！
-
-== 3670 (tekrar; ÇEVRİLMEYECEK) Evvelâ:
-   → 第一に、
-
-== 3671 (tekrar; ÇEVRİLMEYECEK) اَلْخَيْرُ ف۪ى مَا اخْتَارَهُ اللّٰهُ  sırrıyla, inşâallah mahkememizin te'hirinde ve tahliye olan kardeşlerimizin yine mahkeme gününde burada bulunmalarında bü…
-   → اَلْخَيْرُ ف۪ى مَا اخْتَارَهُ اللّٰهُ［「善は、アッラーの選び給うたもののうちにある」］という秘義によって、インシャーアッラー、われらの裁判が延期されたことにも、また釈放された兄弟たちが、再び公判の日にこ…
-
-== 3672 (tekrar; ÇEVRİLMEYECEK) Evet Risale-i Nur'un mes'elesi; âlem-i İslâmda, hususan bu memlekette küllî bir ehemmiyeti bulunduğundan böyle heyecanlı toplamalar ile umumun nazar-ı dikkatini…
-   → まことに、『リサーレイ・ヌール』の問題は、イスラーム世界において、とりわけこの国において、普遍的な重要性をもつものであるから、このように人心を沸き立たせる召集によって、万人の注目を『ヌール』の諸真理へと引きつけることが必要なのである。だから…
-
-== 3673 (tekrar; ÇEVRİLMEYECEK) Sâniyen:
-   → 第二に、
-
-== 3674 (tekrar; ÇEVRİLMEYECEK) Bu Medrese-i Yusufiye'nin nâzırına yazdım: Ben Rusya'da esir iken, en evvel Bolşevizm'in fırtınası hapishanelerden başladığı gibi, Fransız İhtilâl-i Kebiri dahi…
-   → このユースフの学び舎の監督者に、私は次のように書いた。私がロシアで捕虜であった時、ボリシェヴィズムの嵐は、真っ先に獄から始まった。それと同じように、フランス大革命もまた、真っ先に獄から、すなわち、史書のうちにごろつきの名をもって記される囚人…
-
-== 3675 (tekrar; ÇEVRİLMEYECEK) {(Haşiye): Bu fırtına ise Afyon hapsinde bir isyan çıktı, hiç bir Nur talebesi karışmadı.} yüzden bire indi. Yoksa ihtilaftan ve böyle hâdiselerden istifade ede…
-   → 〔原注：この嵐とは、アフヨンの獄において一つの反乱が起こったことであり、ヌールの学徒は、誰一人としてこれに加わらなかった。〕百から一に減じたのである。さもなければ、不和とこのような出来事とに乗じ、機会をうかがっている外部の有害な諸潮流が、そ…
-
-== 3676 (tekrar; ÇEVRİLMEYECEK) Said Nursî
-   → サイード・ヌルスィー
-
-== 3678 (tekrar; ÇEVRİLMEYECEK) بِاسْمِه۪ سُبْحَانَهُ 
-   → بِاسْمِهِ سُبْحَانَهُ［あらゆる欠如から超絶し給うアッラーの御名によって］
-
-== 3679 (tekrar; ÇEVRİLMEYECEK) Aziz, sıddık, sarsılmaz, sıkıntıdan usanıp bizlerden çekilmez kardeşlerim!
-   → 親愛なる、誠実なる、揺るぎなき、そして苦しみに倦んでわれらから身を引くことのない兄弟たちよ！
-
-== 3680 (tekrar; ÇEVRİLMEYECEK) Şimdi maddî, manevî bir sıkıntıdan nefsim sizin hesabınıza beni mahzun eylerken, birden kalbe geldi ki; hem senin, hem buradaki kardeşlerin tek birisiyle yakınd…
-   → 今、物質的な、また精神的な苦しみから、わがナフス（自我）が、あなたがたの身を思って私を悲しませていた時、突如として心に浮かんだ。おまえも、ここにいる兄弟たちも、そのうちのただ一人と間近に会うためだけに、別の形で、この労苦と艱難との十倍をなめ…
-
-== 3681 (tekrar; ÇEVRİLMEYECEK) Said Nursî
-   → サイード・ヌルスィー
-
-== 3683 (tekrar; ÇEVRİLMEYECEK) بِاسْمِه۪ سُبْحَانَهُ 
-   → بِاسْمِهِ سُبْحَانَهُ［あらゆる欠如から超絶し給うアッラーの御名によって］
-
-== 3684 (tekrar; ÇEVRİLMEYECEK) Aziz, sıddık kardeşlerim, bu Medrese-i Yusufiye'de ders arkadaşlarım!
-   → 親愛なる、誠実なる兄弟たち、このユースフの学び舎における学びの友たちよ！
-
-== 3685 (tekrar; ÇEVRİLMEYECEK) Bu gelen gece olan Leyle-i Berat, bütün senede bir kudsî çekirdek hükmünde ve mukadderat-ı beşeriyenin proğramı nev'inden olması cihetiyle Leyle-i Kadr'in kudsi…
-   → 来たる夜、すなわち赦免の夜（ベラートの夜）は、一年全体のうちの一つの聖なる種核にも等しく、人類に定められた諸事の計画表とでもいうべきものであるという点から、御稜威の夜の聖性を帯びている。一つ一つの善が御稜威の夜には三万となるように、この赦免…
-
-== 3686 (tekrar; ÇEVRİLMEYECEK) Said Nursî
-   → サイード・ヌルスィー
-
-== 3688 (tekrar; ÇEVRİLMEYECEK) بِاسْمِه۪ سُبْحَانَهُ 
-   → بِاسْمِهِ سُبْحَانَهُ［あらゆる欠如から超絶し給うアッラーの御名によって］
-
-== 3689 (tekrar; ÇEVRİLMEYECEK) Aziz, sıddık kardeşlerim!
-   → 親愛なる、誠実なる兄弟たちよ！
-
-== 3690 (tekrar; ÇEVRİLMEYECEK) Mübarek ramazan-ı şerifinizi bütün ruh u canımızla tebrik ediyoruz. Cenab-ı Hak bu ramazan-ı şerifin Leyle-i Kadrini umumunuza bin aydan hayırlı eylesin, âmîn. …
-   → あなたがたの祝福された、尊きラマダーン月を、われらの魂と命のすべてをもって祝う。至高なるアッラーが、この尊きラマダーン月の御稜威の夜を、あなたがたすべてにとって千の月にまさる善きものとなし給わんことを。アーミーン。そして、それを、あなたがた…
-
-== 3691 (tekrar; ÇEVRİLMEYECEK) Said Nursî
-   → サイード・ヌルスィー
-
-== 3693 (tekrar; ÇEVRİLMEYECEK) بِاسْمِه۪ سُبْحَانَهُ 
-   → بِاسْمِهِ سُبْحَانَهُ［あらゆる欠如から超絶し給うアッラーの御名によって］
-
-== 3694 (tekrar; ÇEVRİLMEYECEK) Aziz, sıddık, sarsılmaz, telaş etmez, âhireti bırakıp fâni dünyaya dönmez kardeşlerim!
-   → 親愛なる、誠実なる、揺らぐことなく、うろたえることなく、来世を捨ててはかない現世へと向き直ることのない、わが兄弟たちよ！
-
-== 3695 (tekrar; ÇEVRİLMEYECEK) Bir parça daha burada kalmaktan, mes'elemizi bir derece genişlendirmek istemelerinden mahzun olmayınız. Bilakis benim gibi memnun olunuz. Madem ömür durmuyor, z…
-   → まだしばらくここに留まることや、彼らがわれらの事件をいくらか広げようと望んでいることを、悲しむな。むしろ、私のように喜べ。寿命は、止まることなく、衰滅へと駆けていく。それが、このような籠りの間においては、来世の果実をもって、永続するものとな…
-
-== 3696 (tekrar; ÇEVRİLMEYECEK) Said Nursî
-   → サイード・ヌルスィー
-
-== 3698 (tekrar; ÇEVRİLMEYECEK) بِاسْمِه۪ سُبْحَانَهُ  ...........
-   → بِاسْمِهِ سُبْحَانَهُ［あらゆる欠如から超絶し給うアッラーの御名によって］
-
-== 3699 (tekrar; ÇEVRİLMEYECEK) Sâniyen:
-   → 第二に、
+== (… arada 26 tekrar birimi daha …)
 
 == 3700 (tekrar; ÇEVRİLMEYECEK) "Risale-i Nur Kur'anın çok kuvvetli, hakikî bir tefsiridir" tekrar ile dediğimizden, bazı dikkatsizler tam manasını bilemediğinden bir hakikatı beyan etmeğe bir…
    → 「『リサーレイ・ヌール』は、クルアーンの、きわめて力強い、真の解釈（タフスィール）である」と、われらは繰り返し述べてきたが、注意の足りない一部の人々は、その完全な意味を知りえずにいる。そのため、私は、一つの真理を説き明かすようにとの告げ知ら…
@@ -523,26 +436,7 @@ Birisi: Malûm tefsirlerdir ki, Kur'an'ın ibaresini ve kelime ve cümlelerinin 
 == 3706 (tekrar; ÇEVRİLMEYECEK) بِاسْمِه۪ سُبْحَانَهُ 
    → بِاسْمِهِ سُبْحَانَهُ［あらゆる欠如から超絶し給うアッラーの御名によって］
 
-== 3707 (tekrar; ÇEVRİLMEYECEK) Aziz, sıddık kardeşlerim!
-   → 親愛なる、誠実なる兄弟たちよ！
-
-== 3708 (tekrar; ÇEVRİLMEYECEK) Ehemmiyetli bir taraftan, ehemmiyetli ve manidar bir sual edilmiş. Bana sordular ki: "Siz cem'iyet olmadığınıza, üç mahkeme o cihette beraet vermesiyle ve yirmi…
-   → ある重要な方面から、重要にして意味深い一つの問いが発せられた。彼らは私に問うて、こう言った。「あなたがたが結社ではないことは、三つの法廷がその面において無罪判決を下したことにより、また、二十年このかた監視し、見張ってきた六つの県が、その点に…
-
-== 3709 (tekrar; ÇEVRİLMEYECEK) Ben de cevaben dedim ki: Evet Nurcular cem'iyet memiyet, hususan siyasî ve dünyevî ve menfî ve şahsî ve cemaatî menfaat için teşekkül eden cem'iyet ve komite de…
-   → 私もまた答えて、こう言った。然り、ヌールジュたちは、結社だの何だの、とりわけ、政治的な、現世的な、否定的な、また個人や集団の利益のために組織される結社や秘密組織ではなく、また、そうなることもありえない。しかし、この祖国の古（いにしえ）の英雄…
-
-== 3710 (tekrar; ÇEVRİLMEYECEK) "Milyonlar kahraman başlar feda oldukları bir hakikata başımız dahi feda olsun" diye onlar namına söylemiş, mahkemeyi hayret ve takdirle susturmuş. Demek Nurcul…
-   → 「幾百万の英雄の頭が捧げられた一つの真理に、われらの頭もまた捧げられよ」と、その兄弟は彼らの名において語り、法廷を、驚嘆と賞讃とをもって沈黙させた。すなわち、ヌールジュたちのうちには、真の、純粋な、ひたすらアッラーのご満悦のための、肯定的で…
-
-== 3711 (tekrar; ÇEVRİLMEYECEK) Said Nursî
-   → サイード・ヌルスィー
-
-== 3713 (tekrar; ÇEVRİLMEYECEK) بِاسْمِه۪ سُبْحَانَهُ 
-   → بِاسْمِهِ سُبْحَانَهُ［あらゆる欠如から超絶し給うアッラーの御名によって］
-
-== 3714 (tekrar; ÇEVRİLMEYECEK) Aziz, sıddık kardeşlerim!
-   → 親愛なる、誠実なる兄弟たちよ！
+== (… arada 7 tekrar birimi daha …)
 
 == 3715 (tekrar; ÇEVRİLMEYECEK) Dünkü suale benzer, kırk sene evvel olmuş bir sual ve cevabı size hikâye edeceğim. O eski zamanda, Eski Said'in talebeleri üstadlarıyla şiddet-i alâkaları, feda…
    → 昨日の問いに似た、四十年前にあった一つの問いと答えとを、あなたがたに語ろう。その昔、旧サイードの学徒たちが師に寄せる絆の激しさは、献身の勇士の域にまで達していた。そのため、ヴァン、ビトリスの方面で、アルメニア人の秘密組織、タシュナクの決死の…
@@ -598,11 +492,7 @@ Birden bu sabah kalbe ihtar edildi ki: Siz bu şiddetli imtihana girmek ve inced
 == 3729 (tekrar; ÇEVRİLMEYECEK) بِاسْمِه۪ سُبْحَانَهُ 
    → بِاسْمِهِ سُبْحَانَهُ［あらゆる欠如から超絶し給うアッラーの御名によって］
 
-== 3730 (tekrar; ÇEVRİLMEYECEK) Aziz, sıddık kardeşlerim!
-   → 親愛なる、誠実なる兄弟たちよ！
-
-== 3731 (tekrar; ÇEVRİLMEYECEK) Evvelâ:
-   → 第一に、
+== (… arada 2 tekrar birimi daha …)
 
 == 3732 (tekrar; ÇEVRİLMEYECEK) Medar-ı ibret ve hayret iki esaretimde şahsıma karşı bir muameleyi beyan etmek ihtar edildi. Şöyle ki:
    → 教訓とも驚きともなる、私の二度の囚われの身において、私個人に対してなされた一つの扱いを説き明かすよう、心に促された。すなわち、こうである。
@@ -632,26 +522,7 @@ Hakkımızdaki zahmet rahmete dönmesi.
 == 3740 (tekrar; ÇEVRİLMEYECEK) Kader adaleti içinde rıza ve teslim ferahı.
    → 定命の公正のうちにある、満足と帰順との安らぎ。
 
-== 3741 (tekrar; ÇEVRİLMEYECEK) Üçüncü:
-   → 第三：
-
-== 3742 (tekrar; ÇEVRİLMEYECEK) İnayet-i hâssanın Nurcular hakkında hususiyetindeki sevinç.
-   → 特別な御恩顧が、ヌールジュたちに格別に注がれていることの喜び。
-
-== 3743 (tekrar; ÇEVRİLMEYECEK) Dördüncü:
-   → 第四：
-
-== 3744 (tekrar; ÇEVRİLMEYECEK) Geçici olmasından zevalinde lezzet.
-   → 過ぎゆくものであるがゆえに、その過ぎ去ることのうちにある快さ。
-
-== 3745 (tekrar; ÇEVRİLMEYECEK) Beşinci:
-   → 第五：
-
-== 3746 (tekrar; ÇEVRİLMEYECEK) Ehemmiyetli sevablar.
-   → 大いなる報奨。
-
-== 3747 (tekrar; ÇEVRİLMEYECEK) Altıncı:
-   → 第六：
+== (… arada 7 tekrar birimi daha …)
 
 == 3748 (tekrar; ÇEVRİLMEYECEK) Vazife-i İlahiyeye karışmamak.
    → アッラーの御業に口を差し挟まぬこと。
@@ -678,29 +549,7 @@ Sair musibetzedelere nisbeten çok derece hafif olması.
 == 3754 (tekrar; ÇEVRİLMEYECEK) Nur ve iman hizmetinde şiddetli imtihanından çıkan yüksek ilânatın tesiratındaki sürur.
    → 『ヌール』と信仰への奉仕において、激しい試練から生まれ出た、高らかな告知の、及ぼす働きのうちにある喜び。
 
-== 3755 (tekrar; ÇEVRİLMEYECEK) Dokuz aded manevî sevinçler, öyle teskin edici bir merhem ve tatlı bir ilâçtır ki; tarif edilmez, ağır elemlerimizi teskin ediyor.
-   → これら九つの精神的な喜びは、言い表しようもないほどに、痛みを和らげる軟膏であり、甘美な薬であって、われらの重い苦痛を鎮めている。
-
-== 3756 (tekrar; ÇEVRİLMEYECEK) Said Nursî
-   → サイード・ヌルスィー
-
-== 3758 (tekrar; ÇEVRİLMEYECEK) بِاسْمِه۪ سُبْحَانَهُ 
-   → بِاسْمِهِ سُبْحَانَهُ［あらゆる欠如から超絶し給うアッラーの御名によって］
-
-== 3759 (tekrar; ÇEVRİLMEYECEK) Aziz, sıddık kardeşlerim!
-   → 親愛なる、誠実なる兄弟たちよ！
-
-== 3760 (tekrar; ÇEVRİLMEYECEK) Evvelâ:
-   → 第一に、
-
-== 3761 (tekrar; ÇEVRİLMEYECEK) Haccı men'eden, zemzemi döktüren, hakkımızda eşedd-i zulme müsaadekâr davranan ve Zülfikar ve Siracünnur'un müsaderesine ehemmiyet vermeyen ve bizi garazkârane,…
-   → 巡礼（ハッジ）を禁じ、ザムザムの水を捨てさせ、われらに対する甚だしい不正を許し、『ズルフィカール』と『光の灯火（スィラージュンヌール）』との押収を意に介さず、私怨に駆られ、不法にわれらを責め苛む役人たちを昇進させ、虐げられた者の、あり様の言…
-
-== 3762 (tekrar; ÇEVRİLMEYECEK) Sâniyen:
-   → 第二に、
-
-== 3763 (tekrar; ÇEVRİLMEYECEK) Onlar nasıl zorla en mahrem risaleleri en nâmahreme okuttular.. öyle de, zorla ısrar edip bizi cem'iyet yapmağa mecbur ediyorlar. Halbuki cem'iyet ve komitecili…
-   → 彼らは、最も内密な諸論考を、最も縁遠き者たちにまで、無理やり読ませた。それと同じように、無理やり迫って、われらに、結社を作らざるを得なくさせている。ところが、われらは、結社や秘密組織活動の必要を、まったく感じていなかった。なぜなら、信仰の徒…
+== (… arada 8 tekrar birimi daha …)
 
 == 3764 (tekrar; ÇEVRİLMEYECEK) Said Nursî
    → サイード・ヌルスィー
@@ -723,23 +572,32 @@ Bu defa taarruz pek geniş dairede.. Reis-i Hükûmet ve hazır kabine, plânlı
 Risale-i Nur nedir? Bedîüzzaman kimdir?
 
 == 3772 (tekrar; ÇEVRİLMEYECEK) Her asır başında hadîsçe geleceği tebşir edilen dinin yüksek hâdimleri; emr-i dinde mübtedi' değil, müttebi'dirler. Yani, kendilerinden ve yeniden bir şey ihdas…
+   → 各世紀の初めに到来することが、ハディースによって吉報として告げられている、宗教の高貴な奉仕者たちは、宗教の事柄において、ビドアの徒ではなく、従う者です。すなわち、自らの内から新たに何かを作り出すことはなく、新しい規定をもたらすこともありませ…
 
 == 3773 (tekrar; ÇEVRİLMEYECEK) Bu memurîn-i Rabbaniye, fiiliyatlarıyla ve amelleriyle de memuriyetlerinin musaddıkı olurlar. Salabet-i imaniyelerinin ve ihlaslarının âyinedarlığını bizzât îfa…
 
-== 3774 (sonra çevrilecek, ATLA) Risale-i Nur ve Tercümanına Gelince: Bu eser-i âlîşanda şimdiye kadar emsaline rastlanmamış bir feyz-i ulvî ve bir kemal-i nâmütenahî mevcud olduğundan ve hiçbir eserin nail olmadığı bir şekilde meş'a…
+@@ 3774
+Risale-i Nur ve Tercümanına Gelince: Bu eser-i âlîşanda şimdiye kadar emsaline rastlanmamış bir feyz-i ulvî ve bir kemal-i nâmütenahî mevcud olduğundan ve hiçbir eserin nail olmadığı bir şekilde meş'ale-i İlahiye ve şems-i hidayet ve neyyir-i saadet olan Hazret-i Kur'anın füyuzatına vâris olduğu meşhud olduğundan; onun esası nur-u mahz-ı Kur'an olduğu ve evliyaullahın âsârından ziyade feyz-i envâr-ı Muhammedîyi hâmil bulunduğu ve Zât-ı Pâk-i Risalet'in ondaki hisse ve alâkası ve tasarruf-u kudsîsi evliyaullahın âsârından ziyade olduğu ve onun mazharı ve tercümanı olan manevî zâtın mazhariyeti ve kemalâtı ise o nisbette âlî ve emsalsiz olduğu güneş gibi aşikâr bir hakikattır.
+~~ BENZER sualar:03926
+~~ KAYNAK FARKLARI (benzer → bu): “(A.S.M.)” → “”
+~~ bu birimde ortak kısım: “Bu eser-i âlîşanda şimdiye kadar … güneş gibi aşikâr bir hakikattır.”
+~~ MEVCUT ÇEVİRİSİ: この気高い作品には、これまでに類例を見ない崇高な霊的な恵み（ファイズ）と、果てしない完全性とが存在しています。また、いかなる著作も得たことのない形で、アッラーの松明であり、導きの太陽であり、幸福の輝く天体である貴きクルアーンの、諸々の霊的な恵みを受け継いでいることは、目に明らかです。それゆえ、その基がクルアーンの純粋な光であること、アッラーの聖者（ワリー）たちの著作にもまして、ムハンマド（彼に祝福と平安あれ）の諸々の光の恵みを担っていること、清らかなる使徒性の御方が、そこにおいて持たれる分け前と関わりと聖なる差配とが、アッラーの聖者たちの著作にもまして大きいこと、そして、その顕れの場であり代弁者である霊的な人物が顕れの場とされている度合いと、その諸々の完成とが、それに応じて高く、比類なきものであることは、太陽のように明らかな真理なのです。
 
 == 3775 (tekrar; ÇEVRİLMEYECEK) Evet o zât daha hal-i sabavette iken ve hiç tahsil yapmadan zevahiri kurtarmak üzere üç aylık bir tahsil müddeti içinde ulûm-u evvelîn ve âhirîne ve ledünniyat …
+   → まことに、その方は、まだ少年の身でありながら、およそ学業を修めることもなく、ただ体裁を整えるためだけの三か月の就学期間のうちに、先の世の人々と後の世の人々との諸学と、主の御許からの秘められた知識と、事物の諸真理と、万有の諸々の秘義と、アッラ…
 
 == 3776 (tekrar; ÇEVRİLMEYECEK) O zât-ı zîhavarık daha hadd-i büluğa ermeden bir allâme-i bîadîl halinde bütün cihan-ı ilme meydan okumuş, münazara ettiği erbab-ı ulûmu ilzam ve iskât etmiş, h…
 
 == 3777 (tekrar; ÇEVRİLMEYECEK) Envâr-ı Muhammediyeyi ve maarif-i Ahmediyeyi ve füyuzat-ı şem'-i İlahîyi en müşa'şa' bir şekilde parlatması ve Kur'anî ve hadîsî olan işarat-ı riyaziyenin kendi…
 
 == 3778 (tekrar; ÇEVRİLMEYECEK) Üçüncü Medrese-i Yusufiye'nin Elhüccetüzzehra ve Zühretünnur olan tek dersini dinleyen Nur Şakirdleri namına
+   → 第三の「ユースフの学び舎（獄）」における、『輝ける明証』にして『光の花（ズフラトゥン・ヌール）』たる、唯一の教えを聴いたヌールの学徒たちの名において
 
 @@ 3779
 Ahmed Feyzi, Ahmed Nazif, Zübeyr, Salahaddin, Ceylan, Sungur
 
 == 3780 (tekrar; ÇEVRİLMEYECEK) Benim hissemi haddimden yüz derece ziyade vermekle beraber, bu imza sahiblerinin hatırlarını kırmağa cesaret edemedim. Sükût ederek o medhi Risale-i Nur şakirdl…
+   → 彼らは、私の分け前を、私の分際を百倍も超えて与えている。それにもかかわらず、私は、これらの署名者たちの気持ちを損なう勇気をもてなかった。沈黙して、その賛辞を、『リサーレイ・ヌール』の学徒たちの精神的共同人格の名において受け入れた。
 
 == 3781 (tekrar; ÇEVRİLMEYECEK) Said Nursî
    → サイード・ヌルスィー

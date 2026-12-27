@@ -177,6 +177,21 @@ seyh bahit efendi → シャイフ・バヒート・エフェンディ
 nadire i hilkat → 創造における稀有の人
 jon turk → 青年トルコ人
 darulfunun → 大学（ダーリュルフュヌーン）
+ihata → 包括性
+istida → 請願書
+nazar → まなざし（ナザル）
+rehber → 『青年の導き』  ※Gençlik Rehberi
+teberruk → 祝福に与るよすが
+misafirhane → 客舎
+ulum u aliye → 手段となる諸学  ※âlet ilimleri
+haber → 述語（ハバル）  ※nahiv
+beytussebab → ベイテュッシェバブ
+kurdistan → クルディスタン
+secaat → 勇気
+terakki → 上昇  ※belâgat, tedelli zıddı
+luzum → 必然の結びつき  ※mantık
+esas → 事件番号  ※numarası
+karar → 判決番号  ※numarası
 
 ## Önceki bağlam (çevrilmeyecek)
 -Herkesin bir üstadı vardır. Sen de benim üstadımsın, der.
@@ -390,10 +405,6 @@ Yani "Avrupa, bir İslâm devletine hâmiledir, günün birinde onu doğuracak. 
 
 @@ 396
 Bu cevaba karşı Şeyh Bahit Hazretleri:
-~~ BENZER sozler:05276
-~~ KAYNAK FARKLARI (benzer → bu): yok
-~~ benzer metinde ortak kısım: “Bu cevaba karşı, Şeyh Bahit … cevaba karşı, Şeyh Bahit Hazretleri:”
-~~ MEVCUT ÇEVİRİSİ (yalnız ilgili bölge; %KOPYA tam metni getirir): この答えに対して、シャイフ・バヒート師は、「この若者とは論戦などできない。私もまた同じ意見であった。しかし、これほど簡潔に、雄弁な仕方で言い表すことは、ただベディウッザマンのみのよくするところである」と言われました。
 
 @@ 397
 -Bu gençle münazara edilmez, ben de aynı kanaatteyim. Fakat bu kadar veciz ve beligane bir tarzda ifade etmek, ancak Bedîüzzaman'a hastır
@@ -407,7 +418,7 @@ Bu cevaba karşı Şeyh Bahit Hazretleri:
 ~~ BENZER sozler:05276
 ~~ KAYNAK FARKLARI (benzer → bu): “yerleştirmekle;” → “yerleştirmek;”
 ~~ bu birimde ortak kısım: “Nitekim Bedîüzzaman'ın dediği gibi; ihbaratın … o ihbarı tamamıyla tasdik etmişlerdir.}”; benzer metinde ortak kısım: “Nitekim Bedîüzzaman'ın dediği gibi, ihbaratın … o ihbarı tamamıyla tasdik etmişlerdir.”
-~~ MEVCUT ÇEVİRİSİ: この答えに対して、シャイフ・バヒート師は、「この若者とは論戦などできない。私もまた同じ意見であった。しかし、これほど簡潔に、雄弁な仕方で言い表すことは、ただベディウッザマンのみのよくするところである」と言われました。はたしてベディウッザマンの言われたとおり、その告げ知らせの両極は、いずれも現実のものとなりました。一、二年の後、立憲制の時代に、イスラームの標章に反する多くの外国の風習を取り入れ、それを次第にトルコに根づかせていったこと、そして今、ヨーロッパにおいてクルアーンとイスラームとに対して示されている好意ある関心、とりわけ幸運なるドイツ国民のうちに、人々が群れをなしてイスラームを受け入れていることなどの出来事は、その告げ知らせを余すところなく裏づけたのです。
+~~ MEVCUT ÇEVİRİSİ (yalnız ilgili bölge; %KOPYA tam metni getirir): しかし、これほど簡潔に、雄弁な仕方で言い表すことは、ただベディウッザマンのみのよくするところである」と言われました。はたしてベディウッザマンの言われたとおり、その告げ知らせの両極は、いずれも現実のものとなりました。一、二年の後、立憲制の時代に、イスラームの標章に反する多くの外国の風習を取り入れ、それを次第にトルコに根づかせていったこと、そして今、ヨーロッパにおいてクルアーンとイスラームとに対して示されている好意ある関心、とりわけ幸運なるドイツ国民のうちに、人々が群れをなしてイスラームを受け入れていることなどの出来事は、その告げ知らせを余すところなく裏づけたのです。
 
 @@ 399
 Bedîüzzaman'ın İstanbul'da hayatı, bir derece siyasîdir. Siyaset yoluyla İslâmiyete hizmet edilecek, diye kanaat besliyordu. Siyasî hayata karışması, İslâmiyete hizmet aşkının bir neticesi idi. Daima hürriyet taraftarı idi. Gördüğü haksızlıklardan dolayı Jön Türklere daima muhalefette bulunarak:

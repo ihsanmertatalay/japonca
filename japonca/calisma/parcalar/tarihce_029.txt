@@ -199,6 +199,19 @@ muddei → 主張者  ※şirk davacısı
 allame → 大学者（アッラーマ）
 izzet i islamiye → イスラームの尊厳
 huda → 導き（フダー）  ※dehânın mukabili
+teshir → 従えること  ※fiil-i İlahî
+nazar → まなざし（ナザル）
+istibdad i mutlak → 絶対的専制
+gizli cemiyet → 秘密結社
+islam deccali → イスラームのダッジャール
+haber → 述語（ハバル）  ※nahiv
+helal → 合法（ハラール）
+tahkik → 究明（タフキーク）  ※iman
+luzum → 必然の結びつき  ※mantık
+esas → 事件番号  ※numarası
+karar → 判決番号  ※numarası
+takib → 間を置かずに続くこと（タアキーブ）  ※fâ-i takibiye
+tevkif → 授け示されて定まったもの（タウキーフ）  ※esma
 
 ## Önceki bağlam (çevrilmeyecek)
 Üçüncüsü:
@@ -213,6 +226,10 @@ Eskişehir Mahkemesinde altı ay tedkikten sonra ve sebebi de cem'iyetçilik ve 
 ~~ KAYNAK FARKLARI (benzer → bu): “” → “ve”; “” → “ve”; “” → “evham”; “o evham” → “”; “” → “bir”; “garazı” → “garaz”; “ve” → “”; “küçük” → “küçücük”; “kanun ile” → “kanunla”; “yüz” → “yüzyirmi”; “altışar” → “altı”; “dörtbuçuk” → “dört”; “yani” → “”; “” → “da”; “” → “bütün”; “bütün” → “”; “kitabları” → “kitapları”; “kitablar” → “kitaplar”; “Mahkemelerinde tedkikten geçtikleri” → “Mahkemesindeki nazar-ı tedkikte kaldıkları”
 ~~ bu birimde ortak kısım: “Eskişehir Mahkemesinde altı ay tedkikten … halde, o mahkemeler ittifakla cem'iyetçilik”; benzer metinde ortak kısım: “Eskişehir Mahkemesinde altı ay tedkikten … halde, o mahkemeler ittifakla cem'iyetçilik,”
 ~~ MEVCUT ÇEVİRİSİ: 次のことである。エスキシェヒル裁判所においては、六か月の調べが行われた。その理由とされたのは、結社活動とタリーカ活動とであり、また、その疑心暗鬼を口実として、最高首長が、彼に対する個人的な悪意から、一部の司法の者たちを、彼に敵対するよう唆していた。それにもかかわらず、結社活動と、タリーカ活動と、『リサーレイ・ヌール』とに関しては無罪とし、ただ、『リサーレイ・ヌール』の小さな一部分である『ヒジャーブの論考』を口実として、法によってではなく、ただ良心の心証のみによって、百人の学徒のうち、五人、十人ほどの学徒に六か月ずつの刑を科した。その彼らも、調べの時までの四か月半は未決の拘留であり、すなわち、獄にとどまったのは一か月半であった。また、その十年後、デニズリ裁判所は、ふたたび九か月にわたり、結社活動やタリーカ活動といった幾つかの口実をもって、二十年にわたる彼のすべての手紙と著作とを、細部に至るまで調べた。それとともに、五箱の書物をアンカラの重罪裁判所へ送り、それらの書物と手紙とは、二年のあいだ、アンカラとデニズリの裁判所で調べを経た。それにもかかわらず、それらの裁判所は、一致して、結社活動、タリーカ活動
+~~ BENZER sualar:01900
+~~ KAYNAK FARKLARI (benzer → bu): “cem'iyetçi” → “cem'iyet"”; “” → “siyasî”; “ittiham” → “itham”; “tarîkat” → “cem'iyetçilik”
+~~ bu birimde ortak kısım: “cihetinde beraet kararı verip o … olduğunu insaniyeti sukut etmeyen bilir.”; benzer metinde ortak kısım: “cihetinde beraet kararı verip o … olduğunu, insaniyeti sukut etmeyen bilir.”
+~~ MEVCUT ÇEVİRİSİ (yalnız ilgili bölge; %KOPYA tam metni getirir): 結社についていえば、それは、イスラームの同胞愛という面における、来世に向けた兄弟愛である。政治結社ではないことについては、三つの裁判所が判決を下し、その点について無罪としたのである。〕、およびその他の口実に関して無罪の決定を下し、それらの書物と手紙とをそのまま持ち主たちに返還し、サイードを仲間たちとともに無罪としたのである。それにもかかわらず、彼を、政治結社の徒とみなし、陰謀家であるかのように告発し、司法の役人たちを、タリーカの点において彼に敵対するよう差し向けることが、どれほど不法なことであるかは、人間性の失われていない者ならば、知っている。
 
 == 3103 (tekrar; ÇEVRİLMEYECEK) Beşincisi:
    → 第五は、
@@ -377,212 +394,7 @@ Merhum Hasan Feyzi'nin Risale-i Nur Hakkındaki Manzumesi
 
 == 3153 (tekrar; ÇEVRİLMEYECEK) وَمَٓا اَرْسَلْنَاكَ اِلَّا رَحْمَةً لِلْعَالَم۪ينَ  âyetinin Veraset-i Ahmediye (A.M.) cihetinde, mana-yı işarî noktasında, bu asırda o Rahmetenlilâlemîn'in bi…
 
-== 3154 (tekrar; ÇEVRİLMEYECEK) Said Nursî
-   → サイード・ヌルスィー
-
-== 3155 (tekrar; ÇEVRİLMEYECEK) Huzur bulur bugün seninle âlem
-
-== 3156 (tekrar; ÇEVRİLMEYECEK) Ey bu asırda rahmet-i âlem Risale-i Nur
-
-== 3157 (tekrar; ÇEVRİLMEYECEK) Sürur bulur bugün seninle âdem
-
-== 3158 (tekrar; ÇEVRİLMEYECEK) Ey bir rahmet-i âlem Risale-i Nur
-
-== 3159 (tekrar; ÇEVRİLMEYECEK) Bu hasta gönüller çoktan perişan
-
-== 3160 (tekrar; ÇEVRİLMEYECEK) Varsa sende eğer Lokman'dan nişan
-
-== 3161 (tekrar; ÇEVRİLMEYECEK) Bir şifa sun, gel ey mahbub-u zîşan
-
-== 3162 (tekrar; ÇEVRİLMEYECEK) Ey cilve-i rahmet-i âlem Risale-i Nur
-
-== 3163 (tekrar; ÇEVRİLMEYECEK) Gelmez mi sonu bu uzun hecenin
-
-== 3164 (tekrar; ÇEVRİLMEYECEK) Geçmez mi gamı bu yaslı gecenin
-
-== 3165 (tekrar; ÇEVRİLMEYECEK) Zâri arttı, sabrı bitti nicenin
-
-== 3166 (tekrar; ÇEVRİLMEYECEK) Ey cilve-i rahmet-i âlem Risale-i Nur
-
-== 3167 (tekrar; ÇEVRİLMEYECEK) Fahr-i Âlem, Arş'tan bu yere indi
-
-== 3168 (tekrar; ÇEVRİLMEYECEK) Şah-ı Velayet gelip Düldül'e bindi
-
-== 3169 (tekrar; ÇEVRİLMEYECEK) Zülfikar'a bugün artık Nur dendi
-
-== 3170 (tekrar; ÇEVRİLMEYECEK) Ey bu zamanda rahmet-i âlem Risale-i Nur ...........
-
-== 3171 (tekrar; ÇEVRİLMEYECEK) Derdlere dermansın, mahbub-u cansın
-
-== 3172 (tekrar; ÇEVRİLMEYECEK) Hem câmi'-ül esma vel-Kur'ansın
-
-== 3173 (tekrar; ÇEVRİLMEYECEK) Hem de Nur-u Hak'tan bize ihsansın
-
-== 3174 (tekrar; ÇEVRİLMEYECEK) Ey bir rahmet-i âlem Risale-i Nur
-
-== 3175 (tekrar; ÇEVRİLMEYECEK) Bu âlemde madde değil, bir özsün
-
-== 3176 (tekrar; ÇEVRİLMEYECEK) Her zerreden bakan bütün bir gözsün
-
-== 3177 (tekrar; ÇEVRİLMEYECEK) Kâinatı hayran eden bütün bir yüzsün
-
-== 3178 (tekrar; ÇEVRİLMEYECEK) Ey misal-i rahmet-i âlem Risale-i Nur ...........
-
-== 3179 (tekrar; ÇEVRİLMEYECEK) Çünki sensin bu asırda Rahmetenlilâlemîn'in cilvesi
-
-== 3180 (tekrar; ÇEVRİLMEYECEK) Çünki sensin şimdi Şefî-ül Müznibîn'in vârisi
-
-== 3181 (tekrar; ÇEVRİLMEYECEK) Agisna ya Gıyas-el Müstagîsîn, bir duası
-
-== 3182 (tekrar; ÇEVRİLMEYECEK) Ey şu'le-i rahmet-i âlem Risale-i Nur
-
-== 3183 (tekrar; ÇEVRİLMEYECEK) Şifa bulsun şimdi biraz yaramız
-
-== 3184 (tekrar; ÇEVRİLMEYECEK) Revaç bulsun geçmez olan paramız
-
-== 3185 (tekrar; ÇEVRİLMEYECEK) Saç nurunu, aka dönsün karamız
-
-== 3186 (tekrar; ÇEVRİLMEYECEK) Ey ziya-i rahmet-i âlem Risale-i Nur ...........
-
-== 3187 (tekrar; ÇEVRİLMEYECEK) Meylimiz yok yalancı bir dünyaya
-
-== 3188 (tekrar; ÇEVRİLMEYECEK) Son verdik biz bid'alara, riyaya
-
-== 3189 (tekrar; ÇEVRİLMEYECEK) Kapılmayız öyle kuru hülyaya
-
-== 3190 (tekrar; ÇEVRİLMEYECEK) Ey bir hakikat-ı rahmet-i âlem Risale-i Nur
-
-== 3191 (tekrar; ÇEVRİLMEYECEK) Yok bizde cem'iyet kurma hülyası
-
-== 3192 (tekrar; ÇEVRİLMEYECEK) Yok başka bir yola gitme sevdası
-
-== 3193 (tekrar; ÇEVRİLMEYECEK) Olduk ancak Nur'un derdli şeydası
-
-== 3194 (tekrar; ÇEVRİLMEYECEK) Ey derdlilere rahmet-i âlem Risale-i Nur ...........
-
-== 3195 (tekrar; ÇEVRİLMEYECEK) Geçmişiz hep medihlerden senadan
-
-== 3196 (tekrar; ÇEVRİLMEYECEK) Yüz çevirdik servetlerden gınadan
-
-== 3197 (tekrar; ÇEVRİLMEYECEK) Nur isteriz, geçmeden bu fenadan
-
-== 3198 (tekrar; ÇEVRİLMEYECEK) Ey bu asırda rahmet-i âlem Risale-i Nur ...........
-
-== 3199 (tekrar; ÇEVRİLMEYECEK) Âşıkların, arşa çıkan feryadı
-
-== 3200 (tekrar; ÇEVRİLMEYECEK) Ağlatıyor o pâk ruhlu ecdadı
-
-== 3201 (tekrar; ÇEVRİLMEYECEK) Allah için eyle bize imdadı
-
-== 3202 (tekrar; ÇEVRİLMEYECEK) Ey muhtaçlara rahmet-i âlem Risale-i Nur
-
-== 3203 (tekrar; ÇEVRİLMEYECEK) Gökler saldı bela, yer verdi bela
-
-== 3204 (tekrar; ÇEVRİLMEYECEK) Sarstı âfâkı bir acı vaveylâ
-
-== 3205 (tekrar; ÇEVRİLMEYECEK) Rahmet et âleme ey Nur-u Mevlâ
-
-== 3206 (tekrar; ÇEVRİLMEYECEK) Ey cilve-i rahmet-i âlem Risale-i Nur
-
-== 3207 (tekrar; ÇEVRİLMEYECEK) Bir yanda sel var, bir yanda kan akar
-
-== 3208 (tekrar; ÇEVRİLMEYECEK) Bu bela ateşi âlemi yakar
-
-== 3209 (tekrar; ÇEVRİLMEYECEK) Ağlayan bu beşer hep sana bakar
-
-== 3210 (tekrar; ÇEVRİLMEYECEK) Ey nümune-i rahmet-i âlem Risale-i Nur
-
-== 3211 (tekrar; ÇEVRİLMEYECEK) Çevrildi ateşle bu koca dünya
-
-== 3212 (tekrar; ÇEVRİLMEYECEK) Bir Cehennem gibi kaynadı derya
-
-== 3213 (tekrar; ÇEVRİLMEYECEK) Yetiş imdada ey şah-ı evliya
-
-== 3214 (tekrar; ÇEVRİLMEYECEK) Ey bu zamanda rahmet-i âlem Risale-i Nur ...........
-
-== 3215 (tekrar; ÇEVRİLMEYECEK) Zındıkaya, küfre karşı saldırdın
-
-== 3216 (tekrar; ÇEVRİLMEYECEK) Gönüllerden kederleri kaldırdın
-
-== 3217 (tekrar; ÇEVRİLMEYECEK) Bizi nurun deryasına daldırdın
-
-== 3218 (tekrar; ÇEVRİLMEYECEK) Ey bîçarelere rahmet-i âlem Risale-i Nur
-
-== 3219 (tekrar; ÇEVRİLMEYECEK) Kaldıramaz sana aslâ kimse el
-
-== 3220 (tekrar; ÇEVRİLMEYECEK) Bağlıyoruz bizler sana candan bel
-
-== 3221 (tekrar; ÇEVRİLMEYECEK) Dünyalara sensin ümid ve emel
-
-== 3222 (tekrar; ÇEVRİLMEYECEK) Ey ziya-i rahmet-i âlem Risale-i Nur
-
-== 3223 (tekrar; ÇEVRİLMEYECEK) Sen ordu kurmazsın erle, uşakla
-
-== 3224 (tekrar; ÇEVRİLMEYECEK) Savaşmazsın öyle topla, bıçakla
-
-== 3225 (tekrar; ÇEVRİLMEYECEK) Nurunla şu asrı tutup kucakla
-
-== 3226 (tekrar; ÇEVRİLMEYECEK) Ey şimdi rahmet-i âlem Risale-i Nur
-
-== 3227 (tekrar; ÇEVRİLMEYECEK) Bitsin de, bu korkunç tufan-ı şedid
-
-== 3228 (tekrar; ÇEVRİLMEYECEK) Açılsın yepyeni bir devr-i mes'ud
-
-== 3229 (tekrar; ÇEVRİLMEYECEK) Onsekiz bin âlem eylesin hep îd
-
-== 3230 (tekrar; ÇEVRİLMEYECEK) Ey ehl-i Kur'ana rahmet-i âlem Risale-i Nur
-
-== 3231 (tekrar; ÇEVRİLMEYECEK) Geliyor şu karşıdan gerçi bir zulmet
-
-== 3232 (tekrar; ÇEVRİLMEYECEK) Fakat sensin bugün atâ-yı rahmet
-
-== 3233 (tekrar; ÇEVRİLMEYECEK) Boğacaksın onu nurunla elbet
-
-== 3234 (tekrar; ÇEVRİLMEYECEK) Ey bir rahmet-i âlem Risale-i Nur
-
-== 3235 (tekrar; ÇEVRİLMEYECEK) Kızıl ejder yuvamıza girmesin
-
-== 3236 (tekrar; ÇEVRİLMEYECEK) Zehirli eli yakamıza ermesin
-
-== 3237 (tekrar; ÇEVRİLMEYECEK) Karşı durup nurun fırsat vermesin
-
-== 3238 (tekrar; ÇEVRİLMEYECEK) Ey seyf-i rahmet-i âlem Risale-i Nur
-
-== 3239 (tekrar; ÇEVRİLMEYECEK) Kara duman üstümüzden dağılsın
-
-== 3240 (tekrar; ÇEVRİLMEYECEK) Kızıl alev sönüp âlem ayılsın
-
-== 3241 (tekrar; ÇEVRİLMEYECEK) Bu zaferin haşre kadar anılsın
-
-== 3242 (tekrar; ÇEVRİLMEYECEK) Ey zülfikar-ı rahmet-i âlem Risale-i Nur
-
-== 3243 (tekrar; ÇEVRİLMEYECEK) O soydandır nice canlar yakanlar
-
-== 3244 (tekrar; ÇEVRİLMEYECEK) O soydandır evler barklar yıkanlar
-
-== 3245 (tekrar; ÇEVRİLMEYECEK) O soydandır sana kinle bakanlar
-
-== 3246 (tekrar; ÇEVRİLMEYECEK) Ey hüccet-i rahmet-i âlem Risale-i Nur
-
-== 3247 (tekrar; ÇEVRİLMEYECEK) Masumların kanlarını içerler
-
-== 3248 (tekrar; ÇEVRİLMEYECEK) Ebu Cehl'i, Nemrudları geçerler
-
-== 3249 (tekrar; ÇEVRİLMEYECEK) Ölümlerden ölümleri seçerler
-
-== 3250 (tekrar; ÇEVRİLMEYECEK) Ey şimdi bir rahmet-i âlem Risale-i Nur
-
-== 3251 (tekrar; ÇEVRİLMEYECEK) Bir mikrop ki, ciğerleri dişliyor
-
-== 3252 (tekrar; ÇEVRİLMEYECEK) Kanımızla kendisini besliyor
-
-== 3253 (tekrar; ÇEVRİLMEYECEK) Temiz yurdu telvis edip pisliyor
-
-== 3254 (tekrar; ÇEVRİLMEYECEK) Ey bir eczahane-i rahmet-i âlem Risale-i Nur
-
-== 3255 (tekrar; ÇEVRİLMEYECEK) Gazilerin, fatihlerin konağı
-
-== 3256 (tekrar; ÇEVRİLMEYECEK) Seyyidlerin, serverlerin otağı
+== (… arada 103 tekrar birimi daha …)
 
 == 3257 (tekrar; ÇEVRİLMEYECEK) Bu vatandır, şehidlerin yatağı
 
@@ -595,45 +407,7 @@ O şehidlerin ala dönmüş kefeni
 
 == 3261 (tekrar; ÇEVRİLMEYECEK) Öper melekler de nurlu na'şını
 
-== 3262 (tekrar; ÇEVRİLMEYECEK) Ey cilve-i rahmet-i âlem Risale-i Nur
-
-== 3263 (tekrar; ÇEVRİLMEYECEK) Kur'an diyor ölmemiştir, diridir
-
-== 3264 (tekrar; ÇEVRİLMEYECEK) Herbirisi Hakk'ın arslan eridir
-
-== 3265 (tekrar; ÇEVRİLMEYECEK) Türbeleri yürekleri titretir
-
-== 3266 (tekrar; ÇEVRİLMEYECEK) Ey âyine-i rahmet-i âlem Risale-i Nur
-
-== 3267 (tekrar; ÇEVRİLMEYECEK) Armağansın çünki asil millete
-
-== 3268 (tekrar; ÇEVRİLMEYECEK) Düşmeyelim bir gün bile zillete
-
-== 3269 (tekrar; ÇEVRİLMEYECEK) Götür bizi şanlı büyük devlete
-
-== 3270 (tekrar; ÇEVRİLMEYECEK) Ey misal-i rahmet-i âlem Risale-i Nur
-
-== 3271 (tekrar; ÇEVRİLMEYECEK) Eyleyeler nurun ile hep savlet
-
-== 3272 (tekrar; ÇEVRİLMEYECEK) Zaferlerle şanlar bulur bu millet
-
-== 3273 (tekrar; ÇEVRİLMEYECEK) Şarka, garba ziya salsın bu devlet
-
-== 3274 (tekrar; ÇEVRİLMEYECEK) Ey bizlere rahmet-i âlem Risale-i Nur
-
-== 3275 (tekrar; ÇEVRİLMEYECEK) Nurdan kanadın, hem sağlam kolun var
-
-== 3276 (tekrar; ÇEVRİLMEYECEK) Nurdan senin Hakk'a giden yolun var
-
-== 3277 (tekrar; ÇEVRİLMEYECEK) Kabul et bir kemter Feyzi kulun var
-
-== 3278 (tekrar; ÇEVRİLMEYECEK) Ey bu asırda rahmet-i âlem Risale-i Nur!
-
-== 3279 (tekrar; ÇEVRİLMEYECEK) اَلسَّلَامُ عَلَيْكُمْ وَ رَحْمَةُ اللّٰهِ وَ بَرَكَاتُهُ 
-
-== 3280 (tekrar; ÇEVRİLMEYECEK) Üstadım, Efendim Hazretleri!
-
-== 3281 (sonra çevrilecek, ATLA) وَمَٓا اَرْسَلْنَاكَ اِلَّا رَحْمَةً لِلْعَالَم۪ينَ  âyetinin nurlarından, nurun sayesinde alabildiğim bir zerreyi bu şekilde yazdım ve huzur-u irfanınıza sundum. Kabulünü rica eder, selâmlarımızı sun…
+== (… arada 20 tekrar birimi daha …)
 
 == 3282 (tekrar; ÇEVRİLMEYECEK) Bîçare talebeniz
 

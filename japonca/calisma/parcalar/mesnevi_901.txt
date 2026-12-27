@@ -1,0 +1,48 @@
+# PARÇA mesnevi_901 — Mesnevî-i Nuriye (sayfa 99–267)
+
+## Terimler (bu parçada geçenler; bağlayıcı)
+sure → 章  ※sure adı §7
+farz → 義務（ファルド）  ※farz-ı kifaye 連帯義務, farz-ı ayn 個人義務
+namaz → 礼拝
+hesab → 清算  ※âhiret hesabı
+risale → 論考
+yunus → ユーヌス
+
+## Önceki bağlam (çevrilmeyecek)
+(Haşiye): Bu Farisî münacat, kısalığına rağmen çok uzun hakikatleri ihtiva etmektedir. Ankara'da otuzbeş sene evvel tab' edildiği vakit, Afgan Sefiri Sultan Ahmed çok beğenmiş ve Afgan Şah'ına bir aded bu münacattan hediye göndermiştir. Türkçe tercümesi "İhtiyarlar Risalesi"nde ve "Onyedinci Söz"de olduğundan tercüme edilmedi.
+(Bu kısım, müellifin kendi Türkçesidir)
+1339 tarihinde, Meclis-i Meb'usana hitaben yazdığım bir hutbenin suretidir
+
+## BİRİMLER
+
+== 725 (tekrar; ÇEVRİLMEYECEK) بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ 
+   → بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ［「慈悲あまねく慈愛深きアッラーの御名によって」］
+
+@@ 726
+⟦A1: اِنَّ الصَّلٰوةَ كَانَتْ عَلَى الْمُؤْمِن۪ينَ كِتَابًا مَوْقُوتًا⟧ [Meali: "Şüphesiz ki namaz, müminler üzerine belli vakitler için farz olarak yazılmıştır." Nisâ Sûresi, 4:103.]
+
+== 727 (çevrildi; bağlam) → イスラームの奮闘者（ムジャーヒド）たちよ！　事を解き、また結ぶ権能を担う人々よ！
+
+== 1159 (tekrar; ÇEVRİLMEYECEK) Mukaddeme
+   → 序論
+
+@@ 1160
+Bu risalenin te'lifinden oniki sene evvel
+~~ BENZER sualar:01115
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ benzer metinde ortak kısım: “:Bu risalenin te'lifinden oniki sene … risalenin te'lifinden oniki sene evvel.}”
+~~ MEVCUT ÇEVİRİSİ (yalnız ilgili bölge; %KOPYA tam metni getirir): 〔原注：この論考が著される十二年前のことである。〕十二年前、私は次のようなことを耳にした。最も恐るべき、頑迷なる一人の隠れたる背教者（ズィンディーク）が、クルアーンに対する悪しき企てを、その翻訳によって行い始め、こう言ったという。「クルアーンを翻訳せよ。それがどれほどの代物であるか、知れわたるように」。
+
+== 1161 (çevrildi; bağlam) → 〔原注：ここで十二年前と言われている時期は、ヒジュラ暦1340年、西暦1921年である（発行者）〕主の御恩顧によって、アッラーを知ること（マアリファ）における思索の歩みと、心の旅と、魂の諸々の開顕とのうちに現れ出た、唯一性の信仰（タウヒード）の閃きのいくつかを、私はアラビア語で、覚え書きの形をとって、『花（ズフラ）』『炎（シュウラ）』『種粒（ハッバ）』『香り（シェンメ）』『微粒子（ザッラ）』『雫（カトラ）』などの諸論考に書き留めておいた。それらは、長い真理のただ一端のみを示し、輝かしい光のただ一 … れらの閃光の大意を、一部は説明を加え、一部は短いままに、トルコ語で書くことを余儀なくされたのである。これらの覚え書きとアラビア語の諸論考とは、新サイードが、真理の知識のうちから、いちばん初めに、ある程度まで目の当たりにするという形で見たものであるので、手を加えることなく、その大意が書かれた。それゆえ、いくつかの文は、他の諸々の「言葉」の中でも述べられているが、ここでもまた述べられている。また一部は、きわめて簡約なものでありながら、説明を加えていない。その本来の精妙な美しさを失わせないためである。
+
+== 2041 (çevrildi; bağlam) → また別の一つの「知れ」の節において、しもべとしての務め（ウブーディーヤ）は、後に来る報いへの前置きではなく、先に授けられた恵みの帰結であることを説き明かした後、まことに真理に満ちた、広い意味をもつ「知れ」の節々へと移る。そして、『光の最初の扉』と『小さな言葉』とに、その大意がある程度見いだされる諸真理を解き明かすことをもって、この貴重にして重要な論考は結ばれる。⟦P267⟧この貴重な論考に収められたもののうち、太陽のように光に満ち、月のように輝かしい一例は、次のとおりである。英知に満ちたクルアーンは、万有にあるもののうち、人間に関わり、人間に益するものを、想い起こさせるために述べる。しかし、英知に満ちたクルアーンのその言明は、ただその効用のみに限られるのではない。なぜなら人間は、自らと関わりがあり、自らに益をもたらす一つの微粒子に、自らと関わりのない一つの太陽よりも、いっそうの重みを置くからである。たとえば、
+
+@@ 2042
+⟦A1: وَالْقَمَرَ قَدَّرْنَاهُ مَنَازِلَ ٭ لِتَعْلَمُوا عَدَدَ السِّن۪ينَ وَالْحِسَابَ⟧ [Meali: "Yılları ve hesabı bilesiniz diye." Yûnus Sûresi, 10:5.]
+~~ (bu parçadaki @@ 1656 ile kısmen aynı; ortak kısımların çevirisi aynı olsun)
+
+== 2043 (çevrildi; bağlam) → すなわち、月が地球の周りを巡ることが、至高なるアッラーによって定められたことの、きわめて多くの叡智のうちの一つの叡智は、人類が、その日々を、月々を、年々を計算し、知ることである。しかし、月がこのように定められたことは、われらにとってまことに必要なこの効用のみに限られるのではない。威厳あふれる創造主の御名を映す鏡としての務めを果たす、幾千もの叡智が、なおほかにある。
+
+## Sonraki bağlam (çevrilmeyecek)
+Bu kıymetdar risalenin âhirinde, altı katrede İ'caz-ı Kur'anı hülâsa eden küçük fakat o nisbette şümullü bir risale vardır.
+MU'CİZE-İ KÜBRADAN BİRKAÇ KATREYİ TAZAMMUN EDEN ONDÖRDÜNCÜ REŞHA

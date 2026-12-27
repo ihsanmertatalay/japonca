@@ -8,6 +8,7 @@ irade i ilahiye → アッラーの御意志
 hikmet → 叡智  ※felsefe/tabiî ilim manasında 哲学・学問; "hikmet-i beşeriye" 人間の哲学
 inayet → 恩顧
 ihsan → 恵与  ※tasavvuf bağlamında 善美（イフサーン）
+ikram → 厚遇・恩賜  ※ikram-ı İlahî アッラーの恩賜
 sefkat → 慈愛
 merhamet → 憐れみ
 riza yi ilahi → アッラーのご満悦
@@ -15,17 +16,22 @@ kader i ilahi → アッラーの定命
 kader → 定命（カダル）
 kaza → 定めの執行（カダー）  ※"kaza ve kader" 定めの執行と定命; yargı/kazâ-i maaş gibi başka manaya dikkat
 kuran i hakim → 英知に満ちたクルアーン
+mucize → 奇跡  ※mu'cizat 諸奇跡
 ayet → 御言葉（アーヤ）  ※Kur'an âyeti; kevnî delil manasında 徴; sayı verirken 節
 sure → 章  ※sure adı §7
+tefsir → 解釈（タフスィール）  ※eser için 注釈書
 sahs i manevi → 精神的共同人格  ※bir şahıs hakkında 霊的人格
 hadis → ハディース
 farz → 義務（ファルド）  ※farz-ı kifaye 連帯義務, farz-ı ayn 個人義務
+vacib → 必須（ワージブ）  ※kelâm/felsefede 必然（的存在）
+namaz → 礼拝
 zekat → 浄財（ザカート）
 hac → 巡礼（ハッジ）
 suhur u selase → 聖なる三か月
 dua → 祈願  ※du'a
 teslim → 帰順  ※silah/evrak teslimi vb. ise bağlama göre
 fikir → 思索・考え
+sukur → 感謝
 ibadet → 崇拝行為（イバーダ）
 iman i tahkiki → 究明に基づく信仰
 iman → 信仰（イーマーン）  ※parantez yalnız ilk geçişte
@@ -43,6 +49,7 @@ dinsiz → 無宗教の  ※dinsizlik 無宗教
 kabir → 墓
 ahiret → 来世
 hayat i ebediye → 永遠の生
+hayat i bakiye → 永続する生
 hayat i dunyeviye → 現世の生
 saadet i ebediye → 永遠の幸福
 cennet → 楽園  ※cennet-i a'lâ 至高の楽園, Firdevs フィルダウス
@@ -84,6 +91,7 @@ iktisad → 節度・倹約
 derd i maiset → 生計の苦労
 sevab → 報奨
 tarikat → タリーカ（スーフィー教団の道）
+keramet → 聖者の奇瑞（カラーマ）
 ehl i iman → 信仰の徒
 ehl i dunya → 現世の徒
 ehl i siyaset → 政治家たち
@@ -96,6 +104,8 @@ risaleler → 諸論考
 said → サイード
 ustad → 師  ※hitapta わが師よ／師; Üstadımız われらの師
 mektub → 書簡  ※Yirminci Mektub: 第二十の書簡; sıradan mektup: 手紙
+lem alar → 『閃光集』
+lem a → 閃光  ※Otuzuncu Lem'a: 第三十の閃光
 sua → 光線  ※Yedinci Şua: 第七の光線
 lahika → 補遺書簡（ラーヒカ）
 zerre → 微粒子
@@ -157,6 +167,7 @@ tezyin → 飾りつけ
 kull → 全体（クッル）
 kulli → 普遍なるもの（クッリー）
 cuzi → 個別なるもの（ジュズイー）
+tahsidat → 力の結集
 bida → ビドア（後代の逸脱）
 vekil → 委ねられる御方（ワキール）  ※ni'mel vekil
 imkanat → 可能性（イムカーン）
@@ -178,6 +189,7 @@ mudafaaname → 弁明書
 mucib → 応え給う御方（ムジーブ）  ※isim
 zabita → 治安当局
 gayretullah → アッラーの峻厳なるお怒り（ガイラ）
+nokta → 『ヌクタ（点）』  ※risale adı
 fazl → 恵み
 iltifat → 転換（イルティファート）  ※belâgatta gaybetten hitaba geçiş
 mehaz → 源泉
@@ -187,8 +199,20 @@ meyve → 『果実の論考』  ※Risalesi
 ikaz → 警醒  ※Yirmibirinci Söz'ün beş ikazı
 asil → 根本（第〜の根本）  ※On İki Asıl başlıkları
 selamet → 健全さ  ※kelâmda
+medar → 根拠  ※Birinci Medar
 hale → ハレー彗星  ※kuyruklu yıldız
 muddei → 主張者  ※şirk davacısı
+istida → 請願書
+nazar → まなざし（ナザル）
+haber → 述語（ハバル）  ※nahiv
+tahkik → 究明（タフキーク）  ※iman
+hulul → 神なるものが物に宿ること（フルール）
+luzum → 必然の結びつき  ※mantık
+taciz → 相手の無力を思い知らせること（タアジーズ）  ※belâgat: âciz bırakma
+esas → 事件番号  ※numarası
+karar → 判決番号  ※numarası
+takib → 間を置かずに続くこと（タアキーブ）  ※fâ-i takibiye
+katl → 殺すこと（カトル）
 
 ## Önceki bağlam (çevrilmeyecek)
 4- Hem Barla, hem Isparta, hem Emirdağ'da çobanlara derdi: "Bu hayvanlara bakmak, büyük bir ibadettir. Hattâ bazı Peygamberler de çobanlık yapmışlar. Yalnız siz farz namazınızı kılınız, tâ hizmetiniz Allah için olsun."
@@ -326,6 +350,7 @@ Beni hapislere sokan muarızlarımın bir bahaneleri de -o mahkemede ondan berae
    → بِاسْمِهِ سُبْحَانَهُ［あらゆる欠如から超絶し給うアッラーの御名によって］
 
 == 2794 (tekrar; ÇEVRİLMEYECEK) اَلسَّلَامُ عَلَيْكُمْ وَ رَحْمَةُ اللّٰهِ وَ بَرَكَاتُهُ 
+   → اَلسَّلَامُ عَلَيْكُمْ وَ رَحْمَةُ اللّٰهِ وَ بَرَكَاتُهُ［あなたがたの上に、平安と、アッラーの慈悲と、その祝福とがあらんことを］
 
 == 2795 (tekrar; ÇEVRİLMEYECEK) Aziz, sıddık kardeşlerim!
    → 親愛なる、誠実なる兄弟たちよ！
@@ -367,6 +392,7 @@ Umum kardeşlerime birer birer selâm ve kârı binler olan Leyle-i Mi'racınız
    → بِاسْمِهِ سُبْحَانَهُ［あらゆる欠如から超絶し給うアッラーの御名によって］
 
 == 2809 (tekrar; ÇEVRİLMEYECEK) اَلسَّلَامُ عَلَيْكُمْ وَ رَحْمَةُ اللّٰهِ وَ بَرَكَاتُهُ 
+   → اَلسَّلَامُ عَلَيْكُمْ وَ رَحْمَةُ اللّٰهِ وَ بَرَكَاتُهُ［あなたがたの上に、平安と、アッラーの慈悲と、その祝福とがあらんことを］
 
 == 2810 (tekrar; ÇEVRİLMEYECEK) Aziz, sıddık kardeşlerim!
    → 親愛なる、誠実なる兄弟たちよ！
@@ -416,9 +442,23 @@ Hem bunu kat'iyyen ilân ediyorum ki: Risale-i Nur, Kur'anın malıdır. Benim n
 @@ 2826
 Aziz kardeşlerim; müdafaatımda onlara cevaben demiştim ki:
 
-== 2827 (sonra çevrilecek, ATLA) Onlar bana ait değil ve o kerametlere sahib olmak benim haddim değil. Belki Kur'anın mu'cize-i maneviyesinin tereşşuhatı ve lem'alarıdır ki hakikî bir tefsiri olan Risale-i Nur'da kerametler şeklini a…
+@@ 2827
+Onlar bana ait değil ve o kerametlere sahib olmak benim haddim değil. Belki Kur'anın mu'cize-i maneviyesinin tereşşuhatı ve lem'alarıdır ki hakikî bir tefsiri olan Risale-i Nur'da kerametler şeklini alarak (şakirdlerinin kuvve-i maneviyelerini takviye etmek için) ikramat-ı İlahiye nev'indendir. İkramın izharı bir şükürdür, caizdir, hem makbuldür. Şimdi ehemmiyetli bir sebebe binaen bu cevabı bir parça izah edeceğim. Ve "Ne için izhar ediyorum ve ne için bu noktada bu kadar tahşidat yapıyorum?" diye sual edildi.
+~~ BENZER sualar:03966
+~~ KAYNAK FARKLARI (benzer → bu): “İkram ise,” → “İkramın”
+~~ bu birimde ortak kısım: “Onlar bana ait değil ve … bir şükürdür, caizdir, hem makbuldür.”
+~~ MEVCUT ÇEVİRİSİ: それらは、私に属するものではない。そして、それらの奇瑞の持ち主となることは、私の分を超えている。むしろそれらは、クルアーンの精神的な奇跡から滲み出たものであり、その諸々の閃光であって、その真の解釈である『リサーレイ・ヌール』において奇瑞の形を取り、その弟子たちの精神力を強めるための、アッラーの恩賜の類いである。そして恩賜は、それを公に示すことが一つの感謝であり、許されたことであり、また嘉せられることでもある。
+~~ BENZER sualar:03967
+~~ KAYNAK FARKLARI (benzer → bu): “” → “bu”; “ve ne için birkaç aydır bu mevzuda çok ileri gidiyorum. Ekser mektublar o keramete bakıyor?"” → “”
+~~ bu birimde ortak kısım: “Şimdi ehemmiyetli bir sebebe binaen … tahşidat yapıyorum?" diye sual edildi.”
+~~ MEVCUT ÇEVİRİSİ: 今、ある重要な理由に基づいて、その答えをいくらか説き明かすことにする。すなわち、「何のためにそれを公に示しているのか。何のために、この点において、これほどの力の結集をしているのか。何のために、ここ数か月、この主題においてこれほど深く踏み込んでいるのか。多くの手紙が、その奇瑞に向けられているではないか」と問われたのである。
 
-== 2828 (sonra çevrilecek, ATLA) Elcevab: Risale-i Nur'un hizmet-i imaniyede bu zamanda binler tahribatçılara mukabil yüzbinler tamiratçısı bulunmak lâzım gelirken, hem benimle lâakal yüzer kâtib ve yardımcı bulunmasına ihtiyaç varke…
+@@ 2828
+Elcevab: Risale-i Nur'un hizmet-i imaniyede bu zamanda binler tahribatçılara mukabil yüzbinler tamiratçısı bulunmak lâzım gelirken, hem benimle lâakal yüzer kâtib ve yardımcı bulunmasına ihtiyaç varken, değil çekinmek ve temas etmemek, belki millet ve ehl-i idarenin takdir ile ve teşvik ile yardım ve temas etmesi zarurî iken ve o hizmet-i imaniye hayat-ı bâkiyeye baktığı için hayat-ı fâniyenin meşgalelerine ve faidelerine tercih etmek, ehl-i imana vâcib iken, kendimi misal alarak derim ki: Beni herşeyden ve temastan ve yardımcılardan men'etmekle beraber aleyhimizde olanlar bütün kuvvetleriyle arkadaşlarımın kuvve-i maneviyelerini kırmak ve benden ve Risale-i Nur'dan soğutmak ve benim gibi ihtiyar, hasta, zaîf, garib, kimsesiz bir bîçareye, binler adamın göreceği vazifeyi (başına) yüklemek ve bu tecrid ve tazyiklerden maddî bir hastalık nev'inden insanlar ile temas ve ihtilattan çekilmeğe mecbur olmak, hem o derece tesirli bir tarzda halkları ürkütmek ki, en ziyade merbut görülen bazı dostları bana selâm vermemek, hattâ bazı namazı da terketmek derecesinde ürkütmekle kuvve-i maneviyeyi kırmak cihetleriyle ve sebebleriyle, ⟦P481⟧ ihtiyarım haricinde bütün o manilere karşı Risale-i Nur şakirdlerinin kuvve-i maneviyelerinin takviyesine medar ikramat-ı İlahiyeyi beyan ederek Risale-i Nur etrafında manevî bir tahşidat yaptırmak ve Risale-i Nur kendi kendine, tek başıyla (başkalarına muhtaç olmayarak) bir ordu kadar kuvvetli olduğunu göstermek hikmetiyle bu çeşit şeyler bana yazdırılmış. Yoksa hâşâ kendimizi satmak ve beğendirmek ve temeddüh etmek, hodfüruşluk etmek ise; Risale-i Nur'un ehemmiyetli bir esası olan ihlas sırrını bozmaktır. İnşâallah Risale-i Nur kendi kendini hem müdafaa ettiği, hem kıymetini tam gösterdiği gibi, bizi de manen müdafaa edip kusurlarımızı afvettirmeğe vesile olacaktır.
+~~ BENZER sualar:03969
+~~ KAYNAK FARKLARI (benzer → bu): “imaniyesinde” → “imaniyede”; “tamiratçı” → “tamiratçısı bulunmak”; “bulunmak” → “bulunmasına”; “idare” → “idarenin”; “etmek” → “etmesi”; “men'etmek ile” → “men'etmekle”; “” → “bir”; “tazyiklerde” → “tazyiklerden”; “nev'inde” → “nev'inden”; “ürküttürmek ile” → “ürkütmek ki, en ziyade merbut görülen bazı dostları bana selâm vermemek, hattâ bazı namazı da terketmek derecesinde ürkütmekle”; “ve” → “”; “kendine,” → “kendini”; “kendini” → “”
+~~ bu birimde ortak kısım: “Risale-i Nur'un hizmet-i imaniyede bu … edip kusurlarımızı afvettirmeğe vesile olacaktır.”; benzer metinde ortak kısım: “Risale-i Nur'un hizmet-i imaniyesinde bu … edip kusurlarımızı afvettirmeğe vesile olacaktır.”
+~~ MEVCUT ÇEVİRİSİ: 『リサーレイ・ヌール』の信仰への奉仕においては、この時代、幾千もの破壊者たちに対して、幾十万もの修復者が必要である。また、私とともに、少なくとも数百人ずつの書き手と助け手とがいる必要がある。忌避して接触を断つどころか、むしろ国民と為政の人々とが、評価と激励とをもって、これを助け、これと接することが必要不可欠である。そして、その信仰への奉仕は永続する生に向けられたものであるから、それを、儚い生の諸々の用事や利益よりも優先することは、信仰の徒にとって必須（ワージブ）である。それにもかかわらず――私自身を例に取って言うならば――人々は、私を、あらゆるものから、接触から、助け手たちから遮っている。それとともに、われらに敵対する者たちは、全力をもって、私の仲間たちの精神力を砕こうとし、彼らの心を、私と『リサーレイ・ヌール』とから離れさせようとし、私のような、老いて、病み、弱く、異郷にある、身寄りのない哀れな者に、幾千もの人が果たすべき務めを（その頭上に）負わせている。また、この隔離と圧迫とのなかで、私は、一種の身体の病のようなもののために、人々との接触と交わりとから身を退くことを余儀なくされている。さらに、これほど⟦P681⟧効き目のある形で人々を怯えさせて、精神力を砕こうとしている。これらの側面と理由とのゆえに、私の選択によることなく、それらすべての妨げに対して、『リサーレイ・ヌール』の弟子たちの精神力を強める拠り所となる、アッラーの恩賜を説き明かし、『リサーレイ・ヌール』の周りに精神的な力の結集をなさしめ、『リサーレイ・ヌール』が、それ自らで、ただひとりで（ほかの者たちを必要とすることなく）、一つの軍勢ほどに力強いことを示す、という叡智をもって、この種の事柄が私に書かされたのである。さもなければ――断じて否――自らをひけらかし、気に入られようとし、自らを讃え、自己の売り込みをするというのであれば、それは、『リサーレイ・ヌール』の重要な一つの原則である、至誠（イフラース）の秘義を損なうことである。インシャーアッラー、『リサーレイ・ヌール』は、自らをそれ自らで守り、またその価値を余すところなく示しているように、われらをも精神的に守り、われらの過ちが赦される手だてとなるであろう。すべての兄弟たちと姉妹たちに、とりわけ、祈願を嘉せられる、祝福された、罪なき子らの一団と、敬うべき老いたる人々の集いとの、その一人ひとりに、幾千もの平安の挨拶と祈願とを送りつつ、その尊きラマダーン月を祝し、その祈願を請い願うものである。
 
 ## Sonraki bağlam (çevrilmeyecek)
 Aziz kardeşlerim; Risale-i Nur'un zuhurundan kırk sene evvel, geniş bir hiss-i kabl-el vuku', acib bir tarzda; hem bende, hem bizim köyde, hem nahiyemizde tezahür ettiğine şimdi bir ihtar-ı manevî ile kat'î kanaatım gelmiş. Şefik ve kardeşim Abdülmecid gibi eski talebelerime bu sırrı fâşetmek isterd

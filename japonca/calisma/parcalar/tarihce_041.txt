@@ -133,6 +133,11 @@ itikad → 信条（イウティカード）  ※ilim mertebesi
 sozler mecmuasi → 『言葉集』
 cennet ul firdevs → フィルダウスの楽園
 hutbe → 説教（フトバ）
+rehber → 『青年の導き』  ※Gençlik Rehberi
+haber → 述語（ハバル）  ※nahiv
+cevher → 実体（ジャウハル）  ※kelâm
+muskilat → 難解なる箇所（ムシュキラート）  ※Kur'an'da
+karar → 判決番号  ※numarası
 
 ## Önceki bağlam (çevrilmeyecek)
 Câmi-ül Ezher Üniversitesi Türk Talebeleri namına
@@ -334,6 +339,7 @@ Bu hizmette muvaffak olmak için, sizin binbir müşkilâtla ikazkâr ve irşadk
    → サイード・ヌルスィー
 
 == 4594 (tekrar; ÇEVRİLMEYECEK) İÇİNDEKİLER
+   → 目次
 
 @@ 4595
 ÖNSÖZ 5 - 20
