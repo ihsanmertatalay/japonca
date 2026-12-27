@@ -1,0 +1,701 @@
+# PARÇA haknurlari_001 — Hakikat Nurları (sayfa 4–163)
+
+## Terimler (bu parçada geçenler; bağlayıcı)
+cenab i hak → 至高なるアッラー  ※Cenab-ı Hak(k)
+vahdet → 一性  ※çokluğun mukabili; bağlama göre 統一・唯一性
+mabud → 崇拝される御方  ※bâtıl için 崇拝の対象
+mahbub → 愛される者  ※Mahbub-u Hakikî: 真に愛さるべき御方
+ferd → 無二なる御方（ファルド）  ※İsm-i Ferd
+cilve → 顕れ
+uluhiyet → 神性（ウルーヒーヤ）
+rububiyet → 主性（ルブービーヤ）  ※養い育て統べる主としての働き
+lutuf → 恩恵
+sefkat → 慈愛
+sure → 章  ※sure adı §7
+peygamber → 預言者
+nubuvvet → 預言者性
+sahs i manevi → 精神的共同人格  ※bir şahıs hakkında 霊的人格
+sahabe → 教友（サハーバ）
+al i beyt → 預言者家（アフル・アルバイト）
+al i aba → 衣の家の人々（アール・アバー）
+sunnet i seniye → 至高なるスンナ
+sunnet → スンナ
+seriat → シャリーア（聖法）
+muctehid → 法解釈者（ムジュタヒド）
+mezheb → 法学派
+farz → 義務（ファルド）  ※farz-ı kifaye 連帯義務, farz-ı ayn 個人義務
+vacib → 必須（ワージブ）  ※kelâm/felsefede 必然（的存在）
+takva → 敬畏（タクワー）
+namaz → 礼拝
+leyle i kadir → 御稜威の夜（ライラトゥル・カドル）
+hamd → 称讃
+fikir → 思索・考え
+iman i tahkiki → 究明に基づく信仰
+iman i taklidi → 模倣による信仰
+iman → 信仰（イーマーン）  ※parantez yalnız ilk geçişte
+hakaik i kuraniye → クルアーンの諸真理
+hakikat → 真理  ※bir şeyin iç yüzü manasında 真実相・実相
+hakaik → 諸真理
+serik → 同位者  ※şürekâ 諸々の同位者
+dalalet → 迷誤
+ehl i dalalet → 迷誤の徒
+hidayet → 導き
+dinsiz → 無宗教の  ※dinsizlik 無宗教
+berzah → 中間界（バルザフ）
+ahiret → 来世
+cennet → 楽園  ※cennet-i a'lâ 至高の楽園, Firdevs フィルダウス
+gayb → 不可視（ガイブ）  ※gaybî 不可視界よりの
+dunya → 現世  ※yerküre/âlem manasında 世界
+fani → はかない・滅びゆく
+baki → 永続する
+beka → 永続
+ebedi → 永遠の
+sermedi → 常久の
+mevcudat → 存在物
+alem → 世界
+mana yi ismi → 自らを示す意味（名詞的意味）
+ilmelyakin → 知識による確信（イルム・アルヤキーン）
+vahdet ul vucud → 存在一性論（ワフダトゥル・ウジュード）
+nefs i emmare → 悪を命ずるナフス（ナフス・アンマーラ）
+nefis → ナフス（自我）  ※bölümde ilk geçişten sonra ナフス; "nefsinde/nefs-i emirde" gibi deyimlere dikkat
+kalb → 心  ※organ ise 心臓
+ruh → 魂  ※霊魂; "Ruh-ul Kudüs" 聖なる霊
+akil → 理性
+sirr i → 秘義  ※latife olarak sır: 秘奥（スィッル）
+letaif → 精妙なる諸機能（ラターイフ）  ※latife 精妙な機能; "latife" şaka manasında 戯言
+istidad → 素質
+uhuvvet → 同胞愛
+muhabbet → 愛
+tarikat → タリーカ（スーフィー教団の道）
+ehl i tarikat → タリーカの徒
+tasavvuf → スーフィズム（タサウウフ）
+seyr u suluk → 霊的修行の旅
+velayet i kubra → 最大の聖者性
+velayet → 聖者性（ワラーヤ）
+veli → 聖者（ワリー）  ※evliya 聖者たち
+keramet → 聖者の奇瑞（カラーマ）
+kesf → 霊的開示（カシュフ）  ※fennî keşif: 発見
+ehl i kalb → 心の徒
+mursid → 導師（ムルシド）
+ehl i hakikat → 真理の徒
+ehl i dunya → 現世の徒
+alem i islam → イスラーム世界
+risale i nur → 『リサーレイ・ヌール』  ※kitap külliyatı; 『』ile
+nurlar → 『ヌール』の諸書  ※Risale-i Nur kasdediliyorsa; değilse 光
+nur talebe → ヌールの学徒
+risale → 論考
+bediuzzaman → ベディウッザマン  ※(時代の比類なき人)
+sozler → 『言葉集』  ※tek söz: 第〜の言葉
+soz → 言葉  ※Yirminci Söz: 第二十の言葉
+mektub → 書簡  ※Yirminci Mektub: 第二十の書簡; sıradan mektup: 手紙
+sua → 光線  ※Yedinci Şua: 第七の光線
+hakikat nurlari → 『真理の諸光』
+hizmet → 奉仕
+suleyman → スレイマン  ※peygamber/Kanuni: スライマーン／スレイマン1世
+kucuk ali → 小アリ
+hakki → ハック
+zemahseri → ザマフシャリー
+latif → 精妙なる御方  ※Allah'ın ismi Latîf; sıfat ise 麗しい・精妙な
+lisan i hal → あり様の言葉（無言の言葉）
+lisan i kal → 口による言葉
+taklid → 模倣
+vesvese → 囁き（ワスワサ）・疑念
+hak → 真理・権利・正当  ※bağlama göre; ihkak-ı hak 権利の実現
+vucud → 存在  ※beden manasında 身体
+pencere → 窓（第二十一の窓）  ※Yirmibirinci Pencere
+zevk → 内なる味わい（ザウク）  ※manevî
+tercuman → 代弁者  ※mecazî
+ziya → 光輝  ※nur'dan ayrı
+suluk → 霊的な旅路（スルーク）
+mesreb → 流儀
+kesret → 多
+meslek → 道筋  ※velayet mesleği
+hamse i al i aba → 衣の家の五人（ハムサ・アール・アバー）
+tabiin → 後継世代（タービウーン）
+malik → 所有し給う御方（マーリク）  ※ism-i İlahî
+ille i gaiye → 究極の目的
+dustur → 規範
+hillet → フッラ（深き友愛）
+mevlevi → メヴレヴィーの修道者
+fazilet → 徳
+nefisperest → ナフスに仕える者
+insa → 築き上げること（インシャー）
+intisab → つながり
+baki i sermedi → 常久に永続なる御方
+hassa → 特質  ※hayatın hâssaları
+mertebe → 位階  ※Lem'a-i Arabiye
+fikra → 小節（第六の小節）  ※Yirminci Mektub, İkinci Makam
+havl u kuvvet → 御威力と強さ
+feraiz → 義務（ファルド）とされたこと
+maslahat → 福利
+katran agaci → レバノン杉
+zaruriyat i diniye → 宗教の必須の事柄
+veraset i nubuvvet → 預言者性の継承
+tecerrud → （物質からの）超脱  ※maddeden
+kurbiyet → 近接（クルビーヤ）
+hulefa yi erbaa → 四人の正統カリフ
+mevcud → 存在し給う御方（マウジュード）  ※isim
+eimme i erbaa → 四人のイマーム
+dai ve muktezi → 誘因と要請因
+varis → すべてを受け継ぎ給う御方（ワーリス）  ※ism-i İlahî
+tasdik → 真実と認めること（タスディーク）  ※tasavvur mukabili
+muktezi → 要請する事由
+mucahid → 奮闘者（ムジャーヒド）
+mecmua → 集成  ※Nur mecmuaları
+huve → 「かれ」（フワ）  ※ene mukabili
+makam → 語りの場  ※belâgat
+marziyat → 嘉し給うところ
+suret → 様相  ※Onuncu Söz'deki On İki Suret
+meyve → 『果実の論考』  ※Risalesi
+temessul → 映現（タマッスル）
+nazariyat → 理論の問題
+nazariyat i diniye → 宗教における理論的な事柄
+medar → 根拠  ※Birinci Medar
+istiyak → 慕情
+mesnevi → マスナヴィー  ※tür
+katran → レバノン杉  ※ağacı
+ihata → 包括性
+elvan i seba → 七つの彩り
+tavzif → 務めを授けること  ※fiil-i İlahî
+istida → 請願書
+rehber → 『青年の導き』  ※Gençlik Rehberi
+risale in nur → 『リサーレイン・ヌール』  ※ad olarak
+mesnevi i serif → 『尊きマスナヴィー』
+muin → 助け給う御方（ムイーン）
+tahkik → 究明（タフキーク）  ※iman
+saltanat → 王権（の実質）  ※mana-yı saltanat
+feyzi → フェイズィ
+burhan → ブルハン  ※şahıs
+kamil → キャーミル  ※şahıs
+erbaa → エルバア
+kars → カルス
+dava → 大義  ※ülkü manasında
+evvel → 最初の御方（アウワル）  ※ism-i İlahî
+kubra → 大前提  ※mantık
+
+## Önceki bağlam (çevrilmeyecek)
+
+
+## BİRİMLER
+
+@@ 1 [başlık]
+HAKİKAT NURLARI
+
+== 2 (tekrar; ÇEVRİLMEYECEK) Müellifi
+   → 著者
+
+== 3 (tekrar; ÇEVRİLMEYECEK) Bedîüzzaman Said Nursî
+   → ベディウッザマン・サイード・ヌルスィー
+
+== (… arada 32 tekrar birimi daha …)
+
+== 44 (tekrar; ÇEVRİLMEYECEK) قَالَ قَٓائِلٌ مِنْهُمْ كَمْ لَبِثْتُمْ قَالُوا لَبِثْنَا يَوْمًا اَوْ بَعْضَ يَوْمٍ  âyetiyle, وَلَبِثُوا ف۪ى كَهْفِهِمْ ثَلَاثَ مِائَةٍ سِن۪ينَ وَازْدَادُوا ت…
+   → قَالَ قَٓائِلٌ مِنْهُمْ كَمْ لَبِثْتُمْ قَالُوا لَبِثْنَا يَوْمًا اَوْ بَعْضَ يَوْمٍ［「彼らのうちの一人が言った、『あなた方はどれほど留まっていたのか』。彼…
+
+== 45 (tekrar; ÇEVRİLMEYECEK) Elhasıl:
+   → 要するに
+
+@@ 46
+İnsan çendan fânidir. Fakat beka ⟦P19⟧ için halkedilmiş ve bâki bir zâtın âyinesi olarak yaratılmış ve bâki meyveleri verecek işleri görmekle tavzif edilmiş ve bâki bir zâtın, bâki esmasının cilvelerine ve nakışlarına medar olacak bir suret verilmiştir. Öyle ise böyle bir insanın hakikî vazifesi ve saadeti: Bütün cihazatı ve bütün istidadatıyla o Bâki-i Sermedî'nin daire-i marziyatında esmasına yapışıp, ebed yolunda o Bâki'ye müteveccih olup gitmektedir. Lisanı ⟦A1: يَا بَاق۪ٓى اَنْتَ الْبَاق۪ى⟧ [Meali: Bâkî kalan ancak Sensin, ey Bâkî.] dediği gibi; kalbi, ruhu, aklı, bütün letaifi "Hüve-l Bâki, Hüve-l Ezeliyy-ül Ebedî, Hüve-s Sermedî, Hüve-d Daim, Hüve-l Matlub, Hüve-l Mahbub, Hüve-l Maksud, Hüve-l Mabud" demeli.
+~~ BENZER lemalar:00086
+~~ KAYNAK FARKLARI (benzer → bu): “gitmektir.” → “gitmektedir.”
+~~ benzer metinde ortak kısım: “İnsan çendan fânidir. Fakat beka … Hüve-l Maksud, Hüve-l Mabud" demeli.”
+~~ MEVCUT ÇEVİRİSİ: 要するに、人間はなるほどはかないものである。しかし、永続のために創造され、永続なる御方の鏡として創られ、永続する果実をもたらす仕事を行うことを務めとして課せられ、永続なる御方の、永続する御名の顕れと紋様との拠り所となるべき姿を授けられている。そうであれば、このような人間の真の務めと幸福とは、そのあらゆる器官と、あらゆる素質とをもって、かの常久に永続なる御方のご満悦の圏内で、その御名にすがりつき、永遠の道において、かの永続なる御方へと向かい、歩みゆくことである。その舌が⟨Arapça⟩［「永続なる御方よ、あなたこそは永続なる御方」］と唱えるように、その心も、魂も、理性も、すべての精妙なる諸機能（ラターイフ）も、「フワル・バーキー（かれこそ永続なる御方）、フワル・アザリイユル・アバディー（かれこそ無始にして永遠なる御方）、フワッ・サルマディー（かれこそ常久なる御方）、フワッ・ダーイム（かれこそ絶えることなく在り給う御方）、フワル・マトゥルーブ（かれこそ求められる御方）、フワル・マフブーブ（かれこそ愛される御方）、フワル・マクスード（かれこそ目指される御方）、フワル・マアブード（かれこそ崇拝される御方）」と唱えねばならない。
+
+== 47 (tekrar; ÇEVRİLMEYECEK) سُبْحَانَكَ لَا عِلْمَ لَنَٓا اِلَّا مَا عَلَّمْتَنَٓا اِنَّكَ اَنْتَ الْعَل۪يمُ الْحَك۪يمُ 
+   → سُبْحَانَكَ لَا عِلْمَ لَنَٓا اِلَّا مَا عَلَّمْتَنَٓا اِنَّكَ اَنْتَ الْعَل۪يمُ الْحَك۪يمُ［「あなたに讃えあれ。あなたがわれらに教え給うたもののほか…
+
+== 48 (tekrar; ÇEVRİLMEYECEK) رَبَّنَا لَا تُؤَاخِذْنَٓا اِنْ نَس۪ينَٓا اَوْ اَخْطَاْنَا 
+   → رَبَّنَا لَا تُؤَاخِذْنَٓا اِنْ نَس۪ينَٓا اَوْ اَخْطَاْنَا［「われらの主よ、われらが忘れ、あるいは過ちを犯したとしても、われらを咎め給うな」（雌牛章2:286）］
+
+== 50 (tekrar; ÇEVRİLMEYECEK) Dördüncü Lem'a
+   → 第四の閃光
+
+@@ 51
+(Birinci Makam'ın üç nüktesi)
+
+== 52 (tekrar; ÇEVRİLMEYECEK) "Minhac-üs Sünne" bu risaleye lâyık görülmüştür.
+   → この論考には、『ミンハージュッ・スンナ（スンナの大道）』という名がふさわしいとされた。
+
+== 53 (tekrar; ÇEVRİLMEYECEK) ("Mes'ele-i İmamet" bir mes'ele-i fer'iye olduğu halde, ziyade ehemmiyet verildiğinden bir mesail-i imaniye sırasına girip, İlm-i Kelâm'da ve usûl-üd dinde meda…
+   → （「イマーム位（イマーマ）の問題」は枝葉に属する問題であるにもかかわらず、過度に重んじられたために信仰（イーマーン）の諸問題の列に加わり、神学（カラーム学）と宗教の根本原理の学（ウスールッ・ディーン）とにおいて考察の対象となった。その点で、…
+
+== (… arada 34 tekrar birimi daha …)
+
+== 94 (tekrar; ÇEVRİLMEYECEK) لَا شَر۪يكَ لَهُ 
+   → لَا شَر۪يكَ لَهُ［「かれに同位者はない」（ブハーリー、礼拝の呼びかけの書: 155、夜の礼拝の書: 21；ムスリム、唱念の書: 28、30、74、75、76；ティルミズィー、礼拝の時刻の書: 108、巡礼の書: 104；ナサ…
+
+== 95 (tekrar; ÇEVRİLMEYECEK) Yani:
+   → すなわち、
+
+@@ 96
+Nasılki uluhiyetinde ve saltanatında şeriki yoktur; "Allah" bir olur, müteaddid olamaz. Öyle de; rububiyetinde ve icraatında ve icadatında dahi şeriki yoktur. Bazan olur ki; sultan bir olur, saltanatında şeriki olmaz.. fakat icraatında, onun memurları onun şeriki sayılırlar ve onun huzuruna herkesin girmesine mani olurlar. "Bize de müracaat et" derler. Fakat Ezel, Ebed Sultanı olan Cenab-ı Hak, saltanatında şeriki olmadığı gibi; icraat-ı rububiyetinde dahi muinlere, şeriklere muhtaç değildir. Emr u iradesi, havl ü kuvveti olmazsa hiçbir şey, hiçbir şey'e müdahale edemez. Doğrudan doğruya herkes ona müracaat edebilir. Şeriki ve muini olmadığından, o müracaatçı adama "Yasaktır, onun huzuruna giremezsin" denilmez.
+~~ BENZER mektubat:01869
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ benzer metinde ortak kısım: “Nasılki uluhiyetinde ve saltanatında şeriki … "Yasaktır, onun huzuruna giremezsin" denilmez.”
+~~ MEVCUT ÇEVİRİSİ: すなわち、かれの神性（ウルーヒーヤ）と王権とに同位者がなく、アッラーは唯一であられて、複数ではありえないように、かれの主性（ルブービーヤ）にも、その御業の執行にも、存在を与え給うことにも、同位者はない。時として、王は一人であり、その王権には同位者がなくとも、その執行においては、役人たちが王の同位者とみなされ、人々がみな王の御前に入るのを妨げて、「われわれにも願い出よ」と言うことがある。しかし、無始と永遠の王者であられる至高なるアッラーは、その王権に同位者がないのと同じく、主性の御業の執行においても、助力者も同位者も必要とされない。その御命令と御意志、その御力と御威力がなければ、いかなるものも、いかなるものにも介入することはできない。だれもが、直接に、かれに願い出ることができる。かれには同位者も助力者もないのであるから、願い出るその人に、「禁じられている。その御前に入ることはできない」と言われることはないのである。
+
+== 97 (tekrar; ÇEVRİLMEYECEK) İşte şu kelime, ruh-u beşer için şöyle bir müjde verir ki: İmanı elde eden ruh-u beşer; manisiz, müdahalesiz, hailsiz, mümanaatsız, her halinde, her arzusunda, …
+   → まさにこの語句は、人間の魂に、次のような吉報を与える。信仰（イーマーン）を得た人間の魂は、妨げもなく、介入もなく、隔てもなく、阻まれることもなく、いかなる状態にあっても、いかなる願いにおいても、いかなる瞬間にも、いかなる場所においても、かの…
+
+== 98 (tekrar; ÇEVRİLMEYECEK) DÖRDÜNCÜ KELİME:
+   → 第四の語句：
+
+== (… arada 32 tekrar birimi daha …)
+
+== 134 (tekrar; ÇEVRİLMEYECEK) Ey insan! Bilir misin nereye gidiyorsun ve nereye sevk olunuyorsun? Otuzikinci Söz'ün âhirinde denildiği gibi: Dünyanın bin sene mes'udane hayatı, bir saat haya…
+   → 人間よ！　あなたは知っているか、どこへ行こうとしているのか、どこへ送られてゆくのかを。第三十二の言葉の終わりに述べられているとおり、現世の千年の幸福な生も、楽園の生の一時間に及ばない。そして、その楽園の生の千年でさえ、その美を仰ぎ見る一時間…
+
+== 135 (tekrar; ÇEVRİLMEYECEK) Hem şu kelime şöyle müjde veriyor, diyor ki: Ey insan! Fenaya, ademe, hiçliğe, zulümata, nisyana, çürümeye, dağılmaya ve kesrette boğulmaya gittiğinizi tevehhüm…
+   → また、この語句は次のように吉報を与えて、こう言う。人間よ！　消滅へ、無へ、虚無へ、闇へ、忘却へ、腐朽へ、離散へ、多のうちに溺れることへと向かっているのだなどと、思い違いをして考えてはならない！　あなたがたは、消滅へではなく、永続へと向かって…
+
+@@ 137
+(Tasdik-i Gaybî Mecmuasından bir mektub)
+
+== 138 (tekrar; ÇEVRİLMEYECEK) بِاسْمِهِ سُبْحَانَهُ 
+   → بِاسْمِهِ سُبْحَانَهُ［あらゆる欠如から超絶し給うアッラーの御名によって］
+
+== 139 (tekrar; ÇEVRİLMEYECEK) اَلسَّلَامُ عَلَيْكُمْ وَ رَحْمَةُ اللّٰهِ وَ بَرَكَاتُهُ اَبَدًا دَٓائِمًا 
+   → اَلسَّلَامُ عَلَيْكُمْ وَ رَحْمَةُ اللّٰهِ وَ بَرَكَاتُهُ اَبَدًا دَائِمًا［あなたがたの上に、平安と、アッラーの慈悲と、その祝福とが、永遠に、絶えることなくあらんこと…
+
+== 140 (tekrar; ÇEVRİLMEYECEK) Aziz, sıddık kardeşlerim!
+   → 親愛なる、誠実なる兄弟たちよ！
+
+== 141 (tekrar; ÇEVRİLMEYECEK) Size dört mes'eleyi beyan etmek kalbime ihtar edildi:
+
+== 142 (tekrar; ÇEVRİLMEYECEK) Birincisi:
+   → 第一は、
+
+@@ 143
+Hem lisan-ı kal, hem lisan-ı hal ile ve başka tezahüratlarla sorulan bir suale cevabdır.
+
+== 144 (tekrar; ÇEVRİLMEYECEK) Deniliyor ki: Madem Risale-i Nur hem kerametlidir, hem tarîkatlardan ziyade iman hakikatlarının inkişafında terakki veriyor ve sadık şakirdleri kısmen bir cihet…
+
+== 145 (sonra çevrilecek, ATLA) Elcevab: Evvelâ sebebi, sırr-ı ihlastır. Çünki dünyada muvakkat zevkler, kerametler tam nefsini mağlub etmeyen insanlara bir maksad olup, uhrevî a'maline bir sebeb teşkil eder, ihlası kırılır. Çünki a…
+
+== (… arada 13 tekrar birimi daha …)
+
+== 161 (tekrar; ÇEVRİLMEYECEK) Hem demiş ki: "Tarîk-i Nakşî'de iki kanat ⟦P48⟧ ile sülûk edilir." Yani: Hakaik-i imaniyeye sağlam bir surette itikad etmek ve feraiz-i diniyeyi imtisal etmekle…
+   → また、こう言っている。「ナクシュバンディーの道においては、二つの翼によって霊的な旅路（スルーク）が歩まれる」と。すなわち、信仰の諸真理を揺るぎない形で信ずることと、宗教上の諸々の義務（ファルド）を遵守することとによって歩まれるのである。この…
+
+== 162 (tekrar; ÇEVRİLMEYECEK) Birisi ve en birincisi ve en büyüğü: Doğrudan doğruya hakaik-i imaniyeye hizmettir ki, İmam-ı Rabbanî de (R.A.) âhir zamanında ona sülûk etmiştir.
+   → その一つ、まさに第一にして、最も大いなるもの：／信仰の諸真理にじかに奉仕することである。イマーム・ラッバーニー（アッラーのご満悦が彼にあれ）もまた、その晩年には、この道を歩んだ。
+
+@@ 163
+İkincisi: Feraiz-i diniyeye ve Sünnet-i Seniyeye tarîkat perdesi altında hizmettir.
+~~ BENZER mektubat:00154
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “Feraiz-i diniyeye ve Sünnet-i Seniyeye … Seniyeye tarîkat perdesi altında hizmettir.”
+~~ MEVCUT ÇEVİRİSİ: タリーカの帳のもとで、宗教上の諸々の義務と至高なるスンナとに奉仕することである。
+
+@@ 164
+Üçüncüsü: Tasavvuf yoluyla emraz-ı kalbiyenin izalesine çalışmak, kalb ayağıyla sülûk etmektir. Birincisi farz, ikinci vâcib, bu üçüncüsü ise sünnet hükmündedir.
+~~ BENZER mektubat:00156
+~~ KAYNAK FARKLARI (benzer → bu): “ikincisi” → “ikinci”
+~~ bu birimde ortak kısım: “Tasavvuf yoluyla emraz-ı kalbiyenin izalesine … bu üçüncüsü ise sünnet hükmündedir.”
+~~ MEVCUT ÇEVİRİSİ: スーフィズムの道によって、心の諸々の病を取り除くことに努め、心の足をもって霊的な旅路を歩むことである。第一のものは義務、第二のものは必須（ワージブ）、そしてこの第三のものは、スンナに相当する。
+
+== 165 (tekrar; ÇEVRİLMEYECEK) Madem hakikat böyledir; ben tahmin ediyorum ki: Eğer Şeyh Abdülkadir-i Geylanî (R.A.) ve Şah-ı Nakşibend (R.A.) ve İmam-ı Rabbanî (R.A.) gibi zâtlar bu zamanda …
+   → 真理がこのようである以上、私はこう推し量る。もしシャイフ・アブドゥルカーディル・ジーラーニー（アッラーのご満悦が彼にあれ）、シャー・ナクシュバンド（アッラーのご満悦が彼にあれ）、イマーム・ラッバーニー（アッラーのご満悦が彼にあれ）のような方…
+
+== 166 (tekrar; ÇEVRİLMEYECEK) İşte otuzüç aded Sözler, böyle Kur'anî bir yolu açtığını, dikkatle okuyanlar hükmediyorlar. Madem hakikat budur; esrar-ı Kur'aniyeye ait yazılan Sözler, şu zama…
+   → さて、三十三編の「言葉」がまさにこのようなクルアーンの道を開いたことを、注意深く読む人々は認めている。真理がこうである以上、クルアーンの諸々の秘義に関して書かれた『言葉集』は、この時代の傷に最もふさわしい薬であり、膏薬であり、暗黒の襲来にさ…
+
+== 168 (tekrar; ÇEVRİLMEYECEK) اَلْبَاقِى هُوَ الْبَاقِى 
+   → اَلْبَاق۪ى هُوَ الْبَاق۪ى［永続なる御方、ただかれのみが永続し給う］
+
+== 169 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+== 171 (tekrar; ÇEVRİLMEYECEK) Telvihat-ı Tis'a
+   → 『九つの仄めかし』
+
+@@ 172
+(Yirmidokuzuncu Mektub'dan Dokuzuncu Kısım)
+
+== 173 (tekrar; ÇEVRİLMEYECEK) بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ 
+   → بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ［「慈悲あまねく慈愛深きアッラーの御名によって」］
+
+== 174 (tekrar; ÇEVRİLMEYECEK) اَلَٓا اِنَّ اَوْلِيَٓاءَ اللّٰهِ لَا خَوْفٌ عَلَيْهِمْ وَلَاهُمْ يَحْزَنُونَ 
+   → اَلَٓا اِنَّ اَوْلِيَٓاءَ اللّٰهِ لَا خَوْفٌ عَلَيْهِمْ وَلَاهُمْ يَحْزَنُونَ［「知れ、まことにアッラーの友たちには、恐れはなく、彼らが悲しむこともない」（ユーヌス…
+
+== (… arada 68 tekrar birimi daha …)
+
+== 249 (tekrar; ÇEVRİLMEYECEK) Dördüncü Nükte:
+   → 第四の機微
+
+== 250 (tekrar; ÇEVRİLMEYECEK) Ehl-i dalalet ve bid'at fırkalarından bir kısım zâtlar, ümmet nazarında makbul oluyorlar. Aynen onlar gibi zâtlar var; zahirî hiçbir fark yokken, ümmet reddediy…
+   → 迷誤とビドア（後代の逸脱）との諸分派に属するある人々は、共同体（ウンマ）の眼差しのうちで受け入れられている。ところが、彼らとまったく同じような人々がいて、外見上は何の違いもないのに、共同体はこれを退ける。このことを、私は不思議に思っていた。…
+
+@@ 252
+Biri: Zemahşerî gibi; haline, meşrebine meftuniyet cihetinde daha derece-i zevkine yetişemediği âdâb-ı şeriata karşı bir derece lâkayd kalır.
+~~ BENZER mektubat:03596
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “Zemahşerî gibi; haline, meşrebine meftuniyet … karşı bir derece lâkayd kalır.”
+~~ MEVCUT ÇEVİRİSİ: ザマフシャリーのように、己の境地と流儀とに魅了されているために、いまだその味わいの段階に達しえていないシャリーアの作法に対して、いくらか無頓着なままでいる。
+
+@@ 253
+Diğer kısmı ise: Hâşâ âdâb-ı şeriata, desatir-i tarîkata nisbeten ehemmiyetsiz bakar. Çünki dar havsalası, o geniş ezvakı ihata edemiyor ve kısa makamı, o yüksek âdâba yetişemiyor.
+~~ BENZER mektubat:03598
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “Hâşâ âdâb-ı şeriata, desatir-i tarîkata … makamı, o yüksek âdâba yetişemiyor.”
+~~ MEVCUT ÇEVİRİSİ: ――断じてあってはならぬことだが――シャリーアの作法を、タリーカの諸原則に比べて、重要でないものと見る。なぜなら、その狭い度量は、かの広大な味わいを包みきれず、その丈の低い境地は、かの高き作法に及ばないからである。
+
+== 254 (tekrar; ÇEVRİLMEYECEK) SEKİZİNCİ TELVİH:
+   → 第八の仄めかし
+
+== 255 (tekrar; ÇEVRİLMEYECEK) Sekiz vartayı beyan eder:
+   → 八つの陥穽を明らかにする。
+
+== (… arada 56 tekrar birimi daha …)
+
+== 322 (tekrar; ÇEVRİLMEYECEK) Şu acz, fakr, şefkat, tefekkür tarîkındaki dört hatvenin izahatı; hakikatın ilmine, şeriatın hakikatına, Kur'anın hikmetine dair olan yirmialtı aded Sözler'de g…
+   → 無力、貧しさ、慈愛、省察（タファックル）の道における、この四つの歩みの詳しい説明は、真理の学と、シャリーア（聖法）の真理と、クルアーンの叡智とに関する二十六篇の諸々の言葉のうちに、すでに述べられている。ここではただ、一、二の点に短く触れてお…
+
+== 323 (tekrar; ÇEVRİLMEYECEK) Evet şu tarîk daha kısadır. Çünki dört hatvedir. Acz, elini nefisten çekse, doğrudan doğruya Kadîr-i Zülcelal'e verir. Halbuki en keskin tarîk olan aşk, nefsind…
+   → 然り、この道はより短い。なぜなら、四つの歩みから成るからである。無力は、ナフスから手を引くならば、その手をただちに、威厳あふれる全能の御方に差し出す。しかるに、最も鋭い道である熱愛は、ナフスから手を引きはするが、かりそめの愛の対象にすがりつ…
+
+@@ 326
+Elhasıl: Mevcudatı mevcudat hesabına hizmetten azlederek, mana-yı ismiyle bakmamaktır.
+~~ BENZER sozler:02945
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “Mevcudatı mevcudat hesabına hizmetten azlederek, … hizmetten azlederek, mana-yı ismiyle bakmamaktır.”
+~~ MEVCUT ÇEVİRİSİ: 存在物を、存在物自身のための奉仕から解任し、自らを示す意味によってそれらを眺めないことである。
+
+== 328 (tekrar; ÇEVRİLMEYECEK) Onbeşinci Mektub
+   → 第十五の書簡
+
+== 329 (tekrar; ÇEVRİLMEYECEK) (Birinci Suali)
+   → 第一の問い：
+
+== (… arada 7 tekrar birimi daha …)
+
+== 337 (tekrar; ÇEVRİLMEYECEK) Dakik bir sırr-ı velayetin beyanıyla sual halledilir. Şöyle ki:
+   → 聖者性に関する精妙な一つの秘義を明らかにすることによって、この問いは解決される。すなわち、こうである。
+
+== 338 (tekrar; ÇEVRİLMEYECEK) Sahabelerin velayeti, velayet-i kübra denilen, veraset-i nübüvvetten gelen, berzah tarîkına uğramayarak, doğrudan doğruya zahirden hakikata geçip, akrebiyet-i İ…
+   → 教友たちの聖者性は「最大の聖者性」と呼ばれるもので、預言者性の継承に由来し、中間界（バルザフ）の道を経ることなく、外面から直ちに真理へと移り、アッラーの至近性（アクラビーヤ）が開き示されることへと向かう聖者性である。この聖者性の道は、きわめ…
+
+@@ 341
+Biri: Bir sene gezip dolaşıp, tâ o geceye gelmektir. Bu kurbiyeti kazanmak için bir sene mesafeyi tayyetmek lâzım gelir. Şu ise, ehl-i sülûkün mesleğidir ki, ehl-i tarîkatın çoğu bununla gider.
+~~ BENZER mektubat:00357
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “Bir sene gezip dolaşıp, tâ … ehl-i tarîkatın çoğu bununla gider.”
+~~ MEVCUT ÇEVİRİSİ: 一年のあいだ巡り歩いて、その夜に至ることである。この近接（クルビーヤ）を得るためには、一年の道のりを踏破しなければならない。これは霊的な旅路（スルーク）を行く人々の道筋であり、タリーカの徒の多くはこれによって進む。
+
+@@ 342
+İkincisi: Zamanla mukayyed olan cism-i maddî gılafından sıyrılıp, tecerrüdle ruhen yükselip, dün geceki Leyle-i Kadr'i öbür gün Leyle-i Îd ile beraber bugünkü gibi hazır görmektir. ⟦P95⟧ Çünki ruh zamanla mukayyed değil. Hissiyat-ı insaniye ruh derecesine çıktığı vakit, o hazır zaman genişlenir. Başkalarına nisbeten mazi ve müstakbel olan vakitler, ona nisbeten hazır hükmündedir.
+~~ BENZER mektubat:00359
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “Zamanla mukayyed olan cism-i maddî … vakitler, ona nisbeten hazır hükmündedir.”
+~~ MEVCUT ÇEVİRİSİ: 時間に縛られた物質の肉体という殻を脱ぎ捨て、離脱によって魂において高く昇り、昨夜の御稜威の夜を、明後日の祝祭の夜とともに、今日のことのように眼前に見ることである。なぜなら、魂は時間に縛られていないからである。人間の諸感覚が魂の次元にまで昇るとき、その現在の時は広がる。他の人々にとっては過去であり未来である時々が、その人にとっては現在も同然となる。
+
+== 343 (tekrar; ÇEVRİLMEYECEK) İşte bu temsile göre, dün geceki Leyle-i Kadr'e geçmek için, mertebe-i ruha çıkıp, maziyi hazır derecesinde görmektir. Şu sırr-ı gamızın esası akrebiyet-i İlahi…
+   → さて、この譬えによれば、昨夜の御稜威の夜に移るとは、魂の位階に昇り、過去を現在の次元において見ることである。この深遠なる秘義の根本は、アッラーの至近性が開き示されることにある。たとえば、太陽はわれらに近い。その光輝と熱と像とが、われらの鏡の…
+
+== 344 (tekrar; ÇEVRİLMEYECEK) İşte şu temsil gibi, nübüvvet ve veraset-i nübüvvetteki velayet, sırr-ı akrebiyetin inkişafına bakar. Velayet-i saire ise, ekseri kurbiyet esası üzerine gider. …
+   → まさにこの譬えのように、預言者性における聖者性と、預言者性の継承における聖者性とは、至近性の秘義が開き示されることへと向かう。一方、その他の聖者性は、多くの場合、近接という原則の上に進む。そして、数多くの位階において霊的修行の旅を行うことを…
+
+== (… arada 26 tekrar birimi daha …)
+
+== 374 (tekrar; ÇEVRİLMEYECEK) İKİNCİ MES'ELE-İ MÜHİMME:
+   → 第二の重要な問題
+
+== 375 (tekrar; ÇEVRİLMEYECEK) Sual:
+   → 問：
+
+@@ 376
+Vahdet-ül Vücud mes'elesi, çoklar tarafından en yüksek makam telakki ediliyor. Halbuki velayet-i kübrada bulunan başta Hulefa-yı Erbaa olmak üzere Sahabeler ve hem başta Hamse-i Âl-i Abâ olarak Eimme-i Ehl-i Beyt ve hem başta Eimme-i Erbaa olarak müçtehidîn ve tâbiînden bu çeşit vahdet-ül vücud meşrebi sarihan görülmemiş. Acaba onlardan sonra çıkanlar daha ileri mi gitmişler, daha mükemmel bir cadde-i kübra mı bulmuşlar?
+~~ BENZER mektubat:00621
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ benzer metinde ortak kısım: “Vahdet-ül Vücud mes'elesi, çoklar tarafından … bir cadde-i kübra mı bulmuşlar?”
+~~ MEVCUT ÇEVİRİSİ: 問：存在一性論（ワフダトゥル・ウジュード）の問題は、多くの人々によって最も高い境地とみなされている。ところが、最大の聖者性にある、四人の正統カリフを筆頭とする教友（サハーバ）たち、また衣の家の人々（アール・アバー）の五人を筆頭とする預言者家（アフル・アルバイト）のイマームたち、また四大法学派のイマームを筆頭とする法解釈者（ムジュタヒド）たちと後継世代（タービウーン）からは、この種の存在一性論の流儀は明白には見られなかった。では、彼らの後に現れた人々は、さらに先へ進んだのだろうか。より完全な大道を見いだしたのだろうか。
+
+== 377 (tekrar; ÇEVRİLMEYECEK) Elcevab:
+   → 答：
+
+== 378 (tekrar; ÇEVRİLMEYECEK) Hâşâ! Şems-i Risalet'in en yakın yıldızları ve en karib vereseleri bulunan o asfiyadan hiç kimsenin haddi değil, daha ileri gidebilsin. Belki cadde-i kübra onla…
+   → 断じて否！　使徒性の太陽に最も近い星々であり、最も近しい継承者である、かの清められし人々（アスフィヤー）よりもさらに先へ進み得るなど、何人の分際でもない。いや、大道こそは彼らのものである。
+
+== (… arada 21 tekrar birimi daha …)
+
+== 401 (tekrar; ÇEVRİLMEYECEK) Şu hikmetin izahı bin sahife ister. Öyle ise izahını bırakıp gayet muhtasar bir icmalini iki sahifeye sığıştıracağız.
+   → この叡智の解明には千ページを要する。それゆえ解明は措いて、そのきわめて簡潔な要約を二ページに収めることにしよう。
+
+== 402 (tekrar; ÇEVRİLMEYECEK) İşte nasılki bir şahıs, bir vazife-i fıtriyeyi veyahut bir vazife-i içtimaiyeyi yapsa ve o vazife için hararetli bir surette çalışsa; elbette ona dikkat eden an…
+   → さて、ある人が、天性の務めを、あるいは社会的な務めを果たし、その務めのために熱心に働くならば、注意深く彼を見る者は、その務めを彼に果たさせているものが二つあることを、必ず理解する。
+
+@@ 403
+Birisi: Vazifeye terettüb eden maslahatlar, semereler, faidelerdir ki; ona "ille-i gaiye" denilir.
+~~ BENZER mektubat:00648
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “Vazifeye terettüb eden maslahatlar, semereler, … ki; ona "ille-i gaiye" denilir.”
+~~ MEVCUT ÇEVİRİSİ: 務めに伴って生じる利益、成果、効用であり、それは「目的因」と呼ばれる。
+
+@@ 404
+İkincisi: Bir muhabbet, bir iştiyak, bir lezzet vardır ki: Hararetle o vazifeyi yaptırıyor ⟦P111⟧ ki, ona "dâî ve muktezi" tabir edilir.
+~~ BENZER mektubat:00650
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “Bir muhabbet, bir iştiyak, bir … "dâî ve muktezi" tabir edilir.”
+~~ MEVCUT ÇEVİRİSİ: ある愛、ある希求、ある悦びであって、それが熱を込めてその務めを果たさせるのであり、それは「誘因にして要請因」と呼ばれる。
+
+== 405 (tekrar; ÇEVRİLMEYECEK) Meselâ: Yemek yemek, iştihadan gelen bir lezzet, bir iştiyaktır ki, onu yemeğe sevkeder. Sonra da yemeğin neticesi, vücudu beslemektir; hayatı idame etmektir.
+   → たとえば、食事をとることは、食欲から来る一つの悦び、一つの希求であり、それが人を食べることへと駆り立てる。そしてまた、食べることの結果は、身体を養うことであり、生命を持続させることである。
+
+== 406 (tekrar; ÇEVRİLMEYECEK) Öyle de:
+   → それと同じように、
+
+== (… arada 9 tekrar birimi daha …)
+
+== 416 (tekrar; ÇEVRİLMEYECEK) اَلْبَاقِى هُوَ الْبَاقِى 
+   → اَلْبَاق۪ى هُوَ الْبَاق۪ى［永続なる御方、ただかれのみが永続し給う］
+
+== 417 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+@@ 419
+(Yirmialtıncı Mektub'un Dördüncü Mebhas'ından)
+
+== 420 (tekrar; ÇEVRİLMEYECEK) İkinci Mes'ele
+   → 第二の問題
+
+== 421 (tekrar; ÇEVRİLMEYECEK) Eski hocanın sual ettiği üç mes'elenin izahatı, Risale-i Nur'un eczalarında vardır. Şimdilik icmalî bir işaret edeceğiz:
+   → 以前の師（ホジャ）が問うた三つの問題の説明は、『リサーレイ・ヌール』の諸篇のうちにある。今のところは、要約した形で、一つの示唆を与えよう。
+
+== (… arada 52 tekrar birimi daha …)
+
+== 480 (tekrar; ÇEVRİLMEYECEK) اَللّٰهُمَّ صَلِّ عَلٰى مَنْ قَالَ اَلْمُؤْمِنُ لِلْمُؤْمِنِ كَالْبُنْيَانِ الْمَرْصُوصِ يَشُدُّ بَعْضُهُ بَعْضًا وَعَلٰى اٰلِه۪ وَصَحْبِه۪ وَسَلِّمْ 
+   → اَللّٰهُمَّ صَلِّ عَلٰى مَنْ قَالَ اَلْمُؤْمِنُ لِلْمُؤْمِنِ كَالْبُنْيَانِ الْمَرْصُوصِ يَشُدُّ بَعْضُهُ بَعْضًا ٭ وَعَ…
+
+== 481 (tekrar; ÇEVRİLMEYECEK) سُبْحَانَكَ لَا عِلْمَ لَنَٓا اِلَّا مَا عَلَّمْتَنَٓا اِنَّكَ اَنْتَ الْعَل۪يمُ الْحَك۪يمُ 
+   → سُبْحَانَكَ لَا عِلْمَ لَنَٓا اِلَّا مَا عَلَّمْتَنَٓا اِنَّكَ اَنْتَ الْعَل۪يمُ الْحَك۪يمُ［「あなたに讃えあれ。あなたがわれらに教え給うたもののほか…
+
+@@ 482
+⟦A1: وَ قَالُوا الْحَمْدُ لِلّٰهِ الَّذ۪ى هَدٰينَا لِهٰذَا وَمَا كُنَّا لِنَهْتَدِىَ لَوْلَٓا اَنْ هَدٰينَا اللّٰهُ لَقَدْ جَٓاءَتْ رُسُلُ رَبِّنَا بِالْحَقِّ⟧ [Meali: "Biz onların kalplerinde kin namına ne varsa söküp attık. Altlarından da ırmaklar akar. 'Hamd, bizi buna eriştiren Allah'a mahsustur. Eğer Allah'ın bizi eriştirmesi olmasaydı, biz hidayete ermiş olamazdık. Andolsun, Rabbimizin peygamberleri bize hakkı getirmişler' derler. Onlara, 'İşte yaptığınız (iyi işler) sayesinde kendisine varis kılındığınız cennet!' diye seslenilir." A'râf Sûresi, 7:43.]
+
+== 483 (tekrar; ÇEVRİLMEYECEK) اَللّٰهُمَّ يَا مَنْ اَجَابَ نُوحًا ف۪ى قَوْمِه۪ وَ يَا مَنْ نَصَرَ اِبْرَاه۪يمَ عَلٰى اَعْدَٓائِه۪ وَ يَا مَنْ اَرْجَعَ يُوسُفَ اِلٰى يَعْقُوبَ وَ يَا مَنْ كَش…
+   → اَللّٰهُمَّ يَا مَنْ اَجَابَ نُوحًا ف۪ى قَوْمِهِ ٭ وَ يَا مَنْ نَصَرَ اِبْرَاه۪يمَ عَلٰى اَعْدَٓائِهِ ٭ وَ يَا مَنْ اَرْ…
+
+@@ 485 [başlık]
+&Yirmisekizinci Mektub'dan Üçüncü Mes'ele olan Üçüncü Risale
+
+== 486 (tekrar; ÇEVRİLMEYECEK) [Şu mes'ele umum ihvanımın ekseri lisan-ı hal ile ve bir kısmının lisan-ı kal ile ettikleri umumî bir sualin, has ve hususî ve mahremce bir cevabıdır.]
+   → （この問題は、わが兄弟たち全体のうち、その大多数はあり様の言葉（無言の言葉）によって、また一部は口による言葉によって発している、皆に共通の一つの問いに対する、特別で、個人的な、いくらか内密の答えである。）
+
+== 487 (tekrar; ÇEVRİLMEYECEK) Sual:
+   → 問：
+
+== (… arada 14 tekrar birimi daha …)
+
+== 503 (tekrar; ÇEVRİLMEYECEK) Sahabelerden ve Tâbiîn ve Tebe-i Tâbiînden en yüksek mertebeli velayet-i kübra sahibi olan zâtlar, nefs-i Kur'andan bütün letaiflerinin hisselerini aldıklarında…
+   → 教友と、後継世代（タービウーン）と、さらにそれに続く世代とのうち、最も高い位階にあり、最大の聖者性を備えた人々は、クルアーンそのものから、自らの精妙なる諸機能（ラターイフ）のすべてに、それぞれの取り分を受け取っていた。また、クルアーンは彼ら…
+
+== 504 (tekrar; ÇEVRİLMEYECEK) Evet zahirden hakikata geçmek iki suretledir:
+   → 然り、外面から真理へと至ることは、二つのかたちによる。
+
+@@ 505
+Biri: Tarîkat berzahına girip, seyr ü sülûk ile kat'-ı meratib ederek hakikata geçmektir.
+~~ BENZER mektubat:02867
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “Tarîkat berzahına girip, seyr ü … kat'-ı meratib ederek hakikata geçmektir.”
+~~ MEVCUT ÇEVİRİSİ: タリーカという中間の領域（バルザフ）に入り、霊的修行の旅によって諸々の段階を踏み越え、真理へと至ることである。
+
+@@ 506
+İkinci Suret: Doğrudan doğruya, tarîkat berzahına uğramadan, lütf-u İlahî ile hakikata geçmektir ki, Sahabeye ve Tâbiîne has ve yüksek ve kısa tarîk şudur. Demek hakaik-i Kur'aniyeden tereşşuh eden Nurlar ve o Nurlara tercümanlık eden Sözler, o hâssaya mâlik olabilirler ve mâliktirler.
+~~ BENZER mektubat:02869
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “Doğrudan doğruya, tarîkat berzahına uğramadan, … hâssaya mâlik olabilirler ve mâliktirler.”
+~~ MEVCUT ÇEVİRİSİ: タリーカという中間の領域に立ち寄ることなく、アッラーの恩恵によって、じかに真理へと至ることである。教友と後継世代とに特有の、高くして短い道は、これである。してみれば、クルアーンの諸真理から滴り落ちる光の数々と、その光の代弁者を務める『言葉集』とは、その特性を備えることができるのであり、また備えているのである。
+
+== 507 (tekrar; ÇEVRİLMEYECEK) Beşinci Nokta:
+   → 第五の論点：
+
+== 508 (tekrar; ÇEVRİLMEYECEK) Beş cüz'î misal ile göstereceğiz ki; Sözler talim-i hakaik ettikleri gibi, irşad vazifesini de görüyorlar.
+   → 五つの個別の例によって、『言葉集』が、諸真理を教えるのと同じく、導きの務めをも果たしていることを示そう。
+
+== 509 (tekrar; ÇEVRİLMEYECEK) Birinci Misal:
+   → 第一の例
+
+== 510 (tekrar; ÇEVRİLMEYECEK) Ben kendim on değil, yüz değil, binler defa müteaddid tecrübatımla ⟦P139⟧ kanaatım gelmiş ki: Sözler ve Kur'andan gelen Nurlar; aklıma ders verdiği gibi, kalbim…
+   → 私自身、十度でもなく、百度でもなく、幾千度にも及ぶさまざまな体験によって、次のような確信に至った。『言葉集』と、クルアーンから来る『ヌール』の諸書とは、私の理性に教えを授けるのと同じく、私の心にも信仰の境地を吹き込み、私の魂に信仰の味わいを…
+
+== 511 (tekrar; ÇEVRİLMEYECEK) Biri:
+   → 第一は、
+
+@@ 512
+Onaltıncı Mektub'da izahı ve tafsili geçen; Süleyman isminde bir misafirime, katran ağacı başında koca bir ekmek hârika bir tarzda gösterilmiş. İki gün ikimiz, o hediye-i gaybîden yedik.
+~~ BENZER mektubat:02874
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ benzer metinde ortak kısım: “Onaltıncı Mektub'da izahı ve tafsili … ikimiz, o hediye-i gaybîden yedik.”
+~~ MEVCUT ÇEVİRİSİ: その一つ。第十六の書簡において説明と詳述とがなされたことであるが、スレイマンという名の私の客人に、レバノン杉の木の上に、大きなパンが、驚くべきかたちで示された。二日のあいだ、私たち二人は、その不可視界よりの贈り物を食べたのである。
+
+== 513 (tekrar; ÇEVRİLMEYECEK) İkinci Misal:
+   → 第二の例
+
+@@ 514
+Gayet küçük ve latif, bugünlerde vaki' olan mes'eleyi söyleyeceğim. Şöyle ki:
+~~ BENZER mektubat:02875
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ benzer metinde ortak kısım: “Gayet küçük ve latif, bugünlerde … olan mes'eleyi söyleyeceğim. Şöyle ki:”
+~~ MEVCUT ÇEVİRİSİ: 第二の例。きわめて小さく麗しい、この頃起こった事柄を語ろう。それは次のとおりである。
+
+== 515 (tekrar; ÇEVRİLMEYECEK) Fecirden evvel hatırıma geldi ki; bir zâtın kalbine vesvese verecek bir tarzda tarafımdan sözler söylenilmişti; keşke dedim onu görseydim, kalbindeki dağdağayı …
+   → 暁の前に、ふと心に浮かんだ。ある人の心に疑念を抱かせるようなかたちで、私の口から言葉が語られていたのである。「ああ、その人に会えたなら、その心のわだかまりを取り除いてやれるのに」と私は言った。ちょうど同じ時、ニスへ行っていた私の書の一部が、…
+
+== 516 (tekrar; ÇEVRİLMEYECEK) İkinci Misal:
+   → 第二の例
+
+== (… arada 9 tekrar birimi daha …)
+
+== 526 (tekrar; ÇEVRİLMEYECEK) سُبْحَانَكَ لَا عِلْمَ لَنَٓا اِلَّا مَا عَلَّمْتَنَٓا اِنَّكَ اَنْتَ الْعَل۪يمُ الْحَك۪يمُ 
+   → سُبْحَانَكَ لَا عِلْمَ لَنَٓا اِلَّا مَا عَلَّمْتَنَٓا اِنَّكَ اَنْتَ الْعَل۪يمُ الْحَك۪يمُ［「あなたに讃えあれ。あなたがわれらに教え給うたもののほか…
+
+== 527 (tekrar; ÇEVRİLMEYECEK) اَللّٰهُمَّ صَلِّ عَلٰى سَيِّدِنَا مُحَمَّدٍ صَلَاةً تَكُونُ لَكَ رِضَٓاءً وَ لِحَقِّه۪ اَدَٓاءً وَ عَلٰى اٰلِه۪ وَ صَحْبِه۪ وَ سَلِّمْ 
+   → اَللّٰهُمَّ صَلِّ عَلٰى سَيِّدِنَا مُحَمَّدٍ صَلَاةً تَكُونُ لَكَ رِضَٓاءً وَ لِحَقِّه۪ اَدَٓاءً وَ عَلٰٓى اٰلِه۪ وَ صَح…
+
+@@ 529 [başlık]
+Sahabeler Risalesinin âhirindeki ehemmiyetli dört sual - cevab
+
+== 530 (tekrar; ÇEVRİLMEYECEK) Sual:
+   → 問：
+
+== 531 (tekrar; ÇEVRİLMEYECEK) Deniliyor ki: Sahabeler Resul-i Ekrem Aleyhissalâtü Vesselâm'ı gördüler, sonra iman ettiler. Biz ise görmeden iman ettik. Öyle ise, imanımız daha kavîdir. Hem, …
+   → こう言われている。「教友たちは、最も高貴なる使徒（彼に祝福と平安あれ）を見て、その後に信仰を得た。ところがわれらは、見ることなくして信仰を得た。それゆえ、われらの信仰のほうが、いっそう強い。しかも、われらの信仰の強さを示す伝承もあるではない…
+
+== (… arada 16 tekrar birimi daha …)
+
+== 549 (tekrar; ÇEVRİLMEYECEK) Şu mes'eleyi söyleyen iki kısımdır: Bir kısmı, safi ehl-i diyanet ve ehl-i ilimdir ki; bazı ehadîsi görmüşler, şu zamanda ehl-i takva ve salahatı teşvik ve terg…
+   → この問題を口にする者は、二つの部類に分かれる。一つの部類は、純粋な信心の徒と学識者とであって、いくつかのハディースを目にし、今の時代に敬畏と正しさの徒を励まし、意欲を起こさせるために、このような論題を開くのである。この部類に対しては、⟦P4…
+
+== 550 (tekrar; ÇEVRİLMEYECEK) Sâniyen:
+   → 第二に、
+
+@@ 551
+O kısım ehl-i dalalet baktılar ki, müçtehidînlerde iş bitmiyor. Onların omuzlarındaki yalnız nazariyat-ı diniyedir. Halbuki bu kısım ehl-i dalalet, zaruriyat-ı diniyeyi terk ve tağyir etmek istiyorlar. "Onlardan daha iyiyiz" deseler, mes'eleleri tamam olmuyor. Çünki müçtehidîn, nazariyata ve kat'î olmayan teferruata karışabilirler. Halbuki bu mezhebsiz ehl-i dalalet, zaruriyat-ı diniyede dahi fikirlerini karıştırmak ve kabil-i tebdil olmayan mesaili tebdil etmek ve kat'î erkân-ı İslâmiyeye karşı gelmek istediklerinden; elbette zaruriyat-ı diniyenin hameleleri ve direkleri olan sahabelere ilişecekler. Heyhat! Değil bunlar gibi insan suretindeki hayvanlar, belki hakikî insanlar ve hakikî insanların en kâmilleri olan evliyanın büyükleri; sahabenin küçüklerine karşı müsavat davasını kazanamadıkları, gayet kat'î bir surette Yirmiyedinci Söz'de isbat edilmiştir.
+~~ BENZER sozler:03039
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ benzer metinde ortak kısım: “O kısım ehl-i dalalet baktılar … surette Yirmiyedinci Söz'de isbat edilmiştir.”
+~~ MEVCUT ÇEVİRİSİ: 第二に、かの部類の迷誤の徒は、法解釈者たちのところでは事が片づかないことを見て取った。法解釈者たちの肩にあるのは、宗教における理論的な事柄だけだからである。ところが、この部類の迷誤の徒は、宗教の必須の事柄を捨て去り、改変することを望んでいる。「われらは法解釈者たちよりも優れている」と言ったところで、彼らの問題は完結しない。なぜなら、法解釈者たちが関与しうるのは、理論的な事柄と、決定的ではない枝葉の事柄とにすぎないからである。ところが、いかなる法学派にも従わぬこの迷誤の徒は、宗教の必須の事柄にまで自らの考えを差し挟み、変えることのできない問題を変え、イスラームの決定的な諸々の柱に逆らおうとしているのであるから、必ずや、宗教の必須の事柄の担い手であり支柱である教友たちに、矛先を向けることになる。ああ、及びもつかぬことよ！　彼らのような、人間の姿をした動物どもはおろか、真の人間たち、さらには真の人間たちのうちの最も完全な者である、聖者たちのなかの偉大な人々でさえ、教友のなかの小さな者たちに対してすら、対等の主張を勝ち取ることができないことは、きわめて決定的な形で、第二十七の言葉において立証されている。
+
+== 552 (tekrar; ÇEVRİLMEYECEK) اَللّٰهُمَّ صَلِّ وَ سَلِّمْ عَلٰى رَسُولِكَ الَّذ۪ى قَالَ لَاتَسُبُّٓوا اَصْحَاب۪ى لَوْ اَنْفَقَ اَحَدُكُمْ مِثْلَ اُحُدٍ ذَهَبًا مَا بَلَغَ نِصْفَ مُدٍّ مِنْ …
+   → اَللّٰهُمَّ صَلِّ وَ سَلِّمْ عَلٰى رَسُولِكَ الَّذ۪ى قَالَ لَاتَسُبُّوا اَصْحَاب۪ى لَوْ اَنْفَقَ اَحَدُكُمْ مِثْلَ اُحُد…
+
+== 553 (tekrar; ÇEVRİLMEYECEK) سُبْحَانَكَ لَا عِلْمَ لَنَٓا اِلَّا مَا عَلَّمْتَنَٓا اِنَّكَ اَنْتَ الْعَل۪يمُ الْحَك۪يمُ 
+   → سُبْحَانَكَ لَا عِلْمَ لَنَٓا اِلَّا مَا عَلَّمْتَنَٓا اِنَّكَ اَنْتَ الْعَل۪يمُ الْحَك۪يمُ［「あなたに讃えあれ。あなたがわれらに教え給うたもののほか…
+
+@@ 555 [başlık]
+BİR DÜSTUR
+
+@@ 556
+Risale-i Nur talebeleri, Risale-i Nur'un dairesi haricinde nur aramamalı ve aramaz. Eğer arasa, Risale-i Nur'un penceresinden ışık veren manevî güneşe bedel, bir lâmbayı bulur, belki güneşi kaybeder.
+
+@@ 557
+Hem Risale-i Nur'un dairesindeki hâlis ve pek kuvvetli, çok ruhları her ferdine kazandıran ve sahabenin sırr-ı veraset-i Nübüvvetle meşreb-i uhuvvetkâranesini gösteren meşreb-i hıllet ve meslek-i uhuvvet ise; hariç dairelerde ve o peder ve o mürşid üç cihetle zarar vermek suretiyle- bir pederi aramaya ihtiyaç bırakmaz. Bir tek peder yerine pek çok ağabeyi buldurur. Elbette büyük kardeşlerin müteaddid şefkatleri, bir pederin şefkatini hiçe indirir. Daireye girmeden evvel bulduğu mürşidi, her ferd dairede dahi muhafaza edebilir. Fakat mürşidi olmayan, daireye girdikten sonra ancak daire içinde mürşid arayabilir.
+
+@@ 558
+Hem Risale-i Nur'un velayet-i kübradan olan sırr-ı veraset-i Nübüvvet feyzini veren ⟦P151⟧ ders-i hakaik dairesindeki ilm-i hakikat dahi, daire haricindeki tarîkatlara ihtiyaç bırakmaz. Meğer tarîkatı yanlış anlayıp güzel rü'yalar, hayaller, nurlara ve zevklere mübtela ve âhiret faziletinden ayrı olan dünyevî ve hevesî zevkleri arzulayan ve merciiyet makamını isteyen nefisperestler ola.
+
+@@ 559
+Bu dünya dâr-ül hizmettir. Külfet ve meşakkatle ücret ölçülür. Dâr-ül mükâfat değil. Onun içindir ki, ehl-i hakikat keşf ü kerametteki ezvak ve envâra ehemmiyet vermiyorlar. Bazan kaçıyorlar, setrini istiyorlar.
+
+@@ 560
+Risale-i Nur dairesi geniştir, şakirdleri pek çoktur. Harice kaçanları aramaz, ehemmiyet vermez; belki daha içine almaz. Her insanda bir kalb var. Bir kalb hem dairede, hem hariçte olamaz.
+
+@@ 561
+Hem hariçteki irşada hevesli zatlar, Risale-i Nur şakirdleriyle meşgul olmamalı. Çünki üç cihetle zarar görmeleri muhtemeldir. Takva dairesindeki talebeler irşada muhtaç olmadıkları gibi, hariçte kesretli namazsız var; onları bırakıp bunlarla meşgul olmak, irşad değildir. Eğer bu şakirdleri severse, evvelâ daire içine girsin; o şakirdlere peder değil, belki kardeş olsun, fazileti ziyade ise ağabeyleri olsun.
+
+@@ 562
+Hem bu hâdisede göründüğü gibi, Risale-i Nur'a intisabın çok ehemmiyeti var ve çok pahalı düştü. Ve buna bu fiatı veren ve o yolda bütün âlem-i İslâm namına dinsizliğe karşı mücahid vaziyetini alan aklı başında bir adam, o elmas gibi mesleğini terkedip başka mesleklere girmez.
+
+@@ 564
+(Tasdik-i Gaybî Mecmuasındaki bir mektubun bir parçasıdır)
+
+== 565 (tekrar; ÇEVRİLMEYECEK) Mübareklerin pehlivanı hem Abdurrahman, hem Lütfü, hem Büyük Hâfız Ali manalarını taşıyan büyük ruhlu Küçük Ali kardeşimiz bir sual soruyor. Halbuki o sualin ce…
+   → 「祝福された者たち」の勇士であり、アブドゥルラフマン、⟦P217⟧リュトフィ、そして大ハーフズ・アリの、それぞれの意味を一身に担う、大いなる魂をもつわれらの兄弟、小アリが、一つの問いを発している。もっとも、その問いの答えは、『リサーレイ・ヌ…
+
+== 566 (tekrar; ÇEVRİLMEYECEK) Elcevab:
+   → 答：
+
+== 567 (tekrar; ÇEVRİLMEYECEK) Başta Âyet-ül Kübra meratib-i imaniye bahislerinde ve âhire yakın müceddid-i elf-i sâni İmam-ı Rabbanî'nin beyanı ⟦P153⟧ ve hükmü ki: "Bütün tarîkatların münteh…
+   → まず第一に、『最大の徴』の、信仰の諸々の位階を論ずる箇所と、その終わり近くにある、第二千年紀の革新者（ムジャッディド）イマーム・ラッバーニーの、「すべてのタリーカの行き着くところ、その最大の目的は、信仰の諸真理が開き明かされることである。そ…
+
+@@ 568
+Hem imanın tahkikî ve taklidî ve icmalî ve tafsilî kısımları bulunduğu ve imanın bütün tehacümata ve vesveseler ve şübhelere karşı dayanıp sarsılmamasını beyan eden Risale-i Nur parçalarının izahatı, büyük ruhlu Küçük Ali'nin mektubuna öyle bir cevabdır ki, bize hiçbir ihtiyaç bırakmıyor.
+~~ BENZER stgayb:01516
+~~ KAYNAK FARKLARI (benzer → bu): “” → “kısımları bulunduğu”; “vesvese” → “vesveseler”
+~~ MEVCUT ÇEVİRİSİ: また、信仰の、究明に基づくものと模倣によるもの、概括的なものと詳細なものとを説き明かし、信仰が、あらゆる襲撃と、囁き（ワスワサ）と、疑念とに対して持ちこたえ、揺らぐことのないさまを説き明かす、『リサーレイ・ヌール』の諸篇の解説は、大いなる魂をもつ小アリの手紙に対する答えであって、われらが答える必要を、もはや何一つ残さないほどのものである。
+
+== 569 (tekrar; ÇEVRİLMEYECEK) İkinci Cihet:
+   → 第二の側面：
+
+== 570 (tekrar; ÇEVRİLMEYECEK) İman, yalnız icmalî ve taklidî bir tasdike münhasır değil. Bir çekirdekten, tâ büyük hurma ağacına kadar ve eldeki âyinede görünen misalî güneşten tâ deniz yüzü…
+   → 信仰は、ただ概括的に、模倣によって真実と認めること（タスディーク）のみに限られるものではない。一粒の種子から大きなナツメヤシの樹に至るまで、また、手のなかの鏡に見える太陽の映像から、海の面に映るその姿に至り、さらには太陽そのものに至るまで、…
+
+@@ 571
+Evet iman-ı taklidî, çabuk şübhelere mağlub olur. Ondan çok kuvvetli ve çok geniş olan iman-ı tahkikîde pek çok meratib var. O meratiblerden ilmelyakîn mertebesi, çok bürhanlarının kuvvetleriyle binler şübhelere karşı dayanır. Halbuki taklidî ise, bir şübheye karşı bazan mağlub olur.
+~~ BENZER stgayb:01519
+~~ KAYNAK FARKLARI (benzer → bu): “iman” → “ise,”
+~~ MEVCUT ÇEVİRİSİ: 然り、模倣による信仰は、たちまち疑念に打ち負かされる。それよりもはるかに力強く、はるかに広大な、究明に基づく信仰には、きわめて多くの位階がある。その位階のうち、知識による確信（イルム・アルヤキーン）の位階は、その数多くの論証の力によって、幾千もの疑念に対して持ちこたえる。ところが、模倣による信仰は、ただ一つの疑念にさえ、時として打ち負かされるのである。
+
+== 572 (tekrar; ÇEVRİLMEYECEK) Hem iman-ı tahkikînin bir mertebesi de aynelyakîn derecesidir ki, pek çok mertebeleri var. Belki esma-i İlahiye adedince tezahür dereceleri var. Bütün kâinatı b…
+   → また、究明に基づく信仰の位階の一つは、目睹による確信（アイン・アルヤキーン）の段階であって、それにはきわめて多くの位階がある。いや、アッラーの御名の数ほどに、その顕現の段階があり、ついには、全万有を一冊のクルアーンのように読み取ることのでき…
+
+== 578 (tekrar; ÇEVRİLMEYECEK) اَلْبَاقِى هُوَ الْبَاقِى 
+   → اَلْبَاق۪ى هُوَ الْبَاق۪ى［永続なる御方、ただかれのみが永続し給う］
+
+== 579 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+@@ 581
+Kardeşlerim! Kalbime ihtar edildi ki: Nasılki Mesnevî-i Şerif, şems-i Kur'andan tezahür eden yedi hakikattan bir hakikatının âyinesi olmuş, kudsî bir şeref almış; Mevlevîlerden başka daha çok ehl-i kalbin lâyemut bir mürşidi olmuş. Öyle de, Risale-i Nur şems-i Kur'aniyenin ziyasındaki elvan-ı seb'ayı ve o güneşteki renk renk, çeşit çeşit yedi nuru birden âyinesinde temessül ettirdiğinden, inşâallah yedi cihetle şerif ve kudsî ve yedi Mesnevî kadar ehl-i hakikata bâki bir rehber ve mürşid olacak.
+
+@@ 583
+Bir suale cevab olarak yazdığım bir fıkrayı, size de faidesi olur ihtimaliyle beyan ediyorum. Şöyle ki:
+~~ BENZER stgayb:01295
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “olarak yazdığım bir fıkrayı, size … ihtimaliyle beyan ediyorum. Şöyle ki:”; benzer metinde ortak kısım: “olarak yazdığım bir fıkrayı, size … ihtimaliyle beyan ediyorum. Şöyle ki:”
+~~ MEVCUT ÇEVİRİSİ: 問いと答えのかたちで私が書いた一つの書き付けを、あなたがたにも益があるかもしれないと考えて、ここに述べる。すなわち、次のとおりである。
+
+== 584 (tekrar; ÇEVRİLMEYECEK) Evliya divanlarını ve ülemanın kitablarını çok mütalaa eden bir kısım zâtlar tarafından soruldu: "Risale-i Nur'un verdiği zevk ve şevk ve iman ve iz'an onlardan…
+   → 聖者（ワリー）たちの詩集（ディーワーン）と、学者たちの書物とを多く読んできた一部の人々から、こう問われた。「『リサーレイ・ヌール』の与える内なる味わい（ザウク）と熱意、信仰と得心とが、それらよりもはるかに力強いことの原因は何か」。
+
+== 585 (tekrar; ÇEVRİLMEYECEK) Elcevab:
+   → 答：
+
+== (… arada 2 tekrar birimi daha …)
+
+== 588 (tekrar; ÇEVRİLMEYECEK) O divanlar derler ki: "Veli ol, gör; makamata çık, bak; nurları, feyizleri al."
+   → かの詩集は言う。「聖者となれ、そして見よ。諸々の位階に登れ、そして眺めよ。光と恩沢とを受け取れ」と。
+
+== 589 (tekrar; ÇEVRİLMEYECEK) Risale-i Nur ise der: Her kim olursan ol; bak, gör, yalnız gözünü aç, hakikatı müşahede et, saadet-i ebediyenin anahtarı olan imanını kurtar."
+   → 『リサーレイ・ヌール』は言う。「あなたが誰であろうとも、眺めよ、見よ。ただその目を開き、真理を目の当たりにせよ。永遠の幸福の鍵である、あなたの信仰を救え」と。
+
+@@ 590
+Hem Risale-in Nur, en evvel tercümanının nefsini iknaa çalışır, sonra başkalara bakar. Elbette nefs-i emmaresini tam ikna' eden ve vesvesesini tamamen izale eden bir ders, ⟦P158⟧ gayet kuvvetli ve hâlistir ki; bu zamanda cemaat şekline girmiş dehşetli bir şahs-ı manevî-i dalalet karşısında tek başıyla galibane mukabele eder.
+~~ BENZER stgayb:01302
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “Nur, en evvel tercümanının nefsini … tek başıyla galibane mukabele eder.”; benzer metinde ortak kısım: “Nur, en evvel tercümanının nefsini … tek başıyla galibane mukabele eder.”
+~~ MEVCUT ÇEVİRİSİ: また『リサーレトゥン・ヌール』は、何よりもまず、その代弁者のナフス（自我）を説き伏せることに努め、その後にほかの人々に目を向ける。もとより、悪を命ずるナフス（ナフス・アンマーラ）を完全に納得させ、その囁き（ワスワサ）をすっかり取り除く教えは、きわめて力強く、混じりけのないものである。それゆえ、この時代に集団のかたちをとった、恐るべき、⟦P189⟧迷誤の精神的共同人格を前にして、ただひとりで立ち向かい、これに打ち勝つのである。
+
+== 591 (tekrar; ÇEVRİLMEYECEK) Hem Risalet-ün Nur, sair ülemanın eserleri gibi, yalnız aklın ayağı ve nazarıyla ders vermiyor ve evliya misillü yalnız kalbin keşf ü zevkiyle hareket etmiyor; …
+   → また『リサーレトゥン・ヌール』は、ほかの学者たちの著作のように、理性の足と眼差しとのみをもって教えるのではなく、聖者たちのように、心の霊的開示（カシュフ）と内なる味わいとのみをもって歩むのでもない。むしろ、理性と心との結合と融和、また魂とそ…
+
+@@ 593
+(Bedîüzzaman'ın iaşesi ve geçimi hakkında ehl-i dünyanın suali)
+
+== 594 (tekrar; ÇEVRİLMEYECEK) Sual:
+   → 問：
+
+== 595 (tekrar; ÇEVRİLMEYECEK) Ehl-i dünya bana der: "Ne ile yaşıyorsun? Çalışmadan nasıl geçiniyorsun? Memleketimizde tenbelce oturanları ve başkasının sa'yi ile geçinenleri istemiyoruz."
+   → 現世の徒は私に言う。「おまえは何によって生きているのか。働きもせずに、どうやって暮らしているのか。我々は、この国で怠けて座っている者や、他人の働きによって暮らす者を望まない」
+
+== (… arada 11 tekrar birimi daha …)
+
+== 609 (tekrar; ÇEVRİLMEYECEK) İşte şu nümuneler gibi çok şeyler var ve bereket-i İlahiyenin çok cihetleri var. Bu köy halkı çoğunu bilirler. Fakat sakın bunları fahr için zikrediyorum zannet…
+   → このように、これらの例に似たことは多くあり、アッラーの祝福には多くの側面がある。この村の人々は、その多くを知っている。しかし、私がこれらを誇るために述べているとは、決して思わないでいただきたい。むしろ、やむを得ず述べたのである。また、これが…
+
+== 610 (tekrar; ÇEVRİLMEYECEK) Kedi bahsi geldi, tavuğu hatıra getirdi. Bir tavuğum var. Şu kışta, yumurta makinesi gibi pek az fasıla ile her gün rahmet hazinesinden bana bir yumurta getiriy…
+   → 猫の話が出て、雌鶏のことを思い出した。私には一羽の雌鶏がいる。この冬、卵を産む⟦P68⟧機械のように、ほとんど間を置かず、毎日、慈悲の宝庫から私に卵を一つもたらしてくれた。しかもある日には、卵を二つもたらした。私は驚嘆した。友人たちに、「こ…
+
+## Sonraki bağlam (çevrilmeyecek)
+

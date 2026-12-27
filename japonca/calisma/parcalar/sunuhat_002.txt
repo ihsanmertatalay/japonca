@@ -1,0 +1,646 @@
+# PARÇA sunuhat_002 — Sünuhat Tüluhat İşârat (sayfa 28–53)
+
+## Terimler (bu parçada geçenler; bağlayıcı)
+halik → 創造主
+vahdet → 一性  ※çokluğun mukabili; bağlama göre 統一・唯一性
+ferd → 無二なる御方（ファルド）  ※İsm-i Ferd
+hakimiyet → 統治・主権
+hasmet → 荘厳さ
+hikmet → 叡智  ※felsefe/tabiî ilim manasında 哲学・学問; "hikmet-i beşeriye" 人間の哲学
+ihsan → 恵与  ※tasavvuf bağlamında 善美（イフサーン）
+rahmet → 慈悲
+kader → 定命（カダル）
+kitab i mubin → 明白なる書
+kuran i azimussan → いと偉大なるクルアーン
+i caz → 奇跡性（イウジャーズ）  ※i'caz 模倣を許さぬ奇跡性; îcaz (kısalık) ise 簡潔さ
+sure → 章  ※sure adı §7
+tefsir → 解釈（タフスィール）  ※eser için 注釈書
+peygamber → 預言者
+sahs i manevi → 精神的共同人格  ※bir şahıs hakkında 霊的人格
+sunnet → スンナ
+ummet → 共同体（ウンマ）
+seriat → シャリーア（聖法）
+seriat i garra → 輝かしきシャリーア
+seair i islamiye → イスラームの標章
+fikih → 法学（フィクフ）
+ictihad → 独自の法解釈の努力（イジュティハード）
+muctehid → 法解釈者（ムジュタヒド）
+mezheb → 法学派
+farz → 義務（ファルド）  ※farz-ı kifaye 連帯義務, farz-ı ayn 個人義務
+namaz → 礼拝
+oruc → 断食
+zekat → 浄財（ザカート）
+teslim → 帰順  ※silah/evrak teslimi vb. ise bağlama göre
+fikir → 思索・考え
+iman → 信仰（イーマーン）  ※parantez yalnız ilk geçişte
+hakikat → 真理  ※bir şeyin iç yüzü manasında 真実相・実相
+tevhid → 唯一性の信仰（タウヒード）
+hidayet → 導き
+gaflet → 無自覚（ガフラ）  ※アッラーを忘れた状態
+sefahet → 放蕩
+dinsiz → 無宗教の  ※dinsizlik 無宗教
+sirat → スィラートの橋
+sirat i mustakim → 真っすぐな道
+melaike → 天使
+seytan → シャイターン
+gayb → 不可視（ガイブ）  ※gaybî 不可視界よりの
+dunya → 現世  ※yerküre/âlem manasında 世界
+beka → 永続
+fena → 消滅  ※kötü manasında 悪い; tasavvufta 滅却（ファナー）
+ezeli → 無始の
+alem → 世界
+intizam → 整然たる秩序
+kanun u → 法則
+esbab → 諸原因  ※sebeb 原因
+tabiat → 自然
+felsefe → 哲学
+temsil → 譬え
+nefis → ナフス（自我）  ※bölümde ilk geçişten sonra ナフス; "nefsinde/nefs-i emirde" gibi deyimlere dikkat
+enaniyet → 我執
+kalb → 心  ※organ ise 心臓
+ruh → 魂  ※霊魂; "Ruh-ul Kudüs" 聖なる霊
+vicdan → 良心
+mahiyet → 本質
+fitrat → 天性（フィトラ）  ※yaratılış manasında 創造
+zaaf → 弱さ
+nokta i istinad → 拠り所
+uhuvvet → 同胞愛
+muhabbet → 愛
+husn u zan → 好意的な見方
+su i zan → 悪意ある邪推
+hamiyet → 義侠心  ※hamiyet-i milliye 民族への義侠心, -diniye 宗教への義侠心
+musibet → 災厄
+gunah → 罪
+nev i beser → 人類
+halife i arz → 代理者（ハリーファ）  ※siyasî: カリフ
+tarikat → タリーカ（スーフィー教団の道）
+ehl i tarikat → タリーカの徒
+kutub → 極（クトゥブ）  ※kutb-u a'zam 最大の極
+ruya yi sadika → 正夢
+ehl i iman → 信仰の徒
+avam → 一般の人々
+nasara → キリスト教徒
+alem i islam → イスラーム世界
+soz → 言葉  ※Yirminci Söz: 第二十の言葉
+hizmet → 奉仕
+medrese → メドレセ（イスラーム学院）
+galib → ガーリプ
+hakki → ハック
+efendi → エフェンディ
+istanbul → イスタンブル
+sam → ダマスカス
+avrupa → ヨーロッパ
+asya → アジア
+yunan → ギリシア
+harb i umumi → 世界大戦  ※Birinci: 第一次世界大戦
+hurriyet → 自由  ※Hürriyetin ilanı/devri: 立憲自由（1908年）
+dar ul hikmet → イスラーム叡智院（ダールルヒクメ）
+mesihat i islamiye → イスラーム長老府
+seyhulislam → シェイヒュルイスラーム
+medeniyet → 文明
+milliyet → 民族性  ※milliyetçilik/menfî milliyet: 否定的民族主義, müsbet milliyet: 肯定的民族意識
+unsuriyet → 人種主義
+ukde i hayatiye → 生命の結び目
+esir maddesi → エーテル  ※savaş bağlamında 捕虜
+hakim → 英明なる御方（ハキーム）  ※Hakîm (hikmet sahibi); Hâkim (hükmeden) ise 統治者・裁定者; mahkeme hâkimi 裁判官; felsefeci "hakîm/hükema" 哲人
+alim → 全知なる御方  ※Alîm; âlim/ülema (şahıs): 学者
+taklid → 模倣
+sirr i teklif → 責務を課すこと（タクリーフ）
+hak → 真理・権利・正当  ※bağlama göre; ihkak-ı hak 権利の実現
+vucud → 存在  ※beden manasında 身体
+mazhar → 顕れの場
+ziya → 光輝  ※nur'dan ayrı
+timsal → 写し像  ※güneşin
+ab i hayat → 命の水
+huzur → 御前にあるという自覚（フズール）  ※gafletin zıddı
+elif → アリフ
+deha → 天才的知性  ※kör, bir gözlü dehâ
+dustur u teavun → 相互扶助の規範
+cidal → 闘争
+iktiran → 随伴（イクティラーン）
+selef i salihin → 敬虔なる先人たち（サラフ）
+dustur → 規範
+tesanud → 連帯
+ilm i usul → 方法論（ウスール）の学
+fazilet → 徳
+ihtira → 無からの創出（イフティラー）
+insa → 築き上げること（インシャー）
+ayasofya → アヤソフィア
+istigna → 自足の驕り  ※menfî manada
+hassa → 特質  ※hayatın hâssaları
+ferdiyet → 無二性（ファルディーヤ）
+kull → 全体（クッル）
+cuzi → 個別なるもの（ジュズイー）
+camiiyet → 包括性
+ukde → 節（ウクダ）  ※Cevşen
+muftu → ムフティー
+vekil → 委ねられる御方（ワキール）  ※ni'mel vekil
+icma → 合意（イジュマー）
+maslahat → 福利
+mureccih → 後押しするもの  ※teşri bahsinde
+zaruriyat i diniye → 宗教の必須の事柄
+ibn i hacer → イブン・ハジャル
+muvatta → 『ムワッタア』
+kelime → 句（第一の句…第十一の句）  ※Yirminci Mektub'un onbir kelimesi
+tarafgirlik → 党派心
+sahsiyet → 人格
+dustur u cidal → 闘争の原則
+tasdik → 真実と認めること（タスディーク）  ※tasavvur mukabili
+munasebet → 結びつき  ※kelimeler/harfler arası
+teavun → 助け合い
+seair → 標章  ※saltanat-ı rububiyetin
+keffaret → 罪の償い（カッファーラ）
+tasavvur → 表象（タサウウル）  ※ilim mertebesi
+cihet ul vahdet → 全体を一つに結ぶ側面
+murur u zaman → 時効
+tevil → 深意の読み解き（タアウィール）
+eliyazu billah → アッラーにご加護を求める
+niyet → 意図（ニーヤ）
+haram → 禁じられたこと（ハラーム）
+nokta → 『ヌクタ（点）』  ※risale adı
+hilafet → 代理者（ハリーファ）たること  ※Hz. Âdem
+makes → 映し出す場
+menba → 源泉  ※Birinci Menba'
+mehaz → 源泉
+imtisal → 命令への服従
+suret → 様相  ※Onuncu Söz'deki On İki Suret
+mensuh → 廃棄された  ※din
+hicab → 帳
+tahattur → 想起
+asil → 根本（第〜の根本）  ※On İki Asıl başlıkları
+heva → 我欲  ※nefis ve heva
+muntakim → 報復をもって罰し給う御方（ムンタキム）
+tenasuh → 霊魂の転生
+medeniyet i hazira → 現代文明
+hitab i ezeli → 無始の御語りかけ
+nazariyat → 理論の問題
+medar → 根拠  ※Birinci Medar
+kafi → すべてを満ち足らわせ給う御方  ※esmâ
+allame → 大学者（アッラーマ）
+huda → 導き（フダー）  ※dehânın mukabili
+nazar → まなざし（ナザル）
+cerbeze → 詭弁の狡知
+teberruk → 祝福に与るよすが
+delalet → 証し  ※remiz ve işaretten kuvvetli derece
+terakki → 上昇  ※belâgat, tedelli zıddı
+meleke → 習熟・身についた習性（マラカ）
+luzum → 必然の結びつき  ※mantık
+esas → 事件番号  ※numarası
+saltanat → 王権（の実質）  ※mana-yı saltanat
+fetva → ファトワー（法的見解）
+tokat → 平手打ち  ※manevî
+efendimiz → われらの長  ※Hz. Peygamber
+kiyas → 推論（キヤース）  ※mantık
+mebus → 国会議員
+mesh i manevi → 内面の醜き変貌
+hazine i gayb → 不可視の宝庫
+hakimiyet i mutlaka → 絶対なる主権
+tahakkum → 力ずくの支配
+burhan → ブルハン  ※şahıs
+mukaddesat → 聖なるもの
+devlet i islamiye → イスラーム国家
+serr i mahz → 純粋なる悪
+gazilik → 信仰の戦士（ガーズィー）としての勲
+masumlar → 罪なき子ら  ※çocuk şakirdler
+tedahul → 重なり合って一つとなること（タダーフル）  ※fıkıh
+kars → カルス
+sura → 協議（シューラー）
+sadaret → 大宰相府
+metali → 『マターリウ』  ※kitap
+ila yi kelimetullah → アッラーの御言葉を高く掲げること
+sulh u umumi → 普遍的な平和
+menfi → 流刑者  ※sürgün
+zulum → 不義
+evvel → 最初の御方（アウワル）  ※ism-i İlahî
+mukaddeme → 前提  ※Muhakemat'taki on iki mukaddeme
+cumhur u avam → 一般大衆
+
+## Önceki bağlam (çevrilmeyecek)
+Evet ene ve enaniyetin eşkâl-i habisesi olan hodgâmlık, hodbinlik, hodendişlik, gurur ve inad, o meyle inzimam etse, öyle ekber-ül kebairi icad eder ki, daha beşer ona isim bulmamış. Cehennem'in lüzumuna delil olduğu gibi, cezası da yalnız Cehennem olabilir.
+Evvelâ şahıs itibariyle: Bir şahıs çok evsafa câmi'dir. Onların içinde bir sıfat adaveti celbetse, birinci âyetteki kanun-u İlahî iktiza eder ki, adavet o sıfata inhisar etsin; mecma-i ⟦P28⟧ evsaf-ı masume olan şahsına yalnız acısın ve tecavüz etmesin.
+Halbuki o zalûm-u cehûl, tabiat-ı zalimane ile, bir câni sıfat için o evsaf-ı masumenin hakkına da tecavüz edip, mevsufa da husumet; hattâ onda da iktifa etmiyor, akrabasına da, hattâ meslekdaşına da zulmünü teşmil eder. Bir şeyin müteaddid esbabı olduğundan, olabilir o câni sıfat da kalbin fesadından değil, belki haric bir sebebin neticesidir. O halde sıfat câniye değil, kâfire de olsa, o zât câni olamaz.
+
+## BİRİMLER
+
+@@ 128
+Cemaat itibariyle görüyoruz ki: Bir şahıs, muhteris bir intikamıyla veya müntakim bir muhalefetle, arzuyu tazammun eden bir fikir ile demiş ki: "İslâm parçalanacak" veyahut "Hilafet mahvolacak." Sırf o meş'um sözünü doğru göstermek, gururiyetini, enaniyetini tatmin etmek için, İslâmın perişaniyetini, (el'iyazü billah) uhuvvet-i İslâmiyenin boğulmasını arzu eder. Hasmın zulm-ü kâfiranesini, hayale gelemez cerbezeli tevillerle adalet suretinde göstermek ister.
+
+@@ 129
+Medeniyet-i hazıra itibariyle görüyoruz ki; şu medeniyet-i meş'ume öyle gaddar bir ⟦P29⟧ düstur-u zulüm beşerin eline vermiş ki, bütün mehasin-i medeniyeti sıfıra indiriyor. Melaike-i kiramın ⟦A1: اَتَجْعَلُ ف۪يهَا مَنْ يُفْسِدُ ف۪يهَا وَ يَسْفِكُ الدِّمَٓاءَ⟧ [Meali: “Yeryüzünde fesat çıkarıp kan dökecek birisini mi yaratacaksın?“ Bakara Sûresi, 2:30.] deki endişelerinin sırrını gösteriyor.
+
+@@ 130
+İşte bir köyde bir hain bulunsa, o köyü masumeleriyle imha etmek veya bir cemaatte bir âsi bulunsa, o cemaati çoluk çocuğuyla ifna etmek veya Ayasofya gibi milyarlara değer mukaddes bir binaya, kanun-u zalimanesine serfüru etmeyen birisi tahassun etse, o binayı harab etmek gibi, en dehşetli vahşetlere şu medeniyet fetva veriyor.
+
+@@ 131
+Acaba bir adam, kardeşinin günahıyla hak nazarında mes'ul olmadığı halde, nasıl oluyor ki, bir karyenin veya bir cemaatin binlerle masumları, hiçbir zaman fena tabiatlı ihtilalciden hâlî kalmayan bir şehirde veya bir mahallede bulunan bir serkeş adamın isyanıyla, hiç münasebet olmadığı halde, o masumlar mes'ul, belki ifna ediliyor.
+
+@@ 133
+⟦A1: وَ اعْتَصِمُوا بِحَبْلِ اللّٰهِ جَم۪يعًا وَلَا تَفَرَّقُوا ٭ الٓمٓ ذٰلِكَ الْكِتَابُ لَا رَيْبَ ف۪يهِ هُدًى لِلْمُتَّق۪ينَ⟧ [Meali: “Allah’ın ipine hep birlikte sımsıkı sarılın; ayrılığa düşüp dağılmayın.” Âl-i İmrân Sûresi, 3:103. * “Elif lâm mim. Şu yüce kitap ki, onda asla şüphe yoktur. O, Allah’ın emir ve yasaklarına karşı gelmekten sakınanlar için bir yol göstericidir.” Bakara Sûresi, 2:1-2.]
+
+@@ 134 [başlık]
+Kur'anın Hâkimiyet-i Mutlakası
+
+@@ 135
+Ümmet-i İslâmiyenin ahkâm-ı diniyede gösterdiği teseyyüb ve ihmalin bence en mühim sebebi şudur:
+
+@@ 136
+Erkân ve ahkâm-ı zaruriye ki, yüzde doksandır. Bizzât Kur'anın ve Kur'anın tefsiri mahiyetinde olan sünnetin malıdır. İçtihadî olan mesail-i hilafiye ise, yüzde on nisbetindedir. Kıymetçe mesail-i hilafiye ile erkân ve ahkâm-ı zaruriye arasında azîm tefavüt vardır. Mes'ele-i içtihadiye altun ise, öteki birer elmas sütundur. Acaba doksan elmas sütunu, on altunun himayesine vermek, mezcedip tâbi kılmak caiz midir?
+
+@@ 137
+Cumhuru, bürhandan ziyade me'hazdeki kudsiyet imtisale sevkeder. Müçtehidînin kitabları vesile gibi, cam gibi Kur'anı göstermeli, yoksa vekil, gölge olmamalı.
+
+@@ 138
+Mantıkça mukarrerdir ki; zihin, melzumdan tebaî olarak lâzıma intikal eder ve lâzımın lâzımına tabiî olarak etmez. Etse de, ikinci bir teveccüh ve kasd ile eder. Bu ise, gayr-ı tabiîdir.
+
+@@ 139
+Meselâ; hükmün me'hazı olan şeriat kitabları melzum gibidir. Delili olan Kur'an ise, lâzımdır. Muharrik-i vicdan olan kudsiyet, lâzımın lâzımıdır. Cumhurun nazarı kitablara temerküz ettiğinden, yalnız hayal meyal lâzımı tahattur eder. Lâzımın lâzımını, nadiren tasavvur eder. Bu cihetle vicdan lâkaydlığa alışır, cümudet peyda eder.
+
+@@ 140
+Eğer zaruriyat-ı diniyede doğrudan doğruya Kur'an gösterilse idi, zihin tabiî olarak müşevvik-i imtisal ve mûkız-ı vicdan ve lâzım-ı zâtî olan "kudsiyet"e intikal ederdi. Ve bu suretle kalbe meleke-i hassasiyet gelerek, imanın ihtaratına karşı asamm kalmazdı.
+
+@@ 141
+Demek şeriat kitabları, birer şeffaf cam mahiyetinde olmak lâzım gelirken, mürur-u zamanla mukallidlerin hatası yüzünden paslanıp, hicab olmuşlardır. Evet bu kitablar, Kur'ana tefsir olmak lâzım iken, başlı başına tasnifat hükmüne geçmişlerdir.
+
+@@ 142
+Hacat-ı diniyede cumhurun enzarını doğrudan doğruya, cazibe-i i'caz ile revnakdar ve kudsiyetle haledar ve daima iman vasıtasıyla vicdanı ihtizaza getiren hitab-ı ezelînin timsali bulunan Kur'ana çevirmek üç tarîkledir:
+
+@@ 143
+1- Ya müellifînin bihakkın lâyık oldukları derin bir hürmeti, emniyeti, tenkid ile kırıp, o hicabı izale etmektir. Bu ise tehlikelidir, insafsızlıktır, zulümdür.
+
+@@ 144
+2- Yahut tedricî bir terbiye-i mahsusa ile kütüb-ü şeriatı şeffaf birer tefsir suretine çevirip, içinde Kur'anı göstermektir. Selef-i müçtehidînin kitabları gibi; "Muvatta", "Fıkh-ı Ekber" gibi.
+
+@@ 145
+Meselâ: Bir adam İbn-i Hacer'e nazar ettiği vakit, Kur'anı anlamak ve Kur'anın ne dediğini öğrenmek maksadıyla nazar etmeli. Yoksa İbn-i Hacer'in ne dediğini anlamak maksadıyla değil. Bu ikinci tarîk de zamana muhtaçtır.
+
+@@ 146
+3- Yahut cumhurun nazarını, ehl-i tarîkatın yaptığı gibi, o hicabın fevkine çıkararak ⟦P33⟧ üstünde Kur'anı gösterip, Kur'anın hâlis malını yalnız ondan istemek ve bilvasıta olan ahkâmı vasıtadan aramaktır. Bir âlim-i şeriatın vaazına nisbeten, bir tarîkat şeyhinin vaazındaki olan halâvet ve cazibiyet bu sırdan neş'et eder.
+
+@@ 147
+Umûr-u mukarreredendir ki; efkâr-ı âmmenin birşeye verdiği mükâfat, gösterdiği rağbet ve teveccüh ekseriya o şeyin kemaline nisbeten değildir, belki ona derece-i ihtiyaç nisbetindedir. Bir saatçının bir allâmeden ziyade ücret alması bunu teyid eder.
+
+@@ 148
+Eğer cemaat-ı İslâmiyenin hacat-ı zaruriye-i diniyesi bizzât Kur'ana müteveccih olsa idi, o Kitab-ı Mübin, milyonlarca kitablara taksim olunan rağbetten daha şedid bir rağbete, ihtiyaç neticesi olan bir teveccühe mazhar olur. Ve bu suretle nüfus üzerinde bütün manasıyla hâkim ve nafiz olurdu. Yalnız tilavetiyle teberrük olunan bir mübarek derecesinde kalmazdı.
+
+@@ 149
+Bununla beraber zaruriyat-ı diniyeyi, mesail-i cüz'iye-i fer'iye-i hilafiye ile mezcedip, ona tâbi' gibi kılmakta, büyük bir hatar ⟦P34⟧ vardır. Zira "Musavvibe"nin
+
+@@ 150
+{(*): "Dört mezheb de haktır. Füruatta hak taaddüd eder." diyenlere, İlm-i Usûl ıstılahınca "Musavvibe" denir.} muhalifi olan "Tahtieci"lerden biri der ki: "Mezhebim haktır, hata ihtimali var. Başka mezheb hatadır, savaba ihtimali var." Halbuki cumhur-u avam, mezhebde imtizac etmiş olan zaruriyatı, nazariyat-ı içtihadiyeden vazıhan temyiz etmediğinden, sehven veya vehmen Tahtie'yi filcümle teşmil edebilir. Bu ise, hatar-ı azîmdir. Bence Tahtieci, hubb-u nefisten neş'et eden "inhisar zihniyeti" illetiyle ma'luldür. Ve Kur'anın câmiiyetinden ve umum tabakat-ı beşere şümul-ü hitabından gafletle mes'uldür.
+
+@@ 151
+Hem Tahtiecilik fikri, sû'-i zan ve tarafgirlik hissinin menbaı olduğundan, İslâmda lâzım olan tesanüd-ü ervah, tevhid-i kulûb, tahabüb ve teavüne büyük rahneler açmıştır. Halbuki hüsn-ü zanla, muhabbet ve vahdetle memuruz.
+
+@@ 152
+Bu mes'eleyi yazdıktan biraz zaman sonra, bir gece rü'yada Cenab-ı Peygamber Sallallahü Aleyhi Vesellem Efendimizi gördüm. Bir medresede huzur-u saadette bulunuyordum. Cenab-ı Peygamber bana Kur'andan ders vereceklerdi. Kur'anı getirdikleri sırada, Hazret-i Peygamber Sallallahü Aleyhi Vesellem Efendimiz, Kur'ana ihtiramen kıyam buyurdular. O dakikada şu kıyamın, ümmeti irşad için olduğu birden hatırıma geldi.
+
+@@ 153
+Bilâhere bu rü'yayı, suleha-yı ümmetten bir zâta hikâye ettim. Şu suretle tabir etti: "Bu büyük bir işaret ve beşarettir ki, Kur'an-ı Azîmüşşan lâyık olduğu mevki-i muallâyı bütün cihanda ihraz edecektir."
+
+@@ 155
+⟦A1: وَ اَمْرُهُمْ شُورٰى بَيْنَهُمْ ٭ وَ شَاوِرْهُمْ فِى الْاَمْرِ⟧ [Meali: “Onların işleri, aralarında yaptıkları istişare iledir.” Şûrâ Sûresi, 42:38. * “İşlerinde onlarla istişare et.” Âl-i İmrân Sûresi, 3:159.]
+
+@@ 156
+{(*): Bidayet-i Hürriyette şu fikri jöntürklere teklif ettim, kabul etmediler. Oniki sene sonra tekrar teklif ettim, kabul ettiler. Lâkin meclis feshedildi. Şimdi âlem-i İslâmın mütemerkiz noktasına tekraren arzediyorum.}
+
+@@ 157
+Tarih bize gösteriyor ki, İslâm ne derece dine temessük etmiş ise terakki etmiş, ne vakit dinde za'f göstermiş ise tedenni etmiştir. Başka dinde bilakis kuvveti zamanında vahşet, za'fı zamanında temeddün hasıl olmuştur.
+
+@@ 158
+Cumhur-u enbiyanın şarkta bi'seti, kader-i ezelînin bir remzidir ki, şarkın hissiyatına hâkim dindir. Bugün âlem-i İslâmdaki tezahürat da gösteriyor ki, âlem-i İslâmı uyandıracak, şu mezelletten kurtaracak yine o histir.
+
+@@ 159
+Hem de sabit oldu ki, bu devlet-i İslâmiyeyi bütün öldürücü müsademata rağmen, yine o his muhafaza etmiştir. Bu hususta ⟦P37⟧ garba nisbetle ayrı bir hususiyete mâlikiz. Onlara kıyas edilemeyiz.
+
+@@ 160
+Saltanat ve hilafet gayr-ı münfekk, müttehid-i bizzâttır. Cihet muhteliftir. Binaenaleyh bizim padişahımız, hem sultandır, hem halifedir ve âlem-i İslâmın bayrağıdır.
+
+@@ 161
+Saltanat itibariyle otuz milyona nezaret ettiği gibi, hilafet itibariyle üçyüz milyonun mabeynindeki rabıta-i nuraniyenin ma'kes ve istinadgâh ve mededkârı olmak gerektir. Saltanatı sadaret, hilafeti meşihat temsil eder.
+
+@@ 162
+Sadaret üç mühim şûraya bizzât istinad ediyor, yine kifayet etmiyor. Halbuki böyle inceleşmiş ve çoğalmış münasebat içinde, içtihadattaki müdhiş fevza, efkâr-ı İslâmiyedeki teşettüt, fasid medeniyetin tedahülüyle ahlâktaki müdhiş tedenni ile beraber, Meşihat cenahı bir şahsın içtihadına terkedilmiş.
+
+@@ 163
+Ferd tesirat-ı hariciyeye karşı daha az mukavimdir. Tesirat-ı hariciyeye kapılmakla, çok ahkâm-ı diniye feda edildi.
+
+@@ 164
+Hem nasıl oluyor ki, umûrun besateti ve taklid ve teslim cari olduğu zamanda, velev ki ⟦P38⟧ intizamsız olsun, yine Meşihat bir şûraya, lâakal Kadıaskerler gibi mühim şahsiyetlere istinad ederdi. Şimdi iş besatetten çıkmış, taklid ve ittiba gevşemiş olduğu halde, bir şahıs nasıl kifayet eder?
+
+@@ 165
+Zaman gösterdi ki, hilafeti temsil eden şu Meşihat-ı İslâmiye, yalnız İstanbul ve Osmanlılara mahsus değildir. Umum İslâma şâmil bir müessese-i celiledir. Bu sönük vaziyetle, değil koca âlem-i İslâmın, belki yalnız İstanbul'un irşadına da kâfi gelmiyor. Öyle ise, bu mevki öyle bir vaziyete getirilmelidir ki, âlem-i İslâm ona itimad edebilsin. Hem menba', hem ma'kes vaziyetini alsın. Âlem-i İslâma karşı vazife-i diniyesini hakkıyla îfa edebilsin.
+
+@@ 166
+Eski zamanda değiliz. Eskiden hâkim bir şahs-ı vâhid idi. O hâkimin müftüsü de, onun gibi münferid bir şahıs olabilirdi. Onun fikrini tashih ve ta'dil ederdi. Şimdi ise, zaman cemaat zamanıdır. Hâkim, ruh-u cemaatten çıkmış az mütehassis, sağırca, metin bir şahs-ı manevîdir ki, şûralar o ruhu temsil eder.
+
+@@ 167
+Şöyle bir hâkimin müftüsü de ona mücanis olup, bir şûra-yı âliye-i ilmiyeden tevellüd eden bir şahs-ı manevî olmak gerektir. Tâ ki, sözünü ona işittirebilsin. Dine taalluk eden noktalardan, sırat-ı müstakime sevkedebilsin. Yoksa ferd dâhî de olsa, cemaatin ferd-i manevîsine karşı sivrisinek kadar kalır. Şu mühim mevki böyle sönük kalmakla, İslâmın ukde-i hayatiyesini tehlikeye maruz bırakıyor.
+
+@@ 168
+Hattâ diyebiliriz, şimdiki za'f-ı diyanet ve şeair-i İslâmiyetteki lâkaydlık ve içtihadattaki fevza, Meşihat'ın za'fından ve sönük olmasından meydan almıştır. Çünki haricde bir adam re'yini, ferdiyete istinad eden Meşihat'a karşı muhafaza edebilir. Fakat böyle bir şûraya istinad eden bir Şeyhülislâm'ın sözü, en büyük bir dâhîyi de ya içtihadından vazgeçirir, ya o içtihadı ona münhasır bırakır.
+
+@@ 169
+Her müstaid çendan içtihad edebilir. Lâkin içtihadı o vakit düstur-ul amel olur ki, bir nevi icma' veya cumhurun tasdikine iktiran ede. Böyle bir Şeyhülislâm manen bu sırra mazhar olur. Şeriat-ı Garra'da daima ⟦P40⟧ icma' ve re'y-i cumhur, medar-ı fetva olduğu gibi, şimdi de fevza-i ârâ için, böyle bir faysala lüzum-u kat'î vardır.
+
+@@ 170
+Sadaret, Meşihat iki cenahtır. Şu devlet-i İslâmiyenin bu iki cenahı mütesavi olmazsa ileri gidilmez. Gidilse de, böyle bir medeniyet-i faside için mukaddesatından insilah eder.
+
+@@ 171
+İhtiyaç her işin üstadıdır. Şöyle bir şûraya ihtiyaç şediddir. Merkez-i hilafette tesis olunmazsa, bizzarure başka bir yerde teşekkül edecektir.
+
+@@ 172
+Bu şûranın bazı mukaddematı olan cemaat-ı İslâmiye teşkilatı ve evkafın Meşihat'a ilhakı gibi umûrun daha evvel tahakkuku münasib ise de, baştan başlansa, sonra mukaddemat ihzar edilse yine maksad hasıl olur. Daire-i intihabiyeleri hem mahdud, hem muhtelit olan a'yan ve meb'usanın vazife-i resmiyeleri itibariyle, bilvasıta ve dolayısıyla bu işe tesiri olabilir. Halbuki vasıtasız, doğrudan doğruya bu vazife-i uzmayı deruhde edecek hâlis İslâm bir şûra lâzımdır.
+
+@@ 173
+Bir şey mâ-vudia-lehinde istihdam edilmezse, atalete uğrar, matlub eseri göstermez. Binaenaleyh mühim bir maksad için tesis edilen Dâr-ül Hikmet-il İslâmiyeyi, şimdiki âdi bir komisyon derecesinden çıkarıp, Meşihat'taki devairin rüesasıyla beraber şûranın a'zâ-yı tabiiyesi addetmek ve haricdeki âlem-i İslâmdan, şimdilik onbeş-yirmi kadar, İslâmın dinen, ahlâken itimadını kazanmış müntehab ülemasını celbeylemek, bu mes'ele-i uzmanın esasını teşkil eder.
+
+@@ 174
+Vehham olmamalıyız. Korkmakla din rüşvet verilmez. Dinin za'fiyeti bahanesine olan müzahref medeniyete lanet. Havf ve za'f, tesirat-ı hariciyeyi teşci' eder. Muhakkak maslahat, mevhum mazarrata feda edilmez.
+
+== 175 (tekrar; ÇEVRİLMEYECEK) وَ مِنَ اللّٰهِ التَّوْف۪يقُ 
+   → وَ مِنَ اللّٰهِ التَّوْف۪يقُ［授けられる成功は、アッラーよりのものである］
+
+== 177 (tekrar; ÇEVRİLMEYECEK) RÜ'YADA BİR HİTABE
+   → 夢のなかの演説
+
+@@ 178
+Meali ve hatırda kalan elfazı aynendir.
+
+@@ 179
+1335 senesi eylülünde, dehrin hâdisatı verdiği ye's ile şiddetle muzdarib idim. Şu kesif zulmet içinde bir nur arıyordum. Manen rü'ya olan yakazada bulamadım. Hakikaten yakaza olan rü'ya-yı sadıkada bir ziya gördüm. Tafsilatı terk ile, yalnız bana söylettirilmiş noktaları kaydedeceğim. Şöyle ki:
+~~ BENZER tarihce:00932
+~~ KAYNAK FARKLARI (benzer → bu): “hâdisatının” → “hâdisatı”; “yeis” → “ye's”; “” → “yalnız”
+~~ MEVCUT ÇEVİRİSİ: ルーミー暦1335年の九月、時代の諸々の出来事がもたらした絶望のために、私は激しく苦悶していた。この濃い暗闇のなかで、一つの光を探していた。内なる意味においては夢である目覚めのうちには、それを見いだすことができなかった。真実においては目覚めである正夢のうちに、一つの光輝を見た。詳細は省いて、私の口に語らしめられた論点のみを書き留めよう。すなわち、こうである。
+
+== 180 (tekrar; ÇEVRİLMEYECEK) Bir cum'a gecesinde nevm ile âlem-i misale girdim. Biri geldi dedi:
+   → ある金曜の前夜、私は眠りによって、像の世界（ミサール界）に入った。一人が来て、言った。「イスラームに定められた行く末のために開かれた、荘厳なる一つの集いが、あなたを召している」。
+
+@@ 182
+Gittim gördüm ki, münevver, emsalini dünyada görmediğim, selef-i sâlihînden ve a'sarın meb'uslarından her asrın meb'usları içinde bulunur bir meclis gördüm. Hicab ettim, kapıda durdum. Onlardan bir zât dedi ki:
+~~ BENZER tarihce:00934
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “Gittim gördüm ki, münevver, emsalini … bulunur bir meclis gördüm. Hicab”; benzer metinde ortak kısım: “Gittim gördüm ki: Münevver, emsalini … bulunur bir meclis gördüm. Hicab”
+~~ MEVCUT ÇEVİRİSİ: 私は行って、見た。それは、光り輝く、その類いを現世において見たことのない集い、敬虔なる先人たち（サラフ）と、諸世紀の代議員たちとから成り、あらゆる世紀の代議員たちがそのうちにいる、一つの集いであった。私は恥じ入って、戸口に立ち止まった。
+
+@@ 183
+-Ey felâket, helâket asrının adamı, senin de re'yin var, fikrini beyan et!
+~~ BENZER tarihce:00935
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ benzer metinde ortak kısım: “"Ey felâket helâket asrının adamı! … re'yin var, fikrini beyan et."”
+~~ MEVCUT ÇEVİRİSİ: 彼らのうちの一人の方が言った。「おお、災禍と破滅の世紀の人よ！　あなたにも発言の権がある。その考えを述べよ」。
+
+@@ 184
+Ayakta durup dedim:
+
+@@ 185
+-Sorun cevab vereyim.
+
+== 186 (tekrar; ÇEVRİLMEYECEK) Biri dedi:
+   → ある者が言った。
+
+@@ 187
+-Bu mağlubiyetin neticesi ne olacak, galibiyette ne olurdu?
+~~ BENZER tarihce:00937
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ benzer metinde ortak kısım: “"Bu mağlubiyetin neticesi ne olacak? … ne olacak? Galibiyette ne olurdu?"”
+~~ MEVCUT ÇEVİRİSİ: 一人が言った。「この敗北の結果は、どうなるであろうか。勝利していたならば、どうなっていたであろうか」。
+
+== 188 (tekrar; ÇEVRİLMEYECEK) Dedim:
+   → 私は言った。
+
+@@ 189
+-Musibet şerr-i mahz olmadığı için, bazan saadette felâket olduğu gibi, felâketten dahi saadet çıkar. Eskiden beri i'la-yı kelimetullah ve beka-yı istiklaliyet-i İslâm için farz-ı kifaye-i cihadı deruhde ile, kendini yek-vücud olan âlem-i İslâma fedaya vazifedar ve hilafete bayraktar görmüş olan bu devlet-i İslâmiyenin felâketi, âlem-i İslâmın saadet-i müstakbelesiyle telafi edilecektir.
+~~ BENZER tarihce:00938
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ benzer metinde ortak kısım: “Musibet, şerr-i mahz olmadığı için, … İslâmın saadet-i müstakbelesiyle telafi edilecektir.”
+~~ MEVCUT ÇEVİRİSİ (yalnız ilgili bölge; %KOPYA tam metni getirir): 私は言った。災厄は、純然たる悪ではないがゆえに、時として幸福のうちに災禍があるように、災禍からもまた、幸福が生まれ出る。古くから、アッラーの御言葉を高く掲げ、イスラームの独立を永続させるために、連帯義務であるジハードを引き受け、みずからを、一つの身体であるイスラーム世界のために犠牲となるべき務めを負う者、カリフ位の旗手と見なしてきた、このイスラーム国家の災禍は、イスラーム世界の、来たるべき幸福によって償われるであろう。なぜなら、この災厄は、われらの生の素（もと）であり、われらの命の水であるイスラームの同胞愛の、開花と胎動とを、並外れて早めたからである。われらが傷つくとき、イスラーム世界は⟦P131⟧泣いている。ヨーロッパがさらに傷つけるならば、それは叫び声を上げるであろう。
+
+@@ 190
+Zira şu musibet, maye-i hayatımız ve âb-ı hayatımız olan uhuvvet-i İslâmiyenin inkişaf ve ihtizazını hârikulâde ta'cil etti. Biz incinir iken, âlem-i İslâm ağlıyor. Avrupa ziyade incitse, bağıracaktır. Şayet ölsek, yirmi öleceğiz, üçyüz dirileceğiz. Hârikalar asrındayız. İki-üç sene mevtten sonra meydanda dirilenler var. Biz bu mağlubiyetle bir saadet-i ⟦P44⟧ âcile-i ( ⟦A1: عَاجِلَهءِ⟧ [Meali: Aceleyle, derhal gerçekleşen.] ) muvakkata kaybettik; fakat bir saadet-i âcile-i (⟦A2: ﴿اٰجِلَهءِ﴾⟧) müstemirre bizi bekliyor. Pek cüz'î ve mütehavvil ve mahdud olan hali, geniş istikbal ile mübadele eden kazanır.
+~~ BENZER tarihce:00938
+~~ KAYNAK FARKLARI (benzer → bu): “” → “bu”; “(” → “”; “)” → “”
+~~ benzer metinde ortak kısım: “Zira şu musibet, maye-i hayatımız … istikbal ile mübadele eden kazanır.”
+~~ MEVCUT ÇEVİRİSİ (yalnız ilgili bölge; %KOPYA tam metni getirir): 古くから、アッラーの御言葉を高く掲げ、イスラームの独立を永続させるために、連帯義務であるジハードを引き受け、みずからを、一つの身体であるイスラーム世界のために犠牲となるべき務めを負う者、カリフ位の旗手と見なしてきた、このイスラーム国家の災禍は、イスラーム世界の、来たるべき幸福によって償われるであろう。なぜなら、この災厄は、われらの生の素（もと）であり、われらの命の水であるイスラームの同胞愛の、開花と胎動とを、並外れて早めたからである。われらが傷つくとき、イスラーム世界は⟦P131⟧泣いている。ヨーロッパがさらに傷つけるならば、それは叫び声を上げるであろう。もしわれらが死ぬとしても、二十として死に、三百として甦るであろう。われらは、驚異の世紀にいる。二、三年の死の後に甦り、現にその姿を見せている者たちがいるのである。われらは敗北によって、すみやかに訪れる（⟨Arapça⟩［目先の］）、束の間の幸福を失った。しかし、後に訪れる（⟨Arapça⟩［来たるべき］）、絶えることなき幸福が、われらを待っている。きわめて些細で、移ろいやすく、限られた現在を、広大な未来と引き換える者は、利を得るのである。
+
+== 191 (tekrar; ÇEVRİLMEYECEK) Birden meclis tarafından denildi:
+   → 突然、集いの側から声があった。「説き明かせ！」
+
+== 193 (tekrar; ÇEVRİLMEYECEK) Dedim:
+   → 私は言った。
+
+@@ 194
+-Devletler, milletler muharebesi, tabakat-ı beşer muharebesine terk-i mevki ediyor. Zira beşer esir olmak istemediği gibi, ecîr olmak da istemez. Galib olsa idik, hasmımız ve düşmanımız elindeki cereyan-ı müstebidaneye belki daha şedidane kapılacak idik. Halbuki o cereyan hem zalimane, hem tabiat-ı âlem-i İslâma münafî, hem ehl-i imanın ekseriyet-i mutlakasının menfaatine mübayin, hem ömrü kısa, parçalanmaya namzeddir. Eğer ona yapışsa idik, âlem-i İslâmı fıtratına tabiatına muhalif bir yola sürükleyecek idik.
+~~ BENZER tarihce:00940
+~~ KAYNAK FARKLARI (benzer → bu): “” → “ve”
+~~ bu birimde ortak kısım: “-Devletler, milletler muharebesi, tabakat-ı beşer … fıtratına tabiatına muhalif bir yola”; benzer metinde ortak kısım: “Devletler, milletler muharebesi, tabakat-ı beşer … fıtratına, tabiatına muhalif bir yola”
+~~ MEVCUT ÇEVİRİSİ (yalnız ilgili bölge; %KOPYA tam metni getirir): 私は言った。国家と国家、民族と民族との戦いは、人類の諸階層の戦いに席を譲りつつある。なぜなら、人間は、奴隷となることを望まないように、雇われ人となることをも望まないからである。もしわれらが勝利していたならば、われらの敵対者、われらの敵の手のうちにある専制的な潮流に、おそらくは、いっそう激しく呑み込まれていたであろう。ところが、その潮流は、不義なるものであり、イスラーム世界の本性にそぐわず、信仰の徒の絶対多数の利益に反し、しかもその寿命は短く、砕け散るべく定められている。もしわれらがそれにしがみついていたならば、イスラーム世界を、その天性（フィトラ）と本性とに背く道へと駆り立てていたであろう。この忌まわしき文明から、われらは、ただ害のみを被った。しかもそれは、シャリーア（聖法）の眼差しにおいて退けられ、その悪がその善にまさったがゆえに、人類の福利というファトワーによって廃棄され、人類の目覚めによって滅亡を宣告されている。
+
+@@ 195
+Şu medeniyet-i habise ki, biz ondan yalnız zarar gördük. Ve nazar-ı şeriatta merdud ⟦P45⟧ ve seyyiatı hasenatına galebe ettiğinden; maslahat-ı beşer fetvasıyla mensuh ve intibah-ı beşerle mahkûm-u inkıraz, sefih, mütemerrid, gaddar, manen vahşi bir medeniyetin himayesini Asya'da deruhde edecektik.
+~~ BENZER tarihce:00940
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “Şu medeniyet-i habise ki, biz … bir medeniyetin himayesini Asya'da deruhde”; benzer metinde ortak kısım: “Şu medeniyet-i habise ki, biz … bir medeniyetin himayesini Asya'da deruhde”
+~~ MEVCUT ÇEVİRİSİ (yalnız ilgili bölge; %KOPYA tam metni getirir): ところが、その潮流は、不義なるものであり、イスラーム世界の本性にそぐわず、信仰の徒の絶対多数の利益に反し、しかもその寿命は短く、砕け散るべく定められている。もしわれらがそれにしがみついていたならば、イスラーム世界を、その天性（フィトラ）と本性とに背く道へと駆り立てていたであろう。この忌まわしき文明から、われらは、ただ害のみを被った。しかもそれは、シャリーア（聖法）の眼差しにおいて退けられ、その悪がその善にまさったがゆえに、人類の福利というファトワーによって廃棄され、人類の目覚めによって滅亡を宣告されている。そのような、放埒にして、頑迷にして、残虐にして、内面において野蛮な文明の庇護を、われらは、アジアにおいて引き受けていたことであろう。
+
+@@ 196
+Meclisten biri dedi:
+
+@@ 197
+-Neden Şeriat şu medeniyeti
+
+@@ 198
+{(*): Bizim muradımız medeniyetin mehasini ve beşere menfaati bulunan iyilikleridir. Yoksa medeniyetin günahları, seyyiatları değil ki; ahmaklar o seyyiatları, o sefahetleri mehasin zannedip, taklid edip malımızı harab ettiler. Medeniyetin günahları iyiliklerine galebe edip seyyiatı hasenatına racih gelmekle, beşer iki harb-i umumî ile iki dehşetli tokat yiyip, o günahkâr medeniyeti zîr ü zeber edip öyle bir kustu ki, yeryüzünü kanla bulaştırdı. İnşâallah istikbaldeki İslâmiyet'in kuvveti ile medeniyetin mehasini galebe edecek, zemin yüzünü pisliklerden temizleyecek, sulh-u umumîyi de temin edecek.} reddeder?
+~~ BENZER tarihce:00758
+~~ KAYNAK FARKLARI (benzer → bu): “Ve dini rüşvet verip, dünyayı da kazanamadılar.” → “”
+~~ bu birimde ortak kısım: “Bizim muradımız medeniyetin mehasini ve … sulh-u umumîyi de temin edecek.}”
+~~ MEVCUT ÇEVİRİSİ: われらの望むものは、文明の諸々の美点と、人類に益をもたらすその善きものである。文明の諸々の罪、その諸々の悪ではない。愚か者たちは、その諸々の悪、その諸々の放蕩を美点と思い込み、模倣して、われらの財を荒廃させた。そして、宗教を賄賂として差し出しながら、現世を⟦P94⟧得ることさえできなかった。文明の諸々の罪がその善きものに打ち勝ち、その悪がその善を上回るに至って、人類は、二つの世界大戦によって二つの恐るべき平手打ちを受け、その罪深き文明を根底から覆し、大地の面を血で汚すほどに吐き出した。インシャーアッラー、未来におけるイスラームの力によって、文明の諸々の美点が打ち勝ち、大地の面を諸々の汚れから清め、普遍的な平和をも確かなものとするであろう。
+
+== 199 (tekrar; ÇEVRİLMEYECEK) Dedim:
+   → 私は言った。
+
+@@ 200
+-Çünki beş menfî esas üzerine teessüs etmiştir. Nokta-i istinadı kuvvettir. O ise şe'ni, tecavüzdür. Hedef-i kasdı, menfaattır. O ise şe'ni, tezahümdür. Hayatta düsturu ⟦P46⟧ cidaldir. O ise şe'ni, tenazu'dur. Kitleler mabeynindeki rabıtası, âheri yutmakla beslenen unsuriyet ve menfî milliyettir. O ise şe'ni, böyle müdhiş tesadümdür. Cazibedar hizmeti, heva ve hevesi teşci' ve arzularını tatmin ve metalibini teshildir.
+~~ BENZER tarihce:00943
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ benzer metinde ortak kısım: “Çünki beş menfî esas üzerine … arzularını tatmin ve metalibini teshildir.”
+~~ MEVCUT ÇEVİRİSİ (yalnız ilgili bölge; %KOPYA tam metni getirir): 私は言った。なぜなら、それは、五つの否定的な原則の上に打ち立てられているからである。その拠り所は、⟦P132⟧力である。その力の本性は、侵害である。その目指す目標は、利益である。その利益の本性は、押し合い争うことである。生におけるその原則は、闘争である。その闘争の本性は、互いに相争うことである。集団と集団とを結ぶその絆は、他者を呑み込むことによって養われる人種主義と、否定的民族主義とである。その本性は、このような恐るべき衝突である。人を惹きつけるその奉仕は、我欲と欲望とを煽り、その願いを満たし、その求めを容易に叶えることである。その我欲の本性は、人間性を、天使の位階から犬の低みへと引き降ろすことであり、人間の、内面の醜き変貌の原因となることである。この文明人たちの多くは、もしその内側を外側に裏返すならば、狼、熊、蛇、豚、猿の毛皮が見えるであろうと、そのように想像に映る。
+
+@@ 201
+O heva ise şe'ni, insaniyeti derece-i melekiyeden dereke-i kelbiyete indirmektir, insanın mesh-i manevîsine sebeb olmaktır. Bu medenîlerden çoğu, eğer içi dışına çevrilse kurt, ayı, yılan, hınzır, maymun postu görülecek gibi hayale gelir.
+~~ BENZER tarihce:00943
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ benzer metinde ortak kısım: “O heva ise şe'ni, insaniyeti … postu görülecek gibi hayale gelir.”
+~~ MEVCUT ÇEVİRİSİ (yalnız ilgili bölge; %KOPYA tam metni getirir): 生におけるその原則は、闘争である。その闘争の本性は、互いに相争うことである。集団と集団とを結ぶその絆は、他者を呑み込むことによって養われる人種主義と、否定的民族主義とである。その本性は、このような恐るべき衝突である。人を惹きつけるその奉仕は、我欲と欲望とを煽り、その願いを満たし、その求めを容易に叶えることである。その我欲の本性は、人間性を、天使の位階から犬の低みへと引き降ろすことであり、人間の、内面の醜き変貌の原因となることである。この文明人たちの多くは、もしその内側を外側に裏返すならば、狼、熊、蛇、豚、猿の毛皮が見えるであろうと、そのように想像に映る。まさにそれゆえに、この現代文明は、人類の八割を苦難と不幸とへ投げ込み、一割を、うわべを飾った（幻の）幸福へと引き上げ、残る一割をも、そのいずれともつかぬ境（両者の中ほど）に置き去りにした。幸福とは、全体にとって、あるいは大多数にとって、幸福であるもののことである。
+
+@@ 202
+İşte onun için bu medeniyet-i hazıra, beşerin yüzde seksenini meşakkate, şekavete atmış; onunu mümevveh saadete çıkarmış, diğer onu da beyne-beyne bırakmış. Saadet odur ki, külle ya eksere saadet ola. Bu ise ekall-i kalilindir.
+~~ BENZER tarihce:00943
+~~ KAYNAK FARKLARI (benzer → bu): “(hayalî)” → “”; “(ikisi ortası)” → “”
+~~ benzer metinde ortak kısım: “İşte onun için bu medeniyet-i … ola. Bu ise ekall-i kalilindir”
+~~ MEVCUT ÇEVİRİSİ (yalnız ilgili bölge; %KOPYA tam metni getirir): 人を惹きつけるその奉仕は、我欲と欲望とを煽り、その願いを満たし、その求めを容易に叶えることである。その我欲の本性は、人間性を、天使の位階から犬の低みへと引き降ろすことであり、人間の、内面の醜き変貌の原因となることである。この文明人たちの多くは、もしその内側を外側に裏返すならば、狼、熊、蛇、豚、猿の毛皮が見えるであろうと、そのように想像に映る。まさにそれゆえに、この現代文明は、人類の八割を苦難と不幸とへ投げ込み、一割を、うわべを飾った（幻の）幸福へと引き上げ、残る一割をも、そのいずれともつかぬ境（両者の中ほど）に置き去りにした。幸福とは、全体にとって、あるいは大多数にとって、幸福であるもののことである。ところが、これは、最も数少ない者たちのものである。人類にとって慈悲であるクルアーンは、万人の、少なくとも大多数の幸福を含む文明のほかは、受け入れない。また、解き放たれた我欲の支配によって、必須ならざる諸々の必要が、必須の必要に等しいものとなった。素朴な遊牧の暮らしにあっては、一人の人間は四つのものを必要としていたのに、文明は、百のものを必要とさせ、人を貧しくした。
+
+@@ 203
+Nev'-i beşere rahmet olan Kur'an ancak umumun, lâakal ekseriyetin saadetini tazammun eden bir medeniyeti kabul eder. Hem serbest hevanın tahakkümüyle, havaic-i gayr-ı zaruriye havaic-i zaruriye hükmüne geçmişlerdir.
+~~ BENZER tarihce:00943
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ benzer metinde ortak kısım: “nev'-i beşere rahmet olan Kur'an … zaruriye havaic-i zaruriye hükmüne geçmişlerdir.”
+~~ MEVCUT ÇEVİRİSİ (yalnız ilgili bölge; %KOPYA tam metni getirir): まさにそれゆえに、この現代文明は、人類の八割を苦難と不幸とへ投げ込み、一割を、うわべを飾った（幻の）幸福へと引き上げ、残る一割をも、そのいずれともつかぬ境（両者の中ほど）に置き去りにした。幸福とは、全体にとって、あるいは大多数にとって、幸福であるもののことである。ところが、これは、最も数少ない者たちのものである。人類にとって慈悲であるクルアーンは、万人の、少なくとも大多数の幸福を含む文明のほかは、受け入れない。また、解き放たれた我欲の支配によって、必須ならざる諸々の必要が、必須の必要に等しいものとなった。素朴な遊牧の暮らしにあっては、一人の人間は四つのものを必要としていたのに、文明は、百のものを必要とさせ、人を貧しくした。働きが出費を賄うに足りないために、欺きと、禁じられたこと（ハラーム）とへ駆り立てて、この一点から、道徳の根本を損なった。社会と人類とに富と荘厳さとを与えた代わりに、個人を、一人ひとりの人間を、貧しき者、道徳なき者としたのである。
+
+@@ 204
+Bedâvette bir adam dört şeye muhtaç iken, medeniyet yüz şeye muhtaç ve fakir etmiştir. Sa'y masrafa kâfi gelmediğinden hileye harama sevketmekle, ahlâkın esasını şu noktadan ifsad etmiştir. Cemaate nev'e verdiği servet haşmete bedel, ferdi şahsı fakir, ahlâksız etmiştir.
+~~ BENZER tarihce:00943
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “bir adam dört şeye muhtaç … ferdi şahsı fakir, ahlâksız etmiştir.”; benzer metinde ortak kısım: “bir adam dört şeye muhtaç … ferdi şahsı fakir, ahlâksız etmiştir.”
+~~ MEVCUT ÇEVİRİSİ (yalnız ilgili bölge; %KOPYA tam metni getirir): ところが、これは、最も数少ない者たちのものである。人類にとって慈悲であるクルアーンは、万人の、少なくとも大多数の幸福を含む文明のほかは、受け入れない。また、解き放たれた我欲の支配によって、必須ならざる諸々の必要が、必須の必要に等しいものとなった。素朴な遊牧の暮らしにあっては、一人の人間は四つのものを必要としていたのに、文明は、百のものを必要とさせ、人を貧しくした。働きが出費を賄うに足りないために、欺きと、禁じられたこと（ハラーム）とへ駆り立てて、この一点から、道徳の根本を損なった。社会と人類とに富と荘厳さとを与えた代わりに、個人を、一人ひとりの人間を、貧しき者、道徳なき者としたのである。
+
+== 205 (tekrar; ÇEVRİLMEYECEK) Kurûn-u ûlânın mecmu-u vahşetini bu medeniyet bir defada kustu!
+   → 古代の諸世紀における野蛮のすべてを、この文明は、ただ一度に吐き出した！
+
+@@ 206
+Âlem-i İslâm'ın şu medeniyete karşı istinkâfı ve soğuk davranması ve kabulde ızdırabı cây-ı dikkattir. Zira istiğna ve istiklaliyet hâssasıyla mümtaz olan şeriattaki İlahî hidayet, Roma felsefesinin dehâsıyla aşılanmaz, imtizac etmez, bel' olunmaz, tâbi' olmaz.
+~~ BENZER tarihce:00945
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ benzer metinde ortak kısım: “Âlem-i İslâm'ın şu medeniyete karşı … etmez, bel' olunmaz, tâbi' olmaz...”
+~~ MEVCUT ÇEVİRİSİ (yalnız ilgili bölge; %KOPYA tam metni getirir): イスラーム世界が、この文明を潔しとせず、これに冷ややかにふるまい、これを受け入れることに苦悶してきたことは、注目に値する。なぜなら、他に頼らぬことと、独立していることとの特質をもって際立つ、シャリーアにあるアッラーの導きは、ローマ哲学の天才的知性に接ぎ木されることも、それと融け合うことも、それに呑み込まれることも、それに従うこともないからである……。一つの根から双子として生まれ出た、いにしえのローマとギリシアとの二つの天才的知性は、水と油のようであって、幾世紀もの時の流れと、文明と、キリスト教とが、両者を混ぜ合わせようと努めてきたにもかかわらず、なおその独立を守り、あたかも霊魂の転生によるかのように、その二つの魂は、今もなお、別の姿で生きている。
+
+@@ 207
+Bir asıldan tev'em olarak neş'et eden eski Roma ve Yunan iki dehâları; su ve yağ gibi mürur-u a'sar ve medeniyet ve Hristiyanlığın temzicine çalışmalarına rağmen, yine istiklallerini muhafaza, âdeta tenasuhla o iki ruh şimdi de başka şekillerde yaşıyorlar. Onlar tev'em ve esbab-ı temzic varken imtizac olunmazsa, şeriatın ruhu olan nur-u hidayet, o muzlim medeniyetin esası olan Roma dehâsıyla ⟦P48⟧ hiçbir vakit mezcolunmaz, bel' olunmaz...
+~~ BENZER tarihce:00945
+~~ KAYNAK FARKLARI (benzer → bu): “(ikiz)” → “”; “dehâlarıyla;” → “dehâları;”; “(asırlar),” → “ve”; “çalıştığı halde,” → “çalışmalarına rağmen,”; “tenasühle” → “tenasuhla”; “pis” → “”
+~~ bu birimde ortak kısım: “Bir asıldan tev'em olarak neş'et … olan Roma dehâsıyla hiçbir vakit”; benzer metinde ortak kısım: “Bir asıldan tev'em (ikiz) olarak … olan Roma dehâsıyla hiçbir vakit”
+~~ MEVCUT ÇEVİRİSİ (yalnız ilgili bölge; %KOPYA tam metni getirir): なぜなら、他に頼らぬことと、独立していることとの特質をもって際立つ、シャリーアにあるアッラーの導きは、ローマ哲学の天才的知性に接ぎ木されることも、それと融け合うことも、それに呑み込まれることも、それに従うこともないからである……。一つの根から双子として生まれ出た、いにしえのローマとギリシアとの二つの天才的知性は、水と油のようであって、幾世紀もの時の流れと、文明と、キリスト教とが、両者を混ぜ合わせようと努めてきたにもかかわらず、なおその独立を守り、あたかも霊魂の転生によるかのように、その二つの魂は、今もなお、別の姿で生きている。それらが双子であり、混ぜ合わせる諸原因もありながら、融け合わなかったのであれば、シャリーアの魂である導きの光は、あの暗く汚れた文明の根本であるローマの天才的知性と、決して混ぜ合わされることも、それに呑み込まれることもない……。
+
+@@ 208
+Dediler:
+
+@@ 209
+-Şeriat-ı Garra'daki medeniyet nasıldır?
+
+== 210 (tekrar; ÇEVRİLMEYECEK) Dedim:
+   → 私は言った。
+
+@@ 211
+-Şeriat-ı Ahmediye'nin (A.S.M) tazammun ettiği ve emrettiği medeniyet ise ki, medeniyet-i hazıranın inkişaından inkişaf edecektir. Onun menfî esasları yerine müsbet esaslar vaz'eder.
+~~ BENZER tarihce:00947
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “tazammun ettiği ve emrettiği medeniyet … esasları yerine müsbet esaslar vaz'eder.”; benzer metinde ortak kısım: “tazammun ettiği ve emrettiği medeniyet … esasları yerine müsbet esaslar vaz'eder.”
+~~ MEVCUT ÇEVİRİSİ (yalnız ilgili bölge; %KOPYA tam metni getirir): 私は言った。アフマド（彼に祝福と平安あれ）のシャリーアが内に含み、命ずる文明について言えば、それは、現代文明が雲のごとく散り失せるところから、開き出るであろう。それは、かの文明の否定的な諸原則に代えて、肯定的な諸原則を据える。すなわち、その拠り所は、力に代えて正義（ハック）であり、その本性は、公正と均衡とである。その目標もまた、利益に代えて徳であり、その本性は、愛と、互いに惹かれ合うこととである。人々を一つにする絆もまた、人種主義と民族性とに代えて、宗教の絆、祖国の絆、職分の絆であり、その本性は、真心からの同胞愛と和合とであり、外からの侵害に対しては、ただ防衛することのみである。
+
+@@ 212
+İşte nokta-i istinad, kuvvete bedel haktır ki, şe'ni adalet ve tevazündür. Hedef de menfaat yerine fazilettir ki, şe'ni muhabbet ve tecazübdür. Cihet-ül vahdet de unsuriyet ve milliyet yerine, rabıta-i dinî, vatanî, sınıfîdir ki, şe'ni samimî uhuvvet ve müsalemet ve haricin tecavüzüne karşı yalnız tedafü'dür. Hayatta düstur-u cidal yerine düstur-u teavündür ki, şe'ni ittihad ve tesanüddür. Heva yerine hüdadır ki, şe'ni insaniyeten terakki ve ruhen tekâmüldür. Hevayı tahdid eder, nefsin hevesat-ı süfliyesinin teshiline bedel, ruhun hissiyat-ı ulviyesini tatmin eder. ⟦P49⟧ Demek biz mağlubiyetle ikinci cereyana takıldık ki, mazlumların ve cumhurun cereyanıdır. Başkalarından yüzde seksen fakir ve mazlumsa; İslâmdan doksan, belki doksanbeştir.
+~~ BENZER tarihce:00947
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ benzer metinde ortak kısım: “İşte nokta-i istinad, kuvvete bedel … mazlumsa; İslâm'dan doksan, belki doksanbeştir.”
+~~ MEVCUT ÇEVİRİSİ (yalnız ilgili bölge; %KOPYA tam metni getirir): 私は言った。アフマド（彼に祝福と平安あれ）のシャリーアが内に含み、命ずる文明について言えば、それは、現代文明が雲のごとく散り失せるところから、開き出るであろう。それは、かの文明の否定的な諸原則に代えて、肯定的な諸原則を据える。すなわち、その拠り所は、力に代えて正義（ハック）であり、その本性は、公正と均衡とである。その目標もまた、利益に代えて徳であり、その本性は、愛と、互いに惹かれ合うこととである。人々を一つにする絆もまた、人種主義と民族性とに代えて、宗教の絆、祖国の絆、職分の絆であり、その本性は、真心からの同胞愛と和合とであり、外からの侵害に対しては、ただ防衛することのみである。生においては、闘争の原則に代えて相互扶助の原則であり、その本性は、一致と支え合いとである。我欲に代えて導きであり、その本性は、人間性における向上と、魂における完成への歩みとである。それは、我欲に限りを設け、ナフスの卑しい欲望を容易に叶えることに代えて、魂の崇高な感情を満たす。つまり、われらは敗北によって、第二の潮流に連なったのである。それは、虐げられた人々と、大衆との潮流である。ほかの人々のうち、八割が貧しく、虐げられているとすれば、イスラームの民のうちでは、九割が、いや、九割五分がそうである。イスラーム世界は、この第二の潮流に対して、無関心のまま、あるいは反対する者のままでいて、拠り所を失い、そのすべての労苦を無に帰し、さらには、その潮流に席巻されて変質を被るよりも、むしろ、賢明にふるまって、それをイスラームのかたちへと変え、自らに仕えるものとすべきである。
+
+@@ 213
+Âlem-i İslâm şu ikinci cereyana karşı lâkayd veya muarız kalmakla, hem istinadsız hem bütün emeğini heder hem onun istilasıyla istihaleye maruz kalmaktan ise, âkılane davranıp onu İslâmî bir tarza çevirip kendine hâdim kılmaktır. Zira düşmanın düşmanı, düşman kaldıkça dosttur. Nasılki düşmanın dostu, dost kaldıkça düşmandır.
+~~ BENZER tarihce:00947
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ benzer metinde ortak kısım: “Âlem-i İslâm şu ikinci cereyana … düşmanın dostu, dost kaldıkça düşmandır.”
+~~ MEVCUT ÇEVİRİSİ (yalnız ilgili bölge; %KOPYA tam metni getirir): それは、我欲に限りを設け、ナフスの卑しい欲望を容易に叶えることに代えて、魂の崇高な感情を満たす。つまり、われらは敗北によって、第二の潮流に連なったのである。それは、虐げられた人々と、大衆との潮流である。ほかの人々のうち、八割が貧しく、虐げられているとすれば、イスラームの民のうちでは、九割が、いや、九割五分がそうである。イスラーム世界は、この第二の潮流に対して、無関心のまま、あるいは反対する者のままでいて、拠り所を失い、そのすべての労苦を無に帰し、さらには、その潮流に席巻されて変質を被るよりも、むしろ、賢明にふるまって、それをイスラームのかたちへと変え、自らに仕えるものとすべきである。なぜなら、敵の敵は、敵であり続けるかぎり、友だからである。敵の友が、友であり続けるかぎり、敵であるのと同じである。この二つの潮流は、互いに相反し、その目標も相反し、その利益も相反しているのであるから、第一のものが「死ね！」と言えば、もう一方は「甦れ！」と言うであろう。一方の利益が、われらの損害と、不和と、衰退と、弱さと、眠りとを必要とするように、もう一方の利益もまた、必然的に、われらの力と、一致とを必要とするのである。
+
+@@ 214
+Şu iki cereyan birbirine zıd, hedefleri zıd, menfaatleri zıd olduğundan; birincisi dese "Öl!", diğeri diyecek "Diril!". Birinin menfaatı, zarar - ihtilaf - tedenni - za'f - uyumamızı istilzam ettiği gibi; ötekinin menfaatı dahi, kuvvetimizi - ittihadımızı bizzarure iktiza eder.
+~~ BENZER tarihce:00947
+~~ KAYNAK FARKLARI (benzer → bu): “” → “-”
+~~ benzer metinde ortak kısım: “Şu iki cereyan birbirine zıd, … kuvvetimizi ittihadımızı bizzarure iktiza eder.”
+~~ MEVCUT ÇEVİRİSİ (yalnız ilgili bölge; %KOPYA tam metni getirir): イスラーム世界は、この第二の潮流に対して、無関心のまま、あるいは反対する者のままでいて、拠り所を失い、そのすべての労苦を無に帰し、さらには、その潮流に席巻されて変質を被るよりも、むしろ、賢明にふるまって、それをイスラームのかたちへと変え、自らに仕えるものとすべきである。なぜなら、敵の敵は、敵であり続けるかぎり、友だからである。敵の友が、友であり続けるかぎり、敵であるのと同じである。この二つの潮流は、互いに相反し、その目標も相反し、その利益も相反しているのであるから、第一のものが「死ね！」と言えば、もう一方は「甦れ！」と言うであろう。一方の利益が、われらの損害と、不和と、衰退と、弱さと、眠りとを必要とするように、もう一方の利益もまた、必然的に、われらの力と、一致とを必要とするのである。
+
+== 215 (tekrar; ÇEVRİLMEYECEK) Şark husumeti, İslâm inkişafını boğuyor idi; zâil oldu ve olmalı. Garb husumeti, İslâm'ın ittihadına, uhuvvetin inkişafına en müessir sebebdir, bâki kalmalı.
+   → 東方の敵意は、イスラームの開花を息詰まらせていた。それは消え去った。また、消え去らねばならない。西方の敵意は、イスラームの一致と、同胞愛の開花とにとって、最も力ある原因である。それは、残り続けねばならない。
+
+@@ 216
+Birden o meclisten tasdik emareleri tezahür etti.
+
+== 217 (tekrar; ÇEVRİLMEYECEK) Dediler:
+
+== 218 (tekrar; ÇEVRİLMEYECEK) -Evet ümidvar olunuz, şu istikbal inkılabı içinde en yüksek gür sadâ, İslâmın sadâsı olacaktır!..
+
+@@ 219
+Tekrar biri sordu:
+
+@@ 220
+-Musibet cinayetin neticesi, mükâfatın mukaddemesidir. Hangi fiiliniz ile kadere fetva verdiniz ki, şu musibetle hükmetti. Musibet-i âmme, ekseriyetin hatasına terettüb eder. Hazırda mükâfatınız nedir?
+~~ BENZER tarihce:00950
+~~ KAYNAK FARKLARI (benzer → bu): “fiilinizle” → “fiiliniz ile”
+~~ benzer metinde ortak kısım: “Musibet cinayetin neticesi, mükâfatın mukaddemesidir. … terettüb eder. Hazırda mükâfatınız nedir?”
+~~ MEVCUT ÇEVİRİSİ: 再び、一人が尋ねた。「災厄は、罪科の結果であり、報奨の序である。あなたがたは、いかなる行いによって、定命（カダル）にファトワーを与え、この災厄をもって裁きを下さしめたのか。万人に及ぶ災厄は、大多数の者の過ちから生ずる。今ここにある、あなたがたの報奨とは何か」。
+
+== 221 (tekrar; ÇEVRİLMEYECEK) Dedim:
+   → 私は言った。
+
+@@ 222
+-Mukaddemesi, üç mühim erkân-ı İslâmiyedeki ihmalimizdir: Salât, savm, zekât. Zira yirmidört saattan yalnız bir saatı, beş namaz için Hâlık Teâlâ bizden istedi. Tenbellik ettik. Beş sene yirmidört saat talim, meşakkat, tahrik ile bir nevi namaz kıldırdı. Hem senede yalnız bir ay oruç için nefsimizden istedi. Nefsimize acıdık. Keffareten beş sene oruç tutturdu. On'dan, kırktan yalnız biri, ihsan ettiği maldan zekât istedi. Buhl ⟦P51⟧ ettik, zulmettik. O da bizden müterakim zekâtı aldı.
+~~ BENZER tarihce:00951
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ benzer metinde ortak kısım: “Mukaddemesi, üç mühim erkân-ı İslâmiyedeki … da bizden müterakim zekatı aldı.”
+~~ MEVCUT ÇEVİRİSİ: 私は言った。その序となったのは、イスラームの三つの重要な柱における、われらの怠りである。すなわち、礼拝、断食、浄財（ザカート）である。なぜなら、至高なる創造主は、二十四時間のうち、ただ一時間のみを、五度の礼拝のために、われらに求め給うたというのに、われらは怠けたからである。そこで、かれは、五年のあいだ、二十四時間、教練と、労苦と、駆り立てることとによって、一種の礼拝を行わせ給うた。また、一年のうち、ただ一月のみを、断食のために、われらのナフスから求め給うた。われらは己のナフスを憐れんだ。その罪の償い（カッファーラ）として、五年のあいだ、断食をさせ給うた。また、恵与し給うた財のうちから、十分の一、あるいは四十分の一のみを、浄財として求め給うた。われらは吝嗇をなし、不義をなした。それゆえ、かれもまた、積もり積もった浄財を、われらから取り立て給うた。
+
+== 223 (tekrar; ÇEVRİLMEYECEK) اَلْجَزَٓاءُ مِنْ جِنْسِ الْعَمَلِ 
+   → اَلْجَزَٓاءُ مِنْ جِنْسِ الْعَمَلِ［「報いは、行いと同じ種類のものから来る」（アジュルーニー『カシュフル・ハファー』1:332；アリー・アル＝カーリー『アル＝アスラール・アル＝マルフーア』103）］
+
+== 224 (tekrar; ÇEVRİLMEYECEK) Mükâfat-ı hazıramız ise; fâsık, günahkâr bir milletten humsu olan dört milyonu velayet derecesine çıkardı; gazilik, şehadetlik verdi. Müşterek hatadan neş'et ed…
+   → 今ここにある、われらの報奨について言えば、かれは、背徳にして罪深い一つの民のうちから、その五分の一にあたる四百万人を、聖者性（ワラーヤ）の位階へと引き上げ、信仰の戦士（ガーズィー）の位と、殉教者の位とを授け給うた。共同の過ちから生じた共同の…
+
+@@ 225
+Yine biri dedi:
+
+@@ 226
+-Bir âmir, hata ile felâkete atmış ise?
+~~ BENZER tarihce:00954
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ benzer metinde ortak kısım: “Bir âmir, hata ile felâkete … hata ile felâkete atmış ise?”
+~~ MEVCUT ÇEVİRİSİ: なおも一人が言った。「一人の命令者が、過ちによって災禍へと投げ込んだのであれば、どうか」。
+
+== 227 (tekrar; ÇEVRİLMEYECEK) Dedim:
+   → 私は言った。
+
+@@ 228
+-Musibetzede mükâfat ister. Ya âmir-i hatadarın hasenatı verilecektir (o ise hiç hükmünde) veya hazine-i gayb verecektir. Hazine-i gaybda böyle işlerdeki mükâfatı ise, derece-i şehadet ve gaziliktir.
+~~ BENZER tarihce:00955
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ benzer metinde ortak kısım: “Musibetzede mükâfat ister. Ya âmir-i … ise, derece-i şehadet ve gaziliktir.”
+~~ MEVCUT ÇEVİRİSİ: 私は言った。災厄を被った者は、報奨を求める。過ちを犯した命令者の善行が与えられるか（だが、それは無に等しい）、あるいは、不可視（ガイブ）の宝庫が与えるか、いずれかである。不可視の宝庫において、このような事柄への報奨は、殉教者と、信仰の戦士との位階である。
+
+== 229 (tekrar; ÇEVRİLMEYECEK) Baktım meclis istihsan etti. Heyecanımdan uyandım. Terli, elpençe yatakta oturmuş kendimi buldum. Gece böyle geçti.
+   → 見れば、集いはこれを嘉した。私は、心の高ぶりから目を覚ました。汗にまみれ、手を組み合わせてかしこまり、寝床に座っている自分を見いだした。その夜は、このようにして過ぎた。
+
+@@ 230
+Aynı gün pür-ümid, başka ve dünyevî bir meclise gittim. Dünyevîler dediler:
+
+@@ 231
+-Neden geldin geleli siyasete karışmıyorsun?
+
+== 232 (tekrar; ÇEVRİLMEYECEK) Dedim:
+   → 私は言った。
+
+@@ 233
+⟦A1: اَعُوذُ بِاللّٰهِ مِنَ الشَّيْطَانِ وَ السِّيَاسَةِ⟧ [Meali: Şeytandan ve siyasetten Allah'a sığınırım.]
+
+@@ 234
+Evet İstanbul siyaseti, İspanyol gibi bir hastalıktır. Fikri hezeyanlaştırır. Biz müteharrik-i bizzât değiliz. Bilvasıta müteharrikiz. Avrupa üflüyor, biz burada oynuyoruz. O tenvim ile telkin eder. Biz kendimizden hayal edip, esammane tahribimizde eser-i telkini icra ederiz. Mademki menba' Avrupa'dadır. Gelen cereyan, ya menfî veya müsbettir. Menfîye kapılan, harf gibi ⟦A1: دَلَّ عَلٰى مَعْنًى ف۪ى نَفْسِ غَيْرِه۪⟧ [Meali: Mânâsı kendisinden başkasına delâlet eder.] yahut ⟦A2: لَا يَدُلُّ عَلٰى مَعْنًى ف۪ى نَفْسِه۪⟧ [Meali: Mânâsı kendisine delâlet etmez.] tarif edilir. Demek bütün harekâtı, bizzât haric hesabına geçer. Çünki iradesi hükümsüzdür. Hulûs-u niyeti faide vermez. Bahusus menfî iki cihet-i za'fla, haric cereyanın kuvvetine bir âlet-i lâya'kıl olur.
+
+@@ 235
+Diğer müsbet cereyan ise ki, dâhilden muvafık şeklini giyer. İsim gibi, ⟦A1: دَلَّ عَلٰى مَعْنًى ف۪ى نَفْسِه۪⟧ [Meali: Mânâsı kendisine delâlet eder.] dir. Hareketi kendinedir. Tebaî haricedir. Lâzım-ı mezheb mezheb olmadığından, belki ⟦P53⟧ muahez değil. Bahusus iki cihetle kuvveti, haric cereyanın müsbet ve za'fına inzimam etse, harici kendine âlet-i lâyeş'ur edebilir.
+
+== 236 (tekrar; ÇEVRİLMEYECEK) Dediler:
+
+@@ 237
+-Dinsizliği görmüyorsun, meydan alıyor. Din namına meydana çıkmak lâzım.
+
+@@ 238
+-Evet lâzımdır. Fakat kat'î bir şart ile ki, muharrik aşk-ı İslâmiyet ve hamiyet-i diniye olmalı. Eğer muharrik veya müreccih, siyasetçilik veya tarafgirlik ise, tehlikedir. Birincisi hata da etse, belki ma'fuvdur. İkincisi isabet de etse, mes'uldür.
+
+@@ 239
+Denildi:
+
+@@ 240
+-Nasıl anlarız?
+
+== 241 (tekrar; ÇEVRİLMEYECEK) Dedim:
+   → 私は言った。
+
+## Sonraki bağlam (çevrilmeyecek)
+-Kim fâsık siyasetdaşını, mütedeyyin muhalifine, sû'-i zan bahaneleriyle tercih etse, muharriki siyasetçiliktir. Hem umumun mal-ı mukaddesi olan dini, inhisar zihniyetiyle kendi meslekdaşlarına daha ziyade has göstermekle, kavî bir ekseriyette dine aleyhtarlık meyli uyandırmakla nazardan düşürmek is
+Meselâ: İki adam döğüşürler. Biri, zaîf düşeceğini hissederken, elindeki Kur'an'ı kavîye uzatmakla himayesini davet edip, kavî bir ele vermek lâzımdır. Tâ beraber çamura düşmesin. Kur'an'a muhabbetini, hürmetini göstersin. Kur'an'ı, Kur'an olduğu için sevsin. Eğer kavînin karşısına siper etse, himay

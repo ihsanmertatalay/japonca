@@ -1,0 +1,635 @@
+# PARÇA emirdag1_014 — Emirdağ Lâhikası 1 (sayfa 242–262)
+
+## Terimler (bu parçada geçenler; bağlayıcı)
+cenab i hak → 至高なるアッラー  ※Cenab-ı Hak(k)
+rahman → 慈悲あまねく御方（ラフマーン）
+hafiz → 守護し給う御方  ※Allah'ın ismi Hafîz; hâfız (şahıs): クルアーン暗誦者; unvan 「ハーフズ・アリ」
+cemal → 美（ジャマール）
+kemal → 完全性  ※kemal-i intizam: 完全なる秩序; kemalât: 諸々の完成・完全性
+hikmet → 叡智  ※felsefe/tabiî ilim manasında 哲学・学問; "hikmet-i beşeriye" 人間の哲学
+inayet i ilahiye → アッラーの御恩顧
+inayet → 恩顧
+ihsan → 恵与  ※tasavvuf bağlamında 善美（イフサーン）
+rahmet → 慈悲
+sefkat → 慈愛
+kader i ilahi → アッラーの定命
+kader → 定命（カダル）
+sikke → 刻印
+kuran i hakim → 英知に満ちたクルアーン
+furkan i hakim → 英知に満ちた識別の書（フルカーン）
+furkan → 識別の書（フルカーン）
+mucize i kubra → 最大の奇跡
+mucize → 奇跡  ※mu'cizat 諸奇跡
+ayet → 御言葉（アーヤ）  ※Kur'an âyeti; kevnî delil manasında 徴; sayı verirken 節
+sure → 章  ※sure adı §7
+tefsir → 解釈（タフスィール）  ※eser için 注釈書
+sahs i manevi → 精神的共同人格  ※bir şahıs hakkında 霊的人格
+hadis i serif → 尊きハディース
+hadis → ハディース
+seriat → シャリーア（聖法）
+namaz → 礼拝
+oruc → 断食
+hac → 巡礼（ハッジ）
+ramazan i serif → 尊きラマダーン月
+ramazan → ラマダーン月
+leyle i kadir → 御稜威の夜（ライラトゥル・カドル）
+dua → 祈願  ※du'a
+teslim → 帰順  ※silah/evrak teslimi vb. ise bağlama göre
+hamd → 称讃
+fikir → 思索・考え
+ibadet → 崇拝行為（イバーダ）
+iman → 信仰（イーマーン）  ※parantez yalnız ilk geçişte
+hakaik i imaniye → 信仰の諸真理
+hakikat → 真理  ※bir şeyin iç yüzü manasında 真実相・実相
+hakaik → 諸真理
+tevhid → 唯一性の信仰（タウヒード）
+munafik → 偽信者
+dalalet → 迷誤
+gaflet → 無自覚（ガフラ）  ※アッラーを忘れた状態
+zindik → 隠れたる背教者（ズィンディーク）
+dinsiz → 無宗教の  ※dinsizlik 無宗教
+mahkeme i kubra → 最大の法廷
+ahiret → 来世
+cennet → 楽園  ※cennet-i a'lâ 至高の楽園, Firdevs フィルダウス
+cehennem → 火獄
+ecnebi → 外国の
+dunya → 現世  ※yerküre/âlem manasında 世界
+imkan → 可能性（イムカーン）  ※kelâm; mümkinat 可能的存在
+alem → 世界
+esbab → 諸原因  ※sebeb 原因
+tabiat → 自然
+yakin → 確信  ※mekân/zaman yakınlığına dikkat
+enaniyet → 我執
+kalb → 心  ※organ ise 心臓
+ruh → 魂  ※霊魂; "Ruh-ul Kudüs" 聖なる霊
+sirr i → 秘義  ※latife olarak sır: 秘奥（スィッル）
+hiss i kabl el vuku → 予感
+ihlas → 至誠（イフラース）
+muhabbet → 愛
+kanaat → 足るを知ること  ※kanaat-ı kat'iye ise 確信
+sevab → 報奨
+velayet → 聖者性（ワラーヤ）
+keramet → 聖者の奇瑞（カラーマ）
+kesf → 霊的開示（カシュフ）  ※fennî keşif: 発見
+tevafuk → 符合（タワーフク）
+alem i islam → イスラーム世界
+ittihad i islam → イスラームの団結
+risale i nur → 『リサーレイ・ヌール』  ※kitap külliyatı; 『』ile
+nur risale → 『ヌール』の諸論考
+nurlar → 『ヌール』の諸書  ※Risale-i Nur kasdediliyorsa; değilse 光
+nurcu → ヌールジュ（ヌールの学徒）  ※Nurculuk ヌールジュ運動, 用法に注意
+nur talebe → ヌールの学徒
+risale → 論考
+risaleler → 諸論考
+eski said → 旧サイード
+said → サイード
+sozler → 『言葉集』  ※tek söz: 第〜の言葉
+soz → 言葉  ※Yirminci Söz: 第二十の言葉
+mektub → 書簡  ※Yirminci Mektub: 第二十の書簡; sıradan mektup: 手紙
+lem alar → 『閃光集』
+lem a → 閃光  ※Otuzuncu Lem'a: 第三十の閃光
+sikke i gaybiye → 『不可視界の刻印』
+asa yi musa → 『ムーサーの杖』  ※kitap adı; mucize ise ムーサーの杖
+lahika → 補遺書簡（ラーヒカ）
+divan i harb i orfi → 戒厳令軍法会議  ※kitap adıysa 『』
+zerre → 微粒子
+hutuvat i sitte → 『六つの歩み』
+hucumat i sitte → 『六つの攻撃』
+lemaat → 『閃耀（レメアート）』
+habbe → 『種粒（ハッバ）』
+siracunnur → 『光の灯火（スィラージュンヌール）』
+zulfikar → 『ズルフィカール』  ※kitap; kılıç ise 剣ズルフィカール
+tilsim → 謎・封印された秘密（ティルスム）
+hizb i nuri → 『ヒズブ・ヌーリーヤ』
+hizb ul ekber → 『ヒズブル・エクベル』
+virdi azam → 日課の唱念（ウィルド）
+hizmet i imaniye → 信仰への奉仕
+hizmet i nuriye → 『ヌール』への奉仕
+hizmet → 奉仕
+medrese i nuriye → 光の学び舎（メドレセ・イ・ヌーリイェ）
+medreset uz zehra → メドレセトゥッ・ゼフラー（光輝の学院）
+medrese → メドレセ（イスラーム学院）
+husrev → フスレヴ
+refet → レフェト
+rusdu → リュシュデュ
+suleyman → スレイマン  ※peygamber/Kanuni: スライマーン／スレイマン1世
+hafiz ali → ハーフズ・アリ
+kucuk ali → 小アリ
+tahiri → ターヒリ
+sungur → スングル
+bayram → バイラム  ※dinî bayram: 祭り（イード）
+husnu → ヒュスニュ
+hasan feyzi → ハサン・フェイズィ
+mehmed feyzi → メフメト・フェイズィ
+abdurrahman → アブドゥルラフマン
+hakki → ハック
+mustafa kemal → ムスタファ・ケマル
+hoca → 師（ホジャ）
+pasa → パシャ
+osman → ウスマーン  ※sahabe; Türk şahıs オスマン
+hasan → ハサン
+ibrahim → イブラーヒーム  ※Türk şahıs: イブラヒム
+yakub → ヤアクーブ
+musa → ムーサー
+isparta → ウスパルタ
+kastamonu → カスタモヌ
+emirdag → エミルダー
+denizli → デニズリ
+inebolu → イネボル
+safranbolu → サフランボル
+istanbul → イスタンブル
+ankara → アンカラ
+konya → コンヤ
+mekke i mukerreme → 栄えあるマッカ
+mekke → マッカ
+sam → ダマスカス
+misir → エジプト
+harb i umumi → 世界大戦  ※Birinci: 第一次世界大戦
+dar ul hikmet → イスラーム叡智院（ダールルヒクメ）
+beraet → 無罪判決
+mudafaa → 弁明  ※müdafaat 諸弁明（法廷弁論）
+hakim → 英明なる御方（ハキーム）  ※Hakîm (hikmet sahibi); Hâkim (hükmeden) ise 統治者・裁定者; mahkeme hâkimi 裁判官; felsefeci "hakîm/hükema" 哲人
+kadir → 全能なる御方  ※Kadîr; Leyle-i Kadir ayrıdır
+vesvese → 囁き（ワスワサ）・疑念
+hak → 真理・権利・正当  ※bağlama göre; ihkak-ı hak 権利の実現
+sefaatci → 執り成し手
+zevk → 内なる味わい（ザウク）  ※manevî
+mazhar → 顕れの場
+marifetullah → アッラーを知ること（マアリファトゥッラー）
+barekallah → バーラカッラー（アッラーの祝福あれ）
+desise → 策略  ※şeytanın desisesi
+sefkat tokadi → 慈愛の平手打ち
+hafiz mustafa → ハーフズ・ムスタファ
+huzur → 御前にあるという自覚（フズール）  ※gafletin zıddı
+futuhat → 勝利の開け
+sadaka → 施し（サダカ）
+burdur → ブルドゥル
+suleyman rusdu → スレイマン・リュシュデュ
+hisset → 吝嗇
+malik → 所有し給う御方（マーリク）  ※ism-i İlahî
+tesanud → 連帯
+deva → 薬  ※Hastalar Lem'ası
+carsaf → 外衣（チャルシャフ）  ※örtü
+manevi kazanc → 精神的な稔り
+ayasofya → アヤソフィア
+baskumandan → 総司令官
+dellal → 触れ役  ※Kur'an dellâlı
+sadik → サードゥク  ※şahıs
+mertebe → 位階  ※Lem'a-i Arabiye
+cuzi → 個別なるもの（ジュズイー）
+istirak → 主権の分かち合い  ※hâkimiyette
+faal → 思いのままに為し給う御方（ファッアール）
+maslahat → 福利
+sikk → シック  ※kâhin
+mudur → 行政長  ※nahiye müdürü
+aziz → 威力並びなき御方（アズィーズ）  ※esmâ
+cebbar → 比類なき権勢の御方（ジャッバール）
+kelime → 句（第一の句…第十一の句）  ※Yirminci Mektub'un onbir kelimesi
+inad → 強情
+nun u nabudu → 「ナアブドゥ」の「ヌーン」
+varis → すべてを受け継ぎ給う御方（ワーリス）  ※ism-i İlahî
+muvaffakiyet → （授けられた）成功
+marifet → 知（マアリファ）
+tasdik → 真実と認めること（タスディーク）  ※tasavvur mukabili
+hizb i kurani → クルアーン選誦集（ヒズブ）  ※evrad
+31 mart hadisesi → 3月31日事件
+baspapaz → 首席司祭  ※Anglikan
+riza → 満悦（リダー）  ※makam
+munasebet → 結びつき  ※kelimeler/harfler arası
+divan i riyaset → 議長府
+mecmua → 集成  ※Nur mecmuaları
+sirran tenevverat → 「ひそやかに光を放った（スィッラン・タナウワラト）」
+niyet → 意図（ニーヤ）
+nokta → 『ヌクタ（点）』  ※risale adı
+huve → 「かれ」（フワ）  ※ene mukabili
+makam → 語りの場  ※belâgat
+fazl → 恵み
+mehaz → 源泉
+emanet → 信託  ※Ahzâb 72
+gayret → 峻厳さ（ガイラ）  ※İlahî izzet ve gayret
+suret → 様相  ※Onuncu Söz'deki On İki Suret
+izmir → イズミル
+huve nuktesi → 「フワ（かれ）」の機微
+meyve → 『果実の論考』  ※Risalesi
+asil → 根本（第〜の根本）  ※On İki Asıl başlıkları
+selamet → 健全さ  ※kelâmda
+medar → 根拠  ※Birinci Medar
+istiyak → 慕情
+divan → 詩集（ディーワーン）  ※şiir
+nazar → まなざし（ナザル）
+rehber → 『青年の導き』  ※Gençlik Rehberi
+mustafa osman → ムスタファ・オスマン
+seyahat i hayaliye → 想像の旅
+haber → 述語（ハバル）  ※nahiv
+helal → 合法（ハラール）
+benlik → 「我」の意識
+latife → 精妙な機能（ラティーファ）  ※insandaki
+nasir → 刊行者
+terakki → 上昇  ※belâgat, tedelli zıddı
+marife → 定形（マアリファ）
+luzum → 必然の結びつき  ※mantık
+karar → 判決番号  ※numarası
+takib → 間を置かずに続くこと（タアキーブ）  ※fâ-i takibiye
+saltanat → 王権（の実質）  ※mana-yı saltanat
+teksir → 謄写版
+istikamet → まっすぐであること（イスティカーマ）
+feyzi → フェイズィ
+fuad → フアド  ※biraderzade
+tokat → 平手打ち  ※manevî
+edhem → エドヘム
+mustafa sungur → ムスタファ・スングル
+mebus → 国会議員
+hizb → 一区分（ヒズブ）  ※Kur'an bölümü
+divan i harb → 軍法会議
+sahib → 持ち主なる御方（サーヒブ）  ※ism-i İlahî
+sahid → 証人なる御方（シャーヒド）  ※ism-i İlahî
+salih → サーリフ  ※A.S.
+mahmud → マフムド  ※Türk şahıs
+mehmed ali → メフメト・アリ
+ali riza → アリ・ルザ
+zaif → 弱い（ダイーフ）  ※hadis
+hareket ordusu → 行動軍（ハレケト・オルドゥス）
+ali osman → アリ・オスマン
+tahir → ターヒル  ※Nur talebesi
+diyanet reisi → 宗務庁長官
+semsi → シェムスィ
+nuriye → ヌーリイェ
+sulh mahkemesi → 治安裁判所
+kucuk ibrahim → 小イブラヒム
+izhar → 『イズハール』  ※kitap
+osman nuri → オスマン・ヌーリ  ※Ankara'lı, alay müftüsü
+milas → ミラス
+mesud → メスウド  ※talebe
+hizb ul ekber i kuraniye → クルアーンの『ヒズブル・エクベル』
+dershane i nuriye → ヌールの教場（デルスハーネ）
+mubarekler → 「祝福された者たち」  ※heyeti
+nasirler → 刊行者一同
+masumlar → 罪なき子ら  ※çocuk şakirdler
+sinop → スィノプ
+aydin → アイドゥン  ※şehir
+sefaat → 執り成し（シャファーア）
+fayton → 幌馬車
+nusha → 護符  ※muska
+keramet i nuriye → 『ヌール』の奇瑞
+nihad → ニハト  ※biraderzade
+kars → カルス
+hursid pasa → フルシト・パシャ
+dava → 大義  ※ülkü manasında
+mucize i maneviye → 精神的な奇跡
+banknot → 紙幣〜リラ  ※para birimi
+vaiz → 説教師
+eflani → エフラーニ
+emniyet muduru → 警察本部長
+nuri → ヌーリ  ※hizmetkâr
+menfi → 流刑者  ※sürgün
+daragaci → 絞首台
+manevi cehennem → 精神的な火獄
+hatib → 説教師（ハティーブ）
+
+## Önceki bağlam (çevrilmeyecek)
+Bu zaman, imanı kurtarmak zamanıdır. Seyr-ü sülûk-ü kalbî ile tarîkat mesleğinde bu bid'alar zamanında çok müşkilât bulunduğundan, Nur dairesi hakikat mesleğinde gidip tarîkatların faidesini temin eder diye o kardeşimize Ramazanını tebrik ve selâmımla beraber yazınız. O da bize dua etsin.
+Safranbolu'daki hâlis kardeşlerimizden Hıfzı'nın küçük medrese-i Nuriyesi olan hanesindeki küçük ve çok çalışkan masumları yedi yaşında Yılmaz ve onüç yaşında Hüsnü'nün ve onlar gibi Nur'a çalışan muhterem vâlidelerinin mübarek kalemleriyle yazdıkları tebriklerini, umum Safranbolu ve Eflani medrese-i Nuriyesi namına bu Ramazan'ın bir Firdevsî teberrükü hesabına kabul ettik. Yılmaz'ın rü'yası aynen çıkmış.
+
+## BİRİMLER
+
+@@ 1981
+Eflani'nin hakikaten küçük kahramanlarından Mustafa Sungur'un güzel ve samimî mektubunun bir kısmı Lâhika'ya geçecek. Elhak Mustafa Osman'ın, Mustafa Oruç ve Mustafa Sungur gibi iki namdaş ve Nur hizmetinde pek ciddî arkadaş bulması, sadakatının ve muvaffakıyetinin bir kerameti hükmündedir. Hususan Safranbolu ⟦P243⟧ Hasan Feyzi'si olan Ahmed Fuad'ın vesair o mektublarında isimleri bulunanlara birer birer selâm ve dua ediyoruz ve onların fevkalâde gayretlerini tebrik ediyoruz. Umum kardeşlerimize binler selâm ediyoruz.
+
+== 1983 (tekrar; ÇEVRİLMEYECEK) Aziz, sıddık kardeşlerim!
+   → 親愛なる、誠実なる兄弟たちよ！
+
+== 1984 (tekrar; ÇEVRİLMEYECEK) Evvelâ:
+   → 第一に、
+
+@@ 1985
+Siracünnur'un sıhhatli, mükemmel, güzel çıkması, Medreset-üz Zehra'nın gayet ehemmiyetli bir yeni dersidir ki, geniş daire-i Nuriyede merakla okunacaktır, inşâallah.
+
+== 1986 (tekrar; ÇEVRİLMEYECEK) Sâniyen:
+   → 第二に、
+
+@@ 1987
+Kastamonu'nun Hüsrev'i Mehmed Feyzi'nin hiç sarsılmadan kemal-i iştiyakla Nurlara çalışması ve çalıştırılması ve okutmasını gösteren Nihad'ın ve Abdurrahman İhsan'ın mektubları gösterdiği gibi, oradan gelenler de aynı haberi veriyorlar. Tam şakirdliğini yapıyor, Allah muvaffak eylesin, âmîn! Ve Nur'un kahramanlarından Mustafa Osman'ın Karabük'te perde altında faaliyetle Nur'a hizmetini ve o havalideki ve Eflani'deki şakirdlerin şevk ve gayretini Leyle-i Kadir'leriyle beraber tebrik ediyoruz.
+
+@@ 1988
+(Haşiye): Siracünnur'u tashih ederken, bu Ramazan'da ehemmiyetli virdlerime tam vakit bulamadığımdan müteessir oldum. Birden ihtar edildi ki: Okuduğun bu mebhaslar, bir cihetle ibadet olduğu gibi; hem ayn-ı marifetullah ve zikrullah ve huzur-u kalbî ve muhabbet-i imaniye olmasından, senin noksan bıraktığın virdlerinin yerini tam doldurur. Ben de Elhamdülillah dedim.
+
+@@ 1990
+Eğer kolay ise, İstanbul'a gönderilen kitablar buraya da uğrasa münasib olur. Benim için de yirmi-otuz nüsha İstanbul'da cildlense, bana gönderilse iyi olur. Şimdilik fiatı elimde yoktur ki göndereyim; hem çoklara da hediye vermeğe mecbur oluyorum.
+
+@@ 1991
+Nurların erkânlarından bir-iki doktor, benim hastalığımın şiddetiyle beraber o hâlis, sadık zâtlara hastalık noktasında müracaat etmeyip ve ilâçlarını da yemeyip, çok ağır hastalıklar içinde onlarla meşveret etmeyerek ve şiddet-i ihtiyacım ve elemlerim içinde yanıma geldikleri vakit, hastalığa dair bahis açmadığımdan endişeli bir merak onlara geldiğinden, sırlı bir hakikatı izhara mecbur oldum. Belki size de faidesi var diye yazıyorum. Onlara dedim ki:
+~~ BENZER tarihce:03044
+~~ KAYNAK FARKLARI (benzer → bu): “elemlerin” → “elemlerim”
+~~ benzer metinde ortak kısım: “Nurların erkânlarından bir-iki doktor, benim … diye yazıyorum. Onlara dedim ki:”
+~~ MEVCUT ÇEVİRİSİ: 第二に。『ヌール』の柱たる人々のうちの一、二の医師は、私の病が激しいにもかかわらず、私が、その純粋で忠実な人々に、病のことで頼ることをせず、その薬をも服用せず、きわめて重い病のうちにありながら彼らと相談もせず、また、切実な必要と苦痛とのさなかに彼らが私のもとに来た時にも、病についての話を持ち出さなかったことから、不安に満ちた気がかりを⟦P515⟧抱いた。それゆえ私は、秘義を含む一つの真理を明かさざるを得なくなった。あるいはあなたがたにも益があるかと思い、ここに記す。私は彼らにこう言った。
+
+== 1992 (tekrar; ÇEVRİLMEYECEK) "Hem gizli düşmanlarım, hem nefsim; şeytanın telkiniyle zaîf bir damarımı arıyorlar ki, beni onunla yakalayıp Nurlara tam ihlas ile hizmetime zarar gelsin. En z…
+   → 「隠れたわが敵たちも、わがナフスも、シャイターンの吹き込みによって、私の弱い急所を一つ探している。それをもって私を捕らえ、まったき至誠をもってする『ヌール』への私の奉仕に、害を及ぼそうとしているのである。最も弱い急所、そして恐るべき妨げとは…
+
+== 1993 (tekrar; ÇEVRİLMEYECEK) Hem gizli düşmanlarım da bu zaîf damarımdan istifadeye çalışmışlar ve çalışıyorlar. Nasılki korku ve tama' ve şan ü şeref cihetinde çalışıyorlar. Çünki insanın …
+   → 隠れたわが敵たちもまた、私のこの弱い急所を利用しようと努めてきたし、今も努めている。ちょうど、恐怖と、強欲と、名声と栄誉との面から努めているのと同じように。（なぜなら、人間の最も弱い急所である恐怖の面からは、彼らは何一つなし得ず、彼らの死刑…
+
+== 1994 (tekrar; ÇEVRİLMEYECEK) Sonra insanın bir zaîf damarı, derd-i maişet ve tama' cihetinde çok soruşturdular. Nihayetinde, o zaîf damardan bir şey çıkaramadılar. Sonra onlarca tahakkuk et…
+   → その後、人間の一つの弱い急所である、生計の苦労と強欲との面から、彼らはさかんに探りを入れた。ついには、その弱い急所からも、何一つ引き出すことができなかった。その後、彼らにとって確かなこととなったのは、彼らが己の聖なるものを犠牲として捧げてい…
+
+== 1995 (tekrar; ÇEVRİLMEYECEK) Sonra en zaîf bir damar-ı insanî olan şan ü şeref ve rütbe noktasında bana çok elîm bir tarzda o zaîf damarımı tutmak için emredilmiş ihanetler, tahkirlerle, da…
+   → その後、人間の最も弱い急所の一つである、名声と栄誉と地位との点から、私のその弱い急所をつかむために、彼らは、きわめて痛ましい仕方で、上から命ぜられた侮辱と、辱めと、神経を逆撫でする責め苦とを加えた。だが、何一つ成し遂げることができなかった。…
+
+@@ 1996
+Sonra bizim hizmetimiz itibariyle bizde zaîf damar sayılan, fakat hakikat noktasında herkesin makbulü ve her şahıs onu kazanmağa müştak olan manevî makam sahibi olmak ve velayet mertebelerinde terakki etmek ve o nimet-i İlahiyeyi kendinde bilmektir ki, insanlara menfaatten başka hiçbir zararı yok. Fakat böyle benlik ve enaniyet ve menfaatperestlik ve nefsini kurtarmak hissi galebe çaldığı bir zamanda, elbette sırr-ı ihlasa ve hiçbir şeye âlet olmamağa bina edilen hizmet-i imaniye ile şahsî makam-ı maneviyeyi aramamak iktiza ediyor; harekâtında onları istememek ve düşünmemek lâzımdır ki, hakikî ihlasın sırrı bozulmasın. İşte bunun içindir ki, herkesin aradığı keşf ü keramatı ve kemalât-ı ruhiyeyi Nur hizmetinin haricinde aramadığımı zaîf damarlarımı tutmağa çalışanlar anladılar. Bu noktada dahi mağlub oldular."
+~~ BENZER tarihce:03049
+~~ KAYNAK FARKLARI (benzer → bu): “” → “ile”
+~~ MEVCUT ÇEVİRİSİ: その後に残るのは、われらの奉仕の面からは、われらにおける弱い急所と見なされるが、真理の点においては、万人に受け入れられ、だれもがそれを得ようと慕うもの、すなわち、精神的な位の持ち主となること、聖者性の諸位階を昇ってゆくこと、そしてアッラーのその恵みが自らにあると知ることである。これは、人々に益のほかには、いかなる害ももたらさない。しかし、これほどまでに「我」の意識と、我執と、利益の追求と、己のナフスを救おうとする感情とが打ち勝っている時代にあっては、至誠の秘義と、何ものの道具ともならないこととの上に築かれた信仰への奉仕は、必ずや、個人の精神的な位を求めないことを要求する。その振る舞いにおいて、それらを望まず、思わないことが必要なのである。真の至誠の秘義が損なわれないように。⟦P516⟧まさにこのゆえに、私は、だれもが求めている霊的開示（カシュフ）と奇瑞と、魂の諸々の完成とを、『ヌール』への奉仕の外に求めてはいない。私の弱い急所をつかもうと努める者たちは、そのことを悟った。この点においても、彼らは敗れたのである」。
+
+== 1997 (tekrar; ÇEVRİLMEYECEK) Umum kardeşlerimize birer birer selâm ve gelecek Leyle-i Kadr'i herbir Nurcu hakkında seksen üç sene ibadetle geçmiş bir ömür hükmüne ⟦P245⟧ geçmesini hakikat-ı…
+   → わが兄弟たちのすべてに、一人一人に平安の挨拶を送る。そして、来たる御稜威の夜（ライラトゥル・カドル）が、ヌールジュの一人一人にとって、八十三年を崇拝行為のうちに過ごした一つの生涯に等しいものとなるように、御稜威の夜の真理を執り成し手として、…
+
+== 1998 (tekrar; ÇEVRİLMEYECEK) اَلْبَاقِى هُوَ الْبَاقِى 
+   → اَلْبَاق۪ى هُوَ الْبَاق۪ى［永続なる御方、ただかれのみが永続し給う］
+
+== (… arada 3 tekrar birimi daha …)
+
+== 2003 (tekrar; ÇEVRİLMEYECEK) Aziz, sıddık kardeşlerim!
+   → 親愛なる、誠実なる兄弟たちよ！
+
+== 2004 (tekrar; ÇEVRİLMEYECEK) Evvelâ:
+   → 第一に、
+
+@@ 2005
+Bu aşr-i âhir-i Ramazan'da her gece, hususan tek gecelerde Leyle-i Kadr'in bulunmak ihtimali kuvvetli olduğunu hadîs-i şerif ferman ediyor. Onun için Nurcular, o nur-u a'zamdan istifadeye çalışmak gerektir.
+
+== 2006 (tekrar; ÇEVRİLMEYECEK) Sâniyen:
+   → 第二に、
+
+@@ 2007
+Hüsrev ve Tahirî gibi vazifelerini tam yapan ve bin Hüsrev ve beşyüz Tahirî meydanda bırakan iki kardeşimizi ve onların sisteminde bir Nurcuyu sulh mahkemesine vermek... İnşâallah neticesinde büyük bir inayet ve fütuhat olacak, hiç merak etmeyiniz.
+
+@@ 2008
+⟦A1: عَسٰٓى اَنْ تَكْرَهُوا شَيْئًا وَهُوَ خَيْرٌ لَكُمْ⟧ [Meali: "Belki sevmediğiniz şey hakkınızda hayırlıdır." Bakara Sûresi, 2:216.] sırrıyla bu hâdise, zulmedenlere maddî-manevî cehennemi ve Nurculara dünyevî-uhrevî cenneti kazandırmağa bir sebebdir, inşâallah.
+
+== 2009 (tekrar; ÇEVRİLMEYECEK) Sâlisen:
+   → 第三に、
+
+@@ 2010
+Bu mektub münasebetiyle dünkü gün yanıma gelen mühim bir resmî memura böyle söyledim ki: Eski Said'in sergüzeşte-i hayatından hârika üç vakıa, şimdi tahakkuk etmiş ki, ileride çıkacak Risale-i Nur'un kerameti imiş. Şöyle ki:
+
+@@ 2011
+31 Mart Hâdisesi'nde Hareket Ordusu'nun Başkumandanı Mahmud Şevket Paşa bana karşı fazla hiddetli iken ve Divan-ı Harb-i Örfî'de beni muhakeme ettikleri gün, onbeş adam karşımda darağacında asılı bir vaziyette Divan-ı Harb-i Örfî Reisi Hurşid Paşa benden sordu: "Sen şeriatı istedin mi? İşte şeriatı isteyenler böyle asılırlar." Ben de: "Şeriatın bir mes'elesine bin ruhum olsa feda ederim." dediğim halde ve beni mahkûm etmeye pek çok esbab -muhbirlerin iftiralarıyla- varken, benim müstesna bir surette müttefikan beraetime karar vermeleri;
+
+@@ 2012
+Hem eski harb-i umumînin nihayetinde İstanbul'da İngilizlerin başkumandanının eline benim İngiliz aleyhine şiddetli yazdığım Hutuvat-ı Sitte ve başpapazına tahkirkârane sözlerim eline geçtiği halde, beni mahvetmek yüzde yüz ihtimali varken, hiddetini geri alıp ilişmemesi;
+
+@@ 2013
+Hem Ankara'da divan-ı riyasetinde pek çok meb'uslar varken Mustafa Kemal şiddetli bir hiddet ile divan-ı riyasetine girip, bana karşı bağırarak: "Seni buraya çağırdık ki, bize yüksek fikir beyan edesin. Sen geldin, namaza dair şeyler yazıp içimize ihtilaf verdin." Ben de onun hiddetine karşı dedim: "Namaz kılmayan haindir, hainin hükmü merduddur." Dehşetli bir pot kırdım. Hazır meb'us dostlarım telaş ettikleri ve herhalde beni ezeceklerini tahmin ettikleri sırada, bana karşı bir nevi tarziye verip o mecliste hiddetini geri alması, âdeta dehşetli bir kuvveti ve hakikatı hissedip geri çekilmesi, ikinci gün hususî riyaset odasında: "Hücumat-ı Sitte"nin "Birinci Desise" içinde bulunan "Meselâ: Ayasofya Câmii ehl-i fazl u kemalden ilâ âhir..." cümlesinden başlayan, tâ "İkinci Desise"ye kadar, bir saat tamamen ona söyledim. Bütün hissiyatını ve prensibini rencide ettiğim halde bana ilişmemesi, hattâ taltifime çok çalışması, kat'iyyen bu üç cebbar fevkalâde kumandanların bu üç acib haletleri, âdeta Eski Said'den korkmaları, şübhesiz ki Risale-i Nur'un, ileride kahraman şakirdlerin şahs-ı manevîsinin hârika bir kuvveti ve Risale-i Nur'un parlak bir kerametidir.
+
+== 2014 (tekrar; ÇEVRİLMEYECEK) Râbian:
+   → 第四に、
+
+@@ 2015
+Kardeşimiz Yakub Cemal'in Denizli şakirdleri namına Ramazan ve Leyle-i Kadir tebrikine karşı bin bârekâllah ve nefsine karşı mücadelesi veffakakellah ve İngiliz Devleti'nin payitahtında hatibleri kürsülerinde "Artık İngiltere'nin İslâmiyet'i kabul etmesi lâzımdır" diyerek bağırdıklarını ve beşeriyetin bütün hakikî ihtiyacatını câmi' olan Furkan-ı Hakîm'in âyetlerini birer birer okuyup tefsir ve beyan ettiklerini en son gazetede arkadaşların okuduklarını işitiyoruz diye o kardeşimizin bu havadisine bin elhamdülillah deriz. Evet o devletin hem dünyası, hem saltanatı, hem saadeti onunla kurtulabilir.
+
+@@ 2016
+Mübarekler pehlivanı ve Nur'un büyük Abdurrahman'ı büyük ruhlu Küçük Ali'nin Lemaat'taki muvaffakıyetine binler bârekâllah ve masum mahdumu Nur Mehmed'in hâfızlığına bin mâşâallah veffakakellah deriz. Fakat Lem'alar Mecmuası'nda Siracünnur'a ve Sikke-i Gaybiye ve Tılsımlar'a giren parçalar mükerrer olmamak için tensibinize havale ediyoruz. Umumunuza binler selâm.
+
+@@ 2018
+Hem benim şahsım hakkında desin ki: Kat'iyyen bizce tahakkuk etti ki; bu adam, altı-yedi ay şiddetli hasta olduğu halde, kendi cismine nazar etmemek ve ehemmiyet vermemek için gayet sevdiği doktorlara kat'iyyen ne müracaat etti ve ne de ilâçlarını aldı. Hem dünyaya bakmamak ve hem de hizmet-i imaniyede ihlasına zarar gelmemek için on sene zarfında -mahkemece isbat edilmiş ki- harb-i umumîye bakmamış, merak etmemiş. Yine siyasete ve dünyaya bir meyil uyanmamak için, yirmibeş sene bir gazeteyi dinlemedi ve okumamış, bütün kardeşlerine ve talebelerine de karışmayınız diye tavsiye etmiş. Hem maişetçe yalnız ve ihtiyar olduğu halde, evham yüzünden kendisine yapılan sıkıntılara tahammül edip dünyaya bakmamış ve yirmi senedir istirahatı için hükûmete müracaat etmemiş, zarurî bir hizmet olmadıkça kimseyi kabul etmiyor ve hiç kimsenin yardım ve ihsanını kabul etmiyor. Ve diyor ki:
+
+@@ 2019
+Ben bu millet ve bu vatana en büyük, en elzem hizmet bildiğim imanlarına kuvvet vermek için Kur'an-ı Hakîm'in bu zamanda bir mu'cize-i maneviyesi olarak bazı hakaik-i imaniyeyi derdlerime deva bulduğum gibi, derhal kaleme aldım. İki sene üç mahkeme ve Ankara ehl-i vukufunun tedkikinden sonra, bu millet ve vatana hiçbir zararı olmadığına dair ittifaken beraet kararı verildiği için, bu hizmet-i imaniye devam etmek gayesiyle arkadaşına izin vermiş ki, bazıları teksir edilsin. Hem biz bu adamdan işitiyoruz ki: Bu memleket ve millet ve hükûmet, bu eserlere şiddetle muhtaçtır.
+
+@@ 2020
+Hükûmetin erkânlarından bekliyordum ki, bazıları bu eserlere sahib çıksın. Çünki ben, ölmek üzereyim; hem elim bağlı, sahib olamıyorum. İnşâallah Ahmed Hamdi gibi dindar, muktedir zâtlar benim bedelime sahib çıkacaklarına ümidle müteselli oluyorum. Bu vatanın ve İslâmiyet câmiasına yapacağınız bu kudsî vazifenizin mahkeme-i kübrada şefaatçi olmasına dua eder, hem de bilhâssa o iki zâta selâm ederim.
+
+== 2022 (tekrar; ÇEVRİLMEYECEK) Aziz, sıddık kardeşlerim!
+   → 親愛なる、誠実なる兄弟たちよ！
+
+== 2023 (tekrar; ÇEVRİLMEYECEK) Evvelâ:
+   → 第一に、
+
+== 2024 (tekrar; ÇEVRİLMEYECEK) Leyle-i Kadir'de kalbe gelen pek uzun ve geniş bir hakikata pek kısaca bir işaret edeceğiz. Şöyle ki:
+   → 御稜威の夜に心に到来した、きわめて長く広い一つの真理について、ごく手短に、一つの示唆をなすこととする。それはこうである。
+
+== 2025 (tekrar; ÇEVRİLMEYECEK) Nev'-i beşer bu son harb-i umumînin eşedd-i zulüm ve istibdadı ile ve merhametsiz tahribatı ile ve bir düşmanın yüzünden yüzer ⟦P248⟧ masumu perişan etmesiyle v…
+   → 人類は、今次の世界大戦の、極度の不正と専制とにより、その無慈悲な破壊により、一人の敵のために幾百もの罪なき人々を悲惨に陥れたことにより、敗者たちの恐るべき絶望により、勝者たちの、恐るべき焦燥と、その統治を守ることができず、その大いなる破壊を…
+
+== 2027 (tekrar; ÇEVRİLMEYECEK) Sâniyen:
+   → 第二に、
+
+@@ 2028
+Madem Risale-i Nur o mu'cize-i kübranın elinde bir elmas kılınç hükmünde hizmetini göstermiş ve en muannid düşmanları teslime mecbur etmiş. Hem kalbi, hem ruhu, hattâ hissiyatı tam tenvir edecek ve ilâçlarını verecek bir tarzda hazine-i ⟦P249⟧ Kur'aniyenin dellâllığını yapan ve ondan başka me'haz ve mercii olmayan bir mu'cize-i maneviyesi bulunan Risale-i Nur o vazifeyi yapıyor ve aleyhinde dehşetli propagandalara ve gayet muannid zındıklara tam galebe çalmış ve dalaletin en kalın ve boğucu ve geniş daire-i âfâkında ve fennin en geniş perdelerinde Asâ-yı Musa'daki Meyve'nin Altıncı Mes'elesi ve Birinci ve İkinci, Üçüncü ve Sekizinci Hüccetleriyle gayet parlak bir tarzda gafleti dağıtıp nur-u tevhidi göstermiş; elbette bizlere lâzım ve millete elzem, şimdi resmen izin verilen din tedrisatı için hususî dershaneler açılma ve izin verilmesine binaen, Nur şakirdleri mümkün olduğu kadar her yerde küçücük bir dershane-i Nuriye açmak lâzımdır. Gerçi herkes kendi kendine bir derece istifade eder, fakat herkes herbir mes'elesini tam anlamaz. Hem iman hakikatlarının izahı olduğu için; hem ilim,
+~~ BENZER tarihce:03058
+~~ KAYNAK FARKLARI (benzer → bu): “propagandalar” → “propagandalara”; “elzemdir ki;” → “elzem,”; “açılmasına” → “açılma”
+~~ benzer metinde ortak kısım: “Madem Risale-i Nur o mu'cize-i … izahı olduğu için; hem ilim,”
+~~ MEVCUT ÇEVİRİSİ (yalnız ilgili bölge; %KOPYA tam metni getirir): 第二に。『リサーレイ・ヌール』が、かの最大の奇跡の手にある一振りのダイヤモンドの剣として、その奉仕を示し、最も頑迷な敵たちをも降伏せざるを得なくさせたのである以上、心をも、魂をも、さらには感情までをも、十全に照らし、その薬を与える仕方で、クルアーンの宝庫の触れ役を務め、クルアーン以外に典拠も拠り所ももたず、しかも一つの精神的な奇跡をそなえたこの『リサーレイ・ヌール』は、その任務を果たしているのである。そして、それに敵対する恐るべき宣伝と、きわめて頑迷な隠れたる背教者（ズィンディーク）たちとに完全に打ち勝ち、迷誤の最も厚く、息を詰まらせる、広大な外界の輪において、そして科学の最も広い諸々の帳のうちに、『ムーサーの杖』にある『果実の論考』の第六の問題と、第一、第二、第三、第八の明証とによって、まことに輝かしい仕方で無自覚を散らし、唯一性の信仰（タウヒード）の光を示したのである。それゆえ、われらにとってまさしく必要であり、国民にとってはこの上なく必要なことがある。すなわち、今や公式に許された宗教教育のために、私設の教場を開くことが認められ、その許可が与えられているのであるから、ヌールの学徒たちは、できるかぎり至るところに、小さな一つのヌールの教場を開かねばならない。たしかに、誰でも、自分一人で、ある程度は益を得る。しかし、誰もが、その一つひとつの問題を余すところなく理解するわけではない。また、それは信仰の諸真理の解き明かしであるから、学問でもあり、アッラーを知ること（マアリファトゥッラー）でもあり、崇拝行為でもある。昔のメドレセ（イスラーム学院）における五年、十年に代えて、ヌールのメドレセは、⟦P518⟧インシャーアッラー、五週、十週のうちに同じ成果をもたらすであろう。そしてこの二十年来、現にもたらしているのである。そしてまた、政府と国民と祖国とは、その現世の生にも、政治の営みにも、来世の生にも、きわめて多くの益をもたらす、クルアーンのこの閃耀と、その触れ役である『リサーレイ・ヌール』とに、手出しをするどころか、その普及と刊行とに全力を挙げて努めることが、この上なく必要である。
+
+== 2029 (tekrar; ÇEVRİLMEYECEK) {(Haşiye): Şayet biri biliyor, taallüm etmeğe muhtaç değilse ibadete muhtaç veya marifete müştak veya huzur ister. Onun için herkese lüzumlu bir derstir.} hem m…
+   → 〔原注：もしある人が、すでに知っていて、学ぶ必要がないとしても、その人は崇拝行為（イバーダ）を必要とし、あるいは知（マアリファ）を切に慕い、あるいは御前にあるという自覚（フズール）を求める。それゆえ、これは万人に必要な教えなのである。〕知で…
+
+== 2030 (tekrar; ÇEVRİLMEYECEK) Sâlisen:
+   → 第三に、
+
+@@ 2031
+Bu Ramazan-ı Şerif'te, Kur'anı zevk ve şevk ile okumak çok ihtiyacım vardı. Halbuki elemli hastalık, maddî ve manevî sıkıntılar, yorgunlukla ve meşgalelerin tesiriyle telaş ettim. Birden Hüsrev'in şirin kalemiyle yazılan mu'cizatlı cüzler ve Hâfız Ali ve Tahirî'ye pek çok sevab kazandıran parlak ve kerametli Hizb-ül Ekber-i Kur'aniye'yi birbiri arkasından okumağa başlarken öyle bir zevk ve şevk verdi ki, bütün o yorgunlukları hiçe indirdi, hiçbir vesveseye meydan vermeyerek pek parlak bir surette ders-i Kur'aniyeyi onlardan dinlerken bütün ruh u canımla arzu ettim ve kasd u azmettim ki, mümkün olduğu derecede aynı Hizb-ül Ekber-i Kur'aniye gibi fotoğrafla mu'cizatlı Kur'anımızı tab'edeceğiz, inşâallah.
+~~ BENZER stgayb:00021
+~~ KAYNAK FARKLARI (benzer → bu): “benim” → “”; “-” → “ve”; “yorgunluk” → “yorgunlukla”; “mu'cizatlı” → “”
+~~ MEVCUT ÇEVİRİSİ: この尊きラマダーン月に、クルアーンを、内なる味わい（ザウク）と熱情とをもって読むことを、私は切に必要としていた。ところが、痛みを伴う病、物質的また精神的な苦しみ、疲労、そして多忙の影響で、私は焦りを覚えていた。すると突然、フスレヴの麗しい筆によって、奇跡の現れるかたちで書き写された、奇跡に満ちた諸巻（ジュズウ）と、ハーフズ・アリとターヒリとにまことに多くの報奨を得させた、輝かしく、奇瑞（カラーマ）に富む、クルアーンの『ヒズブル・エクベル』とを、次々に読みはじめたところ、それらは、かの疲れのすべてを無に帰せしめるほどの味わいと熱情とを与えてくれた。いかなる囁き（ワスワサ）や疑念にも余地を与えず、きわめて輝かしいかたちで、クルアーンの教えをそれらから聴いているうちに、私は、魂と命のすべてをもって願い、志し、心に決めた。できるかぎり、かのクルアーンの『ヒズブル・エクベル』と同じように、写真製版をもって、奇跡に満ちたわれらのクルアーンを印刷しよう、インシャーアッラー、と。
+
+== 2032 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+@@ 2034
+Bu defa Nurların galebesiyle ve manevî fütuhatıyla müsadere edilen kitablarınızı Ankara'nın emriyle size iade etmeleri, büyük bir fâl-i hayırdır. Ve Risale-i Nur'un tam serbestiyetine bir vesile olduğu cihetle, büyük bir fütuhat ve maslahat-ı Nuriye oldu.
+
+== 2035 (tekrar; ÇEVRİLMEYECEK) اَلْحَمْدُ لِلّٰهِ هٰذَا مِنْ فَضْلِ رَبّ۪ى 
+   → اَلْحَمْدُ لِلّٰهِ هٰذَا مِنْ فَضْلِ رَبّ۪ى［称讃はアッラーに属す。「これはわが主の恩恵によるものである」（蟻章27:40）］
+
+@@ 2036
+Alîl Ali Osman ve Çilingir Ali, Nur'un pek çalışkan kardeşlerimizin tebriklerini ruh u canımızla hem bayramlarını, hem Leyle-i Kadir'lerini, hem hârika ve kıymetli ve çok sevablı hizmet-i Nuriyelerini tebrik ediyoruz ve muvaffakıyetlerine ve mahfuziyetlerine dua ediyoruz. Onlar, Nur dairesini ebede kadar bir cihette minnetdar ettiler, Allah razı olsun, âmîn! Ali Osman'ın mektubunda isimleri bulunan kardeş ve hemşirelerimize birer birer selâm ve dua ediyoruz ve dualarını istiyoruz. Ve mübarek bir kardeşimiz olan Kâzım'ın ruhuna Cenab-ı Hak binler rahmet eylesin ve kabrini pür-nur etsin, âmîn!
+
+@@ 2037
+Ali Osman'ın mübarek kaleminin bir kerametidir ki; gönderdiği onbeş parça risalecikler, aynı vakitte Konya Medrese-i Nuriyesinin iki mühim şakirdi geldiler, aynı o risaleler bize lâzımdır dediler, onlara verildi. Ali Osman'a daha geniş bir sahada sevab kazandıracaklar.
+
+@@ 2038
+Umuma birer birer selâm ve dua ediyoruz.
+
+== 2040 (tekrar; ÇEVRİLMEYECEK) Aziz, sıddık kardeşlerim!
+   → 親愛なる、誠実なる兄弟たちよ！
+
+@@ 2041
+Nur'un küçük kahramanlarından muallim Mustafa Sungur; hem Eflani, hem Safranbolu, hem Kastamonu, hem İnebolu, hem Daday, hem Araç kardeşlerimizin namına bayram tebriki için yanımıza geldi. Biz de onu bir küçük Said olarak hem size, hem o kardeşlerimize maddî ve manevî bayramlarını tebrik için gönderdik. Ve Emirdağı'nın Süleyman Rüşdü'sü olan Çalışkan Mehmed'i Siracünnur'u almak ve harice giden kitabları anlamak niyetiyle İstanbul'a gönderdik.
+
+@@ 2042
+Nurların muarızları, her cihetle mağlub olduktan sonra, zahiren bize hoş görünmeyen ve hakikaten Nurlara daha menfaatli bir plân takib ediyorlar. Güya Nurcuların tesanüdünü kırıp bilinmeyecek bir tarzda bazı mühim erkânlarını başka yerlere gitmelerine sebebiyet veriyorlar. Halbuki onların gitmesiyle tesanüd kırılmadığı gibi, gideceği ⟦P251⟧ yerlerde lüzumları var. Ezcümle; Muharrem'i Tavas'a; Mustafa Osman'ı Karabük'e; Re'fet'i İstanbul'a gibi.. bazı kardeşlerimizi dağıtmağa sebebiyet veriyorlar. Bu kardeşlerimiz de, onlara hissettirmeyerek, güya kendi ihtiyarlarıyla gidiyorlar. Hakikat ise, hiç ihsas edilmeyecek bir tarzda, tesanüde zarar niyetiyle öyle zemin ihzar ediliyor.
+
+@@ 2043
+Hem bir plânları da, onların usûlünce hapse müstehak olduğumuz halde hapsimize tarafdar çıkmıyorlar, aman hapse girmesinler diyorlar. Sebebi: Birden Denizli hapsi bir Nur medresesi olmasıyla hem oradan başka hapishanelere gidenler oraları tenvire çalışmaları, gizli düşmanlarımızı bütün bütün şaşırttı. Onun için hapisten çıkmamıza onlar da taraftar oldular. Hem adliyeler, Risale-i Nur'un hakkaniyetine karşı bir nevi teslimiyetle istikbalde gelecek olan şiddetli itirazdan çekinmek için çekindiler, keyfî kanunların aleyhimizdeki hükümlerini nazara almadılar. Ve muannid bazı dinsizler, Nur'un hakikatına karşı mağlub olup inadı terkettiler. Gizli düşmanlar da, "Aman hapisten çıksınlar, yoksa hapishaneler Nur medreseleri hükmüne geçecek." diye üç kısım da müttefikan beraetimize taraftar çıktılar. Bu da inayet-i İlahiyenin Risale-i Nur'a verdiği bir keramettir ki; nasılki bu asrın en dehşetli üç büyük kumandanlarını korkutup hârika bir tarzda hem Mart hâdisesinde Hareket Ordusu'nun Başkumandanı, hem İstanbul'un eski harb-i umumîdeki istilasındaki Hareket-i Milliye sırasında İstanbul'u istila eden dehşetli ecnebi kumandanı korkutup bize taarruz edememesi ve hem Ankara'da divan-ı riyasetinde en dehşetli reisin hiddetini tarziyeye çevirmesi gibi, üç adliyenin de dokunaklı, şiddetli müdafaata karşı binler bahane tutabildikleri halde, hakperestane ve musalahakârane ittifakla beraet kararını vermeleri, elbette Kur'anın bir mu'cize-i manevîsi olan Risale-i Nur'un bir kerametidir diye kat'î bu gece bir ihtar hissettim ve kaleme aldım. Fakat gayet müşevveş ve tashih ve ıslah edilmeden size gönderildi.
+
+== 2045 (tekrar; ÇEVRİLMEYECEK) Aziz, sıddık kardeşlerim!
+   → 親愛なる、誠実なる兄弟たちよ！
+
+== 2046 (tekrar; ÇEVRİLMEYECEK) Evvelâ:
+   → 第一に、
+
+@@ 2047
+Siracünnur'un biri tamam, biri de bakiyyesini -iki parça- aldık. Yanlışları pek az. Hata-savabın küçük cedvelini leffen gönderiyoruz.
+
+== 2048 (tekrar; ÇEVRİLMEYECEK) Sâniyen:
+   → 第二に、
+
+@@ 2049
+Madem Isparta manevî bir Medreset-üz Zehra'dır ⟦P252⟧ ve madem o mübarek dershanedeki hükûmeti şimdiye kadar mümkün olduğu kadar müsaadekârane davranıyor ve başta emniyet müdürü olarak takdirkârane Risale-i Nur'a bakıyorlar; biz, oradaki hükûmete karşı dost nazarıyla bakıyoruz; ne yaparlarsa gücenmeyiniz ve gücenmeyeceğiz.
+
+@@ 2050
+Hem şimdiye kadar onların bize karşı az tazyikleri neticesinde ehemmiyetli hayırlar olmuş. Şimdi bir maslahat için bütün bütün serbest olarak her tarafa neşretmek, belki "Sırran Tenevverat" sırrına münafî olduğundan, bir derece ihtiyat tavsiyelerinde bir hayır var.
+
+== 2051 (tekrar; ÇEVRİLMEYECEK) Sâlisen:
+   → 第三に、
+
+@@ 2052
+Daday'lı ehemmiyetli muallimlerden ve kıymetli Nur naşirlerinden Hâfız Hasan'ın ve Nurcu iki mübarek mahdumlarının, Doktor Hakkı ve Hüsnü ve Araç'lı Tahir'in ve Daday'daki Fuad gibi kıymetli kardeşlerimizin bayram tebriklerine mukabil, ruh u canımızla hem geçmiş bayramlarını, hem Nur hizmetinde sebatkârane muvaffakıyetlerini tebrik ediyoruz. Ve mektubunu Lâhika'ya geçmek için leffen gönderiyoruz.
+
+== 2053 (tekrar; ÇEVRİLMEYECEK) Râbian:
+   → 第四に、
+
+@@ 2054
+Nur kahramanlarından Re'fet kardeşimiz, kendi sisteminde gayet ehemmiyetli Abdül'ehad namında bir büyük hocayı, Risale-i Nur'a tam bağlı bir kardeşi İstanbul'da bulmuş. Cenab-ı Hak ikisini de daima muvaffak eylesin, âmîn!
+
+== 2055 (tekrar; ÇEVRİLMEYECEK) Hâmisen:
+   → 第五に、
+
+@@ 2056
+Bir mikdardır hiç görmediğim bir tarzda pek şiddetli bir alâka ile, çoktan görmedikleri peder, vâlidelerine hararetli bir iştiyak ile ellerine sarılmaları gibi; iki yaşından on yaşına kadar masum çocuklar, faytonla gezdiğim vakit beni görünce, aynen öyle uzaktan koşup benim ellerime sarıldıklarının ne hikmeti var diye hayret ediyordum. Birden ihtar edildi ki: Bu küçücük masumlar taifesi, bir hiss-i kabl-el vuku' ile ileride Risale-i Nur ile saadeti bulacaklarını ve tehlike-i manevîden kurtulacaklarını, belki de içinde çokları şakird olacaklarını ve buranın maddî-manevî havasına imtizac edemediğim için menfîlere verilen serbestiyet münasebetiyle buradan gitmemekliğim için lâkayd olan büyüklerin bedeline, "Bizler Nur dairesindeyiz, bizi bırakma, gitme" gibi bir mana var, hissettim.
+
+== 2058 (tekrar; ÇEVRİLMEYECEK) Hüve Nüktesi
+   → 「フワ（かれ）」の機微
+
+== 2059 (tekrar; ÇEVRİLMEYECEK) بِاسْمِه۪ سُبْحَانَهُ وَاِنْ مِنْ شَيْءٍ اِلَّا يُسَبِّحُ بِحَمْدِه۪ 
+   → بِاسْمِهِ سُبْحَانَهُ وَاِنْ مِنْ شَيْءٍ اِلَّا يُسَبِّحُ بِحَمْدِه۪［あらゆる欠如から超絶し給うアッラーの御名によって。「称讃をもってかれを讃美しないものは、何一つとしてな…
+
+== (… arada 11 tekrar birimi daha …)
+
+== 2072 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+== 2074 (tekrar; ÇEVRİLMEYECEK) Kardeşlerim!
+   → わが兄弟たちよ！
+
+@@ 2075
+Merak etmeyiniz ve Nur'un fevkalâde perde altındaki fütuhatına kanaat ediniz. Şimdiye kadar hiçbir eserin böyle ağır şerait altında bu derece tesirli intişarını tarih göstermiyor. Hem tam serbestiyet verilmemesinin sebebi ve hikmeti: Nurların fevkalâde kuvvetinden korkuyorlar. Belki sarsıntı verecek diye, tam takdir ve kabul etmek ile beraber, şimdilik resmen intişarından telaş ettiklerini, Diyanet Reisi büyük reisle görüşmesinden haber alınmış. Eski gibi hücum yok, belki musalaha istiyorlar. Fakat Nurlar lehinde kuvvetli cereyanlar, inşâallah o telaşı iştiyakla resmen neşrine çevirecek. Hem çok enaniyetliler, eserlerini terviç etmek için, Nurların meydana çıkmalarına kıskanmak damarıyla tarafdar olmuyorlar. Merak etmeyiniz, Nur galebe edecek.
+~~ BENZER tarihce:03059
+~~ KAYNAK FARKLARI (benzer → bu): “görüşmesinde” → “görüşmesinden”
+~~ bu birimde ortak kısım: “Merak etmeyiniz ve Nur'un fevkalâde … çıkmalarına kıskanmak damarıyla tarafdar olmuyorlar.”; benzer metinde ortak kısım: “Merak etmeyiniz ve Nur'un fevkalâde … çıkmalarına kıskanmak damarıyla tarafdar olmuyorlar.”
+~~ MEVCUT ÇEVİRİSİ: わが兄弟たちよ！　気をもむな。そして、『ヌール』の並外れた、帳の下での勝利の開けをもって、足れりとせよ。今に至るまで、いかなる著作についても、これほど重い条件のもとで、これほど影響力をもって広まった例を、歴史は示していない。また、完全な自由が与えられないことの理由と叡智とは、こうである。彼らは、『ヌール』の諸書の並外れた力を恐れているのである。その価値を十分に認め、受け入れてはいながらも、あるいは動揺をもたらすかもしれないと考えて、当面は、その公式の普及に狼狽しているということが、宗務庁長官が最高首長と会見した際に、知られるところとなった。以前のような攻撃はなく、むしろ彼らは和解を望んでいる。しかし、『ヌール』の諸書に味方する力強い諸潮流が、インシャーアッラー、その狼狽を、慕情をもって公式に刊行することへと変えるであろう。また、我執の強い多くの者たちは、自らの著作を広めるために、妬みの性情から、『ヌール』の諸書が世に出ることに賛成しないのである。
+
+== 2077 (tekrar; ÇEVRİLMEYECEK) Aziz, sıddık kardeşlerim!
+   → 親愛なる、誠実なる兄弟たちよ！
+
+== 2078 (tekrar; ÇEVRİLMEYECEK) Evvelâ:
+   → 第一に、
+
+@@ 2079
+Medreset-üz Zehra'nın yirmi derslerini ve hediyesini aldım. Ona mukabil, Dâr-ül Hikmet'te vazife-i ilmiyede iken tayinatım olan, elime verilen ve o zaman tab'ettiğim risalelerin masrafından fazla kalan ve onunla hacca gitmek niyet ettiğim ve yirmi-otuz seneye yakın bir zamanda benim ihtiyat erzakım bulunan doksan banknot ki, nazarımda bin banknot kadar kıymeti vardı, Medreset-üz Zehra'nın kudsî derslerine medar olmak için Nur'un ehemmiyetli bir naşiri ve Hâfız Ali'nin (R.H.) çalışkan bir vârisi Hâfız Mustafa (R.H.) ile size gönderdim. Bu yeni derslerin fiatı, aynı Siracünnur ve Sikke-i Gaybiye gibi benim hakkımda yedi buçuk lira olsun. Çünki ben, çoklara hediye vermeğe mecbur oluyorum. Bununla beraber, herbir ders ve nüshayı Medreset-üz Zehra'nın erkânlarından bin hediye hükmünde kabul ediyorum.
+
+== 2080 (tekrar; ÇEVRİLMEYECEK) Sâniyen:
+   → 第二に、
+
+@@ 2081
+Risale-i Nur, hacılarla hariç âlem-i İslâm'a yayılıyor, kendi kendini lâyık ellere yetiştiriyor. Ve Şam'a el yazısı ile gönderdiğimiz Asâ-yı Musa ve Zülfikar'ı, heyet-i ilmiye onbeş gün tedkik etmiş, tam takdir etmelerine alâmet olarak demişler: "Biz, bunu mecmualar halinde kısım kısım tab'edelim. Hem bunu birden tab'etmeğe çok para lâzım. Hem bunu şimdi birden arabîye tercüme etmek uzun zaman lâzım; imkân olmuyor." Onun için, oradaki eski talebem ve yeni gönderdiğim şakird, kitabı onların elinden kurtarmağa çalışmışlar ki, para kazanmak için tab'etmesinler. O kardeşlerim, kendi ellerinde müştaklara okutturuyorlar. Halbuki ben, tab'etmek için iznim yoktu. Şimdi zamanı değil. Hem arabîye çevirmek, ⟦P257⟧ Mısır ülemasının iştirakiyle ehemmiyetli ve yüksek bir heyet-i ilmiye lâzım. Her ne ise, acele edilmiş.
+~~ BENZER tarihce:03060
+~~ KAYNAK FARKLARI (benzer → bu): “yazısıyla” → “yazısı ile”
+~~ bu birimde ortak kısım: “Risale-i Nur, hacılarla hariç âlem-i … birden tab'etmeğe çok para lâzım.”; benzer metinde ortak kısım: “Risale-i Nur, hacılarla hariç âlem-i … birden tab'etmeğe çok para lâzım.”
+~~ MEVCUT ÇEVİRİSİ: 第三に。『リサーレイ・ヌール』は、巡礼者たちによって国外のイスラーム世界へと広がり、自らを、それにふさわしい手へと届けている。また、われらが手書きの写本でダマスカスに送った『ムーサーの杖』と『ズルフィカール』とを、学者たちの会が十五日にわたって精査し、その価値を十分に認めたしるしとして、こう言った。「われらは、これを幾つかの集成にして、一部分ずつ印刷しよう。これを一度に印刷するには、多額の金が要る」と。
+
+== 2082 (tekrar; ÇEVRİLMEYECEK) Sâlisen:
+   → 第三に、
+
+@@ 2083
+Harice göndermek için İstanbul'a gönderdiğimiz bir kısım nüshalar daha gönderilmemesinin sebebi, hacca gitmek için pek çoklar rağbet göstermediklerinden ve "hududa fazla dikkat ediliyor ve bir bahane ile çevriliyor" diye elinde olan emanet bulunan, hacca gidecek olan zât, bize yazmış ki: "Bunu posta ile doğrudan doğruya Mekke-i Mükerreme'de Mehmed Ali Mâlikî, Vaziye Mahalle-i Şamiye adresiyle gönderilsin" diye münasib görmüş; onu, bahane ile hududdan çevrilmemek için beraber götürmemiş. Çok da isabet olmuş. Çünki benim ve Nur şakirdlerinin namına şimdi bu mecmuaları göndermek, herhalde inkişafa başlayan İslâm birlik fikri ve ittihad-ı İslâm siyaseti, Risale-i Nur'u kendine bir kuvvet, bir âlet yapmağa çalışacaktı ve bizleri siyaset-i İslâmiyeye bakmağa mecbur edecekti. Halbuki Risale-i Nur'un mesleğindeki sırr-ı ihlas; iman, Kur'an hakikatlarından başka hiçbir şeye âlet, tâbi' olmadığı...
+
+@@ 2084
+Hem müşterileri aramak değil, belki müşteriler hakikî ihtiyacını hissedip ve yarasının tedavisi için Risale-i Nur'u aramasının lüzumu... Halbuki gönderilecek o mübarek merkezler, şimdilik Nurlara hakikî ihtiyacını değil, belki âlem-i İslâm'ın hayat-ı dünyasına ait cihetleri düşünmeğe mecbur olması...
+
+@@ 2085
+Hem Nur mesleğinde benlik ve gösteriş, bir nevi şöhretperestlik merdud olduğundan, bu enaniyet zamanında insanlara kendini satmağa çalışmak ve beğendirmek, bir anda Nur şakirdleri böyle büyük bir imtiyaz gibi bu eserlerle meşhur mevkilere kendilerini göstermek bir nevi gösteriş olması cihetiyle, Kader-i İlahî Nur şakirdlerini tam ihlasın muhafazası için şimdilik müsaade etmiyor.
+
+== 2086 (tekrar; ÇEVRİLMEYECEK) Râbian:
+   → 第四に、
+
+@@ 2087
+Kahraman ve sadakatta hiç sarsılmadan ve kardeşiyle, masum evlâdlarıyla ve az zamanda pek çok kıymetdar hizmet eden Süleyman Rüşdü'nün dünyada, âhirette Cenab-ı Hak onu manevî ve maddî ticaretinde daima onu ihsanına mazhar eylesin, âmîn!
+
+== 2088 (tekrar; ÇEVRİLMEYECEK) Hâmisen:
+   → 第五に、
+
+@@ 2089
+"Hüve Nüktesi" pek ince, gerçi çok mücmel ve muhtasar olmuş, fakat herkes ondan pek kuvvetli bir nur-u imanî hissedebilir diye size gönderildi. Fakat o nüktenin âhirlerinde "Her zerre, cezbedarane hal diliyle ⟦A1: لَٓا اِلٰهَ اِلَّا هُوَ ٭ قُلْ هُوَ اللّٰهُ اَحَدٌ⟧ [Meali: "Ondan başka ibâdete lâyık hiçbir ilâh yoktur." Bakara Sûresi, 2:255. "De ki: O Allah birdir." İhlâs Sûresi, 112:1.] deyip gezer" cümlesine, "hal diliyle ve mezkûr hakikatın şehadeti ve ⟦P258⟧ lisanıyla" kelimeleri ilâve edilecek. Bu "Hüve Nüktesi" ile Yirmidokuzuncu Mektub'un Beşinci Kısmı olan ⟦A2: اَللّٰهُ نُورُ السَّمٰوَاتِ⟧ [Meali: "Allah göklerin ve yerin nûrudur." Nur Sûresi, 24:35.] âyeti münasebetiyle bir seyahat-i hayaliye ve yine Yirmidokuzuncu Mektub'un Birinci Kısmında yalnız "Nun-u Na'büdü" kapısıyla cemaat sırrını gösteren seyahat-ı hayaliye dahi beraber Sikke-i Gaybiye'nin âhirine veyahut münasib gördüğünüz yere konulsun. Eğer "İnayat" Sikke-i Gaybiye'ye konulmamış ise, onun da bir hülâsasını dercedilmesini size havale ediyorum.
+
+== 2091 (tekrar; ÇEVRİLMEYECEK) Aziz, sıddık kardeşlerim!
+   → 親愛なる、誠実なる兄弟たちよ！
+
+@@ 2092
+Mesmuatıma nazaran, Şemsi ve isimlerini söylemeyi münasib bulmadığımız müellifler, Zülfikar'dan ve sair Risale-i Nur'dan bazı kısımları kendi namlarına neşretmelerine razıyım ve helâl ediyorum ve memnun olurum. Onlar da Nur'un şakirdleridirler, bu surette Nurları neşrederler. Yirmi seneden beri çoklar, hattâ büyük hocalar, eserlerinde ve müellifler de Nur'un mes'elelerinden çoklarını almışlar ve alıyorlar. Hattâ değil böyle dost zâtları, belki resmî makamları bulunan ve eserler yazan ve Nurların intişarlarına taraftar olmayan ve eserleri revaç bulmak niyetiyle Nurun neşrine mani' olanları dahi helâl ediyoruz. Çünki onların men'leri başka bir tarzda ve daha faideli intişarına ve fütuhatına vesile oluyorlar. Ben hal-i hazıra bakmadığım için bilemiyorum. İstemeyerek işittim ki: Eser yazan ve Nur'dan çalan resmî büyük zâtlar diyorlar: "Risale-i Nur'u okuyabilirsiniz, başkasına vermeyiniz." Güya Nurlar onların eserlerini setrettirecek. Halbuki Nurlar, o eserlerdeki hakikatları tasdik eder, onlara kuvvet ve revaç verir. İnşâallah bir zaman onlar resmen neşrine mecbur olacaklar. Fakat İzmir'li hâkimin dediği gibi, "Risale-i Nur gizlenmiyor ve başka kitablara benzemiyor ve temellük edilmiyor, nerede bulunursa bulunsun, ben Nur'dan gelmişim" der.
+
+@@ 2093
+Hem Risale-i Nur'un sekiz senedir en mühim parçaları İstanbul'a gidiyordu ve kemal-i şevkle müellifler okuyorlardı. Esasen Risale-i Nur ise; ona şakird olmak şartıyla, herkesin kendi malı gibidir.
+
+@@ 2094
+Isparta'dan hacca giden ve benim bedelime dahi manen haccetmeyi va'deden o mübarek kardeşlerimizi, has şakirdler dairesinde bütün manevî kazançlarımıza hissedar etmeğe karar verdik. Cenab-ı Hak onları iki cihanda mes'ud eylesin, âmîn!
+
+@@ 2095
+Medreset-üz Zehra'nın bana gönderdiği bu defaki Asâ-yı Musa fiatından kalan altmış banknotu yakında göndereceğim.
+
+@@ 2096
+Hem Nur Ticarethanesini tebrik ediyorum. İnşâallah, yakın zamanda muhaberemiz Nur Ticarethanesi sahibi vasıtasıyla olacak. Umuma birer birer selâm.
+
+== 2098 (tekrar; ÇEVRİLMEYECEK) Aziz, sıddık kardeşlerim!
+   → 親愛なる、誠実なる兄弟たちよ！
+
+== 2099 (tekrar; ÇEVRİLMEYECEK) Evvelâ:
+   → 第一に、
+
+@@ 2100
+"Rehber"den yüz tanesini naşirlerinden elli banknota aldım ve kendi Asâ-yı Musa nüshalarımdan sattığımdan onlara verdim. Bana son gönderdiğiniz Asâ-yı Musa fiatından borcum kalan altmış banknotun yerine size gönderdim. Yirmi-otuz tanesi Medreset-üz Zehra'nın dâhilinde ve mütebâkisi Denizli, Milas, Burdur, Antalya, Aydın, İzmir gibi yerlere tensib ettiğiniz mikdarda gönderirsiniz. Asıl bunun ehemmiyetli hakikî fiatı, alan adam hiç olmazsa on adama okutmaktır. Çünki nüshaları azdır.
+
+== 2101 (tekrar; ÇEVRİLMEYECEK) Sâniyen:
+   → 第二に、
+
+@@ 2102
+Mahkemedeki müdafaatınızı beğendim, güzeldir. Teşrin yirmiikiye te'hiri de hayırlıdır. Zâten onların elindeki kısmı, resmî adamların bir cihette hisseleridir, okusunlar. Okumasalar da yakınlarında dairelerinde bulunması ve onlar vazifeten onların hakaikıyla mücmelen meşgul olması, manevî ders alıyorlar. Hiç merak etmeyiniz, Nurların inkişafı ve fütuhatı gittikçe ziyadeleşiyor, resmî adamların çoklarını içine alıyor. Resmî memurlara bir merak düşmüş, arıyorlar; buldukları vakit tokadını yedikleri halde elini öpüyorlar.
+
+== 2103 (tekrar; ÇEVRİLMEYECEK) Sâlisen:
+   → 第三に、
+
+@@ 2104
+Küçük Isparta'nın kahramanlarından küçük İbrahim'le Sâlih'in mektubları, beni fevkalâde mesrur eyledi, bin bârekâllah. O iki kardeşimiz, o havalideki ehemmiyetli kardeşlerimizi ziyaret edip sıhhat ve selâmetlerini yazdıkları gibi, Karadeniz sahillerinde Ordu, Sinop, Gerze, Ayancık, Bartın, Zonguldak gibi yerler Nurlarla münevver olduklarını ve İstanbul'un Üsküdar tarafından Nurcu vaiz hocalar Nur'a çalıştıklarını ve Gerze'den mühim bir tüccar ve gayet Nurlara müştak ve Nurlara tam çalışmağa azmeden ⟦P260⟧ bir yeni kardeşimizin güzel mektubunu aldık. İbrahim'le Sâlih'i ve o zâtı çok selâmımızla beraber tebrik ediyoruz, muvaffakıyetlerine dua ediyoruz.
+
+== 2105 (tekrar; ÇEVRİLMEYECEK) Râbian:
+   → 第四に、
+
+@@ 2106
+Alamescid imamı faal kardeşimiz İbrahim Edhem'in kendi sisteminde tam Nurcu olarak bulduğu vaiz Ali Şentürk'ün ve vaiz Osman Nuri'nin samimî ve fedakârane ve Nur hizmetinde azimkârane mektublarında arzu ettikleri tarzda has şakirdler dairesinde kabul olmuşlar. Cenab-ı Hak onları muvaffak eylesin, âmîn! Ali Şentürk'ün mektubunda ismi bulunan müfti-i belde Ali Rıza'ya pek çok selâm edip Ali Rıza namındaki çok ehemmiyetli kardeşlerimizin içinde Nur dairesine girdiğini ve çoklara hüsn-ü misal olacağını tebliğ ediniz. Umuma binler selâm.
+
+@@ 2108
+Mu'cizeli Kur'anımızdan Sure-i Rahman tevafukat-ı latifesi içinde bulunan cüz ile, güzel tevafuklu bir cüz'ü İstanbul'da matbaacı Aziz'e göstermek için göndermiştik; o da çok beğenmiş, söz vermiş ki: "Ne vakit isterseniz, bunu da Hizb-i Kur'aniye ve Hizb-i Nuriye gibi fotoğrafla tab'edeceğim. Hindistan'a bir milyon Kur'anı göndermeğe söz verdiğimden, bu mu'cizatlı Kur'anı da içinde onlara göndermek güzel olur." Cenab-ı Hak, inşâallah Nurcuları muvaffak eder.
+
+@@ 2110
+Sikke-i Gaybiye'nin fiatı olarak elli Rehber'i naşirlerinden parasını verdim, aldım, size gönderiyorum. Hem o mübarek mecmuanın bir mübarek fiatı olarak, bana hizmet eden ve şimdilik pek lüzumu bulunmayan ve başkalarına da vermek istemediğim iki tencere ve onbeş sene giydiğim pamuklu entari ve gayet mübarek bir kitaba mukabil, bir çaydanlık ve yirmidört seneden beri traşa hizmet eden bir ustura ve çok zamandan beri bana hizmet eden bir çarşaf, hazır Kılınç Ali'nin pederiyle Ahmed Rasih'in tahmin ve tensibiyle, dokuz lira tencere, dokuz lira da çaydanlık, dokuz lira traş bıçağı, pamuklu entari ve çarşaf ile iki el havlusu ve bir iç donu ile bir pamuklu gömlek fiatı yekûnü 125 lira tahmin edilmiştir. Hazır olan zâtlar bu kıymeti takdir ettiler; ben, daha az fiat verdim; bu fiat çoktur derim. Umuma selâm.
+
+== 2112 (tekrar; ÇEVRİLMEYECEK) Aziz, sıddık kardeşlerimiz!
+   → 親愛なる、誠実なる兄弟たちよ！
+
+== 2113 (tekrar; ÇEVRİLMEYECEK) Evvelâ:
+   → 第一に、
+
+@@ 2114
+Leyali-i aşerenizi tebrik ile beraber, size Nur'un iki kerametini beyan ediyoruz. Şöyle ki: Bu sıralarda çok cihetlerde, hususan makine ile Nurların inkişafatı, gizli düşman zındıkları şaşırttı. Cüz'î, fakat elîm bir tarzda bir plân ile, çok evhama ve iftiralara medar olabilir bir hâdiseyi, bir bîçare muhakemesiz bir adamın vasıtasıyla yaptırdılar ki, burada Nur'un en mühim ve vazifesi en ehemmiyetli bir şakirdini, tam hanesinin yanında dört gülle ile, o bîçare adam yaralanıyor. Doktor "Yüzde yüz ölecektir" diyor. O mecruhun tarafında dava edecek, resmî, gayr-ı resmî çok adamlar varken ve yüzde doksan o ehemmiyetli şakirde isnad etmek ve o vesile ile hanesindeki bütün Nur Risalelerini ve mektublarını taharri bahanesiyle elde etmek yüzde doksan ihtimali varken ve o vasıta ile beni ve Nurcuları alâkadar etmek ve o masum şakirdi de acib iftiralarla lekedar etmek, esbablar olduğu halde, ⟦A1: فَاِنَّكَ مَحْرُوسٌ بِعَيْنِ الْعِنَايَةِ⟧ [Meali: Sen inayet altında gözetilip korunanlardansın.] sırrıyla yine inayet-i İlahiye imdada yetişti. O adam tam yüzünden dört gülle ile yakından vurulduğu halde ölmedi. Ve hârika bir surette hiçbir şahid bulunmadı. Hiçbir emare bulunmadı. O vurulan adam, ne mahkemeye, ne babasına, ne kardeşlerine, kim vurduğunu ısrar ettikleri halde söylemedi, yani söylettirilmedi. Eğer söylese idi, habbeyi kubbe yapan münafıklar, acib iftiralar edeceklerdi. Cenab-ı Hak, ihsan ve keremiyle Nurları ve Nurcuları himaye edip, o hâdise ve o bombanın patlaması bize zarar vermedi.
+
+@@ 2115
+Kat'î kanaatımız gelmiş ki, bu bir keramet-i Nuriyedir. Hem o adam Nurların bir parçasını okuduğu cihetiyle, onun kerametiyle hayatını kurtardığı gibi, ondan aldığı cüz'î bir ders-i hakikat hissiyle, o elîm vaziyetinde ve inadcı tabiatında, yine Nurlara zarar gelmemek için susturuldu. Ne mahkemeye, ne akrabasına söylettirilmedi. Fakat benim yanıma bir defa geldiği ve istikamete söz verdiği halde yanlış hareket ettiği için tokat yedi. Hattâ ittihama maruz olabilir şakirdin de, kemal-i sadakat ve ihlas içinde bazı lâkaydlıkları yüzünden bir şefkat tokadı yediğini anladık.
+
+@@ 2117
+"Hüve Nüktesi"nin âhirinde bu parça yazılacak
+
+## Sonraki bağlam (çevrilmeyecek)
+Gördüm ki; âlem-i misal, nihayetsiz fotoğraflar ve herbir fotoğraf, hadsiz hâdisat-ı dünyeviyeyi aynı zamanda hiç karıştırmayarak alıyor. Binler dünya kadar büyük ve geniş bir sinema-i uhreviye ve fâniyatın fâni ve zâil hallerini ve vaziyetlerini ve geçici hayatlarının meyvelerini sermedî temaşagâhl
+سُبْحَانَكَ لَا عِلْمَ لَنَٓا اِلَّا مَا عَلَّمْتَنَٓا اِنَّكَ اَنْتَ الْعَل۪يمُ الْحَك۪يمُ [Meali: "Seni her türlü noksandan tenzih ederiz. Senin bize öğrettiğinden başka bilgimiz yoktur. Muhakkak ki Sen, ilmi ve hikmeti herşeyi kuşatan Alîm-i Hakîmsin." Bakara Sûresi, 2:32.]

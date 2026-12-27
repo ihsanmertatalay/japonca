@@ -1,0 +1,202 @@
+# PARÇA uhuvvet_001 — Uhuvvet Risalesi (sayfa 4–48)
+
+## Terimler (bu parçada geçenler; bağlayıcı)
+hafiz → 守護し給う御方  ※Allah'ın ismi Hafîz; hâfız (şahıs): クルアーン暗誦者; unvan 「ハーフズ・アリ」
+kemal → 完全性  ※kemal-i intizam: 完全なる秩序; kemalât: 諸々の完成・完全性
+rahmet → 慈悲
+sure → 章  ※sure adı §7
+hadis → ハディース
+ummet → 共同体（ウンマ）
+iman → 信仰（イーマーン）  ※parantez yalnız ilk geçişte
+hakikat → 真理  ※bir şeyin iç yüzü manasında 真実相・実相
+fasik → 背徳者
+ihlas → 至誠（イフラース）
+giybet → 陰口（ギーバ）
+uhuvvet → 同胞愛
+muhabbet → 愛
+avam → 一般の人々
+havas → 選ばれた人々
+risale → 論考
+sua → 光線  ※Yedinci Şua: 第七の光線
+uhuvvet risalesi → 『同胞愛の論考』
+hizmet → 奉仕
+hafiz ali → ハーフズ・アリ
+hakki → ハック
+efendi → エフェンディ
+isparta → ウスパルタ
+islamkoy → イスラームキョイ
+sam → ダマスカス
+kadir → 全能なる御方  ※Kadîr; Leyle-i Kadir ayrıdır
+hak → 真理・権利・正当  ※bağlama göre; ihkak-ı hak 権利の実現
+hisset → 吝嗇
+elif → アリフ
+tefani → タファーニー（相互の滅却）
+tesrik i mesai → 協働
+tesanud → 連帯
+fazilet → 徳
+munavi feyzul kadir → ムナーウィー『ファイドゥル・カディール』
+acluni kesful hafa → アジュルーニー『カシュフル・ハファー』
+rica → 希望  ※İhtiyarlar Risalesi bölümü
+el acluni kesful hafa → アジュルーニー『カシュフル・ハファー』
+el munavi feyzul kadir → ムナーウィー『ファイドゥル・カディール』
+maslahat → 福利
+tarafgirlik → 党派心
+tesadum u efkar → 考えの衝突
+fasik i mutecahir → 公然たる背徳者
+rakib → 見守り給う御方（ラキーブ）  ※ism-i İlahî
+fazl → 恵み
+suret → 様相  ※Onuncu Söz'deki On İki Suret
+ukul → 諸々の知性体（ウクール）  ※felsefî akıllar
+teshir → 従えること  ※fiil-i İlahî
+nazar → まなざし（ナザル）
+nasir → 刊行者
+tehaluf → 相違（タハールフ）  ※tevafuk mukabili
+ali efendi → アリ・エフェンディ
+taksim ul amal → 分業
+sekva → 『訴え（シェクヴァー）』  ※eser
+
+## Önceki bağlam (çevrilmeyecek)
+
+
+## BİRİMLER
+
+@@ 1 [başlık]
+UHUVVET RİSALESİ
+
+== 2 (tekrar; ÇEVRİLMEYECEK) Müellifi
+   → 著者
+
+== 3 (tekrar; ÇEVRİLMEYECEK) Bedîüzzaman Said Nursî
+   → ベディウッザマン・サイード・ヌルスィー
+
+== (… arada 51 tekrar birimi daha …)
+
+== 55 (tekrar; ÇEVRİLMEYECEK) BEŞİNCİ VECİH:
+   → 第五の側面
+
+== 56 (tekrar; ÇEVRİLMEYECEK) Hayat-ı içtimaiyece, inad ve tarafgirlik, gayet muzır olduğunu beyan eder.
+   → 社会生活において、強情と党派心とがきわめて有害であることを説き明かす。
+
+@@ 57
+Eğer denilse: Hadîste ⟦A1: اِخْتِلَافُ اُمَّت۪ى رَحْمَةٌ⟧ [Meali: "Ümmetimin ihtilâfı rahmettir." el-Aclûnî, Keşfü'l-Hafâ, 1:64; el-Münâvî, Feyzü'l-Kadîr, 1:210-212] denilmiş. İhtilaf ise, tarafgirliği iktiza ediyor. Hem tarafgirlik marazı; mazlum avamı, zalim havassın şerrinden kurtarıyor. Çünki bir kasabanın ve bir köyün havassı ittifak etseler, mazlum avamı ezerler. Tarafgirlik olsa, mazlum bir tarafa iltica eder, kendisini kurtarır. Hem tesadüm-ü efkârdan ve tehalüf-ü ukûlden hakikat tamamıyla tezahür eder.
+~~ BENZER mektubat:02169
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “Hadîste ⟨Arapça⟩ denilmiş. İhtilaf ise, … ukûlden hakikat tamamıyla tezahür eder.”
+~~ MEVCUT ÇEVİRİSİ: ハディースに、⟨Arapça⟩［「わが共同体（ウンマ）の相違は、慈悲である」（アジュルーニー『カシュフル・ハファー』1:64；ムナーウィー『ファイドゥル・カディール』1:210-212）］と言われている。相違は、党派心を必然とするではないか。また、党派心という病は、虐げられた一般の人々を、不義なる有力者たちの悪から救っている。なぜなら、ある町やある村の有力者たちが一致するならば、虐げられた一般の人々を押しつぶしてしまうからである。党派心があれば、虐げられた者は一方の側に逃げ込み、自らを救うことができる。また、考えの衝突と、理性の相違とから、真理はあますところなく現れ出るではないか。
+
+@@ 58
+Elcevab: Birinci suale deriz ki:
+
+== 59 (tekrar; ÇEVRİLMEYECEK) Hadîsteki ihtilaf ise, müsbet ihtilaftır. Yani: Herbiri kendi mesleğinin tamir ve revacına sa'yeder. Başkasının tahrib ve ibtaline değil, belki tekmil ve ıslahı…
+
+== 60 (tekrar; ÇEVRİLMEYECEK) İkinci suale deriz ki:
+   → 第二の問いに対しては、こう言おう。
+
+== (… arada 62 tekrar birimi daha …)
+
+== 125 (tekrar; ÇEVRİLMEYECEK) Gıybet odur ki: Gıybet edilen adam hazır olsa idi ve işitse idi, kerahet edip darılacaktı. Eğer doğru dese, zâten gıybettir. Eğer yalan dese; hem gıybet, hem if…
+   → 陰口とは、次のようなものである。すなわち、陰口を言われた人が、もしその場にいて、それを聞いたならば、嫌悪し、気を悪くしたであろうこと、これである。もし真実を言ったのであれば、それこそがまさに陰口である。もし偽りを言ったのであれば、陰口である…
+
+== 126 (tekrar; ÇEVRİLMEYECEK) Gıybet, mahsus birkaç maddede caiz olabilir:
+   → 陰口は、特定のいくつかの場合においては、許され得る。
+
+@@ 127
+Birisi: Şekva suretinde bir vazifedar adama der, tâ yardım edip o münkeri, o kabahati ondan izale etsin ve hakkını ondan alsın.
+~~ BENZER mektubat:02240
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “Şekva suretinde bir vazifedar adama … etsin ve hakkını ondan alsın.”
+~~ MEVCUT ÇEVİRİSİ: 苦情を訴えるという形で、職責ある人に告げる場合である。それは、その人の助力によって、その悪事、その過ちを当人から取り除き、自分の権利を当人から取り戻してもらうためである。
+
+@@ 128
+Birisi de: Bir adam onunla teşrik-i mesaî etmek ister. Senin ile meşveret eder. Sen de sırf maslahat için garazsız olarak, meşveretin hakkını eda etmek için desen: "Onun ile teşrik-i mesaî etme. Çünki zarar göreceksin."
+~~ BENZER mektubat:02242
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “Bir adam onunla teşrik-i mesaî … mesaî etme. Çünki zarar göreceksin."”
+~~ MEVCUT ÇEVİRİSİ: ある人が、その当人と仕事を共にしようとして、あなたに相談する。あなたもまた、私心なく、ただひたすら益のために、相談に対する務めを果たそうとして、「彼と仕事を共にしてはならない。害を被ることになるからだ」と言う場合である。
+
+@@ 129
+Birisi de: Maksadı, tahkir ve teşhir değil; belki maksadı, tarif ve tanıttırmak için dese: "O topal ve serseri adam filan yere gitti."
+~~ BENZER mektubat:02244
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “Maksadı, tahkir ve teşhir değil; … serseri adam filan yere gitti."”
+~~ MEVCUT ÇEVİRİSİ: 目的が、侮辱することや晒し者にすることではなく、ただ、どの人かを示し、知らせることにあって、「あの足の悪い、放浪の男は、どこそこへ行った」と言う場合である。
+
+@@ 130
+Birisi de: O gıybet edilen adam fâsık-ı mütecahirdir. Yani fenalıktan sıkılmıyor, belki işlediği seyyiatla iftihar ediyor; zulmü ile telezzüz ediyor, sıkılmayarak aşikâre bir surette işliyor.
+~~ BENZER mektubat:02246
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “O gıybet edilen adam fâsık-ı … sıkılmayarak aşikâre bir surette işliyor.”
+~~ MEVCUT ÇEVİRİSİ: その陰口を言われる人が、公然たる背徳者である場合である。すなわち、悪事を恥じず、それどころか、自らの犯した悪行を誇り、その不正に快楽を覚え、恥じることもなく、あからさまに行う者である。
+
+== 131 (tekrar; ÇEVRİLMEYECEK) İşte bu mahsus maddelerde garazsız ve sırf hak ve maslahat için gıybet caiz olabilir. Yoksa gıybet, nasıl ateş odunu yer bitirir; gıybet dahi a'mal-i sâlihayı y…
+   → まさにこれらの特定の場合においては、私心なく、ただ正しさと益とのためにのみ、陰口は許され得る。さもなければ、火が薪を食い尽くすように、陰口もまた、善行を食い尽くしてしまうのである。
+
+== 132 (tekrar; ÇEVRİLMEYECEK) Eğer gıybet etti veyahut isteyerek dinledi; o vakit اَللّٰهُمَّ اغْفِرْلَنَا وَ لِمَنِ اغْتَبْنَاهُ  demeli, sonra gıybet edilen adama ne vakit rast gelse, "Ben…
+   → もし陰口を言ったなら、あるいは自ら望んでそれを聞いたなら、そのときは、اَللّٰهُمَّ اغْفِرْلَنَا وَ لِمَنِ اغْتَبْنَاهُ［「アッラーよ、われらと、われらが陰口を言ったその人とを、赦し給え」（スユー…
+
+== 133 (tekrar; ÇEVRİLMEYECEK) اَلْبَاقِى هُوَ الْبَاقِى 
+   → اَلْبَاق۪ى هُوَ الْبَاق۪ى［永続なる御方、ただかれのみが永続し給う］
+
+== 134 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+@@ 136 [başlık]
+Bu parça çok kıymetlidir
+
+== 137 (tekrar; ÇEVRİLMEYECEK) Birinci Nükte:
+   → 第一の機微
+
+== 138 (tekrar; ÇEVRİLMEYECEK) Cenab-ı Hak kemal-i kereminden ve merhametinden ve adaletinden, iyilik içinde muaccel bir mükâfat ve fenalıklar içinde muaccel bir mücazat dercetmiştir. Hasenat…
+
+== (… arada 22 tekrar birimi daha …)
+
+== 164 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+== 166 (tekrar; ÇEVRİLMEYECEK) Uhuvvet için bir düsturu beyan edeceğim ki; o düsturu cidden nazara almalısınız. Hayat, vahdet ve ittihadın neticesidir. İmtizackârane ittihad gittiği vakit, ma…
+   → 同胞愛のために、一つの規範を説き明かそう。あなたがたは、その規範を真剣に心に留めねばならない。生とは、一つであることと結び合うこととの結果である。和して溶け合う結合が失われる時、精神的な生もまた失われる。
+
+@@ 167
+⟦A1: وَ لَا تَنَازَعُوا فَتَفْشَلُوا وَ تَذْهَبَ ر۪يحُكُمْ⟧ [Meali: "İhtilâfa düşmeyin; sonra cesaretiniz kırılır, kuvvetiniz de elden gider." Enfâl Sûresi, 8:46.] işaret ettiği gibi, tesanüd bozulsa cemaatın tadı kaçar. Bilirsiniz ki; üç elif ayrı ayrı yazılsa kıymeti üçtür. Tesanüd-ü adedî ile yazılsa, yüzonbir kıymetinde olduğu gibi.. sizin gibi üç-dört hâdim-i hak, ayrı ayrı ve taksim-ül a'mal olmamak cihetiyle, üç-dört adam kadardır. Eğer hakikî bir uhuvvetle, birbirinin faziletleriyle iftihar edecek bir tesanüdle, birbirinin aynı olmak derecede bir tefani sırrıyla hareket etseler; o dört adam, dörtyüz adam kuvvetinin kıymetindedirler.
+~~ BENZER tarihce:01376
+~~ KAYNAK FARKLARI (benzer → bu): “hareket etseler, kuvvetleri” → “”
+~~ MEVCUT ÇEVİRİSİ: ⟨Arapça⟩［「互いに争ってはならない。さもなくば、あなたがたは気力を失い、あなたがたの力は去ってしまうであろう」（戦利品章8:46）］と示唆されているとおり、連帯が崩れれば、集団の味わいは失われる。あなたがたも知るとおり、三つのアリフ［訳注：アリフはアラビア文字の第一字で、縦一本の線で書かれ、数字の1と同じ形をしている。］は、別々に書かれれば、その値は三である。数の連帯をもって並べて書かれれば、百十一の値となる。それと同じように、あなたがたのような真理の奉仕者が三、四人、別々に、分業もなされないままに動くならば、その力は三、四人分にすぎない。もし、真の同胞愛をもって、互いの徳を誇りとするほどの連帯をもって、互いがまったく同じ一人となるほどのタファーニー（相互の滅却）の秘義によって動くならば、その四人は、四百人の力に匹敵する値をもつのである。
+
+@@ 168
+Sizler koca Isparta değil, belki büyük bir memleketi tenvir edecek elektriklerin makinistleri hükmündesiniz. Makinenin çarkları birbirine muavenete mecburdur. Birbirini kıskanmak değil, belki bilakis birbirinin fazla kuvvetinden memnun olurlar. Şuurlu farzettiğimiz bir çark, daha kuvvetli bir çarkı görse memnun olur. Çünki vazifesini tahfif ediyor. Hak ve hakikatın, Kur'an ve imanın hizmeti olan büyük bir hazine-i âliyeyi omuzlarında taşıyan zâtlar, kuvvetli ⟦P45⟧ omuzlar altına girdikçe iftihar eder, minnetdar olur, şükreder. Sakın birbirinize tenkid kapısını açmayınız. Tenkid edilecek, kardeşlerinizden hariç dairede çok var. Ben nasıl sizin meziyetinizle iftihar ediyorum, o meziyetlerden ben mahrum kaldıkça, sizde bulunduğundan memnun oluyorum, kendimindir telakki ediyorum. Siz de üstadınızın nazarıyla birbirinize bakmalısınız. Âdeta her biriniz ötekinin faziletlerine naşir olunuz. Kardeşlerimizden İslâmköy'lü Hâfız Ali Efendi, kendine rakib olacak diğer bir kardeşimiz hakkında gösterdiği hiss-i uhuvveti çok kıymetdar gördüğüm için size beyan ediyorum:
+~~ BENZER barla:01066
+~~ KAYNAK FARKLARI (benzer → bu): “Hem” → “”; “şeyler,” → “”; “dairelerde” → “dairede”
+~~ bu birimde ortak kısım: “değil, belki büyük bir memleketi … gördüğüm için size beyan ediyorum:”; benzer metinde ortak kısım: “değil, belki büyük bir memleketi … gördüğüm için size beyan ediyorum:”
+~~ MEVCUT ÇEVİRİSİ: あなたがたは、広大なるウスパルタはおろか、大いなる一国をも照らすであろう電灯の、その機関士たちに等しい。機械の歯車は、互いに助け合わざるをえない。また、互いを嫉むどころか、むしろその反対に、互いの勝った力を喜ぶ。意識あるものと仮定した一つの歯車は、より強い歯車を見れば、喜ぶ。それが自らの務めを軽くしてくれるからである。真理と真実、クルアーンと信仰への奉仕という、大いなる崇高な宝を肩に担う方々は、力強い肩がその下に入るたびに、それを誇り、恩義を感じ、感謝を捧げる。ゆめゆめ、互いに対して批判の扉を開いてはならない。批判すべきものは、⟦P125⟧あなたがたの兄弟の外にある諸々の領域に、いくらでもある。私が、あなたがたの美質を誇りとし、私自身がそれらの美質に恵まれぬままであればあるほど、それがあなたがたのうちにあることを喜び、それを私自身のものと見なしているのと同じように、あなたがたもまた、あなたがたの師のまなざしをもって、互いを見なければならない。あたかも、あなたがたの一人ひとりが、互いの徳を広める者となるがよい。われらの兄弟の一人、イスラームキョイのハーフズ・アリ・エフェンディが、自らの競い手となるであろうもう一人の兄弟に対して示した同胞愛の思いを、私はきわめて価値あるものと見たので、それをあなたがたに語ろう。
+
+@@ 169
+O zât yanıma geldi; ötekinin hattı, kendisinin hattından iyi olduğunu söyledim. O daha çok hizmet eder, dedim. Baktım ki; Hâfız Ali kemal-i samimiyet ve ihlas ile, onun tefevvuku ile iftihar etti, telezzüz eyledi. Hem üstadının nazar-ı muhabbetini celbettiği için memnun oldu. Onun kalbine dikkat ettim; gösteriş değil, samimî olduğunu hissettim. Cenab-ı Hakk'a şükrettim ki, kardeşlerim içinde bu âlî hissi taşıyanlar var. İnşâallah bu his büyük hizmet görecek. Elhamdülillah yavaş yavaş o his bu civarımızdaki kardeşlere sirayet ediyor.
+~~ BENZER barla:01067
+~~ KAYNAK FARKLARI (benzer → bu): “Allah'a” → “Hakk'a”
+~~ benzer metinde ortak kısım: “O zât yanıma geldi; ötekinin … bu civarımızdaki kardeşlere sirayet ediyor.”
+~~ MEVCUT ÇEVİRİSİ: かの人が、私のもとに来た。私は、もう一人の筆跡のほうが彼の筆跡よりも優れていると言い、「あの人は、より多くの奉仕をする」と言った。見ると、ハーフズ・アリは、この上ない真心と至誠とをもって、相手がまさっていることを誇りとし、それを喜び味わっていた。しかも、相手が自分の師の愛のまなざしを引きつけたことを、嬉しく思っていた。私は彼の心に注意を向け、それが見せかけではなく、真心からのものであることを感じ取った。わが兄弟たちのうちに、この高き思いを抱く者たちがいることを、私は至高なるアッラーに感謝した。インシャーアッラー、この思いは大いなる奉仕をなすであろう。アルハムドゥリッラー（称讃はアッラーに属す）、その思いは、少しずつ、この近隣の兄弟たちに伝わりつつある。小さな戯れ話を、一つ。
+
+== 171 (tekrar; ÇEVRİLMEYECEK) بِاسْمِهِ سُبْحَانَهُ 
+   → بِاسْمِهِ سُبْحَانَهُ［あらゆる欠如から超絶し給うアッラーの御名によって］
+
+== 172 (tekrar; ÇEVRİLMEYECEK) Aziz, sıddık kardeşlerim!
+   → 親愛なる、誠実なる兄弟たちよ！
+
+== (… arada 5 tekrar birimi daha …)
+
+== 179 (tekrar; ÇEVRİLMEYECEK) Bizler imkân dairesinde bütün kuvvetimizle Lem'a-i İhlas'ın düsturlarını ve hakikî ihlasın sırrını mabeynimizde ve birbirimize karşı istimal etmek, vücub derece…
+   → 可能なかぎり、全力を挙げて、『至誠の閃光』の規範と真の至誠の秘義とを、われらのあいだで、また互いに対して用いることは、われらにとって、もはや義務の段階に達した。私が確かに知らされたところによれば、この三か月来、ここにいる腹心の兄弟たちを、流…
+
+== 180 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+@@ 182
+Kardeşlerimden rica ederim ki:
+
+== 183 (tekrar; ÇEVRİLMEYECEK) Sıkıntı veya ruh darlığından veya titizlikten veya nefis ve şeytanın desiselerine kapılmaktan veya şuursuzluktan, arkadaşlardan sudûr eden fena ve çirkin sözler…
+
+== 184 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+## Sonraki bağlam (çevrilmeyecek)
+

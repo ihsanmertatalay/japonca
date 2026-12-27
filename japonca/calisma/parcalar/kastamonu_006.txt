@@ -1,0 +1,760 @@
+# PARÇA kastamonu_006 — Kastamonu Lâhikası (sayfa 82–98)
+
+## Terimler (bu parçada geçenler; bağlayıcı)
+cenab i hak → 至高なるアッラー  ※Cenab-ı Hak(k)
+cenab i erhamurrahimin → 慈悲する者のうち最も慈悲深き御方
+rahman → 慈悲あまねく御方（ラフマーン）
+erhamurrahimin → 慈悲する者のうち最も慈悲深き御方
+hafiz → 守護し給う御方  ※Allah'ın ismi Hafîz; hâfız (şahıs): クルアーン暗誦者; unvan 「ハーフズ・アリ」
+kemal → 完全性  ※kemal-i intizam: 完全なる秩序; kemalât: 諸々の完成・完全性
+rahmet i ilahiye → アッラーの慈悲
+hikmet → 叡智  ※felsefe/tabiî ilim manasında 哲学・学問; "hikmet-i beşeriye" 人間の哲学
+inayet i ilahiye → アッラーの御恩顧
+inayet → 恩顧
+ihsan → 恵与  ※tasavvuf bağlamında 善美（イフサーン）
+lutuf → 恩恵
+rahmet → 慈悲
+sefkat → 慈愛
+kesb → 獲得（カスブ）
+kur an i mu ciz → 奇跡の語りなるクルアーン  ※Kur'an-ı Mu'ciz-ül Beyan
+kuran i azimussan → いと偉大なるクルアーン
+furkan → 識別の書（フルカーン）
+mucizat i ahmediye → アフマド（彼に祝福と平安あれ）の奇跡  ※(A.S.M.) kaynakta yoksa dua ibaresini ekleme
+mucize → 奇跡  ※mu'cizat 諸奇跡
+ayet → 御言葉（アーヤ）  ※Kur'an âyeti; kevnî delil manasında 徴; sayı verirken 節
+ayat → 御言葉・徴
+sure → 章  ※sure adı §7
+ilham → 霊感（イルハーム）
+peygamber → 預言者
+sahs i manevi → 精神的共同人格  ※bir şahıs hakkında 霊的人格
+mirac → 昇天（ミウラージュ）
+hadis → ハディース
+sunnet i seniye → 至高なるスンナ
+sunnet → スンナ
+muctehid → 法解釈者（ムジュタヒド）
+kebair → 大罪
+takva → 敬畏（タクワー）
+hac → 巡礼（ハッジ）
+ramazan i serif → 尊きラマダーン月
+ramazan → ラマダーン月
+leyle i kadir → 御稜威の夜（ライラトゥル・カドル）
+leyle i mirac → 昇天の夜
+leyle i berat → 赦免の夜（ベラートの夜）
+leyle i regaib → 希求の夜（ラガーイブの夜）
+suhur u selase → 聖なる三か月
+hatme → 通誦（ハトム）
+dua → 祈願  ※du'a
+istigfar → 赦しを請うこと（イスティグファール）
+teslim → 帰順  ※silah/evrak teslimi vb. ise bağlama göre
+tesbih → 讃美（タスビーフ）  ※alet ise 数珠
+fikir → 思索・考え
+sukur → 感謝
+ubudiyet → しもべとしての務め（ウブーディーヤ）
+ibadet → 崇拝行為（イバーダ）
+iman → 信仰（イーマーン）  ※parantez yalnız ilk geçişte
+hakikat → 真理  ※bir şeyin iç yüzü manasında 真実相・実相
+kiyamet → 終末（キヤーマ）  ※kıyamet günü 復活の日
+mahser → 召集の場（マフシャル）
+berzah → 中間界（バルザフ）
+ahiret → 来世
+saadet i ebediye → 永遠の幸福
+cennet → 楽園  ※cennet-i a'lâ 至高の楽園, Firdevs フィルダウス
+huri → フーリー（楽園の乙女）
+melaike → 天使
+gayb → 不可視（ガイブ）  ※gaybî 不可視界よりの
+dunya → 現世  ※yerküre/âlem manasında 世界
+baki → 永続する
+ebedi → 永遠の
+kainat → 万有  ※bağlama göre 宇宙
+alem → 世界
+mana yi isari → 示唆的意味
+yakin → 確信  ※mekân/zaman yakınlığına dikkat
+kalb → 心  ※organ ise 心臓
+ruh → 魂  ※霊魂; "Ruh-ul Kudüs" 聖なる霊
+akil → 理性
+sirr i → 秘義  ※latife olarak sır: 秘奥（スィッル）
+mahiyet → 本質
+ihlas → 至誠（イフラース）
+sidk → 誠実
+siddik → 誠実なる  ※(R.A.) lakabı: スィッディーク
+muhabbet → 愛
+husn u zan → 好意的な見方
+hamiyet → 義侠心  ※hamiyet-i milliye 民族への義侠心, -diniye 宗教への義侠心
+musibet → 災厄
+sabir → 忍耐
+kanaat → 足るを知ること  ※kanaat-ı kat'iye ise 確信
+sevab → 報奨
+gunah → 罪
+nev i beser → 人類
+tarikat → タリーカ（スーフィー教団の道）
+ehl i tarikat → タリーカの徒
+velayet → 聖者性（ワラーヤ）
+veli → 聖者（ワリー）  ※evliya 聖者たち
+kutub → 極（クトゥブ）  ※kutb-u a'zam 最大の極
+gavs i azam → 最大の救援者（ガウス・アーザム）  ※Abdülkadir Geylanî
+gavs → 救援者（ガウス）
+keramet → 聖者の奇瑞（カラーマ）
+keramet i aleviye → アリーの奇瑞
+mursid → 導師（ムルシド）
+murid → 弟子（ムリード）
+naksi → ナクシュバンディー  ※şah-ı nakşibend シャー・ナクシュバンド
+cifir → ジフル（文字の数秘学）
+ihbar i gaybi → 不可視事の告知
+ehl i iman → 信仰の徒
+alem i islam → イスラーム世界
+risale i nur → 『リサーレイ・ヌール』  ※kitap külliyatı; 『』ile
+nurlar → 『ヌール』の諸書  ※Risale-i Nur kasdediliyorsa; değilse 光
+nur talebe → ヌールの学徒
+risale → 論考
+risaleler → 諸論考
+ustad → 師  ※hitapta わが師よ／師; Üstadımız われらの師
+soz → 言葉  ※Yirminci Söz: 第二十の言葉
+mektub → 書簡  ※Yirminci Mektub: 第二十の書簡; sıradan mektup: 手紙
+lem alar → 『閃光集』
+lem a → 閃光  ※Otuzuncu Lem'a: 第三十の閃光
+sua → 光線  ※Yedinci Şua: 第七の光線
+lahika → 補遺書簡（ラーヒカ）
+zerre → 微粒子
+tesettur risalesi → 『ヒジャーブの論考』  ※tesettür: ヒジャーブ（身を覆うこと）
+munazarat → 『対論』
+sunuhat → 『閃き』
+lemaat → 『閃耀（レメアート）』
+mucizat i kuraniye → 『クルアーンの奇跡』  ※Yirmibeşinci Söz
+hizb ul ekber → 『ヒズブル・エクベル』
+virdi azam → 日課の唱念（ウィルド）
+hizmet i imaniye → 信仰への奉仕
+hizmet → 奉仕
+husrev → フスレヴ
+hulusi → フルースィ
+sabri → サブリ
+refet → レフェト
+rusdu → リュシュデュ
+suleyman → スレイマン  ※peygamber/Kanuni: スライマーン／スレイマン1世
+hafiz ali → ハーフズ・アリ
+kucuk ali → 小アリ
+tahiri → ターヒリ
+lutfi → リュトフィ
+bayram → バイラム  ※dinî bayram: 祭り（イード）
+nazif → ナーズィフ
+salahaddin → サラーハッディン  ※tarihî kumandan: サラーフッディーン
+abdurrahman → アブドゥルラフマン
+molla → モッラー
+hilmi → ヒルミ
+emin → エミン
+hoca → 師（ホジャ）
+seyh → シェイフ  ※Arap/klasik: シャイフ
+bey → ベイ
+pasa → パシャ
+mevlana → マウラーナー  ※Rumî
+osman → ウスマーン  ※sahabe; Türk şahıs オスマン
+hasan → ハサン
+huseyin → フサイン  ※Türk şahıs: ヒュセイン
+ismail → イスマーイール  ※Türk şahıs: イスマイル
+isparta → ウスパルタ
+barla → バルラ
+kastamonu → カスタモヌ
+atabey → アタベイ
+kuleonu → クレオニュ
+islamkoy → イスラームキョイ
+sav koyu → サヴァ
+sam → ダマスカス
+harb i umumi → 世界大戦  ※Birinci: 第一次世界大戦
+istibdad → 専制
+medeniyet → 文明
+kure i arz → 地球
+alim → 全知なる御方  ※Alîm; âlim/ülema (şahıs): 学者
+kadir → 全能なる御方  ※Kadîr; Leyle-i Kadir ayrıdır
+latif → 精妙なる御方  ※Allah'ın ismi Latîf; sıfat ise 麗しい・精妙な
+hak → 真理・権利・正当  ※bağlama göre; ihkak-ı hak 権利の実現
+bereket → 祝福（バラカ）
+sefaatci → 執り成し手
+mazhar → 顕れの場
+ziya → 光輝  ※nur'dan ayrı
+defter i amal → 行いの記録簿
+kesret → 多
+hazine i rahmet → 慈悲の宝庫
+meslek → 道筋  ※velayet mesleği
+mucahede → 奮闘（ムジャーハダ）
+lillahilhamd → リッラーヒル・ハムド（称讃はアッラーにこそ属す）
+himmet → 霊的な助力（ヒンマ）  ※Gavs'ın himmeti
+abdullah cavus → アブドゥッラー・チャヴシュ
+futuhat → 勝利の開け
+sadaka → 施し（サダカ）
+zekai → ゼキャーイ
+dustur → 規範
+istirak i amal → 行いの共有
+tesanud → 連帯
+mimsiz medeniyet → 「ミームの字を欠いた文明」
+isar → イーサール（他者を己に優先させること）
+tevfik → 御助け（タウフィーク）
+uluvv u himmet → 志の高さ
+ahiret hemsirelerim → 来世の姉妹たち
+tesettur → ヒジャーブ（身を覆うこと）
+mahrem → 婚姻の禁じられた近親者（マフラム）  ※akraba
+hamiyet i islamiye → イスラームの義侠心
+hayr ul halef → 良き後継者
+sadik → サードゥク  ※şahıs
+mertebe → 位階  ※Lem'a-i Arabiye
+kull → 全体（クッル）
+kulli → 普遍なるもの（クッリー）
+istirak → 主権の分かち合い  ※hâkimiyette
+fikra → 小節（第六の小節）  ※Yirminci Mektub, İkinci Makam
+iftar → 日没の断食明け（イフタール）
+dirhem → ディルハム
+asire → 極微の瞬間（アーシラ）
+feyz → 霊的な恵み（ファイズ）
+suhuf → 書巻（スフフ）
+aziz → 威力並びなき御方（アズィーズ）  ※esmâ
+kelime → 句（第一の句…第十一の句）  ※Yirminci Mektub'un onbir kelimesi
+kuddise sirruhu → クッディサ・スィッルフ（その秘奥が聖められんことを）
+sahsiyet → 人格
+sahur → 夜明け前の食事（サフール）
+muvaffakiyet → （授けられた）成功
+tasdik → 真実と認めること（タスディーク）  ※tasavvur mukabili
+niyaz → 懇願（ニヤーズ）
+sohbet → 同伴（ソフバ）のもたらす特質  ※hâssa-i sohbet
+munasebet → 結びつき  ※kelimeler/harfler arası
+tasavvur → 表象（タサウウル）  ※ilim mertebesi
+mucahid → 奮闘者（ムジャーヒド）
+niyet → 意図（ニーヤ）
+nokta → 『ヌクタ（点）』  ※risale adı
+minber → 説教壇（ミンバル）
+menba → 源泉  ※Birinci Menba'
+edyan i semaviye → 天啓の諸宗教
+rakib → 見守り給う御方（ラキーブ）  ※ism-i İlahî
+makam → 語りの場  ※belâgat
+fazl → 恵み
+emanet → 信託  ※Ahzâb 72
+gayret → 峻厳さ（ガイラ）  ※İlahî izzet ve gayret
+gul u muhammedi → ムハンマド（彼に祝福と平安あれ）の薔薇  ※A.S.M.
+imtisal → 命令への服従
+suret → 様相  ※Onuncu Söz'deki On İki Suret
+zulcenaheyn → 両翼を備えた
+teravih → タラーウィーフの礼拝
+meyve → 『果実の論考』  ※Risalesi
+tahayyul → 想像
+mukellef → 責務を課された者（ムカッラフ）
+hasene → 善（ハサナ）  ※sevab birimi
+selamet → 健全さ  ※kelâmda
+medar → 根拠  ※Birinci Medar
+lillah → リッラー（アッラーのために）
+kafi → すべてを満ち足らわせ給う御方  ※esmâ
+istiyak → 慕情
+hutbe → 説教（フトバ）
+ihata → 包括性
+tedbir → 差配すること  ※fiil-i İlahî
+nazar → まなざし（ナザル）
+rehber → 『青年の導き』  ※Gençlik Rehberi
+haber → 述語（ハバル）  ※nahiv
+nasir → 刊行者
+meshudat → 目の当たりにしたところ  ※ehl-i keşfin
+basiret → 心眼（バスィーラ）
+terakki → 上昇  ※belâgat, tedelli zıddı
+esas → 事件番号  ※numarası
+saltanat → 王権（の実質）  ※mana-yı saltanat
+perde i gayb → 不可視の帳
+icazet → 免許（イジャーザ）
+sirr i inna atayna → 「インナー・アアタイナー（まことに、われらは授けた）」の秘義
+asim → アースム  ※Binbaşı Âsım Bey
+cubbe → 長衣（ジュッバ）
+feyzi → フェイズィ
+tokat → 平手打ち  ※manevî
+hizb → 一区分（ヒズブ）  ※Kur'an bölümü
+tetimme → 補足  ※müdafaat
+sahib → 持ち主なる御方（サーヒブ）  ※ism-i İlahî
+molla abdullah → モッラー・アブドゥッラー
+hazret i ziyaeddin → 貴きズィヤーエッディン
+tahir → ターヒル  ※Nur talebesi
+nuriye → ヌーリイェ
+zahir → 外に顕れたる御方  ※isim
+mubarekler → 「祝福された者たち」  ※heyeti
+katib osman → 書記オスマン
+istihrac i cifri → ジフルによって導き出した事柄
+haci hafiz → ハジュ・ハーフズ
+savm i visal → 連続の断食（サウム・アルウィサール）
+muhallebi → ムハッレビ（乳と米粉の菓子）
+asiye → アースィイェ（・ハヌム）  ※Hanım
+buyuk ali → 大アリ
+semavi tokat → 天よりの平手打ち
+hafiz ahmed → ハーフズ・アフメト
+muhammed → ムハンメト  ※Türk şahıs, Nur talebesi
+nur fabrikasi → 光（ヌール）の工場
+abdullah → アブドゥッラー  ※Türk şahıs
+sefaat → 執り成し（シャファーア）
+kucuk lutfu → 小リュトフィ（キュチュク・リュトフィ）
+mustafa hulusi → ムスタファ・フルースィ
+huccet i katia → 決定的な明証
+nusha → 護符  ※muska
+kars → カルス
+nuri → ヌーリ  ※hizmetkâr
+zulum → 不義
+refet bey → レフェト・ベイ
+evvel → 最初の御方（アウワル）  ※ism-i İlahî
+
+## Önceki bağlam (çevrilmeyecek)
+اَلسَّلَامُ عَلَيْكُمْ وَ رَحْمَةُ اللّٰهِ وَ بَرَكَاتُهُ بِعَدَدِ حُرُوفَاتِ الْقُرْاٰنِ
+Aziz kardeşlerim ve sıddık arkadaşlarım!
+Var olunuz, bahtiyar olunuz! Sizin pek ciddî sa'y ü gayretiniz hem burada, hem başka yerlerde şevk u gayreti uyandırıyor. Cenab-ı Hakk'a hadsiz şükür olsun ki, gittikçe Risale-i Nur'un fütuhatı ziyadeleşiyor. Ehl-i iman yaralarını hissedip, ilâçlarını ondan buluyorlar.
+
+## BİRİMLER
+
+@@ 615
+Hâfız Ali'nin mektubunda yazdığı iki âyetin işaretine dikkat ettik. Bizler dahi Nur fabrikasının sahibi gibi, çok mesrur ve müferrah olduk. Fakat Risale-i Nur'a bir işaret-i gaybiyle haber veren otuzüç aded âyât ⟦A1: شَهِدَ اللّٰهُ⟧ [Meali: "Allah şahitlik etmiştir." Âl-i İmrân Sûresi, 3:18.] âyetiyle hitam bulduğundan, bu yeni iki âyetin müstakil bir surette işaretlerine kapı açılmadı. Hem otuzüç âyetten hangisinin tetimmesi olacak şimdilik bilinmedi. Yalnız bu kadar anlaşıldı ki, ⟦A2: بِاَيْد۪ى سَفَرَةٍ ٭ كِرَامٍ بَرَرَةٍ⟧ [Meali: "Şeref ve kıymetleri pek yüksek olanların ve Allaha itaatlilerin eliyle ulaştırılmıştır." Abese Sûresi, 80:15-16.] fıkrası Risale-i
+
+@@ 616
+Nur'un naşir ve kâtiblerine mana-yı işarî ile bakıyor. Hem ⟦A1: يَتْلوُا صُحُفًا مُطَهَّرَةً ٭ ف۪يهَا كُتُبٌ قَيِّمَةٌ⟧ [Meali: "Hatâdan ve şüpheden ter temiz olan sayfaları okuyor. O sayfalarda dos doğru yazılı hükümler vardır." Beyyine Sûresi, 98:2-3.] fıkrası dahi, Risale-i Nur'un eczalarına ve suhuflarına ve kitablarına mana-yı işariyle bakıyor. Fakat cifir hesabıyla, bin üçyüz altmış (1360) küsurdan sonra bu parlak vaziyeti gösterecekler diye icmalen fehmettik.
+
+@@ 617
+Gül fabrikasının bizlere parlak bir Gül-ü Muhammedî (A.S.M.) bahçesini hediye edecekti. Onu, bütün ruh-u canımızla bekliyoruz.
+
+@@ 618
+Bu zamanda lillahilhamd sünnet-i seniye dairesinde kemal-i imanı kazanan Risale-i Nur şakirdleri evliyaların, mürşidlerin nazar-ı dikkatini celbedecek vaziyeti aldığından; her zamanda bulunan hakikî mürşidler, her halde bu zamanda Risale-i Nur şakirdlerine müşteri olurlar. Birisini elde etse, yirmi mürid kadar kıymet verirler.
+~~ BENZER stgayb:00286
+~~ KAYNAK FARKLARI (benzer → bu): “Risalet-ün” → “Risale-i”; “etseler,” → “etse,”
+~~ bu birimde ortak kısım: “sünnet-i seniye dairesinde kemal-i imanı … yirmi mürid kadar kıymet verirler.”; benzer metinde ortak kısım: “sünnet-i seniye dairesinde kemal-i imanı … yirmi mürid kadar kıymet verirler.”
+~~ MEVCUT ÇEVİRİSİ: リッラーヒル・ハムド（称讃はアッラーにこそ属す）、この時代に、至高なるスンナの輪の中で信仰の完全性を得た『リサーレイ・ヌール』の学徒たちは、聖者たち、導師たちの注目を引くほどの位置を占めるに至った。それゆえ、いつの時代にも存在する真の導師たちは、この時代にあっては必ずや、『リサーレトゥン・ヌール』の学徒たちの求め手となる。その一人を得たならば、二十人の弟子（ムリード）ほどにも値打ちを認めるであろう。
+
+@@ 619
+Hem zevkli ve cazibedar velayet tereşşuhatı karşısında Risale-i Nur'un hizmetindeki meşakkat, mücahede, külfet bulunduğundan, Feyzi'ye hitaben beyan edilen hakikat o tarafa da faidesi olur diye leffen size gönderildi.
+
+== 620 (sonra çevrilecek, ATLA) Umum kardeşlerime birer birer selâm ediyorum.…
+
+@@ 621
+Feyzi kardeşim!
+
+@@ 622
+Sen, Isparta Vilayetindeki kahramanlara benzemek istiyorsan tam onlar gibi olmalısın. Hapishanede -Allah rahmet eylesin- mühim bir şeyh ve mürşid ve cazibedar bir Nakşî evliyasından bir zât, dört ay mütemadiyen Risale-i Nur'un elli-altmış şakirdleri içinde celbkârane sohbet ettiği halde, yalnız bir tek şakirdi muvakkaten kendine çekebildi. Mütebâkisi, o cazibedar şeyhe karşı müstağni kaldılar. Risale-i Nur'un yüksek, kıymetdar hizmet-i imaniyesi onlara kâfi olarak kanaat veriyordu. O şakirdlerin gayet keskin kalb basireti şöyle bir hakikatı anlamış ki: Risale-i Nur'la hizmet ise, imanı kurtarıyor; tarîkat ve şeyhlik ise, velayet mertebeleri kazandırıyor. Bir adamın imanını kurtarmak ise, on mü'mini velayet derecesine çıkarmaktan daha mühim ve daha sevablıdır. Çünki iman, saadet-i ebediyeyi kazandırdığı için bir mü'mine, küre-i arz kadar bir saltanat-ı bâkiyeyi temin eder. Velayet ise, mü'minin Cennetini genişlettirir, parlattırır. Bir adamı sultan yapmak, on neferi paşa yapmaktan ⟦P84⟧ ne kadar yüksek ise, bir adamın imanını kurtarmak, on adamı veli yapmaktan daha sevablı bir hizmettir.
+~~ BENZER stgayb:00284
+~~ KAYNAK FARKLARI (benzer → bu): “istiyorsun,” → “istiyorsan”; “Eskişehir Hapishanesinde” → “Hapishanede”; “etsin-” → “eylesin-”; “şeyh-i” → “şeyh ve”; “Risalet-ün” → “Risale-i”; “ve” → “”; “onların içlerinde” → “”; “Risalet-ün” → “Risale-i”; “Risalet-ün Nur'a” → “Risale-i Nur'la”; “eden, imanını” → “ise, imanı”; “” → “ise,”
+~~ bu birimde ortak kısım: “Sen, Isparta Vilayetindeki kahramanlara benzemek … on adamı veli yapmaktan daha”; benzer metinde ortak kısım: “sen, Isparta Vilayetindeki kahramanlara benzemek … on adamı veli yapmaktan daha”
+~~ MEVCUT ÇEVİRİSİ: あなたは、ウスパルタ県の英雄たちに似たいと望むのであるから、まったく彼らのようにならねばならない。エスキシェヒルの獄中に――アッラーが慈悲を垂れ給わんことを――重要な導師（ムルシド）たるシェイフにして、人を惹きつけるナクシュバンディーの聖者（ワリー）たちの一人である人物がいて、四か月のあいだ絶えず、『リサーレトゥン・ヌール』の五、六十人の学徒たちの中で、引き寄せるように彼らと語り合っていたにもかかわらず、一時的に自分のほうへ引き寄せることができたのは、ただ一人の学徒だけであった。残りの者たちは、その人を惹きつけるシェイフに対して、何も求めるところがなかった。『リサーレトゥン・ヌール』の高く貴重な信仰への奉仕が、彼らには十分なものとして、心を満ち足らせていたのである。その学徒たちの、きわめて鋭い心の洞察は、次のような真理を悟っていた。すなわち、『リサーレトゥン・ヌール』に奉仕する者は、自らの信仰を救う。一方、タリーカ（スーフィー教団の道）とシェイフの道とは、聖者性（ワラーヤ）の諸位階を得させる。一人の人間の信仰を救うことは、十人の信仰者を聖者性の段階に引き上げることよりも、さらに重要であり、さらに報奨が大きい。なぜなら、信仰は永遠の幸福を得させるがゆえに、一人の信仰者に、地球ほどもある永続する王権を保証するからである。一方、聖者性は、信仰者の楽園を広げさせ、輝かせる。一人の人間を王とすることが、十人の兵卒をパシャとすることよりもはるかに高いのと同じだけ、一人の人間の信仰を救うことは、十人の人間を聖者とすることよりも、さらに報奨が大きい。
+
+@@ 623
+İşte bu dakik sırrı, senin Isparta'lı kardeşlerin bir kısmının akılları görmese de umumunun keskin kalbleri görmüş ki; benim gibi bîçare, günahkâr bir adamın arkadaşlığını evliyalara, belki de eğer bulunsaydı, müçtehidlere dahi tercih ettiler. Bu hakikata binaen, bu şehre bir kutub, bir gavs-ı a'zam gelse, seni on günde velayet derecesine çıkaracağım dese, sen Risale-i Nur'u bırakıp onun yanına gitsen, Isparta kahramanlarına arkadaş olamazsın.
+~~ BENZER tarihce:01804
+~~ KAYNAK FARKLARI (benzer → bu): “kardeşlerinin” → “kardeşlerin”; “bir” → “”; “” → “belki de”
+~~ MEVCUT ÇEVİRİSİ: まさにこの精妙な秘義を、ウスパルタのあなたの兄弟たちのうち、一部の者の理性は見ていないとしても、その全員の鋭い心は見て取った。それゆえ彼らは、私のような哀れな、罪深い一人の男の友であることを、聖者たちよりも、もし存在したならば法解釈者（ムジュタヒド）たちよりもなお、選び取ったのである。この真理に基づいて言えば、もしこの町に、一人の極（クトゥブ）、一人の最大の救援者（ガウス・アーザム）が来て、「あなたを十日のうちに聖者性の段階に引き上げよう」と言ったとして、あなたが『リサーレイ・ヌール』を捨てて彼のもとに行くならば、あなたはウスパルタの英雄たちの友となることはできない。
+~~ BENZER stgayb:00285
+~~ KAYNAK FARKLARI (benzer → bu): “” → “de”; “olsaydı,” → “bulunsaydı,”; “dese:” → “”; “” → “dese,”
+~~ MEVCUT ÇEVİRİSİ: まさにこの精妙な秘義を、ウスパルタのあなたの兄弟たちのうち、一部の者の理性は見ていないとしても、その全員の鋭い心は見て取った。それゆえ彼らは、私のような哀れな、罪深い一人の男の友であることを、聖者たちよりも、いや、もし存在したならば法解釈者（ムジュタヒド）たちよりも、選び取ったのである。この真理に基づいて言えば、もしこの町に、一人の極（クトゥブ）、一人の最大の救援者（ガウス・アーザム）が来て、「あなたを十日のうちに聖者性の段階に引き上げよう」と言ったとして、あなたが『リサーレイ・ヌール』を捨てて彼のもとに行くならば、あなたはウスパルタの英雄たちの友となることはできない。
+
+@@ 625
+⟦A1: بِاسْمِه۪ وَاِنْ مِنْ شَيْءٍ اِلَّا يُسَبِّحُ بِحَمْدِه۪⟧ [Meali: Allahın adıyla. "Hiçbir şey yoktur ki Onu övüp tesbih etmesin." İsrâ Sûresi, 17:44.]
+
+@@ 626
+⟦A1: اَلسَّلَامُ عَلَيْكُمْ وَ رَحْمَةُ اللّٰهِ وَ بَرَكَاتُهُ بِعَدَدِ حَاصِلِ ضَرْبِ حُرُوفِ مَٓا اَرْسَلْتُمْ لَنَا مِنَ الرَّسَٓائِلِ ف۪ى عَاشِرَاتِ دَقَٓائِقِ هٰذِهِ اللَّيْلَةِ الرَّغَائِبِ وَ لَيْلَةِ الْمِعْرَاجِ وَلَيْلَةِ الْبَرَاتِ وَلَيْلَةِ الْقَدْرِ وَ اَعْطَاكُمُ اللّٰهُ بِعَدَدِهَا ثَوَابًا وَحَسَنَاتٍ اٰم۪ينَ⟧ [Meali: Bize, gönderdiğiniz Risale-i Nurların harfleriyle, bu Regaib Kandili, Miraç ve Kadir gecelerinin dakikalarındaki âşirelerin çarpımı adedince Allahın selâmı, rahmeti ve bereketi üzerinize olsun, Cenâb-ı Hak size bir o kadar sevap ve hasene ihsan etsin. Âmin.]
+
+@@ 627
+Aziz ve sıddık kardeşlerim ve fedakâr ve sadık arkadaşlarım!
+
+== 628 (tekrar; ÇEVRİLMEYECEK) Evvelâ:
+   → 第一に、
+
+@@ 629
+Sizin, bu mübarek şuhur-u selâse ve içindeki kıymetdar leyali-i mübarekeleri tebrik ediyoruz. Cenab-ı Hak, herbir geceyi sizin hakkınızda birer Leyle-i Regaib ve Leyle-i Kadir kıymetinde size sevab versin, âmîn.
+
+== 630 (tekrar; ÇEVRİLMEYECEK) Sâniyen:
+   → 第二に、
+
+@@ 631
+Sizin bu defa nurlu hediyelerinizin her harfine mukabil, Cenab-ı Erhamürrâhimîn defter-i a'malinize bin hasene yazsın ve Âsım'ın ruhuna bin rahmet versin, âmîn.
+
+== 632 (tekrar; ÇEVRİLMEYECEK) Sâlisen:
+   → 第三に、
+
+@@ 633
+Kur'an-ı Mu'ciz-ül Beyan'ın ve Risale-i Nur'un hazinelerinin kerametli ve yaldızlı bir anahtarı olan kalem-i Hüsrevî, elhak Mu'cizat-ı Ahmediye'nin (A.S.M.) gizli güzelliğini her göze gayet parlak ve güzel gösteriyor. Cenab-ı Hak bu kalemi, bu hizmette muvaffak ve daim eylesin, âmîn.
+
+@@ 634
+Mübarek Heyeti'nin büyük bir kahramanı Büyük Ali'nin sisteminde Küçük Ali'nin Mu'cizat-ı Kur'aniye'si, Mu'cizat-ı Ahmediye'nin tam mutabık ⟦P85⟧ bir bâki pırlanta tarzında mevki aldı. Erhamürrâhimîn her harfine mukabil yazana on sevab ihsan eylesin, âmîn.
+
+@@ 635
+Mehmed Tahirî, Küçük Lütfü'nün hayr-ul halefi ve Atabey'in kahramanı, bu havaliye nurlu ve güzel hediyeleri çok kıymetdardır. Rahmanürrahîm hazine-i rahmetinden ona ve pederine her harfine ve her kelimeye mukabil rahmet etsin, âmîn.
+
+@@ 636
+Aydınlı Hasan Ulvî'nin kuvvetli kalemi, inşâallah merhum Âsım'ın noksan bıraktığı vazife-i nuriyeyi tekmil edecek ve o güzel kalemle Âsım'ın ve Lütfü'nün ruhlarını şâdedecek. Onun küçük hediyesi, ilerideki kıymetdar hizmetlerini ihsas ederek büyük bir mevki aldı. Allah ondan razı olsun, âmîn.
+
+@@ 637
+Risale-i Nur'un erkân-ı mühimmesinden ve resail içinde sualleriyle ehemmiyetli bir mevki tutan ve onunla beraber manen yaşayan kardeşimiz Re'fet Bey'in mektubuyla ve Gül fabrikasının Gül-ü Muhammedî (A.S.M.) bahçesini yetiştiren Hüsrev'in mektubuna ayrı birer mektubla cevab yazmak isterdim; fakat şimdilik vakit müsaade etmedi.
+
+== 639 (tekrar; ÇEVRİLMEYECEK) Aziz, sıddık kardeşlerim!
+   → 親愛なる、誠実なる兄弟たちよ！
+
+@@ 640
+Sizin mektublarınızdan o kadar mesrur oldum ki, tarif edemem. Hususan Hüsrev'in çok kıymetdar iki mektubunda, Hacı Hâfız'ın köyünde Risale-i Nur'un pek fevkalâde bir surette tevessüü, o iki mektubu nusha gibi ve bir hüccet-i katıa gibi saklayıp, bu havalideki talebelere bir tâziyane-i teşvik olarak gösteriliyor.
+
+@@ 641
+Risale-i Nur, Kur'anın bir mu'cize-i manevîsi olduğu gibi; Hüsrev'in kalemi de, Risale-i Nur'un pek kuvvetli bir kerameti olduğunu buraca her gün tasdik ediyoruz. Hüsrev'in mektubuna karşı uzun mektub yazmak istiyorduk, arzumuza muvaffak olamadık.
+
+@@ 642
+Mübarekler kahramanlarından Küçük Ali'nin mektubu da bana büyük bir ümid verdi. Merhum Abdurrahman'ın elhak tam bir halefi olan kıymetdar ve mübarek büyük kardeşi olan Mustafa Hulusi'nin, Hâfız Ahmed isminde mübarek bir mahdumu, peder ve amucaları sisteminde Risale-i Nur'a hizmet etmesi, yeniden Abdurrahman dünyaya gelmesi kadar beni müferrah etti.
+
+@@ 643
+Aras Atabey'de, eskide Lütfü, Zekâi gibi iki kıymetdar şakirdlerin yerlerini boş bırakmayan, Aras kahramanları olan Tahir ve Abdullah Çavuş'un Risale-i Nur'a hizmetleri, Aras hakkında endişelerimi tamamen izale etti.
+
+@@ 644
+İsmail oğlu Hüseyin'in hastalığı beni müteessir etti. İnşâallah tam bir Lütfü olacak, çok da hizmet edecek. Sizlerin buraya gelen mektublarınız, kısmen tensîkla Lâhika'ya dercediliyor. Size bu defa mahrem Sırr-ı İnna A'tayna'da istihrac-ı gaybîdeki mücmel hakikata dair birden kalbe ihtar edilen bir fıkra ile Tesettür Risalesi'ne haşiye gönderiyoruz. Bu şuhur-u selâse, seksen küsur sene bir ömrü kazandırıyor. Elbette sizler gibi mücahidler, onu kazanmağa çalışacaksınız. Cenab-ı Hak her bir gecesini sizin hakkınızda Leyle-i Mi'rac ve Leyle-i Berat ve Leyle-i Kadir kadar kıymetdar eylesin, âmîn.
+
+@@ 645
+(Ehemmiyetli fakat bir derece mahremdir.)
+
+== 646 (tekrar; ÇEVRİLMEYECEK) Aziz kardeşlerim!
+   → 親愛なるわが兄弟たちよ！
+
+@@ 647
+Mahrem Sırr-ı İnna A'tayna'da cifirle istihracım, aynen Münazarat Risalesi'nde "Bir nur çıkacak ve göreceğiz" diye gaybî müjdeler gibi, ilhamî ve hak bir hakikatı, fikrimle olan tatbikatımda bir kusur vardı. O kusur, beni düşündürüyordu. Münazarat ve Sünuhat gibi risalelerdeki müjde-i nuriye ise, Risale-i Nur tam halletti. Geniş daire-i siyasiye yerine, yüksek bir daire-i nuriye ile o kusuru izale ettiği gibi, İnna A'tayna sırr-ı mahreminde, oniki onüç sene sonra "İslâmiyet'e darbe vuranların başlarında öyle müdhiş bir patlayış olacak ki, kıyamete kadar unutulmayacak" mealindeki istihrac-ı cifrî çok geniş bir dairede olduğu halde, nur müjdesi sırrının aksine olarak dar bir dairede ve hususî bir hükûmette tatbik etmek suretiyle, fikrim o geniş daireyi ihata edemeyerek o hakikatın suretini değiştirmiş. Halbuki o istihracın gösterdiği aynı tarihte, o rejimin müessisi ve başı dünyadan göçtü, darbesini yedi. Ve aynı senede, perde altında bilinmeyen ve küre-i arzın ekserini ve nev'-i beşerin kısm-ı ⟦P87⟧ a'zamını istibdadı altına alan bir müdhiş cereyanın düğümü ve düğmesi ve manen binler başından bir başı ve en müdhişi olan o göçüp giden adam, tokat yediği aynı zamanda, daha sene tamam olmadan, o müdhiş cereyanın bütün başları ve tarafdarları öyle semavî müdhiş tokatlara ve şiddetli fırtınalı musibetlere tutulmaya başladılar; kıyamete kadar azabını çekecekler ve çekiyorlar. Ve edyan-ı semaviyeye ve İslâmiyet'e ettikleri cinayetlerin cezasını, çok geniş bir dairede gördüler ve görüyorlar. Mimsiz medeniyetin pisliği ile dünyayı mülevves ettikleri için, aynı istihracın gösterdiği tarihte, o mimsiz medeniyetin başına da öyle bir semavî tokat indi ki, en karanlık vahşetten daha aşağı indirdi.
+~~ BENZER stgayb:00301
+~~ KAYNAK FARKLARI (benzer → bu): “cifir ile” → “cifirle”; “” → “ve”; “müjdelerdeki” → “müjdeler”; “” → “olan”; “bir zaman” → “”; “nuriyeyi,” → “nuriye ise,”; “” → “tam”; “” → “Geniş”; “mahrem” → “İnna A'tayna”; “İnna A'tayna'da” → “mahreminde,”; “başlarına” → “başlarında”; “” → “müjdesi”; “ekserîsini” → “ekserini”; “” → “binler başından bir”; “müdhiş” → “müdhişi”; “ve” → “”; “ki,” → “”; “semaviye” → “semaviyeye”; “bu istifrağ ve kusması” → “pisliği”; “” → “mimsiz”; “” → “da”; “” → “bir”
+~~ bu birimde ortak kısım: “Sırr-ı İnna A'tayna'da cifirle istihracım, … karanlık vahşetten daha aşağı indirdi.”; benzer metinde ortak kısım: “Sırr-ı İnna A'tayna'da cifir ile … karanlık vahşetten daha aşağı indirdi.”
+~~ MEVCUT ÇEVİRİSİ: 内密のものである「インナー・アアタイナー（まことに、われらは授けた）」の秘義において、ジフル（文字の数秘学）によって私が導き出したことには、ちょうど『対論』の論考において「一つの光が現れるであろう、われらはそれを見るであろう」と述べた不可視（ガイブ）界よりの吉報の場合と同じように、霊感（イルハーム）による真なる一つの真理を、私の考えで当てはめたところに、一つの過ちがあった。その過ちは、一時期、私を考え込ませていた。『対論』や『閃き』のような諸論考にある光の吉報は、『リサーレイ・ヌール』がこれを解き明かした。政治の領域の代わりに、一つの高き光の領域をもって、その過ちを取り除いたのである。それと同様に、内密の「インナー・アアタイナー」の秘義において、十二、三年ののちに「イスラームに打撃を加えた者たちの頭上に、終末（キヤーマ）に至るまで忘れられることのない、恐るべき爆発が起こるであろう」という意味の、ジフルによって導き出した事柄は、きわめて広い領域のことであったのに、光の秘義の場合とは逆に、狭い領域に、特定の一つの政府に当てはめたことによって、私の考えはその広い領域を包み込むことができず、かの真理の姿を変えてしまった。ところが、その導き出しが指し示していた、まさにその時期に、かの体制の創始者にして首領である者が現世を去り、その打撃を受けた。そして同じ年、帳の陰にあって知られることなく、地球の大部分と人類の大半とをその専制の⟦P45⟧もとに置いている、ある恐るべき潮流の、結び目であり、留め具であり、内なる意味においてはその首領でもあって、最も恐るべき者であった、かの去って行った男が平手打ちを受けたのと時を同じくして、まだ一年も経たないうちに、その恐るべき潮流のすべての首領たちと支持者たちとは、天からの恐るべき平手打ちと、激しい嵐のごとき災厄とに捕らえられ始めた。彼らは終末に至るまでその責め苦を受けるであろうし、現に受けている。また、天啓の諸宗教とイスラームとに対して犯した罪行の報いを、きわめて広い領域において受けたし、今も受けている。「ミームの字を欠いた文明」［訳注：トルコ語の「文明（メデニイェト）」から頭の文字ミームを除くと、「卑しさ（デニイェト）」という語になる］がこのように吐き戻し、嘔吐して世界を汚したために、その同じ導き出しが指し示していた時期に、その文明の頭上に天からの平手打ちが下り、最も暗い野蛮よりもさらに低いところへと、それを突き落としたのである。
+
+== 648 (tekrar; ÇEVRİLMEYECEK) Elhasıl:
+   → 要するに
+
+@@ 649
+Sırr-ı İnna A'tayna'da çok geniş bir daire, dar bir dairede tatbik edilmiş. Nur müjdesi ise; dar ve manevî fakat yüksek bir daireyi, geniş ve maddî bir daire suretinde tasvir edilmişti. Cenab-ı Hakk'a yüzbin şükür ediyorum ki; bu iki kusurumu, kuvvetli bir ihtar-ı manevî ile ıslah etti.
+~~ BENZER stgayb:00303
+~~ KAYNAK FARKLARI (benzer → bu): “daireyi,” → “daire,”; “edilmiş.” → “edilmişti.”
+~~ bu birimde ortak kısım: “Sırr-ı İnna A'tayna'da çok geniş … ediyorum ki; bu iki kusurumu,”; benzer metinde ortak kısım: “Sırr-ı İnna A'tayna'da çok geniş … ediyorum ki; bu iki kusurumu,”
+~~ MEVCUT ÇEVİRİSİ: 「インナー・アアタイナー」の秘義においては、きわめて広い領域のことが、狭い領域に当てはめられた。一方、光の吉報においては、狭く、精神的な、しかし高き領域が、広く物質的な領域の姿で描き出された。至高なるアッラーに十万の感謝を捧げる。かれは、この私の二つの過ちを、⟨Arapça⟩［「アッラーは、彼らの諸々の悪行を善行に変え給う」（識別章25:70）］という秘義に与らせてくださったのである。
+
+@@ 650
+⟦A1: يُبَدِّلُ اللّٰهُ سَيِّئَاتِهِمْ حَسَنَاتٍ⟧ [Meali: "Allah onların günahlarını silip yerlerine iyilikler verir." Furkan Sûresi, 25:70.] sırrına mazhar eyledi. Elhamdülillahi biadedi zerrat-il kâinat.
+
+@@ 651
+Aziz kardeşlerim! Sakın bu fıkranın vasıtasıyla o sırr-ı mahremi fâş etmeyin ve o risaleyi de araştırmayın. Yalnız bu fıkrayı zararsız görseniz haslara gösterebilirsiniz.
+
+== 653 (tekrar; ÇEVRİLMEYECEK) Aziz, sıddık kardeşlerim!
+   → 親愛なる、誠実なる兄弟たちよ！
+
+@@ 654
+Bu defaki mektublarınız gelmeden evvel, bir ihtar ile kendi cevabını kerametkârane yazdırmış. Demek, mektub sahiblerinin fevkalâde sadakatları keramet derecesine çıkmış.
+
+@@ 655
+Kardeşlerim, mektublarınızda çok yüksek düşünce ve takdirat, binden bir hisse de benim olsa hadsiz şükrederim. Belki Risale-i Nur'un manevî şahsiyeti ve çok kesretli talebeleri içinde bilmediğimiz gayet yüksek bir makam sahibi bir zâtın tesiratı ve kumandası ⟦P88⟧ hissediliyor. Benim gibi bin derece uzak bir bîçarede tasavvur ediliyor. Hakkım olmadan bana verilen ziyade ehemmiyetiniz inşâallah size zararı olmaz, fakat Risale-i Nur'un hüsn-ü cereyanına zarar ihtimali var. Siz bir hakikatı hissediyorsunuz ve fevkalâde sadakat ve ihlasınız inşâallah hak görür, fakat surette bazan aldanılır. Biz, hizmetle mükellefiz. Neticeleri ve muvaffakıyet, Cenab-ı Hakk'a aittir.
+
+== 657 (tekrar; ÇEVRİLMEYECEK) (Ehemmiyetlidir)
+   → 〔原注：重要である。〕
+
+@@ 658
+Risale-i Nur talebelerinden bir kısım kardeşlerimin benim haddimin çok fevkinde hüsn-ü zanlarını ve ifratlarını ta'dil etmek için ihtar edilen bir muhaveredir.
+~~ BENZER tarihce:01808
+~~ KAYNAK FARKLARI (benzer → bu): “” → “ve ifratlarını”
+~~ MEVCUT ÇEVİRİSİ: 『リサーレイ・ヌール』の学徒のうちの、わが兄弟たちの一部が抱く、私の分をはるかに超えた好意的な見方を正すために、心に注意として与えられた、一つの対話である。
+
+@@ 659
+Bundan kırk-elli sene evvel, büyük kardeşim Molla Abdullah (Rahmetullahi Aleyh) ile bir muhaveremi hikâye ediyorum:
+~~ BENZER tarihce:01809
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “sene evvel, büyük kardeşim Molla … ile bir muhaveremi hikâye ediyorum:”; benzer metinde ortak kısım: “sene evvel, büyük kardeşim Molla … ile bir muhaveremi hikâye ediyorum:”
+~~ MEVCUT ÇEVİRİSİ: 今から四十年前に、わが長兄モッラー・アブドゥッラー（彼にアッラーの慈悲あれ）と交わした、私の一つの対話を物語ろう。
+
+@@ 660
+O merhum kardeşim, evliya-i azîmeden olan Hazret-i Ziyaeddin (Kuddise Sırruhu)nun has müridi idi. Ehl-i tarîkatça, mürşidinin hakkında müfritane muhabbet ve hüsn-ü zan etse de makbul gördükleri için o merhum kardeşim dedi ki: "Hazret-i Ziyaeddin bütün ulûmu biliyor. Kâinatta, kutb-u a'zam gibi her şeye ıttılaı var." Beni, onunla rabtetmek için çok hârika makamlarını beyan etti.
+~~ BENZER tarihce:01810
+~~ KAYNAK FARKLARI (benzer → bu): “” → “olan”; “Ziyaeddin'in” → “Ziyaeddin”; “Sırruhu)” → “Sırruhu)nun”; “” → “çok”
+~~ MEVCUT ÇEVİRİSİ: 亡きわが兄は、偉大なる聖者（ワリー）たちの一人、貴きズィヤーエッディン（その秘奥が聖められんことを）の、選り抜きの弟子（ムリード）であった。タリーカの徒は、自らの導師（ムルシド）について、度を越した愛と好意的な見方とを抱くとしても、それを好ましいことと見なす。それゆえ、亡きわが兄はこう言った。「貴きズィヤーエッディンは、あらゆる学問を知っておられる。万有において、最大の極（クトゥブ）のように、あらゆることに通じておられる」。そして、私をその方に結びつけるために、その驚嘆すべき諸々の位階を述べた。
+
+@@ 661
+Ben de o kardeşime dedim ki:
+
+@@ 662
+"Sen mübalağa ediyorsun. Ben onu görsem, çok mes'elelerde ilzam edebilirim. Hem sen, benim kadar onu hakikî sevmiyorsun. Çünki kâinattaki ulûmları bilir bir kutb-u a'zam suretinde tahayyül ettiğin bir Ziyaeddin'i seversin; yani o ünvan ile bağlısın, muhabbet edersin. Eğer perde-i gayb açılsa ve hakikatı görünse, senin muhabbetin ya zâil olur veyahut dörtte birisine iner. Fakat ben o zât-ı mübareki, senin gibi pek ciddî severim, takdir ederim. Çünki sünnet-i seniye dairesinde, hakikat mesleğinde, ehl-i imana hâlis ve tesirli ve ehemmiyetli bir rehberdir. Şahsî makamı ne olursa olsun, bu hizmeti için ruhumu ona feda ederim. Perde açılsa ve hakikî makamı görünse, değil geri çekilmek, vazgeçmek, muhabbette noksan olmak; bilakis daha ziyade hürmet ve takdir ile bağlanacağım. Demek ben hakikî bir Ziyaeddin'i, sen de hayalî bir Ziyaeddin'i seversin."
+~~ BENZER tarihce:01811
+~~ KAYNAK FARKLARI (benzer → bu): “onu” → “”; “” → “onu”; “onu” → “”; “Ziyaeddin” → “Ziyaeddin'i”; “” → “ve”; “görülse,” → “görünse,”; “görülse,” → “ne olursa olsun, bu hizmeti için ruhumu ona feda ederim. Perde açılsa ve hakikî makamı görünse,”
+~~ benzer metinde ortak kısım: “"Sen mübalağa ediyorsun. Ben onu … de hayalî bir Ziyaeddin'i seversin."”
+~~ MEVCUT ÇEVİRİSİ: 私もまた、その兄に言った。「あなたは誇張している。もし私がその方に会えば、多くの問題において、その方を論破することができるだろう。それに、あなたは、私ほど真にその方を愛してはいない。なぜなら、あなたは、万有におけるあらゆる学問を知る、最大の極の姿において想像した、一人のズィヤーエッディンを愛しているからだ。つまり、その称号によって結びつき、愛しているのだ。もし不可視（ガイブ）の帳が開かれ、その真実相が見えたなら、⟦P290⟧あなたの愛は、消え去るか、さもなければ四分の一に減ってしまうだろう。しかし私は、その祝福された人物を、あなたと同じように、きわめて真剣に愛し、高く評価している。なぜなら、その方は、至高なるスンナの範囲内で、真理の道筋において、信仰の徒にとって、至誠で、影響力のある、重要な導き手だからだ。その方の個人としての位階が見えたとしても、退いたり、離れたり、愛が減ったりするどころか、逆に、さらに大いなる敬意と讃嘆とをもって、私は結びつくだろう。してみれば、私は真のズィヤーエッディンを愛し、あなたは想像上のズィヤーエッディンを愛しているのだ」。
+
+@@ 663
+{(Haşiye): Çünki sen muhabbetini ona pek pahalı satıyorsun. Verdiğin fiatın yüz defa ziyade bir mukabil düşünüyorsun. Halbuki onun hakikî makamının fiatına, en büyük muhabbet de ucuzdur.}
+
+== 664 (tekrar; ÇEVRİLMEYECEK) Benim o kardeşim insaflı ve müdakkik bir âlim olduğu için, benim nokta-i nazarımı kabul edip takdir etti.
+   → この兄は、公正で緻密な学者であったので、私の観点を受け入れ、これを高く評価した。
+
+@@ 665
+Ey Risale-i Nur'un kıymetdar talebeleri ve benden daha bahtiyar ve fedakâr kardeşlerim! Şahsiyetim itibariyle sizin ziyade hüsn-ü zannınız belki size zarar vermez. Fakat sizin gibi hakikatbîn zâtlar vazifeye, hizmete bakıp, o noktada bakmalısınız. Perde açılsa, benim baştan aşağıya kadar kusurat ile âlûde mahiyetim, benden kaçmağa bir vesile olur. Sizi kardeşliğimden kaçırmamak, pişman etmemek için, şahsiyetime karşı haddimin pek fevkinde tasavvur ettiğiniz makamlara irtibatınızı bağlamayınız.
+~~ BENZER tarihce:01813
+~~ KAYNAK FARKLARI (benzer → bu): “kıymetli” → “kıymetdar”; “kusuratla” → “kusurat ile”; “görünse bana acıyacaksınız.” → “benden kaçmağa bir vesile olur.”
+~~ bu birimde ortak kısım: “Ey Risale-i Nur'un kıymetdar talebeleri … vesile olur. Sizi kardeşliğimden kaçırmamak,”; benzer metinde ortak kısım: “Ey Risale-i Nur'un kıymetli talebeleri … bana acıyacaksınız. Sizi kardeşliğimden kaçırmamak”
+~~ MEVCUT ÇEVİRİSİ: 『リサーレイ・ヌール』の貴重な学徒たちよ、私よりも幸いにして、私よりも献身的なるわが兄弟たちよ！　私の人格という点での、あなたがたの過分に好意的な見方は、あるいは、あなたがたに害を与えはしないかもしれない。しかし、あなたがたのように真理を見る人々は、務めと奉仕とに目を向け、その点において見なければならない。もし帳が開かれ、頭の先から足の先まで過ちにまみれた私の本質が見えたなら、あなたがたは私を哀れむことであろう。あなたがたを、私との兄弟の絆から逃げ出させないために、私は自らの過ちを隠しているのである。
+
+@@ 666
+Ben size nisbeten kardeşim, mürşidlik haddim değil. Üstad da değilim, belki ders arkadaşıyım. Ben sizin, kusuratıma karşı şefkatkârane dua ve himmetlerinize muhtacım. Benden himmet beklemeniz değil, bana himmet etmenize istihkakım var. Cenab-ı Hakk'ın ihsan ve keremiyle sizlerle gayet kudsî ve gayet ehemmiyetli ve gayet kıymetdar ve her ehl-i imana menfaatli bir hizmette, taksim-ül mesaî kaidesiyle iştirak etmişiz. Tesanüdümüzden hasıl olan bir şahs-ı manevînin fevkalâde ehemmiyet ve kıymeti ve üstadlığı ve irşadı bize kâfidir.
+
+@@ 667
+Hem madem bu zamanda her şeyin fevkinde hizmet-i imaniye en ehemmiyetli bir vazifedir; hem kemmiyet ise keyfiyete nisbeten ehemmiyeti azdır; hem muvakkat ve mütehavvil siyaset âlemleri ebedî, daimî, sabit hidemat-ı imaniyeye nisbeten ehemmiyetsizdir, mikyas olamaz, medar da olamaz. Risale-i Nur'un talimatı dairesinde ve bizlere bahşettiği hizmet noktasında feyizli makamlara kanaat etmeliyiz. Haddinden fazla fevkalâde hüsn-ü zan ve müfritane âlî makam vermek yerine, fevkalâde sadakat ve sebat ve müfritane irtibat ve ihlas lâzımdır. Onda terakki etmeliyiz.
+
+== 668 (tekrar; ÇEVRİLMEYECEK) اَلْبَاقِى هُوَ الْبَاقِى 
+   → اَلْبَاق۪ى هُوَ الْبَاق۪ى［永続なる御方、ただかれのみが永続し給う］
+
+== 669 (tekrar; ÇEVRİLMEYECEK) Kardeşiniz
+   → あなたがたの兄弟
+
+== 670 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+== 672 (tekrar; ÇEVRİLMEYECEK) Aziz sıddık kardeşlerim!
+   → 親愛なる、誠実なる兄弟たちよ！
+
+@@ 673
+Risale-i Nur'un kahramanı olan Hüsrev'in bu defaki iki hediye-i kudsiyesi ve kerametkârane o iki semavî hediyenin manevî i'cazını gözlere de gösterir bir tarzda bu şuhur-u selâsede bizlere ve bu muhite hediye etmesi, Risale-i Nur nokta-i nazarında mu'cizane bir hizmettir. İnşâallah o Gül fabrikasının kalemi, buraları da bir gülistana çevirecek. Cenab-ı Hak o kalem sahibine, yazdığı her harf-i Kur'an'a mukabil Leyle-i Kadir'deki gibi otuzbin sevab ve rahmet ve hasene versin, âmîn âmîn âmîn.
+
+@@ 674
+Aziz kardeşlerim! Sadakatınızdan tereşşuh eden ve haddimin pek çok fevkinde hüsn-ü zannınıza karşı bundan evvel verdiğim cevabın bir tetimmesi olarak, bu gelecek fıkrayı iki gün evvel yazmıştık. Sizin fevkalâde sadakat ve ulüvv-ü himmetinizden tereşşuh eden bir hafta evvelki mektubunuza karşı hüsn-ü zannınızı bir derece cerheden benim cevabımın hikmeti şudur ki:
+~~ BENZER stgayb:00339
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “Sizin fevkalâde sadakat ve ulüvv-ü … benim cevabımın hikmeti şudur ki:”
+~~ MEVCUT ÇEVİRİSİ: あなたがたの並外れた忠誠と志の高さとから滴り出た、一週間前の手紙に対して、あなたがたの好意的な見方をいくらか⟦P50⟧損なうことになった私の返事の、その訳は次のとおりである。
+
+== 675 (tekrar; ÇEVRİLMEYECEK) Bu zamanda öyle fevkalâde hâkim cereyanlar var ki, herşeyi kendi hesabına aldığı için, farazâ hakikî beklenilen o zât dahi bu zamanda gelse, harekâtını o cereya…
+   → この時代には、きわめて並外れた支配力をもつ諸潮流があって、あらゆるものを自らの勘定に取り込んでしまう。それゆえ、仮に、真に待ち望まれているかの人物がこの時代に来たとしても、自らの行動をそれらの潮流に奪われないために、政治の世界における立場を…
+
+== 676 (tekrar; ÇEVRİLMEYECEK) Hem üç mes'ele var: Biri hayat, biri şeriat, biri imandır. Hakikat noktasında en mühimmi ve en a'zamı, iman mes'elesidir. Fakat şimdiki umumun nazarında ve hal-…
+   → また、三つの問題がある。一つは生活、一つはシャリーア（聖法）、一つは信仰である。真理の観点からすれば、その最も重要にして最も大いなるものは、信仰の問題である。しかし今、すべての人々の眼差しと、世の情勢の迫る必要とにおいては、最も重要な問題は…
+
+@@ 677
+Hem yirmi seneden beri tahribkârane eşedd-i zulüm altında o derece ahlâk bozulmuş ve metanet ve sadakat kaybolmuş ki, ondan belki de yirmiden birisine itimad edilmez. Bu acib hâlâta karşı, çok fevkalâde sebat ve metanet ve sadakat ve hamiyet-i İslâmiye lâzımdır; yoksa akîm kalır ve zarar verir.
+~~ BENZER tarihce:01820
+~~ KAYNAK FARKLARI (benzer → bu): “” → “de”; “” → “çok”
+~~ bu birimde ortak kısım: “Hem yirmi seneden beri tahribkârane … İslâmiye lâzımdır; yoksa akîm kalır”; benzer metinde ortak kısım: “Hem yirmi seneden beri tahribkârane … İslâmiye lâzımdır; yoksa akîm kalır,”
+~~ MEVCUT ÇEVİRİSİ: そのうえ、二十年このかた、破壊をもたらすこの上なく激しい不義のもとで、道徳はそれほどまでに損なわれ、堅忍と忠誠とはそれほどまでに失われたので、十人に一人、いや、おそらく二十人に一人さえ信頼することができない。この驚くべき状況に対しては、並外れた不屈さと、堅忍と、忠誠と、イスラームの義侠心とが必要である。さもなければ、実を結ばずに終わり、害をもたらす。
+~~ BENZER stgayb:00342
+~~ KAYNAK FARKLARI (benzer → bu): “tahribkâr” → “tahribkârane”; “o derece” → “ve”; “” → “de”; “” → “sadakat ve”
+~~ bu birimde ortak kısım: “yirmi seneden beri tahribkârane eşedd-i … İslâmiye lâzımdır; yoksa akîm kalır”; benzer metinde ortak kısım: “yirmi seneden beri tahribkâr eşedd-i … İslâmiye lâzımdır; yoksa akîm kalır,”
+~~ MEVCUT ÇEVİRİSİ: そのうえ、二十年このかた、破壊をもたらすこの上なく激しい不義のもとで、道徳はそれほどまでに損なわれ、堅忍と忠誠とはそれほどまでに失われたので、十人に一人、いや、おそらく二十人に一人さえ信頼することができない。この驚くべき状況に対しては、きわめて並外れた不屈さと、堅忍と、イスラームの義侠心とが必要である。さもなければ、実を結ばずに終わり、害をもたらす。
+
+@@ 678
+Demek en hâlis ve en selâmetli ve en mühim ve en muvaffakıyetli hizmet, Risale-i Nur şakirdlerinin daireleri içindeki kudsî hizmettir. Her ne ise... Bu mes'ele şimdilik bu kadar yeter.
+
+@@ 679
+Umum kardeşlerimize birer birer selâm ve bu eyyam-ı mübarekede dua ederiz. Ve makbul dualarını, gelecek eyyam ve leyali-i mübarekede istiyoruz.
+
+@@ 680
+Elhak, Tahirî'nin de Lemaat hediyesini pek çok kıymetdar gördük. İnşâallah bu havalide ona çok sevab kazandıracak, tam bir Lütfü'dür. Allah muvaffak eylesin.
+
+== 682 (tekrar; ÇEVRİLMEYECEK) Aziz sıddık kardeşlerim!
+   → 親愛なる、誠実なる兄弟たちよ！
+
+== 683 (tekrar; ÇEVRİLMEYECEK) Evvelâ:
+   → 第一に、
+
+@@ 684
+Sizin Leyle-i Berat'ınızı ve gelecek Ramazanınızı tebrik eder ve bu gelecek Leyle-i Kadr'i hakkınızda ve hakkımızda bin aydan daha hayırlı olmasını ve defter-i a'malimize böyle geçmesini Cenab-ı Hak'tan niyaz ediyoruz ve böylece, bayrama kadar ⟦A1: اَللّٰهُمَّ اجْعَلْ لَيْلَةَ قَدْرِنَا ف۪ى هٰذَا الرَّمَضَانَ خَيْرًا مِنْ اَلْفِ شَهْرٍ لَنَا وَ لِطَلَبَةِ الرَّسَٓائِلِ النُّورِ الصَّادِق۪ينَ⟧ [Meali: Allahım! Bu Ramazanda Leyle-i Kadrimizi bize ve sadık Risale-i Nur talebelerine bin aydan daha hayırlı kıl.] duasını etmeye niyet ettik.
+
+@@ 685
+Hem sizin iki mu'cizeli Kur'anı bizlere bu mübarek aylarda göndermeniz, inşâallah o derece medar-ı bereket ve sevab ve hasenat ve fütuhat olacak ki; hakkımızda bu Ramazan'ın herbir günü bir Leyle-i Kadir hükmüne geçeceğini rahmet-i İlahiyeden ümid ederiz.
+
+@@ 686
+Şimdiden biz tedbir ettik ki: İki Kur'an'ı, Risale-i Nur'un buradaki has talebeleri Ramazan-ı Şerif'te, herbiri her günde bir cüz'ünü sizin ile beraber okumak ile, Ramazan'ın her gününde bir hatme-i Kur'aniye olarak, manevî ve çok geniş bir mecliste, Isparta ve Kastamonu'yu ihata eden bir dairede halka tutan Risale-i Nur talebelerinin ve o dairenin merkezinde sizler bulunmak cihetiyle Risale-i Nur şakirdlerinin etrafınızda olarak; Nakşî'de hatme-i hacegân tarzında, fakat çok büyük bir mikyasta Risale-i Nur'un bütün şakirdleri manen hazır ve o dairede bulunuyor niyetiyle, tasavvuru ile okunmak, ⟦P92⟧ o kudsî hatmeyi yapmak, Cenab-ı Hakk'ın rahmetinden tevfik niyaz ederiz.
+
+== 687 (tekrar; ÇEVRİLMEYECEK) Sâniyen:
+   → 第二に、
+
+@@ 688
+Hacı Hâfız'ın Sav Köyü'nün kahraman talebelerinin fevkalâde hizmetleri, oralarda sebeb-i teşvik ve medar-ı gayret ve nümune-i imtisal olduğu gibi, bu havalide dahi onların o hârikulâde sa'y ü gayretleri, fevkalâde hüsn-ü misal ve nümune-i gayret olarak ehemmiyetli bir intibah ve iştiyaka sebebiyet vermiş. Kahraman Hüsrev'in onlara dair mektubları, mübarek nushalar gibi, tenbellik, lâkaydlık hastalıklarına mübtela olanlara şifa olur, ellerde gezer.
+
+== 689 (tekrar; ÇEVRİLMEYECEK) Sâlisen:
+   → 第三に、
+
+@@ 690
+Sizin buraya gelen kıymetdar mektublarınızı Lâhika'ya yazmışız, fakat bazı kelimeleri tayyettik. Müfritane hüsn-ü zandan gelen cümleleri ta'dil ettik, gücenmeyiniz.
+
+== 691 (tekrar; ÇEVRİLMEYECEK) Râbian:
+   → 第四に、
+
+@@ 692
+İslâmköyü, Kuleönü ortasında olan ve Sıddık Sabri ve Lütfü gibi talebeleri yetiştiren Atabey Karyesi, çok defa hatırıma geliyordu. "Acaba bu köy neden geri kaldı, söndü?" diye düşünüp müteessir oluyordum. Fakat Cenab-ı Hakk'a hadsiz şükür olsun ki; Tahir ve Abdullah Çavuş o endişemi tamamıyla izale ettiler, büyük bir teselli bana verdiler. Hattâ Tahir'in bu defa bize hediye ettiği Lem'alar ve Yedinci Şua'yı bir cild içinde cild ettikten sonra mütalaa ettim. O Tahir'de, bir Hüsrev, bir Lütfü, bir Âsım gördüm. Cenab-ı Hak ondan ve sizlerden ebediyen razı olsun. Onun o nüshası, burada çok iş görecek inşâallah.
+
+@@ 693
+Kur'an-ı Azîmüşşan ve Mu'ciz-ül Beyan'ın Hizb-ül Ekber-ül A'zam namında, Resail-in Nuriye'nin menbaları ve esasları olan beşyüzden fazla âyâtları yazdık. Bu Ramazan'da size göndermeye muvaffak olamadık. İnşâallah bir vakit size gönderilecek.
+
+@@ 694
+Umum kardeşlerimize birer birer selâm ve dua ederiz. Ve bu mübarek eyyamda ve leyalide dualarını isteriz.
+
+== 696 (tekrar; ÇEVRİLMEYECEK) بِاسْمِه۪ سُبْحَانَهُ وَاِنْ مِنْ شَيْءٍ اِلَّا يُسَبِّحُ بِحَمْدِه۪ 
+   → بِاسْمِهِ سُبْحَانَهُ وَاِنْ مِنْ شَيْءٍ اِلَّا يُسَبِّحُ بِحَمْدِه۪［あらゆる欠如から超絶し給うアッラーの御名によって。「称讃をもってかれを讃美しないものは、何一つとしてな…
+
+== 697 (tekrar; ÇEVRİLMEYECEK) اَلسَّلَامُ عَلَيْكُمْ وَ رَحْمَةُ اللّٰهِ وَ بَرَكَاتُهُ 
+   → اَلسَّلَامُ عَلَيْكُمْ وَ رَحْمَةُ اللّٰهِ وَ بَرَكَاتُهُ［あなたがたの上に、平安と、アッラーの慈悲と、その祝福とがあらんことを］
+
+== 698 (tekrar; ÇEVRİLMEYECEK) Aziz, sıddık kardeşlerim!
+   → 親愛なる、誠実なる兄弟たちよ！
+
+@@ 699
+Gavs-ı A'zam'ın ⟦A1: فَاِنَّكَ مَحْرُوسٌ بِعَيْنِ الْعِنَايَةِ⟧ [Meali: Sen inayet altında gözetilip korunanlardansın.] teminkârane fıkrası, şimdiye kadar Risale-i Nur'un şakirdleri hakkında tamamen mutabık çıktı. İnşâallah Hüsrev, Rüşdü, Re'fet gibi kardeşlerimizin, bilhâssa Hüsrev gibi çok metin bir rüknün müfarakatı sureten elîm ve zararlı göründüğü halde, gayet hayırlı bir suret almasını rahmet-i İlahiyeden ümidvarız. Hattâ hapsimiz musibeti, gerçi zahiri bir azab idi, fakat hakikat noktasında hizmetimiz hakkında büyük bir inayet ve rahmete çevrildi. Lillahilhamd sizlerin gayretinizle o havalide çok Hüsrev'ler var, meydana çıkmağa başlamışlar. Belki çok zamandan beri mütemadiyen çalışmaktan Hüsrev'e bir istirahat verildi ve kıymetdar kalemi yerinde mübarek lisanı ve hâlisane ahvali yine kudsî hizmetini idame etmesini inayet-i İlahiyeden ümidvarız. Nasılki Feyzi ve Salahaddin'in askerliği de öyle mübarek oldu.
+
+@@ 700
+Kardeşlerim! Bu hâdise münasebetiyle Risale-i Nur'un tam mutabık çıkan bir ihbar-ı gaybîsini beyan ediyorum:
+
+@@ 701
+Hüsrev ve Hulusi ve Rüşdü ve Re'fet gibi Risale-i Nur'un çok şakirdleri, meslek-i askeriye ve bu ikinci Harb-i Umumiye'ye münasebetdar bir surette girmelerini ve ikinci bir Harb-i Umumî olacağını ve iştirakimizi yani talebelerin iştirakini altı-yedi sene evvel haber vermiş. Çünki Yirmisekizinci Lem'a olan İkinci Keramet-i Aleviye'nin İkinci Emare'de ⟦A1: فَيَا حَامِلَ اْلاِسْمِ⟧ [Meali: Ey kadri yüce ismi taşıyan.] bahsinde ⟦A2: فَقَاتِلْ وَلَا تَخْشَ⟧ [Meali: "Savaş! Korkma!…] beraber olsa, bin dokuzyüz kırk (1940) küsur oluyor. Allahu a'lem, o tarihte bir harb-i umumîye iştirakimizi yani eski müttefikle değil, belki tarafdarane onun hasmıyla iştirake işaret ediyor diye haber vermiş. İşte şimdi aynı tarihtir ki, Risale-i Nur'un erkân-ı mühimmesi iştirak ediyor ⟦P94⟧ Kardeşlerimize birer birer selâm ederiz. Hilmi, Feyzi, Nazif, Emin sizlere selâm ve arz-ı hürmet ederler.
+
+== 702 (tekrar; ÇEVRİLMEYECEK) اَلْبَاقِى هُوَ الْبَاقِى 
+   → اَلْبَاق۪ى هُوَ الْبَاق۪ى［永続なる御方、ただかれのみが永続し給う］
+
+== 703 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+@@ 705
+⟦A1: بِاسْمِه۪ وَاِنْ مِنْ شَيْءٍ اِلَّا يُسَبِّحُ بِحَمْدِه۪⟧ [Meali: Allahın adıyla. "Hiçbir şey yoktur ki Onu övüp tesbih etmesin." İsrâ Sûresi, 17:44.]
+
+@@ 706
+⟦A1: اَلسَّلَامُ عَلَيْكُمْ وَ رَحْمَةُ اللّٰهِ وَ بَرَكَاتُهُ بِعَدَدِ حَاصِلِ ضَرْبِ عَاشِرَاتِ دَقَائِقِ لَيْلَةِ الْقَدْرِ ف۪ى حُرُوفِ الْقُرْاٰنِ⟧
+
+== 707 (tekrar; ÇEVRİLMEYECEK) Aziz, sıddık kardeşlerim!
+   → 親愛なる、誠実なる兄弟たちよ！
+
+== 708 (tekrar; ÇEVRİLMEYECEK) Evvelâ:
+   → 第一に、
+
+@@ 709
+Bütün ruh u canımla mübarek Ramazanınızı tebrik ederim. Ve o mübarek şehirde ettiğiniz duaların, Cenab-ı Hak yanında makbul olmasını Erhamürrâhimîn'den niyaz ederim.
+
+== 710 (tekrar; ÇEVRİLMEYECEK) Sâniyen:
+   → 第二に、
+
+@@ 711
+Bu seneki Ramazan-ı Şerif hem Âlem-i İslâm için, hem Risale-i Nur şakirdleri için gayet ehemmiyetli ve pek çok kıymetlidir. Risale-i Nur şakirdlerinin iştirak-i a'mal-i uhreviye düstur-u esasiyeleri sırrınca, herbirisinin kazandığı mikdar, her bir kardeşlerine aynı mikdar defter-i a'maline geçmesi o düsturun ve rahmet-i İlahiyenin muktezası olmak haysiyetiyle, Risale-i Nur dairesine sıdk ve ihlas ile girenlerin kazançları pek azîm ve küllîdir. Herbiri, binler hisse alır. İnşâallah emval-i dünyeviyenin iştiraki gibi inkısam ve tecezzi etmeden herbirisine aynı amel defterine geçmesi; bir adamın getirdiği bir lâmba, binler âyinelerin herbirisine aynı lâmba inkısam etmeden girmesi gibidir. Demek Risale-i Nur'un sadık şakirdlerinden birisi, Leyle-i Kadr'in hakikatını ve Ramazan'ın yüksek mertebesini kazansa, umum hakikî sadık şakirdler sahib ve hissedar olmak, vüs'at-i rahmet-i İlahiyeden çok kuvvetli ümidvarız.
+~~ BENZER tarihce:01825
+~~ KAYNAK FARKLARI (benzer → bu): “” → “her bir”; “Nur'un” → “Nur”; “her birisinin defter-i ameline” → “herbirisine”; “” → “amel defterine”
+~~ MEVCUT ÇEVİRİSİ: 今年の尊きラマダーン月は、イスラーム世界にとっても、『リサーレイ・ヌール』の学徒たちにとっても、きわめて重要であり、まことに貴いものである。『リサーレイ・ヌール』の学徒たちの、来世のための行いの共有という根本の規範の秘義によって、その一人ひとりの得たものが、兄弟たちの行いの帳簿にも同じだけ記し移されることは、かの規範の、そしてアッラーの慈悲の求めるところである。それゆえ、『リサーレイ・ヌール』の圏に誠実と至誠（イフラース）とをもって入る者たちの稔りは、きわめて大きく、かつ全体に及ぶものとなる。その一人ひとりが、幾千もの分け前を受け取るのである。インシャーアッラー（アッラーの御心ならば）、それは、現世の財の共有のように分かたれ、切り分けられることなく、一人ひとりの行いの帳簿にそのまま入る。ちょうど、一人の人のもたらした一つの灯火が、幾千もの鏡の一つひとつに、分かたれることなく、同じ灯火として入るようなものである。つまり、『リサーレイ・ヌール』の誠実なる学徒たちの一人が、御稜威の夜（ライラトゥル・カドル）の真理と、ラマダーン月の高い位階とを得るならば、まことの、誠実なる学徒たちのすべてが、その持ち主となり、分け前にあずかる者となることを、われらは、アッラーの慈悲の広大さから、きわめて強く希望しているのである。
+
+@@ 713
+Aziz, sıddık, mübarek, kahraman kardeşlerim!
+
+== 714 (tekrar; ÇEVRİLMEYECEK) Evvelâ:
+   → 第一に、
+
+@@ 715
+Bu mübarek Ramazan'da iştirak-i a'mal düstur-u esasiyle, her bir has kardeşimizin kırkbin dili bulunan bir melaike hükmünde, ⟦P95⟧ kırkbin diller ile, yani kardeşlerin adedince manevî dilleri ile ettikleri ve edecekleri dualar, rahmet-i İlahiye nezdinde makbul olmasını o lisanlar adedince, Cenab-ı Erhamürrâhimîn'den niyaz ediyoruz. Bu mahiyetteki Ramazanınızı tebrik ediyoruz.
+
+== 716 (tekrar; ÇEVRİLMEYECEK) Sâniyen:
+   → 第二に、
+
+@@ 717
+Bu defaki müteaddid tesirli ve sürurlu ve müjdeli mektublarınıza karşı, bir kitab kadar cevab vermek lâyık iken, vaktin müsaadesizliği ile kısa cevabımdan gücenmeyiniz. En başta, kahramanlar yatağı olan Sava Köyü'nün ehemmiyetli bir talebesi olan Ahmed'in mektubunda öyle bir mes'ele gördüm ki, beni sürur yaşlarıyla ağlattırdı.
+
+@@ 718
+Cenab-ı Hakk'a yüzbinler şükür olsun, Risale-i Nur'un tamam kıymetini, o köyün mübarek vâlideleri ve hanımları tamam anlamışlar. O mübarek hanımların ve kıymetdar ve hâlis âhiret hemşirelerimin, Risale-i Nur'un intişarına gösterdikleri fedakârlık, beni ve bizi kemal-i sürurdan ağlattırdı.
+
+@@ 719
+Zâten Risale-i Nur'un mesleğindeki en mühim bir esası, şefkat olduğundan ve şefkat madenleri de hanımlar olduğundan, çoktan beri beklerdim ki, kadınlar âleminde Risale-i Nur'un mahiyeti anlaşılsın. Lillahilhamd bu havalide de, bu yakında erkeklerden ziyade bir iştiyak ve faaliyetle buradaki hanımlar tam çalışıyorlar; Sav'lı mübareklerin hemşireleri olduklarını gösteriyorlar. Bu iki tezahür bu zamanda bir fâl-i hayırdır ki; o şefkat madenlerinde Risale-i Nur parlayacak, fütuhat yapacak.
+
+@@ 720
+Hem Sav Köyü'nün bahadır çobanları, torbalarında Risale-i Nur'u yazmak için taşımaları, aynı oradaki hanımların fedakârlıkları gibi bu havalide gayet tesirli bir medar-ı teşvik olacak. O hanımların ve o çobanların hususî isimlerini bilmek arzu ediyoruz. Tâ hususî isimleri ile has talebeler içine girsinler.
+
+@@ 721
+Kâtib Osman'ın hakikatlı rü'yası elhak büyük bir hakikata işaret veriyor; çok mübarek ve müjdelidir. Rüşdü'nün rü'yasında, Peygamberimizin (A.S.M.) emriyle Hazret-i Sıddık (R.A.) minberde Yirmidokuzuncu Söz'ü hutbesinde göstermesi gibi; o gökten inen Huriye de, lâhikayı hutbe olarak okuması, Risale-i Nur'un makbuliyetine güzel bir işarettir.
+
+== 723 (tekrar; ÇEVRİLMEYECEK) Aziz, sıddık kardeşlerim!
+   → 親愛なる、誠実なる兄弟たちよ！
+
+@@ 724
+Latif ve manidar ve beşaretli iki hâdiseyi beyan ediyorum:
+~~ BENZER stgayb:01121
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “manidar ve beşaretli iki hâdiseyi … beşaretli iki hâdiseyi beyan ediyorum:”; benzer metinde ortak kısım: “manidar ve beşaretli iki hâdiseyi … beşaretli iki hâdiseyi beyan ediyorum:”
+~~ MEVCUT ÇEVİRİSİ: 麗しく、意味深く、吉報を含んだ二つの出来事を語ろう。
+
+== 725 (tekrar; ÇEVRİLMEYECEK) Birincisi:
+   → 第一は、
+
+== 726 (tekrar; ÇEVRİLMEYECEK) Me'yusane bir hatıradan müjdeli bir ihtar:
+   → 絶望に満ちた一つの想いから生まれた、喜ばしい一つの告げ知らせである。
+
+== 727 (tekrar; ÇEVRİLMEYECEK) Bugünlerde hatırıma geldi ki: Hayat-ı içtimaiyeye giren hangi şeye temas etse, ekseriyetle günahlara maruz kalıyor. Her cihette günahlar serbestçe insanı sarıyo…
+   → この頃、私の心に、このような思いが浮かんだ。社会生活に入った者は、何に触れようとも、たいていは罪にさらされる。あらゆる方面から、数々の罪が、ほしいままに人を取り巻いている。これほどの罪に対して、人々の、個人としての崇拝行為（イバーダ）と敬畏…
+
+== 728 (tekrar; ÇEVRİLMEYECEK) Hayat-ı içtimaiyedeki Risale-i Nur talebelerinin vaziyetlerini tahattur ettim. Risale-i Nur şakirdleri hakkında necatlarına ve ehl-i saadet olduklarına dair kuv…
+   → 私は、社会生活のうちにある『リサーレトゥン・ヌール』の学徒たちのありさまを思い起こした。『リサーレイ・ヌール』の学徒たちについての、彼らが救われ、幸福の徒となることに関する、クルアーンの力強い諸々の示唆と、アリーと救援者との吉報とに、思いを…
+
+@@ 729
+Risale-i Nur'un hakikî ve sadık şakirdlerinin mabeynlerindeki düstur-u esasiye olan iştirak-i a'mal-i uhreviye kanunuyla ve samimî ve hâlis tesanüd sırrıyla herbir hâlis, hakikî şakird bir dil ile değil, belki kardeşleri adedince diller ile ibadet edip istiğfar ederek bin taraftan hücum eden günahlara, binler dil ile mukabele eder. Bazı melaikenin kırkbin dil ile zikrettikleri gibi; hâlis, hakikî, müttaki bir şakird dahi, kırkbin kardeşinin dilleriyle ibadet eder, necata müstehak ve inşâallah ehl-i saadet olur. Risale-i Nur dairesinde sadakat ve hizmet ve takva ve içtinab-ı kebair derecesiyle o ulvî ve küllî ubudiyete sahib olur. Elbette bu büyük kazancı kaçırmamak için takvada, ihlasta, sadakatta çalışmak gerektir.
+
+== 730 (tekrar; ÇEVRİLMEYECEK) İkincisi:
+   → 第二は、
+
+@@ 731
+Eski zamanda, ondört yaşında iken icazet almanın alâmeti olan üstad tarafından sarık sardırmak, bir cübbe bana giydirmek vaziyetine mâniler bulundu. Yaşımın küçüklüğüyle, memleketimizde büyük hocalara mahsus kisveyi giymek yakışmadığı...
+~~ BENZER stgayb:01129
+~~ KAYNAK FARKLARI (benzer → bu): “” → “sarık sardırmak,”
+~~ bu birimde ortak kısım: “Eski zamanda, ondört yaşında iken … küçüklüğüyle, memleketimizde büyük hocalara mahsus”; benzer metinde ortak kısım: “Eski zamanda, ondört yaşında iken … küçüklüğüyle, memleketimizde büyük hocalara mahsus”
+~~ MEVCUT ÇEVİRİSİ: 昔、十四歳の時、免許（イジャーザ）を受けたことのしるしである、師の手によって長衣（ジュッバ）を着せかけられるということに、いくつかの妨げがあったことである。一つには、私の年が若く、われらの郷里で大いなる師（ホジャ）たちにのみ許される装いをまとうことは、ふさわしくなかった。
+
+== 732 (tekrar; ÇEVRİLMEYECEK) Sâniyen:
+   → 第二に、
+
+@@ 733
+O zamanda büyük âlimler, bana karşı üstadlık vaziyeti değil, ya rakib veyahut teslimiyet derecesine girdikleri için, bana cübbe giydirecek ve üstadlık vaziyetini alacak kendilerine güvenenler bulunmadı. Ve evliya-yı azîmeden dört-beş zâtın vefat etmeleri cihetinde, ellialtı senedir icazetin zahir alâmeti olan cübbeyi giymek ⟦P97⟧ ve bir üstadın elini öpmek, üstadlığını kabul etmek hakkımı bugünlerde, yüz senelik bir mesafede Hazret-i Mevlâna Zülcenaheyn Hâlid Ziyaeddin kendi cübbesini, o cübbeye sarılan bir sarık ile pek garib bir tarzda bana giydirmek için gönderdiğini bazı emarelerle bana kanaat geldi. Ben de o mübarek ve yüz yaşında cübbeyi giyiyorum. Cenab-ı Hakk'a yüzbinler şükrediyorum.
+~~ BENZER stgayb:01131
+~~ KAYNAK FARKLARI (benzer → bu): “vaziyetini” → “vaziyeti”; “bir” → “”; “giydirmek” → “giydirecek”; “da” → “”; “cihetiyle,” → “cihetinde,”; “” → “ve”; “” → “o cübbeye sarılan bir sarık ile”
+~~ bu birimde ortak kısım: “büyük âlimler, bana karşı üstadlık … geldi. Ben de o mübarek”; benzer metinde ortak kısım: “büyük âlimler, bana karşı üstadlık … geldi. Ben de o mübarek”
+~~ MEVCUT ÇEVİRİSİ: その当時の大いなる学者たちは、私に対して師の立場をとるのではなく、あるいは競い合う者となり、あるいは私に服する段にまで至っていたために、私に長衣を着せかけ、師の立場に立つだけの自信をもつ者が見いだされなかった。また、大いなる聖者（ワリー）たちのうちの四、五人の方々が、世を去っておられたこともあった。こうして五十六年このかた、免許の目に見えるしるしである長衣をまとい、一人の師の手に口づけし、その方を師と仰ぐという私の権利は、果たされずにいた。ところがこの頃、両翼を備えた貴きマウラーナー・ハーリド・ズィヤーウッディーンが、百年の隔たりの彼方から、御自らの長衣を、まことに不思議な仕方で、私に着せかけるために送ってくださったのだと、いくつかの徴候によって、私は確信するに至った。私もまた、その祝福された、百年を経た
+
+@@ 734
+{(Haşiye): Bu mübarek emaneti, Risale-i Nur talebelerinden ve âhiret hemşirelerimizden Âsiye namında bir muhterem hanımın eliyle aldım.}
+
+== 736 (tekrar; ÇEVRİLMEYECEK) Aziz, sıddık kardeşlerim!
+   → 親愛なる、誠実なる兄弟たちよ！
+
+@@ 737
+Size gönderdiğimiz Hizb-ül Ekber-il Kur'anî'nin başında yazılan ünvan içinde bir cümle noksan kalmış. Şöyle ki:
+
+@@ 738
+"Mu'cizatlı bir vird okumak isteyen bunu okusun" yerinde, "Mu'cizatlı ve herbir harfi on ve yüz ve beşyüz ve bin ve binler kadar sevab ve meyve veren bir virdi okumak isteyen, bu semavî virdi okusun" yazılacak.
+
+== 739 (tekrar; ÇEVRİLMEYECEK) Sâniyen:
+   → 第二に、
+
+@@ 740
+Bundan evvel müjdeli hatırada, "Herbir hâlis ve hakikî müttaki şakird, kardeşleri adedince diller ile ibadet edip istiğfar eder" fıkrasına, yine bir ihtar ile bu gelen cümle ilâve edilsin. Cümle de budur:
+
+@@ 741
+"Risale-i Nur dairesine, sadakat ve hizmet ve takva ve içtinab-ı kebair derecesiyle, o ulvî ve küllî ubudiyete sahib olur. Elbette bu büyük kazancı kaçırmamak için takvada, ihlasta, sadakatta çalışmak gerektir."
+~~ (bu parçadaki @@ 729 ile kısmen aynı; ortak kısımların çevirisi aynı olsun)
+
+== 742 (tekrar; ÇEVRİLMEYECEK) Sâlisen:
+   → 第三に、
+
+@@ 743
+Leyle-i Kadr'inizi, hem bu gelen bayramınızı bütün ruh u canımızla tebrik ve tes'id ediyoruz.
+
+@@ 745
+Aziz, sıddık, mübarek kardeşlerim, dünyada medar-ı tesellilerim ve berzah yolunda nuranî yoldaşlarım ve mahşerde inşâallah şefaatçilerim!
+
+@@ 746
+Sizin hem Leyle-i Kadr'inizi, hem bayramınızı bütün ruh u canımla tebrik ediyorum, tes'id ediyorum.
+
+== 747 (tekrar; ÇEVRİLMEYECEK) Sâniyen:
+   → 第二に、
+
+@@ 748
+Şimdiye kadar hiç görmediğim bir surette, dehşetli bir hastalıktan fevkalme'mul bir tarzda Risale-i Nur'un hâlis talebelerinin şifa duasının neticesi olarak, mu'cize gibi birden hârika bir kerametle şifa bulmamı size haber veriyorum. Bu vakıayı müşahede eden Emin ile Feyzi'nin o hârika hastalığa ait bu gelecek fıkrasını medar-ı ibret için size gönderiyorum. Bütün kardeşlerimize birer birer selâm ve dua ediyorum. Hüsrev'i de merak ediyorum.
+
+== 749 (tekrar; ÇEVRİLMEYECEK) اَلْبَاقِى هُوَ الْبَاقِى 
+   → اَلْبَاق۪ى هُوَ الْبَاق۪ى［永続なる御方、ただかれのみが永続し給う］
+
+== 750 (tekrar; ÇEVRİLMEYECEK) Kardeşiniz
+   → あなたがたの兄弟
+
+== 751 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+@@ 752
+Isparta'daki aziz kardeşlerimize!
+
+@@ 753
+Üstadımızın hastalığı hakkındaki meşhudatımızı arz ve üstadımızın kesb-i âfiyetini sizlere müjde etmek istiyoruz.
+
+@@ 754
+Ramazan-ı Şerif'te beş gün savm-ı visal içinde gıda olarak, ekmeksiz muhallebi üç kaşık ve beş-altı kaşık da soğuk yoğurttan. Üçüncü gece, yarım kaşık muhallebi ve dördüncü gece iftarda sulu şehriyeden beş kaşık, sahurda yine o şehriyeden ve yoğurttan üç dört kaşık, su sayılmamak şartıyla şehriyeden beş dirhem, yoğurt süzülse on dirhem, muhallebi susuz altı-yedi dirhem; beşinci gecede, tanesiz gibi gayet hafif şehriye beş-altı kaşık, sahurda altı-yedi kaşık pirinç çorbası, mecmuu otuz dirhem (96 gr.) gıda ile beş gün savm-ı visali, teravih noksan olarak sair vazifelerin yapılması, Risale-i Nur şakirdlerine ihata eden inayetin hârikalarından bir kerametini gördük.
+~~ BENZER stgayb:01136
+~~ KAYNAK FARKLARI (benzer → bu): “” → “kaşık”; “” → “da”; “yoğurt.” → “yoğurttan.”; “ve beş kaşık da” → “sahurda”; “sahurda” → “”; “yoğurt keza” → “yoğurttan”; “beşinci gece, tanesiz gibi gayet hafif şehriye beş-altı kaşık, sahurda ise yine beş-altı kaşık. İşte beş günde pirinç çorbası” → “”; “şartiyle” → “şartıyla”; “” → “beşinci gecede, tanesiz gibi gayet hafif şehriye beş-altı kaşık, sahurda altı-yedi kaşık pirinç çorbası,”; “” → “(96 gr.)”; “visal, yalnız” → “visali,”; “Risalet-ün” → “Risale-i”; “edilen inayatın” → “eden inayetin”
+~~ MEVCUT ÇEVİRİSİ: 尊きラマダーン月に、五日間の連続の断食（サウム・アルウィサール）のあいだ、師が糧とされたのは、パンもなく、乳と米粉の菓子ムハッレビを三さじと、冷たいヨーグルトを五、六さじ。三日目の夜は、ムハッレビを半さじ。四日目の夜は、日没の断食明け（イフタール）に、汁気の多い細麺の汁を五さじ、夜明け前の食事（サフール）にも、また同じ細麺の汁を五さじ、ヨーグルトも同じく三、四さじ。五日目の夜は、麺の粒もないほどにごく薄い汁を五、六さじ、夜明け前の食事にも、また五、六さじでした。こうして五日のあいだに、米の汁も、水分は数に入れないこととして、細麺が五ディルハム、ヨーグルトは水を切れば十ディルハム、ムハッレビは水分を除いて六、七ディルハム、すべて合わせて三十ディルハムの糧をもって、五日間の連続の断食をなさり、しかも、タラーウィーフの礼拝だけは十全ではなかったものの、そのほかの務めはすべて果たされたのです。私たちはここに、『リサーレトゥン・ヌール』の学徒たちを包み込む恩顧の、驚くべき事どものうちの、一つの奇瑞を目の当たりにしました。
+
+@@ 755
+Üstadımızdan hiç görmediğimiz ikimiz yani Emin, Feyzi; Barla, Isparta Süleyman'ları gibi inceden inceye hastalık
+
+## Sonraki bağlam (çevrilmeyecek)
+{(Haşiye): Hastalık o kadar şiddetli idi ki, dört gecede hemen bir saat kadar uyku geldi.} hiddetlerini tahrik etmemek için ihtiyat edemediğimizden, şiddetli hiddetini gördük. Bu hastalıkta yine eser-i rahmettir ki; hiç hatır u hayale gelmeyen aşr-ı âhirin gayet mühim gecelerinde, üstadımızın tam îf
+Yine bu hastalığın letaifindendir ki; üstadımızın hiç sesi çıkmıyordu, konuşamıyordu. Hiç beklenilmeden, bir iftar vaktinde bir doktor geldi, elini tuttu. Üstadımız dedi ki: "Ben hastalığımı muayene ettirmem, ben hekimlere muhtaç değilim. Hekim, Cenab-ı Hak'tır." Birden canlandı, sesi çıkmağa başlad

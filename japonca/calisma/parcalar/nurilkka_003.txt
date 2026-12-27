@@ -1,0 +1,581 @@
+# PARÇA nurilkka_003 — Nur'un İlk Kapısı (sayfa 43–66)
+
+## Terimler (bu parçada geçenler; bağlayıcı)
+cenab i hak → 至高なるアッラー  ※Cenab-ı Hak(k)
+zat i zulcelal → 威厳あふれる御方
+sani i zulcelal → 威厳あふれる造り主
+sani → 造り主  ※Sâni' (masnu' = 御作品, san'at = 匠の技・御業)
+halik → 創造主
+fatir i zulcelal → 威厳あふれる創始者
+fatir → 創始者（ファーティル）
+rahman → 慈悲あまねく御方（ラフマーン）
+rezzak i hakiki → 真に糧を授け給う御方
+rezzak → 糧を授け給う御方（ラッザーク）
+mun im i hakiki → 真の恵み主
+munim → 恵み主
+kerim → 寛大なる御方  ※Kur'an-ı Kerim'de 尊き
+vahdaniyet → 唯一性
+vahdet → 一性  ※çokluğun mukabili; bağlama göre 統一・唯一性
+cemil i mutlak → 絶対的に美しき御方
+ferd → 無二なる御方（ファルド）  ※İsm-i Ferd
+sifat → 属性  ※Allah için 御属性
+tecelli → 顕現
+cilve → 顕れ
+tecelliyat → 諸々の顕現
+celal → 威厳（ジャラール）  ※cemal ile karşıt kullanımda
+uluhiyet → 神性（ウルーヒーヤ）
+rububiyet → 主性（ルブービーヤ）  ※養い育て統べる主としての働き
+kibriya → 至大さ
+kudret → 御力  ※insan/mahluk için 力
+hikmet → 叡智  ※felsefe/tabiî ilim manasında 哲学・学問; "hikmet-i beşeriye" 人間の哲学
+ihsan → 恵与  ※tasavvuf bağlamında 善美（イフサーン）
+ikram → 厚遇・恩賜  ※ikram-ı İlahî アッラーの恩賜
+rahmet → 慈悲
+sefkat → 慈愛
+kader → 定命（カダル）
+kaza → 定めの執行（カダー）  ※"kaza ve kader" 定めの執行と定命; yargı/kazâ-i maaş gibi başka manaya dikkat
+cuz i ihtiyari → 限られた自由意志
+sikke → 刻印
+hatem → 封印
+turra → 御紋章
+kuran i kerim → 尊きクルアーン
+furkan → 識別の書（フルカーン）
+mucize → 奇跡  ※mu'cizat 諸奇跡
+ayet → 御言葉（アーヤ）  ※Kur'an âyeti; kevnî delil manasında 徴; sayı verirken 節
+ayat → 御言葉・徴
+sure → 章  ※sure adı §7
+vahy → 啓示（ワフイ）
+nuzul → 啓示の降下
+kebair → 大罪
+namaz → 礼拝
+hac → 巡礼（ハッジ）
+dua → 祈願  ※du'a
+istigfar → 赦しを請うこと（イスティグファール）
+tesbih → 讃美（タスビーフ）  ※alet ise 数珠
+tahmid → 称讃（タフミード）
+tekbir → タクビール
+tefekkur → 省察（タファックル）
+sukur → 感謝
+ubudiyet → しもべとしての務め（ウブーディーヤ）
+ibadet → 崇拝行為（イバーダ）
+abd → しもべ
+iman → 信仰（イーマーン）  ※parantez yalnız ilk geçişte
+hakikat → 真理  ※bir şeyin iç yüzü manasında 真実相・実相
+tevhid → 唯一性の信仰（タウヒード）
+serik → 同位者  ※şürekâ 諸々の同位者
+kufur → 不信仰
+gafil → 無自覚な者
+hasir → 復活（ハシュル）  ※haşr-i cismanî 肉体の復活, haşr-i a'zam 最大の復活
+mizan → 秤（ミーザーン）  ※düzen/ölçü manasında 均衡・尺度
+hayat i bakiye → 永続する生
+cennet → 楽園  ※cennet-i a'lâ 至高の楽園, Firdevs フィルダウス
+cehennem → 火獄
+esfel i safilin → 低きものの最も低き所
+ala yi illiyyin → 高きものの最も高き所
+seytan → シャイターン
+alem i melekut → 内的王権（マラクート）  ※mülk ve melekût 外的王国と内的王権
+dunya → 現世  ※yerküre/âlem manasında 世界
+fani → はかない・滅びゆく
+zeval → 衰滅
+mevcudat → 存在物
+mahlukat → 被造物
+kainat → 万有  ※bağlama göre 宇宙
+alem → 世界
+intizam → 整然たる秩序
+esbab → 諸原因  ※sebeb 原因
+tesaduf → 偶然
+temsil → 譬え
+nefs i emmare → 悪を命ずるナフス（ナフス・アンマーラ）
+nefis → ナフス（自我）  ※bölümde ilk geçişten sonra ナフス; "nefsinde/nefs-i emirde" gibi deyimlere dikkat
+enaniyet → 我執
+akil → 理性
+letaif → 精妙なる諸機能（ラターイフ）  ※latife 精妙な機能; "latife" şaka manasında 戯言
+mahiyet → 本質
+istidad → 素質
+fitrat → 天性（フィトラ）  ※yaratılış manasında 創造
+acz → 無力  ※âciz 無力なる
+fakr → 貧しさ（欠乏）
+riya → 見せかけ（リヤー）
+muhabbet → 愛
+adavet → 敵意
+rizk → 糧（リズク）
+gunah → 罪
+halife i arz → 代理者（ハリーファ）  ※siyasî: カリフ
+kadiri → カーディリー
+istigrak → 没入
+sekir → 霊的陶酔
+havas → 選ばれた人々
+said → サイード
+mektubat → 『書簡集』  ※mektubat-ı Samedaniye ise サマドなる御方の書簡
+mektub → 書簡  ※Yirminci Mektub: 第二十の書簡; sıradan mektup: 手紙
+zerre → 微粒子
+hizmet → 奉仕
+galib → ガーリプ
+emin → エミン
+muslim → ムスリム（ハディース学者）  ※Buharî ve Müslim: 『ブハーリー』『ムスリム』の両正伝集
+adem → アーダム  ※aleyhisselâm; "adem" (yokluk) ise 無
+firavun → フィルアウン
+mekke → マッカ
+semavat → 諸天
+nebatat → 植物
+hayvanat → 動物
+zihayat → 生命あるもの
+rahim → 慈愛深き御方（ラヒーム）
+kadir → 全能なる御方  ※Kadîr; Leyle-i Kadir ayrıdır
+taklid → 模倣
+icad → 存在を与えること
+hak → 真理・権利・正当  ※bağlama göre; ihkak-ı hak 権利の実現
+vucud → 存在  ※beden manasında 身体
+kufv → 比類
+dergah → 御許  ※-ı İlahî
+lebbeyk → ラッバイク（はい、御前に）
+ahsen i takvim → 最も美しき姿
+suluk → 霊的な旅路（スルーク）
+izan → 得心
+kesret → 多
+kabiliyet → 受容力
+muhabbetullah → アッラーへの愛（マハッバトゥッラー）
+mucahede → 奮闘（ムジャーハダ）
+kaside → 頌詩（カスィーダ）
+sule → 『炎（シュウラ）』  ※risale
+tagut → ターグート（偽りの神々）
+malik → 所有し給う御方（マーリク）  ※ism-i İlahî
+tevfik → 御助け（タウフィーク）
+deva → 薬  ※Hastalar Lem'ası
+insa → 築き上げること（インシャー）
+dellal → 触れ役  ※Kur'an dellâlı
+cemil → 美しき御方（ジャミール）  ※ism-i
+hassa → 特質  ※hayatın hâssaları
+mertebe → 位階  ※Lem'a-i Arabiye
+kull → 全体（クッル）
+kulli → 普遍なるもの（クッリー）
+cuzi → 個別なるもの（ジュズイー）
+camiiyet → 包括性
+vekil → 委ねられる御方（ワキール）  ※ni'mel vekil
+adil → 公正なる御方（アーディル）  ※ism-i İlahî
+misafirhane i dunya → 現世という客舎
+feyz → 霊的な恵み（ファイズ）
+muaraza → 対抗
+satahat → 陶酔のうちの言葉（シャタハート）
+aziz → 威力並びなき御方（アズィーズ）  ※esmâ
+mevcud → 存在し給う御方（マウジュード）  ※isim
+mahviyet → 己を無とするへりくだり
+muhsin → 善を尽くし給う御方（ムフスィン）  ※ism-i İlahî
+marifet → 知（マアリファ）
+tasdik → 真実と認めること（タスディーク）  ※tasavvur mukabili
+iftikar → 欠乏
+tefviz → 任せきること（タフウィード）
+mucib → 応え給う御方（ムジーブ）  ※isim
+tasavvur → 表象（タサウウル）  ※ilim mertebesi
+inkilab → 変転
+niyet → 意図（ニーヤ）
+secde → 跪拝（サジダ）
+nokta → 『ヌクタ（点）』  ※risale adı
+levha → 画幅  ※hüsn-ü san'at / tefekkür
+makam → 語りの場  ※belâgat
+yagmur namazi → 雨を求める礼拝
+infial → 受動  ※fiilin mukabili
+edeb → 礼節（アダブ）
+emanet → 信託  ※Ahzâb 72
+saltanat i rububiyet → 主性の王権
+secere i kainat → 万有の樹
+kalem i kudret → 御力の筆
+meyve → 『果実の論考』  ※Risalesi
+asil → 根本（第〜の根本）  ※On İki Asıl başlıkları
+hasene → 善（ハサナ）  ※sevab birimi
+selamet → 健全さ  ※kelâmda
+medar → 根拠  ※Birinci Medar
+muddei → 主張者  ※şirk davacısı
+istiyak → 慕情
+nass → 明文（ナッス）
+tasarruf → 行使（タサッルフ）  ※meyelandaki
+teshir → 従えること  ※fiil-i İlahî
+istida → 請願書
+nazar → まなざし（ナザル）
+misafirhane → 客舎
+gurur → 驕り
+kunuz u mahfiye → 隠された宝庫
+muin → 助け給う御方（ムイーン）
+cevher → 実体（ジャウハル）  ※kelâm
+tahkik → 究明（タフキーク）  ※iman
+marife → 定形（マアリファ）
+ittika → 畏れて身を守ること（イッティカー）  ※tecennüb mukabili
+esas → 事件番号  ※numarası
+saltanat → 王権（の実質）  ※mana-yı saltanat
+sahib → 持ち主なる御方（サーヒブ）  ※ism-i İlahî
+zaif → 弱い（ダイーフ）  ※hadis
+tesbihat → 讃美の唱念（タスビーハート）  ※namaz sonrası
+izhar → 『イズハール』  ※kitap
+tahsin → タフスィン
+bostan → 『ブースターン（果樹園）』  ※Sa'dî
+saki → 酌み手（サーキー）  ※vahdet sâkisi
+makasid → 『マカースィド』  ※Taftazanî
+kars → カルス
+hayri → ハイリ
+metali → 『マターリウ』  ※kitap
+dava → 大義  ※ülkü manasında
+evvel → 最初の御方（アウワル）  ※ism-i İlahî
+mukaddeme → 前提  ※Muhakemat'taki on iki mukaddeme
+kaziye → 命題
+
+## Önceki bağlam (çevrilmeyecek)
+Hallak-ı Kerim'in bu kadar az birşeyle şu kadar büyük şeyleri sana verdiği halde sen yapmazsan, senin bu insafsızlığın ile Cehennem sana lâyık olmaz mı ve sen ona müstehak olmaz mısın; ey gafil ve ey târik-üs salât?
+عَجِّلُوا بِالصَّلٰوةِ قَبْلَ الْفَوْتِ وَ بِالتَّوْبَةِ قَبْلَ الْمَوْتِ
+
+## BİRİMLER
+
+@@ 125 [başlık]
+Altıncı Ders
+
+== 126 (tekrar; ÇEVRİLMEYECEK) بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ 
+   → بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ［「慈悲あまねく慈愛深きアッラーの御名によって」］
+
+@@ 127
+⟦A1: مَٓا اَصَابَكَ مِنْ حَسَنَةٍ فَمِنَ اللّٰهِ وَمَٓا اَصَابَكَ مِنْ سَيِّئَةٍ فَمِنْ نَفْسِكَ⟧ [Meali: "Sana her ne iyilik erişirse Allah'tandır. Sana her ne kötülük gelirse, o da kendi nefsindendir." Nisâ Sûresi, 4:79.]
+
+@@ 128
+Ey za'fıyla beraber mağrur ve işlemediği şeyle müftehir bîçare Said! Senin fahr ve gurura hiç hakkın yok. Çünki senin nefsinde, kusur ve şerden başka yoktur. Eğer hayır olsa, o hayır da, cüz'-i ihtiyarın gibi cüz'îdir. Lâkin deme ki şerrim de cüz'îdir. Hâyır sen, o cüz'-i ihtiyarın ile bir şerr-i küllîyi işleyebilirsin. Çünki sen işlediğin bir kusur ile, senin maksuduna müteveccih olan sair esbabın semerat-ı sa'ylerini hükümden ıskat ederek bir hasaret-i külliyeye sebeb ve bir hacalet-i daimîye müstehak olursun. Hakikat böyle iken, şeytanın bir cihette şakirdi olan nefsin, kaziyenin aksine olarak hayrı küllî, şerri cüz'î tasavvur eder, firavunlaşırsın. Bilir misin misalin neye benzer?
+
+@@ 129
+Mağrur ahmak bir adam, bir gemi ile ticaret eden bir cemaata şerik olur. O cemaatın herbiri bir kısım sermaye verip, gemide bir vazifeyi deruhde eder. Herkes kendi vazifesini îfa eder. Yalnız o mağrur, hareket-i sefineye medar olan vazifesini terkederek, geminin garkına sebebiyet verir. O cemaatin hepsi bin lira zarar ederler. Ona denildi: Hak olan odur ki; bütün hasareti sen çekeceksin. Çünki bizim sa'yimizi de heba ettin.
+
+@@ 130
+O dedi: Yok kabul etmem. Belki bu hasaret taksim edilerek hissem mikdarınca çekebilirim.
+
+@@ 131
+Sonra ikinci seferde, o dahi onlar gibi vazifesini îfa etti. Bin lira kâr ettiler. Dediler ki: Hasaret vazifeye bakar. Kâr, re's-ül male bakar. Öyle ise, re's-ül mal nisbetinde taksim edelim.
+
+@@ 132
+O mağrur dedi ki: Yok, belki bütün kâr benimdir. Çünki çendan evvelce hasaret sana raci'dir demiştiniz, ben kabul etmemiştim. Öyle ise, bütün kâr da bana olmalı.
+
+@@ 133
+O vakit ona denildi: Ey cahil nâdan! Bir şeyin vücudu, bütün ecza ve şeraitinin vücuduna tevakkuf eder. Öyle ise vücudun semeresi, bütün esbab-ı vücuda ⟦P45⟧ verilir. Kâr ise, vücudun semeresidir. Hasaret ise, ademin semeresidir. Halbuki bir şeyin ademi, bir cüz'-i vâhidin ademiyle veya bir şartın fıkdanıyla oluyor. Öyle ise ademin semeresi, in'idamın sebebine verilecektir.
+
+== 134 (tekrar; ÇEVRİLMEYECEK) Elhasıl:
+   → 要するに
+
+@@ 135
+Ya Said, -aslahakellah- senin fahre ve gurura hakkın yoktur. Çünki:
+
+== 136 (tekrar; ÇEVRİLMEYECEK) Evvelen:
+   → 第一に、
+
+@@ 137
+Şer, senden; hayır ise, gayrıdandır.
+
+== 138 (tekrar; ÇEVRİLMEYECEK) Sâniyen:
+   → 第二に、
+
+@@ 139
+Şerrin küllî, hayrın cüz'îdir.
+
+== 140 (tekrar; ÇEVRİLMEYECEK) Sâlisen:
+   → 第三に、
+
+@@ 141
+Sen amel-i hayrın ücretini, amelden evvel almışsın. Belki bütün hasenatın seni, insan-ı müslim yapan Mün'imin in'amına karşı, öşr-i mi'şar-ı öşrüne de, yani onda birin onda birinin onda birine de mukabil gelmez. Öyle ise, daha gururun nedendir? Fahrın ne içindir? İşte bu sırdandır ki; Cennet'e girmek, mahz-ı fazıldır. O dehşetli Cehennem, ceza-yı amel ve ayn-ı adildir. Çünki beşer bir şerr-i cüz'î ile, bir cinayet-i külliye-i daimeyi işleyebilir.
+
+== 142 (tekrar; ÇEVRİLMEYECEK) Râbian:
+   → 第四に、
+
+@@ 143
+Hayır o vakit hayır olur ki Allah için ola... Eğer Allah için olsa, o vakit kat'î onun izniyledir. Tevfik onundur. Minnet onadır. Senin hakkın şükürdür, fahr değildir.
+
+@@ 144
+Çünki fahr, irae yani gösteriş ve riya iledir. Riya ise, hayrı şer eder. Şer ile iftihar edersen et. İşte bu hakikatı bilmediğindendir ki; nefsinden mağrur, gayriye de gururlu oldun.
+
+@@ 145
+Hem sen, bir cemaatin hasenatını tutuyorsun. O hasenatı, müteneffiz bir şahsa vermekle, tefer'una vasıta ve vesile oluyorsun. Belki Allah'ın malını ve ef'alini, esbaba ve tagutlara taksim ediyorsun.
+
+@@ 146
+Hem şu cehildendir ki; nefsin ile sana âidiyeti olan seyyiatı kadere vererek mes'uliyetten kaçıyorsun.
+
+@@ 147
+Hem nass ile sabit olan Fâtır'ın sırf feyz-i fazlından olan hasenatı kendi nefsine veriyorsun. Tâ işlemediğin şeylerle medholunasın. Şu edeb-i Kur'an ile edeblen. Kur'an-ı Kerim diyor ki:
+
+== 148 (tekrar; ÇEVRİLMEYECEK) مَٓا اَصَابَكَ مِنْ حَسَنَةٍ فَمِنَ اللّٰهِ وَمَٓا اَصَابَكَ مِنْ سَيِّئَةٍ فَمِنْ نَفْسِكَ 
+
+@@ 149
+Malına sahib ol. Başkasının malını gasbetme.
+
+@@ 150
+Hem Kur'an-ı Kerim diyor ki:
+
+@@ 151
+⟦A1: مَنْ جَٓاءَ بِالْحَسَنَةِ فَلَهُ عَشْرُ اَمْثَالِهَا وَمَنْ جَٓاءَ بِالسَّيِّئَةِ فَلَا يُجْزٰٓى اِلَّا مِثْلَهَا⟧ [Meali: "Kim bir iyilik yaparsa, ona on katı vardır. Kim de bir kötülük yaparsa, o da sadece o kötülüğün misliyle cezalandırılır ve onlara zulmedilmez." En'âm Sûresi, 6:160.]
+
+@@ 152
+Madem ki hasene on misline çıkar. Seyyie, nefsinde birde münhasır kalır. Sen de haseneden neş'et eden muhabbeti, muhsinden muhsinin müteallikatına teşmil et. Uyûbundan iğmaz-ı ayn et. Seyyieden neş'et eden adaveti, müsi'den, müsi'in akaribine veya sair güzel sıfatlarına tecavüz ettirme. Bu edeb-i aliyye-i âdile-i Kur'aniye ile edeblen! Kur'an'ın edebiyle edeblenmeyen, zamanın sillesiyle te'dib olunacağı muhakkaktır.
+
+@@ 154 [başlık]
+Yedinci Ders
+
+== 155 (tekrar; ÇEVRİLMEYECEK) بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ 
+   → بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ［「慈悲あまねく慈愛深きアッラーの御名によって」］
+
+== 156 (tekrar; ÇEVRİLMEYECEK) وَمَا خَلَقْتُ الْجِنَّ وَاْلاِنْسَ اِلَّا لِيَعْبُدُونِ ٭ مَٓا اُر۪يدُ مِنْهُمْ مِنْ رِزْقٍ وَ مَٓا اُر۪يدُ اَنْ يُطْعِمُونِ ٭ اِنَّ اللّٰهَ هُوَ الرَّزَّاقُ ذ…
+   → وَمَا خَلَقْتُ الْجِنَّ وَاْلاِنْسَ اِلَّا لِيَعْبُدُونِ ٭ مَا اُرِيدُ مِنْهُمْ مِنْ رِزْقٍ وَمَا اُرِيدُ اَنْ يُطْعِمُو…
+
+@@ 157
+Ey Said-i gafil! Nedendir ki vazifeni terkedip, Hâlıkının vazifesiyle fuzulî iştigal ediyorsun? Zalûm ve cehûl vasfına liyakat kesbediyorsun ki, daire-i iktidarında olan hafif ubudiyet vazifesini terkediyorsun. Halbuki zaîf beline, tahammülsüz başına, tâkatsiz kalbine, Hâlık ve Rezzakına mahsus vazife-i rububiyeti yükletiyorsun. Saadet ve istirahat istersen; vazifene sahib ol; Hâlıkın vazifesini ona tefviz et. Yoksa sen, şaki bir âsi, fuzulî bir hain olursun. Bilir misin neye benzersin? Misalin ⟦P49⟧ bir nefer asker gibidir ki; o nefer, iki vazife karşısındadır.
+
+== 158 (tekrar; ÇEVRİLMEYECEK) Biri:
+   → 第一は、
+
+@@ 159
+Vazife-i asliyedir ki; o da, talim ve cihaddır. Sultan ise, şu vazifede ona muavenet eder. Levazımatını ihzar eder.
+
+@@ 160
+İkinci vazife:
+
+@@ 161
+Sultana mahsus vazifedir ki; o neferin erzakını ve tayinatını, libasını ve silâhını, atını ve devasını vermektir. Lâkin bazan neferi, şu vazife-i şâhanede istihdam eder ki; o hizmeti de devlet hesabına yapar. Şu sırdandır ki; taamı pişiren veya karavanayı yıkayan nefere denilse: "Arkadaş ne yapıyorsun?" O nefer der: "Hükûmet ve devletin angaryasını çekiyorum." Demiyor: "Rızkım için çalışıyorum." Zira bilir ki, o vazife-i asliyesi değil; belki rızkı devlete aittir. Hattâ hasta olsa, ağzına lokmayı koymağa kadar devlete aittir.
+
+@@ 162
+İşte şöyle bir nefer, rızkını tedarik niyetiyle ticaret ile iştigal etse, cahil bir şaki olur. Tezyif olunur, te'dib edilir. Talim ve cihadı terkettiği için hâin ve âsi olur. Ta'nif ve darbedilir.
+
+@@ 163
+Ey Said-i şaki! Misali anladınsa dinle! Sen, o nefersin. Salât ve ibadatın, talimattır. Terk-i ⟦P50⟧ kebair ile, nefis ve şeytan ile mücaheden, harbdir. Senin vazife-i fıtratın budur. Fakat Cenab-ı Hak, senin vazifende muvaffık ve muindir.
+
+@@ 164
+Amma rızkın ve hayatın idamesi, emval ve evlâdın muhafazası, Hâlıkına aittir. Fakat bazan seni şu vazifede istihdam eder ki; hazain-i rahmetinin kapılarını kavil ve hal ve fiil ve sual ile dakk-ı bâb etmek
+
+@@ 165
+{*: Kapı çalmak demektir.} ile ubudiyet suretinde hizmet edersin.
+
+@@ 166
+Hem nimetlerinin matbahlarına vâsıl edecek yollarda sülûk etmekle seni istimal eder. Tâ ki, ya istidad veya ihtiyaç veya fiil veya kal lisanıyla sen, kader ile tayin olunan tayinatını ve levazımatını alasın. Bununla beraber ne derece bir cehle düştüğünü anla ki, ihtiyarsız ve iktidarsız olduğun tufuliyet zamanında, en leziz rızkı sana ve hem rızkını tedarik edemeyen bütün zaîf hayvanlara erzaklarını ihsan eden Rezzak-ı Hakikî'yi ittiham ediyorsun ki; ol Rezzak herbir duayı işitir ve herbir hacatı bilir ve herbir şeye kudreti erişir. Öyle bir ganidir ki; yeryüzünü, yaz zamanında, zîhayat olan misafirlerine bir matbaha-i Rabbaniye yapar ki; her bir bostan bir kazandır. Ve her ⟦P51⟧ bir müsmir meyveli ağaç, bir kaptır. Bütün onları, -feyz ü rahmetinden- et'ime-i lezize ile doldurur. İncecik sicim gibi iplerle indirip bizlere ikram ediyor.
+
+@@ 167
+Madem iş böyledir. Vazife-i asliyeni yaptıktan sonra, seni istimal ettiği vakit, onun hesabıyla çalış, onun namıyla başla. İzin verdiği dairede amel et. Eğer vazife-i asliyen olan ubudiyetle vazife-i ârıziye muaraza etseler, sen vazifene bak. Ötekini, sahib-i hakikî olan Cenab-ı Hakk'a tefviz et ve ⟦A1: حَسْبُنَا اللّٰهُ وَنِعْمَ الْوَك۪يلُ ٭ نِعْمَ الْمَوْلٰى وَ نِعْمَ النَّص۪يرُ⟧ [Meali: "Allah bize yeter; O ne güzel vekildir." Âl-i İmrân Sûresi, 3:173. "O ne güzel dost ve ne güzel yardımcıdır!" Enfâl Sûresi, 8:40; Hac Sûresi, 22:78.] de.
+
+@@ 169 [başlık]
+Sekizinci Ders
+
+== 170 (tekrar; ÇEVRİLMEYECEK) بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ 
+   → بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ［「慈悲あまねく慈愛深きアッラーの御名によって」］
+
+@@ 171
+⟦A1: وَاِذَا سَاَلَكَ عِبَاد۪ى عَنّ۪ى فَاِنّ۪ى قَر۪يبٌ اُج۪يبُ دَعْوَةَ الدَّاعِ اِذَا دَعَانِ ٭ اُدْعُون۪ٓى اَسْتَجِبْ لَكُمْ ٭ قُلْ مَا يَعْبَؤُ۬ا بِكُمْ رَبّ۪ى لَوْلَا دُعَٓاؤُ۬كُمْ⟧
+
+@@ 172
+Şu âyetler, duanın mühim bir esas-ı ubudiyet olduğunu gösteriyor.
+
+@@ 173
+Ey hakikat-ı halden gafil müddeî! Dava ediyorsun ki: "Dua ediliyor, cevab verilmiyor. Âyet ise âmmdır."
+
+@@ 174
+Evvelen: Cevab vermek ayrıdır, kabul etmek ayrıdır. Belki cevab vermek daimîdir. Fakat is'af-ı hacet, mücîbin hikmetine tâbidir. Meselâ sen, tabibi çağırıyorsun. Dersin ki: "Ey hekim!" O da cevaben:
+
+@@ 175
+"Lebbeyk" der. Sonra dersin: "Bana şu taamı veyahut şu dermanı ver."
+
+@@ 176
+Hekim bazan münasib gördüğü matlubu aynen verir; bazan istediğinden daha a'lâsını verir; bazan da, senin hastalığına zarar olduğu için, cevab verdiği halde sana bir şey vermez.
+
+@@ 177
+Dua, bir nevi ibadet olduğu için, hâlis olmak gerektir. Tâ ki kabul olunsun. İbadetin semeratı ise uhrevîdir. Dünyevî işler, o ibadatın evkat-ı mahsusalarıdır. Meselâ yağmursuzluk, yağmur namazının vaktidir. Namaz, yağmur yağması için vaz' edilmemiştir. Umûr-u dünyeviye niyet edilse, o ibadet olan dua hâlis olmadığı için kabule lâyık olmaz.
+
+@@ 178
+Evet nasılki gurub, mağrib namazının vaktidir. Ay ve Güneş'in tutulmaları da, salât-ül küsuf vel-husuf denilen iki ibadat-ı mahsusanın vaktidir. Yoksa gaye değil ki, namaz kılmakla, tâ Güneş ve Kamer açılsınlar. Çünki Güneş ve Kamer'in açılmaları zamanı muayyendir. Fâtır-ı Zülcelal, bu iki âyât-ı azîmin nikabı zamanında yani perdelendikleri zamanda ibadını, ibadete davet eder.
+
+@@ 179
+Onun gibi, yağmursuzluk da yağmur namazının ⟦P54⟧ vaktidir. Yağmurun gelmesinin gayesi değil. Yağmursuzluk devam ettikçe -ol vechile- Allah'a ibadet devam eder. Yağmur geldiği vakit, vakti kaza olur.
+
+@@ 180
+Onun gibi, zalimlerin tasallutu ve beliyyelerin nüzulü zamanları, bazı ed'iye-i mahsusanın evkatıdır. Belki de o beliyyeler, o duaları söylettirmek içindir. Yoksa o dualar, sırf o beliyyelerin def'i için değildir. Belki bir nevi ubudiyet olan o dualar, o beliyyelerin devamı müddetince devam ederler. Eğer duaların berekâtıyla beliyyeler def' u ref' olunsalar
+
+@@ 181
+⟦A1: نُورٌ عَلٰى نُورٍ⟧ [Meali: Nûr üstüne nûr.]
+
+@@ 182
+Şayet ref' olunmazlarsa, denilemez ki: "Dua kabul olunmadı." Belki "Duanın vakti bitmedi" denilir.
+
+@@ 184 [başlık]
+Dokuzuncu Ders
+
+== 185 (tekrar; ÇEVRİLMEYECEK) بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ 
+   → بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ［「慈悲あまねく慈愛深きアッラーの御名によって」］
+
+@@ 186
+⟦A1: وَ التّ۪ينِ وَ الزَّيْتُونِ ٭ وَطُورِ س۪ين۪ينَ ٭ وَ هٰذَا الْبَلَدِ الْاَم۪ينِ ٭ لَقَدْ خَلَقْنَا اْلاِنْسَانَ ف۪ٓى اَحْسَنِ تَقْو۪يمٍ ٭ ثُمَّ رَدَدْنَاهُ اَسْفَلَ سَافِل۪ينَ⟧ [Meali: "Tîn'e ve zeytûn'a andolsun. Sinâ dağına andolsun, Bu güvenli şehre (Mekke'ye) andolsun ki, Biz, gerçekten insanı en güzel bir biçimde yarattık. Sonra onu, aşağıların aşağısına indirdik." Tin Sûresi, 95:1-5.]
+
+@@ 187
+Ey insan! Senin önünde iki yol var. Birisinden gitsen, kâinatın esfel-i safilînine gidersin. Diğer yoldan gidersen, a'lâ-yı illiyyîn-i şerefe çıkabilirsin. Şu hakikatı dokuz mukaddeme ile beyan ederiz.
+
+== 188 (tekrar; ÇEVRİLMEYECEK) Birinci Mukaddeme:
+   → 第一の前提：
+
+@@ 189
+İnsanın, en cüz'î bir küçük cüz'den tâ en küllî bir küll-ü ekbere kadar alâkat ve hacatı intişar ettiğinden; o insana lâyık değil ki; herşeyin melekûtu elinde, herşeyin hazaini yanında, hiçbir mekânda olmadığı ve hiçbir şey onun yanında bulunmadığı halde her mekânda ve herşeyin yanında olan Zât-ı Zülcelal'den başka şeylere ibadet etsin. Zira nihayetsiz hacat-ı insaniyeyi ⟦P56⟧ îfaya muktedir, ancak nihayetsiz bir kudret ve nihayetsiz bir ilim sahibi olabilir. Öyle de, ubudiyete şâyan dahi yalnız odur.
+
+== 190 (tekrar; ÇEVRİLMEYECEK) İkinci Mukaddeme:
+   → 第二の前提：
+
+@@ 191
+İnsanda iki cihet var.
+
+== 192 (tekrar; ÇEVRİLMEYECEK) Birinci Cihet:
+   → 第一の側面：
+
+@@ 193
+Vücud ve icad, hayır ve fiil cihetidir. İkinci Cihet: Naks ve kusur cihetidir.
+
+@@ 194
+İnsan, birinci cihette karınca ve arıdan daha aşağı, ankebut ve sivrisinekten daha zaîftir. Fakat ikinci cihette; adem ve tahrib, şer ve infial cihetinde, semavat ve arz ve cibalden daha büyüktür. Meselâ: İyilik ettiği vakitte, yalnız vüs'ati nisbetinde eli ulaşır, kuvveti yettiği miktarınca iyilik edebilir. Fakat fenalık ettiği vakitte, fenalığı tecavüz ve intişar eder.
+
+@@ 195
+İşte küfür, bir seyyiedir. Fakat mecmu' kâinatın tahkirini tazammun eder. Çünki şu mevcudatı ve şu mektubat-ı Rabbaniyeyi derecelerinden ve kıymetlerinden düşürüp, abesiyet ve tesadüfün oyuncağı ve zeval ve firak ile sür'atle mütegayyir mevadd-ı vâhiye derekesine ve hiçliğe sukut ettirir. Ve insan denilen ve esma-i kudsiye-i İlahiyenin cilvelerini ilân eden ve bir kaside-i mevzune-i manzume-i ⟦P57⟧ hikmet ve bir şecere-i bâkiyenin cihazatını câmi' olan mu'cize-i kudret bir çekirdeği ve haml-i emanetle, a'zam-ı mevcudata tefevvuk eden bir halife-i arzı, en zelil bir hayvan-ı fâni-i zâilden daha zelil ve daha zaîf, daha âciz, daha fakir ve seri-üz zeval ve't-tahavvül bir levha derekesine indirir.
+~~ BENZER sozler:02023
+~~ KAYNAK FARKLARI (benzer → bu): “mevcudatın âlî bir makamı, ehemmiyetli bir vazifesi vardır. Zira onlar,” → “mevcudatı ve şu”; “Rabbaniye” → “Rabbaniyeyi derecelerinden”; “meraya-yı Sübhaniye ve memurîn-i İlahiyedirler. Küfür ise; onları âyinedarlık ve vazifedarlık ve manidarlık makamından” → “kıymetlerinden”; “derekesine” → “”; “firakın tahribiyle çabuk bozulup değişen” → “firak ile sür'atle mütegayyir”; “fâniyeye” → “vâhiye derekesine”; “ehemmiyetsizlik, kıymetsizlik, hiçlik mertebesine indirdiği gibi.. bütün kâinatta” → “hiçliğe sukut ettirir.”; “mevcudatın âyinelerinde nakışları” → “insan denilen”; “cilveleri ve cemalleri görünen esma-i İlahiyeyi inkâr ile tezyif eder. Ve insanlık denilen, bütün” → “”; “güzelce” → “”; “” → “ve”; “” → “mevzune-i”; “çekirdek-misal” → “olan mu'cize-i kudret”; “mu'cize-i kudret-i bahire” → “çekirdeği”; “emanet-i kübrayı uhdesine almakla yer, gök, dağa” → “haml-i emanetle, a'zam-ı mevcudata”; “ve melaikeye karşı rüchaniyet kazanan” → “”; “sahib-i mertebe-i hilafet-i arziyeyi;” → “halife-i arzı,”; “” → “ve”; “” → “ve seri-üz zeval ve't-tahavvül”; “derekeye atar. Ve manasız, karmakarışık, çabuk bozulur bir âdi” → “”
+~~ bu birimde ortak kısım: “tazammun eder. Çünki şu mevcudatı … ve't-tahavvül bir levha derekesine indirir.”; benzer metinde ortak kısım: “tazammun eder. Çünki şu mevcudatın … bir âdi levha derekesine indirir.”
+~~ MEVCUT ÇEVİRİSİ: たとえば、不信仰は、一つの悪であり、一つの破壊であり、真と認めないことである。しかし、そのただ一つの悪行は、万有のすべてへの侮り、アッラーのすべての御名への蔑み、人間性のすべてへの辱めを、内に含んでいる。なぜなら、これらの存在物には、高い地位があり、重要な務めがあるからである。すなわち、それらは、主の書簡であり、至聖なる御方の鏡であり、アッラーの命を受けて務めるものたちである。ところが不信仰は、それらを、鏡となり、務めを担い、意味を宿すという地位から引きずり下ろし、虚しさと偶然との玩具という低みへ、また、衰滅と別離との破壊によってたちまち壊れ移ろう、はかない物質へ、取るに足らぬもの、価値なきもの、無に等しいものという段階へと貶める。それとともに、万有のすべてのうちに、また存在物という鏡のうちに、その文様と顕れと美とが見られるアッラーの御名を、否認することによって蔑むのである。さらに、人間と呼ばれるもの――アッラーの聖なるすべての御名の顕れを美しく告げ知らせる、叡智をもって韻律に編まれた一篇の頌詩であり、永続する一本の樹の諸装備を内に集めた種子のごとき、輝かしい御力の奇跡であり、最大の信託をその身に引き受けることによって、地と天と山とに優り、天使に対しても優位を得る、大地における代理者（ハリーファ）の位階の持ち主――を、はかなく消え去る、最も卑しい動物よりもなお卑しく、なお弱く、なお無力で、なお貧しい低みへと投げ落とす。そして、意味もなく、乱雑に入り乱れ、たちまち損なわれる、ありふれた一枚の看板という低みへと貶めるのである。
+
+@@ 196
+Demek nefs-i emmare, şer cihetinde nihayetsiz cinayet işleyebilir. Hayır ve vücudda iktidarı pek cüz'îdir. Fakat enaniyeti bırakıp hayrı, vücudu ve tevfikı Allah'tan istese, şerden ve tahribden ve itimad-ı nefisten içtinab edip istiğfar ederek tam bir abd olsa, ⟦A1: يُبَدِّلُ اللّٰهُ سَيِّئَاتِهِمْ حَسَنَاتٍ⟧ [Meali: "Allah onların günahlarını silip yerlerine iyilikler verir." Furkan Sûresi, 25:70.] sırrınca, nihayetsiz kabiliyet-i şer, nihayetsiz kabiliyet-i hayra inkılab eder; a'lâ-yı illiyyîne çıkar.
+
+== 197 (tekrar; ÇEVRİLMEYECEK) Üçüncü Mukaddeme:
+   → 第三の前提：
+
+@@ 198
+İnsanda iki vecih var. İnsan, şu hayata nâzır birinci vechiyle öyle bir mahluktur ki; ona ihtiyardan bir şa're (yani, saç gibi cüz'î), iktidardan bir zerre, hayattan bir şu'le, ömürden bir dakika, mevcudiyetten bir cüz'-ü cüz'î verilmiş ki; tabakat-ı kâinatta serilmiş hadsiz enva'dan, adedsiz efraddan küçük, nâzik, zaîf bir ferddir.
+
+@@ 199
+Fakat ubudiyete nâzır ikinci vechiyle, hususan acz ve fakr cihetinde, pek büyük bir vüs'ati var. Çünki mahiyet-i maneviye-i insanîde nihayetsiz azîm bir acz, hadsiz cesîm bir fakr mündericdir ki; bu cihetle, kudreti nihayetsiz bir kadîrin, gınası nihayetsiz gani bir zâtın hadsiz tecelliyatına câmi' geniş bir âyine olmuştur.
+
+== 200 (tekrar; ÇEVRİLMEYECEK) Dördüncü Mukaddeme:
+   → 第四の前提：
+
+@@ 201
+İnsan hayat-ı hayvaniye-i maddiye-i dünyeviye cihetinde öyle bir çekirdeğe benzer ki; kudretten mühim cihazlar, kaderden dakik proğramlar insana verilmiş. Tâ ki insan, toprak altında dar âlemden çıkıp, geniş olan âlem-i fezada bir ağaç olmasını Hâlıkından o istidad lisanıyla istesin. Halbuki o insan sû'-i mizacından, o cihazatı ve o proğramları bazı mevadd-ı muzırra-i vâhiyenin celbine sarfedip o dar yerde, cüz'î bir telezzüz içinde, kısa bir zamanda faidesiz tefessüh ettirir. Mes'uliyet-i maneviyeyi yüklenip gider. Fakat insan hayat-ı maneviye-i ubudiyet cihetinde âmâlinin dalları ebede uzanmış bir şecere-i bâkiyenin makinesi ve şu şecere-i kâinatın bir münevver meyvesidir.
+
+== 202 (tekrar; ÇEVRİLMEYECEK) Beşinci Mukaddeme:
+   → 第五の前提：
+
+@@ 203
+İnsanın fiil ve sa'y-i maddî cihetiyle daire-i tasarruf ve mâlikiyeti, bir hayvan-ı zaîf ve âcizin daire-i ⟦P59⟧ tasarruf ve mâlikiyetinden daha dardır. Çünki insan, elini uzatsa ona yetişir. Fakat insan, infial ve dua ve sual cihetinde şu misafirhane-i dünyada, bir misafir-i azizdir. Hem öyle bir kerime misafirdir ki; o kerim, bütün hazain-i rahmetini insana açmış ve bedayi'-i san'atını ona müsahhar etmiş. Hem öyle bir daire-i azîmeyi onun tenezzühüne müheyya etmiş ki; nısf-ı kutru, medd-i nazarı kadar kılmış. Yani gözü gidinceye kadar geniştir, belki hayalinin gittiği yere kadar kabiliyet vermiş, belki daha geniş kılmış.
+
+== 204 (tekrar; ÇEVRİLMEYECEK) Altıncı Mukaddeme:
+   → 第六の前提：
+
+@@ 205
+İnsan, hayat-ı hayvaniye lezzetinde ve kemalinde ve selâmetinde ve metanetinde, serçe kuşundan üç derece aşağıdır. Zira geçmiş zamanın hüzünleri, gelecek zamanın korkuları insanın herbir lezzetinde bir elem izi bırakıyor. Hayvanda ise o yok. Lezzeti, elemsizdir. Fakat insan, sermaye cihetinde çok derece en a'lâ kuştan daha âlî, daha zengindir. Zira cihazat-ı maneviyesi pek çok ve akıl vasıtasıyla, hâssalarında bir inkişaf, bir tafsil, bir vüs'at var. Ve kesret-i hacat vasıtasıyla hayvanda bulunmayan fevkalâde bir tenevvü-ü hissiyat ve câmiiyet-i fıtrat içinde kesret-i makasıd ve vezaif vasıtasıyla inbisat-ı âlât ve enva'-ı ibadata müstaid; ⟦P60⟧ ve her bir tohuma câmi' istidadatında, ekser-i meratib peyda olmuş.
+
+@@ 206
+İnsandaki şu tarz-ı zenginlik gösteriyor ki; insanın vazife-i asliyesi: Aczini ve fakrını ve kusurunu derkederek ubudiyetle ilân etmek ve hacatının celbi için dua etmek ve mevcudatın tesbihatını görüp müşahede ederek şehadet etmek ve nimetleri görüp tefekkür içinde şükretmek ve ibret içinde bakmaktır. En edna aklı olan anlar ki; şu cihazat, şu hayat-ı fâniyenin idamesi için verilmemiştir. Belki bir hayat-ı bâkiyenin sermayesidir. Temsil, hakikatı fehme takrib eder. Meselâ:
+
+@@ 207
+Bir zât, bir hâdimine on altun verdi. Tâ mahsus güzel bir kumaştan kendine bir kat libas satın alsın. O hâdim gitti, o kumaşın en a'lâsından mükemmel bir libas aldı. Sonra o zât, diğer bir hâdimine bin altun verdi. Bir kâğıt içinde bazı şeyler yazdı, cebine koydu. Bir ticarete gönderdi. Her aklı başında olan bilir ki; o sermaye, bir kat libas almak için değil. Zira evvelki hâdim, on altun ile en a'lâ kumaştan bir kat libas almış. Bu bin altun bir kat libasa sarfedilmez. Şayet bu hâdim kâğıdı okumayıp, evvelki hâdime bakarak bütün parayı bir kat libasa verse; hem o kumaşın en ⟦P61⟧ çürüğünden, hem evvelkinin daha ednasından alsa; elbette böyle yapan ahmak hâdim şiddetle tazib ve hiddetle te'dib edilecektir.
+~~ BENZER sozler:00682
+~~ KAYNAK FARKLARI (benzer → bu): “hizmetkârına” → “hâdimine”; “verip,” → “verdi.”; “yazılı olarak onun” → “yazdı,”; “” → “Bir”; “Şimdi,” → “”; “Çünki” → “Zira”; “hizmetkâr, yirmi altunla” → “hâdim, on altun ile”; “olduğundan, elbette” → “”; “ikinci hizmetkâr, cebine konulan” → “hâdim”; “belki” → “”; “hizmetçiye bakıp,” → “hâdime bakarak”; “dükkâncıya bir” → “”; “libas için verip,” → “libasa verse;”; “ve arkadaşının libasından elli derece aşağı bir libas” → “hem evvelkinin daha ednasından”; “o” → “böyle yapan ahmak”; “nihayet derecede ahmaklık etmiş olacağı için” → “”
+~~ bu birimde ortak kısım: “o zât, diğer bir hâdimine … tazib ve hiddetle te'dib edilecektir.”; benzer metinde ortak kısım: “O zât, diğer bir hizmetkârına … tazib ve hiddetle te'dib edilecektir.”
+~~ MEVCUT ÇEVİRİSİ: その後、召使いは見た。かの人が、もう一人の僕に金貨一千枚を与え、いくつかのことを書きつけた一枚の紙をその懐に入れ、商いに送り出したのを。さて、理性の確かな者なら誰でも知っている。その元手は、一揃いの衣服を買うためのものではない。なぜなら、先の僕が金貨二十枚で、最上の布地の衣服を一揃い買った以上、この千枚の金貨が、一揃いの衣服に費やされるはずはないからである。もしも、この二番目の僕が、懐に入れられた紙を読まず、かえって先の召使いのほうを見て、金貨のすべてを一揃いの衣服のためにある店の主に渡し、しかもその布地の最も傷んだもので作られた、仲間の衣服より五十段も劣る衣服を買ったならば、この僕は、この上ない愚行を犯したのであるから、必ずや激しい懲罰を受け、怒りをもって懲らしめられるであろう。
+
+@@ 208
+Ey Said! Aklını başına topla. Sermaye-i ömrünü ve hayat-ı istidadını hayvan gibi; belki hayvandan daha aşağı şu hayat-ı fâniye-i maddiyeye sarf ve hasretme. Yoksa, en a'lâ hayvandan yüz derece yüksek olduğun halde; en edna hayvandan yüz derece aşağı düşersin.
+
+== 209 (tekrar; ÇEVRİLMEYECEK) Yedinci Mukaddeme:
+   → 第七の前提
+
+@@ 210
+İnsan bir nazik, nazenin çocuğa benzer. Za'fında büyük bir kuvvet, aczinde büyük bir kudret vardır. Eğer za'fını anlayıp dua etse, aczini bilip istimdad etse, metalibine öyle muvaffak olur ve makasıdı ona öyle müsahhar olur ki; iktidar-ı zâtîsiyle, öşr-i mi'şarına muvaffak olamaz. Nasılki nazdar bir çocuğun ağlamasıyla matlubuna öyle muvaffak olur ve öyle kavîler ona müsahhar olurlar ki, bin defa kendi kuvvetçiğiyle onlara yetişemez. Demek ki; saltanat-ı insaniyet, celb ve gasbetmekle ve galib olmakla değildir. Belki insana bu derece müsahhariyetin sebebi: Şefkat ve rahmet ve hikmet-i Hâlıktır ki; eşyayı, insana müsahhar etmiş. Bir gözsüz akrep ve bir ayaksız yılan gibi haşerata mağlub olan insana, bir kurttan ipeği ⟦P62⟧ giydiren ve bir böcekten balı yediren, za'fının semeresi olan teshir-i Rabbanîdir. Yoksa netice-i iktidarı değildir.
+
+@@ 211
+Ey Said! Madem ki iş böyledir; gurur ve enaniyeti bırak. Dergâh-ı uluhiyetinde, acz u za'fını, fakr u fâkatini istimdad ve lisan-ı tazarru' ve ubudiyetle ve dua ile ilân et. Ve de:
+
+== 212 (tekrar; ÇEVRİLMEYECEK) حَسْبُنَا اللّٰهُ وَنِعْمَ الْوَك۪يلُ 
+   → حَسْبُنَا اللّٰهُ وَنِعْمَ الْوَك۪يلُ［「われらにはアッラーで十分である。何とすばらしい、委ねられる御方（ワキール）であられることか」（イムラーン家章3:173）］
+
+== 213 (tekrar; ÇEVRİLMEYECEK) Sekizinci Mukaddeme:
+   → 第八の前提
+
+@@ 214
+Evet insan, çendan nefsinde ve suretinde hiçtir ve hiç hükmündedir. Fakat vazife ve mertebe noktasında, şu kâinat-ı muhteşemenin seyircisi ve şu mevcudatın lisan-ı nâtıkı ve şu kitab-ı âlemin mütalaacısı ve şu müsebbih ve âbid mahlukatın nâzırı ve ustabaşısı hükmündedir.
+
+@@ 215
+Evet insan, şu dünyaya bir misafir olarak gönderilmiş. Ve insana mühim istidadat ve o istidadata göre mühim vezaif tevdi' edilmiş.
+
+@@ 216
+Hem insan -insan olmak için- kendine göre bir derece bu gayeye çalışmalıdır. Bu gayeler ise:
+
+== 217 (tekrar; ÇEVRİLMEYECEK) Evvelen:
+   → 第一に、
+
+@@ 218
+Şu kâinatta saltanat-ı rububiyetini tasdik ile, mehasin-i kemalâtına nezaret etmektir.
+
+== 219 (tekrar; ÇEVRİLMEYECEK) Sâniyen:
+   → 第二に、
+
+@@ 220
+Esma-i kudsiye-i İlahiyenin nukuş-u bedayi'kâranelerini birbirine gösterip dellâllık etmektir.
+
+== 221 (tekrar; ÇEVRİLMEYECEK) Sâlisen:
+   → 第三に、
+
+@@ 222
+Künuz-u mahfiye olan esma-i Rabbaniyenin cevherlerini mizan-ı idrak ile tartmak ve kıymet vermektir.
+
+== 223 (tekrar; ÇEVRİLMEYECEK) Râbian:
+   → 第四に、
+
+@@ 224
+Kalem-i kudretin mektubatını mütalaa ile tefekkür etmektir.
+
+== 225 (tekrar; ÇEVRİLMEYECEK) Hâmisen:
+   → 第五に、
+
+@@ 226
+Fıtratın letaif ve müzeyyenatını temaşa etmekle, Fâtır'ın marifetine ve rü'yetinin temaşasına iştiyak göstermektir.
+
+== 227 (tekrar; ÇEVRİLMEYECEK) Sâdisen:
+   → 第六に、
+
+@@ 228
+Sâni'-i Zülcelal'in san'atının mu'cizeleriyle kendini tanıttırmasına ve bildirmesine mukabil, iman ve marifet ile mukabele etmektir.
+
+== 229 (tekrar; ÇEVRİLMEYECEK) Sâbian:
+   → 第七に、
+
+@@ 230
+Rahîm-i Kerim'in semerat-ı rahmetinin müzeyyenatı ile kendini teveddüd suretinde sevdirmesine mukabil, ona hasr-ı muhabbet ve taabbüd ile tahabbüb etmektir.
+
+== 231 (tekrar; ÇEVRİLMEYECEK) Sâminen:
+   → 第八に、
+
+@@ 232
+Mün'im-i Hakikî'nin maddî ve manevî nimetlerin lezaizi ile insanı perverde etmesine mukabil, fiil ve hal ve kal ile hattâ elinden gelse bütün havâssı ve letaifi ile o Mün'im-i Hakikî'ye şükür ve hamdetmektir.
+
+== 233 (tekrar; ÇEVRİLMEYECEK) Tâsian:
+   → 第九に、
+
+@@ 234
+Celil-i Mutlak'ın (Celle Celalühü) ve
+
+@@ 235
+Cemil-i Mutlak'ın (Azze Cemalühü) kâinatın mezahirinde ve mevcudatın âyinelerinde kibriya ve kemalini, celal ve cemalini izhar etmesine mukabil; tekbir ve tesbih ile ve mahviyet içinde ubudiyet ile ve hayret ve muhabbet içinde secde ile mukabele etmektir.
+
+== 236 (tekrar; ÇEVRİLMEYECEK) Âşiren:
+   → 第十に、
+
+@@ 237
+O Rahman'ın rahmetinin derece-i vüs'atini ve servetinin derece-i kesretini ve ittikan ve intizam içinde cûd-u mutlakını göstermesine mukabil, tahmid ve ta'zim içinde iftikar ile sual etmektir.
+
+@@ 238
+Hem san'atının letaif ve antikalarını sath-ı zeminde teşhir etmesine mukabil, takdir ve tahsin ve istihsan ile mukabele etmektir. Hem şu kasr-ı kâinatta, taklid edilmez sikkeleriyle ve ona mahsus hâtemleriyle ve ona münhasır turralarıyla ve ona has fermanlarıyla bütün mevcudata damga-i vahdet koymasına ve âyât-ı tevhidi nakşetmesine ve aktar-ı âfâkta bayrak-ı vahdaniyetini ilân etmesine mukabil; tasdik ile, iman ve tevhid ile, iz'an ve şehadet ve ubudiyet ile mukabele etmektir. İşte bunlar gibi vücuh-u ibadat ve tefekkürat ile insan hakikî insan olur. Ahsen-i takvimde olduğunu gösterir. Yümn-ü iman ile emanete mâlik emin bir halife-i arz olur.
+
+== 239 (tekrar; ÇEVRİLMEYECEK) Dokuzuncu Mukaddeme:
+   → 第九の前提
+
+@@ 240
+İnsan cismaniye-i nebatiye ve maddiye-i hayvaniye cihetinde; sagir bir cüz'î, hakir bir cüz', fakir bir mahluk, zaîf bir hayvandır ki; mevcudat-ı dehhaşe-i seyyale-i mütemevvicenin dalgaları içinde çalkanıp gidiyor. Fakat muhabbetullahı tazammun eden imanın nuruyla münevver olan İslâmiyetin terbiyesiyle tekemmül eden insaniyet cihetinde, ubudiyeti içinde bir sultan ve cüz'iyeti içinde bir küllî; hakareti içinde makamı pek büyük ve daire-i nezareti pek geniş bir nâzırdır ki; diyebilir: "Dünya hanemdir; Güneş lâmbamdır; bu nebatat ve hayvanat, hattâ insanlar, şu hanemin levazımatı ve müzeyyenatıdır." Eğer ubudiyetinde tam bu kasra mâlik olsa, sultanlar ve güneşler, onun kasrının ecza ve ahcarı hükmüne girerler.
+
+@@ 241
+İşte şu sırdandır ki; bazı böyle fakir bir kimse kendini, kendinden çok mertebe a'lâ olandan a'lâ görür. Nasılki bir adam elindeki bir âyineyi güneş ile mütele'le olan, yani parlayan bir denize mukabil tutsa; hem deniz, hem güneş, hem dağlar âyinesinin içine girer. Eğer aşk veya istiğrak ile bir nevi sekri de varsa, avucundaki âyinesini, denizden daha büyük ⟦P66⟧ tevehhüm eder. Hem her makamın bazı zılleri bulunur. Zılli asıl zannetse, şatahata düşer.
+
+@@ 242
+Şu tahkikattan anlaşıldı ki, insanın önünde iki yol var. O yoldan birinde nefsi ve şeytanı dinleyip gitse, esfel-i safilîne düşer. Diğerinde, hak ve Kur'anı dinleyip gitse, a'lâ-yı illiyyîne çıkar. Kâinatın bir takvim-i zîşanı olur.
+
+## Sonraki bağlam (çevrilmeyecek)
+Onuncu Ders
+بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allah'ın adıyla.]

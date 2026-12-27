@@ -1,0 +1,502 @@
+# PARÇA dvan_002 — Divan-ı Harb-i Örfî (sayfa 59–82)
+
+## Terimler (bu parçada geçenler; bağlayıcı)
+sani → 造り主  ※Sâni' (masnu' = 御作品, san'at = 匠の技・御業)
+kerim → 寛大なる御方  ※Kur'an-ı Kerim'de 尊き
+vahdet → 一性  ※çokluğun mukabili; bağlama göre 統一・唯一性
+malik i hakiki → 真の所有者
+mahbub → 愛される者  ※Mahbub-u Hakikî: 真に愛さるべき御方
+ferd → 無二なる御方（ファルド）  ※İsm-i Ferd
+sifat → 属性  ※Allah için 御属性
+kemal → 完全性  ※kemal-i intizam: 完全なる秩序; kemalât: 諸々の完成・完全性
+hakimiyet → 統治・主権
+azamet → 偉大さ
+kelam i ezeli → 無始の御言葉
+inayet → 恩顧
+merhamet → 憐れみ
+kesb → 獲得（カスブ）
+hatem → 封印
+kuran i kerim → 尊きクルアーン
+i caz → 奇跡性（イウジャーズ）  ※i'caz 模倣を許さぬ奇跡性; îcaz (kısalık) ise 簡潔さ
+mucize → 奇跡  ※mu'cizat 諸奇跡
+sure → 章  ※sure adı §7
+tefsir → 解釈（タフスィール）  ※eser için 注釈書
+belagat → 修辞の妙（バラーガ）  ※ilm-i belâgat 修辞学
+hatem ul enbiya → 諸預言者の封印
+peygamber → 預言者
+sahs i manevi → 精神的共同人格  ※bir şahıs hakkında 霊的人格
+asr i saadet → 至福の時代
+sahabe → 教友（サハーバ）
+ummet → 共同体（ウンマ）
+seriat → シャリーア（聖法）
+seriat i garra → 輝かしきシャリーア
+mezheb → 法学派
+farz → 義務（ファルド）  ※farz-ı kifaye 連帯義務, farz-ı ayn 個人義務
+vacib → 必須（ワージブ）  ※kelâm/felsefede 必然（的存在）
+takva → 敬畏（タクワー）
+ramazan → ラマダーン月
+tovbe → 悔悟（タウバ）
+fikir → 思索・考え
+ibadet → 崇拝行為（イバーダ）
+iman → 信仰（イーマーン）  ※parantez yalnız ilk geçişte
+hakikat → 真理  ※bir şeyin iç yüzü manasında 真実相・実相
+hakaik → 諸真理
+tevhid → 唯一性の信仰（タウヒード）
+gaflet → 無自覚（ガフラ）  ※アッラーを忘れた状態
+sefahet → 放蕩
+dinsiz → 無宗教の  ※dinsizlik 無宗教
+mizan → 秤（ミーザーン）  ※düzen/ölçü manasında 均衡・尺度
+kabir → 墓
+ahiret → 来世
+cennet → 楽園  ※cennet-i a'lâ 至高の楽園, Firdevs フィルダウス
+tuba → トゥーバー（楽園の樹）
+israfil → イスラーフィール
+ecel → 定められた寿命（アジャル）
+ecnebi → 外国の
+dunya → 現世  ※yerküre/âlem manasında 世界
+beka → 永続
+fena → 消滅  ※kötü manasında 悪い; tasavvufta 滅却（ファナー）
+ezeli → 無始の
+ebedi → 永遠の
+alem → 世界
+kanun u → 法則
+muhal → 不可能  ※farz-ı muhal: 不可能を仮定するならば
+nefis → ナフス（自我）  ※bölümde ilk geçişten sonra ナフス; "nefsinde/nefs-i emirde" gibi deyimlere dikkat
+kalb → 心  ※organ ise 心臓
+ruh → 魂  ※霊魂; "Ruh-ul Kudüs" 聖なる霊
+akil → 理性
+vicdan → 良心
+sirr i → 秘義  ※latife olarak sır: 秘奥（スィッル）
+istidad → 素質
+fitrat → 天性（フィトラ）  ※yaratılış manasında 創造
+nokta i istinad → 拠り所
+riya → 見せかけ（リヤー）
+muhabbet → 愛
+hamiyet → 義侠心  ※hamiyet-i milliye 民族への義侠心, -diniye 宗教への義侠心
+keramet → 聖者の奇瑞（カラーマ）
+mursid → 導師（ムルシド）
+cezbe → 霊的牽引（ジャズバ）
+ehl i takva → 敬畏の徒
+ittihad i islam → イスラームの団結
+nur talebe → ヌールの学徒
+eski said → 旧サイード
+said → サイード
+sozler → 『言葉集』  ※tek söz: 第〜の言葉
+soz → 言葉  ※Yirminci Söz: 第二十の言葉
+divan i harb i orfi → 戒厳令軍法会議  ※kitap adıysa 『』
+zerre → 微粒子
+hizmet → 奉仕
+medrese → メドレセ（イスラーム学院）
+salahaddin → サラーハッディン  ※tarihî kumandan: サラーフッディーン
+hakki → ハック
+emin → エミン
+imam i ali → アリー  ※İmam-ı Ali: イマーム・アリー
+ibn i sina → イブン・スィーナー
+eflatun → プラトン
+sa d i taftazani → タフターザーニー
+muslim → ムスリム（ハディース学者）  ※Buharî ve Müslim: 『ブハーリー』『ムスリム』の両正伝集
+omer → ウマル  ※sahabe; Türk şahıs オメル
+adem → アーダム  ※aleyhisselâm; "adem" (yokluk) ise 無
+eyyub → アイユーブ
+belkis → ビルキース
+istanbul → イスタンブル
+kabe → カアバ
+avrupa → ヨーロッパ
+asya → アジア
+hurriyet → 自由  ※Hürriyetin ilanı/devri: 立憲自由（1908年）
+mesrutiyet → 立憲制
+istibdad → 専制
+ittihad i muhammedi → ムハンマド連合
+demokrat → 民主党  ※Demokratlar 民主党員たち
+beraet → 無罪判決
+medeniyet → 文明
+kure i arz → 地球
+zihayat → 生命あるもの
+hakim → 英明なる御方（ハキーム）  ※Hakîm (hikmet sahibi); Hâkim (hükmeden) ise 統治者・裁定者; mahkeme hâkimi 裁判官; felsefeci "hakîm/hükema" 哲人
+alim → 全知なる御方  ※Alîm; âlim/ülema (şahıs): 学者
+mudebbir → 差配し給う御方
+taklid → 模倣
+hak → 真理・権利・正当  ※bağlama göre; ihkak-ı hak 権利の実現
+adem i → 〜の無・〜しないこと  ※adem-i kabul 受け入れないこと, kabul-ü adem 無を肯定すること
+vucud → 存在  ※beden manasında 身体
+vesselam → 平安あれ（ワッサラーム）
+mazhar → 顕れの場
+ziya → 光輝  ※nur'dan ayrı
+mesreb → 流儀
+meslek → 道筋  ※velayet mesleği
+masadak → （意味の）当てはまるもの
+himmet → 霊的な助力（ヒンマ）  ※Gavs'ın himmeti
+malik → 所有し給う御方（マーリク）  ※ism-i İlahî
+illet → 原因  ※hikmet mukabili
+manyetizma → 動物磁気（催眠術）
+dustur → 規範
+mevlevi → メヴレヴィーの修道者
+insa → 築き上げること（インシャー）
+hamiyet i islamiye → イスラームの義侠心
+tezyin → 飾りつけ
+zaruret → やむを得ぬ必要  ※fıkhî
+nefh i sur → 角笛の吹き鳴らし
+muvazene → 均衡
+burak → ブラーク
+feyz → 霊的な恵み（ファイズ）
+sureyya → すばる
+icma → 合意（イジュマー）
+muhakkik → 究明の学者／究明を極めた
+mevcud → 存在し給う御方（マウジュード）  ※isim
+adalet i mahza → 純粋な正義
+meczub → 霊的に牽引されし者（マジュズーブ）
+hukukullah → アッラーの権利（フクークッラー）
+kamet → イカーマ（礼拝開始の告知）
+marifet → 知（マアリファ）
+tasdik → 真実と認めること（タスディーク）  ※tasavvur mukabili
+varta → 陥穽
+tekye → 修道場（テッケ）
+silsile → 系譜（スィルスィラ）  ※tarîkat
+munasebet → 結びつき  ※kelimeler/harfler arası
+menzil → 宿（第二の宿、第三の宿）  ※Âyetü'l-Kübra seyyahının ikinci/üçüncü menzili
+cihet ul vahdet → 全体を一つに結ぶ側面
+meclis i mebusan → 国民議会
+inkilab → 変転
+tekfir → 不信仰宣告（タクフィール）
+niyet → 意図（ニーヤ）
+nokta → 『ヌクタ（点）』  ※risale adı
+hilafet → 代理者（ハリーファ）たること  ※Hz. Âdem
+makes → 映し出す場
+menba → 源泉  ※Birinci Menba'
+mehaz → 源泉
+engizisyon → 異端審問
+sahra yi kebir → サハラ大砂漠
+ikaz → 警醒  ※Yirmibirinci Söz'ün beş ikazı
+tahayyul → 想像
+zahirperest → 外面のみを崇める
+ihya → 生かすこと（生命を与えること）  ※hayat vermek
+asil → 根本（第〜の根本）  ※On İki Asıl başlıkları
+hasene → 善（ハサナ）  ※sevab birimi
+heva → 我欲  ※nefis ve heva
+beraat → 卓越（バラーア）  ※beyan
+medeniyet i hazira → 現代文明
+medar → 根拠  ※Birinci Medar
+hale → ハレー彗星  ※kuyruklu yıldız
+lillah → リッラー（アッラーのために）
+kafi → すべてを満ち足らわせ給う御方  ※esmâ
+dekart → デカルト
+divan → 詩集（ディーワーン）  ※şiir
+lasiyyema → ラー・スィイヤマー（とりわけ）
+tasarruf → 行使（タサッルフ）  ※meyelandaki
+tedbir → 差配すること  ※fiil-i İlahî
+tenzil → 一方のものを他方のものの位に置いて語ること（タンズィール）  ※belâgatta; bir şeyi başka şey menzilesine koymak
+istida → 請願書
+nazar → まなざし（ナザル）
+istibdad i mutlak → 絶対的専制
+rehber → 『青年の導き』  ※Gençlik Rehberi
+mursid i umumi → 万人の導師
+tehaluf → 相違（タハールフ）  ※tevafuk mukabili
+secaat → 勇気
+terakki → 上昇  ※belâgat, tedelli zıddı
+mahv → 消え去り（マフウ）
+tahkik → 究明（タフキーク）  ※iman
+zaman i saadet → 至福の時代
+cebr → 強制（ジャブル）
+marife → 定形（マアリファ）
+bismark → ビスマルク
+omr u tabii → 自然の寿命
+meyl ul istikmal → 完成への志向
+meyl ut terakki → 進歩への志向
+esas → 事件番号  ※numarası
+heva i nefs → 我欲
+saltanat → 王権（の実質）  ※mana-yı saltanat
+telahuk u efkar → 思想の積み重ね
+kanun u esasi → 根本法
+kiyas → 推論（キヤース）  ※mantık
+mebus → 国会議員
+divan i harb → 軍法会議
+sahib → 持ち主なる御方（サーヒブ）  ※ism-i İlahî
+cemiyet → 結社
+zaif → 弱い（ダイーフ）  ※hadis
+hareket ordusu → 行動軍（ハレケト・オルドゥス）
+burhan → ブルハン  ※şahıs
+izhar → 『イズハール』  ※kitap
+muhammed → ムハンメト  ※Türk şahıs, Nur talebesi
+burhan i bahir → 燦然たる論証
+nihad → ニハト  ※biraderzade
+kars → カルス
+su i kasd → 害意ある企て
+dini ceride → 『宗教新聞（ディーニー・ジェリーデ）』
+selanik → サロニカ（セラーニク）
+mesveret i seriye → シャリーアにかなう協議
+hurriyet i seriye → シャリーアにかなう自由
+rumeli → ルメリ
+dersaadet → 「幸福の門」（デルサアーデト）
+dava → 大義  ※ülkü manasında
+vaiz → 説教師
+mesruta i mesrua → シャリーアに適った立憲制
+anarsilik → 無政府主義
+evvel → 最初の御方（アウワル）  ※ism-i İlahî
+ehl i mekteb → 近代の学校の徒
+ehl i medrese → メドレセの徒
+ehl i tekye → 修道場（テッケ）の徒
+mukteza yi hal → その場の状況の求めるところ
+deveran → 相伴って巡ること（ダワラーン）
+taassub → 狂信  ※dinî
+
+## Önceki bağlam (çevrilmeyecek)
+İttifak hüdadadır, hevada ve heveste değil. İnsanlar hür oldular amma yine abdullahtırlar. Herşey hür oldu, şeriat da hürdür, meşrutiyet de. Mesail-i şeriatı rüşvet vermeyeceğiz. Başkasının kusuru, insanın kusuruna sened ve özür olamaz. Yeis, mani'-i herkemaldir. "Neme lâzım, başkası düşünsün." istibdadın yadigârıdır.
+Bu cümlelerin mabeynini rabtedecek olan mukaddematı, Türkçe bilmediğim için mütaliînin fikirlerine havale ediyorum.
+Said Nursî
+
+## BİRİMLER
+
+@@ 243 [başlık]
+Sadâ-yı Hakikat
+
+@@ 244
+27 Mart 1909
+
+@@ 245
+Tarîk-i Muhammedî, şübhe ve hileden münezzeh olduğundan şübhe ve hileyi îma eden gizlemekten de müstağnidir. Hem de o derece azîm ve geniş ve muhit bir hakikat, bahusus bu zaman ehline karşı hiçbir cihetle saklanmaz. Bahr-i Umman nasıl bir destide saklanacak? Tekraren söylüyorum ki: İttihad-ı İslâm hakikatında olan İttihad-ı Muhammedî'nin (A.S.M.) cihet-ül vahdeti tevhid-i İlahîdir. Peyman ve yemini de imandır. Müntesibîni umum mü'minlerdir. Nizamnamesi Sünen-i Ahmediye'dir (A.S.M.). Kanunu, evamir ve nevahi-i şer'iyedir. Bu ittihad, âdetten değil, ibadettir. İhfa, havf riyadandır. Farzda riya yoktur. Bu zamanın en büyük farz vazifesi, ittihad-ı İslâmdır.
+
+@@ 246
+İttihadın hedef ve maksadı; o kadar uzun, münşaib, muhit, merakiz ve maabid-i İslâmiyeyi birbirine rabtettiren bir silsile-i nuranîyi ihtizaza getirmekle, onunla merbut ⟦P60⟧ olanları ikaz ve tarîk-i terakkiye bir hâhiş ve emr-i vicdanî ile sevketmektir. Bu ittihadın meşrebi, muhabbettir. Husumet ise, cehalet ve zaruret ve nifakadır. Gayr-ı müslimler emin olsunlar ki bu ittihadımız, bu üç sıfata hücumdur. Gayr-ı müslime karşı hareketimiz ikna'dır. Zira onları medenî biliriz. Ve İslâmiyeti mahbub ve ulvî göstermektir. Zira onları munsıf zannediyoruz. Lâübaliler iyi bilsinler ki, dinsizlikle kendilerini hiçbir ecnebiye sevdiremezler. Zira mesleksizliklerini göstermiş olurlar. Mesleksizlik, anarşilik sevilmez. Ve bu ittihada tahkik ile dâhil olsalar, onları taklid edip çıkmazlar. İttihad-ı Muhammedî (Aleyhissalâtü Vesselâm) olan ittihad-ı İslâm meslek ve hakikatını efkâr-ı umumiyeye arzederiz. Kimin bir itirazı varsa etsin, cevaba hazırız.
+
+== 247 (tekrar; ÇEVRİLMEYECEK) جُمْلَه ش۪يرَانِ جِهَانْ بَسْتَهِٔ ا۪ينْ سِلْسِلَه اَنْد 
+   → جُمْلَه ش۪يرَانِ جِهَانْ بَسْتَهِٔ ا۪ينْ سِلْسِلَه اَنْد
+
+== 248 (tekrar; ÇEVRİLMEYECEK) رُوبَه اَزْ ح۪يلَه چِه سَانْ بِگُسَلَدْ ا۪ينْ سِلْسِلَه رَا 
+   → رُوبَه اَزْ ح۪يلَه چِه سَانْ بِگُسَلَدْ ا۪ينْ سِلْسِلَه رَا［この世のあらゆる獅子たちが繋がれているこの鎖を、狐ごときが、その奸計によって、いかにして断ち切れようか。］
+
+== 249 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+@@ 250
+(Kırkbeş sene evvel dinî ceridelerde neşredilen, Eski Said'in o dindar meb'uslara hitaben bir makalesidir.)
+
+@@ 251 [başlık]
+Yaşasın Kur'an-ı Kerim'in Kanun-u Esasîleri
+
+@@ 252
+29 Şubat 1324
+
+@@ 253
+Mart 1909
+
+@@ 254
+Dinî ceride No: 73
+
+@@ 255
+Ey meb'usan! Uzunluğu ile beraber gayet mûciz bir tek cümle söyleyeceğim. Dikkat ediniz, zira itnabında yani uzunluğunda îcaz var. Şöyle ki:
+
+@@ 256
+Cumhuriyet ve demokrat manasındaki meşrutiyet ve kanun-u esasî denilen adalet ve meşveret ve kanunda cem'-i kuvvet, bu ünvan ile beraber asıl mâlik-i hakikî ve sahib-i ünvan-ı muhteşem olan ve müessir ve adalet-i mahzayı mutazammın bulunan ve nokta-i istinadımızı temin eden ve meşrutiyeti ve cumhuriyeti bir esas-ı metine istinad ettiren ve evham ve şükûk sahibini ⟦P62⟧ varta-i hayretten kurtaran ve istikbal ve âhiretimizi tekeffül eden ve menafi'-i umumiye olan hukukullahı izinsiz tasarruftan sizi tahlis eden ve hayat-ı milliyemizi muhafaza eden ve umumî ezhanı manyetizmalandıran ve ecanibe karşı metanetimizi ve kemalimizi ve mevcudiyetimizi gösteren ve sizi muaheze-i dünyeviye ve uhreviyeden kurtaran ve maksad ve neticede ittihad-ı umumiyeyi tesis eden ve o ittihadın ruhu olan efkâr-ı âmmeyi tevlid eden ve çürük mesavi-i medeniyeti hudud-u hürriyet ve medeniyetimize girmekten yasak eden ve bizi Avrupa dilenciliğinden kurtaran ve geri kaldığımız uzun mesafe-i terakkiyi, sırr-ı i'caza binaen bir zaman-ı kasırda tayyettiren ve Arab ve Turan ve İran ve Sâmileri, yani beraber olanları tevhid ederek az zaman içinde bize bir büyük kıymet verdiren ve şahs-ı manevî-i hükûmeti Müslüman gösteren ve kanun-u esasînin ruhunu ve Onbirinci Maddeyi muhafaza ile sizi hıns-ı yeminden (yemin bozmaktan) kurtaran ve Avrupa'nın eski zann-ı fasidlerini tekzib eden, Muhammed Aleyhissalâtü Vesselâm'ın Hâtem-ül Enbiya ve Şeriatının ebedî olduğunu ⟦P63⟧ tasdik ettiren ve muharrib-i medeniyet olan ve anarşiliğe yol açan dinsizliğe karşı sed çeken ve zulmet-i tebayün-ü efkâr ve teşettüt-ü ârâyı safha-i nuranîsi ile ortadan kaldıran ve umum ülema ve vaizleri ittihad ve saadet-i millete ve icraat-ı hükûmeti meşruta-i meşruaya hâdim eden ve adalet-i mahzası merhametli olduğundan anasır-ı gayr-ı müslimeyi daha ziyade te'lif ve rabteden ve en cebîn ve âmi adamı en cesur ve en has adam gibi hiss-i hakikî-i terakki ile ve fedakârlık ve hubb-u vatanla mütehassis eden ve hêdim-i medeniyet olan sefahet ve israfattan ve havaic-i gayr-ı zaruriyeden bizi halâs eden ve muhafaza-i âhiretle beraber imar-ı dünya etmekle sa'ye neşat veren ve hayat-ı medeniye olan ahlâk-ı hasene ve hissiyat-ı ulviyenin düsturlarını öğreten ve herbirinizi ey meb'uslar ellibin kişinin takazasını yani haklarını sizden dava etmelerini hakkınızda tebrie eden ve sizi icma-i ümmete küçük bir misal-i meşru gösteren ve hüsn-ü niyete binaen a'malinizi ibadet gibi ettiren ve üçyüz milyon Müslümanın hayat-ı maneviyesine sû'-i kasddan ve cinayetten ⟦P64⟧ sizi tahlis eden ol Kur'an-ı Mukaddes'in düsturları ünvanıyla gösterseniz ve hükümlerinize me'haz edinseniz ve düsturlarını tatbik etseniz, acaba bu kadar fevaidi ile beraber ne gibi bir şey kaybedeceksiniz? Vesselâm...
+
+@@ 257
+Yaşasın Kur'an'ın Kanun-u Esasîleri!..
+
+== 258 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+== 259 (tekrar; ÇEVRİLMEYECEK) Hürriyete Hitab
+   → 自由への呼びかけ
+
+@@ 260
+Ey hürriyet-i şer'î! Öyle müdhiş ve fakat güzel ve müjdeli bir sadâ ile çağırıyorsun, benim gibi bir şarklıyı tabakat-ı gaflet altında yatmışken uyandırıyorsun. Sen olmasaydın, ben ve umum millet, zindan-ı esarette kalacaktık. Seni ömr-ü ebedî ile tebşir ediyorum. Eğer aynülhayat-ı şeriatı menba-ı hayat yapsan ve o cennette neşv ü nema bulsan, bu millet-i mazlûmenin de eski zamana nisbeten bin derece terakki edeceğini müjde veriyorum. Eğer hakkıyla seni rehber etse, ağraz-ı şahsî ve fikr-i intikam ile sizi lekedar etmezse...
+~~ BENZER tarihce:00405
+~~ KAYNAK FARKLARI (benzer → bu): “ki,” → “”; “bedeviyi” → “şarklıyı”; “ve” → “”
+~~ MEVCUT ÇEVİRİSİ: シャリーアにかなう自由よ！　あなたは、かくも畏るべく、しかしまた麗しく、吉報に満ちた声をもって呼びかけ、幾重もの無自覚（ガフラ）の下に眠っていた、私のような一介の遊牧の民をも、呼び覚ましている。あなたがいなければ、私も、国民のすべても、隷属の牢獄のうちにとどまっていたであろう。私はあなたに、永遠の命の吉報を告げる。もしあなたが、シャリーアという生命の泉を命の源泉となし、かの楽園にあって生い育つならば、この虐げられた国民もまた、昔に比べて千倍も進歩するであろうとの吉報を、私は告げる。もしこの国民が、しかるべくあなたを導き手とし、私的な打算と復讐の念とによって、あなたを汚すことがないならば……。
+
+@@ 261
+El-azametü lillah ve-l minnetü lehü ki bizi kabr-i vahşet ve istibdaddan ihraç ve cennet-i ittihad ve muhabbet-i milliyeye davet etti.
+
+== 262 (tekrar; ÇEVRİLMEYECEK) Ya Rab! Ne saadetli bir kıyamet ve ne ⟦P66⟧ güzel bir haşir ki, vel-ba'sü ba'de-l mevt hakikatının küçük bir misalini bu zaman bize tasvir ediyor. Şöyle ki:
+   → 主よ！　何と幸いなる終末（キヤーマ）、何と麗しき復活（ハシュル）であろうか。「ワル＝バアス・バアダル＝マウト（そして死後の甦り）」という真理の、小さな一例を、この時代は、われらに描き出して見せている。すなわち、次のとおりである。
+
+@@ 263
+Asya'nın ve Rumeli'nin köşelerinde medfun olan medeniyet-i kadîme hayata başlamış ve menfaatini mazarrat-ı umumiyede arayan ve istibdadı arzu edenler ⟦A1: يَا لَيْتَن۪ى كُنْتُ تُرَابًا⟧ [Meali: "Ne olurdu, keşke toprak olaydım!" Nebe' Sûresi, 78:40.] demeye başladılar. Yeni Hükûmet-i Meşrutamız mu'cize gibi doğduğu için inşâallah bir seneye kadar, ⟦A2: تَكَلَّمَ فِى الْمَهْدِ صَبِيًّا⟧ [Meali: Beşikte çocuk iken konuştu.] sırrına mazhar olacağız. Mütevekkilane, sabûrane tuttuğumuz otuz sene ramazan-ı sükûtun sevabıdır ki, azabsız cennet-i terakki ve medeniyet kapılarını bize açmıştır. Hâkimiyet-i milliyenin beraat-i istihlali olan kanun-u şer'î, hâzin-i Cennet gibi bizi duhûle davet ediyor. Ey mazlum ihvan-ı vatan! Gidelim dâhil olalım! Birinci kapısı, şeriat dairesinde ittihad-ı kulûb; ⟦P67⟧ ikincisi, muhabbet-i milliye; üçüncüsü, maarif; dördüncüsü, sa'y-i insanî; beşincisi, terk-i sefahettir. Ötekilerini sizin zihninize havale ediyorum. Zira davete icabet vâcibdir.
+~~ BENZER tarihce:00407
+~~ KAYNAK FARKLARI (benzer → bu): “” → “ve”
+~~ bu birimde ortak kısım: “Asya'nın ve Rumeli'nin köşelerinde medfun … gibi bizi duhûle davet ediyor.”
+~~ MEVCUT ÇEVİRİSİ: アジアとルーメリの隅々に葬られていた古の文明が、生き始めた。己の利益を万人の害のうちに求め、⟦P56⟧専制を望む者たちは、⟨Arapça⟩［「ああ、私が土であったならば！」（消息章78:40）］と言い始めた。われらの新しき立憲政府は、奇跡のごとくに生まれたのであるから、インシャーアッラー（アッラーの御心ならば）、一年のうちに、⟨Arapça⟩［「揺り籠のなかの幼子であった者と、われらは言葉を交わす」（マルヤム章19:29参照）］という秘義の顕れの場となるであろう。アッラーに身を委ね、忍耐をもってわれらが守り通した、三十年にわたる沈黙のラマダーン月の報奨こそが、責め苦のない、進歩と文明の楽園の扉を、われらに開いたのである。国民の主権の、主題を告げる麗しき序詞たるシャリーアの法は、楽園の番人のごとくに、中へ入るようにとわれらを招いている。
+~~ BENZER tarihce:00408
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “Ey mazlum ihvan-ı vatan! Gidelim … Ötekilerini sizin zihninize havale ediyorum.”; benzer metinde ortak kısım: “Ey mazlum ihvan-ı vatan! Gidelim … Ötekilerini sizin zihninize havale ediyorum.”
+~~ MEVCUT ÇEVİRİSİ: 虐げられた、祖国の兄弟たちよ！　いざ行こう、入ろうではないか！　その第一の扉は、シャリーアの圏内における心の団結である。第二は、国民としての愛。第三は、教育。第四は、人間としての努力。第五は、放蕩を捨て去ることである。そのほかの扉は、あなたがたの知性に委ねる。………
+
+@@ 264
+Bu inkılab-ı azîmin fatihası mu'cize gibi başladığı için bir fâl-i hayırdır ki, hâtimesi de pek güzel olacaktır. Şöyle ki:
+
+@@ 265
+Bu inkılab, fikr-i beşerin ağır zincirlerini parça parça ve istidad-ı terakkiye karşı sedleri zîr ü zeber ederek, hükûmeti varta-yı mevtten tahlis ve bu millet-i mazlumede cevahir-i insaniyeti izhar ve âzade olarak kâ'be-i kemalâta doğru gönderdiği gibi, hâtimesi de yani otuz sene kadar rengârenk sefahet ve israfat ve hevesat ve lezaiz-i nâmeşrua gibi seyyiat-ı medeniyet, devlet-i medeniyeti, hükûmet-i müstebide gibi inkıraza sevkeden umûrlar maddeten zararını ihsas edeceğinden o muzlim ve kesif olan sehab, arzu-yu umumî ile münkeşif olduğundan, şems-i şeriat ve ma'kesi olan kamer-i medeniyet berrak ve saf ve esasatta Asya'yı ve Rumelini tenvir ve mutazammın olduğu istidad-ı kemalin tohumları hürriyetin yağmuru ⟦P68⟧ ile neşv ü nema bularak rengârenk elvan ile tezyin edeceğini bu fâl-i hayır bize müjde veriyor.
+
+@@ 266
+Bir mu'cize-i Peygamberîdir (A.S.M.) ve bu millet-i mazlumeye bir inayet-i İlahîdir ve cem'iyet-i milliyenin niyet-i hâlisanesinin bir kerametidir ki, bu maden-i saadet ve hürriyet olan şeriat dairesindeki ittihad-ı kulûb ve muhabbet-i millî elimize meccanen girdi. Milel-i saire milyonlarla cevahir-i nüfus feda etmekle kazandılar. Ölmüş olan hissiyat ve âmâl ve müyulat-ı âliye-i milliyemizi ve ahlâk-ı hasene-i İslâmiyemizi bu küre-i arz denilen (cezbe tutmuş mevlevî gibi) meczub cevvalin sımahında tanin-endaz ve umum milleti sürur ile bir garib ihtizaza getiren sadâ-yı hürriyet ve adalet, nefh-i sûr-u İsrafil gibi hayatlandırıyor.
+
+== 267 (tekrar; ÇEVRİLMEYECEK) Sakın ey ihvan-ı vatan! Sefahetlerle ve dinde lâübaliliklerle tekrar öldürmeyiniz. Ve bütün efkâr-ı fasideye ve ahlâk-ı rezileye ve desais-i şeytaniyeye ve taba…
+   → 心せよ、祖国の兄弟たちよ！　放蕩と、宗教における放埒とによって、甦ったものを再び死なせてはならない。そして、輝かしきシャリーアの上に築かれた憲法は、あらゆる腐敗した思想と、卑しき品性と、シャイターンの奸計と、追従とに対して、アズラーイールに…
+
+@@ 268
+Ey hamiyetli ihvan-ı vatan! İsrafat ve hilaf-ı ⟦P69⟧ şeriat ve lezaiz-i nâmeşrua ile tekrar ihya etmeyiniz! Demek şimdiye kadar mezarda idik, çürüyorduk. Şimdi bu ittihad-ı millet ve meşrutiyet ile rahm-ı madere geçtik, neşv ü nema bulacağız. Yüz bu kadar sene geri kaldığımız mesafe-i terakkiden inşâallah mu'cize-i Peygamberî (A.S.M.) ile, şimendifer-i kanun-u şer'iye-i esasiyeye amelen ve burak-ı meşveret-i şer'iyeye fikren bineceğiz. Bu vahşet-engiz sahra-yı kebiri zaman-ı kasırada tekemmül-ü mebadi cihetiyle tayyetmekle beraber, milel-i mütemeddine ile omuz omuza müsabaka edeceğiz. Zira onlar kâh öküz arabasına binmişler, yola gitmişler. Biz birdenbire şimendifer ve balon gibi mebadiye bineceğiz, geçeceğiz. Belki câmi'-i ahlâk-ı hasene olan hakikat-ı İslâmiyenin ve istidad-ı fıtrînin, feyz-i imanın ve şiddet-i cû'un hazma verdiği teshil yardımıyla fersah fersah geçeceğiz. Nasıl ki vaktiyle geçmiştik.
+~~ BENZER tarihce:00410
+~~ KAYNAK FARKLARI (benzer → bu): “” → “(A.S.M.)”; “kısa zamanda” → “zaman-ı kasırada tekemmül-ü mebadi cihetiyle”; “ve” → “”; “açlığın” → “cû'un”
+~~ bu birimde ortak kısım: “ihvan-ı vatan! İsrafat ve hilaf-ı … geçeceğiz. Nasıl ki vaktiyle geçmiştik.”; benzer metinde ortak kısım: “ihvan-ı vatan! İsrafat ve hilaf-ı … geçeceğiz. Nasıl ki vaktiyle geçmiştik.”
+~~ MEVCUT ÇEVİRİSİ: 心せよ、祖国の兄弟たちよ！　浪費と、シャリーアに背くことと、許されざる快楽とによって、それらを再び生き返らせてはならない！　すなわち、われらは今まで墓のなかにあって、朽ちつつあったのである。今や、この国民の団結と立憲制とによって、われらは母の胎内へと移った。これから生い育つであろう。百年あまりも後れをとってきた進歩の道のりを、インシャーアッラー、預言者の奇跡によって、行いにおいては、シャリーアにかなう憲法という汽車に、思索においては、シャリーアにかなう協議というブラークに乗って進むであろう。この荒涼たる恐ろしいサハラ大砂漠を短い時のうちに越えるとともに、文明の進んだ諸国民と、肩を並べて競い合うであろう。なぜなら、彼らは、ある時には牛車に乗って、道を進んで行ったのであり、われらは、いきなり、汽車や気球のごとき諸原理に乗り込み、追い越すであろうからである。いなむしろ、善き品性のすべてを集め備えるイスラームの真理と、生まれながらの素質と、信仰の霊的な恵み（ファイズ）と、激しい飢えが消化にもたらす容易さとの助けによって、幾里も幾里も引き離して、追い越すであろう。かつて、われらが追い越していたように。
+
+== 269 (tekrar; ÇEVRİLMEYECEK) Talebeliğin bana verdiği vazife ile ve hürriyetin ferman-ı mezuniyetiyle ihtar ediyorum ki:
+   → 学徒であることが私に課した務めと、自由の授けた許しの勅書とによって、私は警告する。
+
+== 270 (tekrar; ÇEVRİLMEYECEK) Ey ebna-yı vatan! Hürriyeti sû'-i tefsir etmeyiniz, tâ elimizden kaçmasın. Ve müteaffin ⟦P70⟧ olan eski esareti başka kapta bize içirmekle bizi boğmasın.
+   → 祖国の子らよ！　自由を曲解してはならない。それがわれらの手から逃げ去ることのないように。そして、腐臭を放つ古き隷属を、別の器に入れてわれらに飲ませ、われらを窒息させることのないように。
+
+== 271 (tekrar; ÇEVRİLMEYECEK) {Haşiye: Evet daha dehşetli bir istibdad ile, pek acı ve zehirli bir esareti bize içirdiler.}
+   → 〔原注：まことに、彼らは、いっそう恐るべき専制をもって、きわめて苦く毒に満ちた隷属を、われらに飲ませたのである。〕
+
+@@ 272
+Zira hürriyet, müraat-ı ahkâm ve âdâb-ı şeriat ve ahlâk-ı hasene ile tahakkuk ve neşvünema bulur. Sadr-ı evvelin yani sahabe-i kiramın o zamanda âlemde vahşet ve cebr-i istibdad hükümferma olduğu halde, hürriyet ve adalet ve müsavatları bu müddeaya bir bürhan-ı bahirdir. Yoksa hürriyeti sefahet ve lezaiz-i nâmeşrua ve israfat ve tecavüzat ve heva-i nefse ittiba'da serbestiyet ile tefsir ü amel etmek; bir padişahın esaretinden çıkmakla ve alçakların istibdadı ve esaret-i rezilesinin altına girmekle beraber milletin çocukluk istidadını ve sefih olduğunu gösterdiğinden, paralanmış olan eski esarete lâyık ve hürriyete adem-i liyakatını gösterir. Zira sefih mahcurdur. Geniş ve müşa'şa' olan yeni hürriyet-i şer'iyeye adem-i liyakat, (zira çocuğa geniş olmaz) şanlı olan ittihad-ı millîyi, bozulmuş ve müteaffin olan hâlât ile fena bir hastalığa hedef edecektir. Zira ehl-i takva ve vicdanın tefsiri böyle değil. Mezhebi de muhalif olacaktır. Biz Millet-i Osmaniye erkeğiz.
+
+@@ 273
+Kamet-i merdane-i istidad-ı milliyemize kadınların libası gibi süslü sefahet ve hevesat ve israfat yakışmıyor. Binaenaleyh aldanmayalım.
+
+@@ 274
+⟦A1: خُذْ مَا صَفَا دَعْ مَا كَدَرَ⟧ [Meali: Duru olanı al; bulanık olanı bırak!] kaidesini düstur-ul amel yapalım. Şöyle ki:
+
+@@ 275
+Ecnebiyede terakkiyat-ı medeniyeye yardım edecek noktaları (fünun ve sanayi gibi) maalmemnuniye alacağız.
+
+@@ 276
+Amma medeniyetin zünub ve mesavîsi olarak bazı âdât ve ahlâk-ı seyyie ki, ecnebilerde mehasin-i medeniye-i kesîresiyle muhat olduğu için çirkinliğini o kadar göstermiyor. Biz ise aldığımız vakit sû'-i tali' cihetiyle ve sû'-i intihab tarîkıyla müşkil-üt tahsil mehasin-i medeniyeti terk edip, çocuk gibi heva ve hevese muvafık zünub-u medeniyeti kesbettiğimizden, muhannes gibi (yani kadınlaşmış erkek gibi) veya mütereccile gibi (yani erkekleşmiş kadın gibi) oluruz. Kadın erkek gibi giyinse maskara olur. Erkek kadın gibi süslense muhannesliktir, yakışmaz. Merd ve âlîhimmet, zîb ü zîverle müzahref cilveli hanım gibi olmamalı.
+
+== 277 (tekrar; ÇEVRİLMEYECEK) Elhasıl:
+   → 要するに
+
+@@ 278
+Zünub ve mesavi-i medeniyeti, hudud-u hürriyet ve medeniyetimize girmekten seyf-i şeriatla yasak edeceğiz. Tâ ki, medeniyetimizin gençliği ve şebabeti, zülâl-i ayn-il hayat-ı şeriatla muhafaza olsun. Kesb-i medeniyette Japonlara iktida bize lâzımdır ki; onlar Avrupa'dan mehasin-i medeniyeti almakla beraber, her kavmin mâye-i bekası olan âdât-ı milliyelerini muhafaza ettiler. Bizim âdât-ı milliyemiz İslâmiyet'te neşv ü nema bulduğu için iki cihetle sarılmak zarurîdir.
+
+@@ 279
+Ey hamiyetli ebna-yı vatan! Cem'iyet-i millî ruhlarını feda etmekle saadetimize yol açtılar. Biz de, bazı lezaizimizi terk ile onlara yardım edeceğiz. Zira o sofra-yı nimete beraber oturuyoruz. Efkâr-ı faside sahibi yani hürriyet altında istibdadı ve mezalimi arzu edenler, mevt-i ebedîye mazhar olan ve zaman-ı mazinin çukurunda medfun olan istibdadatı veyahut seyl-i huruşan-ı zaman içinde yuvarlanmış olan mezalimi, bir daha temaşa etmemek için, tarih-i hayat-ı hürriyetin beyanıyla, mazi ve hâl meyanında delinmez bir sedd-i âhenîn çekmek istiyorum.
+
+@@ 280
+Şöyle ki: Bu inkılab, doğurduğu hürriyeti eğer meşveret-i şer'iyenin terbiyesine verse, bu milletin eski satvet ve kuvvetini ihya edecektir. Eğer veba-yı ağraz-ı şahsiyeye müsadif olsa; istibdad-ı mutlaka dönecek, o çocuk ölecek. Hürriyet tam zamanında doğdu. Ahval ve ilcaat-ı zaman tam terbiyesine hizmet ister. Sun'î ve ihtiyarî değil, tâ ki çok külfete muhtaç olsun. Eski zaman gibi bu kadar tazyikatın tesiriyle me'yusiyet ve mahv olmak şanından olmayan hamiyet-i İslâmiye o kadar galeyana gelmiş ki, güya hürriyet rahm-ı maderde tekmil yaşa kadar gelmiş. Kadem-nihade-i saha-i vücud olduğu anda hükümfermalığını ilân ve hiçbir müsademata karşı tezelzüle ve delmeğe uğramayacak bir sedd-i âhenîn gibi veyahut taht-ı Belkısî gibi beş hakaik-i sabite üzerine teessüs edecek.
+
+== 281 (tekrar; ÇEVRİLMEYECEK) Birinci Hakikat:
+   → 第一の真理
+
+@@ 282
+Mecmu'da bir kuvvet bulunur, hiçbir ferd o kuvvete mâlik olamaz. Bir kalın şerit ile eczasından kalın bir telin kuvveti gibi.. veyahut efkâr-ı umumiyeyi mutazammın yeni hükûmetimiz ve eski hükûmetimiz gibi. Ey millet! Biz şimdi kalın şeridiz. Her kim muhalefet ile veyahut ⟦P74⟧ hod-serane ile bunu zaîf etse, umumun hakkına affolunamaz bir cinayettir.
+
+== 283 (tekrar; ÇEVRİLMEYECEK) İkinci Hakikat:
+   → 第二の真理
+
+@@ 284
+Zaman-ı salifte, yani galebe-i vahşet vaktinde âlemde hükümferma, vahşetin mahsulü ve tedenni ve inkırazın mahkûmu olan kuvvet ve cebrin saltanatı idi. Herhangi devletin deveran-ı demmi yerine girmiş ise, öyle devletlerin sahaif-i tarihiyeleri baykuşların âşiyaneleri gibi satırları inkırazlarını çağırıyorlar, bağırıyorlar. Tasallut-u medeniyetin zamanında âlemin hükümranı, ilim ve marifettir. Müvellidi medeniyet ve şanı tezayüd ve ömrü ebedî olduğundan herhangi devletin hayat ve müdebbiri olmuş ise, o hükûmeti kendi gibi kayd-ı ömr-ü tabiîden ve ecel-i inkırazdan tahlis ve küre-i arz kadar yaşamasına istidad vermiş. Kitab-ı Avrupa sahaifi bunu alenen gösteriyor.
+
+@@ 285
+Eğer denilse: Şimdiye kadar bu hükûmet-i zaîfeyi âdi adamlar idare edebilirlerdi. Fakat bu kadar metin ve dehşetli, kaviyyen emel ettiğimiz yeni hükûmeti omuzunda taşıyacak hârika ve dâhî adamlar lâzımken, Asya ve Rumeli tarlası acaba öyle mahsulât verecek mi?
+
+@@ 286
+Buna cevab:
+
+@@ 287
+Eğer başka inkılablar başa gelmezse, evet. Ve Üçüncü Hakikat'a dikkat et. Şöyle ki:
+
+@@ 288
+Bu zaman-ı mazide insan istidad-ı gayr-ı mütenahîye mâlik iken o kadar dar ve mahdud daire içinde hareket ediyordu ki: Güya insan iken hayvan gibi yaşadığından, efkâr ve ahlâkı o daire nisbetinde tedenni etmiş ve mahsur kalmıştı. Şimdi bu şer'î hürriyet-i âdilane eğer yaşasa ve bozulmazsa, fikr-i beşerin ağır zincirlerini paralamakla ve istidad-ı terakkiye karşı sedleri herc ü merc ederek o küçük daireyi dünya kadar tevsi' edebilir. Hattâ benim gibi bir köylü adam, süreyya kadar ulvî olan idare-i umumîyi nazara alacak. Âmâl ve müyulatın filizlerini orada bağlayacak. Ve herbir fiil ve tavrının orada bir ihtizaz ile zîmedhal bulunacağından, himmeti Süreyya kadar teali ve ahlâkı o derece tekemmül ve efkârı memalik-i Osmaniye kadar tevessü' edeceğinden; Eflatunları, İbn-i Sinaları ve Bismarkları, Dekartları ve Taftazanîleri inşâallah geri bırakacak. Bu kuvvetli Asya ve Rumeli tarlası çok şübban-ı vatan mahsulü vereceğinden kaviyyen ümidvarız.
+
+@@ 289
+Lâsiyyema şu memalik-i Osmaniye umum enbiyanın mahall-i zuhuru ve devlet-i mütemeddine-i salifenin mehd-i teşekkülü ve şems-i İslâmiyetin maşrık-ı tulûu olduğundan, insanların fıtratlarında ektikleri bu üç istidadat-ı kemal bu hürriyetin yağmuru ile neşv ü nema bulsa, herkesin istidadı ve fikr-i münevverinin dal ve budakları şecere-i tûbâ gibi her tarafa açacaktır. Ve şarkın garba nisbetini, seherin guruba nisbeti gibi edecektir. Eğer sûs-ü ataletle ve sümûm-u ağraz ile kurutulmazsa.
+
+== 290 (tekrar; ÇEVRİLMEYECEK) Dördüncü Hakikat:
+   → 第四の真理
+
+@@ 291
+Şeriat-ı Garra Kelâm-ı Ezelî'den geldiğinden ebede gidecektir. Zira şecere-i meyl-ül istikmal-i âlemin dalı olan insandaki meyl-üt terakkinin mahsul ve semeresi olan istidadın telahuk-u efkârla hasıl olan netaicinin teşerrüb ve tegaddi ile büyümesi nisbetinde, Şeriat-ı Garra aynen maddî zîhayat gibi tevessü' ve intibak edeceğinden ezelden gelip ebede gideceğine bürhan-ı bahirdir. Asr-ı Saadet olan sadr-ı evvelin hürriyet ve adalet ve müsavatı bahusus o zamanda delil-i kat'îdir ki, Şeriat-ı Garra müsavatı ve adaleti ve hakikî hürriyeti cemi' revabıt ve levazımatıyla câmi'dir.
+
+@@ 292
+İmam-ı Ömer (R.A.), İmam-ı Ali (R.A.) ve Salahaddin-i Eyyübî âsârı bu müddeaya delil-i alenîdir. Buna binaen kat'iyyen hükmediyorum: Şimdiye kadar noksaniyetimiz ve tedenniyatımız, sû'-i ahvalimiz dört sebebden gelmiş:
+
+@@ 293
+1- Şeriat-ı garranın adem-i müraat-ı ahkâmından
+
+@@ 294
+2- Bazı müdahinlerin keyfemayeşa sû'-i tefsirinden
+
+@@ 295
+3- Zahirperest âlim-i cahilin veyahut cahil-i âlimin taassubat-ı nâ-be-mahallinden
+
+@@ 296
+4- Sû'-i tali' cihetiyle ve sû'-i intihab tarîkıyla müşkil-üt tahsil olan Avrupa mehasinini terk ederek çocuk gibi heva ve hevese muvafık zünub ve mesavi-i medeniyeti tuti gibi takliddendir ki, bu netice-i seyyie zuhur ediyor. Memurîn hakkıyla vazifesini îfa etse, memur olmayan ilcaat-ı zamana muvafık sa'yetse, sefahete vakit bulamıyacaktır. Bu iki kısmın herhangisinde bir ferd, sefahete inhimak gösterdi ise, bu heyet-i içtimaiye içinde muzır bir mikrop suretine giriyor.
+
+== 297 (tekrar; ÇEVRİLMEYECEK) Beşinci Hakikat:
+   → 第五の真理
+
+@@ 298
+Zaman-ı sâbıkta revabıt-ı içtima' ve levazım-ı taayyüş ve fevaid-i medeniyet o kadar tekessür ve teşa'ub etmediğinden, bazı kalil adamların fikri, devletin idaresine yarı kâfi gibi idi. Amma bu zamanda revabıt-ı içtima' o kadar tekessür etmiş ve levazım-ı taayyüş o derece taaddüd etmiş ve semerat-ı medeniyet o kadar tefennün etmiş ki, ancak yalnız kalb-i millet hükmünde olan meclis-i meb'usan ve fikr-i ümmet makamında olan meşveret-i şer'î ve seyf ve kuvvet-i medeniyet menzilinde bulunan hürriyet-i efkâr o devleti taşıyabilir. Ve idare ve terbiye edebilir. Bu hakikata misal; eski hükûmet-i müstebide, yeni hükûmet-i meşrutadır.
+
+@@ 299
+Üçüncü Hakikat'ın bana verdiği vazife ile ve hürriyetin ferman-ı mezuniyetiyle (üç şey) ihtar ediyorum.
+
+== 300 (tekrar; ÇEVRİLMEYECEK) Birincisi:
+   → 第一は、
+
+@@ 301
+Bir cisim birden zerrattan tahallül ve yeni zerrattan teşekkül eylemesi muhal olacağından, cism-i devletin birden memurîni ref' ve yenilerini ikame eylemesi muhal olmasa da, müteazzirdir. Binaenaleyh istidad-ı habis ve kabil-i ıslah olmayan ⟦P79⟧ adamları zâten cism-i devlet def'-i tabiî ile ifraz edecektir. Amma kabil-i ıslah olanlar zâten güneş garbdan tulû' etmediğinden tövbenin kapısı açıktır. Bunların tecrübelerinden istifade etmeli. Bunların yerini dolduracak kırk sene lâzım. Yoksa umumu aleyhinde itale-i lisan ve terzil etmek, bu şanlı olan ittihad-ı milleti -bozulmuş bazı efkâr ve ahlâklarına binaen- bir hastalığa hedef edecektir.
+
+== 302 (tekrar; ÇEVRİLMEYECEK) İkincisi:
+   → 第二は、
+
+@@ 303
+Ben Şark'ın dağlarında büyümüş idim. Merkez-i hilafeti güzel tahayyül ediyordum. Vakta ki, bundan yedi-sekiz ay mukaddem Dersaadet'e geldim. Gördüm ki: İstanbul tevahhuş ve tenafür-ü kulûb sebebiyle medenî libası giymiş vahşi bir adama benzerdi. Şimdi ittihad-ı millî sebebiyle medenî adam, fakat yarı medenî, yarı vahşi libasında bize arz-ı dîdar ediyor. Evvel şarkta fenalığın sebebi, şarkın uzvu hastalanmış zannediyordum. Vakta ki, hasta olan İstanbul'u gördüm. Nabzını tuttum. Teşrih ettim. Anladım ki, kalbindeki hastalıktır, her tarafa sirayet eder. Tedavisine çalıştım, bir divanelikle taltif edildim.
+
+@@ 304
+Hem de gördüm ki; medeniyet-i hakikiyeyi teşkil eyleyen İslâmiyet, maddî cihetinde medeniyet-i hazıradan geri kalmış. Güya İslâmiyet sû'-i ahlâkımızdan darılmış mazi tarafına dönüp gidiyor, zaman-ı saadete bizi şikayet edecektir. Bunun en büyük sebebi; istibdaddan sonra, mürşid-i umumî üç büyük şubenin -ki "cümlenin maksudu bir amma rivayet muhtelif veyahut ⟦A1: عِبَارَاتُنَا شَتّٰى وَ حُسْنُكَ وَاحِدٌ وَ كُلٌّ اِلٰى ذَاكَ الْجَمَالِ يُش۪يرُ⟧ [Meali: Sözlerimiz muhtelifse de, Senin hüsnün birdir. O sözlerin hepsi de o güzelliğe işaret eder.] beytinin mâsadakı olan ehl-i medrese ve ehl-i mekteb ve ehl-i tekyenin- tebayün-ü efkâr ve tehalüf-ü meşaribidir.
+
+@@ 305
+Bu tebayün-ü efkâr ahlâk-ı İslâmiyenin esasını sarsmış, ittihad-ı milleti çatallaştırmış, terakkiyat-ı medeniyeden geri bırakmıştır. Zira biri ifrat ile diğerini tekfir ve tadlil ediyor. Öteki tefrit ile onu techil ve gayr-ı mutemed addediyor. Bunun çaresi, tevhid ile ve efkârlarının mabeyninde teyid ile münasebet ile musalahadır. Tâ itidal noktasında musafaha ile birleşmeli ki, aheng-i terakkiyi ihlâl etmesinler.
+
+== 306 (tekrar; ÇEVRİLMEYECEK) Üçüncüsü:
+   → 第三は、
+
+@@ 307
+Ben vaizleri dinledim. Nasihatları ⟦P81⟧ bana tesir etmedi. Düşündüm. Kasavet-i kalbimden başka üç sebeb buldum:
+
+== 308 (tekrar; ÇEVRİLMEYECEK) Birincisi:
+   → 第一は、
+
+@@ 309
+Zaman-ı hazırayı zaman-ı salifeye kıyas ederek yalnız tasvir-i müddeayı parlak ve mübalağalı gösteriyorlar. Tesir ettirmek için isbat-ı müddea ve müteharri-i hakikatı ikna lâzım iken ihmal ediyorlar.
+
+== 310 (tekrar; ÇEVRİLMEYECEK) İkincisi:
+   → 第二は、
+
+@@ 311
+Bir şeyi tergib veya terhib etmekle ondan daha mühim şeyi tenzil edeceklerinden, müvazene-i şeriatı muhafaza etmiyorlar.
+
+== 312 (tekrar; ÇEVRİLMEYECEK) Üçüncüsü:
+   → 第三は、
+
+@@ 313
+Belâgatın muktezası olan hale mutabık, yani ilcaat-ı zamana muvafık, yani teşhis-i illete münasib söz söylemezler. Güya insanları eski zaman köşelerine çekiyorlar, sonra konuşuyorlar.
+
+== 314 (tekrar; ÇEVRİLMEYECEK) Hasıl-ı kelâm:
+   → 言葉の要は、こうである。
+
+@@ 315
+Büyük vaizlerimiz hem âlim-i muhakkik olmalı, tâ isbat ve ikna etsin. Hem hakîm-i müdakkik olmalı, tâ müvazene-i şeriatı bozmasın. Hem belig-i mukni' olmalı, tâ mukteza-yı hal ve ilcaat-ı zamana muvafık söz söylesin ve mizan-ı şeriatla tartsın ve böyle olmaları da şarttır.
+
+@@ 316
+Yaşasın Şeriat-ı Garra!.. Yaşasın adalet-i
+
+@@ 317
+İlahî!.. Yaşasın ittihad-ı millî!.. Ölsün ihtilaf!.. Yaşasın muhabbet-i millî!.. Gebersin ağraz-ı şahsiye ve fikr-i intikam!.. Yaşasın şecaat-ı mücessem askerler!.. Yaşasın satvet-i müşahhas ordular!..Yaşasın akıl ve tedbir-i mücessem dindar cem'iyet-i ahrar ve Nur Talebeleri!
+
+== 318 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+== 320 (tekrar; ÇEVRİLMEYECEK) Haşiye:
+   → 〔原注：
+
+@@ 321
+Medar-ı ibret ve hayrettir ki, kırküç sene evvel hürriyetin üçüncü gününde İstanbul'da hem sonra Selanik'te Meydan-ı Hürriyet'te binler siyasîlere karşı dava ettiği ve bütün kuvvetiyle Şeriatı istediği ve hürriyeti ve meşrutiyeti Şeriata hizmetkâr yaptığı ve sonra 31 Mart'ta Hareket Ordusu gayet dehşet ve şiddetle Şeriat isteyenleri mes'ul ettikleri zamanda Divan-ı Harb-i Örfî'de Said'in bu münteşir nutuklarından tam beraet verildiği halde; şimdi ise siyaseti otuz seneden beri bıraktığı ve o nutuklarına nisbeten siyasete pek az teması için 27 sene dinsizlik hesabına işkenceler ve gaddarane azab ve cezalar verenler, elbette din namına zulmettiklerini ve engizisyonlardan daha zalim olduklarını isbat eder.
+
+== 322 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+## Sonraki bağlam (çevrilmeyecek)
+

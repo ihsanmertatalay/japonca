@@ -1,0 +1,623 @@
+# PARÇA dvan_001 — Divan-ı Harb-i Örfî (sayfa 3–58)
+
+## Terimler (bu parçada geçenler; bağlayıcı)
+vahdet → 一性  ※çokluğun mukabili; bağlama göre 統一・唯一性
+adl → 公正（アドル）
+ferd → 無二なる御方（ファルド）  ※İsm-i Ferd
+kemal → 完全性  ※kemal-i intizam: 完全なる秩序; kemalât: 諸々の完成・完全性
+hakimiyet → 統治・主権
+kudret → 御力  ※insan/mahluk için 力
+hikmet i ilahiye → アッラーの叡智
+hikmet → 叡智  ※felsefe/tabiî ilim manasında 哲学・学問; "hikmet-i beşeriye" 人間の哲学
+sefkat → 慈愛
+kader → 定命（カダル）
+ars → 玉座（アルシュ）
+sunnetullah → アッラーの慣行
+sure → 章  ※sure adı §7
+fahr i alem → 世界の誉れなる御方  ※Hz. Peygamber
+peygamber → 預言者
+sunnet → スンナ
+seriat → シャリーア（聖法）
+seriat i garra → 輝かしきシャリーア
+mezheb → 法学派
+farz → 義務（ファルド）  ※farz-ı kifaye 連帯義務, farz-ı ayn 個人義務
+namaz → 礼拝
+fikir → 思索・考え
+iman → 信仰（イーマーン）  ※parantez yalnız ilk geçişte
+hakikat → 真理  ※bir şeyin iç yüzü manasında 真実相・実相
+tevhid → 唯一性の信仰（タウヒード）
+gaflet → 無自覚（ガフラ）  ※アッラーを忘れた状態
+gafil → 無自覚な者
+dinsiz → 無宗教の  ※dinsizlik 無宗教
+hayat i ictimaiye → 社会生活
+cehennem → 火獄
+ruhani → 霊的存在  ※ruhaniyat 霊的存在たち; sıfat ise 霊的な
+ecnebi → 外国の
+gayb → 不可視（ガイブ）  ※gaybî 不可視界よりの
+dunya → 現世  ※yerküre/âlem manasında 世界
+alem → 世界
+nizam → 秩序
+kanun u → 法則
+nefis → ナフス（自我）  ※bölümde ilk geçişten sonra ナフス; "nefsinde/nefs-i emirde" gibi deyimlere dikkat
+enaniyet → 我執
+kalb → 心  ※organ ise 心臓
+ruh → 魂  ※霊魂; "Ruh-ul Kudüs" 聖なる霊
+akil → 理性
+vicdan → 良心
+fitrat → 天性（フィトラ）  ※yaratılış manasında 創造
+hiss i kabl el vuku → 予感
+fakr → 貧しさ（欠乏）
+muhabbet → 愛
+adavet → 敵意
+hamiyet → 義侠心  ※hamiyet-i milliye 民族への義侠心, -diniye 宗教への義侠心
+musibet → 災厄
+bela → 試練・災い
+kanaat → 足るを知ること  ※kanaat-ı kat'iye ise 確信
+iktisad → 節度・倹約
+veli → 聖者（ワリー）  ※evliya 聖者たち
+ihbar i gaybi → 不可視事の告知
+avam → 一般の人々
+risale → 論考
+bediuzzaman → ベディウッザマン  ※(時代の比類なき人)
+said nursi → サイード・ヌルスィー
+said → サイード
+ustad → 師  ※hitapta わが師よ／師; Üstadımız われらの師
+soz → 言葉  ※Yirminci Söz: 第二十の言葉
+divan i harb i orfi → 戒厳令軍法会議  ※kitap adıysa 『』
+zerre → 微粒子
+katre → 『雫（カトラ）』
+hizmet → 奉仕
+medrese → メドレセ（イスラーム学院）
+husrev → フスレヴ
+nazif → ナーズィフ
+salahaddin → サラーハッディン  ※tarihî kumandan: サラーフッディーン
+emin → エミン
+hoca → 師（ホジャ）
+pasa → パシャ
+eflatun → プラトン
+buhari → ブハーリー
+adem → アーダム  ※aleyhisselâm; "adem" (yokluk) ise 無
+eyyub → アイユーブ
+van → ヴァン
+bitlis → ビトリス
+nurs → ヌルス
+istanbul → イスタンブル
+anadolu → アナトリア
+medine → マディーナ
+kabe → カアバ
+avrupa → ヨーロッパ
+asya → アジア
+rus → ロシア人  ※Rusya ロシア
+hurriyet → 自由  ※Hürriyetin ilanı/devri: 立憲自由（1908年）
+mesrutiyet → 立憲制
+istibdad → 専制
+mudafaa → 弁明  ※müdafaat 諸弁明（法廷弁論）
+abdulhamid → アブデュルハミト
+medeniyet → 文明
+milliyet → 民族性  ※milliyetçilik/menfî milliyet: 否定的民族主義, müsbet milliyet: 肯定的民族意識
+hakim → 英明なる御方（ハキーム）  ※Hakîm (hikmet sahibi); Hâkim (hükmeden) ise 統治者・裁定者; mahkeme hâkimi 裁判官; felsefeci "hakîm/hükema" 哲人
+hilkat → 創造
+icad → 存在を与えること
+hak → 真理・権利・正当  ※bağlama göre; ihkak-ı hak 権利の実現
+adem i → 〜の無・〜しないこと  ※adem-i kabul 受け入れないこと, kabul-ü adem 無を肯定すること
+vucud → 存在  ※beden manasında 身体
+maruf → 知られ給う御方（マアルーフ）  ※esma
+sima → 相貌  ※kâinat/arz/insan sîması
+tercuman → 代弁者  ※mecazî
+vesselam → 平安あれ（ワッサラーム）
+ziya → 光輝  ※nur'dan ayrı
+mesreb → 流儀
+ab i hayat → 命の水
+himmet → 霊的な助力（ヒンマ）  ※Gavs'ın himmeti
+safi → 癒し給う御方（シャーフィー）  ※ism-i İlahî
+deha → 天才的知性  ※kör, bir gözlü dehâ
+celaleddin i harzemsah → ジャラールッディーン・ホラズムシャー
+tesanud → 連帯
+fazilet → 徳
+tevfik → 御助け（タウフィーク）
+insa → 築き上げること（インシャー）
+hamiyet i islamiye → イスラームの義侠心
+muvazene → 均衡
+insaniyet i kubra → 最大の人間性
+iki mekteb i musibetin sehadetnamesi → 『二つの災厄の学び舎の修了証書』
+sohret i kazibe → 偽りの名声
+mevcud → 存在し給う御方（マウジュード）  ※isim
+kelime → 句（第一の句…第十一の句）  ※Yirminci Mektub'un onbir kelimesi
+fikr i milliyet → 民族意識
+sehavet → 気前のよさ
+marifet → 知（マアリファ）
+asir → 一くだり（アシュル）
+31 mart hadisesi → 3月31日事件
+cihet ul vahdet → 全体を一つに結ぶ側面
+meclis i mebusan → 国民議会
+sapka → 帽子（シャプカ）
+inkilab → 変転
+niyet → 意図（ニーヤ）
+makes → 映し出す場
+makam → 語りの場  ※belâgat
+ruyet → （アッラーを）仰ぎ見ること  ※rü'yetullah
+suret → 様相  ※Onuncu Söz'deki On İki Suret
+hikmet i kuraniye → クルアーンの叡智
+ikaz → 警醒  ※Yirmibirinci Söz'ün beş ikazı
+mukellef → 責務を課された者（ムカッラフ）
+ihya → 生かすこと（生命を与えること）  ※hayat vermek
+heva → 我欲  ※nefis ve heva
+kafi → すべてを満ち足らわせ給う御方  ※esmâ
+cemahir i muttefika i islamiye → イスラーム諸共和国の連合
+divan → 詩集（ディーワーン）  ※şiir
+ihata → 包括性
+tedvir → 巡らせること  ※fiil-i İlahî
+rehber → 『青年の導き』  ※Gençlik Rehberi
+irade i cuziye → 人間の限られた自由意志
+haber → 述語（ハバル）  ※nahiv
+nasir → 刊行者
+cevher → 実体（ジャウハル）  ※kelâm
+secaat → 勇気
+terakki → 上昇  ※belâgat, tedelli zıddı
+cebr → 強制（ジャブル）
+marife → 定形（マアリファ）
+tevkif → 授け示されて定まったもの（タウキーフ）  ※esma
+istikamet → まっすぐであること（イスティカーマ）
+vilayat i sarkiye → 東部諸州
+irtica → 反動
+islamiyet milliyeti → イスラームという民族性
+yeis → 絶望
+divan i harb → 軍法会議
+cemiyet → 結社
+tahakkum → 力ずくの支配
+zaif → 弱い（ダイーフ）  ※hadis
+fedai → 献身の勇士（フェダーイー）  ※İslâm/Nur fedaileri
+safii → シャーフィイー派
+bostan → 『ブースターン（果樹園）』  ※Sa'dî
+muhammed → ムハンメト  ※Türk şahıs, Nur talebesi
+zeki → ゼキ  ※Lütfü'nün arkadaşı
+abdullah → アブドゥッラー  ※Türk şahıs
+huccet i katia → 決定的な明証
+kars → カルス
+dini ceride → 『宗教新聞（ディーニー・ジェリーデ）』
+ila i kelimetullah → アッラーの御言葉を高く掲げること
+kalu bela → かの契約の日（カールー・バラー）
+mesveret i seriye → シャリーアにかなう協議
+hurriyet i seriye → シャリーアにかなう自由
+rumeli → ルメリ
+mesrutiyet i mesrua → シャリーアに適った立憲制
+ulu l emr → 権威を委ねられた者（ウルル・アムル）
+yildiz → ユルドゥズ（星）の宮殿  ※sarayı
+medine i fazila i eflatuniye → プラトンの説いた「有徳の都市」
+mesruta i mesrua → シャリーアに適った立憲制
+fatih → ファーティフ  ※İstanbul fâtihi; câmi/semt
+timarhane → 精神病院
+asayis → 治安
+evvel → 最初の御方（アウワル）  ※ism-i İlahî
+meclis i mebusan i ilmiye → 学問の代議院
+rustem i zal → ザールの子ルスタム
+kubra → 大前提  ※mantık
+
+## Önceki bağlam (çevrilmeyecek)
+
+
+## BİRİMLER
+
+@@ 1 [başlık]
+Divan-ı Harb-i Örfi
+
+== 2 (tekrar; ÇEVRİLMEYECEK) Müellifi
+   → 著者
+
+== 3 (tekrar; ÇEVRİLMEYECEK) Bedîüzzaman Said Nursi
+   → ベディウッザマン・サイード・ヌルスィー
+
+== 4 (tekrar; ÇEVRİLMEYECEK) بِاسْمِه۪ سُبْحَانَهُ 
+   → بِاسْمِهِ سُبْحَانَهُ［あらゆる欠如から超絶し給うアッラーの御名によって］
+
+@@ 5
+[Yarım asır evvel tab'edilen bu müdafaayı şimdi bu asra daha muvafık gördük. Güya o zamandan elli sene sonra bir hiss-i kabl-el vuku' ile bir nevi ihbar-ı gaybî olarak hayat-ı içtimaiyeyi alâkadar eden çok hakikatlara temas ettiğinden neşredildi.]
+
+== 6 (tekrar; ÇEVRİLMEYECEK) بِاسْمِه۪ سُبْحَانَهُ وَاِنْ مِنْ شَيْءٍ اِلَّا يُسَبِّحُ بِحَمْدِه۪ 
+   → بِاسْمِهِ سُبْحَانَهُ وَاِنْ مِنْ شَيْءٍ اِلَّا يُسَبِّحُ بِحَمْدِه۪［あらゆる欠如から超絶し給うアッラーの御名によって。「称讃をもってかれを讃美しないものは、何一つとしてな…
+
+== 7 (tekrar; ÇEVRİLMEYECEK) Aziz, sıddık kardeşim,
+   → 親愛なる、誠実なるわが兄弟よ！
+
+@@ 8
+Madem eski zamanda iki defa tab'edilmiş, kimse itiraz etmemiş, ayn-ı hakikat bir risaleciktir. Has dostların tensibiyle fakat sıhhatına tam dikkat etmek şartıyla neşredebilirsiniz. Bu risale, eski zamandan ziyade bu zamanın tam bir dersi olabilir.
+
+== 9 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+@@ 10
+Eserin kırkbeş sene evvelki tab'ındaki ifade-i naşir
+
+@@ 11
+Ahmed Ramiz der:
+
+@@ 12
+323 senesi zarfında idi ki; Şark'ın yalçın, sarp, âhenîn mâvera-i şevahik-ı cibalinde tulû' etmiş Said Nursî isminde nevadir-i hilkatten ma'dud bir ateşpare-i zekânın İstanbul âfâkında rü'yet edildiği haberi etrafa aksetmiş ve fıtraten mütecessis olan bazı kimseler o hârika-i fıtratı peyapey gördükçe, mader-i hilkatin hazain-i lâ-tefnasındaki sehaveti bir türlü hazmedemeyenler, Şarkî Anadolu kıyafetinde, o şal ve şalvar altında, öyle bir kânun-u dehânın ihtifa edebileceğini bir türlü anlayamayarak, bir kısım adamlar ona, mecnun demişlerdi.
+
+@@ 13
+Said Nursî filvaki' ifrat-ı zekâ itibariyle hudud-u cünunda idi. Fakat öyle bir cünun ki; onun ulvî ruh ve kemal-i aklına işarettir, diye bir zât şu mısralarında tercüman-ı zîşanı olmuştur:
+
+@@ 14
+Cünun başımda yanar, ateş-i maâlîdir
+
+@@ 15
+Cünun başımda benim bir zekâ-i âlîdir.
+
+@@ 16
+Benim cünunuma rehber ziya-yı ulviyet,
+
+@@ 17
+Benim cünunumu bekler azîm bir niyet...
+
+@@ 18
+Evet Said Nursî İstanbul'a, şûrezâr vilayat-ı şarkıyenin maarifsizlikle öldürülmek istenilen Yıldız siyasetlerine istikamet vermek azmiyle gelmişti. Daha İstanbul'a gelmeden Van'dan, Bitlis'ten, Mardin'den defaatla nefyolmasından İstanbul'a gelmesiyle beraber Merhum Sultan Abdülhamid tarafından suret-i ciddiyede tarassud altına aldırıldı. Birkaç kerre tevkif edildi. Nihayet bir gün geldi, Said Nursî'yi Üsküdar'a Toptaşı'na yolladılar. Çünki hapishanede ikaz edilecek kimseler bulunmak muhtemeldi. Tımarhaneden ikide bir çıkartılıyor; maaş, rütbe tebşir ediliyor. Hazret-i Said: "Ben memleketimde mekteb-medrese açtırmak üzere geldim, başka bir dileğim yoktur. Bunu isterim, başka bir şey istemem." diyordu... Tabir-i âherle Bedîüzzaman iki şey istiyordu: Vilayat-ı şarkıyenin her tarafında dinî mektebler, medreseler açtırmak istiyor ve başka bir şey almamak istiyordu...
+
+@@ 19
+Arş-ı kanaat oldu behişt-i gına bize,
+
+@@ 20
+Biz etmeyiz zemin-i müdaraya ol emin.
+
+@@ 21
+Mansıbların, makamların en bülendidir,
+
+@@ 22
+Hizmet-i iman ile asayiş ve saadeti temin...
+
+@@ 23
+Şehzadebaşı'nda şematetle konferans verildiği gece, kemal-i mehabetle sahneye çıkıp îrad ettiği nutk-u belig-i bîtarafane, Said'in ihata-i ilmiyesi kadar hamaset ve fedakârlıkta da ileri olduğunu teyid eder. Gerek o gece, gerek menhus 31 Mart'ta cihandeğer nasihatlarıyla ortaya atılan hoca-i dânâya; böyle tehlikeli bir anda vücud-u kıymetdarının sıyaneti, nefean lil-umum elzem olduğu halde ve ihtar edildiği zaman: "En büyük ders, doğruluk yolunda ölümünü istihkar dersi vermektir...
+
+@@ 24
+"Yerinde ölmek için bu hayat lâzımdır." fikrine karşı:
+
+@@ 25
+Aşinayız, bize bîganedir endişe-i mevt.
+
+@@ 26
+Adl ü Hak uğruna nezreylemişiz canımızı.
+
+@@ 27
+Ol bize âb-ı hayat, ateş-i seyyal-i memat. mısraı ile mukabele ederdi.
+
+@@ 28
+Said-i hüşyarın safvet-i ruhunu, besalet ve şecaatini, fedakârlığındaki nihayetsizliğini anlamak ve ona bağlanmak için, lisan-ı hamasetinden bu mezkûr mısraını söylemek kifayet eder.
+
+@@ 29
+Bedîüzzaman'a zurafadan biri bir gün irfanıyla ⟦P8⟧ mütenasib bir esvab iktisaı lüzumundan bahseder. Müşarün-ileyh de: "Siz Avusturya'ya güya boykot yapıyorsunuz. Hem onun yolladığı kalpakları giyiyorsunuz. Ben ise bütün Avrupa'ya boykot yapıyorum,
+
+@@ 30
+{(Haşiye): Otuz sene cebr ü işkenceler altında sıkıştırıldığı halde, hiçbir defa Avrupa şapkasını başına koymadı.} onun için yalnız memleketimin maddî ve manevî mamulâtını giyiyorum." buyurmuştur.
+
+@@ 31
+Elyevm, Said Nursî memleketine döndü. Karışmış İstanbul'un hava-i gıll ü gışından ve tezviratından ve bedraka-i efkâr olmak lâzım gelen gazetecilerin bazılarının bütün fenalıklara bâdî ve bütün felâketlerin müvellidi olduklarını görerek bu derece açık cinayetlere tahammül edemeyerek me'yus ve müteessir; vahşetzâr fakat munis, vefakâr ve nâmusperver olan dağlarına döndü. İsabet etti. Kimbilir belki en büyük icraatından biri de budur.
+
+@@ 32
+Naşiri
+
+@@ 33
+Ahmed Ramiz
+
+== 34 (tekrar; ÇEVRİLMEYECEK) (Rahmetullahi Aleyh)
+   → （彼にアッラーの慈悲あれ）
+
+@@ 35
+Kırkaltı sene
+
+@@ 36
+{*: Bu tarih 1954 senesine aittir.} evvel tab'edilmiş
+
+@@ 37 [başlık]
+İki Mekteb-i Musibetin Şehadetnamesi
+
+== 38 (tekrar; ÇEVRİLMEYECEK) بِاسْمِه۪ سُبْحَانَهُ وَاِنْ مِنْ شَيْءٍ اِلَّا َ يُسَبِّحُ بِحَمْدِه۪ 
+   → بِاسْمِهِ سُبْحَانَهُ وَاِنْ مِنْ شَيْءٍ اِلَّا يُسَبِّحُ بِحَمْدِه۪［あらゆる欠如から超絶し給うアッラーの御名によって。「称讃をもってかれを讃美しないものは、何一つとしてな…
+
+== 39 (tekrar; ÇEVRİLMEYECEK) MUKADDİME
+   → 序論
+
+@@ 40
+Vakta ki hürriyet divanelikle yâdolunurdu; zayıf istibdad tımarhaneyi bana mekteb eyledi. Vakta ki itidal, istikamet; irtica ile iltibas olundu; meşrutiyette şiddetli istibdad, hapishaneyi mekteb yaptı.
+
+@@ 41
+Ey şu şehadetnamemi temaşa eden zevat! Lütfen ruh ve hayalinizi misafireten, yeni medeniyete karışmış asabî bir bedevi talebenin hâl-i ihtilâlde olan cesed ve dimağına gönderiniz. Tâ tahtie ile hataya düşmeyiniz.
+~~ BENZER tarihce:00448
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “şehadetnamemi temaşa eden zevat! Lütfen … Tâ tahtie ile hataya düşmeyiniz.”; benzer metinde ortak kısım: “şehadetnamemi temaşa eden zevat! Lütfen … Tâ tahtie ile hataya düşmeyiniz.”
+~~ MEVCUT ÇEVİRİSİ: わが修了証書を眺める方々よ！　どうか、あなた方の魂と想像とを、しばし客として、新しき文明のただ中に入りまじった、気の昂ぶりやすい一人の荒野育ちの学徒の、動乱のうちにある身体と頭脳のなかへ送られよ。誤りと決めつけることによって、自ら過ちに陥らないために。3月31日事件の折、戒厳令軍法会議において、私はこう言った。
+
+@@ 42
+31 Mart Hâdisesinde Divan-ı Harb-i Örfî'de dedim ki:
+~~ BENZER tarihce:00448
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ benzer metinde ortak kısım: “31 Mart Hâdisesinde Divan-ı Harb-i … Divan-ı Harb-i Örfî'de dedim ki:”
+~~ MEVCUT ÇEVİRİSİ: わが修了証書を眺める方々よ！　どうか、あなた方の魂と想像とを、しばし客として、新しき文明のただ中に入りまじった、気の昂ぶりやすい一人の荒野育ちの学徒の、動乱のうちにある身体と頭脳のなかへ送られよ。誤りと決めつけることによって、自ら過ちに陥らないために。3月31日事件の折、戒厳令軍法会議において、私はこう言った。
+
+== 43 (tekrar; ÇEVRİLMEYECEK) Ben talebeyim, onun için her şeyi mizan-ı Şeriatla müvazene ediyorum. Ben milliyetimizi, yalnız İslâmiyet biliyorum. Onun için her şeyi de İslâmiyet nokta-i naz…
+   → ――私は学徒である。それゆえ、すべてのことをシャリーアの秤（ミーザーン）にかけて量っている。私は、われらの民族性を、ただイスラームのみと心得ている。それゆえ、すべてのことをまた、イスラームの観点から判断している。
+
+== 44 (tekrar; ÇEVRİLMEYECEK) Ben hapishane denilen âlem-i berzahın kapısında dururken ve darağacı denilen istasyonda âhirete giden şimendiferi beklerken, cem'iyet-i beşeriyenin gaddarane ha…
+   → これは、監獄と呼ばれる中間界（バルザフ）の門口に立ち、絞首台と呼ばれる駅で来世へ向かう汽車を待ちながら、人間社会の残虐なありさまを批判して、ただあなた方だけにではなく、この時代の人類そのものに向けて行った、一つの演説である。それゆえ、يَو…
+
+@@ 45
+Bu hükûmet zaman-ı istibdadda akla husumet ederdi. Şimdi de hayata adavet ediyor. Eğer hükûmet böyle olursa; yaşasın cünun, yaşasın mevt!.. Zalimler için de yaşasın Cehennem!.. Ben zâten bir zemin istiyordum ki, efkârımı onda beyan edeyim. Şimdi bu Divan-ı Harb-i Örfî iyi bir zemin oldu.
+~~ BENZER tarihce:00451
+~~ KAYNAK FARKLARI (benzer → bu): “ediyordu;” → “ederdi.”
+~~ MEVCUT ÇEVİRİSİ: この政府は、専制の時代には理性に敵意を向けていたが、今では生命にまで敵意を抱いている。もし政府がこのようなものであるならば、狂気よ万歳、死よ万歳！……　そして圧制者たちのためには、火獄万歳！……　私は⟦P62⟧もとより、わが考えを述べるための一つの場を望んでいた。今や、この戒厳令軍法会議が、よき場となった。
+
+== 46 (tekrar; ÇEVRİLMEYECEK) Bidayetlerde herkesten sual olunduğu gibi, Divan-ı Harb'de bana da sual ettiler: "Sen de şeriatı istemişsin?"
+   → 初めのころ、誰もが問われたように、軍法会議において私にもこう問われた。「おまえもシャリーアを求めたそうだな。」
+
+== 47 (tekrar; ÇEVRİLMEYECEK) Dedim: Şeriatın bir hakikatına, bin ruhum olsa feda etmeğe hazırım! Zira şeriat, sebeb-i saadet ve adalet-i mahz ve fazilettir. Fakat ihtilâlcilerin isteyişi gi…
+   → 私は言った。シャリーアの一つの真理のためなら、たとえ千の魂があろうとも、それを捧げる用意がある！　なぜなら、シャリーアは、幸福の因であり、純然たる公正であり、徳であるからだ。しかし、反乱者たちの求めるような形においてではない。
+
+== 48 (tekrar; ÇEVRİLMEYECEK) Hem de dediler: İttihad-ı Muhammediye'ye (A.S.M.) dâhil misin?
+   → また、彼らは言った。「おまえは、ムハンマド連合（彼に祝福と平安あれ）に加わっているのか。」
+
+@@ 49
+Dedim: Maal'iftihar! En küçük efradındanım. Fakat benim tarif ettiğim vecihle... Ve o ittihaddan olmayan, dinsizlerden başka kimdir? Bana gösteriniz.
+
+== 50 (tekrar; ÇEVRİLMEYECEK) İşte o nutku şimdi neşrediyorum. Tâ ki, Meşrutiyeti lekeden ve ehl-i şeriatı me'yusiyetten ⟦P12⟧ ve ehl-i asrı tarih nazarında cehil ve cünundan ve hakikatı evh…
+   → さて、私は今、その演説を公にする。立憲制を汚点から、シャリーアの徒を絶望から、当代の人々を、歴史のまなざしの前で無知と狂気の汚名を着せられることから、そして真理を、妄念と疑いとから救い出すためである。では、始めよう。
+
+== 51 (tekrar; ÇEVRİLMEYECEK) Dedim: Ey Paşalar, Zabitler! Hapsimi iktiza eden cinayetlerin icmali:
+   → 私は言った。パシャたちよ、将校たちよ！　わが投獄を必然とする犯罪のあらましは、次のとおりである。
+
+== (… arada 14 tekrar birimi daha …)
+
+== 66 (tekrar; ÇEVRİLMEYECEK) "İstibdad, zulüm ve tahakkümdür. Meşrutiyet, adalet ve şeriattır. Padişah, Peygamberimizin emrine itaat etse ve yoluna gitse halifedir. Biz de ona itaat edeceği…
+   → 「専制は、不正であり、横暴である。立憲制は、公正であり、シャリーアである。帝王（パーディシャー）は、われらの預言者の御命令に従い、その道を歩むならば、カリフである。われらもまた、彼に服従するであろう。さもなければ、預言者に従わずに不正をなす…
+
+== 67 (tekrar; ÇEVRİLMEYECEK) İşte o hammalların, Avusturya'ya karşı -benim gibi bütün Avrupa'ya karşı-
+   → かくして、かの人夫たちが、オーストリアに対して――私が全ヨーロッパに対して行っているのと同じように――
+
+@@ 68
+{(*): Bedîüzzaman'a zurefadan biri bir gün, irfanıyla mütenasib bir esvab giymesi lüzumundan bahseder. Müşarünileyh de: "Siz, Avusturya'ya güya boykot yapıyorsunuz, hem onun gönderdiği kalpakları giyiyorsunuz. Ben ise bütün Avrupa'ya boykot yapıyorum, onun için yalnız memleketimin maddî ve manevî mamulâtını giyiyorum." buyurmuştur.} ⟦P16⟧ boykotajları ve en müşevveş ve heyecanlı zamanlarda âkılane hareketlerinde bu nasihatın tesiri olmuştur. Padişaha karşı irtibatlarını ta'dil etmeye ve boykotajlarla Avrupa'ya karşı harb-i iktisadî açmağa sebebiyet verdiğimden, demek cinayet ettim ki, bu belaya düştüm...
+~~ BENZER tarihce:00475
+~~ KAYNAK FARKLARI (benzer → bu): “boykotları” → “boykotajları”
+~~ bu birimde ortak kısım: “Bedîüzzaman'a zurefadan biri bir gün, … ettim ki, bu belaya düştüm...”; benzer metinde ortak kısım: “Bedîüzzaman'a zurefadan biri bir gün, … ettim ki, bu belaya düştüm...”
+~~ MEVCUT ÇEVİRİSİ: 〔原注1：ある日、洒落者の一人がベディウッザマンに、その学識にふさわしい衣服を着る必要があると説いた。するとこの方は、「あなた方は、オーストリアに対してボイコットをしていると称しながら、その国の送ってくる毛皮帽（カルパク）をかぶっている。私はといえば、全ヨーロッパに対してボイコットをしている。だからこそ、ただわが国の物質的また精神的な産物のみを身に着けているのだ」と答えられた。〕行ったボイコットと、最も混乱し、最も興奮に満ちた時期における彼らの分別ある行動とには、この忠告が影響を及ぼしていた。帝王に対する彼らの結びつきを正し、ボイコットによってヨーロッパに対する経済の戦いを開くことの原因となったがゆえに、つまり私は犯罪を犯したのである。だからこそ、この災いに陥ることとなった……。
+
+== 69 (tekrar; ÇEVRİLMEYECEK) DÖRDÜNCÜ CİNAYET:
+   → 第四の犯罪
+
+== 70 (tekrar; ÇEVRİLMEYECEK) Avrupa, bizdeki cehalet ve taassub müsaadesiyle, şeriatı -hâşâ ve kellâ- istibdada müsaid zannettiklerinden, nihayet derecede kalben üzülmüştüm. Onların zannını…
+   → ヨーロッパの人々は、われらのうちにある無知と狂信とがそれを許したために、シャリーアを――断じて否、重ねて断じて否――専制を容れるものと思いなしていた。そのことを、私は心の底から、この上なく悲しんでいた。彼らのその思いなしを打ち消す⟦P65⟧…
+
+== (… arada 37 tekrar birimi daha …)
+
+== 108 (tekrar; ÇEVRİLMEYECEK) Bunu da söylüyorum ki: Hamiyetli ve münevver-ül fikir bir zabiti zayi' etmek, manevî kuvvetinizi zayi' etmektir. Zira şimdi hüküm-ferma, şecaat-i imaniye ve akl…
+   → これもまた言っておく。義侠心に富み、開明なる思想をもつ一人の将校を失うことは、あなたがたの精神的な力を失うことである。なぜなら、今や世を支配しているのは、信仰（イーマーン）による勇気、理性による勇気、そして学問による勇気だからである。時とし…
+
+== 109 (tekrar; ÇEVRİLMEYECEK) Elhasıl:
+   → 要するに
+
+@@ 110
+Fahr-i Âlem'in fermanını size tebliğ ediyorum ki: İtaat farzdır. Zabitlerinize isyan etmeyiniz. Yaşasın askerler!.. Yaşasın meşruta-i meşrua!..
+~~ BENZER tarihce:00515
+~~ KAYNAK FARKLARI (benzer → bu): “Zabitinize” → “Zabitlerinize”
+~~ benzer metinde ortak kısım: “Fahr-i Âlem'in fermanını size tebliğ … Yaşasın askerler!.. Yaşasın meşruta-i meşrua!..”
+~~ MEVCUT ÇEVİRİSİ: 要するに、世界の誉れなる御方の御命令を、あなたがたに伝える。服従は義務である。あなたがたの将校に背いてはならない。兵士たち万歳！ シャリーアに適った立憲制万歳！
+
+== 111 (tekrar; ÇEVRİLMEYECEK) Demek ki ben, bu kadar âlim varken, böyle mühim vazifeleri deruhde ettiğimden cinayet ettim!..
+   → すなわち私は、これほど多くの学者がいるというのに、このように重大な務めを引き受けたがゆえに、犯罪を犯したのである！
+
+== 112 (tekrar; ÇEVRİLMEYECEK) ONBİRİNCİ CİNAYET:
+   → 第十一の犯罪
+
+== (… arada 16 tekrar birimi daha …)
+
+== 129 (tekrar; ÇEVRİLMEYECEK) Fakat meşru, hakikî meşrutiyetin müsemmasına ahd ü peyman ettiğimden, istibdad ne şekilde olursa olsun, meşrutiyet libası giysin ve ismini taksın; rast gelsem s…
+   → しかし、私は、シャリーアに適った、真の「立憲制」の名が指し示す、そのものに対して誓いを立て、契約を結んだのであるから、専制がいかなる形を取ろうとも、たとえ立憲制の衣をまとい、その名を帯びていようとも、出会えば平手打ちを食らわせる。
+
+== 130 (tekrar; ÇEVRİLMEYECEK) Fikrimce meşrutiyetin düşmanı; meşrutiyeti gaddar, çirkin ve hilaf-ı şeriat göstermekle meşveretin de düşmanlarını çok edenlerdir. "Tebeddül-ü esma ile hakaik t…
+   → 私の考えでは、立憲制の敵とは、立憲制を、残酷で、醜く、シャリーアに反するものとして示すことによって、協議の敵をも多くする者たちである。「名が変わることによって、諸真理が変わることはない」。最大の過ちは、人間が己を過ちなき者と思いなすことであ…
+
+@@ 131
+Ey ulü-l emr! Bir haysiyetim vardı, onunla İslâmiyet milliyetine hizmet edecektim; ⟦P34⟧ kırdınız. Kendi kendine olmuş, istemediğim bir şöhret-i kâzibem vardı; onunla avama nasihatımı tesir ettiriyordum, maal-memnuniye mahvettiniz. Şimdi usandığım bir hayat-ı zaîfim var. Kahrolayım, eğer i'dama esirgersem. Mert olmayayım, eğer ölmeye gülmekle gitmezsem. Sureta mahkûmiyetim, vicdanen mahkûmiyetinizi intac edecektir. Bu hal bana zarar değil, belki şandır. Fakat millete zarar ettiniz. Zira nasihatımdaki tesiri kırdınız. Sâniyen: Kendinize zarardır. Zira hasmınızın elinde bir hüccet-i katıa olurum. Beni mihenk taşına vurdunuz. Acaba fırka-i hâlise dediğiniz adamlar böyle mihenge vurulsalar, kaç tanesi sağlam çıkacaktır. Eğer meşrutiyet, bir fırkanın istibdadından ibaret ise ve hilâf-ı şeriat hilâf-ı şeriat ise:
+~~ BENZER tarihce:00536
+~~ KAYNAK FARKLARI (benzer → bu): “nasihatı” → “nasihatımı”; “zaîfem” → “zaîfim”; “esirger isem.” → “esirgersem.”; “Sureten” → “Sureta”
+~~ bu birimde ortak kısım: “Ey ulü-l emr! Bir haysiyetim … ibaret ise ve hilâf-ı şeriat”; benzer metinde ortak kısım: “Ey ulü-l emr! Bir haysiyetim … ibaret ise ve hilaf-ı şeriat”
+~~ MEVCUT ÇEVİRİSİ: 権威を委ねられた者たちよ！ 私には一つの体面があり、それによってイスラームという民族性に奉仕するはずであった。あなたがたは、それを打ち砕いた。おのずと生じた、望んでもいない偽りの名声が、私にはあり、それによって一般の人々に忠告を行き渡らせていた。あなたがたは、それを滅ぼしてくれた。私にはむしろ喜ばしいことである。今、私には、倦み果てた、弱々しい一つの命がある。もしそれを処刑台に惜しむならば、わが身は呪われてあれ。もし笑いながら死に赴くのでなければ、私は男子の名に値しない。形の上での私の有罪は、良心におけるあなたがたの有罪という結果をもたらすであろう。この有様は、私にとって害ではなく、むしろ栄誉である。しかし、あなたがたは国民に害を与えた。なぜなら、わが忠告のもつ力を打ち砕いたからである。第二に、それはあなたがた自身にとっての害である。なぜなら、私は、あなたがたの敵の手のうちにある、一つの決定的な明証となるからである。あなたがたは、私を試金石にかけた。いったい、「純粋なる党」とあなたがたの呼ぶ人々が、このように試金石にかけられたなら、そのうち何人が無傷で残るであろうか。もし立憲制が、一つの党派の専制にすぎず、シャリーアに反して振る舞うことであるならば、
+
+== 132 (tekrar; ÇEVRİLMEYECEK) فَلْيَشْهَدِ الثَّقَلَانِ اَنّ۪ى مُرْتَجِعٌ 
+   → فَلْيَشْهَدِ الثَّقَلَانِ اَنّ۪ى مُرْتَجِعٌ
+
+== 133 (tekrar; ÇEVRİLMEYECEK) {(Haşiye): Yani: Bütün dünya, cinn ve ins şahid olsun ki, ben mürteciyim.}
+   → 〔原注：すなわち、「全世界よ、ジンと人間とよ、証人となれ。私は反動主義者である」。〕
+
+== (… arada 18 tekrar birimi daha …)
+
+== 152 (tekrar; ÇEVRİLMEYECEK) Bütün kuvvetimle derim ki: Terakkimiz, ancak milliyetimiz olan İslâmiyetin terakkisiyle ve hakaik-i şeriatın tecellisiyledir. Yoksa "Yürüyüşünü terk etti, başka…
+
+== 153 (tekrar; ÇEVRİLMEYECEK) Evet hem şan ü şeref-i millet-i İslâmiye, hem sevab-ı âhiret, hem hamiyet-i milliye, hem hamiyet-i İslâmiye, hem hubb-u vatan, hem hubb-u din ile mütehassis olm…
+
+@@ 154
+Ey paşalar, zabitler! Cinayetlerime ceza ve şimdi suallerime de cevab isterim. İslâmiyet ise insaniyet-i kübra ve şeriat ise medeniyet-i fuzla (en faziletli) olduğundan; âlem-i İslâmiyet, medine-i fâzıla-i Eflatuniye olmağa sezadır.
+~~ BENZER tarihce:00551
+~~ KAYNAK FARKLARI (benzer → bu): “medeniyet)” → “”
+~~ MEVCUT ÇEVİRİSİ: パシャたちよ、将校たちよ！ 私は、わが諸々の犯罪に対する罰と、そして今、わが諸々の問に対する答とを求める。イスラームは最大の人間性であり、シャリーアは最も徳高き文明であるから、イスラーム世界は、プラトンの説いた「有徳の都市」となるにふさわしい。
+
+== 155 (tekrar; ÇEVRİLMEYECEK) {(Haşiye): Bu sualler, kırk-elli masum mahpusun tahliyelerine sebeb oldu.}
+   → 〔原注：これらの問は、四、五十人の無実の囚人が釈放される原因となった。〕
+
+== 156 (tekrar; ÇEVRİLMEYECEK) Birinci Sual:
+   → 第一の問：
+
+== (… arada 31 tekrar birimi daha …)
+
+== 188 (tekrar; ÇEVRİLMEYECEK) اَلْحَقُّ يَعْلُو وَلَا يُعْلٰى عَلَيْهِ 
+   → اَلْحَقُّ يَعْلُو وَلَا يُعْلٰى عَلَيْهِ［「真理は常に優位に立ち、打ち負かされることはない」。この尊きハディースは、ブハーリー、葬儀の書: 79では「イスラームは優位に立ち、打ち負かされることはない」…
+
+== 189 (tekrar; ÇEVRİLMEYECEK) Millet uyanmış, mugalata ve cerbeze ile iğfal olunsa da devam etmeyecektir. Hakikat ⟦P45⟧ telakki olunan hayalin ömrü kısadır. Feveran eden efkâr-ı umumiye ile,…
+   → 国民は目覚めた。詭弁と、その詭弁を操る狡知とによって惑わされたとしても、それは長くは続かない。真理と思い込まれた空想の寿命は短い。沸き立つ世論によって、それらの欺きと詭弁とは散り失せ、真理が明るみに出るであろう。インシャーアッラー（アッラー…
+
+@@ 190
+⟦A1: پَسْ كُنَمْ چُونْ ز۪يرَكَانْرَا ا۪ينْ بَس اسْت⟧ [Meali: Kısa keserim; çünkü zekilere bu kadarı kâfidir.]
+
+@@ 191
+⟦A1: بَانْگِ دِهْ كَرْدَمْ اَگَرْ دَرْ دِهْ كَس اسْت⟧ [Meali: Ben köyü çağırdım—eğer köyde kimseler varsa.]
+
+@@ 192
+Sizin işkenceli hapishanenin hâli; zaman müdhiş, mekân muvahhiş, mahpusîn mütevahhiş, gazeteler mürcif, efkâr müşevveş, kalbler hazîn, vicdanlar müteessir ve me'yus, bidayet-i halde memurlar şematetli, nöbetçiler müz'iç olmakla beraber vicdanım beni tazib etmediği için o hâl bana eğlence gibi idi. Musibetlerin tenevvüü, musikînin nağmelerinin tenevvüü gibi bana geliyordu.
+~~ BENZER tarihce:00586
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “hâli; zaman müdhiş, mekân muvahhiş, … nağmelerinin tenevvüü gibi bana geliyordu.”; benzer metinde ortak kısım: “hâli; zaman müdhiş, mekân muvahhiş, … nağmelerinin tenevvüü gibi bana geliyordu.”
+~~ MEVCUT ÇEVİRİSİ: 拷問の伴う、あなたがたの監獄の有様は、こうであった。時は恐ろしく、所は荒涼として不気味であり、囚人たちは怯え、新聞は流言を撒き散らし、人々の考えは乱れ、⟦P77⟧心は悲しみに沈み、良心は痛んで望みを失い、初めのうち、役人たちは人の不幸をあざ笑い、番兵たちは煩わしかった。それにもかかわらず、わが良心が私を苛むことはなかったので、その有様は、私にとっては気晴らしのようなものであった。災厄がさまざまに変わりゆくことは、音楽の旋律がさまざまに変わりゆくことのように、私には思われたのである。
+
+@@ 193
+Hem de geçen sene tımarhanede tahsil ettiğim dersi, şimdi bu mektebde itmam ettim.
+~~ BENZER tarihce:00587
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ benzer metinde ortak kısım: “Hem de geçen sene tımarhanede … şimdi bu mektebde itmam ettim.”
+~~ MEVCUT ÇEVİRİSİ: また私は、昨年、精神病院で学んだ教えを、今、この学び舎で修め終えた。災厄の時の長さから、長い教えを受けた。現世における霊的な歓びである、罪なき者、虐げられた者の悲しみから、弱き者への慈愛と、不義への激しい嫌悪との教えを受けたのである。
+
+@@ 194
+{(Haşiye): Üstad Bedîüzzaman Said Nursî Hazretleri kırkbeş sene evvel tımarhane hükmündeki mahkeme-i zalimanede aldıkları dersi, şimdi bu gaddarane hazır mektebde imtihan vermişler ve böylece iki şehadetname almışlardır. Nazif, Hüsrev}
+
+@@ 195
+Musibet zamanının uzunluğundan, ⟦P46⟧ uzun dersler gördüm. Dünyanın ruhanî lezzeti olan hüzn-ü masumane ve mazlumaneden, zayıfa şefkat ve gadre şiddet-i nefret dersini aldım.
+~~ BENZER tarihce:00587
+~~ KAYNAK FARKLARI (benzer → bu): “zaife” → “zayıfa”
+~~ benzer metinde ortak kısım: “Musibet zamanının uzunluğundan, uzun dersler … gadre şiddet-i nefret dersini aldım.”
+~~ MEVCUT ÇEVİRİSİ: また私は、昨年、精神病院で学んだ教えを、今、この学び舎で修め終えた。災厄の時の長さから、長い教えを受けた。現世における霊的な歓びである、罪なき者、虐げられた者の悲しみから、弱き者への慈愛と、不義への激しい嫌悪との教えを受けたのである。
+
+== 196 (tekrar; ÇEVRİLMEYECEK) Ümidim kavîdir ki: Çok masumların kalblerinden hararet-i hüzünle tebahhur eden Ây! Vây! ve Âh! lar, rahmetli bir bulut teşkil edecektir. Ve Âlem-i İslâm'da yeni…
+   → わが希望は強い。多くの罪なき人々の心から、悲しみの熱によって立ちのぼる「ああ！」「おお！」「あわれ！」という嘆きは、慈悲に満ちた一つの雲を形づくるであろう。そして、イスラーム世界に、新たに次々とイスラームの諸国家が形づくられることによって、…
+
+== 197 (tekrar; ÇEVRİLMEYECEK) Eğer medeniyet böyle haysiyet kırıcı tecavüzlere ve nifak verici iftiralara ve insafsızcasına intikam fikirlerine ve şeytancasına mugalatalara ve diyanette lâüb…
+   → もし文明が、このように、体面を打ち砕く侵害に、不和をもたらす中傷に、情け容赦なき復讐の思いに、シャイターンのごとき詭弁に、そして宗教における慎みなき振る舞いに、ふさわしい土壌であるとするならば、あらゆる人よ、証人となれ。私は、「文明という幸…
+
+== (… arada 3 tekrar birimi daha …)
+
+== 201 (tekrar; ÇEVRİLMEYECEK) Çekildik neşve-i ümidden, tûl-i emellerden
+   → われらは身を退いた、希望の酔いから、果てしなく長い望みから。
+
+== 202 (tekrar; ÇEVRİLMEYECEK) Öyle mecnunuz ki, ettik vuslat-ı leyladan istiğna...
+   → ライラーとの逢瀬さえ求めぬ、かかるマジュヌーンなのだ、われらは……。
+
+@@ 203
+⟦A1: وَ لَوْلَا تَكَال۪يفُ الْعُلٰى وَ مَقَاصِدُ عَوَالٍ ٭ وَ اَعْقَابُ الْاَحَاد۪يثِ ف۪ى غَدٍ⟧ [Meali: Eğer ulvî mes’uliyetler, yüce gayeler ve bir de hâdiselerin yarın ne getireceği belli olmasaydı,]
+
+@@ 204
+⟦A1: َلَاعْطَيْتُ نَفْس۪ى فِى التَّخَلّ۪ى مُرَادَهَا ٭ وَ ذَاكَ مُرَاد۪ى مُذْ نَشَئْتُ وَ مَقْصَد۪ى⟧ [Meali: nefsimin benden istediklerini yerine getirirdim. Zira çocukluktan beri takip ettiğim gayem budur.]
+
+@@ 205
+⟦A1: وَ اَكْتُمُ اَشْيَاءً وَلَوْ شِئْتُ قُلْتُهَا ٭ وَلَوْ قُلْتُهَا لَمْ اُبْقِ لِلصُّلْحِ مَوْضِعًا⟧ [Meali: Söyleyeceğim bazı şeyleri gizliyorum. Çünkü söylersem, sulh için bir zemin bırakmamış olurum.]
+
+== 206 (tekrar; ÇEVRİLMEYECEK) Tenbih
+   → 警告
+
+== 207 (tekrar; ÇEVRİLMEYECEK) Medeniyetten istifam, sizi düşündürecek. Evet böyle istibdad ve sefahete ve zilletle memzuç medeniyete, bedeviyeti tercih ediyorum. Bu medeniyet, eşhası fakir v…
+   → 文明から身を退くという私の言葉は、あなたがたを考え込ませるであろう。まことに、このような専制と放蕩とに染まり、卑しさと混じり合った文明よりも、私は遊牧の暮らしのほうを選ぶ。この文明は、個々の人々を、貧しく、放蕩で、不道徳な者とする。しかし、…
+
+== (… arada 6 tekrar birimi daha …)
+
+== 214 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+== 215 (tekrar; ÇEVRİLMEYECEK) Hatime
+   → 結び
+
+@@ 216
+Vatandaşlarıma ve kardeşlerime burada birkaç söz söylemezsem, bence bahis nâtamam kalır.
+
+@@ 217
+Ey eski çağların cihangir Asya ordularının kahraman askerlerinin ahfadı olan vatandaşlarım ve kardeşlerim! Beşyüz senedir yattığınız yeter. Artık uyanınız, sabahtır. Yoksa sahra-yı vahşette yatmakla, gaflet sizi yağma edecektir.
+
+@@ 218
+Hikmet denilen makine-i âlemin nizamı ve telgraf hattı gibi umum âleme uzanan ve dalbudak salan kanun-u nuranî-yi İlahiyenin müessisi olan hikmet-i İlahiye, ufk-u ezelden kaderin parmağını kaldırmış, size emrediyor ki: Tefrika ile müteferrik su gibi, katre katre zayi' olan hamiyet ve kuvvetinizi fikr-i milliyetle yani: İslâmiyet milliyeti ile tevhid ve mezc ederek zerratın cazibe-i cüz'iyeleri gibi bir cazibe-i umumî-i vatanî teşkil ile bu kütle-i azîmi, küre gibi ⟦P51⟧ tedvir ederek şems-i şevket-i İslâmiyenin cemahir-i müttefika-i İslâmiyenin mevkebinde bir kevkeb-i münevver gibi cazibesine ittiba' ile müvazene ve aheng-i umumiyeyi muhafaza ediniz.
+
+@@ 219
+Hem de hürriyet-i şer'iye denilen yüksek bir hakikat-ı içtimaiye, Sübhan ve Ağrı Dağları gibi istikbalin cibal-i şâhikasının tepesinde ayağa kalkmış ve esaret-i nefis altına girmeyi yasak etmiş ve gayre tecavüzü tecviz etmeyerek şeriata istinad etmiş olan sultan-ı hürriyet-i şer'iye, yüksek sadâ ile sizin gibi mazinin en derin derelerinde gafil ve müteferrik insanlara fen ve san'at silâhıyla cehalet ve fakra hücum ediniz, emrini veriyor.
+
+@@ 220
+Hem de ihtiyaç denilen medeniyetin pederi ve terakkiyatın müessisi olan üstad-ı ihtiyaç, sillesini kaldırmış, size hükmediyor ki; ya hayat-ı hürriyetinizi bu sahra-yı vahşette yağmacılara vereceksiniz veyahut meydan-ı medeniyette fen ve san'at balonuna ve şimendiferine binerek istikbali istikbal ve ecnebi ellerine geçen o emval-i müttefikayı istirdad ederek kâ'be-i kemalâta koşacaksınız.
+
+@@ 221
+Hem de İslâmiyet milliyeti denilen mazi derelerinde ve hal sahralarında ve istikbal dağlarında hayme-nişin olan ve Salahaddin-i Eyyübî ve Celaleddin-i Harzemşah ve Sultan Selim ve Barbaros Hayreddin ve Rüstem-i Zâl gibi ecdadlarınızdan emsalleri gibi dâhî kahramanlar ile bir çadırda oturan bir aile gibi herkesi başkasının haysiyet ve şerefiyle şereflendiren ve hayat-ı ulviyenin enmuzeci olan İslâmiyet milliyeti size emr-i kat'î ile emrediyor ki: Tâ her biriniz umum İslâmın ma'kes-i hayatı ve hâmi-i saadeti ve umum millet-i İslâmın ferdî bir misal-i müşahhası olunuz. Zira maksadın büyümesiyle himmet de büyür. Ve hamiyet-i İslâmiyenin galeyanı ile ahlâk da tekemmül ve teali eder.
+
+@@ 222
+Hem de meşrutiyet-i meşrua denilen dünyada beşer saadetinin bir sebebi ve hâkimiyet-i milliyeyi temin ile makine-yi hayatın buharı olan hürriyetteki irade-i cüz'iyeyi, istibdad ve tahakkümün belasından kurtaran meşveret-i şer'iyenin mayesiyle mayalandıran meşrutiyet-i meşrua, sizi herkes gibi imtihana davet ediyor ki, sinn-i rüşde büluğunuzu ve vâsîye adem-i ihtiyacınızı görmek ⟦P53⟧ istiyor. İmtihana hazırlanınız. Mevcudiyetinizi ittihadla gösteriniz ve hamiyet-i diniye-i millî ile fikir ve vicdan-ı şahsiyenizi, milletin kalb ve akl-ı müştereki gibi gösteriniz. Yoksa sıfır çekecek ve şehadetname-i hürriyeti elinize vermeyecektir.
+
+@@ 223
+Evet mazinin sahralarında keşmekeşliğinize sebebiyet veren herbirinizdeki meyl-ül ağalık ve fikr-i hod-serane ve enaniyet, şimdi istikbalin saadet-saray-ı medeniyetinde fikr-i icada ve teşebbüs-ü şahsiyeye ve fikr-i hürriyete inkılab edecektir, inşâallah...
+
+@@ 224
+Hattâ diyebilirim ki: Ey Şark vilayetlerindeki vatandaşlarım... Başkalarının sükûtî medreselerine nisbeten, sizin gürültülü olan medreseleriniz bir meclis-i meb'usan-ı ilmiyeyi gösteriyor. Hem Şafiî olduğunuzdan ve imam arkasında kıraat-ı Fatiha ile semavî ve ruhanî vızıltılarınız sizi mezheben ve medreseten ve fıtraten ⟦A1: وَ اَنْ لَيْسَ ِلْ۫لاِنْسَانِ اِلَّا مَا سَعٰى⟧ [Meali: "İnsan için ancak çalıştığının karşılığı vardır." Necm Sûresi, 53:39.] nın başka bir ünvanı olan teşebbüs-ü şahsiyeye teşvik ediyor.
+
+@@ 225
+Hem de herbir kemalin müessis ve hâmisi olan cesaret ve namus-u millet-i İslâmiye sizlere emrediyor ki: Nasılki şimdiye kadar dimağdan kalbe mecra açmakla, aklı kuvvete mezc ederek maarifinizi kılınçlarınızın hutut-u cevherinden öğrenmekle şecaat-i maddiyede terakki ettiniz. Şimdi ise kalbden fikre karşı menfez açınız. Kuvveti aklın imdadına ve hissiyatı efkârın arkasına gönderiniz. Tâ ki şecaat-i akliye-i medeniyet meydanında, namus-u millet-i İslâmiye pâyimal olmasın. Kılınçlarınızı, fen ve san'at ve tesanüd-ü hikmet-i Kur'aniye cevherinden yapmalısınız.
+
+== 226 (tekrar; ÇEVRİLMEYECEK) اَلْبَاقِى هُوَ الْبَاقِى 
+   → اَلْبَاق۪ى هُوَ الْبَاق۪ى［永続なる御方、ただかれのみが永続し給う］
+
+== 227 (tekrar; ÇEVRİLMEYECEK) Bedîüzzaman
+   → ベディウッザマン
+
+== 228 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+== 229 (tekrar; ÇEVRİLMEYECEK) Yaşasın Şeriat-ı Ahmedî (A.S.M.)
+   → アフマド（彼に祝福と平安あれ）のシャリーア（聖法）万歳
+
+== 230 (tekrar; ÇEVRİLMEYECEK) 5 Mart 1325 (18 Mart 1909)
+   → ルーミー暦1325年3月5日（1909年3月18日）
+
+@@ 231
+Dinî Ceride No: 77
+
+== 232 (tekrar; ÇEVRİLMEYECEK) Şeriat-ı garra, kelâm-ı ezelîden geldiğinden ebede gidecektir. Nefs-i emmarenin istibdad-ı rezilesinden selâmetimiz, İslâmiyete istinad iledir. O hablülmetine t…
+   → 輝かしきシャリーアは、無始の御言葉から来たものであるがゆえに、永遠へと進みゆくであろう。悪を命ずるナフス（ナフス・アンマーラ）の卑しき専制からのわれらの救いは、イスラームに拠り立つことによる。かの堅固なる綱（ハブルル・マティーン）に、しっか…
+
+@@ 233
+Ey evliya-i umûr! Tevfik isterseniz, kavanin-i âdetullaha tevfik-i hareket ediniz. Yoksa tevfiksizlik ile cevab-ı red alacaksınız. Zira maruf umum enbiyanın memalik-i İslâmiye ve Osmaniyeden zuhuru, kader-i ⟦P56⟧ İlahiyenin bir işaret ve remzidir ki, bu memleket insanlarının makine-i tekemmülâtının buharı diyanettir. Ve bu Asya ve Afrika tarlasının ve Rumeli bostanının çiçekleri, ziya-yı İslâmiyet ile neşv ü nema bulacaktır. Dünya için din feda olunmaz. Gebermiş istibdadı muhafaza için, vaktiyle mesail-i şeriat rüşvet verilirdi. Dinin mes'eleleri terk ve feda edilmesinden, zarardan başka ne faydası görüldü? Milletin kalb hastalığı za'f-ı diyanettir. Bunu takviye ile sıhhat bulabilir. Bizim cemaatımızın meşrebi: Muhabbete muhabbet ve husumete husumettir. Yani beyn-el İslâm muhabbete imdad ve husumet askerini bozmaktır. Mesleğimiz ise, ahlâk-ı Ahmediye (Aleyhissalâtü Vesselâm) ile tahalluk ve Sünnet-i Peygamberîyi ihya etmektir. Ve rehberimiz Şeriat-ı Garra ve kılıncımız da berahin-i katıa ve maksadımız i'lâ-i Kelimetullahtır.
+~~ BENZER tarihce:00421
+~~ KAYNAK FARKLARI (benzer → bu): “İlahînin” → “İlahiyenin”; “İslâmiyetle” → “İslâmiyet ile”; “” → “(Aleyhissalâtü Vesselâm)”
+~~ MEVCUT ÇEVİRİSİ: 国事を司る人々よ！　御助け（タウフィーク）を望むなら、アッラーの慣行の諸法則に、自らの行いを適わせよ。さもなければ、御助けを得られぬという形で、拒みの答えを受け取ることになろう。なぜなら、世に知られた預言者たちのすべてが、イスラームの、そしてオスマンの国土から現れたことは、アッラーの定命（カダル）の一つの示唆であり、暗示であって、この国の人々を完成へと進ませる機関の蒸気が、信心であることを示しているからである。そして、このアジアとアフリカという畑の、またルメリという花園の花々は、イスラームの光輝によって芽生え、育つであろう。現世のために宗教を犠牲にすることはできない。くたばり果てた専制を守るために、かつてはシャリーアの諸問題が賄賂として差し出されていた。宗教の諸問題を捨て、犠牲にしたことから、害のほかに、いったいいかなる益が見られたというのか。国民の心の病は、信心の弱さである。これを強めることによって、国民は健康を取り戻すことができる。われらの集いの流儀は、愛に対しては愛、敵意に対しては敵意である。すなわち、イスラームの民のあいだにおいて、愛に援軍を送り、敵意の軍勢を打ち破ることである。われらの道筋はといえば、アフマドの徳性を身につけ、預言者のスンナを生かすことである。そして、われらの導き手は輝かしきシャリーア、われらの剣は決定的な諸論証、われらの目的は、アッラーの御言葉を高く掲げることである。
+
+== 234 (tekrar; ÇEVRİLMEYECEK) Hakikat
+   → 真理
+
+== 235 (tekrar; ÇEVRİLMEYECEK) 26 Şubat 1324 (Mart 1909)
+   → ルーミー暦1324年2月26日（1909年3月）
+
+@@ 236
+Dinî Ceride no: 70
+
+@@ 237
+Biz Kalû Belâ'dan Cem'iyet-i Muhammedî'de dâhiliz. Cihet-ül vahdet-i ittihadımız tevhiddir. Peyman ve yeminimiz imandır. Mademki muvahhidiz, müttehidiz. Herbir mü'min i'lâ-i Kelimetullah ile mükelleftir. Bu zamanda en büyük sebebi, maddeten terakki etmektir. Zira ecnebiler fünun ve sanayi silâhıyla bizi istibdad-ı manevîleri altında eziyorlar. Biz de fen ve san'at silâhıyla i'lâ-i Kelimetullahın en müdhiş düşmanı olan cehil ve fakr ve ihtilaf-ı efkâra cihad edeceğiz. Amma cihad-ı haricîyi şeriat-ı garranın berahin-i katıasının elmas kılınçlarına havale edeceğiz. Zira medenîlere galebe çalmak ikna iledir, söz anlamayan vahşiler gibi icbar ile değildir. Biz muhabbet fedaileriyiz, husumete vaktimiz yoktur. Cumhuriyet ki,
+~~ BENZER tarihce:00428
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “Cihet-ül vahdet-i ittihadımız tevhiddir. Peyman … muhabbet fedaileriyiz, husumete vaktimiz yoktur.”
+~~ MEVCUT ÇEVİRİSİ: われらの団結において、全体を一つに結ぶ側面は、唯一性の信仰（タウヒード）である。われらの誓約と誓いは、信仰である。われらは唯一性を信ずる者である以上、一つに結ばれた者である。信者の一人一人が、アッラーの御言葉を高く掲げることを課せられている。この時代において、そのための最大の手だては、物質の面で進歩することである。なぜなら、外国の者たちは、諸科学と諸産業という武器をもって、われらをその精神的な専制のもとに踏みにじっているからである。われらもまた、科学と技術という武器をもって、アッラーの御言葉を高く掲げることの最も恐るべき敵である、無知と、貧しさと、考えの対立とに対して、ジハードを行うであろう。しかし、外に向けてのジハードは、輝かしきシャリーアの決定的な諸論証という、ダイヤモンドの剣に委ねよう。なぜなら、文明人に打ち勝つのは説得によるのであって、言葉を解さぬ野蛮な者たちに対するかのような強制によるのではないからである。われらは、愛に身を捧げる者（フェダーイー）である。敵意に費やす時はない！……
+
+@@ 238
+{Haşiye: O zaman meşrutiyet, şimdi o kelime yerine cumhuriyet konulmuş.} adalet ve meşveret ⟦P58⟧ ve kanunda inhisar-ı kuvvetten ibarettir. Onüç asır evvel şeriat-ı garra teessüs ettiğinden, ahkâmda Avrupa'ya dilencilik etmek, din-i İslâma büyük bir cinayettir. Ve şimale müteveccihen namaz kılmak gibidir. Kuvvet kanunda olmalı. Yoksa istibdad tevzi olunmuş olur.
+~~ BENZER tarihce:00429
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “adalet ve meşveret ve kanunda … şimale müteveccihen namaz kılmak gibidir.”; benzer metinde ortak kısım: “adalet ve meşveret ve kanunda … şimale müteveccihen namaz kılmak gibidir.”
+~~ MEVCUT ÇEVİRİSİ: 立憲制とは、公正と、協議と、力がただ法のうちにのみ存することとにほかならない。十三世紀も前に、輝かしきシャリーアが打ち立てられている以上、諸規定においてヨーロッパに物乞いをすることは、イスラームの教えに対する一つの大いなる犯罪である。それは、北に向かって礼拝を行うようなものである。
+
+@@ 239
+⟦A1: اِنَّ اللّٰهَ هُوَ الْقَوِىُّ الْمَت۪ينُ⟧ [Meali: Şüphesiz ki Allah, mutlak kuvvet ve kudret sahibidir.] hâkim ve âmir-i vicdanî olmalı. O da marifet-i tam ve medeniyet-i âmm veyahut din-i İslâm namıyla olmalı. Yoksa istibdad daima hükümferma olacaktır.
+~~ BENZER tarihce:00431
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ benzer metinde ortak kısım: “⟨Arapça⟩ hâkim ve âmir-i vicdanî … Yoksa istibdad daima hükümferma olacaktır.”
+~~ MEVCUT ÇEVİRİSİ (yalnız ilgili bölge; %KOPYA tam metni getirir): ⟨Arapça⟩［「まことにアッラーこそは、強き御方、堅固なる御方であられる」］が、良心を統べ、良心に命ずるものとならねばならない。それもまた、完全なる知と、あまねく行きわたった文明とをもって、あるいはイスラームの教えの名において、なされねばならない。さもなければ、常に専制が支配することになろう。一致は導きのうちにあり、我欲と気まぐれのうちにはない。人々は自由になった。
+
+@@ 240
+İttifak hüdadadır, hevada ve heveste değil. İnsanlar hür oldular amma yine abdullahtırlar. Herşey hür oldu, şeriat da hürdür, meşrutiyet de. Mesail-i şeriatı rüşvet vermeyeceğiz. Başkasının kusuru, insanın kusuruna sened ve özür olamaz. Yeis, mani'-i herkemaldir. "Neme lâzım, başkası düşünsün." istibdadın yadigârıdır.
+~~ BENZER tarihce:00431
+~~ KAYNAK FARKLARI (benzer → bu): “” → “şeriat da hürdür, meşrutiyet de. Mesail-i şeriatı rüşvet vermeyeceğiz.”
+~~ bu birimde ortak kısım: “ve heveste değil. İnsanlar hür … lâzım, başkası düşünsün." istibdadın yadigârıdır.”; benzer metinde ortak kısım: “ve heveste değil. İnsanlar hür … lâzım, başkası düşünsün" istibdadın yadigârıdır.”
+~~ MEVCUT ÇEVİRİSİ (yalnız ilgili bölge; %KOPYA tam metni getirir): それもまた、完全なる知と、あまねく行きわたった文明とをもって、あるいはイスラームの教えの名において、なされねばならない。さもなければ、常に専制が支配することになろう。一致は導きのうちにあり、我欲と気まぐれのうちにはない。人々は自由になった。しかし、それでもなお、アッラーのしもべ（アブドゥッラー）である。すべてのものが自由になった。他人の過ちは、おのれの過ちの拠り所とも、言い訳ともなりえない。絶望は、あらゆる完成を妨げるものである。「私の知ったことではない。ほかの者が考えればよい」とは、専制の遺物である。…………
+
+@@ 241
+Bu cümlelerin mabeynini rabtedecek olan mukaddematı, Türkçe bilmediğim için mütaliînin fikirlerine havale ediyorum.
+
+== 242 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+## Sonraki bağlam (çevrilmeyecek)
+Sadâ-yı Hakikat
+27 Mart 1909

@@ -1,0 +1,612 @@
+# PARÇA munazarat_003 — Münâzarât (sayfa 59–82)
+
+## Terimler (bu parçada geçenler; bağlayıcı)
+ferd → 無二なる御方（ファルド）  ※İsm-i Ferd
+tecelli → 顕現
+cemal → 美（ジャマール）
+hakimiyet → 統治・主権
+ihsan → 恵与  ※tasavvuf bağlamında 善美（イフサーン）
+rahmet → 慈悲
+merhamet → 憐れみ
+sure → 章  ※sure adı §7
+vahy → 啓示（ワフイ）
+fesahat → 明晰な麗しさ
+risalet → 使徒性
+kab i kavseyn → 二張りの弓の間合い  ※Necm 53:9
+sunnet → スンナ
+bid a → ビドア（後代の逸脱）
+ummet → 共同体（ウンマ）
+seriat → シャリーア（聖法）
+mezheb → 法学派
+zekat → 浄財（ザカート）
+tevekkul → 委託（タワックル）
+fikir → 思索・考え
+iman → 信仰（イーマーン）  ※parantez yalnız ilk geçişte
+hakikat → 真理  ※bir şeyin iç yüzü manasında 真実相・実相
+dalalet → 迷誤
+mizan → 秤（ミーザーン）  ※düzen/ölçü manasında 均衡・尺度
+hayat i dunyeviye → 現世の生
+hayat i uhreviye → 来世の生
+cennet → 楽園  ※cennet-i a'lâ 至高の楽園, Firdevs フィルダウス
+cehennem → 火獄
+kevser → カウサル
+ruhani → 霊的存在  ※ruhaniyat 霊的存在たち; sıfat ise 霊的な
+cin → ジン
+alem i melekut → 内的王権（マラクート）  ※mülk ve melekût 外的王国と内的王権
+dunya → 現世  ※yerküre/âlem manasında 世界
+fani → はかない・滅びゆく
+baki → 永続する
+fena → 消滅  ※kötü manasında 悪い; tasavvufta 滅却（ファナー）
+kainat → 万有  ※bağlama göre 宇宙
+alem → 世界
+intizam → 整然たる秩序
+esbab → 諸原因  ※sebeb 原因
+tesaduf → 偶然
+temsil → 譬え
+yakin → 確信  ※mekân/zaman yakınlığına dikkat
+nefis → ナフス（自我）  ※bölümde ilk geçişten sonra ナフス; "nefsinde/nefs-i emirde" gibi deyimlere dikkat
+nefs ul emir → 事柄そのもの・現実それ自体
+kalb → 心  ※organ ise 心臓
+ruh → 魂  ※霊魂; "Ruh-ul Kudüs" 聖なる霊
+akil → 理性
+vicdan → 良心
+mahiyet → 本質
+istidad → 素質
+fitrat → 天性（フィトラ）  ※yaratılış manasında 創造
+ihlas → 至誠（イフラース）
+giybet → 陰口（ギーバ）
+sidk → 誠実
+uhuvvet → 同胞愛
+muhabbet → 愛
+adavet → 敵意
+husn u zan → 好意的な見方
+hamiyet → 義侠心  ※hamiyet-i milliye 民族への義侠心, -diniye 宗教への義侠心
+musibet → 災厄
+kanaat → 足るを知ること  ※kanaat-ı kat'iye ise 確信
+sevab → 報奨
+gunah → 罪
+veli → 聖者（ワリー）  ※evliya 聖者たち
+mursid → 導師（ムルシド）
+naksi → ナクシュバンディー  ※şah-ı nakşibend シャー・ナクシュバンド
+kadiri → カーディリー
+ehl i ilim → 学識者
+alem i islam → イスラーム世界
+ittihad i islam → イスラームの団結
+risale i nur → 『リサーレイ・ヌール』  ※kitap külliyatı; 『』ile
+risalet un nur → 『リサーレトゥン・ヌール』
+nurcu → ヌールジュ（ヌールの学徒）  ※Nurculuk ヌールジュ運動, 用法に注意
+risale → 論考
+eski said → 旧サイード
+said → サイード
+sozler → 『言葉集』  ※tek söz: 第〜の言葉
+soz → 言葉  ※Yirminci Söz: 第二十の言葉
+sua → 光線  ※Yedinci Şua: 第七の光線
+zerre → 微粒子
+hizmet → 奉仕
+medreset uz zehra → メドレセトゥッ・ゼフラー（光輝の学院）
+medrese → メドレセ（イスラーム学院）
+tekke → 修道場（テッケ）
+emin → エミン
+seyh → シェイフ  ※Arap/klasik: シャイフ
+imam i rabbani → イマーム・ラッバーニー
+buhari → ブハーリー
+muslim → ムスリム（ハディース学者）  ※Buharî ve Müslim: 『ブハーリー』『ムスリム』の両正伝集
+tirmizi → ティルミズィー
+adem → アーダム  ※aleyhisselâm; "adem" (yokluk) ise 無
+davud → ダーウード
+mekke i mukerreme → 栄えあるマッカ
+mekke → マッカ
+medine → マディーナ
+kabe → カアバ
+ravza i mutahhara → 清浄なる園（ラウダ）
+ceziret ul arab → アラビア半島
+ermeni → アルメニア人
+uhud → ウフド
+hurriyet → 自由  ※Hürriyetin ilanı/devri: 立憲自由（1908年）
+mesrutiyet → 立憲制
+istibdad → 専制
+ittihad i muhammedi → ムハンマド連合
+medeniyet → 文明
+milliyet → 民族性  ※milliyetçilik/menfî milliyet: 否定的民族主義, müsbet milliyet: 肯定的民族意識
+kadir → 全能なる御方  ※Kadîr; Leyle-i Kadir ayrıdır
+hak → 真理・権利・正当  ※bağlama göre; ihkak-ı hak 権利の実現
+vucud → 存在  ※beden manasında 身体
+musned → 『ムスナド』
+ziya → 光輝  ※nur'dan ayrı
+timsal → 写し像  ※güneşin
+suluk → 霊的な旅路（スルーク）
+meslek → 道筋  ※velayet mesleği
+himmet → 霊的な助力（ヒンマ）  ※Gavs'ın himmeti
+sadaka → 施し（サダカ）
+dustur → 規範
+tesanud → 連帯
+zuhd → 禁欲（ズフド）
+mevlevi → メヴレヴィーの修道者
+kabe i mukerreme → 尊きカアバ
+fazilet → 徳
+beddua → 災いあれとの祈願
+minare → 尖塔（ミナレット）
+hamiyet i islamiye → イスラームの義侠心
+urvet ul vuska → 最も堅き取っ手
+cuzi → 個別なるもの（ジュズイー）
+fikra → 小節（第六の小節）  ※Yirminci Mektub, İkinci Makam
+bida → ビドア（後代の逸脱）
+darimi → ダーリミー
+aziz → 威力並びなき御方（アズィーズ）  ※esmâ
+mevzu → 捏造（マウドゥーウ）  ※hadis
+kelime → 句（第一の句…第十一の句）  ※Yirminci Mektub'un onbir kelimesi
+inad → 強情
+fikr i milliyet → 民族意識
+sehavet → 気前のよさ
+seyda → セイダー
+marifet → 知（マアリファ）
+tasdik → 真実と認めること（タスディーク）  ※tasavvur mukabili
+hacer ul esved → 黒石（ハジャル・アスワド）
+asir → 一くだり（アシュル）
+silsile → 系譜（スィルスィラ）  ※tarîkat
+sah i naksibend → シャー・ナクシュバンド
+iltizam → 固執（イルティザーム）  ※ilim mertebesi
+meclis i mebusan → 国民議会
+seyyid → サイイド（預言者の子孫）  ※sıfat
+inkilab → 変転
+niyet → 意図（ニーヤ）
+haram → 禁じられたこと（ハラーム）
+nokta → 『ヌクタ（点）』  ※risale adı
+menba → 源泉  ※Birinci Menba'
+sekerat → 死の苦悶
+meyelan → 傾き（マイラーン）
+emanet → 信託  ※Ahzâb 72
+mukaddime → イブン・ハルドゥーン『歴史序説』  ※İbn Haldun
+suret → 様相  ※Onuncu Söz'deki On İki Suret
+mensuh → 廃棄された  ※din
+temessul → 映現（タマッスル）
+hicab → 帳
+subhan dagi → スュプハン山
+asil → 根本（第〜の根本）  ※On İki Asıl başlıkları
+heva → 我欲  ※nefis ve heva
+selamet → 健全さ  ※kelâmda
+medar → 根拠  ※Birinci Medar
+muddei → 主張者  ※şirk davacısı
+kafi → すべてを満ち足らわせ給う御方  ※esmâ
+huda → 導き（フダー）  ※dehânın mukabili
+husn u mucerred → 純粋なる美
+nevruz → 新春の祝日（ネヴルーズ）
+elvan i seba → 七つの彩り
+tenzil → 一方のものを他方のものの位に置いて語ること（タンズィール）  ※belâgatta; bir şeyi başka şey menzilesine koymak
+bektasi → ベクタシー
+istida → 請願書
+nazar → まなざし（ナザル）
+rehber → 『青年の導き』  ※Gençlik Rehberi
+mevla → 守護者（マウラー）
+secaat → 勇気
+terakki → 上昇  ※belâgat, tedelli zıddı
+kizb → 虚言
+marife → 定形（マアリファ）
+luzum → 必然の結びつき  ※mantık
+taciz → 相手の無力を思い知らせること（タアジーズ）  ※belâgat: âciz bırakma
+esas → 事件番号  ※numarası
+fetva → ファトワー（法的見解）
+islamiyet milliyeti → イスラームという民族性
+yeis → 絶望
+sahib → 持ち主なる御方（サーヒブ）  ※ism-i İlahî
+iki mekteb i musibet sehadetnamesi → 『二つの災厄の学び舎の修了証書』
+hifzi → ヒフズ
+fedai → 献身の勇士（フェダーイー）  ※İslâm/Nur fedaileri
+seciye → 品性
+safii → シャーフィイー派
+nesai → ナサーイー
+ebu davud → アブー・ダーウード  ※hadis imamı
+bostan → 『ブースターン（果樹園）』  ※Sa'dî
+muhammed → ムハンメト  ※Türk şahıs, Nur talebesi
+kars → カルス
+sura → 協議（シューラー）
+hanefi → ハナフィー学派
+cezire → ジズレ  ※Cizre
+hurriyet i seriye → シャリーアにかなう自由
+ibn i mace → イブン・マージャ
+evvel → 最初の御方（アウワル）  ※ism-i İlahî
+su i istimal → 濫用  ※kanun
+dinar → ディナル
+habl ul metin → 堅固なる綱
+taassub → 狂信  ※dinî
+
+## Önceki bağlam (çevrilmeyecek)
+{1: Türkler ve Kürdler şecaat fenninde allâme olduklarından ben sâil, onlar mücîb olabilirler.}
+C- Hâyır. Aslâ! Olmamış ve olamaz.
+S- Neden onların bir fedaisini yandırıp parça parça ederlerdi, esrarını ve arkadaşını ⟦P59⟧ izhar etmezdi. Halbuki sizin bir yiğidinize bir bıçak vurulsa, bütün esrarını kanıyla beraber fışkırtarak döker. Bu, şecaatça büyük bir tefavüttür. Sebebi nedir?
+
+## BİRİMLER
+
+@@ 233
+C- Biz asıl sebebini teşhis edemiyoruz. Fakat biliriz ki; zerreyi dağ gibi eder ve arslanı tilkiye mağlub ettirir bir nokta vardır. Senin vazifeni kaldıramıyoruz. Vücudunu bildik, mahiyetini sen şerhet...
+
+@@ 234
+C- Öyle ise dinleyiniz ve kulaklarınızı beş açınız. İşte fikr-i milliyetle uyanmış bir Ermeninin himmeti, mecmu-u millettir. Güya onun milleti küçülmüş, o olmuş veya onun kalbinde yerleşmiş. Onun ruhu ne kadar tatlı ve kıymetdar olsa da, milletini daha ziyade tatlı ve büyük bilir. Bin ruhu da olsa feda etmeğe iftihar eder. Çünki kendince yüksek düşünür.
+
+@@ 235
+Halbuki şimdikilere demiyorum, lâkin sizin eskiden bir yiğidiniz uyanmamış, nura girmemiş, İslâmiyet milletinin namusunu bilmemiş, yalnız bir menfaat veya bir garaz veya bir adamın veya bir aşiretin namusunu mülahaza eder, kısa düşünürdü. Elbette tatlı hayatını öyle küçük şeylere herkes ⟦P60⟧ feda etmez. Farazâ, İslâmî fikr-i milliyetle
+
+@@ 236
+{1: Milliyetimiz bir vücuddur; ruhu İslâmiyet, aklı Kur'an ve imandır.} onlar gibi temaşa etseydiniz, kahramanlığınızı âleme tasdik ettirip yüksek tabakalara çıkacaktınız. Eğer Ermeniler sizin gibi sathî ve kısa düşünseydiler, nihayette korkak ve sefil olacaklardı. Hakikaten sizin hârikulâde şecaate istidadınız vardır. Zira bir menfaat veya cüz'î bir haysiyet veya itibarî bir şeref için veya "Filan yiğittir" sözlerini işitmek gibi küçük emirlere hayatını istihfaf eden veya ağasının namusunu isti'zam için kendini feda eden kimseler eğer uyansalar, hazinelere değer olan İslâmiyet milliyetine yani üçyüz milyon İslâmın uhuvvetlerini ve manevî yardımlarını kazandıran İslâmiyet milliyetine, binler ruhu da olsa, acaba istihfaf-ı hayat etmezler mi? Elbette hayatını on paraya satan, on liraya binler şevkle satar.
+~~ BENZER tarihce:00671
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “Hakikaten sizin hârikulâde şecaate istidadınız … hazinelere değer olan İslâmiyet milliyetine”; benzer metinde ortak kısım: “Hakikaten sizin hârikulâde şecaate istidadınız … hazinelere değer olan İslâmiyet milliyetine”
+~~ MEVCUT ÇEVİRİSİ: そうであるならば、私は言おう。まことに、あなたがたには並外れた勇気の素質がある。なぜなら、一つの利益や、ささやかな面目や、名目だけの名誉のために、あるいは「だれそれは勇士だ」という言葉を聞くといった小さな事柄のために、命を軽んじ、あるいは自分のアガ（族長）の名誉を高めるために己を犠牲にする人々は、もし目覚めるならば、数々の宝庫に値するイスラームという民族性のために、
+~~ BENZER tarihce:00672
+~~ KAYNAK FARKLARI (benzer → bu): “” → “onlar gibi temaşa etseydiniz, kahramanlığınızı âleme tasdik ettirip yüksek tabakalara çıkacaktınız. Eğer Ermeniler sizin gibi sathî ve kısa düşünseydiler, nihay”
+~~ bu birimde ortak kısım: “Milliyetimiz bir vücuddur; ruhu İslâmiyet, … on liraya binler şevkle satar.”; benzer metinde ortak kısım: “Milliyetimiz bir vücuddur. Ruhu İslâmiyet, … on liraya binler şevkle satar.”
+~~ MEVCUT ÇEVİRİSİ: 〔原注2：われらの民族性は一つの身体である。その魂はイスラーム、その理性はクルアーンと信仰（イーマーン）である。〕すなわち、三億のイスラームの民の同胞愛と、その精神的な助力とを得させるイスラームという民族性のために、たとえ幾千の命があったとしても、はたしてその命を軽んじないであろうか。命を十パラで売る者は、必ずや、十リラには幾千の熱意をもって売るであろう。
+
+@@ 237
+Maatteessüf güzel şeylerimiz gayr-ı müslimler eline geçtiği gibi, güzel olan ahlâklarımızı da yine gayr-ı müslimler çalmışlar. Güya bir kısım içtimaî ahlâk-ı âliyemiz yanımızda revac bulmadığından, bize darılıp onlara gitmiş. Ve ⟦P61⟧ onların bir kısım rezaili, kendileri içinde çok revaç bulmadığından cehaletimizin pazarına getirilmiş!.. Hem büyük bir taaccüble görmüyor musunuz ki: Terakkiyat-ı hazıranın üss-ül esası ve belki din-i hakkın muktezası olan "Ben ölürsem; devletim, milletim ve ahbablarım sağdırlar" gibi kelime-i beyza ve haslet-i hamrayı gayr-ı müslimler çalmışlar. Çünki onların bir fedaisi der: "Ben ölürsem milletim sağ olsun, içinde bir hayat-ı maneviyem vardır." Ve bütün sefaletin ve şahsiyatın esası olan "Ben öldükten sonra dünya ne olursa olsun. İsterse tufan olsun." Veyahut ⟦A1: وَاِنْ مِتُّ عَطْشًا فَلَا نَزَلَ الْقَطْرُ⟧ [Meali: Ben susuzluktan ölürsem, tek damla yağmur bile yağmasın!] olan kelime-i hamka ve seciye-i avrâ', himmetimizin elini tutmuş rehberlik ediyor. İşte en iyi haslet ki, dinimizin muktezasıdır. Biz ruhumuzla, canımızla, vicdanımızla, fikrimizle ve bütün kuvvetimizle demeliyiz ki: "Biz ölsek, milletimiz olan İslâmiyet haydır, ilelebed bâkidir. Milletim sağ olsun. Sevab-ı uhrevî bana kâfidir. Milletin hayatındaki hayat-ı maneviyem beni yaşattırır, ⟦P62⟧ âlem-i ulvîde beni mütelezziz eder.
+~~ BENZER tarihce:00674
+~~ KAYNAK FARKLARI (benzer → bu): “taaccüb ile” → “taaccüble”
+~~ bu birimde ortak kısım: “Hem büyük bir taaccüble görmüyor … himmetimizin elini tutmuş rehberlik ediyor.”
+~~ MEVCUT ÇEVİRİSİ: また、あなたがたは大いなる驚きをもって見ないであろうか。今日の諸々の進歩の根本の礎であり、いやむしろ、真の教えの求めるところである「たとえ私が死んでも、わが国家、わが民族、わが友らは健在である」という白く輝く言葉と⟦P87⟧紅の美質とを、非ムスリムが盗み取ったのである。なぜなら、彼らの一人の献身者は、こう言うからである。「私が死んでも、わが民族よ、健やかであれ。そのうちに、私の精神的な生がある。」それに対して、あらゆる低劣さと利己との根本である「私が死んだ後は、世界などどうなろうとかまわない。望むなら大洪水でも起こればよい」という言葉、あるいは、⟨Arapça⟩［われ渇きのうちに死なば、雨は一滴たりとも降るなかれ］という、愚かなる言葉と、片目しか見えぬ性情とが、われらの志の手を取って、道案内をしているのである。
+~~ BENZER tarihce:00675
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “İşte en iyi haslet ki, … âlem-i ulvîde beni mütelezziz eder.”
+~~ MEVCUT ÇEVİRİSİ: さて、最も善き美質であり、われらの宗教の求めるところは、こうである。われらは、われらの魂をもって、命をもって、良心をもって、思考をもって、そして全力をもって、こう言わねばならない。「たとえわれらが死んでも、われらの民族たるイスラームは生きており、とこしえに永続する。わが民族よ、健やかであれ。来世の報奨は、私には十分である。民族の生のうちにある私の精神的な生が、私を生かし、崇高なる世界において私を悦びに浸らせるのである。
+~~ BENZER tarihce:00673
+~~ KAYNAK FARKLARI (benzer → bu): “bizim” → “”
+~~ bu birimde ortak kısım: “Maatteessüf güzel şeylerimiz gayr-ı müslimler … revaç bulmadığından cehaletimizin pazarına getirilmiş!..”
+~~ MEVCUT ÇEVİRİSİ: 遺憾ながら、われらの美しい品々が非ムスリムの手に渡ったのと同じように、われらの美しい品性をもまた、非ムスリムが盗み取ったのである。あたかも、われらの社会的な高き品性の一部が、われらのもとではもてはやされなかったために、われらに腹を立てて彼らのもとへ去ったかのようである。そして、彼らの卑しい性質の一部が、彼ら自身の間ではあまりもてはやされなかったために、われらの無知の市場へと運び込まれたかのようである！
+
+@@ 238
+⟦A1: وَالْمَوْتُ يَوْمُ نَوْرُوزِنَا⟧ [Meali: Ölüm, Nevruz günümüzdür, baharımızdır.] deyip, Nur'un ve hamiyetin nurlu rehberlerini kendimize rehber etmeliyiz.
+~~ BENZER tarihce:00677
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “deyip, Nur'un ve hamiyetin nurlu … nurlu rehberlerini kendimize rehber etmeliyiz.”; benzer metinde ortak kısım: “deyip, Nur'un ve hamiyetin nurlu … nurlu rehberlerini kendimize rehber etmeliyiz.”
+~~ MEVCUT ÇEVİRİSİ: 」と。そして、『ヌール』の、また義侠心の、光り輝く導き手たちを、われら自身の導き手とせねばならない。…………
+
+@@ 239
+S- Biz kuvvetimizi nasıl toplayıp, namus-u İslâmiye-i milliyeyi muhafaza edeceğiz?
+
+@@ 240
+C- Fikr-i milliyet ile, milletin cevfinde havz-ı kevser gibi bir havz-ı marifet ve muhabbet yapınız. Altındaki suyunu çeken delikleri, maarif ile kapatınız. İçine su akıtan yukarıdaki mecraları, fazilet-i İslâmiye ile açınız. Büyük bir çeşme var, şimdiye kadar sû'-i istimal ile şûristana dağılıp bazı seele ve acezeye neşv ü nema verdi. Bu çeşmeye güzel bir mecra yapınız, mesaî-yi şer'iye ile şu havuza dökünüz. Sonra da bostan-ı kemalâtınıza su veriniz. Bu, hiç bitmez ve tükenmez bir menba'dır.
+
+@@ 241
+{*: Kırkbeş sene evvel bedevi aşaire olan bu dersler, şimdi Nur'un şakirdlerine de bir ders olabilir diye kalbime ihtar edildi. Ben de Medreset-üz Zehra erkânına havale ederim. Lüzumsuz, münasib olmayan kelimeleri çıkarıp bu zamana ve Nurculara muvafık kısmını yazsınlar. Tâ Eski Said dahi bir Nurcu olsun, o zamanda münferid kalmasın.}
+
+@@ 242
+S- Nedir o çeşme?
+
+@@ 243
+C- Zekat. Sizler Hanefî ve Şafiîsiniz.
+
+== 244 (tekrar; ÇEVRİLMEYECEK) Sual:
+   → 問：
+
+@@ 245
+⟦A1: حَبَّذَا وَنِعْمَتْ اِنْ لَمْ تَذْهَبْ غَائِضَةً بَلْ فَاضَتْ اِلٰى تِلْكَ الْخَزِينَةِ⟧ [Meali: Eğer o su çekilip gitmez de, bu hazineye dökülüp taşarsa ne âlâ!]
+
+@@ 246
+{1: Darılma, şu kelâm zekatın postunu giymiş.}
+
+== 247 (tekrar; ÇEVRİLMEYECEK) Cevab:
+   → 答：
+
+@@ 248
+⟦A1: اَجَلْ اِنَّ فِيكُمْ ذَكَاوَةً اِنَّمَا تَتَزَاهَرُ بِالزَّكَاةِ⟧ [Meali: Sizde öyle bir zekâ var ki, ancak zekât ile çiçek açar.]
+
+== 249 (tekrar; ÇEVRİLMEYECEK) S- Nasıl?
+   → 問：どういうことか。
+
+@@ 250
+C- Eğer ezkiya zekâvetlerinin zekatını ve ağniya velev zekatın zekatını milletin menfaatına sarfetseler; milletimiz de başka milletlere yolda karışabilir.
+
+@@ 251
+S- Daha başka?
+
+@@ 252
+C- İanat-ı milliye-i İslâmiye denilen nüzur ve sadakat, zekatın ammizadeleridirler, asabiyetini çekerler, hizmette yardım edecekler.
+
+@@ 253
+S- Neden çok âdât-ı müstemirremizi tezyif ⟦P64⟧ ediyorsun?
+
+@@ 254
+{1: Bazı sualler komşu görünüyor. Lâkin ortalarında büyük bir dere var. Hayal bir balona binse ve eline bir dûrbîn alsa, ancak vatanlarını bulabilir.}
+
+@@ 255
+C- Herbir zamanın bir hükmü vardır. Şu zaman, bazı ihtiyarlanmış âdâtın mevtine ve neshine hükmediyor. Mazarratlarının menfaatlarına olan tereccuhu, i'damına fetva veriyor.
+
+== 256 (tekrar; ÇEVRİLMEYECEK) S- Herşeyden evvel bize lâzım olan nedir?
+   → 問：何よりもまず、われらに必要なものは何か。
+
+== 257 (tekrar; ÇEVRİLMEYECEK) C- Doğruluk.
+   → 答：正直である。
+
+== (… arada 2 tekrar birimi daha …)
+
+== 260 (tekrar; ÇEVRİLMEYECEK) S- Sonra?
+   → 問：その次は？
+
+== 261 (sonra çevrilecek, ATLA) C- Sıdk, ihlas, sadakat, sebat, tesanüd.…
+
+@@ 262
+{*: Madem muhatablar içine Nurcular girdiler. Sıdk kelimesine ihlas, sadakat, sebat, tesanüd gibi kelimeler ilâve olur.}
+
+@@ 263
+S- Yalnız?
+
+@@ 264
+C- Evet!
+
+== 265 (tekrar; ÇEVRİLMEYECEK) S- Neden?
+   → 問：なぜか。
+
+== 266 (tekrar; ÇEVRİLMEYECEK) C- Küfrün mahiyeti yalandır. İmanın mahiyeti sıdktır. Şu bürhan kâfi değil midir ki; hayatımızın bekası, imanın ve sıdkın ve tesanüdün devamıyladır.
+   → 答：不信仰の本質は嘘である。信仰の本質は誠実である。われらの生の永続は、信仰と誠実と連帯とが保たれることによるという、この論証だけで十分ではないか。
+
+== 267 (tekrar; ÇEVRİLMEYECEK) S- En evvel rüesamız ıslah olunmalı?
+   → 問：真っ先に、われらの首長たちが改められるべきではないか。
+
+== 268 (tekrar; ÇEVRİLMEYECEK) C- Evet reisleriniz malınızı ceplerine indirip hapsettikleri gibi, akıllarınızı da sizden almışlar veya dimağınızda hapsetmişler. Öyle ise, şimdi onların yanınd…
+   → 答：しかり。あなたがたの首長たちは、あなたがたの財を自分の懐に入れて閉じ込めたように、あなたがたの理性をも、あなたがたから取り上げてしまったか、あるいは、あなたがたの頭脳のうちに閉じ込めてしまった。それならば、今、私は、彼らのもとにあるあな…
+
+@@ 269
+Eyyüherrüus verrüesa!.. Tekasülî olan tevekkülden sakınınız. İşi birbirinize havale etmeyiniz. Elinizdeki malımızla ve yanınızdaki aklımızla bize hizmet ediniz. Çünki şu mesakini istihdam ile ücretinizi almışsınız. İşte hizmet vaktidir...
+~~ BENZER tarihce:00688
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “Eyyüherrüus verrüesa!.. Tekasülî olan tevekkülden … ediniz. Çünki şu mesakini istihdam”; benzer metinde ortak kısım: “Eyyüherrüus verrüesa!.. Tekasülî olan tevekkülden … ediniz. Çünki şu mesakini istihdam”
+~~ MEVCUT ÇEVİRİSİ: おお、頭なる者たちよ、首長たちよ！ 怠惰から出た委託（タワックル）を避けよ。仕事を互いに押しつけ合うな。あなたがたの手にあるわれらの財と、あなたがたのもとにあるわれらの理性とをもって、われらに奉仕せよ。なぜなら、あなたがたは、この貧しき者たちを働かせることによって、すでに自分の報酬を受け取っているからである。
+
+== 270 (tekrar; ÇEVRİLMEYECEK) فَعَلَيْكُمْ بِالتَّدَارُكِ لِمَا ضَيَّعْتُمْ فِى الصَّيْفِ 
+   → فَعَلَيْكُمْ بِالتَّدَارُكِ لِمَا ضَيَّعْتُمْ فِى الصَّيْفِ［夏の間に失ったものを、今こそ取り戻さねばならない］
+
+@@ 271
+S- Bir-iki senedir herkeste bir arzu-yu diyanet ve meyelan-ı hak uyanmıştır. Hattâ bizim Küdan, Mamhuran hırsızları da, Şeyh Ahmed'in bir nasihatı ile sofi olmuşlar.
+
+@@ 272
+⟦A1: وَقَدْ قَطَعَ الطَّرِيقَ عَلَى الشَّقَاوَةِ هٰذَا الْمَيَلَانُ⟧ [Meali: İşte bu meyelân, şakîliğin yolunu kesmiştir.]
+
+@@ 273
+C- Reşadet-penah meşrutiyet ve şeyh-i Risale-i Nur sayesindedir.
+
+@@ 274
+{* : Madem Nurcular Mamhuran içine girmişler; "şeyh-i meşrutiyet" yerine, Ahrar perdesi ve hamiyet-i İslâmiye ve milliye altında, ittihad-ı Muhammedî dairesinde şeyh-i Risalet-ün Nur denilmeli.}
+
+@@ 275
+Zira meşrutiyet-i şer'iye taht-ı efkâra çıktı; habl-ül metin-i milliyeti ihtizaza getirdi; nuranî urvet-ül vüska olan İslâmiyet ihtizaza geldi. Her bir müslim anladı ki, başıboş değil. Menfaat-ı müştereke ile ve hiss-i mücerred ile başkalarıyla bağlıdır. Umum İslâm bir aşiret gibi birbiriyle merbuttur. Nasıl bir aşiretten bir adam bir iyilik etse; umum aşiret bu namus ile iftihar eder, hissedar olur. O namus bir olarak kalmaz. Binlerle âyinede görünen bir mum gibi, binler olur. O aşiretin rabıta-i hayatiyesine nur ve kuvvet verir. Eğer birisi bir cinayet işlese, bütün efrad-ı aşiret onunla bir derece müttehem sayılır. Meselâ: Şu mecliste olan adamlar birbiriyle bağlı olur. Birisi kendini çamura atsa, arkadaşlarını ya beraber düşürecek veya tahrik ile taciz edecek. Binaenaleyh şimdi bir günah "bir"likte kalmaz, bine çıkar. Bir hayır, ⟦A1: كَمَثَلِ حَبَّةٍ اَنْبَتَتْ سَبْعَ سَنَابِلَ فِى كُلِّ سُنْبُلَةٍ مِائَةُ حَبَّةٍ⟧ [Meali: "Bir daneye benzer ki, ondan yedi başak sümbüllenir; her bir başakta da yüz dane bulunur." Bakara Sûresi, 2:261.] hükmüne geçer.
+
+@@ 276
+İşte şu nüktedir ki, ya fikren veya ruhen uyanmışlara ağlamağa hahiş vermiştir. Bir bahane ile ağlarlar, tövbekâr olurlar. Lâkin minare başında olan akıl, kalîb-i kalb dibinde bulunan sebebini iyi göremiyor.
+
+@@ 277
+Elhasıl: İslâm uyandı ve uyanıyor.
+
+@@ 278
+{*: Evet kırkbeş sene sonra Pakistan, Arabistan aşairi dahi hâkimiyet ve istiklallerini kazandılar. Eski Said'i bu dersinde tasdik ediyorlar ve daha edecekler.}
+
+@@ 279
+Fenalığı fena, iyiliği iyi olarak gördüler. Evet şu dereler aşairini tövbekâr eden işte bu sırdır. Hem de bütün İslâm yavaş yavaş bu istidadı almakta ve kesbetmektedir. Lâkin sizler bedevi olduğunuzdan ve fıtrat-ı asliyeniz oldukça bozulmamış olduğundan, İslâmiyetin kudsî milliyetine daha yakınsınız.
+~~ BENZER tarihce:00693
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ benzer metinde ortak kısım: “Fenalığı fena, iyiliği iyi olarak … İslâmiyetin kudsî milliyetine daha yakınsınız.”
+~~ MEVCUT ÇEVİRİSİ (yalnız ilgili bölge; %KOPYA tam metni getirir): 〔原注：しかり、四十五年前に語られたこの言葉を、パキスタン、アラビアの諸部族までもが、その主権と独立とを勝ち取ったことによって裏づけ、旧サイードをこの教えにおいて真実を語った者と認めており、これからはさらに認めるであろう。〕目覚めた。そして今も目覚めつつある。彼らは、悪を悪として、善を善として見るに至ったのである。しかり、この谷々の諸部族を悔悟（タウバ）せしめたものは、まさにこの秘義である。また、全イスラームは、徐々にこの素質を得、身につけつつある。しかしながら、あなたがたは遊牧の民であり、あなたがたの本来の天性はさほど損なわれていないので、イスラームの聖なる民族性に、より近いのである。…………
+
+== 280 (tekrar; ÇEVRİLMEYECEK) S-
+   → 問：
+
+@@ 281
+{1: Şu birbirinden uzak suallerden senin hayalin atlamakla cimnastiğe alışır. Lâkin dikkat et; bir şey ayağına dolaşıp, düşüttürüp ayağı kırılmasın.}
+
+@@ 282
+Misafirperverlik müstahsen bir âdetimiz olduğunu bilirken, neden kimseye misafir olmuyorsun? Talebelerinizi de ekmeğimizi yemekten, hediyemizi almaktan men' ediyorsun. Halbuki size iyilik etmek borcumuzdur ve hakkınızdır. İşte şu âdetimiz
+
+@@ 283
+⟦A1: قَدْ اَكَلَ الدَّهْرُ عَلَيْهَا وَ شَرِبَ⟧ [Meali: Zaman, işte şu âdetin sırtından yiyip içti.]
+
+@@ 284
+Neden şu âdet-i müstemirreyi tezyif ediyorsun?
+
+== 285 (tekrar; ÇEVRİLMEYECEK) C- Evvelâ:
+
+@@ 286
+İlim azizdir, zelil etmek istemem. Hem de size göstermek isterim ki: Bir kısım ehl-i ilim vardır ki; dünyaya tenezzül etmez ve san'at-ı ilmi, medar-ı maişet etmez. Talebe ise, cerrar ve seeleden ayrıdır.
+
+== 287 (tekrar; ÇEVRİLMEYECEK) Sâniyen:
+   → 第二に、
+
+@@ 288
+Vazifelerinde ihmal ile kanaat gösteren ve maaşlarıyla kanaat etmeyen; harcırahları ellerini misafirlikten çektirmemiş olan bazı memurlara fiilen nasihat etmek isterim.
+
+== 289 (tekrar; ÇEVRİLMEYECEK) Sâlisen:
+   → 第三に、
+
+@@ 290
+Vâridat-ı zulmiyeleri kesilmiş olan bazı büyüklere, zulümat-ı zulme sapıp pek geniş açtığı masarıfın kapısının seddine yol gösteriyorum.
+
+== 291 (tekrar; ÇEVRİLMEYECEK) Râbian:
+   → 第四に、
+
+@@ 292
+Millet içinde seyahat edenler, acaba millet için mi veyahut keyif için midir? Bir mizan göstermekle hile ve hamiyete bir mihenk gösteriyorum.
+
+@@ 293
+S- Sen halkın ihsanına mani oluyorsun. Acaba bundan sehavetin tezyifi çıkmaz mı?
+
+@@ 294
+C- İhsan ihsandır, eğer nev'e olsa veya ⟦P69⟧ muhtaca ve fakire olsa... Sehavet o vakit tam sehavettir, eğer millet için olsa; yahut milleti tazammun eden bir ferde olsa güzeldir. Şayet muhtaç olmayan şahsa olsa, şahsı tenbel eder, çingeneliğe alıştırır. Elhasıl: Millet bâkidir; ferd fâni...
+
+@@ 295
+⟦A1: اَلْمِلَّةُ بَاقِيَةٌ وَمَا اَمَدَّهَا وَالْفَرْدُ فَانِى وَمَا يَتَمَثَّلُهُ⟧ [Meali: Millet ve millete destek veren şey bâkîdir. Birey ve bireyi temsil eden şey de fânîdir.]
+
+== 296 (tekrar; ÇEVRİLMEYECEK) Sual:
+   → 問：
+
+@@ 297
+⟦A1: مَا تَقُولُ فِى اْلاِحْسَانَاتِ الشَّخْصِيَّةِ فِى السَّلَفِ اُمَنَاءِ اْلاُمَّةِ وَرُشَدَاءِهَا وَسُيُوفِ الدَّوْلَةِ وَصَلَاحِهَا تَجَلَّتِ الْعُبُوسِيَّةُ بِمَكَارِمِهَا بِاِهْدَاءِ عَشَرَةِ دَنَانِيرَ لِشِعْرٍ لَا يُوَازِنُ شَعِيرَةً⟧ [Meali: Ümmetin emin ve reşid kişileri, devletin de kılıç ve salâhı olan selefin, bir arpa tanesi etmeyen bir şiire on dinar bağışta bulunmak gibi ihsanat-ı şahsiyelerinde ortaya çıkan ekşi duruma ne dersin?]
+
+@@ 298
+{1: Şu ibare, kendine hediye olunan ve mevzuun fabrikasından çıkan yerli bir üslûbu giymiştir.}
+
+== 299 (tekrar; ÇEVRİLMEYECEK) C-
+   → 答：
+
+@@ 300
+⟦A1: فِيهِ مَا فِيهِ... مَعَ اَنَّهَا بِالنِّهَايَةِ قَدِ انْجَرَّتْ اِلَى النَّوْعِ وَالْمِلَّةِ لِاَنَّ اللِّسَانَ الَّذِى خَدَمَهُ الشِّعْرُ خَيْطُ الْمِلِّيَّةِ مَعَ اَنَّ هٰذَا الزَّمَانَ هُوَ الَّذِى كَشَفَ عَنْ اِحْتِيَاجِ الْمِلِّيَّةِ وَفَتَحَ الْبَابَ لِهٰذَا الْمَقْصَدِ الْعَالِى⟧ [Meali: Buna bakmak lâzım... Bununla beraber bu bağışlar, nev'e ve millete döner; çünkü şiirin hizmet ettiği lisân, milliyetin ipidir. Nitekim bu zaman, milliyet ihtiyacını ortaya çıkarmış ve bu maksad-ı âlinin kapısını açmıştır.]
+
+@@ 301
+S- Mütegallib başlar, kendi kendilerine düştüler. Zulmün kapısı, onların yüzlerine karşı kapatıldı. Düşenlere ayak vurulmaz. Sekeratta olanları bırak kendi haline... Sekeratını tamam etsin.
+
+@@ 302
+C- İsterim ki: Hürriyet-i şer'iyenin sünnetini onlara ezber ettireceğim. Eğer ölmedilerse temessül etsinler. Evet yalnız istibdadın kuvveti ile terbiye olan başlar, bil'istihkak düştüler. Lâkin içlerinde gayet hamiyetli adamlar var, onlara teşekkür ederiz. Bazı mütekâsil var, onlardan şikayet ederiz. Bazı mütehayyir, mütereddid var; onları irşad etmek isteriz. Bazı ölmüşler var, miraslarını muhafaza etmek isteriz. Tâ yeni çıkmalar almasınlar.
+
+@@ 303
+⟦A1: نَعَمْ اَنَّ بَيْنَهُمْ حُمَاةً لِلْمِلِّيَّةِ فَنَشْكُرُهُمْ وَ مُتَكَاسِلِينَ فَنَشْكُوهُمْ وَ مُتَحَيِّرِينَ فَنُرْشِدُهُمْ وَ اَمْوَاتًا فَنُحَافِظُ عَلٰى مِيرَاثِهِمْ لِئَلَّا يَاْخُذَهُ مَنْ⟧ [Meali: Evet, aralarında milliyetin hâmîleri var, onlara teşekkür ederiz; tembeller var, onlardan şikâyet ederiz; şaşkınlar var, onları irşad ederiz; ölmüşler var, miraslarını muhafaza ederiz, tâ yeni çıkmalar almasınlar.]
+
+@@ 304
+S- Sen eskiden umum şeyhlere muhabbet, hattâ müteşeyyihlere de hüsn-ü zan ederdin. Neden şimdi bid'aya düşmüş bir kısım müteşeyyihlere hücum ediyorsun?
+
+@@ 305
+C- Bazan adavet, şiddet-i muhabbetten ⟦P71⟧ gelir. Evet nefsim için onları ne kadar severdim. Nefs-i İslâmiyet için bin derece daha ziyade onlara âşıktım.
+
+@@ 306
+⟦A1: وَلَقَدِ انْتَقَشَ فِى سُوَيْدَاءِ قُلُوبِهِمِ الطَّاهِرَةِ الصِّبْغَةُ الرَّبَّانِيَّةُ وَ فِى خَلَدِهِمْ ضِيَاءُ الْحَقِيقَةِ⟧ [Meali: Gerçekten onların temiz kalblerinin merkezine sıbğa-i Rabbâniye ve gönüllerine de hakikatin ziyası nakşolunmuştur.]
+
+@@ 307
+{1: Şu üslûb, bir silsilenin mübarek hırkalarının parçalarından dikilmiştir. Yani: Şah-ı Nakşibend, İmam-ı Rabbanî, Hâlid Ziyaeddin, Seyyid Taha, Seyyid Sıbgatullah ve Seyda gibi evliyaya işaret var.}
+
+@@ 308
+⟦A1: نَدِيمَانْ بَادَهَا خُورْدَنْد رَفْتَنْد تَهِى خُمْخَانَهَا كَرْدَنْدُ و رَفْتَنْد⟧ [Meali: Âşıklar şarabı içip gittiler; şarap mahzenini boşaltıp gittiler.]
+
+@@ 309
+Lâkin onların asl-ı esas-ı mesleği, kulûbün tenviri ve rabtı, yani fazilet-i İslâmiye üzerine sülûk.. yani hamiyet-i İslâmiye ile tahattüm.. yani İslâmiyet için hayatta zühd ve ravhı terk.. Yani ihlas için terk-i menafi'-i şahsî.. Yani tesis-i muhabbet-i umumiyeye teveccüh.. yani ittihad-ı İslâma hizmet ve irşad...
+
+@@ 310
+⟦A1: فَتَاَسُّفًا قَدْ اَسَاؤُا مُتَّكِئِينَ وَتَكَاسَلُوا فِى خِدْمَتِهِمْ فَحِينَئِذٍ اُرِيدُ تَحْوِيلَ هِمَمِهِمْ اِلٰى مَجْرَيهَا الْحَقِيقِىِّ الْقَدِيمِ⟧ [Meali: Maatteessüf, onlar oturmakla kötülük ettiler ve hizmetlerinde tembellik gösterdiler. Şimdi ben onların himmetlerini eski ve hakikî mecrâsına yöneltmek istiyorum.]
+
+@@ 311
+S- Daima ittihad-ı İslâmdan bahsedersin. Sen bize tarif et?
+
+@@ 312
+C- İki Mekteb-i Musibet Şehadetnamesi ismindeki eserimde tarif etmişim. Şimdi ileride o kasr-ı muallânın bir taşını, bir nakşını göstereceğim. İşte, kâ'be-i saadetimiz olan ittihad-ı münevver-i İslâmın Hacer-ül Esved'i, Kâ'be-i Mükerremedir; ve dürret-i beyzası, Ravza-i Mutahhara'dır; Mekke-i Mükerreme'si, Ceziret-ül Arab'dır; Medine-i medeniyet-i münevveresi, tam hürriyet-i şer'iyeyi tatbik eden Devlet-i Osmaniye'dir. Eğer İslâmiyet milliyetini ve ittihad-ı İslâmın taşını ve nakşını istersen, işte bak! Hayâ ve hamiyetten neş'et eden civanmerdane humret (1); hürmet ve merhametten tevellüd eden masumane tebessüm (2); fesahat ve melahattan hasıl olan ruhanî halâvet (3); aşk-ı şebabîden, şevk-i baharîden neş'et eden semavî neş'e (4); hüzn-ü gurubîden, ferah-ı seherîden vücuda gelen melekûtî lezzet (5); hüsn-ü mücerredden, cemal-i mücelladan tecelli eden mukaddes zînet (6);
+
+@@ 313
+{Haşiye: Şu müselsel üslûbdaki fıkralar; herbiri İslâmiyetin bir şuaına, bir hüsnüne, bir seciyesine, bir rabıtasına, bir temeline işarettir.} birbiri ⟦P73⟧ ile imtizac edip, ondan çıkan levn-i nuranî ancak o şark ve garbın kab-ı kavseyni olan kâ'be-i saadetinin tâk-ı muallâsının kavs-i kuzahının elvan-ı seb'asının lacivert levninin timsali, belki şu levnin manzarası bir derece irae edilebilir. Lâkin ittihad, cehl ile olmaz. İttihad, imtizac-ı efkârdır. İmtizac-ı efkâr, marifetin şua'-ı elektrikiyle olur.
+
+@@ 314
+S- Neden eskiden sükût ettin?
+
+== 315 (tekrar; ÇEVRİLMEYECEK) C-
+   → 答：
+
+@@ 316
+⟦A1: ِلَانَّ اْلاِسْتِبْدَادَ كَانَ مَانِعًا لِْ۫لاِتِّحَادِ فَكُنْتُ سَكَتُّ عَلٰى جَمْرِ الْغَضٰى⟧ [Meali: Çünkü istibdad, ittihada mâni idi. Ben de kor üstünde duruyor ve sükût ediyordum!]
+
+@@ 317
+{1: Lisan-ı Arabî'nin elzemiyetini düşündüğüm vakitte söylemişim.}
+
+@@ 318
+S- Bid'alara düşen şeyhlere hücum hatardır. İçlerinde evliya bulunur.
+
+@@ 319
+⟦A1: اَلَّا تَخَافُ اَنْ تُصِيبَهُمْ بِجَهَالَةٍ فَتُصْبِحَ عَلٰى مَا فَعَلْتَ مِنَ النَّادِمِينَ⟧ [Meali: Cahillikle onlara dokunup da yaptığına pişman olmaktan hiç korkmaz mısın?]
+
+== 320 (tekrar; ÇEVRİLMEYECEK) Cevab:
+   → 答：
+
+@@ 321
+⟦A1: اِنَّ الْمَوْلٰى جَلَّ جَلَالُهُ قَدْ وَسَمَ بِقُدْرَتِهِ عَلٰى جِبَاهِهِمِ الرَّفِيعَةِ نَقْشَ الْحَقِيقَةِ وَمُرَادِى اَنْ اُرْشِدَ مَنْ طَاشَ فَهْمُهُ مِنْ ذٰلِكَ النَّقْشِ⟧ [Meali: Mevlâ (celle celâluhu) onların yüksek alınlarına nakş-ı hakikati resmetmiştir. Benim muradım ise, bu nakşın mânâsını anlamakta zorlanan kimseleri irşad etmektir.]
+
+@@ 322
+{2: Mürşidler şu tekkede, yani bu ibarette toplanmışlar. Ziyaret etmeden geçme. Yani hem Mevlevî, hem Kadirî, hem Nakşî, hem Bektaşî'ye işaret var.}
+
+@@ 323
+Evet benim hücumum onların aleyhinde değil, lehlerindedir. Tâ ki onların suretiyle kendini gösteren bazı ehliyetsiz, onların kıymetini tenzil etmesin.
+
+@@ 324
+Beni tehdid ile vazgeçiremezler. Azm-i kat'î ile maksadımın yoluna tesadüf eden herbir mehalike gireceğim. Şu hayat-ı dünyeviyeyi edna bir Ermeni, milleti için feda ettiği halde; ben ki, şu hayat ile alâkam pek zayıf... Bahusus yedi defadır şu hayat elimden uçacaktı, emaneten elimde bırakılmış. Bunu vermekten minnet etmek hakkım değildir. O ruh, kafesten ağaca uçmak; akıl, re'sten yeise kaçmak istedikleri halde, ileride feda için ibka edildi. Bu hayat ile tehdid etmek hiçtir. Kaldı ki, hayat-ı uhreviye ile tehdid ediyorlar. Ondan da hiç minnet çekmem. Şimdiki nâr-ı teessüfle muhterik bir ruh olsun, onların bedduasıyla Cehennem'de yansın; o teessüf ateşini içinden çıkarmak ile vicdan, maksaddan bir Firdevs tazammun ettiği gibi, hayal dahi emelden bir Cennet'i teşkil edecektir. Umumun malûmu olsun ki: İki elimde iki hayatımı tutmuşum, iki hasım için iki meydan-ı mübarezede iki harb ile meşgulüm. Tek hayatlı olan adam meydanıma çıkmasın.
+
+== 325 (tekrar; ÇEVRİLMEYECEK) S- Şimdiki şeyhlerden ne istersin?
+
+== 326 (sonra çevrilecek, ATLA) C- Daima onların demdemelerinin mevzuu olan ihlası; hem de tekke denilen manevîleşmiş kışlalarda, tarîkat denilen ruhanîleşmiş askerlikte ona murabıt oldukları cihad-ı ekberi ve terk-i iltizam-ı nefsi…
+
+@@ 327
+S- Nasıl olsunlar?
+
+@@ 328
+C- Ya başlarımızdan kalksınlar yahut inad, gıybet ve tarafdarlığı mabeynlerinden kaldırsınlar. Zira bir kısım dalalet ve bid'at fırkalarının teşekkülüne, bazı bid'atkâr müteşeyyihler sebebiyet vermiştir.
+
+@@ 329
+S- Nasıl birbiriyle ittihad ve ittifak edecekler? Halbuki bazıları bazılarını münkirdir. Onların düsturlarındandır ki; münkir ile muhabbet, belki ünsiyet dahi haramdır. İnkâr mes'elesi mühimdir?
+
+@@ 330
+C- Öyleyse size şöyle bir hitab etmek hakkımdır:
+
+@@ 331
+Ey divaneler! İşitmediniz mi, anlamamış mısınız ki:
+
+@@ 332
+⟦A1: اِنَّمَا الْمُؤْمِنُونَ اِخْوَةٌ⟧ [Meali: "Mü'minler kardeştirler." Hucurât Sûresi, 49:10.] bir namus-u İlahîdir. Veya körleşmiş misiniz ki, görmüyor musunuz ki:
+
+@@ 333
+⟦A1: لَا يُؤْمِنُ اَحَدُكُمْ حَتّٰى يُحِبَّ لِاَخِيهِ مَا يُحِبُّ لِنَفْسِهِ⟧ [Meali: "Sizden hiçbiriniz kendisi için istediğini din kardeşi için istemedikçe tam iman etmiş olamaz." Müslim, İman: 71, 72; Buharî, İman: 7; Tirmizî, Kıyâme: 59; Nesâî, İman: 19, 33; İbn-i Mâce, Mukaddime: 9, Cenâiz: 1; Dârimî, İsti'zân: 5, Rikâk: 29; Müsned, 1:89, 3:176, 206, 251, 272, 278, 289.] bir düstur-u Nebevîdir. Acaba şu sıdk ve kizb mabeyninde mütereddid olan inkâr mes'elesi, nasıl oldu şu iki esas-ı azîm ve metine nâsih olabildi? Bu inkâr mes'elesi doğru olsun; Allah'ın kelâmı değil ki, mensuh olmasın. İşte zaman onu nesheder. Zararı faidesine galebesi, neshine fetva verir. Mensuh ile amel caiz değildir.
+
+@@ 334
+S- Belki birbirleriyle adavetleri, birbirinden gördükleri nâmeşru bazı ef'al içindir?
+
+@@ 335
+C- Acaba ne cihetle, ne insaf ile, ne suretle Sübhan Dağı kadar ağır ve büyük olan iman ve İslâmiyet ve insaniyet ve cinsiyet sebebiyle hasıl olan muhabbet; şöyle çocuğun bahanesiyle bazı nâmeşru harekât vesilesinden ⟦P77⟧ mütehassıl olan adavete karşı hafif ve mağlub olmuştur? Evet muhabbeti iktiza eden İslâmiyet ve insaniyet, Cebel-i Uhud gibidir. Adaveti intac eden esbab, bazı küçük çakıl taşları gibidir. Muhabbeti adavete mağlub ettiren adam, nazar-ı hakikatta Cebel-i Uhud'u bir çakıl taşından aşağı derecesine indirmek kadar ahmakane hareket etmiştir. Adavetle muhabbet, ziya ile zulmet gibi içtima edemez. Adavet galebe çalsa, muhabbet mümaşata inkılab eder. Muhabbet galebe çalsa, adavet terahhum ve acımağa inkılab eder. Benim mezhebim; muhabbete muhabbet etmektir, husumete husumet etmektir. Yani dünyada en sevdiğim şey muhabbet ve en darıldığım şey de husumet ve adavettir.
+
+@@ 336
+S- Veli olan şeyhin, müddeî olan müteşeyyih ile farkları nedir?
+
+== 337 (sonra çevrilecek, ATLA) C- Eğer hedef-i maksadı, İslâmın ziya-yı kalb ve nur-u fikriyle ittihad ve mesleği muhabbet ve şiarı terk-i iltizam-ı nefs ve meşrebi mahviyet ve tarîkatı hamiyet-i İslâmiye olsa kabildir ki, bir mürş…
+
+@@ 338
+S- Sözlerin iyi, fakat dinleyen nerede? Meslek âlî, ittiba' edenler aşağıdır.
+
+== 339 (tekrar; ÇEVRİLMEYECEK) Cevab:
+   → 答：
+
+@@ 340
+⟦A1: اِنَّمَا الْاَعْمَالُ بِالنِّيَّاتِ مَا لَا يُدْرَكُ كُلُّهُ لَا يُتْرَكُ كُلُّهُ اَلْمَلَامُ عَلٰى مَنِ اتَّبَعَ الْهَوٰى وَالسَّلَامُ عَلٰى مَنِ اتَّبَعَ الْهُدٰى⟧ [Meali: “Ameller niyetlere göredir.” Buharî, Bed’ü’l-Vahy: 1, İman: 41, Nikâh: 5, Talâk: 11, Menâkıbu’l-Ensâr: 45, Itk: 6, İman: 23, Hıyel: 1; Müslim, İmâra: 155; Ebû Dâvud, Talâk: 11; Tirmizî, Fedâilü’l-Cihâd: 16; Nesâî, Tahâra: 50, Talâk: 24, Eymân: 19; İbn-i Mâce, Zühd: 26; Müsned: 1:25, 43. * Birşey bütünüyle elde edilmezse, tamamen de terk edilmez. * Bütün levm ve itâb ve nefret, hevâ ve hevese tâbi olanlara olsun. Selâm ve selâmet, hüdâya tâbi olanlar üstüne olsun.]
+
+@@ 341
+S- Âlem-i İslâm ülemasının ortalarındaki müdhiş ihtilafata ne dersin? Re'yin nedir?
+
+@@ 342
+C- Ben âlem-i İslâmiyete gayr-ı muntazam veya intizamı bozulmuş bir meclis-i meb'usan ve bir encümen-i şûra nazarıyla ⟦P79⟧ bakıyorum. Şeriattan işitiyoruz ki; re'y-i cumhur budur, fetva bunun üzerinedir. İşte şu, bu meclisteki re'y-i ekseriyetin naziresidir. Re'y-i cumhurdan maada olan akval, eğer hakikat ve mağzdan hâlî ve boş olmazsa istidadatın re'ylerine bırakılır. Tâ herbir istidad terbiyesine münasib gördüğünü intihab etsin. Lâkin burada iki nokta-i mühimme vardır:
+
+@@ 343
+{1: Şu iki noktaya dikkat ile kıymet versen fena olmaz.}
+
+== 344 (tekrar; ÇEVRİLMEYECEK) Birincisi:
+   → 第一は、
+
+@@ 345
+Şu istidadın meyelanı ile intihab olunan ve bir derece hakikatı tazammun eden ve ekalliyette kalan kavl, nefs-ül emirde mukayyed ve o istidad ile mahsus olduğu halde, sahibi ihmal edip mutlak bıraktı. Etbaı iltizam edip tamim etti. Mukallidi taassub edip, o kavlin hıfzı için muhaliflerin hedmine çalıştılar. Şu noktadan müsademe, müşagabe, cerh ve red, o derece meydan aldı ki, ayakları altından çıkan toz ve ağızlarından feveran eden duman ve lisanlarından püsküren berkler, şimşekli ve bazan rahmetli bir bulut, şems-i İslâmiyetin tecellisine bir hicab teşkil etmiştir. Lâkin ziya-yı şemsten tefeyyüz etmesine istidad ⟦P80⟧ bahşeden rahmetli bulut derecesinde kalmadı. Yağmuru vermediği gibi, ziyayı dahi men'etmektedir.
+
+== 346 (tekrar; ÇEVRİLMEYECEK) İkincisi:
+   → 第二は、
+
+@@ 347
+Ekalliyette kalan kavl, eğer içindeki hakikat ve mağz, onu intihab eden istidadlardaki heves ve heva ve mevrus âyineye ve mizacına galebe çalmazsa, o kavl bir hatar-ı azîmde kalır. Zira istidad onunla insibağ edip onun muktezasına inkılab etmek lâzım iken; o, onu kendine çevirir ve telkîh eder, kendi emrine müsahhar eder. İşte şu noktada hüda hevaya tahavvül ve mezheb dahi mizacdan teşerrüb eder. Arı su içer bal akıtır, yılan su içer zehir döker.
+
+@@ 348
+S- Acaba kâinatta şu meclis-i âlî-i İslâmî, şu sergerdan küre şehrinde bir intizamı daha bulmayacak mıdır?
+
+@@ 349
+C- İman ederim ki; umum âlem-i İslâm, millet-i insaniyede ve Âdem kavminde bir meclis-i meb'usan-ı mukaddese hükmüne geçecektir. Selef ve halef asırlar üzerine birbirine bakıp mabeynlerinde bir encümen-i şûra teşkil edeceklerdir. Fakat birinci kısım olan ihtiyar babalar, sâkitane ve sitayişkârane dinleyeceklerdir.
+
+== 350 (tekrar; ÇEVRİLMEYECEK) S-
+   → 問：
+
+@@ 351
+{1: Bir Arnavut tarafından vuku' bulan sualdir.}
+
+== 352 (sonra çevrilecek, ATLA) Taaddüd-ü zevcat ve esir ve köle gibi bazı mesaili, bazı ecnebiler serrişte ederek, medeniyet nokta-i nazarında şeriata bazı evham ve şübehatı îrad ediyorlar.…
+
+== 353 (tekrar; ÇEVRİLMEYECEK) C- Şimdilik mücmelen bir kaide söyleyeceğim. Tafsilini müstakil bir risale ile beyan etmek fikrindeyim.
+
+== (… arada 4 tekrar birimi daha …)
+
+== 358 (sonra çevrilecek, ATLA) Şeriat, muaddildir. Yani gayet vahşi ve gaddar bir suretten çıkarıp, ehven-üş şer ve muaddel ve tabiat-ı beşere tatbiki mümkün ve tamamen hüsn-ü hakikîye geçebilmek için zaman ve zeminden alınmış bir …
+
+== 359 (sonra çevrilecek, ATLA) Hem de dörde kadar taaddüd-ü zevcat tabiata, akla, hikmete muvafık olmakla beraber şeriat bir taneden dörde çıkarmamış, belki sekiz-dokuzdan dörde indirmiştir. Bahusus taaddüdde öyle şerait koymuştur …
+
+## Sonraki bağlam (çevrilmeyecek)
+Maatteessüf sû'-i tesadüf ile hükûmete itiraz edenlerden ehl-i ifrat ve ehl-i tefrite rast geldim. Ehl-i ifratın bir kısmı, Arab'dan sonra İslâmiyetin kıvamı olan Etrak'i tadlil ediyorlardı. Hattâ bir kısmı o derece tecavüz etti ki, ehl-i kanunu tekfir ederdi. Otuz sene evvel olan kanun-u esasîyi ve
+مَنْ لَمْ يَحْكُمْ [Meali: Her kim hükmetmezse.] bimana مَنْ لَمْ يُصَدِّقْ [Meali: Her kim tasdik etmezse.] dır. Acaba sâbık istibdadı, hürriyet ⟦P83⟧ zanneden ve kanun-u esasîye itiraz eden adamlara nasıl itiraz etmeyeceğim? Çendan onlar hükûmete itiraz ederlerdi, lâkin onlar istibdadın daha dehşe

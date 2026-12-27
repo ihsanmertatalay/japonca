@@ -1,0 +1,955 @@
+# PARÇA konferans_003 — Konferans (sayfa 91–120)
+
+## Terimler (bu parçada geçenler; bağlayıcı)
+rahman → 慈悲あまねく御方（ラフマーン）
+ehadiyet → 独一性（アハディーヤ）  ※her bir şeyde görünen birlik
+vahdet → 一性  ※çokluğun mukabili; bağlama göre 統一・唯一性
+mahbub → 愛される者  ※Mahbub-u Hakikî: 真に愛さるべき御方
+tecelli → 顕現
+cilve → 顕れ
+kemal → 完全性  ※kemal-i intizam: 完全なる秩序; kemalât: 諸々の完成・完全性
+uluhiyet → 神性（ウルーヒーヤ）
+azamet → 偉大さ
+kudret → 御力  ※insan/mahluk için 力
+rahmet i ilahiye → アッラーの慈悲
+hikmet → 叡智  ※felsefe/tabiî ilim manasında 哲学・学問; "hikmet-i beşeriye" 人間の哲学
+inayet → 恩顧
+ikram → 厚遇・恩賜  ※ikram-ı İlahî アッラーの恩賜
+rahmet → 慈悲
+izn i ilahi → アッラーのお許し
+kaza → 定めの執行（カダー）  ※"kaza ve kader" 定めの執行と定命; yargı/kazâ-i maaş gibi başka manaya dikkat
+mucize → 奇跡  ※mu'cizat 諸奇跡
+sure → 章  ※sure adı §7
+resul → 使徒
+sahs i manevi → 精神的共同人格  ※bir şahıs hakkında 霊的人格
+hadis i serif → 尊きハディース
+hadis → ハディース
+ummet → 共同体（ウンマ）
+seriat → シャリーア（聖法）
+muctehid → 法解釈者（ムジュタヒド）
+zekat → 浄財（ザカート）
+dua → 祈願  ※du'a
+teslim → 帰順  ※silah/evrak teslimi vb. ise bağlama göre
+sena → 賛辞
+zikir → 唱念（ズィクル）  ※"söz etme" manasında 言及
+fikir → 思索・考え
+sukur → 感謝
+abd → しもべ
+iman → 信仰（イーマーン）  ※parantez yalnız ilk geçişte
+hakikat → 真理  ※bir şeyin iç yüzü manasında 真実相・実相
+hakaik → 諸真理
+serik → 同位者  ※şürekâ 諸々の同位者
+kufr u mutlak → 絶対的不信仰
+kufur → 不信仰
+fasik → 背徳者
+hidayet → 導き
+gafil → 無自覚な者
+zindik → 隠れたる背教者（ズィンディーク）
+dinsiz → 無宗教の  ※dinsizlik 無宗教
+ilhad → 背信  ※ehl-i ilhad 背信の徒, mülhid 背信者
+mahser → 召集の場（マフシャル）
+mizan → 秤（ミーザーン）  ※düzen/ölçü manasında 均衡・尺度
+sirat → スィラートの橋
+sirat i mustakim → 真っすぐな道
+kabir → 墓
+cennet → 楽園  ※cennet-i a'lâ 至高の楽園, Firdevs フィルダウス
+kevser → カウサル
+melaike → 天使
+ruhani → 霊的存在  ※ruhaniyat 霊的存在たち; sıfat ise 霊的な
+cin → ジン
+gayb → 不可視（ガイブ）  ※gaybî 不可視界よりの
+dunya → 現世  ※yerküre/âlem manasında 世界
+fani → はかない・滅びゆく
+baki → 永続する
+beka → 永続
+ebedi → 永遠の
+sermedi → 常久の
+alem → 世界
+nizam → 秩序
+intizam → 整然たる秩序
+felsefe → 哲学
+yakin → 確信  ※mekân/zaman yakınlığına dikkat
+nefis → ナフス（自我）  ※bölümde ilk geçişten sonra ナフス; "nefsinde/nefs-i emirde" gibi deyimlere dikkat
+kalb → 心  ※organ ise 心臓
+ruh → 魂  ※霊魂; "Ruh-ul Kudüs" 聖なる霊
+akil → 理性
+sirr i → 秘義  ※latife olarak sır: 秘奥（スィッル）
+mahiyet → 本質
+ihlas → 至誠（イフラース）
+sidk → 誠実
+sabir → 忍耐
+velayet → 聖者性（ワラーヤ）
+veli → 聖者（ワリー）  ※evliya 聖者たち
+gavs i azam → 最大の救援者（ガウス・アーザム）  ※Abdülkadir Geylanî
+gavs → 救援者（ガウス）
+keramet → 聖者の奇瑞（カラーマ）
+mursid → 導師（ムルシド）
+ehl i iman → 信仰の徒
+ehl i islam → イスラームの民
+ehl i ilim → 学識者
+ehl i dunya → 現世の徒
+ehl i vukuf → 鑑定委員会  ※mahkeme bilirkişisi
+nasara → キリスト教徒
+risale i nur → 『リサーレイ・ヌール』  ※kitap külliyatı; 『』ile
+nurlar → 『ヌール』の諸書  ※Risale-i Nur kasdediliyorsa; değilse 光
+nur talebe → ヌールの学徒
+risale → 論考
+said → サイード
+ustad → 師  ※hitapta わが師よ／師; Üstadımız われらの師
+sozler → 『言葉集』  ※tek söz: 第〜の言葉
+soz → 言葉  ※Yirminci Söz: 第二十の言葉
+sua → 光線  ※Yedinci Şua: 第七の光線
+zerre → 微粒子
+tilsim → 謎・封印された秘密（ティルスム）
+virdi azam → 日課の唱念（ウィルド）
+hizmet i kuraniye → クルアーンへの奉仕
+hizmet → 奉仕
+medrese → メドレセ（イスラーム学院）
+tekke → 修道場（テッケ）
+refet → レフェト
+rusdu → リュシュデュ
+suleyman → スレイマン  ※peygamber/Kanuni: スライマーン／スレイマン1世
+efendi → エフェンディ
+imam i ali → アリー  ※İmam-ı Ali: イマーム・アリー
+omer → ウマル  ※sahabe; Türk şahıs オメル
+denizli → デニズリ
+nurs → ヌルス
+avrupa → ヨーロッパ
+alem i insaniyet → 人類世界
+medeniyet → 文明
+kure i arz → 地球
+zihayat → 生命あるもの
+hakim → 英明なる御方（ハキーム）  ※Hakîm (hikmet sahibi); Hâkim (hükmeden) ise 統治者・裁定者; mahkeme hâkimi 裁判官; felsefeci "hakîm/hükema" 哲人
+rahim → 慈愛深き御方（ラヒーム）
+alim → 全知なる御方  ※Alîm; âlim/ülema (şahıs): 学者
+halim → 寛容なる御方
+murebbi → 養い育て給う御方
+ism i → 御名  ※İsm-i Rahman: 「慈悲あまねく御方」の御名
+sirr i teklif → 責務を課すこと（タクリーフ）
+hak → 真理・権利・正当  ※bağlama göre; ihkak-ı hak 権利の実現
+bereket → 祝福（バラカ）
+dergah → 御許  ※-ı İlahî
+zevk → 内なる味わい（ザウク）  ※manevî
+tercuman → 代弁者  ※mecazî
+vesselam → 平安あれ（ワッサラーム）
+mazhar → 顕れの場
+feyiz → 恩沢
+ziya → 光輝  ※nur'dan ayrı
+asfiya → 清められし人々（アスフィヤー）
+arif → 知者（アーリフ）
+hazine i rahmet → 慈悲の宝庫
+ab i hayat → 命の水
+meslek → 道筋  ※velayet mesleği
+fitne → 騒乱（フィトナ）  ※sahabe devri
+ummi → 読み書きを学ばれなかった（ウンミー）
+futur → 倦怠
+himmet → 霊的な助力（ヒンマ）  ※Gavs'ın himmeti
+sah i velayet → 聖者性の王（シャー・イ・ワラーヤト）
+safi → 癒し給う御方（シャーフィー）  ※ism-i İlahî
+huzur → 御前にあるという自覚（フズール）  ※gafletin zıddı
+sadaka → 施し（サダカ）
+deha → 天才的知性  ※kör, bir gözlü dehâ
+illet → 原因  ※hikmet mukabili
+dustur → 規範
+deyyan → 裁き報い給う御方（ダイヤーン）
+fazilet → 徳
+zindika → 隠れたる背教（ザンダカ）
+deva → 薬  ※Hastalar Lem'ası
+insa → 築き上げること（インシャー）
+tiryak → 霊薬
+rica → 希望  ※İhtiyarlar Risalesi bölümü
+baskumandan → 総司令官
+sadik → サードゥク  ※şahıs
+mulk → 外的王国（ムルク）  ※melekût mukabili
+feyyaz → 恩恵を溢れさせ給う御方（ファイヤード）
+tezyin → 飾りつけ
+cile → 籠りの苦行（チッレ）
+inziva → 隠遁
+muvazene → 均衡
+sema → 旋舞（サマーウ）  ※Mevlevî
+sahsiyet i maneviye → 霊的人格  ※Hz. Peygamber
+feyz → 霊的な恵み（ファイズ）
+mustean → 助けを求められる御方
+mevcud → 存在し給う御方（マウジュード）  ※isim
+yezid → ヤズィード
+ehl i kubur → 墓中の人々
+ummet i merhume → 慈悲を授けられた共同体（ウンマ・マルフーマ）
+nifak ve sikak → 不和と分裂
+sahsiyet → 人格
+irfan → 知恵（イルファーン）
+tasdik → 真実と認めること（タスディーク）  ※tasavvur mukabili
+asir → 一くだり（アシュル）
+bedi → ベディー（比類なく斬新にして美しきもの）  ※Süryanice Celcelutiye'nin manası
+sevad i azam → 大多数の民（サワード・アーザム）
+dest i gaybi → 不可視の手
+mucahid → 奮闘者（ムジャーヒド）
+seyyid → サイイド（預言者の子孫）  ※sıfat
+nokta → 『ヌクタ（点）』  ※risale adı
+menba → 源泉  ※Birinci Menba'
+makam → 語りの場  ※belâgat
+nazm → 構成（ナズム）  ※Kur'an nazmı
+gayret → 峻厳さ（ガイラ）  ※İlahî izzet ve gayret
+suret → 様相  ※Onuncu Söz'deki On İki Suret
+lika → 御前に見えること（リカー）
+vuzuh → 明快さ
+temessul → 映現（タマッスル）
+ihya → 生かすこと（生命を与えること）  ※hayat vermek
+asil → 根本（第〜の根本）  ※On İki Asıl başlıkları
+beraat → 卓越（バラーア）  ※beyan
+selamet → 健全さ  ※kelâmda
+medar → 根拠  ※Birinci Medar
+hale → ハレー彗星  ※kuyruklu yıldız
+kafi → すべてを満ち足らわせ給う御方  ※esmâ
+istiyak → 慕情
+divan → 詩集（ディーワーン）  ※şiir
+itikad → 信条（イウティカード）  ※ilim mertebesi
+huda → 導き（フダー）  ※dehânın mukabili
+tasarruf → 行使（タサッルフ）  ※meyelandaki
+nazar → まなざし（ナザル）
+teberruk → 祝福に与るよすが
+vakif → 寄進財（ワクフ）  ※mal
+delalet → 証し  ※remiz ve işaretten kuvvetli derece
+haber → 述語（ハバル）  ※nahiv
+muin → 助け給う御方（ムイーン）
+nasir → 刊行者
+basiret → 心眼（バスィーラ）
+nafi → 益を授け給う御方（ナーフィウ）  ※ism-i İlahî
+gaza → 信仰の戦い（ガザー）
+terakki → 上昇  ※belâgat, tedelli zıddı
+kuva → 諸々の力
+imtina → ありえざること
+vakf → 停止（ワクフ）  ※tilavette durma
+istikamet → まっすぐであること（イスティカーマ）
+tokat → 平手打ち  ※manevî
+hukumet i cumhuriye → 共和国政府
+sahib → 持ち主なる御方（サーヒブ）  ※ism-i İlahî
+melik → 王者なる御方（マリク）  ※ism-i İlahî
+burhan → ブルハン  ※şahıs
+nuriye → ヌーリイェ
+keramet i ilmiye → 学問における奇瑞
+zahir → 外に顕れたる御方  ※isim
+batin → 内に隠れたる御方  ※isim
+mescid → 跪拝の場（マスジド）
+nasirler → 刊行者一同
+kamil → キャーミル  ※şahıs
+muhammed → ムハンメト  ※Türk şahıs, Nur talebesi
+vecize → 箴言
+kars → カルス
+basit → バーシト  ※yayla/dağ
+vaiz → 説教師
+menfi → 流刑者  ※sürgün
+asayis → 治安
+evvel → 最初の御方（アウワル）  ※ism-i İlahî
+nurdas → ヌールの同胞
+cani → 犯罪者
+sehid → 殉教者
+huccetler → 『諸々の明証』  ※Asâ-yı Musa'nın kısmı
+
+## Önceki bağlam (çevrilmeyecek)
+…n. Asıl ilm-i a'zam ve esas fıkh-ı ekber bendedir. Sen tabiat ve felsefeyi benden öğren. Ulûm-u evvelîn ve âhirîn hep bendedir. Ben kimsenin malı ve kimsenin kali değilim ve hiçbir kitabdan alınmadım ve hiçbir eserden çalınmadım. Ben Rabbanî ⟦P90⟧ ve Kur'anîyim, öyle kuru kavak değilim. Şevkli ve şaşaalı ve nuranîyim. Bir Hayy-ı Lâyemut'un eserinden fışkıran, lâyemut, san'atlı ve kerametli bir nurum. Cansızlara can ve canlılara taze can üflüyorum. Ben derdlere derman ve âlemlere rahmet-i Rahman'ım. İnad ve ısrarını bırak, beni oku ve beni dinle. Karanlığa ve hiçliğe giden hesabsız ve hedefsiz yolundan seni kurtarıp koskocaman bir saadet ve sermediyet âlemi kazandırayım." diye nida ediyorsun.
+Âh! Sen ne mübarek ve nasıl bir eser-i ziba ve yektasın ki okuyanı ağlatıp, ağlayanı güldürüyor, ölüyü diriltip, eneden geçirip مُوتُوا قَبْلَ اَنْ تَمُوتُوا [Meali: "Ölüm gelip çatmadan evvel, şehvet ve nefsî arzularınızla ilgili duygularınızı terk etmek suretiyle bir nevi ölünüz." el-Aclûnî, Keşfü'l-Hafâ, 2:29. (İbn-i Hâcer el-Askalânî: "Senedli, vesikalı bir hadis değil derim" demiş, Ali el-Karî ise: "Mânâsı doğrudur" demiştir.)] ya getiriyorsun. Büyük bir aşk ve alâka ile kendini dinletip, gönülleri cezbelendiriyor ve ruhları vecde getiriyorsun. Sen çok feyizli, hikmetli ve rahmetli bir hak kitabısın. Sana hakikî talebe olanlar neden nefis ve mallarını derhal Allah'a satıyorlar?
+Sana bir ayb ve naks isnad ve iftira edenler, gözleri kamaştırıcı nuruna bakmağa tâkat getiremeyen kör veya hasta gözlü alîl ve sefillerdir. Sana leke sürmek isteyen deli ve denîlerin ⟦P91⟧ cürüm ve cinayetle lekedar olduğu apaçık görülmektedir. Ehl-i fazl u kemal seni tam ve kâmil görür. Seni şaibe-i ayb ve kusurdan tenzih eder.
+
+## BİRİMLER
+
+@@ 262
+Sen en sadık ve en mahir doktorların bile hâlâ teşhis ve tedavi edemedikleri en mühim kalb ve kafa ve ruh hastalıklarını, nurunla müşahede ve muayene edip ve en lüzumlu şifa ve devayı bulup, ruhî ve manevî derdlere, düşmüşlere sunuyor, akıl ve idrak gözlerini açıyor. Ve en kısa bir zamanda zavallıları kurtarıyorsun. Sen en hikmetli ve tılsımlı, nazlı ve niyazlı, manidar ve münif ve müessir ve müsmir, matlub ve mahbub bir vird olmağa lâyık ve sezâsın. Seni sevip yazanlara ve okuyup kafasına katanlara, sen rahmetler ve bereketler saçıp, hârika kerametler gösteriyorsun. Ve bazan has ve hâlis talebelerini, evliya ve asfiya nişanlarıyla taltif ve tezyin ediyorsun. Hasmına karşı da çok amansız davranıp îcabında onları susturuyor, vakit vakit kâh hususî ve kâh umumî tokat ve silleler vuruyorsun. Sana ilişildiği zaman anasır hiddet ederek bazan yeller ve seller halinde ve bazan yıldırımlar ve şimşekler şeklinde ve bazan şiddetli yangın ve zelzeleler suretinde tokatlar vurduğundan sen koşup geldiğinde mecruh ve mevtaları, şehid ⟦P92⟧ ve yezid diye iki sınıfa ayırıyorsun. Âh! Senin ne kadar vâzıh bürhanların ve kuvvetli hüccetlerin, ne yaman delillerin ve düsturların var. Sen ne kadar müzeyyen ve ne kadar mücehhez ve ne kadar mükemmelsin.
+
+@@ 263
+Ey Nur! En kavî ve en muannid hasmın, senin gözüne sivrisinek kadar da görünmüyor. Sen ehl-i vukufların ellerine ve önlerine aman dilemek ve meded istemek için değil, belki kendilerine zamanın en yüksek ehl-i ilmi süsünü verenlere kuvvet ve kudret, şevket ve azametini ve ebedî nurunu gösterip onları susturmak, onları zebun ve mağlub ve rüşdünü isbat etmek ve hakk-ı hayatını onlara da tasdik ettirmek için çıkmıştın. Nihayet gözler dolduran nuruna dayanamayarak asâ-yı inkâr ve itirazlarını kırıp yerlere fırlatarak sana teslim ve tâbi' oldular.
+
+@@ 264
+Hem mahkemelere senin eczaların bir mücrim ve bir câni ve bir maznun sıfatıyla değil; belki bir muallim, bir mürebbi ve bir mürşid olarak girmiştiler. Her divan-ı adalette en büyük dehşet ve savletini, azamet ve izzetini gayet parlak ve şaşaalı bir surette göstererek onları da iman ve Kur'an suyu ile yıkadın. Oraya da taze bir ruh ve taze bir nefha üfledin.
+~~ BENZER sualar:02324
+~~ KAYNAK FARKLARI (benzer → bu): “” → “ve bir câni ve”; “girmiştir.” → “girmiştiler.”; “” → “gayet”; “gösterdin.” → “göstererek”
+~~ bu birimde ortak kısım: “Hem mahkemelere senin eczaların bir … onları da iman ve Kur'an”; benzer metinde ortak kısım: “Hem mahkemelere senin eczaların bir … Onları da iman ve Kur'an”
+~~ MEVCUT ÇEVİRİSİ (yalnız ilgili bölge; %KOPYA tam metni getirir): あなたは、選り抜きの、至誠なる一部の学徒たちに、聖者（ワリー）たちと清められし人々（アスフィヤー）との勲章を授けて、彼らを称え、飾っています。また、あなたの諸部分は、法廷にも、罪人や被疑者としてではなく、むしろ一人の教師、一人の養い育てる者、一人の導師（ムルシド）として入ったのです。あらゆる正義の府において、あなたは、その最も大いなる畏怖と威力とを、その偉大さと栄誉とを、輝かしく燦然たる姿で示しました。そして彼らをも、信仰とクルアーンとの水で洗い清めたのです。」
+
+@@ 265
+Hele sen o âşık ve sadık talebelerini, bir kafile-i melaike gibi saf saf edip ve hepsinin başına Hazret-i Üstad'ı bir başkumandan tayin ederek "İzn-i İlahî ile yürü ey kafile-i Nur!" diye kumanda ettiğin vakit, o satvetli ve şevketli nur-u iman ordusunun kemal-i sükûn ve vakar ile yollardan geçişini her sınıf halktan yüzlerce kişi seyredip selâmlıyor. Ruh u canıyla o nuranî alayı tebrik ve tebcil ediyordu. Bu manzara-i münevvereyi körler bile görmüş, sağırlar bile işitmiş, kalbsizler bile ağlamıştı.
+
+@@ 266
+Ve hapishanelere koşmaklığın sırr-ı hikmeti ise; yıllardan beri orada nursuz, çırasız yatıp bekleyen mahkûmlar ve mahpuslar, "Ey Nur-u Kur'an bize de yetiş. Buradan çıkıp kurtulmağa ve sana varmağa bize müsaade ve mecal yok, lâkin sen heryere girer çıkarsın, sana yasak yok. Aman bizi unutma, bizi me'yus ve mahrum bırakma. Yarın huzur-u pâk-i İlahîye pâk olarak çıkabilmekliğimiz için cürüm ve isyanımızla kararan rûy-i siyah ve nasiye-i nâpâkimizi âb-ı rahmetin ve nur-u imanınla yıka ve temizle, şerbet-i sâfi ve kevser-i bâkiden ve âb-ı hayat-ı ebedî ve Ahmedîden kana kana bize de içir!" diye vuku' bulan müracaat-ı maneviye ve mühimmedir.
+
+@@ 267
+Evet Denizli hapsinde hakikat böyle tecelli etti. Oralarda açtığın mekteb-i ilm-i irfan ve medrese-i Hazret-i Kur'an'da, orada ve ondan intibaha gelen hapislerde bugün yüzlerce talebe okuyup tenevvür ve tekemmül etmekte ve hepsi de âlem-i insaniyet ve medeniyete yarar birer uzv-u nâfi' hâlini almakta, kumarhaneler kapanıp nurhaneye dönmektedir. Asayiş ve inzibata ne büyük yardım...
+
+@@ 268
+Kalben ve ruhen terakki ve teâli ederek, indallah makbul ve memduh bir hale gelmiş, velayet derecesini ihraz ve iktisab etmiş olan sadık ve sâfi talebelerinden, uğradığın her memleketin kabristanına rahmetli ve mağfiretli birer şehid yatırmak ve başlarına bekçi dikmekle, Risale-i Nur'un zevk-i ruhanîsini onlara da tattırarak, ehl-i kuburun mezar ve merkadlerini pür-nur ve ruhlarını mesrur eyledin.
+
+@@ 269
+Senin Sözlerin esna-yı takrir ve tahririnde, kalemin kâğıt üzerinde gayr-ı ihtiyarî yürüyüp seri' bir surette ve hiç müsveddesiz ve galatsız, hata ve noksansız yazması ve birkaç saat gibi kısa bir zamanda risale ve kitablar meydana gelmesi ve bazan tercümanın hastalık ve rahatsızlığına rastlamasına rağmen, tam ve doğru ve dürüst olarak nihayete ermesi, ⟦P95⟧ kat'î delildir ki; bir eser-i zekâ ve dirayet değil, belki Kur'anî bir hârika ve keramettir. Bu kadar sıkı ve saklı olduğun halde yine bir seyr-i seri' ile her tarafa yayılıp yazılmaklığın, kadın ve erkek herkes tarafından telaş ve heyecanla bir panzehir ve bir tiryak gibi hüsn-ü kabule mazhariyetin ve sönsün diye üflenirken sönmeyip bilakis yanıp artan şiddetin, küfr-ü mutlaka ve zındıkaya karşı tek başına merdane ve şâhane heybet ve savletin ve nihayet neticede zafer ve galibiyetin, yalnız küre-i arzda değil, belki âlem-i melaikede dahi alkışlarla karşılandığı şübhesizdir.
+
+@@ 270
+Şimdiye kadar karanlıklarda kalan ve meçhullere karışan, fakat zihinleri tahrik ve tahriş etmekten hâlî kalmayan birçok muammaları nurunla aydınlatıp açıkladın ve bizi yollarda yorulup kalmaktan korudun ve kurtardın. Zeminin yedi sene bu dehşetli hengâmında, bu temiz milletin ve bu cennet gibi memleketin sapasağlam bir halde durması ve bütün İslâm diyarının da keza her taarruzdan masûn kalması da bir avn-i İlahî ve imdad-ı Ahmedî (Aleyhissalâtü Vesselâm) ve bu nur-u Kur'anî ile olduğu şübhesizdir.
+
+@@ 271
+Bu vaziyet-i elîme ve zelile karşısında baştan ⟦P96⟧ başa yıkılıp harab olan Hristiyanlık âlemi acaba şimdi ne yapacak? Evet küfür ve ilhad ya batacak veyahut kendisini ehl-i İslâmın ufkunda doğup parlayan Kur'ana atacak değil mi?
+
+@@ 272
+Sen dergâh-ı ehadiyete ve bârigâh-ı mescid-i uluhiyete giden ve tâ zirve-i kemal olan ⟦A1: قَابَ قَوْسَيْنِ اَوْ اَدْنٰى⟧ [Meali: "İki yay kadar, hattâ daha da yakın." Necm Sûresi, 53:9.] ya dayanan en kısa ve en kestirme ve en doğru yolu açıp gösterdin. Açtığın bu yeni ve yakın yolda, sırat-ı müstakim olan bu evliya ve asfiya caddesinde yol almağa çalışan hasta ve bîçare, ihtiyar, ma'lul ve masum, garib ve bîkes, dul ve yoksullar şimdi hep şifahane-i feyz-i hikmetinde muayene ve tedavi olup lâyık oldukları mevki ve hâmiyi bulurlar. Körlere göz, sağırlara kulak, dilsizlere dil veriyor. Dertlilere derman, imansızlara iman sunuyorsun. Kîl u kâl ile mâlî ve hak ve hakikatten hâlî olan âsâr-ı muhtelifeyi tedkik ve mütalaa ede ede yorulup usanmış ve hâlâ aradığını bulamamış olan ve şimdi Hak'tan bir nur, bir huzur isteyen kimselere müjdeler verip Nur'a çağırıyorsun. Ben bütün bilgilerin kaynağı ve bütün fenlerin kaymağıyım. Ve her şeyin zübde ve hülâsası ve ⟦P97⟧ gönül şehrinin cilâsıyım diyorsun. Avrupa ve Amerika'nın en yüksek fen ve felsefe mekteblerinde yıllarca okuyup ikmal-i tahsil etmiş olan zekâlı ve akıllı fen ve felsefe mütehassıslarına hakikî ve istifadeli ders vererek, madde ve zerrelerin hakikat ve mahiyetlerini anlatıyor. Şuursuz ve idraksiz olan bu basit şeylerden zîhayat ve sahib-i idrak koskoca âlem ve dünyanın nasıl doğduğunu ve nasıl olduğunu gösterip onların idraksiz ve basiretsiz başlarına çarpıyor ve herbirini hayretlere düşürüyorsun. Ve bu hakikatları en ümmi ve âmi bir çocuk ve ihtiyar ve hiç mekteb ve medrese görmemiş talebelerine de kolayca bildiriyorsun.
+
+@@ 273
+Hele bir dest-i gaybî tarafından basit bir maddenin, kemal-i intizam ve itina ile çalıştırılarak bir tek şeyden birçok şeyler yapabilmesi gibi hakikî tabir-i vecizelerin gönüllere ferahlık ve inşirahla beraber denizler dolusu malûmat veriyor. Bu vuzuh ve vüs'at ve bu güneş gibi parlak deliller ve sarahat ve işaretler hep senin eser-i keramet-i ilmiye ve nuriyendir. Bütün eller ve dillerde kemal-i iştiha ve iştiyakla dinlenip okunacak ve yazılıp yayılacak en tatlı ve en halâvetli, en cazibedar ve en revnaktar yegâne eser-i metin ve ⟦P98⟧ nur-u mübin ancak sensin.
+
+@@ 274
+Mekteblerin medreseye ve medreselerin tekkelere uymayan ayrı ve gayrı ulûm ve fünununu yeknesak bir hale getirerek ve talib-i ilm ü esrar-ı cihanı yekdil ve yekzeban ederek vahdet-i İslâm ve insaniyeyi elde tutup birlik ve beraberlik nurunu nessar edecek yine sensin. Bütün dünyaya ilm-i zahir ve bâtın senin menbaın ve madenin olan Kur'an'dan dağılıp yayılarak nizam-ı âlemin istikrarı ve vakt-i merhununa kadar imtidadına ve ibadullah-is sâlihînin istirahat ve istilasına medar ve müessir olacak yine sensin.
+
+@@ 275
+Ey nur-u Kur'an ve ey hakikat-ı iman! Mademki bugün üçyüz elli milyon İslâmın pişvalığını Kur'an namına deruhde ediyorsun. O halde asırlardan beri ehl-i İslâm arasına girmiş ve yerleşmiş olan kötü itikad ve ihtilafları kaldırarak, hüküm süren fitne ve fesadı, nifak ve şikakı dahi kökünden kurutup sevad-ı a'zam olan bu ümmet-i merhume-i Muhammediyeyi (A.S.M.) büyük bir kitle ve bir fırka-i naciye halinde Kur'anın cenah-ı re'fet ve rahmeti altında inşâallah tâ subh-u mahşere kadar nur-u Kur'anla saklayacaksın.
+
+@@ 276
+"Ne isterseniz benden sorunuz, haber vereyim size. Sorun bana maziden, halden ve istikbalden" diye ashab-ı izam arasında kendini âleme ilân ve her müşkili izah ve beyan ve ⟦A1: اَنَا مَد۪ينَةُ الْعِلْمِ وَ عَلِىٌّ بَابُهَا⟧ [Meali: Ben ilmin şehriyim, Ali ise onun kapısıdır. (Hadîs-i Şerîf)] hadîs-i şerifini isbat ve ayân eden naşir-i ilm ü irfan ve vâkıf-ı esrar-ı Kur'an Cenab-ı Hazret-i Haydar ile ⟦A2: سَلُون۪ى قَبْلَ اَنْ تَفْقِدُون۪ى فَاِنَّهُ لَايُحَدِّثُ اَحَدٌ بَعْد۪ى⟧ diye bağıran müçtehidler sertacı İmam-ı Cafer'den sonra İslâm dünyasındasın. O zâtların feyzinden gelip bu asırda temessül ederek ⟦A3: سَلُون۪ى عَمَّا شِئْتُمْ⟧ [Meali: Bana istediğiniz şeyi sorunuz.] diye haykıran ve her muammayı açan, her hâili kaldıran ve her maniayı aşan üç münadiden ey Risale-i Nur bir üçüncüsü senin şahsiyet-i maneviyendir. Mazhar olduğun ism-i Rahîm ve Hakîm ve Bedî'in cilveleriyle nur-u sâfi ve sermedîsiyle, bu mir'at-ı muallâ ve musaffandan âleme ne cilve ve cünbüşler ve neler seyrettirip, neler gösteriyorsun.
+
+@@ 277
+Kur'anın iman hakikatları karşısında periler peşinde, ruhanî ve melekler, baba oğul, bay u geda, yâr u ağyar halka-i tedris ve envârında aynı safta dizdize oturup ve hep seni dinleyip ruhlara hüda ve şifa ve süruru senden alıyorlar.
+
+@@ 278
+İşte Risale-i Nur'un bir hâdimi ve tercümanı olan Üstadım, Allah'ın abdi, İmam-ı Ali'nin manevî veledi ve Gavs-ı A'zam'ın mürididir. Hakk'ın nusreti, Şah-ı Velayet'in himmeti ve Abdülkadir gibi bir sultanın muaveneti ile müeyyed ve mükerremdir. Henüz hizmet-i Kur'aniye ve Nuriyede işi hitama ermemiş ve henüz kalem-i kaza bu cihan-ı fâniden âlem-i bâkiye seyr ü seyahatına müsaade vermemiş olacak ki; âlemlerin senedi, ins ü cinnin seyyidi Hazret-i Muhammed Aleyhissalâtü Vesselâm'ın medediyle, o her zehiri şeker ve her şekeri kevser yapıyor. Bu suretle hüzn ü melâl bulutları eriyip dağılıyor. Nur kapısında durup cahil ve âlime, ümmi ve ârife, zalim ve mazluma, mü'min ve münkire, dost ve düşmana, iyi ve kötüye, hayvan ve haşerata ve bütün zîruha nur saçan Kur'an ve iman hizmetinde bulunup, asfiya ve etkıya nişanlarını taşıyan bu mübarek ve âyine-misal Nur şakirdlerin ve manevî şahsiyetin için sizi bütün ehl-i ⟦P101⟧ iman ve Kur'anın takdir ve tebrikine lâyık ve seza görüyorum.
+
+@@ 279
+Ey Kur'an'ın tercümanı! Nazar-ı dikkat ve im'anla senin bu mir'at-ı mücellâ olan Risale-i Nur'un şahs-ı manevîsine bakan ehl-i ibret ve erbab-ı basiret istese, o âyinede Resul-i Hâşimî Aleyhissalâtü Vesselâm'ı seyredebilir. Hattâ daha keskin bir nazarla baksa, o Mahbub-u İlahî'nin gümüş alnını parlak ve güneş yüzünü görüp vech-i pâkinde dest-i kudretle yazılıp parlayan ⟦A1: قُلْ هُوَ اللّٰهُ⟧ [Meali: "De ki: O Allah'tır." İhlâs Sûresi, 112:1.] sure-i şerifesini âlim değil, bir ümmi de olsa okuyup anlar.
+
+@@ 280
+Ey mu'cize-i Kur'anî ve ey Nur-u Rahmanî! Şimdi beni biraz da tercüman ve serkâtibin, naşir-i efkâr ve kâşif-i esrar olan Üstad'ın huzur-u âlî ve irfanına çıkar ve onunla konuştur.
+
+@@ 281
+İşte yaşadığı bir küçük ve mütevazi bir kulübe, âdeta çırılçıplak. Bir su destisi ve bir kupa, küçük bir gaz ocağı ve bir çinko çanak, sade basit bir yatak. Gayet lüzumlu ve mahdud birkaç eşyadan maada bir şey görünmüyor.
+
+@@ 282
+Ancak bir kilo kadar olan aylık erzakı ve zâd ü zahîresi paket halinde kâğıtta sarılı, bir çivide asılı duruyor. Bir seccade ve ecza-yı nuriyeleri var. Mülk ü mal, evlâd ü iyalden hiçbir eser ve yeryüzünde taht-ı temellük ve tasarrufunda bir karış yer yok. İşte onun zâil ve fâni oda ve eşyası. İşte onun mücerred ve münzevi şahsiyeti ve işte onun acı ve elîm hayatı. Yirmi küsur yıldan beri vaktini menfî ve mahpus geçirmekte olduğu hâl-i pür-melâli! Şu işkence ve eza, tüyleri ürpertip ciğerleri deliyor. Bu sabr u tahammülün neden hepsine faik? Hangi imam-ı masumun ve hangi müçtehid-i mazlumun ecr-i azîmi ile mukayese ve müvazene edilecek?
+
+@@ 283
+Bu cilve ve çileler olmasa idi, Nur fabrikaların hareket ve faaliyete geçmeyecek mi idi? Bu taarruz ve tesmimler yapılmasa idi, bu nefiy ve inzivalar olmasa idi, acaba hazine-i rahmet-i İlahiye cûş u huruşa gelmeyecek mi idi? Üstad'ın şu hâl-i elemnâki, gözlerden kanlı yaşlar dökerek insanı ağlattırıyor. Fakat o bu hâlinden memnun, müteşekki değil. O zerre kadar fütur değil, bilakis sürur ve huzur duyuyor. O bu yokluk içinde tükenmez bir varlığa kavuşuyor. O zâten veraset tarîkıyla kendisine ve mesleğine muvafık gelmeyen ve ülema ⟦P103⟧ sınıfına yakışmayan, malın kiri demek olan zekatı kabul edip aslâ almadığı gibi; ahz u kabulden bir zarar-ı dinî ve bir mahzur-u şer'î olmayan ve mesnun olan hediye ve behiyeleri de kabul etmekten çekinmiş ve kaçınmıştır. Hattâ hükûmet-i cumhuriyenin, kendisine tayin ve tahsis etmek istediği maaşı ve binler lira sarfıyla şahsına ait yaptırmak kararında olduğu mükemmel evi dahi istememiş, reddetmiştir. Daha evvel muhtelif semtlerde teklif olunan memleketin umumî vaizi ve meb'usluk gibi yüksek maaşlı memuriyetleri de kabul etmekten imtina' ve istinkâf etmiştir. O hiç dünya ve ehl-i dünyaya ve mal ve meta'a bakmıyor. O hiç siyaset ve ihtilafla uğraşmıyor, hırka ve fırka peşinde koşmuyor. Ve böyle olanları da sevmiyor. Ve ancak kabir kapısında durup, ⟦A1: اَنْتُمْ اَعْلَمُ بِاُمُورِ دُنْيَاكُمْ⟧ [Meali: Dünya işlerinizi siz daha iyi bilirsiniz.] diyerek servet-i ebediye ve saadet-i sermediye için çalışıyor. O cehlin hêdimi ve Nur'un hâdimidir. Eğer dünyayı istese ve dileseydi, kendisine sunulan hediye ve behiyeleri, zekat ve sadakaları ve teberru ve teberrükleri alsaydı, bugün bir milyon servet sahibi olurdu. Fakat o, tıpkı Cenab-ı Ömer'in dediği gibi:
+
+== 284 (sonra çevrilecek, ATLA) Sırtıma fazla yük alırsam, nefs-i nâtıka-i kâinatın kalbi ve Allah'ın habibi Muhammed-i Arabî Aleyhissalâtü Vesselâm'a ve yârânı olan kâmil ve vâsıllara yetişemem ve yarı yolda kalırım diyor. "Bütün e…
+
+@@ 285
+İşte bunun için, şimdiki çektiği bütün zahmetler, rahmet ve yaptığı hizmetler, hikmet olmuş.
+
+== 286 (tekrar; ÇEVRİLMEYECEK) Lütf u kahrı şey-i vâhid bilmeyen çekti azab,
+
+== 287 (tekrar; ÇEVRİLMEYECEK) Ol azabdan kurtulup sultan olan anlar bizi."
+
+== (… arada 3 tekrar birimi daha …)
+
+== 291 (tekrar; ÇEVRİLMEYECEK) Kerbelâ'da revan olan dem için
+
+== 292 (tekrar; ÇEVRİLMEYECEK) Şeb-i firkatte ağlayan göz için
+
+@@ 293
+Râh-ı aşkta sürünen yüz için
+
+== 294 (tekrar; ÇEVRİLMEYECEK) Risale-i Nur'a ve Üstada ve İslâm'a zafer ver ya Rab!.. Âmîn!
+
+== 295 (sonra çevrilecek, ATLA) Ey Risale-i Nur! Seni söndürmek isteyen bedbahtların necm-i istikbali sönsün. İzzet ü ikbali, şan ü şerefi aksine dönsün. Sen sönmez ve ölmez bir nursun.…
+
+== (… arada 6 tekrar birimi daha …)
+
+== 302 (tekrar; ÇEVRİLMEYECEK) قَابَ قَوْسَيْنِ اَوْ اَدْنٰى 
+
+== 303 (tekrar; ÇEVRİLMEYECEK) Sana canın feda etmez mi senden hem görenler hak
+
+@@ 304
+Sözün hak, hem mesleğin hak, hem makamın Kâ'bet-ül Ulya.
+
+== 305 (tekrar; ÇEVRİLMEYECEK) يُر۪يدُونَ لِيُطْفِؤُ۫ا نُورَ اللّٰهِ بِاَفْوَاهِهِمْ وَاللّٰهُ مُتِمُّ نُورِه۪ وَلَوْ كَرِهَ الْكَافِرُونَ 
+   → يُر۪يدُونَ لِيُطْفِؤُا نُورَ اللّٰهِ بِاَفْوَاهِهِمْ وَاللّٰهُ مُتِمُّ نُورِه۪ وَلَوْ كَرِهَ الْكَافِرُونَ［「彼らは、アッラーの御光を…
+
+== 306 (tekrar; ÇEVRİLMEYECEK) Üstadım Efendim Hazretleri!
+   → わが師よ、わが尊き方よ！
+
+@@ 307
+Ben, bu yazıları Risale-i Nur'un eli ve kalemi ve dili ve bu hakir kalbime ondan sıçrayan bir kıvılcım parçasıyla yazdım. Kabulünü rica eder ve hürmetle ellerinizden öper, dualarınızı beklerim efendim.
+
+== 308 (tekrar; ÇEVRİLMEYECEK) Duanıza muhtaç talebeniz
+
+== 309 (tekrar; ÇEVRİLMEYECEK) Hasan Feyzi
+   → ハサン・フェイズィ
+
+@@ 310
+(Merhum)
+
+== 311 (tekrar; ÇEVRİLMEYECEK) Merhum Hasan Feyzi, nurlardan aldığı hakikat dersini, nurlara işaret ederek güzel tanzim etmiş. Lâhika'ya girsin.
+   → 故ハサン・フェイズィは、『ヌール』の諸書から受け取った真理の教えを、『ヌール』の諸書を指し示しながら、美しく詩に整えた。補遺書簡（ラーヒカ）に収めよ。
+
+== 312 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+== (… arada 24 tekrar birimi daha …)
+
+== 337 (tekrar; ÇEVRİLMEYECEK) Damla iken aslın senin, dağı taşı aşarsın,
+   → もとは一滴でありながら、あなたは山をも岩をも越えてゆく
+
+== 338 (tekrar; ÇEVRİLMEYECEK) Hem gökleri keşfedersin, sende ey nur, böyle dehâ var.
+   → さらに天をも探りあてる、おお、光よ、あなたにはかくも天才的な知性がある
+
+@@ 339
+Bir noktayı cihan yap, o cihana hâkim ol,
+
+== 340 (tekrar; ÇEVRİLMEYECEK) Zira senin bir noktanda, güneş kadar zekâ var!
+   → なぜなら、あなたの一つの点のうちに、太陽ほどの聡明さがある
+
+== 341 (tekrar; ÇEVRİLMEYECEK) Her zerrenin kâ'besidir kalbi yine kendine,
+   → あらゆる微粒子の心こそ、やはり己自身のカアバである
+
+== (… arada 3 tekrar birimi daha …)
+
+== 345 (tekrar; ÇEVRİLMEYECEK) (Denizli Kahramanı Merhum)
+   → （故デニズリの勇士）
+
+== 346 (tekrar; ÇEVRİLMEYECEK) Hasan Feyzi
+   → ハサン・フェイズィ
+
+@@ 347
+Avrupa'da bulunan mühim bir âlimin manzumeleridir.
+
+@@ 348
+Ey benim has nur-u didem, ruh-u zübdem kardaşım;
+
+@@ 349
+Nurdan olmuş, nuru bulmuş, nurla dolmuş nurdaşım!
+
+@@ 350
+İstikamet üzre olsun mesleği sevkin bütün,
+
+@@ 351
+İstikamet nisbetinde tam gerek şevkin bütün
+
+@@ 352
+Zikr ü fikrin uygun olsun rıfk ile vıfkın bütün
+
+@@ 353
+Hizmetince olmuyor mu ücretin hakkın bütün
+
+@@ 354
+Gayretin mi'yarıdır hep sendeki zevkin bütün
+
+@@ 355
+Mü'min-i kâmil isen dinden coşar aşkın bütün
+
+@@ 356
+Eskiden vasfındır ey has müslüman sıdkın bütün,
+
+@@ 357
+İsm ü resmin ayrı düşsün gayrıdan farkın bütün
+
+== 358 (tekrar; ÇEVRİLMEYECEK) Ey benim has nur-u didem, ruh-u zübdem kardaşım ;
+
+== 359 (tekrar; ÇEVRİLMEYECEK) Nurdan olmuş, nuru bulmuş, nurla dolmuş nurdaşım!
+
+@@ 360
+Ahd-i mü'min: cehdidir hak dinini ihya için.
+
+@@ 361
+Cehd-i mü'min: sa'ydir, imanını ihya için
+
+@@ 362
+Azm-i mü'min: vakf-ı mevcud, nurunu ibka için
+
+@@ 363
+Rezm-i mü'min: bezl-i candır, emrini icra için
+
+@@ 364
+Deyn-i mü'min: nar-ı küfrü durmamak itfa için
+
+@@ 365
+Din-i mü'min: kinledir her dinsizi imha için.
+
+@@ 366
+Vasf-ı mü'min: neşr-i dindir beytini inşa için.
+
+@@ 367
+Şan-ı mü'min: hep çalışsın şartını îfa için
+
+== 368 (tekrar; ÇEVRİLMEYECEK) Ey benim has nur-u didem, ruh-u zübdem kardaşım;
+
+== 369 (tekrar; ÇEVRİLMEYECEK) Nurdan olmuş, nuru bulmuş, nurla dolmuş nurdaşım!
+
+@@ 370
+Müslümanım dersin, imanında sağlam sadık ol,
+
+@@ 371
+Sıdkına bürhan getir, Hak emrini hep nâtık ol.
+
+@@ 372
+Akdini teyid için misakla bağlan, vâsık ol.
+
+@@ 373
+İlleti teşhis edip de yap tedavi, hâzık ol.
+
+@@ 374
+Fâsık olma, mârık olma, lâhik olma, sâbık ol!
+
+@@ 375
+Her cihetten olma dûn, emsaline sen faik ol!
+
+@@ 376
+Ehl-i hakka, nur-u hakka, din-i hakka âşık ol!
+
+@@ 377
+Sâbıkînin zümresinde kaydın olsun, lâyık ol!
+
+== 378 (tekrar; ÇEVRİLMEYECEK) Ey benim has nur-u didem, ruh-u zübdem kardaşım;
+
+== 379 (tekrar; ÇEVRİLMEYECEK) Nurdan olmuş, nuru bulmuş, nurla dolmuş nurdaşım!
+
+@@ 380
+Gafil olma, müntebih ol, daima ey müslüman,
+
+@@ 381
+Aç basarla iç basiret gözlerini her zaman.
+
+@@ 382
+Kalbine sığmış senin şu hâkidanla âsuman.
+
+@@ 383
+Kendini pek görme âlemlerde dûn u müstehan!
+
+@@ 384
+Gerçi nâsut u zemin olmuş sana bir âşiyan,
+
+@@ 385
+Lâkin elyak, nazm-ı hakka yine sensin tercüman.
+
+@@ 386
+Feyzine müştak felek, manana meftun kudsiyan,
+
+@@ 387
+Mutmain ol ki, muinin hep Huda-i Müstean.
+
+== 388 (tekrar; ÇEVRİLMEYECEK) Ey benim has nur-u didem, ruh-u zübdem kardaşım;
+
+== 389 (tekrar; ÇEVRİLMEYECEK) Nurdan olmuş, nuru bulmuş, nurla dolmuş nurdaşım!
+
+@@ 390
+Ey mükerrem Hak kulu, tutmakta kendi nurunu!
+
+@@ 391
+Ey mufaddal abd-i âciz, anlayan meş'urunu!
+
+@@ 392
+Ey mübeccel cirm-i asgar, borç bilen memurunu!
+
+@@ 393
+Ey münevver cism-i ekrem, farkeden makdûrunu!
+
+@@ 394
+Ey mümeyyiz akl-ı vâhid, söyleyen meysurunu!
+
+@@ 395
+Ey müna'am nefs-i mümtaz, isteyen mevfurunu!
+
+@@ 396
+Ey mükemmel ruh-u insan, söyleyen düsturunu!
+
+== 397 (tekrar; ÇEVRİLMEYECEK) Ey benim has nur-u didem, ruh-u umdem kardaşım;
+
+== 398 (tekrar; ÇEVRİLMEYECEK) Nurdan olmuş, nuru bulmuş, nurla dolmuş nurdaşım!
+
+== 399 (tekrar; ÇEVRİLMEYECEK) Hâfız Ali
+   → ハーフズ・アリ
+
+@@ 400
+SAİD NUR'A
+
+@@ 401
+Gına bulduk, büyük servet
+
+@@ 402
+Gınasından Said Nur'un.
+
+@@ 403
+Şifa bulduk, yeter devlet
+
+@@ 404
+Devasından Said Nur'un.
+
+@@ 405
+Tarîkında zaferyâbız
+
+@@ 406
+Şiarıyla şerefyâbız
+
+@@ 407
+Şükür Hakk'a feyizyâbız
+
+@@ 408
+Duasından Said Nur'un.
+
+@@ 409
+Medarında nümudarız
+
+@@ 410
+Huzurundan haberdarız
+
+@@ 411
+Hübubiyle havadarız
+
+@@ 412
+Sabasından Said Nur'un.
+
+@@ 413
+Çıkan yoktur zılalinden
+
+@@ 414
+Kaçan yoktur cemalinden
+
+@@ 415
+Misal aldık hısalinden
+
+@@ 416
+Edasından Said Nur'un.
+
+@@ 417
+Dürûsuyla muallâyız
+
+@@ 418
+Salahiyle müzekkâyız
+
+@@ 419
+Musaffayız, murebbayız
+
+@@ 420
+Gıdasından Said Nur'un!
+
+@@ 421
+Zuhuruyla belâğ gördük
+
+@@ 422
+Şuuruyla çerağ gördük
+
+@@ 423
+Füyuzuyla şua' gördük
+
+@@ 424
+Ziyasından Said Nur'un.
+
+@@ 425
+Şerif oldu şerafette
+
+@@ 426
+Delil oldu delalette
+
+@@ 427
+Biz aldık nur hidayette
+
+@@ 428
+Hüdasından Said Nur'un.
+
+@@ 429
+Bed olduk biz ve nîk olduk
+
+@@ 430
+Saadette şerik olduk
+
+@@ 431
+Emir olduk, melik olduk
+
+@@ 432
+Hümasından Said Nur'un.
+
+@@ 433
+Resulden tam hısal almış
+
+@@ 434
+Velilerden mecal almış
+
+@@ 435
+Eâli hep makal almış
+
+@@ 436
+Nidasından Said Nur'un.
+
+@@ 437
+Süleymandan, selim anlar
+
+@@ 438
+Ganemden de halîm anlar
+
+@@ 439
+Fehîm anlar, alîm anlar
+
+@@ 440
+Nevasından Said Nur'un.
+
+@@ 441
+Ne mizan var, ne de ölçek
+
+@@ 442
+Hakikattır bu söz gerçek
+
+@@ 443
+Zekâ-ender olan yüksek
+
+@@ 444
+Dehâsından Said Nur'un.
+
+@@ 445
+Kelâm almak, nizam almak
+
+@@ 446
+Tamamıyla meram almak
+
+@@ 447
+Ne mümkündür makam almak
+
+@@ 448
+Sivasından Said Nur'un.
+
+@@ 449
+Ne kuvvetli o temyizi
+
+@@ 450
+Ne hoş tab'ı dil-âvizi
+
+@@ 451
+Uzaklaşmaz tilamizi
+
+@@ 452
+Fezasından Said Nur'un.
+
+@@ 453
+Gören lâzım, o çağrılmak
+
+@@ 454
+Selâmlanmak ve kayrılmak
+
+@@ 455
+Kimin haddi hiç ayrılmak
+
+@@ 456
+Gazâsından Said Nur'un.
+
+@@ 457
+Onun hasmı değil mâric
+
+@@ 458
+Onun dostu olur âric
+
+@@ 459
+Derim olmaz kalan hariç
+
+@@ 460
+Livasından Said Nur'un.
+
+@@ 461
+Ne nimettir nur olmakta
+
+@@ 462
+Ne rahmettir hür olmakta
+
+@@ 463
+Elîmdir pek dûr olmakta
+
+@@ 464
+Likasından Said Nur'un.
+
+@@ 465
+Vuzuh bulmak, hafâ bulmak
+
+@@ 466
+Gelir ondan vefa bulmak
+
+@@ 467
+Müyesserdir safa bulmak
+
+@@ 468
+Bekasından Said Nur'un.
+
+@@ 469
+Alâsından âlî olduk
+
+@@ 470
+Velâsından veli olduk
+
+@@ 471
+Hafî olduk, halî olduk
+
+@@ 472
+Rehasından Said Nur'un.
+
+@@ 473
+Seherlerde kanat açtım
+
+@@ 474
+Ufuklarda bir iz seçtim
+
+@@ 475
+Sehî oldum biraz geçtim
+
+@@ 476
+Semasından Said Nur'un.
+
+@@ 477
+Hitab ettim umum halka
+
+@@ 478
+Kitab yazdım karin hakka
+
+@@ 479
+Eser koydum düşüp aşka
+
+@@ 480
+Kuvasından Said Nur'un.
+
+@@ 481
+Bilâd memnun, ibad memnun
+
+@@ 482
+İmad memnun, idad memnun
+
+@@ 483
+Reşad memnun, cihad memnun
+
+@@ 484
+Senasından Said Nur'un.
+
+@@ 485
+Bu canlar hep fedamızdır
+
+@@ 486
+Onunçün hep ricamızdır
+
+@@ 487
+Mezid ömrü duamızdır
+
+== 488 (tekrar; ÇEVRİLMEYECEK) Hudasından Said Nur'un.
+
+== 489 (tekrar; ÇEVRİLMEYECEK) Hâfız Ali
+   → ハーフズ・アリ
+
+@@ 490
+SAADET O SAİD'E
+
+@@ 491
+Feyyaz-ı Ezel verdi saadet o Said'e
+
+@@ 492
+Deyyan-ı Ebed koydu hidayet o Said'e
+
+@@ 493
+Mevcud eserinden okunur nur-u hakaik
+
+@@ 494
+Hak, doğmadan etmişti inayet o Said'e.
+
+@@ 495
+Mebzul, medenî bin harekâtında zafer var
+
+@@ 496
+İrfan ise nefhetti celadet o Said'e
+
+@@ 497
+Dinî nice bin işde o olmuş müteâlî
+
+@@ 498
+İman dahi dökmüş ne salabet o Said'e.
+
+@@ 499
+Mesbuk, müteâlî hidematında muvaffak
+
+@@ 500
+Vaki' her işi açtı selâmet o Said'e.
+
+@@ 501
+Hep hârikalarla doludur şanlı hayatı
+
+@@ 502
+Hep mu'cizeler yazdı beraat o Said'e.
+
+@@ 503
+Âsârını tedkik ediver gör ne feyiz var
+
+@@ 504
+Er sen de... Rab erdirdi fazilet o Said'e.
+
+@@ 505
+Ahkâmını i'lâya mücahid ne gazâdır
+
+@@ 506
+Şâfi' olacak Zât-ı Şeriat o Said'e.
+
+@@ 507
+İcrasına her emrini, her nehyini azim
+
+@@ 508
+Dareyni saadet kıldı diyanet o Said'e.
+
+@@ 509
+Meslekte ilâ-yevm-i kıyam sabit olan Nur
+
+@@ 510
+Nur kendisi saçmakta beşaret o Said'e.
+
+@@ 511
+Mahsus ona ta'zim ile tekrim sona varsın
+
+@@ 512
+Lâyık "heme hürmet ve riayet" o Said'e...
+
+== 513 (tekrar; ÇEVRİLMEYECEK) Hâfız Ali
+   → ハーフズ・アリ
+
+@@ 514
+TASVİR-İ HAKİKAT
+
+@@ 515
+Bu Nurlara Bismillah ile girelim ey kardaşlar,
+
+@@ 516
+Bu sözlere hamdederek başlayalım ey yoldaşlar,
+
+@@ 517
+Bu bağlara şükrederek biz bakalım ey haldaşlar,
+
+@@ 518
+Bu gülleri fikrederek koklayalım ey dindaşlar,
+
+@@ 519
+Tullab-ı Nur'un elleriyle kurtulacak çok düşmüşler,
+
+@@ 520
+Naşirlerinin dilleriyle dirilecek çok ölmüşler.
+
+@@ 521
+Selâm olsun hepinize ey Kur'an'ın hâdimleri,
+
+@@ 522
+İkram olsun ruhunuza ey Nurların naşirleri,
+
+@@ 523
+İman dolsun kalbinize ey Sözlerin kâtibleri,
+
+@@ 524
+Envâr dolsun kabrinize ey Nurların şakirdleri,
+
+== 525 (tekrar; ÇEVRİLMEYECEK) Tullab-ı Nur'un elleriyle kurtulacak çok düşmüşler,
+
+== 526 (tekrar; ÇEVRİLMEYECEK) Naşirlerinin dilleriyle dirilecek çok ölmüşler.
+
+@@ 527
+Talebelerin üstadına "Said" derler hem adına.
+
+@@ 528
+Bu ümmetin imdadına, "Nursî" memur irşadına,
+
+@@ 529
+Nasihatı ihvanına: "Koşun halkın ıslahına,
+
+@@ 530
+Nurla gidin yanlarına, davet edin ahkâmına."
+
+== 531 (tekrar; ÇEVRİLMEYECEK) Tullab-ı Nur'un elleriyle kurtulacak çok düşmüşler,
+
+== 532 (tekrar; ÇEVRİLMEYECEK) Naşirlerinin dilleriyle dirilecek çok ölmüşler.
+
+@@ 533
+Korkmayınız kîl u kâlden Allah sizi kurtaracak
+
+@@ 534
+Yılmayınız hücumlardan, Sözler sizi kurtaracak
+
+## Sonraki bağlam (çevrilmeyecek)
+Bıkmayınız derd-i gamdan, Nurlar sizi kurtaracak
+Çıkmayınız nurlu yoldan, yoktur başka kurtaracak.

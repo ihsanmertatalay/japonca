@@ -1,0 +1,620 @@
+# PARÇA emirdag1_012 — Emirdağ Lâhikası 1 (sayfa 211–228)
+
+## Terimler (bu parçada geçenler; bağlayıcı)
+cenab i hak → 至高なるアッラー  ※Cenab-ı Hak(k)
+vahdet → 一性  ※çokluğun mukabili; bağlama göre 統一・唯一性
+hafiz → 守護し給う御方  ※Allah'ın ismi Hafîz; hâfız (şahıs): クルアーン暗誦者; unvan 「ハーフズ・アリ」
+sifat → 属性  ※Allah için 御属性
+tecelli → 顕現
+cilve → 顕れ
+celal → 威厳（ジャラール）  ※cemal ile karşıt kullanımda
+cemal → 美（ジャマール）
+kemal → 完全性  ※kemal-i intizam: 完全なる秩序; kemalât: 諸々の完成・完全性
+hikmet → 叡智  ※felsefe/tabiî ilim manasında 哲学・学問; "hikmet-i beşeriye" 人間の哲学
+ihsan → 恵与  ※tasavvuf bağlamında 善美（イフサーン）
+rahmet → 慈悲
+merhamet → 憐れみ
+emr i ilahi → アッラーの御命令
+kuran i hakim → 英知に満ちたクルアーン
+mucizat i ahmediye → アフマド（彼に祝福と平安あれ）の奇跡  ※(A.S.M.) kaynakta yoksa dua ibaresini ekleme
+mucize → 奇跡  ※mu'cizat 諸奇跡
+peygamber → 預言者
+nubuvvet → 預言者性
+sahs i manevi → 精神的共同人格  ※bir şahıs hakkında 霊的人格
+sahabe → 教友（サハーバ）
+hadis → ハディース
+ummet → 共同体（ウンマ）
+farz → 義務（ファルド）  ※farz-ı kifaye 連帯義務, farz-ı ayn 個人義務
+hac → 巡礼（ハッジ）
+dua → 祈願  ※du'a
+teslim → 帰順  ※silah/evrak teslimi vb. ise bağlama göre
+tesbih → 讃美（タスビーフ）  ※alet ise 数珠
+hamd → 称讃
+sena → 賛辞
+fikir → 思索・考え
+sukur → 感謝
+iman → 信仰（イーマーン）  ※parantez yalnız ilk geçişte
+hakaik i imaniye → 信仰の諸真理
+hakaik i kuraniye → クルアーンの諸真理
+hakikat → 真理  ※bir şeyin iç yüzü manasında 真実相・実相
+hakaik → 諸真理
+kufr u mutlak → 絶対的不信仰
+kufur → 不信仰
+dalalet → 迷誤
+sefahet → 放蕩
+zindik → 隠れたる背教者（ズィンディーク）
+dinsiz → 無宗教の  ※dinsizlik 無宗教
+berzah → 中間界（バルザフ）
+cebrail → ジブリール
+ecel → 定められた寿命（アジャル）
+dunya → 現世  ※yerküre/âlem manasında 世界
+fani → はかない・滅びゆく
+baki → 永続する
+alem → 世界
+esbab → 諸原因  ※sebeb 原因
+feylesof → 哲学者
+temsil → 譬え
+yakin → 確信  ※mekân/zaman yakınlığına dikkat
+alevi → アレヴィー  ※soy manasında アリー家の
+ahirzaman → 終末の世
+nefis → ナフス（自我）  ※bölümde ilk geçişten sonra ナフス; "nefsinde/nefs-i emirde" gibi deyimlere dikkat
+enaniyet → 我執
+kalb → 心  ※organ ise 心臓
+ruh → 魂  ※霊魂; "Ruh-ul Kudüs" 聖なる霊
+akil → 理性
+sirr i → 秘義  ※latife olarak sır: 秘奥（スィッル）
+mahiyet → 本質
+istidad → 素質
+fitrat → 天性（フィトラ）  ※yaratılış manasında 創造
+kuvve i maneviye → 精神力
+hiss i kabl el vuku → 予感
+nokta i istinad → 拠り所
+ihlas → 至誠（イフラース）
+siddik → 誠実なる  ※(R.A.) lakabı: スィッディーク
+uhuvvet → 同胞愛
+muhabbet → 愛
+adavet → 敵意
+hamiyet → 義侠心  ※hamiyet-i milliye 民族への義侠心, -diniye 宗教への義侠心
+bela → 試練・災い
+sabir → 忍耐
+kanaat → 足るを知ること  ※kanaat-ı kat'iye ise 確信
+derd i maiset → 生計の苦労
+sevab → 報奨
+velayet → 聖者性（ワラーヤ）
+keramet → 聖者の奇瑞（カラーマ）
+tevafuk → 符合（タワーフク）
+ehl i iman → 信仰の徒
+ehl i islam → イスラームの民
+ehl i vukuf → 鑑定委員会  ※mahkeme bilirkişisi
+avam → 一般の人々
+alem i islam → イスラーム世界
+risale i nur → 『リサーレイ・ヌール』  ※kitap külliyatı; 『』ile
+nurlar → 『ヌール』の諸書  ※Risale-i Nur kasdediliyorsa; değilse 光
+nurcu → ヌールジュ（ヌールの学徒）  ※Nurculuk ヌールジュ運動, 用法に注意
+nur talebe → ヌールの学徒
+risale → 論考
+risaleler → 諸論考
+eski said → 旧サイード
+yeni said → 新サイード
+said → サイード
+ustad → 師  ※hitapta わが師よ／師; Üstadımız われらの師
+soz → 言葉  ※Yirminci Söz: 第二十の言葉
+mektub → 書簡  ※Yirminci Mektub: 第二十の書簡; sıradan mektup: 手紙
+asa yi musa → 『ムーサーの杖』  ※kitap adı; mucize ise ムーサーの杖
+lahika → 補遺書簡（ラーヒカ）
+genclik rehberi → 『青年の導き』
+hucumat i sitte → 『六つの攻撃』
+katre → 『雫（カトラ）』
+zeyl → 補遺
+mucizat i kuraniye → 『クルアーンの奇跡』  ※Yirmibeşinci Söz
+zulfikar → 『ズルフィカール』  ※kitap; kılıç ise 剣ズルフィカール
+tilsim → 謎・封印された秘密（ティルスム）
+hizb i nuri → 『ヒズブ・ヌーリーヤ』
+hizmet i imaniye → 信仰への奉仕
+hizmet → 奉仕
+medrese i nuriye → 光の学び舎（メドレセ・イ・ヌーリイェ）
+medreset uz zehra → メドレセトゥッ・ゼフラー（光輝の学院）
+medrese → メドレセ（イスラーム学院）
+cami ul ezher → アズハル
+husrev → フスレヴ
+hulusi → フルースィ
+sabri → サブリ
+refet → レフェト
+rusdu → リュシュデュ
+suleyman → スレイマン  ※peygamber/Kanuni: スライマーン／スレイマン1世
+hafiz ali → ハーフズ・アリ
+sungur → スングル
+husnu → ヒュスニュ
+hasan feyzi → ハサン・フェイズィ
+mehmed feyzi → メフメト・フェイズィ
+nazif → ナーズィフ
+salahaddin → サラーハッディン  ※tarihî kumandan: サラーフッディーン
+abdurrahman → アブドゥルラフマン
+hakki → ハック
+hilmi → ヒルミ
+emin → エミン
+siddik suleyman → 誠実なるスレイマン（スッドゥク・スレイマン）
+mustafa cavus → ムスタファ・チャヴシュ
+hoca → 師（ホジャ）
+seyh → シェイフ  ※Arap/klasik: シャイフ
+bey → ベイ
+imam i ali → アリー  ※İmam-ı Ali: イマーム・アリー
+mevlana celaleddin → マウラーナー・ジャラールッディーン・ルーミー
+mevlana → マウラーナー  ※Rumî
+osman → ウスマーン  ※sahabe; Türk şahıs オスマン
+hasan → ハサン
+huseyin → フサイン  ※Türk şahıs: ヒュセイン
+ibrahim → イブラーヒーム  ※Türk şahıs: イブラヒム
+yusuf → ユースフ  ※Türk şahıs: ユスフ
+yakub → ヤアクーブ
+musa → ムーサー
+isparta → ウスパルタ
+barla → バルラ
+kastamonu → カスタモヌ
+denizli → デニズリ
+egirdir → エイルディル
+safranbolu → サフランボル
+sav koyu → サヴァ
+istanbul → イスタンブル
+ankara → アンカラ
+konya → コンヤ
+sam → ダマスカス
+turk → トルコ人
+istibdad → 専制
+beraet → 無罪判決
+mudafaa → 弁明  ※müdafaat 諸弁明（法廷弁論）
+medeniyet → 文明
+milliyet → 民族性  ※milliyetçilik/menfî milliyet: 否定的民族主義, müsbet milliyet: 肯定的民族意識
+hakim → 英明なる御方（ハキーム）  ※Hakîm (hikmet sahibi); Hâkim (hükmeden) ise 統治者・裁定者; mahkeme hâkimi 裁判官; felsefeci "hakîm/hükema" 哲人
+halim → 寛容なる御方
+lisan i hal → あり様の言葉（無言の言葉）
+vesvese → 囁き（ワスワサ）・疑念
+hak → 真理・権利・正当  ※bağlama göre; ihkak-ı hak 権利の実現
+vucud → 存在  ※beden manasında 身体
+sefaatci → 執り成し手
+vesselam → 平安あれ（ワッサラーム）
+mazhar → 顕れの場
+ziya → 光輝  ※nur'dan ayrı
+timsal → 写し像  ※güneşin
+mesreb → 流儀
+barekallah → バーラカッラー（アッラーの祝福あれ）
+kabiliyet → 受容力
+desise → 策略  ※şeytanın desisesi
+himmet → 霊的な助力（ヒンマ）  ※Gavs'ın himmeti
+samli hafiz tevfik → シャムル・ハーフズ・テヴフィク
+kaymakam → 郡長
+futuhat → 勝利の開け
+sadaka → 施し（サダカ）
+zekai → ゼキャーイ
+suleyman rusdu → スレイマン・リュシュデュ
+hisset → 吝嗇
+elif → アリフ
+malik → 所有し給う御方（マーリク）  ※ism-i İlahî
+selef i salihin → 敬虔なる先人たち（サラフ）
+dustur → 規範
+tesanud → 連帯
+teveccuh u amme → 世の人々の好意
+mevlevi → メヴレヴィーの修道者
+tevfik → 御助け（タウフィーク）
+acluni kesful hafa → アジュルーニー『カシュフル・ハファー』
+beddua → 災いあれとの祈願
+minare → 尖塔（ミナレット）
+el acluni kesful hafa → アジュルーニー『カシュフル・ハファー』
+cemil → 美しき御方（ジャミール）  ※ism-i
+futuhat i nuriye → 『ヌール』の数々の勝利
+sadik → サードゥク  ※şahıs
+cuzi → 個別なるもの（ジュズイー）
+istirak → 主権の分かち合い  ※hâkimiyette
+isarat i seba → 『七つの示唆』
+fikra → 小節（第六の小節）  ※Yirminci Mektub, İkinci Makam
+hafiz tevfik → ハーフズ・テヴフィク
+vekil → 委ねられる御方（ワキール）  ※ni'mel vekil
+faal → 思いのままに為し給う御方（ファッアール）
+feyz → 霊的な恵み（ファイズ）
+maslahat → 福利
+ruhsat → 許容された緩和（ルフサ）
+vesika → 許可証  ※sürgün için
+aziz → 威力並びなき御方（アズィーズ）  ※esmâ
+anane → 伝承者の連鎖（アンアナ）  ※sened zinciri
+mevzu → 捏造（マウドゥーウ）  ※hadis
+mevcud → 存在し給う御方（マウジュード）  ※isim
+ibn i hacer → イブン・ハジャル
+samli hafiz → シャムル・ハーフズ  ※Tevfik
+sahsiyet → 人格
+telvih → 仄めかし（テルヴィーフ）
+mahviyet → 己を無とするへりくだり
+varis → すべてを受け継ぎ給う御方（ワーリス）  ※ism-i İlahî
+muvaffakiyet → （授けられた）成功
+tasdik → 真実と認めること（タスディーク）  ※tasavvur mukabili
+hizb i kurani → クルアーン選誦集（ヒズブ）  ※evrad
+asir → 一くだり（アシュル）
+telvihat i tisa → 『九つの仄めかし（テルヴィーハート・ティスア）』
+sohbet → 同伴（ソフバ）のもたらす特質  ※hâssa-i sohbet
+riza → 満悦（リダー）  ※makam
+munasebet → 結びつき  ※kelimeler/harfler arası
+nahiye → 郷
+keffaret → 罪の償い（カッファーラ）
+zabita → 治安当局
+inkilab → 変転
+mecmua → 集成  ※Nur mecmuaları
+sirran tenevverat → 「ひそやかに光を放った（スィッラン・タナウワラト）」
+niyet → 意図（ニーヤ）
+nokta → 『ヌクタ（点）』  ※risale adı
+makam → 語りの場  ※belâgat
+emanet → 信託  ※Ahzâb 72
+gayret → 峻厳さ（ガイラ）  ※İlahî izzet ve gayret
+suret → 様相  ※Onuncu Söz'deki On İki Suret
+meyve → 『果実の論考』  ※Risalesi
+hasene → 善（ハサナ）  ※sevab birimi
+selamet → 健全さ  ※kelâmda
+medar → 根拠  ※Birinci Medar
+istiyak → 慕情
+istida → 請願書
+nazar → まなざし（ナザル）
+istibdad i mutlak → 絶対的専制
+rehber → 『青年の導き』  ※Gençlik Rehberi
+mustafa osman → ムスタファ・オスマン
+haber → 述語（ハバル）  ※nahiv
+santral → 交換局
+nasir → 刊行者
+mahv → 消え去り（マフウ）
+muskilat → 難解なる箇所（ムシュキラート）  ※Kur'an'da
+luzum → 必然の結びつき  ※mantık
+esas → 事件番号  ※numarası
+karar → 判決番号  ※numarası
+takib → 間を置かずに続くこと（タアキーブ）  ※fâ-i takibiye
+fetva → ファトワー（法的見解）
+feyzi → フェイズィ
+fuad → フアド  ※biraderzade
+tokat → 平手打ち  ※manevî
+edhem → エドヘム
+mustafa sungur → ムスタファ・スングル
+kiyas → 推論（キヤース）  ※mantık
+mebus → 国会議員
+hizb → 一区分（ヒズブ）  ※Kur'an bölümü
+dahiliye vekili → 内務大臣
+sahib → 持ち主なる御方（サーヒブ）  ※ism-i İlahî
+balikesir → バルケスィル
+cemiyet → 結社
+zaif → 弱い（ダイーフ）  ※hadis
+hifzi → ヒフズ
+tahir → ターヒル  ※Nur talebesi
+burhan → ブルハン  ※şahıs
+nuriye → ヌーリイェ
+mukaddesat → 聖なるもの
+izhar → 『イズハール』  ※kitap
+nazmi → ナズミ
+tahsin → タフスィン
+marangoz ahmed → 指物師アフメト
+haci hafiz → ハジュ・ハーフズ
+nasirler → 刊行者一同
+masumlar → 罪なき子ら  ※çocuk şakirdler
+muhammed → ムハンメト  ※Türk şahıs, Nur talebesi
+sefaat → 執り成し（シャファーア）
+ibahe → 許容（イバーハ）
+ali hasan → アリ・ハサン  ※Hüsrev'in kardeşi
+mehmed celal → メフメト・ジェラール
+nusha → 護符  ※muska
+edhem hoca → エドヘム師（ホジャ）
+sandikli → サンドゥクル
+kars → カルス
+vazife i ilahiye → アッラーの務め
+ihbarat i gaybiye → 不可視の世界（ガイブ）からの知らせ
+dava → 大義  ※ülkü manasında
+eski yazi → 旧文字
+eflani → エフラーニ
+emniyet muduru → 警察本部長
+nuri → ヌーリ  ※hizmetkâr
+hasbihal → 語らい
+asayis → 治安
+milliyetperver → 民族愛の人
+refet bey → レフェト・ベイ
+evvel → 最初の御方（アウワル）  ※ism-i İlahî
+celaleddin i rumi → ジャラールッディーン・ルーミー
+
+## Önceki bağlam (çevrilmeyecek)
+… ki, bizim onlara hücumla yardımımıza bir ihtiyaç kalmıyor. Ve mazlum Ehl-i Beyt, muvakkat bir azab ve zahmet mukabilinde o derece yüksek bir mükâfat görmüşler ki, aklımız ihata etmiyor. Değil şimdi onlara acımak, belki onları o hadsiz rahmete mazhariyetleri noktasında binler tebrik etmek gerektir ki; birkaç sene zahmetle, milyonlar mertebeler ve bâki saadetler âhirette kazandıkları gibi; dünyada da kaldıkları zamanda, ehemmiyetsiz dünyanın fâni saltanatı ve muvakkat hâkimiyeti ve karışık siyasetine bedel, manevî birer sultan ve hakikat âleminde birer şah, birer manevî padişah makamını kazandılar. Valiler yerine, evliyalar, aktablara kumandan oldular. Kazançları bire bin değil, milyonlardır.
+…tam muhafaza edildiği için, her nevi ehl-i İslâm içine giriyor. Şîalıkta mutaassıb ve Vehhabîlikte de müfrit ve feylesofların en maddîsi ve mütefennini ve mutaassıb hocaların en enaniyetlisi, beraber Nur dairesine girmeğe başlamışlar ve kısmen şimdi de kardeşçe bulunuyorlar. Hattâ bazı misyonerler de, Din-i İsa'nın (A.S.) hakikî ruhanîsi de o daireye gireceklerine emareler var. Birbirine hücum değil; belki bir tesanüd, bir musalaha lüzumunu hissedip medar-ı münakaşa mes'eleleri ortaya atmıyorlar. Demek İmam-ı Ali'nin (R.A.) otuz-kırk işaretiyle sarahat derecesinde haber verdiği Risale-i Nur, bu zamanın müdhiş yaralarına tam bir ilâçtır. Onun için, o daire bize kâfi gelmiş, harice çıkmıyoruz.
+…hsiyet-i zahirîsinden ve hayat-ı dünyeviyesinden ve siyaset-i içtimaiyesinden binler derece daha yüksek olan şahsiyet-i manevîsine ve kemalât-ı ilmiyesine ve makamat-ı velayetine ve vârisliğine darbe gelmez ve gelmemiş ve gelemiyor. Kimin haddi var? Onun için, iki ciheti birleştirmek tevehhümüyle karşısında muarazaya çalışanların taarruzu pek dehşetli görünüyor. Ehl-i iman ortasında nasıl böyle vukuat olabilir? diye hayret veriyor. Halbuki Yezid ve Velid gibi habis herifler müstesna, ötekilerin kısm-ı a'zamı, İmam-ı Ali'nin (R.A.) hârika kemalâtına ve kerametlerine ve verasetine ilişmek değil, belki yalnız hayat-ı içtimaiye-i insaniyeye ait idaresine darbe vurmağa çalışmışlar, hata etmişler.
+
+## BİRİMLER
+
+@@ 1769
+Haricî ve büyük bir düşmanın hücumu zamanında, dâhilî küçük düşmanlıkları bırakmak elzemdir. Yoksa, hücum eden büyük düşmana yardım hükmüne geçer. Bunun için daire-i İslâmiyede eskiden beri tarafgirane birbirine mukabil, muarız vaziyetini alan ehl-i İslâm, o dâhilî düşmanlıkları muvakkaten unutmak, maslahat-ı İslâmiye muktezasıdır.
+
+@@ 1771
+Aziz, sıddık, bahtiyar kardeşim Süleyman Rüşdü!
+
+@@ 1772
+Seni ve kardeşin kahraman Burhan'ı ve senin iki mübarek, masum evlâdını ve senin hane halkını, Risale-i Nur namına ve umum şakirdler hesabına, ruh u canımızla sizi tebrik ediyoruz. Böyle kudsî ve daimî sevab kazandıracak uhrevî bir hizmete muvaffakıyetinizi, Isparta ve bu memleket istikbalde alkışlayacaktır. Size çok hayırlı duaları kazandıracak. İnşâallah, Zülfikar gibi daha çok emsaline muvaffak olursunuz. Bu acib şerait içinde bu fevkalâde muvaffakıyet; hem Zülfikar'ın, hem sadakatınızın bir kerametidir. Çok mübarek olan senin rü'yan ki, emr-i İlahî ile Kur'anı Hazret-i Peygamberimiz Aleyhissalâtü Vesselâm'a vermek, Hazret-i Cebrail'in vazifesinin bir cilvesidir. İşarettir ki, bu hizmetiniz; hem rıza-yı İlahiyeye, hem rıza-yı Peygamberîye (A.M.) muvafıktır. Mu'cizat-ı Kur'aniyeyi, Mu'cizat-ı Ahmediye vasıtasıyla ümmet-i Muhammediyeye (A.M.) tebliğ etmek manasıyla senin rü'yan tabir edilir.
+
+@@ 1773
+Nasıl bir küçücük cam parçasında güneşin bir timsali, ziyasıyla o elindeki camı tutanla münasebetdar olur; bir nevi muhabere eder. Öyle de hususî bir tecelli ile, rü'yalarda -selef-i sâlihînde bu çeşit rü'yalar görülmüş- makbuliyet ve rıza alâmetidir. Hazret-i Peygamber'in (A.M.) yanında gördüğün adam da, Nur ve Risale-i Nur şakirdlerinin şahs-ı manevîsidir.
+
+@@ 1775
+Vazifemiz, ihlas ile ve sebat ve tesanüdle ve mümkün olduğu kadar ihtiyat ile "sırran tenevverat" irşad-ı Alevîyi fiilen tasdik etmek, ona göre hareket etmektir. Yoksa, muarızlara mukabele etmek ve onların hücumundan telaş etmek değil. Muvaffakıyet ve fütuhat-ı Nuriye ve revaç ile intişarı ise, vazife-i İlahiyedir. Vazifemizi yapıp, vazife-i İlahiyeye karışmamak gerektir diye hem bana, hem sizin bedelinize teselli buldum. .........
+
+@@ 1776
+O beş Ahmed'den Safranbolu'da Hasan Feyzi'nin tam yerine geçen tam vârisi Safranbolu'lu Ahmed Fuad'ın, gayet samimî ve fedakârane mektubunda, benim bedelime, aynen Hasan Feyzi, Hâfız Ali gibi; bâki kalan hayatını bana verip, benden evvel berzaha gitmek için dua ediyor. Halbuki şimdi Nurlara onun hayatı daha ziyade faidelidir.
+
+@@ 1777
+Bana nisbeten genç, faal bir kardeşim, benden sonra, kardeşlerim gibi vazife-i Nuriyemi yapıyorlar diye kemal-i istirahat-ı kalble ecelimi beklerim. Cenab-ı Hak, onun gibi çok fedakârları Nurlara kavuştursun. .........
+
+@@ 1778
+Hem çok eski, hem çok sadık, hem çok muktedir, sebatkâr Medrese-i Nuriye kahramanlarından Marangoz Ahmed'in o medresenin üstadı olan merhum Hacı Hâfız'ın kerametli vefatına dair güzel, hazîn mektubunda, o Medrese-i Nuriye'nin şakirdlerinin, o merhum üstadlarına karşı gösterdikleri dindarane vaziyet ve yağmurun zahmet vermemek ve onları ıslatmamak ve üşütmemek için durması, iş bittikten sonra başlaması, o merhum zâtın ruhuna büyük rahmetlerin nüzulüne emare... Cenab-ı Hak o rahmet katreleri adedince ona ve onlara rahmet etsin, âmîn.
+
+@@ 1780
+Kastamonu'da sekiz sene mübarek mahdumu ve merhum refikasıyla Risale-i Nur'a fevkalâde bir sadakatla çalışan ve kalemiyle Risale-i Nur'a çok hizmet eden ve çokları Nur dairesine getiren ve hapishanede kendi gibi kahramanlardan olan Sadık Bey'le hem istirahatıma, hem Nur şakirdlerinin tesanüdüne ehemmiyetli hizmet eden ve Feyzi ve Emin ve İhsan ve Ahmed'ler gibi has kardeşlerimizle yine Kastamonu'da Nurlara hizmet eden "Küçük Şeyh" namında Hilmi Bey bana mektubunda, Nurcu olan refikasının vefatını bildiriyor. O merhume hakkında medar-ı şükrandır ki; bir-iki aydır, dualarımda Zehra'lar dediğim vakit, Hacer'ler de derdim; içinde o merhumeyi de niyet ediyordum. Vefatını bilmiyordum. Cenab-ı Hak ona binler rahmet eylesin ve akrabasına sabr-ı cemil ihsan etsin, âmîn! .........
+
+@@ 1781
+Risale-i Nur dairesinde bulunan ve bilfiil çalışan hocalardan ve Konya hocalarından başka sair hocalara, bugünlerde tashihat yaparken şiddetli bir hiddet bana geldi. Çünki arabî okumayan Nur şakirdlerinin fedakârları, arabî bilmemesinden sehivler, hatalar oluyor. Ben de zahmet çektiğimden, hem eski talebelerimden olan hocalara ve kardeşime, hem şimdiki Ankara'da ve İstanbul'daki resmî ⟦P214⟧ hocalara bağırarak dedim: "Ey insafsızlar! Neden hem vazifeniz, hem medresenin mahsulü, hem size farz-ı ayn gibi lüzumu bulunan bu hizmet-i imaniyede bana yardım etmiyorsunuz. Belki de sizin lâkaydlığınızdan çokların çekilmesine sebebiyet veriyorsunuz. İmam-ı Ali'nin (R.A.) âhirzamanın bir kısım hocalarına vurduğu tokattan hissedar oluyorsunuz." diye dehşetli bir itiraz kalbe gelirken, birden kalbini bozmayan hocaları müdafaa etmek için üç mana ihtar edildi:
+
+== 1782 (tekrar; ÇEVRİLMEYECEK) Birincisi:
+   → 第一は、
+
+@@ 1783
+Resmen iki büyük merkezde, iki heyet-i ilmiye, beyanı münasib olmayan çok esbaba binaen, her vesile ile, hoca kısımlarının Risale-i Nur'dan çekilmeleri için çok vasıtaları istimal ediyorlar. Memuriyet gibi derd-i maişet belasıyla bîçare hocaları dairelerine çekip, Nurlardan uzaklaştırıyorlar. Bîçare hocalar, Nurların kıymetini bilmiyorlar değil; belki derd-i maişet veyahud o heyet-i ülemadaki büyük hocalara itimad edip ve kendi tahsil ettiği ilm-i dinî kendi imanını kurtaracak derecesindedir zannıyla lâkayd kalıp, ruhsatla amel etmeğe kendine fetva buluyor.
+
+@@ 1784
+İkinci Mana:
+
+@@ 1785
+Bu kadar dehşetli bir hücum ve tazyike maruz kalan Risale-i Nur şakirdlerini, evham yüzünden, güya Menemen ve Şeyh Said vakıaları gibi bir hâdisenin ihtimali var diye iki defa imha için, hem perde altında eskiden beri düşmanlarım, hem resmen kanun ve idare ve siyaset cihetinde merhametsiz bir surette bazı erkân-ı hükûmetin bizi iki defa hapis ve ittiham etmesi ve resmî ve gayr-ı resmî propagandalarla herkesi bizden ve Nurlardan ürkütmesiyle elbette hassas ve bir derece zaîf hocalara ehemmiyetli bir korku verip bir mazeret olur. Onun için, ekseriyet değil; belki yalnız fevkalâde bir cesaret ve gayret taşıyan bir kısım hocalar, Nurlar dairesine girip, girmeyenleri de bir derece afvettirdiler.
+
+@@ 1786
+Üçüncü Mana:
+
+@@ 1787
+Şimdilik te'hir edildi. Bazı hocalar, "Minare kadar yüksek bir adamı", hem "Alnında okunacak bir yazı bulunacak" hem "Birden eli bir su ile delinecek" gibi hakikatın perdesi olan teşbihleri hakikat zannetmek bahanesiyle, Nur'un bazı ihbarat-ı gaybiyesi, sathî nazarlarına muvafık gelmiyor.. ona daha yanaşmıyor.
+
+@@ 1788
+Cenab-ı Hakk'a hadsiz şükür olsun ki, bu zamanda Risale-i Nur'da, nokta-i istinad olarak avam-ı mü'minînin en ziyade muhtaç oldukları ve Nur'da buldukları öyle bir hakikattır ki; hiçbir şeye âlet olmayacak ve hiçbir garaz ve maksad içine girmeyecek ve hiçbir şübhe ve vesveseye meydan vermeyecek ve hiçbir düşman ona bahane bulup çürütmeyecek ve yalnız hak ve ⟦P215⟧ hakikat için ona çalışanlar bulunacak; dünya maksadları ona karışmayacak; tâ ki, uzakta olan ehl-i iman, o hakikata ve sadık naşirlerine tam itimad edip imanlarını, zındıkların ve dinsizlerin, din aleyhindeki dehşetli feylesofların itirazlarından ve inkârlarından kurtarsınlar.
+
+@@ 1789
+Evet o ehl-i iman, lisan-ı hal ile diyecek ki: Madem bu hakikatı, bu kadar şiddetli düşmanları çürütemediler ve itiraz edemiyorlar ve şakirdleri, haktan başka onun hizmetinde hiçbir maksad taşımıyorlar; elbette o hakikat, ayn-ı hak ve mahz-ı hakikattır diye bin bürhan kadar bir delil hükmünde imanını kuvvetlendirir ve kurtarır; ve "İslâmiyet'te bir hakikatsızlık mı var?" diye daha evhama düşmeyecekler.
+
+@@ 1790
+İki defadır, himmeti uzun, eli kısa Abdurrahman Salahaddin, Asâ-yı Musa'yı ve Zülfikar'ın bir kısmını Câmi-ül Ezher'e göndermek istemiş, hilaf-ı me'mul olarak, o lüzumlu ve ehemmiyetli yere bazı esbaba binaen gitmemiş.
+
+@@ 1791
+⟦A1: اَلْخَيْرُ ف۪ى مَا اخْتَارَهُ اللّٰهُ⟧ [Meali: Allahın, kullarını sevk ettiği ve onlar için seçtiği her şeyde hayır vardır.] kaidesince, belki ben o iki nüshaya bakmadığım ve tashih edemediğim için; o inceden inceye herşeyi tedkik eden ülema heyetine, tam bir tashih gördükten sonra, hem tam Zülfikar ve Asâ-yı Musa beraber olarak gitmek münasibdir diye kalbime geldi. Belki ehemmiyetli ve ülemanın itirazını celbedecek sehivler içinde var. Onun için o iki risaleyi Salahaddin bana göndersin ki, ben bakacağım. Sonra inşâallah hem tam Zülfikar'ı, hem Asâ-yı Musa ile, hem Tılsım Mecmuası ile, ehemmiyetli bir beyanname ile beraber göndereceğiz. .........
+
+@@ 1792
+Üstadlarımdan birisi olan Mevlâna Celaleddin-i Rumî'nin (K.S.) mensublarından olduğu anlaşılan eczacı Hacı Abdüllatif'in mektubundan anlaşılıyor ki; bilerek, tam takdir ederek Nurlara hizmet edecektir. Zâten ben bekliyordum ki, Mevlevîlerden bazı Nur kahramanları çıksın. İnşâallah birisi bu olacak. Ona çok selâm ederim. Hususî mektub yazmağa halim müsaade etmediği için gücenmesinler. Orada, Sabri ve mahdumları ve Nur şakirdlerine ve başta Hoca Vehbi Hazretleri olarak hocalarına çok selâm eder ve dualarını bekleriz.
+
+@@ 1794
+Size hayatımda vefattan sonra elinize geçecek manevî malımı ve hukukumu size vermeğe ve ⟦A1: مُوتُوا قَبْلَ اَنْ تَمُوتُوا⟧ [Meali: "Ölüm gelip çatmadan evvel, şehvet ve nefsî arzularınızla ilgili duygularınızı terk etmek suretiyle bir nevi ölünüz." el-Aclûnî, Keşfül-Hafâ, 2:29. (İbn-i Hâcer el-Askalânî: "Senedli, vesikalı bir hadis değil derim" demiş, Ali el-Karî ise: "Mânâsı doğrudur" demiştir.)] sırrına binaen, ölümden evvel sizi bilfiil vâris yapmağa dair bir Nur şakirdi sordu ki: "Hikmet nedir? Sizi daha çok zaman aramızda görmek istiyoruz. İnşâallah öyle kalacaksınız."
+
+@@ 1795
+Ben de dedim ki: Eğer vefattan sonra bu hakikî ve hakikatlı vârislerin eline bu malım geçse, dünya malı gibi bir derece taksim olur; derecesine göre herbirisi maldan bir kısmına hakikî mâlik olur, umumuna mâlik olamaz. Fakat ölümden evvel vârislere verilse; emval-i uhrevî gibi herbirisi umum o mala, o nur lâmbasına derecesine göre mâlik sayılır; herbirisi küçük birer Said olur; bir nöbetçi yerine, binler nöbetçiler olur. Said'in irsiyette yalnız binden bir hisse sahibi bir Nurcu olmaz, belki tam bir genç Said olur. Meselâ o emval, emval-i Nuriye, farazâ bir hazine kadar olsa, binler Nurculara tevziatta, taksimatta yirmişer, yüzer altun düşebilir; fakat vefat etmeden onları onlara vermek, bir sırr-ı azîme binaen, herbirine istidadına göre, haslara bir milyon birden düşebilir. Bu sırrın bir sırrı var, şimdi izah edemem.
+
+@@ 1796
+Yine o şakird dedi ki: "Herbir has şakirdin, senin gibi hayatını ve bütün rahatını feda edebilir mi ki, o koca malı bütün birden alsın?" Ben de dedim ki: İnşâallah tesanüdün sırr-ı azîmi ile -ki, üç elifi tesanüdle yüz onbir kuvvetinde gösterdiği gibi- has şakirdlerin mabeynindeki tesanüd-ü hakikînin verdiği kuvvet, benim gibi bir bîçarenin sizce fevkalâde zannedilen fedakârlığından geri kalmayacaktır inşâallah.
+
+@@ 1798
+Sava Medrese-i Nuriye kahramanlarından Mehmed Çavuş, benim için yazdığı Zülfikar'ı emniyet müdürünün elinde görmüş, demiş: "Benimdir, veriniz." O da demiş ki: "Hoşuma gitti, bir-iki hafta okuyacağım." O da demiş: "Kalsın." Eğer münasib görseniz, benim tarafımdan o emniyet müdürüne ve alan komisere deyiniz ki: Said size selâm edip, benim hattım güzel olmadığı için, o zât, benim için yazmış.
+
+@@ 1799
+Ben Isparta'yı toprağıyla, taşıyla, bütün ahalisiyle mübarek gördüğümden; oradaki hükûmete, hususan zabıtasına ciddî dost nazarıyla ⟦P217⟧ bakıyorum. Hususan çok tecrübelerle ve üç vilayet zabıtasının itirafıyla ve üç vilayet mahkemesinin müttefikan beraet kararıyla ve üç cem'iyet-i ilmiyenin ve ehl-i vukufun tahsin ve takdirleriyle sabit olmuş ki; Risale-i Nur eczaları ve şakirdleri, emniyet müdürünün ve zabıtanın vazifeleri olan asayiş ve idare ve inzibat ve ahlâksızlığa karşı, komiserlerden ziyade, serkeşleri itaata getirmek ve asayişi temin etmekte, manevî ve tam tesirli manevî inzibat memurlarıdır. Onun için zabıta, evhamla değil; kemal-i takdirle, emniyet müdürünün bakması gibi bakmalıdır. Çünki o Zülfikar hakkında demiş: "Çok güzel, sevdim, okuyacağım.. hoşuma gitti." Her ne ise... Siz, daha ne münasib görürseniz öyle yaparsınız.
+
+@@ 1800
+Hem emniyet müdürüne deyiniz ki: Kardeşimiz Said diyor: Eğer o Zülfikar tam hoşuna gitmişse; o benimdir, ona hediye ediyorum. Hem onun gibi mühim olan Asâ-yı Musa'yı da ona hediye edeceğim.
+
+@@ 1801
+Denizli'den ve Tavas'tan gelen güzel mektublarına hususî cevab vermeğe kat'iyyen vaktim ve halim müsaade etmediğinden; hususî cevab vermediğimden gücenmesinler. Çakır Yusuf'un mektubundan, tam ciddiyeti ve tam Hasan Feyzi'nin bir vârisi olduğunu gösteriyor. .........
+
+@@ 1802
+Kardeşimiz ve Nur'un kumandanlarından Isparta Hulusi'si Re'fet Bey'in mübarek masumunun dokuz yaşında iken -bu derece- Risale-i Nur'dan Birinci Söz'ü yazması gösteriyor ki; o mübarek Hüsnü, Safranbolu'nun onbir yaşındaki Hüsnü'sü gibi dahi masumların küçücük bir kahramanı olmağa namzeddir. Cenab-ı Hak onu Nurlara bağışlasın ve muvaffak eylesin, âmîn. İnşâallah yazdığı nüshayı sonra tashih edip göndereceğim.
+
+@@ 1804
+Eski Dâhiliye Vekili, şimdi Parti Kâtib-i Umumîsi Hilmi Bey!
+
+== 1805 (tekrar; ÇEVRİLMEYECEK) Evvelâ:
+   → 第一に、
+
+@@ 1806
+Yirmi sene zarfında bir tek istida dâhiliye vekili iken sana yazdım. Fakat yirmi senelik kaidemi bozmadım, vermedim. İstersen sana okuyacağım. Hem eski dâhiliye vekili, hem şimdi kâtib-i umumî sıfatlarıyla seninle konuşacağım. Yirmi sene hükûmetle konuşmayan, tek bir defa yine hükûmet hesabına hükûmetin büyük ⟦P218⟧ bir rüknü ile konuşan adam, on saat kadar söylese azdır. Onun için siz benimle konuşmayı bir-iki saat müsaade ediniz.
+~~ BENZER tarihce:02988
+~~ KAYNAK FARKLARI (benzer → bu): “” → “vermedim. İstersen sana okuyacağım.”; “” → “yine”
+~~ MEVCUT ÇEVİRİSİ: この二十年のうちに、ただ一通の請願書を、あなたが内務大臣であったときに、あなたに宛てて書いた。しかし、二十年来の自らの原則を破ることはしなかった。いま私は、前内務大臣としてのあなたに、また現在の幹事長としてのあなたに語ることとする。二十年のあいだ政府と語ることなく、ただ一度だけ、政府のために、政府の大きな柱石の一人と語る者が、十時間ほど話したとしても、なお少ない。それゆえ、あなたは、私が一、二時間、あなたと語ることを許していただきたい。
+
+== 1807 (tekrar; ÇEVRİLMEYECEK) Sâniyen:
+   → 第二に、
+
+== 1808 (tekrar; ÇEVRİLMEYECEK) Şimdi partinin kâtib-i umumîsi itibariyle size bir hakikatı beyan etmeğe kendimi mecbur biliyorum. Hakikat da şudur:
+   → いま、あなたが党の幹事長であることに鑑みて、私は、一つの真理をあなたに申し述べることを、自らの義務であると心得ている。その真理とは、次のことである。
+
+@@ 1809
+Sen kâtib-i umumî olduğun Halk Fırkası'nın, millet karşısında gayet ehemmiyetli bir vazifesi var. O da şudur:
+~~ BENZER tarihce:02991
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “kâtib-i umumî olduğun Halk Fırkası'nın, … vazifesi var. O da şudur:”; benzer metinde ortak kısım: “kâtib-i umumî olduğun Halk Fırkası'nın, … vazifesi var. O da şudur:”
+~~ MEVCUT ÇEVİRİSİ: あなたが幹事長である人民党には、国民の前に、⟦P506⟧きわめて重要な任務がある。それは、次のことである。
+
+@@ 1810
+Bin seneden beri âlem-i İslâmiyeti kahramanlığı ile memnun eden ve vahdet-i İslâmiyeyi muhafaza eden ve âlem-i beşeriyeti, küfr-ü mutlaktan ve dalaletten şanlı bir surette kurtulmasına büyük bir vesile olan Türk milleti ve Türkleşmiş olanların din kardeşleri; eğer şimdi, eski zaman gibi kahramancasına Kur'an'a ve hakaik-i imana sahib çıkmazsanız ve sizler gibi ehl-i hamiyet, eskide yanlış bir surette ve din zararına medeniyetin propagandası yerinde doğrudan doğruya hakaik-i Kur'aniye ve imaniyeyi tervice çalışmazsanız, size kat'iyyen haber veriyorum ve kat'î hüccetlerle isbat ederim ki; âlem-i İslâmın muhabbet ve uhuvveti yerine, dehşetli bir nefret ve kahraman kardeşi ve kumandanı olan Türk milletine bir adavet ve şimdi âlem-i İslâmı mahva çalışan küfr-ü mutlak altındaki anarşiliğe mağlub olup, âlem-i İslâmın kal'ası ve şanlı ordusu olan bu Türk milletinin parça parça olmasına ve şark-ı şimalîden çıkan dehşetli ejderhanın istila etmesine sebebiyet verecek.
+~~ BENZER tarihce:02992
+~~ KAYNAK FARKLARI (benzer → bu): “beşeriyetin” → “beşeriyeti,”; “” → “sizler gibi ehl-i hamiyet, eskide yanlış bir surette ve din zararına medeniyetin propagandası yerinde”
+~~ bu birimde ortak kısım: “Bin seneden beri âlem-i İslâmiyeti … dehşetli ejderhanın istila etmesine sebebiyet”; benzer metinde ortak kısım: “Bin seneden beri âlem-i İslâmiyeti … dehşetli ejderhanın istila etmesine sebebiyet”
+~~ MEVCUT ÇEVİRİSİ: 千年来、その英雄的な働きによってイスラーム世界を喜ばせ、イスラームの統一を守り、人類の世界が絶対的不信仰と迷誤とから輝かしく救われるための、大いなる機縁となってきたトルコ民族よ、また、トルコ化した人々の、宗教における兄弟たちよ。もし今、昔日のように英雄的に、クルアーンと信仰の諸真理とを自らのものとして守らず、クルアーンと信仰との諸真理を広め奨めることに、直接に努めないならば、私はあなたがたに断固として告げ、また決定的な明証をもって立証する。あなたがたは、イスラーム世界の愛と同胞愛とに代えて、恐るべき憎悪を招き、その英雄的な兄弟にして指揮官であるトルコ民族への敵意を招くであろう。そして、いまイスラーム世界を滅ぼそうと努めている、絶対的不信仰の下にある無政府主義に打ち負かされて、イスラーム世界の砦にしてその誉れ高き軍隊である、このトルコ民族が、ばらばらに引き裂かれ、北東から現れた恐るべき竜がこれを侵略する、その原因を作ることになるであろう。
+
+@@ 1811
+Evet hariçte iki dehşetli cereyana karşı bu kahraman millet, Kur'an kuvvetiyle dayanabilir. Yoksa küfr-ü mutlakı, istibdad-ı mutlakı, sefahet-i mutlakı ve ehl-i namusun servetini serserilere ibahe etmesini âlet ederek dehşetli bir kuvvetle gelen bir cereyanı durduracak; ancak İslâmiyet hakikatıyla mezcolmuş, ittihad etmiş ve bütün mazideki şerefini İslâmiyette bulmuş bu millet dayanabilir. Bu milletin hamiyetperverleri ve milliyetperverleri, herşeyden evvel bu mümtezic, müttehid milliyetin can damarı hükmünde olan hakaik-i Kur'aniyeyi terbiye-i medeniye yerine esas tutmak ve düstur-u hareket yapmakla o cereyanı durdurur inşâallah.
+~~ BENZER tarihce:02993
+~~ KAYNAK FARKLARI (benzer → bu): “olan” → “”; “milletteki din kuvveti ve iman bütünlüğüdür. Evet” → “millet dayanabilir.”; “” → “ve”; “ikame etmek” → “esas tutmak”
+~~ MEVCUT ÇEVİRİSİ: まことに、国外の二つの恐るべき潮流に対して、この英雄的な民族は、クルアーンの力によって持ちこたえることができる。さもなければ、それはかなわない。絶対的不信仰と、絶対的専制と、絶対的な放蕩と、そして名誉ある人々の富をならず者たちの勝手に委ねることとを道具として、恐るべき力をもって押し寄せる一つの潮流を食い止めるものは、ただ、イスラームの真理と溶け合い、一つに結ばれ、過去におけるそのすべての栄誉をイスラームのうちに見いだした、この民族のもつ宗教の力と、信仰の欠けるところなき一体性とだけである。まことに、この民族の義侠の士たち、民族を愛する者たちは、何よりもまず、この溶け合い、一つに結ばれた民族性の命脈ともいうべきクルアーンの諸真理を、文明の教育に代えて据え、行動の規範とすることによって、その潮流を食い止めるであろう、インシャーアッラー。
+
+@@ 1812
+İkinci cereyan: Âlem-i İslâm'daki müstemlekâtlarını kendilerine ısındırmak ve tam bağlamak için bu vatandaki kuvvetli merkeziyet-i İslâmiyeyi dinsizlikle ittiham etmekle bozmak ve âlem-i İslâm'ın irtibatını manen kesmek ve uhuvvetlerini bu millete adavete çevirmek gibi bir plânla şimdiye kadar bir derece muvaffak da olmuş. Eğer bu cereyanın aklı başında olsa, bu dehşetli plânı değiştirip hariçteki âlem-i İslâm'ı okşadığı gibi; bu merkezdeki İslâmiyet dinini ⟦P219⟧ okşasa, hem o da çok istifade eder, hem azîm fütuhatını bir derece muhafaza eder, hem bu vatan ve millet dehşetli beladan kurtulur.
+
+@@ 1813
+Eğer şimdi siz kâtib-i umumî olduğunuz hamiyetperver, milliyetperver adamlar, şimdiye kadar cereyan eden ve medeniyet hesabına mukaddesatı çiğneyen usûlleri muhafazaya çalışıp, üç-dört şahsın inkılab namında yaptıkları icraatı esas tutarak mevcud haseneleri ve inkılab iyiliklerini onlara verip ve mevcud dehşetli kusurları millete verilse, o vakit üç-dört adamın seyyiesi üç-dört milyon seyyie olup bu kahraman ve dindar milleti ve İslâm ordusu olan Türk milletinin geçmiş asırlardaki milyarlar şerefli merhum ordularına ve milyonlarla şehidlerine ve milletine büyük bir muhalefet ve ervahına bir manevî azab ve şerefsizlik olmakla beraber; o üç-dört inkılabçı adamın pek az hisseleri bulunan ve millet ve ordunun kuvvet ve himmetiyle vücud bulan haseneleri o üç-dört adama verilse, o üç-dört milyon iyilikler, üç-dört haseneye inhisar edip küçülür, hiçe iner; daha dehşetli kusurlara keffaret olamaz.
+~~ BENZER tarihce:02994
+~~ KAYNAK FARKLARI (benzer → bu): “gibi,” → “”; “namındaki” → “namında”; “kusurlar” → “kusurları”; “üç-dört” → “”
+~~ bu birimde ortak kısım: “hamiyetperver, milliyetperver adamlar, şimdiye kadar … daha dehşetli kusurlara keffaret olamaz.”; benzer metinde ortak kısım: “hamiyetperver, milliyetperver adamlar gibi, şimdiye … daha dehşetli kusurlara keffaret olamaz.”
+~~ MEVCUT ÇEVİRİSİ: 第二の潮流は、こうである。もしあなたがたが、義侠の士、民族を愛する者であるかのように、これまで行われてきた、文明の名において神聖なるものを踏みにじる諸々のやり方を守ろうと努め、三、四人の者が変革の名のもとに行った施策を根本に据えて、現にある諸々の善と、変革のもたらした良い事柄とを彼らに帰し、現にある恐るべき過ちの数々を国民に帰するならば、そのとき、三、四人の者の三、四の悪行は、三、四百万の悪行となる。そしてそれは、この英雄的にして敬虔な国民と、イスラームの軍隊であるトルコ民族の、過ぎ去った幾世紀における、幾十億もの誉れ高き今は亡き軍勢と、幾百万もの殉教者たちと、その民とに対する、大いなる背反となり、その魂たちにとっての、一つの霊的な責め苦、一つの不名誉となる。それとともに、⟦P507⟧かの三、四人の変革者たちが、ごくわずかの分け前しか持たず、国民と軍隊との力と尽力とによって生まれた諸々の善が、その三、四人の者に帰されるならば、その三、四百万もの善い行いは、三、四の善に限られて小さくなり、無に帰する。もはや、恐るべき過ちの数々の償いとはなりえない。
+
+== 1814 (tekrar; ÇEVRİLMEYECEK) Sâlisen:
+   → 第三に、
+
+@@ 1815
+Size karşı elbette çok cihetlerde dâhilî ve haricî muarızlar var. Ben dünya ve siyasetin haline bakmadığım için bilemiyorum. Fakat beni bu senede çok sıkıştırdıkları için mecburiyetle sebebine baktım ki, size karşı bir muarız çıkmış. Eğer o muarız mükemmel bir reis bulup hakaik-i imaniye namına çıksa idi, birden sizi mağlub ederdi. Çünki bu milletin yüzde doksanı, bin seneden beri an'ane-i İslâmiye ile, ruh ve kalb ile bağlanmış. Zahiren muhalif-i fıtratındaki emre, itaat cihetiyle serfüru' etse de kalben bağlanmaz.
+~~ BENZER tarihce:02996
+~~ KAYNAK FARKLARI (benzer → bu): “” → “Ben dünya ve siyasetin haline bakmadığım için bilemiyorum. Fakat beni bu senede çok sıkıştırdıkları için mecburiyetle sebebine baktım ki, size karşı bir muarız ”; “bu muarızlarınız” → “o muarız mükemmel bir reis bulup”; “çıksaydı,” → “çıksa idi,”
+~~ MEVCUT ÇEVİRİSİ: あなたがたに対しては、当然、多くの側面において、国内と国外との対抗者たちがいる。もし、あなたがたのこの対抗者たちが、信仰の諸真理の名において立ち現れたならば、たちまちあなたがたを打ち負かしたであろう。なぜなら、この国民の百人のうち九十人は、千年来、イスラームの伝統に、魂と心とをもって結ばれているからである。外面では、自らの天性（フィトラ）に反する命令に、服従という点で頭を垂れたとしても、心においては、それに結びつくことはない。
+
+== 1816 (tekrar; ÇEVRİLMEYECEK) Hem bir müslüman, başka milletler gibi değil. Eğer dinini bıraksa anarşist olur, hiçbir kayıd altında kalamaz; istibdad-ı mutlaktan, rüşvet-i mutlakadan başka h…
+   → また、一人のムスリムは、ほかの諸民族の者のようではない。もし自らの宗教を捨てるならば、無政府主義者となり、いかなる拘束の下にもとどまることができず、絶対的専制と、絶対的な賄賂とのほかには、いかなる教育によっても方策によっても治めることができ…
+
+== 1818 (tekrar; ÇEVRİLMEYECEK) Râbian:
+   → 第四に、
+
+== 1819 (tekrar; ÇEVRİLMEYECEK) Madem ölüm öldürülmüyor ve kabir kapısı kapanmıyor ve madem siz de herkes gibi kabre koşuyorsunuz ve madem o kat'î ölüm ehl-i dalalet için i'dam-ı ebedîdir, yüz…
+   → 死は殺されることなく、墓の扉は閉ざされることがない。あなたがたもまた、誰もがそうであるように、墓へと走っている。その確実なる死は、迷誤の徒にとっては永遠の処刑であって、十万の結社活動も、現世崇拝も、政治活動も、それを変えることはできない。一…
+
+@@ 1820
+Küçük bir haşiye:
+
+@@ 1821
+Hilmi Bey! Tâliin var. Ben, hapiste ve burada iken hakkımda seni merhametsiz gördüm. Ne vakit hiddet ettim, bedduayı niyet ettim. Hilmi Bey namında benim bir kardeşim ve Nur'un has bir şakirdini her vakit hayırlı duamda ismiyle zikrettiğimden, sana beddua niyet ederken, bu hayırlı duaya mazhar Hilmi Bey ismi âdeta şefaatçi oldu, beni men'etti; ben de, o niyetten vazgeçtim. Senin beni tazib eden memurlarından gelen eziyete tahammül edip o bedduadan vazgeçtim. Çok defa hayret ediyordum, bana bu kadar sebebsiz azab vermekle beraber sana hiddet etmiyordum. Demek en sonunda seninle dost olacağız diye, o hiss-i kabl-el vuku' ile kalbe gelmiş.
+
+== 1822 (tekrar; ÇEVRİLMEYECEK) Bu istida, yirmi seneden beri hiç müracaat etmediğim halde, bir hiddet zamanında bir defa olarak beni tazib eden dâhiliye vekili Hilmi'ye hitaben yazılmış, bera…
+   → この請願書は、二十年来いっさい訴え出たことがなかったにもかかわらず、ある憤りの時に、ただ一度だけ、私を責め苛む内務大臣ヒルミに宛てて書かれ、参考のためにアフヨンの警察署長に送られたものである。彼らは、意味もなく、必要もなく、四、五度も私を煩…
+
+== 1823 (tekrar; ÇEVRİLMEYECEK) Ey Emirdağ hükûmeti ve zabıtası! Bu hasbihali bir sene evvel yazmıştım. Fakat vermedim, sakladım. Şimdi beş cihetle kanunsuz, beni hususî ikametgâhımda bir hizm…
+   → エミルダーの行政当局と治安当局とよ！　この語らいを、私は一年前に書いた。しかし、渡さずに、しまっておいた。いま彼らは、五つの側面において法に反して、私の私的な住まいにおいて、一人の召し使いからさえ私を遠ざけ、干渉するなど、世に類例のないやり…
+
+== (… arada 3 tekrar birimi daha …)
+
+== 1827 (tekrar; ÇEVRİLMEYECEK) Zulmen bütün hukuk-u medeniyeden ve insaniyeden ve yaşamak hakkından mahrum edilen
+   → 不当にも、市民としての権利と人間としての権利とのすべてを、そして生きる権利をも奪われたる
+
+== 1828 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+@@ 1830
+Bu yakınlarda Üstadımızın yanına ehemmiyetli iki miralay (ikisi de jandarma kumandanlarından), bir de ehemmiyetli bir meb'us (partinin müfettişlerinden) Üstad'ın yanına geldiler. Uzun bir sohbetten sonra, üçü de kemal-i teslimiyetle, Üstad'a dostluğa karar verdiler. Ve birisi şimdiden Risale-i Nur talebesi olmuş. O meb'us (müfettiş-i umumî), Eski Said'in dostu imiş. Gittikten sonra haber aldık ki; bu zâtın vasıtasıyla eski dâhiliye vekili ve şimdi partinin kâtib-i umumîsi olan Hilmi Bey, bilhâssa hususî olarak Üstad'ın ziyaretine gelecek ve dostane bir surette görüşecek. Onun için Üstad da size gönderdiğimiz bu sureti aynen onun eline vermek, o mevzuda konuşmak için kaleme alınmış. Daha o gelmeden bera-yı malûmat size göndermeye Üstad bize izin verdi.
+
+@@ 1831
+Hem Re'fet Bey'in mübarek mahdumu Hüsnü'nün küçük risalesinin âhirine duasını yazdı, onu da leffen gönderiyoruz. Cenab-ı Hakk'a hadsiz şükür olsun ki; hem Nurcu, hem ciddî dost, hem mütedeyyin bir kaymakam, şimdi buraya kaymakam olmuş. Eskide size gönderilen "Dâhiliye Vekili ile bir hasbihal" namındaki parçayı dahi gönderiyoruz. Onu da Üstad ona okuyacak.
+
+@@ 1833
+Kahraman Nazif'in ve Yakub Cemal'in, şimal-i garbîde üç devletin Kur'anı kabul etmesi Zülfikar'ın intişarına tevafuku; ve geçen sene, Zülfikar çıkarsa, dâhilen ve haricen büyük fütuhata vesile olacak hükmünü tasdik etmesi büyük bir fâl-i hayırdır diye biz de o iki kardeşimizin kanaatına iştirak ediyoruz. Bu fırtınalı ve ilhadlı asırda, biri gizli Alman, üçü aşikâr devletlerin, beşerin bu asırda Kur'ana şiddet-i ihtiyacını hissetmesi ve bilfiil kabul etmesi büyük bir hâdise-i Kur'aniyedir. Değil üç devlet, belki yalnız on meşhur adam, on feylesof dahi -birden- uzak memleketlerde Kur'anı tasdik etmesi, bizlere ve âlem-i İslâm'a büyük bir müjde ve avam-ı ehl-i imana büyük bir kuvve-i maneviye temin eder.
+
+@@ 1834
+Risale-i Nur'un Yirmidokuzuncu Mektub'unda Hücumat-ı Sitte ve Zeyli ve İşarat-ı Seb'a ve Telvihat-ı Tis'a gibi risalelerin rumuzat-ı Kur'aniye ve tevafukat-ı Nuriyeye karışık bir surette bulunmasının hikmeti, mahkemeler ve ehl-i vukufun susturulmasına ve bizi onlarla mes'ul etmemesine bir vesile olmaktı. Güya o rumuzat, o derin ince mes'eleler, lisan-ı hal ile onlara demiş: "İnsaf ⟦P223⟧ ediniz, Kur'anın bu derece esrarına çalışanlara ilişmeyiniz!" Şimdi ise o karışık vaziyeti hiç münasib değil. Çünki o rumuzat ve tevafukata, yirmiden ancak birisi muhtaç olur, anlar. İçindeki öteki risalelere yirmiden ondokuzu muhtaç olup anlayabilir. .........
+
+@@ 1835
+Buradaki Nur şakirdleri diyorlar ki: "Mu'cizeli Kur'anımıza üç sene Denizli'li kardeşlerimiz baktılar; onlar müsaade etsinler, biz de üç ay bakacağız. Hem buradan İstanbul'a muhabere edip fotoğrafla Hizb-i Nuriye, Hizb-i Kur'aniye gibi tab'ına çalışacağız."
+
+@@ 1837
+İstanbul'daki Amerika sefiri vasıtasıyla Amerika'daki müslüman heyetine Zülfikar'ı ve bir Asâ-yı Musa'yı göndermesini isteyen o dostumuz ve kardeşimize deyiniz ki: Sefirlerin kafası siyasetle meşgul olduğundan ve Risale-i Nur siyasetle alâkası olmadığından, siyasî bir kafa çabuk takdir edemiyor. Hem Risale-i Nur, müşterileri aramaz; müşteriler onu aramalı, yalvarmalı. Amerika, buranın en küçük bir havadisini merakla takib ettiği halde; buranın en büyük bir hâdisesi olan Risale-i Nur'u elbette arayacaktır. Bundan sonra her mes'elemizde emir, Risale-i Nur'un şahs-ı manevîsini temsil eden has şakirdlerin ve sizlerindir. Benim de şimdi bir re'yim var.
+
+@@ 1838
+Umum kardeşlerimize binler selâm ve selâmetlerine dua eden ve dualarını isteyen kardeşiniz...
+
+@@ 1840
+Cenab-ı Hakk'a hadsiz şükür ediyoruz ki; Medreset-üz Zehra'nın erkânları, hakikî bir tesanüd ve sarsılmaz bir ittihad kerametiyle, bütün müşkilâta ve manialara galebe edip Nur'un elmas Zülfikar'larını ve hârika mu'cizatlı hüccetlerini muhtaçlara yetiştirmeğe muvaffak oluyorlar. Bu neticeye mukabil çektiğimiz zahmet bin derece ziyade olsa da ucuzdur, ehemmiyeti yoktur.
+
+@@ 1841
+Kardeşimiz Re'fet'in mektubunda Münevvere, Nazmiye, Saime namında üç masumun üç ayda eliften başlayıp Kur'an-ı Hakîm'i hatmetmeğe muvaffak olmalarından ve Kur'an dersiyle beraber Nur hakikatlarını ve hakaik-i imaniyeyi masumane, müştakane dinlemeleri için onları ve üstadlarını ve peder ve vâlidelerini tebrik ediyoruz. Münevvere ve Nazmiye, Abdülbâki ve Mehmed Celal'in Nur hizmetinde noksan kalan vazifelerini inşâallah tekmil edecekler.
+
+@@ 1842
+Bizi ve Risale-i Nur'u çok minnetdar eden kahraman Burhan'ın mektubunda yazılan hastaya Cenab-ı Hak şifa versin ve kardeşimiz Zekâi'nin vefat eden vâlidesine çok rahmet eylesin, âmîn.
+
+@@ 1843
+Nur'un erkânından ve hocalar kısmının yüzünü ak eden Nur'un santralı Sabri'nin mektubunda, merhum Hâfız Ali, Hasan Feyzi ve onların halefi ve vazifelerini gören Ahmed Fuad'ın, ihtiyar ve vazifesi bitmek üzere olan bu bîçare üstadlarına bedel ömrünü feda etmek, onun yerinde çabuk berzaha gitmek gibi; Sabri kardeşimiz de dördüncü olmak üzere ve ömrünü kabilse bana vermek, nefis ve kalbini ikna' edip bana yazıyor. Ben, bu pek eski ve sarsılmaz ve Nurlar için hayatı çok faideli kardeşime binler bârekâllah deyip, bana verdiği ömrünü kabul edip, -ona aynen Ahmed Fuad gibi- o bâki kalan iki ömrümü, o iki kardeşime ve o iki yeni Said'e emanet verip benim bedelime hizmet-i imaniyede ve Nuriyede hizmet etsinler.
+
+@@ 1844
+Ve onun mektubunda, Barla medrese-i Nuriyenin baş kâtibi Şamlı Hâfız Tevfik'in halka-i tedrisinde Sıddık Süleyman'ın mahdumu Yusuf ve merhum Mustafa Çavuş'un ve Ahmed'in oğulları gibi Kur'an dersiyle Kur'an yazısını ve Nurları öğrenmesi; ve Hulusi ve Hâfız Hakkı'nın Nurları şevk ile yazmaları, Barla'ya karşı benim ümidimi kuvvetlendirdiler ve derince bir ferah ve sürur verdiler. Cenab-ı Hak muvaffak eylesin, âmîn. Ve Tevfik'e tevfik refik eylesin, âmîn!
+
+@@ 1845
+Sabri'nin mektubu içinde, ben Barla'da iken bana çok hizmet eden ve çok defa hatırıma gelen Sıddık Süleyman'ın hemşirezadesi Hüseyin'in mektubu beni çok sevindirdi. Hem onun hakkındaki merakımı izale eyledi. Mâşâallah, tam Sıddık Süleyman'ın mahiyetinde eski alâkadarlığını muhafaza ediyor.
+
+@@ 1846
+Hem Sabri'nin mektubuyla beraber Eğirdir Cire Köyü Risale-i Nur talebelerinden Şükrü, Süleyman, Osman Çavuş'un samimî ve ciddî alâkalarını Nurlara karşı gösteren mektublarına karşı, "Bârekâllah, Cenab-ı Hak sizleri muvaffak etsin" deriz.
+
+@@ 1847
+Kastamonu'nun Hüsrev'i ve Rüşdü'sü olan Mehmed Feyzi ve Emin'in gönderdikleri benim Kastamonu'da kalan bir kısım risaleler emanetlerini aldım. Size gönderdiğim Asâ-yı Musa'nın lügatnamesini hasta olduğu halde çok güzel ve âlimane yazan, lügatnamenin başında güzel bir fıkra derceden ve bana da ayrı mektub yazan Risale-i Nur'un serkâtibi Mehmed Feyzi'nin oraca çok müşkilât ve manialara rağmen, hârika sadakatını ve Nurlara faik alâkasını, sarsılmadan ⟦P225⟧ imana hizmetini birkaç cihette yapması gösteriyor ki; o küçük bir Hüsrev olduğu gibi, tam bir Hasan Feyzi'dir. Fakat ben orada iken, çok ehemmiyetli ve enaniyetli bir sofi-meşreb eski memurlardan bir zât ve gayet mühim malûmatlı, dünya ile çok alâkadar ve siyasî ve tüccar bir hoca, bana karşı ilişmedikleri için; ben de onları daire-i Nur'a celbetmeğe çalışmadım, onlara da ilişmedim. Şimdi Mehmed Feyzi ise, Kastamonu'yu onların nüfuzundan kurtarıp Denizli gibi muvaffak olamıyor. Hilmi, Sadık ve Ahmed Kureyşî gibi Nur'un kahramanları da köylerde bulunduğundan; Feyzi'nin hizmeti bir derece hususî kalıyor. İnşâallah bir vakit tam muvaffak olurlar.
+
+@@ 1848
+Kastamonu'nun Zehra'ları, Hacer'leri, Lütfiye'leri, Ulviye'leri, Necmiye'leri başka bir sahada (hanımlar âleminde) Nur hizmetinde Feyzi'ye arkadaşlık ediyorlar.
+
+@@ 1849
+Feyzi'nin mektubunda Risale-i Nur şakirdlerinin teşebbüsüyle resmî Kur'an mektebi açılıp, en evvel Nur'un masumları ve hususan Emin'in mahdumları en evvel mektebe girip, en evvel onlar Kur'anı hatmederek kısmen hıfza başlamaları cihetinde, onları ve pederlerini ve oradaki şakirdleri tebrik ediyoruz ve o masumlara binler bârekâllah deriz.
+
+@@ 1850
+İki defa Nur'un hizmeti için buraya kadar gelen kıymetli hemşiremiz Zehra'nın Medreset-üz Zehra'nın kâğıt masrafına iki yüz lira vermesi, hanımlar kısmında da Hüsrev'ler, Feyzi'ler, Ahmed'ler bulunduğunu gösteriyor.
+
+@@ 1851
+Kastamonu'da, Hâfız İhsan'ın imzasıyla ve Nur kahramanlarından Hilmi Bey ve Emin'in müşterek mektubunu aldım. Ben, bu iki eski ve kıymetli ve sarsılmaz ve metin o kardeşlerime ve İhsan'lara ve oradaki Nur şakirdlerine çok hasretler ve iştiyaklarla selâm ediyorum. Ve hapiste bizimle beraber ve bize hapiste çok hizmet eden İhsan nerededir, merak ediyorum?
+
+@@ 1852
+Safranbolu havalisi, hakikaten Mustafa'lar ve Ahmed Fuad (R.H.) ve Hıfzı (R.H.) ve Rahmi gibi hârika sadakat ve alâkadarlıkla; Kastamonu'daki sekiz sene bizim Nur hizmetimizin akîm kalmadığını ve Safranbolu da parlak bir medrese-i Nuriye olacağını maddeten isbat ediyorlar. Bu defa Mustafa Osman'ın mektubunda iki saat yakınındaki Karabük fabrikalar şehrinde bulunan yüzer genç ve işçilerde Nurlar fütuhat yapacağını bildirmekle, ehemmiyetli bir müjde telakki ediyoruz.
+
+@@ 1853
+Nur'un küçük kahramanlarından Mustafa Sungur ve Rahmi'nin güzel mektublarında, onların köylerinde Ahmed Fuad'ın ciddî gayretiyle ders vermesi ve Eflani Nahiyesinin, Barla Nahiyesi gibi bir medrese-i Nuriye hükmüne girdiğini ve ora ahalisi iştiyakla Nurları dinlemesi ve yeniden iki genç muallim daha eski yazı ile Nurlara girmesi ve çocukların huruf-u Kur'aniyeyi öğrenmeye başlaması ile Risale-i Nurları da yazmağa girmeleri, büyük bir fâl-i hayırdır. Cenab-ı Hak o masumları muvaffak etsin ve onların üstadları ve peder ve vâlidelerinden razı olsun. Onlar, duada masumlar dairesine girdiler. Başta Ahmed Fuad, Mustafa ve Rahmi olarak, Eflani Nahiyesini tebrik ediyoruz.
+
+@@ 1854
+Nur'un küçük kahramanlarından Mustafa Sungur ve Rahmi'nin az bir zamanda, eski harfle, Mustafa Sungur'un gayet mükemmel "Meyve"nin Onbirinci Mes'elesi Hatimesi ile ve Rahmi'nin Gençlik Rehberi'ni eski harfle güzelce yazmaları ve Kastamonu'dan gelen kitablarım içinde bize göndermeleri; hakikaten benim için yeni biraderzadelerim bir Abdurrahman ve Fuad dünyaya gelmiş gibi beni memnun ediyor. .........
+
+@@ 1855
+Edhem Hoca namında Balıkesir'de muhacir ve Celaleddin-i Rumî'nin mensublarından, yirmi seneye yakın köy hocalığı ve çocuklara Kur'an okutmakla meşgul ve şimdi de tam Risale-i Nur'a Balıkesir ve Kırkağaç havalisinde hizmet eden ve uzun mektubuyla korkak hocaları Nurlara davet eden ve cesaret veren ve "Balıkesir, Kırkağaç havalisi Nur şakirdleri namına, Sandıklı Alamescid Köy imamı İbrahim Edhem" imzasıyla yazdığı mektubda, çok ehemmiyetli ve güzel fıkraları var ve korkak hocalara tokatları var. O zâtı cidden tebrik ediyorum. Cenab-ı Hak muvaffak eylesin. Hem ona, hem mektubunda isimleri bulunan yeni ve çok Nurculara selâm ediyorum. Onun uzun mektubunu, hastalığımdan, tashih ve ıslah ve ta'dil edemedim. Hakkımda pek ziyade senalarını ya kaldırmak, ya ta'dil etmek lâzımdır. Lâhika'ya girmek için suretini size gönderiyorum. İnşâallah Hasan Feyzi, Ahmed Fuad, muallimleri Nurlara sevkettikleri gibi; bu gayretli kardeşimiz de hocaları Nurlara sevkedecek.
+
+@@ 1856
+Ben Denizli Oteli'nde iken bana mahdumuyla arasıra ekmek, ateş cihetinde hizmet eden ve Tahir Çavuş'la bana mektub gönderen ekmekçi Mustafa'ya da selâm ediyorum.
+
+@@ 1857
+Umuma binler selâm ve selâmetlerine dua ederiz.
+
+== 1859 (tekrar; ÇEVRİLMEYECEK) Aziz, sıddık kardeşlerim!
+   → 親愛なる、誠実なる兄弟たちよ！
+
+== 1860 (tekrar; ÇEVRİLMEYECEK) [Maddî ve manevî bir sual münasebetiyle hatıra gelen bir cevabdır.]
+   → 物質的な、また精神的な一つの問いをきっかけとして、心に浮かんだ一つの答えである。
+
+== 1861 (tekrar; ÇEVRİLMEYECEK) Deniliyor ki: Neden Nur şakirdlerinin kuvvetli hüsn-ü zanları ve kat'î kanaatları, senin şahsın hakkında Nurlara daha ziyade şevklerine medar olan bir makamı ve…
+   → こう言われている。「ヌールの学徒たちの力強い好意的な見方と、決定的な確信とは、『ヌール』の諸書への彼らの熱意をいっそう増すもととなる一つの位と、諸々の完全性とを、あなたの身に認めている。それなのに、なぜあなたは、それをわが身に受け入れないの…
+
+== 1862 (tekrar; ÇEVRİLMEYECEK) Elcevab:
+   → 答：
+
+@@ 1863
+Hadsiz hamd ve şükür olsun ki, Risale-i Nur'un öyle kuvvetli ve sarsılmaz istinad noktaları ve öyle parlak ve keskin hüccetleri var ki; benim şahsımda zannedilen meziyete, istidada ihtiyacı yoktur. Başka eserler gibi müellifin kabiliyetine bakıp, makbuliyeti ve kuvveti ondan almıyor. İşte meydanda, yirmi senedir kat'î hüccetlerine dayanıp, şahsımın maddî ve manevî düşmanlarını teslime mecbur ediyor. Eğer şahsiyetim ona ehemmiyetli bir nokta-i istinad olsaydı, dinsiz düşmanlarım ve insafsız muarızlarım kusurlu şahsımı çürütmekle, Nurlara büyük darbe vurabilirdiler. Halbuki o düşmanlar divaneliklerinden, yine her nevi desiselerle beni çürütmeye ve hakkımda teveccüh-ü âmmeyi kırmaya çalıştıkları halde, Nurların fütuhatına ve kıymetine zarar veremiyorlar. Yalnız bazı zaîf ve yeni müştakları bulandırsa da vazgeçiremiyorlar.
+~~ BENZER tarihce:03027
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ benzer metinde ortak kısım: “Hadsiz hamd ve şükür olsun … yeni müştakları bulandırsa da vazgeçiremiyorlar.”
+~~ MEVCUT ÇEVİRİSİ: 答：限りない称讃と感謝とがアッラーにあれ。『リサーレイ・ヌール』には、まことに力強く揺るぎない拠り所と、まことに輝かしく鋭い明証とがあるので、私の身にあると思われている美点や素質を、必要としないのである。ほかの著作のように、著者の力量を見て、受け入れられることと力とを、そこから得ているのではない。まさに衆目の前にあるとおり、二十年来、その決定的な明証に拠って、わが身の物質的な敵をも、精神的な敵をも、降伏せざるを得なくさせている。もし私の人格が、それにとって重要な一つの拠り所であったならば、無宗教のわが敵たちと、公正の心なき反対者たちとは、欠点の多い私の身の信望を失わせることによって、『ヌール』の諸書に大きな打撃を与えることができたであろう。ところが、それらの敵たちは、その狂気のゆえに、なおもあらゆる種類の策略をもって私の信望を失わせ、私に対する世の人々の好意を打ち壊そうと努めているにもかかわらず、『ヌール』の諸書の勝利の開けと、その価値とに、害を与えることができずにいる。ただ、慕いはじめて間もない、いくらかの弱い者たちの心を濁らせることはあっても、離れさせることはできないのである。
+
+== 1864 (tekrar; ÇEVRİLMEYECEK) Bu hakikat için, hem bu zamanda enaniyet ziyade hükmettiği için, haddimden çok ziyade olan hüsn-ü zanları kendime almıyorum. Ve ben, kardeşlerim gibi, kendi nef…
+   → この真理のために、また、今の時代には我執が甚だしく支配しているために、私は、わが分をはるかに超えた好意的な見方を、わが身のものとして受け取らない。そして私は、わが兄弟たちのようには、己のナフス（自我）を好意的に見てはいない。また、わが兄弟た…
+
+== 1865 (tekrar; ÇEVRİLMEYECEK) Bir şey daha kaldı ki; dünya cihetinde hakaik-i imaniyenin neşrindeki vazifedar, makam sahibi olsa, daha iyi tesir eder denilebilir. Bunda da iki mani' var:
+   → もう一つのことが残っている。すなわち、現世の面から見て、信仰の諸真理を広める任にある者が、位をもつ者であれば、いっそうよく影響を及ぼす、と言うこともできよう。これにも、二つの妨げがある。
+
+== 1866 (tekrar; ÇEVRİLMEYECEK) Birisi:
+   → 第一は、
+
+@@ 1867
+Farazâ velayet olsa da; bilerek, isteyerek makam yapmak tarzında, velayetin mahiyetindeki ihlas ve mahviyete münafîdir. Nübüvvetin vereseleri olan Sahabeler gibi izhar ve dava edemezler, onlara kıyas edilmez.
+~~ BENZER tarihce:03030
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ benzer metinde ortak kısım: “Farazâ velayet olsa da; bilerek, … dava edemezler, onlara kıyas edilmez.”
+~~ MEVCUT ÇEVİRİSİ: 一つは、こうである。仮に聖者性（ワラーヤ）があるとしても、それと知りつつ、自ら望んで、位としてまとうという仕方は、聖者性の本質にある至誠と、己を無とするへりくだりとに相容れない。そのような者は、預言者性の継承者である教友（サハーバ）たちのように、それを表に示し、主張することはできない。教友たちに引き比べることはできないのである。
+
+@@ 1868
+İkinci mani':
+
+@@ 1869
+Pek çok cihetlerle çürütülebilir ve fâni ve cüz'î ve muvakkat ve kusurlu bir şahıs sahib olsa, Nurlara ve hakaik-i imaniyenin fütuhatına zarar gelir.
+~~ BENZER tarihce:03031
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ benzer metinde ortak kısım: “Pek çok cihetlerle çürütülebilir ve … hakaik-i imaniyenin fütuhatına zarar gelir.”
+~~ MEVCUT ÇEVİRİSİ: 第二の妨げは、こうである。きわめて多くの面から信望を失わされ得る、はかなく、小さく、一時の、欠点のある一個人が、その位の持ち主となるならば、『ヌール』の諸書と、信仰の諸真理の勝利の開けとに、害が及ぶ。
+
+== 1870 (tekrar; ÇEVRİLMEYECEK) Fakat bir nokta var ki, mûcib-i şükrandır: Ehl-i siyasetteki düşmanlarım, mezkûr hakikatları bilmedikleri için; şerefli, izzetli Eski Said'i düşünüp mütemadiyen…
+   → しかし、感謝すべき一つの点がある。政治家たちのうちのわが敵たちは、上に述べた真理を知らないために、誉れ高く威厳ある旧サイードを思い浮かべ、絶えず、『ヌール』の諸書の代わりに、私の身を侮辱し、貶すことにかかずらっている。幾人かの、狂信的で我執…
+
+## Sonraki bağlam (çevrilmeyecek)
+Alamescid Köyü Hocası İbrahim Edhem'in hâlisane mektubuyla, ehemmiyetli ve Nur'un masum şakirdlerinin o mübarek hocanın dersinden tam hisse alan ve Nur dairesine giren altı küçücük masumların kendi kendilerine düşünüp hocalarına söyleyerek, altı pusla kendi kalemleriyle yazarak, bu ihtiyar, hasta Sa
+Medrese-i Nuriye kahramanlarından ve o medresenin üstad-ı mübareki merhum Hacı Hâfız'ın mahdumu ve vârisi Hâfız Mehmed'in, o medresenin umum şakirdleri namına yazdığı mektubunda "Nur'la iştigalin, ölümden başka her belaya, hastalıklara bir ilâç olduğu gibi; dehşetli ölümü de, Cennet'in kapısı göster

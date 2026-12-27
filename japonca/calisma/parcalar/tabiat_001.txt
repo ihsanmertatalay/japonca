@@ -1,0 +1,144 @@
+# PARÇA tabiat_001 — Tabiat Risalesi (sayfa 2–46)
+
+## Terimler (bu parçada geçenler; bağlayıcı)
+sultan i ezel ve ebed → 無始無終の王者
+sultan i ezeli → 無始の王者
+mabud → 崇拝される御方  ※bâtıl için 崇拝の対象
+cilve → 顕れ
+rububiyet → 主性（ルブービーヤ）  ※養い育て統べる主としての働き
+kudret i ilahiye → アッラーの御力
+kudret → 御力  ※insan/mahluk için 力
+hikmet i ilahiye → アッラーの叡智
+hikmet → 叡智  ※felsefe/tabiî ilim manasında 哲学・学問; "hikmet-i beşeriye" 人間の哲学
+seriat → シャリーア（聖法）
+fikir → 思索・考え
+ibadet → 崇拝行為（イバーダ）
+abd → しもべ
+kufur → 不信仰
+ezeli → 無始の
+mevcudat → 存在物
+kainat → 万有  ※bağlama göre 宇宙
+alem → 世界
+esbab → 諸原因  ※sebeb 原因
+tabiat → 自然
+nefis → ナフス（自我）  ※bölümde ilk geçişten sonra ナフス; "nefsinde/nefs-i emirde" gibi deyimlere dikkat
+kadir → 全能なる御方  ※Kadîr; Leyle-i Kadir ayrıdır
+icad → 存在を与えること
+vucud → 存在  ※beden manasında 身体
+seriat i fitriye i kubra → 大いなる創造の法
+dustur → 規範
+evcedethu l esbab → アウジャダトフル・アスバーブ
+tesekkele binefsihi → タシャッカラ・ビナフスィヒ
+iktezathu t tabiat → イクタダトフッ・タビーア
+seriat i fitriye → 創造におけるシャリーア（聖法）
+mabud u ezeli → 無始なる、崇拝される御方
+mevcud → 存在し給う御方（マウジュード）  ※isim
+vucud u ilmi → 御知識における存在
+tasavvur → 表象（タサウウル）  ※ilim mertebesi
+sultan i ezel → 無始の王者
+saltanat i rububiyet → 主性の王権
+tahayyul → 想像
+mevcud u harici → 外に実在するもの
+saltanat → 王権（の実質）  ※mana-yı saltanat
+mescid → 跪拝の場（マスジド）
+kars → カルス
+zulum → 不義
+kubra → 大前提  ※mantık
+
+## Önceki bağlam (çevrilmeyecek)
+
+
+## BİRİMLER
+
+== 1 (tekrar; ÇEVRİLMEYECEK) TABİAT RİSALESİ
+   → 『自然の論考』
+
+== 2 (tekrar; ÇEVRİLMEYECEK) Müellifi
+   → 著者
+
+== (… arada 11 tekrar birimi daha …)
+
+== 14 (tekrar; ÇEVRİLMEYECEK) Mukaddime
+   → 序論
+
+== 15 (tekrar; ÇEVRİLMEYECEK) Ey insan! Bil ki, insanların ağzından çıkan ve dinsizliği işmam eden dehşetli kelimeler var. Ehl-i iman, bilmeyerek istimal ediyorlar. Mühimlerinden üç tanesini…
+   → 人間よ！　知れ。人々の口から出る、無宗教を匂わせる恐るべき言葉がある。信仰の徒は、それと知らずに用いている。その重要なもののうち、三つを述べよう。
+
+@@ 16
+Birincisi: "Evcedethü-l esbab" Yani, "Esbab bu şey'i icad ediyor."
+~~ BENZER lemalar:01189
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “"Evcedethü-l esbab" Yani, "Esbab bu … "Esbab bu şey'i icad ediyor."”
+~~ MEVCUT ÇEVİRİSİ: 「アウジャダトフル・アスバーブ」。すなわち、「諸原因がこのものに存在を与えている」
+
+@@ 17
+İkincisi: "Teşekkele binefsihi" Yani, "Kendi kendine teşekkül ediyor, oluyor, bitiyor."
+~~ BENZER lemalar:01191
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “"Teşekkele binefsihi" Yani, "Kendi kendine … kendine teşekkül ediyor, oluyor, bitiyor."”
+~~ MEVCUT ÇEVİRİSİ: 「タシャッカラ・ビナフスィヒ」。すなわち、「それはひとりでに形づくられ、生じ、出来上がる」
+
+@@ 18
+Üçüncüsü: "İktezathü-t tabiat" Yani, "Tabiîdir, tabiat iktiza edip icad ediyor."
+~~ BENZER lemalar:01193
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “"İktezathü-t tabiat" Yani, "Tabiîdir, tabiat … tabiat iktiza edip icad ediyor."”
+~~ MEVCUT ÇEVİRİSİ: 「イクタダトフッ・タビーア」。すなわち、「それは自然なことであり、自然がそれを必然とし、存在を与えている」
+
+== 19 (tekrar; ÇEVRİLMEYECEK) Evet madem mevcudat var ve inkâr edilmez. Hem her mevcud san'atlı ve hikmetli vücuda geliyor. Hem madem kadîm değil, yeniden oluyor. Herhalde ey mülhid! Bu mevc…
+   → まことに、存在物は在り、それを否定することはできない。また、あらゆる存在物は、技巧と叡智とを備えて存在へと至っている。また、それらは始まりなきものではなく、新たに生じているのである。そうである以上、背信者よ！　この存在物、たとえばこの動物に…
+
+== 20 (tekrar; ÇEVRİLMEYECEK) AMMA BİRİNCİ YOL Kİ:
+   → さて、第一の道について
+
+== (… arada 45 tekrar birimi daha …)
+
+== 67 (tekrar; ÇEVRİLMEYECEK) İkinci Misal:
+   → 第二の例
+
+== 68 (tekrar; ÇEVRİLMEYECEK) Gayet vahşi bir adam muhteşem bir kışla dairesine girer. Gayet muntazam bir ordunun umumî beraber talimlerini, muntazam hareketlerini görür. Bir neferin hareket…
+   → きわめて野蛮な一人の男が、壮麗な兵営の中に入る。彼は、きわめて整然たる一つの軍隊が、全員そろって訓練をし、整然と動くさまを目にする。一人の兵士の動きに合わせて、一個大隊が、一個連隊が、一個師団が立ち、座り、進み、「撃て」の一声によって発砲す…
+
+@@ 69
+İşte aynı bu misal gibi: Sultan-ı Ezel ve Ebed'in hadsiz cünudunun muhteşem bir kışlası olan şu âleme ve o Mabud-u Ezelî'nin muntazam bir mescidi olan şu kâinata; mahz-ı vahşet olan, inkârlı fikr-i tabiatı taşıyan bir münkir giriyor. O Sultan-ı Ezelî'nin hikmetinden gelen nizamat-ı kâinatın manevî kanunlarını, birer maddî madde tasavvur ederek ve saltanat-ı rububiyetin kavanin-i itibariyesi ve o Mabud-u Ezelî'nin şeriat-ı fıtriye-i kübrasının, manevî ve yalnız vücud-u ilmîsi bulunan ahkâmlarını ve düsturlarını birer mevcud-u haricî ve maddî birer madde tahayyül ederek, kudret-i İlahiyenin yerine, o ilim ve kelâmdan gelen ve yalnız vücud-u ilmîsi bulunan o kanunları ikame etmek ve ⟦P27⟧ ellerine icad vermek, sonra da onlara "Tabiat" namını takmak ve yalnız bir cilve-i kudret-i Rabbaniye olan kuvveti, zîkudret ve müstakil bir kadîr telakki etmek; misaldeki vahşiden bin defa aşağı bir vahşettir!..
+~~ BENZER lemalar:01242
+~~ KAYNAK FARKLARI (benzer → bu): “bir” → “”
+~~ MEVCUT ÇEVİRİSİ: まさにこのたとえのように、無始無終の王者の、無数の軍勢のための壮麗な兵営であるこの世界へ、そして、無始なる、崇拝される御方の、整然たるマスジドであるこの万有へ、野蛮そのものである、否認を伴う自然の思想を抱いた一人の否認者が入ってくる。彼は、かの無始の王者の叡智から来る、万有の諸秩序の目に見えぬ諸法則を、それぞれ一つの物質的な物体であると思い込み、また、主性の王権の、観念の上に成り立つ諸法則と、かの無始なる、崇拝される御方の、創造における最大のシャリーアの、目に見えず、ただ知のうちにのみ存在する諸々の定めと諸原則とを、それぞれ一つの外界の存在物であり、物質的な一つの物体であると思い描く。そして、アッラーの御力に代えて、アッラーの知と御言葉とから来る、ただ知のうちにのみ存在するそれらの法則を据え、存在を与える働きをその手に委ね、さらにはそれらに「自然」という名をつける。また、主の御力の一つの顕れにすぎない力（クッワ）を、みずから能力を有するもの、独立した一個の全能者であるとみなす。これは、たとえの中の野蛮人よりも、千倍も低劣な野蛮である！
+
+== 70 (tekrar; ÇEVRİLMEYECEK) Elhasıl:
+   → 要するに
+
+== 71 (tekrar; ÇEVRİLMEYECEK) Tabiiyyunların, mevhum ve hakikatsız tabiat dedikleri şey, olsa olsa ve hakikat-ı hariciye sahibi ise; ancak bir san'at olabilir, Sâni' olamaz. Bir nakıştır, Na…
+   → 自然主義者たちの言う、空想の産物で実体のない「自然」なるものは、せいぜいのところ、もしそれが外界における実在を有するとしても、匠の技による一つの作品であり得るのみで、造り主ではあり得ない。それは一つの彩りの模様であって、彩りの匠ではあり得な…
+
+== (… arada 26 tekrar birimi daha …)
+
+== 98 (tekrar; ÇEVRİLMEYECEK) Hem o târik-üs salât, kendi kendine mâlik olmadığı için, kendi mâlikinin bir abdi olan kendi nefsine zulmeder. Onun mâliki, o abdinin hakkını, onun nefs-i emmar…
+   → また、礼拝を捨てるその者は、自分自身の所有者ではないがゆえに、自らの所有者のしもべの一人である、自分自身のナフス（自我）に対して不正を働く。その所有者なる御方は、そのしもべの権利を、彼の、悪を命ずるナフス（ナフス・アンマーラ）から取り返すた…
+
+== 99 (tekrar; ÇEVRİLMEYECEK) Elhasıl:
+   → 要するに
+
+@@ 100
+İbadeti terkeden, hem kendi ⟦P38⟧ nefsine zulmeder; -nefsi ise, Cenab-ı Hakk'ın abdi ve memluküdür- hem kâinatın hukuk-u kemalâtına karşı bir tecavüz, bir zulümdür. Evet nasılki küfür, mevcudata karşı bir tahkirdir; terk-i ibadet dahi, kâinatın kemalâtını bir inkârdır. Hem hikmet-i İlahiyeye karşı bir tecavüz olduğundan, dehşetli tehdide, şiddetli cezaya müstehak olur.
+~~ BENZER lemalar:01270
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ benzer metinde ortak kısım: “İbadeti terkeden, hem kendi nefsine … tehdide, şiddetli cezaya müstehak olur.”
+~~ MEVCUT ÇEVİRİSİ: 要するに、崇拝行為を捨てる者は、自分のナフスに対して不正を働く――そのナフスとは、至高なるアッラーのしもべであり、かれの所有に帰するものである――。それとともに、⟦P191⟧その行いは、万有の諸々の完成の権利に対する一つの侵害であり、一つの不正である。まことに、不信仰が存在物に対する一つの侮辱であるように、崇拝行為を捨てることもまた、万有の諸々の完成に対する一つの否定である。さらに、アッラーの叡智に対する一つの侵害でもあるがゆえに、恐るべき威嚇と厳しい罰とに値するものとなる。
+
+== 101 (tekrar; ÇEVRİLMEYECEK) İşte bu istihkakı ve mezkûr hakikatı ifade etmek için, Kur'an-ı Mu'ciz-ül Beyan mu'cizane bir surette o şiddetli tarz-ı ifadeyi ihtiyar ederek, tam tamına hakik…
+   → まさに、罰に値するというこのことと、先に述べた真理とを言い表すために、奇跡の語りなるクルアーンは、奇跡的なかたちでその激しい表現の仕方を選び、修辞の妙（バラーガ）の真髄である「状況の要請に合致すること」に、寸分たがわず適合しているのである。
+
+== 102 (tekrar; ÇEVRİLMEYECEK) İkinci Sual:
+   → 第二の問：
+
+== (… arada 24 tekrar birimi daha …)
+
+== 127 (tekrar; ÇEVRİLMEYECEK) اَلْحَمْدُ لِلّٰهِ عَلٰى د۪ينِ اْلاِسْلَامِ وَ كَمَالِ اْلا۪يمَانِ 
+   → اَلْحَمْدُ لِلّٰهِ عَلٰى د۪ينِ اْلاِسْلَامِ وَ كَمَالِ اْلا۪يمَانِ［イスラームの教えと、信仰の完全さとのゆえに、称讃はアッラーに属す］
+
+== 128 (tekrar; ÇEVRİLMEYECEK) سُبْحَانَكَ لَا عِلْمَ لَنَٓا اِلَّا مَا عَلَّمْتَنَٓا اِنَّكَ اَنْتَ الْعَل۪يمُ الْحَك۪يمُ 
+   → سُبْحَانَكَ لَا عِلْمَ لَنَٓا اِلَّا مَا عَلَّمْتَنَٓا اِنَّكَ اَنْتَ الْعَل۪يمُ الْحَك۪يمُ［「あなたに讃えあれ。あなたがわれらに教え給うたもののほか…
+
+## Sonraki bağlam (çevrilmeyecek)
+

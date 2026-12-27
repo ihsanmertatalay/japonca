@@ -1,0 +1,578 @@
+# PARÇA hanimreh_001 — Hanımlar Rehberi (sayfa 4–122)
+
+## Terimler (bu parçada geçenler; bağlayıcı)
+cenab i hak → 至高なるアッラー  ※Cenab-ı Hak(k)
+sani i hakim → 英明なる造り主
+sani → 造り主  ※Sâni' (masnu' = 御作品, san'at = 匠の技・御業)
+halik → 創造主
+rezzak i hakiki → 真に糧を授け給う御方
+rezzak → 糧を授け給う御方（ラッザーク）
+kerim → 寛大なる御方  ※Kur'an-ı Kerim'de 尊き
+samed → サマドなる御方  ※万物が必要として求め、自らは何ものも必要とされない御方。bir bölümde ilk geçişte bu açıklama
+mahbub → 愛される者  ※Mahbub-u Hakikî: 真に愛さるべき御方
+esma i ilahiye → アッラーの御名
+cilve → 顕れ
+hikmet i ilahiye → アッラーの叡智
+hikmet → 叡智  ※felsefe/tabiî ilim manasında 哲学・学問; "hikmet-i beşeriye" 人間の哲学
+rahmet → 慈悲
+sefkat → 慈愛
+merhamet → 憐れみ
+kuran i hakim → 英知に満ちたクルアーン
+ayet → 御言葉（アーヤ）  ※Kur'an âyeti; kevnî delil manasında 徴; sayı verirken 節
+ayat → 御言葉・徴
+sure → 章  ※sure adı §7
+tefsir → 解釈（タフスィール）  ※eser için 注釈書
+hadis i serif → 尊きハディース
+hadis → ハディース
+seriat → シャリーア（聖法）
+farz → 義務（ファルド）  ※farz-ı kifaye 連帯義務, farz-ı ayn 個人義務
+vacib → 必須（ワージブ）  ※kelâm/felsefede 必然（的存在）
+namaz → 礼拝
+oruc → 断食
+dua → 祈願  ※du'a
+tesbih → 讃美（タスビーフ）  ※alet ise 数珠
+fikir → 思索・考え
+sukur → 感謝
+ubudiyet → しもべとしての務め（ウブーディーヤ）
+iman → 信仰（イーマーン）  ※parantez yalnız ilk geçişte
+hakaik i imaniye → 信仰の諸真理
+hakikat → 真理  ※bir şeyin iç yüzü manasında 真実相・実相
+hakaik → 諸真理
+kufur → 不信仰
+dalalet → 迷誤
+ehl i dalalet → 迷誤の徒
+zindik → 隠れたる背教者（ズィンディーク）
+dinsiz → 無宗教の  ※dinsizlik 無宗教
+berzah → 中間界（バルザフ）
+kabir → 墓
+ahiret → 来世
+hayat i dunyeviye → 現世の生
+hayat i ictimaiye → 社会生活
+cennet → 楽園  ※cennet-i a'lâ 至高の楽園, Firdevs フィルダウス
+ecel → 定められた寿命（アジャル）
+ecnebi → 外国の
+alem i gayb → 不可視界
+gayb → 不可視（ガイブ）  ※gaybî 不可視界よりの
+dunya → 現世  ※yerküre/âlem manasında 世界
+beka → 永続
+zeval → 衰滅
+ebedi → 永遠の
+mevcudat → 存在物
+mahlukat → 被造物
+masnuat → 御作品  ※masnu' 御作品
+alem → 世界
+esbab → 諸原因  ※sebeb 原因
+tabiat → 自然
+tesaduf → 偶然
+mana yi harfi → 他を指し示す意味（文字的意味）
+mana yi ismi → 自らを示す意味（名詞的意味）
+yakin → 確信  ※mekân/zaman yakınlığına dikkat
+ahirzaman → 終末の世
+nefis → ナフス（自我）  ※bölümde ilk geçişten sonra ナフス; "nefsinde/nefs-i emirde" gibi deyimlere dikkat
+kalb → 心  ※organ ise 心臓
+ruh → 魂  ※霊魂; "Ruh-ul Kudüs" 聖なる霊
+akil → 理性
+fitrat → 天性（フィトラ）  ※yaratılış manasında 創造
+hiss i kabl el vuku → 予感
+nokta i istinad → 拠り所
+nokta i istimdad → 助けを求める源
+ihlas → 至誠（イフラース）
+muhabbet → 愛
+adavet → 敵意
+bela → 試練・災い
+kanaat → 足るを知ること  ※kanaat-ı kat'iye ise 確信
+rizk → 糧（リズク）
+gunah → 罪
+nev i beser → 人類
+ehl i iman → 信仰の徒
+ehl i islam → イスラームの民
+risale i nur → 『リサーレイ・ヌール』  ※kitap külliyatı; 『』ile
+nurlar → 『ヌール』の諸書  ※Risale-i Nur kasdediliyorsa; değilse 光
+nurcu → ヌールジュ（ヌールの学徒）  ※Nurculuk ヌールジュ運動, 用法に注意
+nur talebe → ヌールの学徒
+risale → 論考
+soz → 言葉  ※Yirminci Söz: 第二十の言葉
+mektubat → 『書簡集』  ※mektubat-ı Samedaniye ise サマドなる御方の書簡
+mektub → 書簡  ※Yirminci Mektub: 第二十の書簡; sıradan mektup: 手紙
+hanimlar rehberi → 『婦人の導き』
+ihtiyarlar risalesi → 『老者の論考』
+munazarat → 『対論』
+hizmet → 奉仕
+imam i gazali → ガザーリー  ※İmam-ı: イマーム・ガザーリー
+adem → アーダム  ※aleyhisselâm; "adem" (yokluk) ise 無
+emirdag → エミルダー
+sam → ダマスカス
+turk → トルコ人
+hurriyet → 自由  ※Hürriyetin ilanı/devri: 立憲自由（1908年）
+medeniyet → 文明
+semavat → 諸天
+hakim → 英明なる御方（ハキーム）  ※Hakîm (hikmet sahibi); Hâkim (hükmeden) ise 統治者・裁定者; mahkeme hâkimi 裁判官; felsefeci "hakîm/hükema" 哲人
+hak → 真理・権利・正当  ※bağlama göre; ihkak-ı hak 権利の実現
+adem i → 〜の無・〜しないこと  ※adem-i kabul 受け入れないこと, kabul-ü adem 無を肯定すること
+bereket → 祝福（バラカ）
+zevk → 内なる味わい（ザウク）  ※manevî
+tercuman → 代弁者  ※mecazî
+ziya → 光輝  ※nur'dan ayrı
+su i ihtiyar → 誤った選択
+malik → 所有し給う御方（マーリク）  ※ism-i İlahî
+terbiye i islamiye → イスラームの教育
+mahrem → 婚姻の禁じられた近親者（マフラム）  ※akraba
+ihtira → 無からの創出（イフティラー）
+rica → 希望  ※İhtiyarlar Risalesi bölümü
+beddua → 災いあれとの祈願
+ihyau ulumid din → 『宗教諸学の再興』
+muvazene → 均衡
+misafirhane i dunya → 現世という客舎
+feraiz → 義務（ファルド）とされたこと
+mevcud → 存在し給う御方（マウジュード）  ※isim
+ehven us ser → より小さな悪
+refika i hayat → 人生の伴侶
+tasdik → 真実と認めること（タスディーク）  ※tasavvur mukabili
+riza → 満悦（リダー）  ※makam
+munasebet → 結びつき  ※kelimeler/harfler arası
+tasavvur → 表象（タサウウル）  ※ilim mertebesi
+bolsevizm → ボルシェヴィズム
+nokta → 『ヌクタ（点）』  ※risale adı
+iltifat → 転換（イルティファート）  ※belâgatta gaybetten hitaba geçiş
+mefhum u muhalif → 反対の含意
+meyelan → 傾き（マイラーン）
+suret → 様相  ※Onuncu Söz'deki On İki Suret
+tahayyul → 想像
+ihya → 生かすこと（生命を与えること）  ※hayat vermek
+hasene → 善（ハサナ）  ※sevab birimi
+medar → 根拠  ※Birinci Medar
+hale → ハレー彗星  ※kuyruklu yıldız
+mefhum u muvafik → 言葉に沿う含意
+istiyak → 慕情
+itikad → 信条（イウティカード）  ※ilim mertebesi
+nazar → まなざし（ナザル）
+rehber → 『青年の導き』  ※Gençlik Rehberi
+misafirhane → 客舎
+delalet → 証し  ※remiz ve işaretten kuvvetli derece
+haber → 述語（ハバル）  ※nahiv
+dar i ahiret → 来世の館
+nafi → 益を授け給う御方（ナーフィウ）  ※ism-i İlahî
+esas → 事件番号  ※numarası
+tokat → 平手打ち  ※manevî
+salih → サーリフ  ※A.S.
+tahakkum → 力ずくの支配
+zaif → 弱い（ダイーフ）  ※hadis
+tesbihat → 讃美の唱念（タスビーハート）  ※namaz sonrası
+batin → 内に隠れたる御方  ※isim
+seciye → 品性
+mason → フリーメイソン
+hayr i mahz → 純粋なる善
+masumlar → 罪なき子ら  ※çocuk şakirdler
+sefaat → 執り成し（シャファーア）
+fayton → 幌馬車
+kars → カルス
+evvel → 最初の御方（アウワル）  ※ism-i İlahî
+mukaddeme → 前提  ※Muhakemat'taki on iki mukaddeme
+mevkif → 階
+
+## Önceki bağlam (çevrilmeyecek)
+
+
+## BİRİMLER
+
+== 1 (tekrar; ÇEVRİLMEYECEK) Risale-i Nur Külliyatından
+   → 『リサーレイ・ヌール』全集より
+
+@@ 2 [başlık]
+HANIMLAR REHBERİ
+
+== 3 (tekrar; ÇEVRİLMEYECEK) Müellifi
+   → 著者
+
+== 4 (tekrar; ÇEVRİLMEYECEK) Bedîüzzaman Said Nursi
+   → ベディウッザマン・サイード・ヌルスィー
+
+== (… arada 27 tekrar birimi daha …)
+
+== 44 (tekrar; ÇEVRİLMEYECEK) [Mahremdir. Şimdilik Medreset-üz Zehra erkânlarına mahsustur.]
+   → ［内密である。さしあたり、メドレセトゥッ・ゼフラーの柱石たちに限る。］
+
+== 45 (tekrar; ÇEVRİLMEYECEK) (İhtiyar kadınlara ehemmiyetli bir müjde ve bekâr ve mücerred kalmak isteyen genç kızlara bir ihtar)
+   → （年老いた女性たちへの重要な吉報と、未婚のまま、独り身でいることを望む若い娘たちへの一つの注意）
+
+@@ 46
+Hadîs-i şerifte ⟦A1: عَلَيْكُمْ بِد۪ينِ الْعَجَائِزِ⟧ [Meali: "Âhirzamanda, ihtiyare kadınların samimî dinlerine ve kuvvetli itikadlarına tâbi' olunuz." İmam-i Gazâli, İhyâu Ulûmi'd-Dîn, 3:75.] gösteriyor ki; âhirzamanda kuvvetli iman, ihtiyar kadınlarda bulunur ki "Dindar ihtiyar kadınların dinine tâbi' olunuz." diye hadîs ferman etmiş. Hem Risale-i Nur'un dört esasından bir esası şefkat olduğundan ve kadınlar şefkat kahramanı bulunmasından, hattâ en korkağı da kahramancasına ruhunu yavrusuna feda eder.
+~~ BENZER emirdag2:00407
+~~ KAYNAK FARKLARI (benzer → bu): “hadîs-i şerif” → “hadîs”; “şefkattir” → “şefkat olduğundan”
+~~ benzer metinde ortak kısım: “Hadîs-i şerifte ⟨Arapça⟩ gösteriyor ki; … kahramancasına ruhunu yavrusuna feda eder.”
+~~ MEVCUT ÇEVİRİSİ (yalnız ilgili bölge; %KOPYA tam metni getirir): 尊きハディースにある⟨Arapça⟩［「老いた女たちの信仰のあり方に従え」（イマーム・ガザーリー『宗教諸学の再興』3:75）］は、終末の世において、強い信仰（イーマーン）が、老いた女性たちのうちに見いだされることを示している。それゆえに、尊きハディースは、「信心深い老女たちの、宗教の守り方に従え」と命じられたのである。また、『リサーレイ・ヌール』の四つの原則の一つは慈愛であり、女性は慈愛の英雄であるから、最も臆病な者でさえ、英雄のごとく、わが子のためにその命を捧げる。そして、この時代に、かの貴い母たちと姉妹たちとは、ある大きな出来事に直面している。
+
+@@ 47
+Bu zamanda o kıymetdar vâlideler ve hemşireler, büyük bir hâdise ile karşılaşıyorlar. Mahremce ve ifşası münasib olmayan bir hakikat-ı fıtriyesini Nur şakirdlerinden mücerred kalmak isteyen veya mecbur olan kızlar kısmına beyan etmek lâzım geldi diye ruhuma ihtar edildi. Ben de derim ki:
+~~ BENZER emirdag2:00407
+~~ KAYNAK FARKLARI (benzer → bu): “kalan” → “olan”; “gelir” → “geldi”
+~~ benzer metinde ortak kısım: “bu zamanda o kıymetdar vâlideler … edildi. Ben de derim ki:”
+~~ MEVCUT ÇEVİRİSİ (yalnız ilgili bölge; %KOPYA tam metni getirir): それゆえに、尊きハディースは、「信心深い老女たちの、宗教の守り方に従え」と命じられたのである。また、『リサーレイ・ヌール』の四つの原則の一つは慈愛であり、女性は慈愛の英雄であるから、最も臆病な者でさえ、英雄のごとく、わが子のためにその命を捧げる。そして、この時代に、かの貴い母たちと姉妹たちとは、ある大きな出来事に直面している。内密の、公にするのがふさわしくない、女性の天性に関わる一つの真理を、⟦P49⟧ヌールの学徒のうち、独り身でいることを望む、あるいはそうせざるをえない娘たちに説き明かす必要があると、わが魂に注意が与えられた。そこで、私は言う。
+
+@@ 48
+Kızlarım, hemşirelerim! Bu zaman, eski zamana benzemiyor. Terbiye-i İslâmiye yerine terbiye-i medeniye yarım asra yakın hayat-ı içtimaiyemize yerleştiği için, bir erkek bir kadını ebedî bir refika-i hayat ve saadet-i hayat-ı dünyeviyeye medar ve sair günahlardan kendini muhafaza etmek için almak lâzım gelirken; o bîçare zaîfeyi daimî tahakküm altında, yalnız dünyevî gençliğinde sever. Ona verdiği rahatın bazan on misli onu zahmetlere sokar. Eğer şer'an küfüvv tabir edilen birbirine denk olmazsa, hukuk-u şer'iye nazara alınmadığından hayatı daima azab içinde geçer. Kıskançlık da müdahale ederse daha berbad olur. İşte bu izdivaca sevk eden üç sebeb var:
+~~ BENZER emirdag2:00408
+~~ KAYNAK FARKLARI (benzer → bu): “daim” → “daimî”; “muvakkat” → “”; “bazı” → “bazan”
+~~ MEVCUT ÇEVİRİSİ: わが娘たちよ、姉妹たちよ！　この時代は、昔の時代とは違う。イスラームの教育に代わって、文明の教育が、半世紀近くにわたってわれらの社会生活に根を下ろしたために、本来ならば、男が一人の女を娶るのは、永遠の人生の伴侶とし、現世の生の幸福のよりどころとし、またさまざまな罪から自らを守るためであるべきなのに、男は、その哀れなか弱い者を、絶えず力ずくの支配のもとに置き、ただ現世の、束の間の若さのあいだだけ愛する。そして、彼女に与える安楽の、時には十倍もの苦労に、彼女を追い込む。もし、シャリーアにおいて「クフウ」と呼ばれる、互いに釣り合う間柄でないならば、シャリーアの定める権利が顧みられないために、その人生は、絶えず苦しみのうちに過ぎる。そこに嫉妬まで割り込んでくれば、いっそう惨めなものとなる。さて、このような結婚へと駆り立てる原因が、三つある。
+
+== 49 (tekrar; ÇEVRİLMEYECEK) Birincisi:
+   → 第一は、
+
+@@ 50
+Tenasülün devamı için, hikmet-i İlahiye o fıtrî hizmete bir ücret olarak bir fıtrî meyil ve şevk vermiş. Halbuki erkekte o zevk on dakikalık bir lezzet verse de, eğer meşru ise, bir saat meşakkat çekebilir. Fakat kadın, on dakikalık o zevk için on ay çocuğu kendi vücudunda zahmetini çekmekle on sene çocuğun hayatına yardım ile meşakkat çeker. Demek o on dakikalık fıtrî meyl, bu uzun meşakkatlere sevk ettiği ⟦P20⟧ için ehemmiyeti kalmaz. His ve nefis, onunla onu izdivaca tahrik etmemeli.
+~~ BENZER emirdag2:00410
+~~ KAYNAK FARKLARI (benzer → bu): “İlahiyece” → “İlahiye”; “” → “erkekte”; “dakikada” → “dakikalık”; “erkek” → “”; “yardımla” → “yardım ile”
+~~ MEVCUT ÇEVİRİSİ: 子孫が絶えることなく続くために、アッラーの叡智は、その天性の務めへの一つの報酬として、天性の傾きと意欲とを与え給うた。ところが、その楽しみは、十分ほどのあいだ一つの快楽を与えるにしても、それが合法なものであるならば、男は、一時間ほどの苦労を負えばすむ。しかし女は、十分ほどのその楽しみのために、十か月のあいだ、自分の体のうちに子を宿す苦労を負い、そのうえ十年のあいだ、子の命を支えることによって苦労を負う。してみれば、その十分ほどの天性の傾きは、これほど長い苦労へと追いやるのであるから、もはや重んずるに足りない。感情とナフス（自我）とが、それによって彼女を結婚へとかき立ててはならない。
+
+== 51 (tekrar; ÇEVRİLMEYECEK) İkincisi:
+   → 第二は、
+
+@@ 52
+Fıtraten kadın, za'fı için maişet noktasında bir yardımcıya muhtaçtır. Bu ihtiyaç için şimdiki terbiye-i İslâmiye dersi almayan, serseriliğe, tahakküme alışanlardan o küçük bir iaşesi hatırı için tahakkümleri altına girip riyakârane kocasının rızasını tahsil etmek yolunda hayat-ı dünyeviye ve uhreviyesinin medarı olan ubudiyeti ve ahlâkını bozmak bedeline, köy kadınları gibi kendi nafakasını kendi çalışması ile kazanmak, on defa daha kolaydır. Rezzak-ı Hakikî çocukların rızkını sütle verdiği gibi, onların da rızkını o Hâlık-ı Kerim veriyor. O rızık hatırı için namazsız ve ahlâkını kaybetmiş bir zevc aramak, riyakârane çalışıp tahakkümü altına girmek; elbette Nur talebesinin kârı değil.
+~~ BENZER emirdag2:00412
+~~ KAYNAK FARKLARI (benzer → bu): “O” → “Bu”; “İslâmiyeden ders” → “İslâmiye dersi”; “tahakkümler” → “tahakkümleri”; “ubudiyetini” → “ubudiyeti”; “çalışmasıyla” → “çalışması ile”; “süt ile” → “sütle”; “Rahîm” → “Kerim”; “zevci” → “zevc”
+~~ MEVCUT ÇEVİRİSİ: 女は、その天性からして、か弱さのゆえに、生計の面で一人の助け手を必要とする。しかし、その必要のために、今日、イスラームの教育の教えを受けず、無頼と力ずくの支配とに慣れた者たちから、わずかな生活の世話を受けようとして、その横暴な支配のもとに入り、偽善的なふるまいで夫の機嫌を得ようとするうちに、現世と来世の生のよりどころである、しもべとしての務め（ウブーディーヤ）と品性とを損なうよりは、村の女たちのように、自分の生活の糧を自分の働きによって得るほうが、十倍もたやすい。真に糧を授け給う御方は、子供たちの糧（リズク）を乳によって与え給うのであり、それと同じく、彼女たちの糧をもまた、かの慈愛深き創造主が与え給うのである。その糧のために、礼拝もせず、品性を失った夫を探し求め、偽善的に努めて、その力ずくの支配のもとに入ることは、断じて、ヌールの学徒のなすべきことではない。
+
+== 53 (tekrar; ÇEVRİLMEYECEK) Üçüncüsü:
+   → 第三は、
+
+@@ 54
+Kadınlığın fıtratında çocuk okşamak ve sevmek meyelanı var. Ve bir evlâdının dünyada ona hizmeti ve âhirette de şefaati ve vâlidesi öldükten sonra ona hasenatı ile yardımı, o meyl-i fıtrîyi kuvvetlendirip evlendirmeye sevketmiş. Halbuki şimdi terbiye-i İslâmiye yerine giren terbiye-i medeniye ⟦P21⟧ ile on taneden bir-iki hakikî evlâd, kendi vâlidesinin şefkatine mukabil fedakârane hizmet ve dindarane dualarıyla ve hasenatlarıyla vâlidesinin defter-i a'maline haseneler yazdırmak ve âhirette de sâlih ise vâlidesine şefaat etmek ihtimaline mukabil, ondan sekizi o haleti göstermediğinden; bu fıtrî meyl ve nefsanî şevk ile o bîçare zaîfeler böyle ağır bir hayata kat'î mecbur olmadan girmemek gerektir.
+~~ BENZER emirdag2:00414
+~~ KAYNAK FARKLARI (benzer → bu): “” → “giren”; “” → “de”
+~~ benzer metinde ortak kısım: “Kadınlığın fıtratında çocuk okşamak ve … kat'î mecbur olmadan girmemek gerektir.”
+~~ MEVCUT ÇEVİRİSİ: 女性の天性には、子供を撫で、いとおしみたいという傾きがある。そして、わが子が、現世では自分に仕え、来世では執り成しをし、母が死んだのちには、その善き行いによって助けとなるということが、その天性の傾きを強め、結婚へと向かわせてきた。ところが今は、イスラームの教育に代わる文明の教育のために、十人のうち一人か二人の真の子は、母の慈愛に応えて献身的に仕え、⟦P50⟧信心深い祈願と善き行いとによって、母の行いの記録簿に善を書き込ませ、来世においても、もし正しき者であれば、母のために執り成しをする見込みがあるのに対して、残る八人は、そのような姿を示さない。それゆえ、かの哀れなか弱い者たちは、この天性の傾きと、ナフスから来る意欲とによって、どうしてもやむをえない場合でもないのに、このような重い生活に入ってはならないのである。さて、われらが示したこの真理に基づいて、未婚のままでいることを望む、ヌールの学徒である娘たちに、私は言う。
+
+@@ 55
+İşte bu işaret ettiğimiz hakikata binaen, bekâr kalmak isteyen Nur şakirdlerinden olan kızlara derim ki:
+~~ BENZER emirdag2:00414
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ benzer metinde ortak kısım: “İşte bu işaret ettiğimiz hakikata … şakirdlerinden olan kızlara derim ki:”
+~~ MEVCUT ÇEVİRİSİ (yalnız ilgili bölge; %KOPYA tam metni getirir): それゆえ、かの哀れなか弱い者たちは、この天性の傾きと、ナフスから来る意欲とによって、どうしてもやむをえない場合でもないのに、このような重い生活に入ってはならないのである。さて、われらが示したこの真理に基づいて、未婚のままでいることを望む、ヌールの学徒である娘たちに、私は言う。
+
+== 56 (tekrar; ÇEVRİLMEYECEK) Tam muvafık ve dindar ve ahlâklı bir zevc bulmadan kendini açık-saçıklıkla satmasınlar. Eğer bulunmadı; Nur'un bir kısım fedakâr şakirdleri gibi mücerred kalıp …
+   → まことに自分にふさわしく、信心深く、品性ある夫を見いださないうちに、肌もあらわな装いによって、自分を売り渡してはならない。もし見いだせないならば、『ヌール』の一部の献身的な学徒たちのように、独り身を守り、ついに、自分にふさわしく、永遠の友と…
+
+== 57 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+== 58 (tekrar; ÇEVRİLMEYECEK) (Haşiye): Hemşireler ve genç kızlar Tesettür Risalesi'ni okumalıdırlar.
+   → 〔原注：姉妹たちと若い娘たちとは、『ヒジャーブの論考』を読まねばならない。〕
+
+@@ 60 [başlık]
+Genç nurcu kızlara ait mektuba ek
+
+@@ 61
+(Vaktiyle size gönderilen bir mektubdan bir parçadır.)
+
+== 62 (tekrar; ÇEVRİLMEYECEK) Bu şehirde Risale-i Nur'a intisab eden ihtiyar hanımlar sebat ettiklerini ve başkaları gibi sarsılmadıklarını düşündüm. Birden bu hadîs-i şerif ihtar edildi:
+
+== 63 (tekrar; ÇEVRİLMEYECEK) عَلَيْكُمْ بِد۪ينِ الْعَجَائِزِ 
+
+@@ 64
+Yani, âhir zamanda ihtiyar kadınların, fıtraten zaîfe ve hassase ve şefkatli olmalarından herkesten ziyade dindeki teselli ve nura muhtaç oldukları gibi, herkesten ziyade fıtratlarında şefkat cihetiyle, dinde bulduğu nihayetsiz şefkatperverane bir nur-u teselliye ve iltifat ve merhamet ve rahmete ve nokta-i istinada ve nokta-i istimdada ihtiyaçları vardır ve sebat etmek fıtratlarının muktezasıdır. Onun için bu zamanda o hacatı tam yerine getiren Risale-i Nur, herşeyden ziyade onların ruhlarına hoş geliyor ve kalblerine yapışıyor.
+
+== 65 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+@@ 66 [başlık]
+Gayet ehemmiyetli bir hakikata gayet kısa bir işaret
+
+@@ 67
+Bazı ehadîs-i şerife ile işaret var ki; "Âhir zamanda kadınlar taifesinde hakaik-i imaniye ziyade inkişaf edecek. O zamanın dalalet tehlikelerinden bir derece mahfuz kalacaktır." Bir hadîs-i şerif ferman eder ki:
+
+== 68 (tekrar; ÇEVRİLMEYECEK) عَلَيْكُمْ بِد۪ينِ الْعَجَائِزِ 
+
+@@ 69
+Yani "Âhir zamanda ihtiyar kadınların dinlerine iktida ediniz." Demek şefkat kahramanları olan kadınlar, o seciye-i şefkatten çıkan samimiyet ve ihlas ile o zamanın riyakârane dalalet tehlikelerinden kurtulmaya vesile olur. İslâmiyetini muhafaza ederler.
+
+@@ 70
+Hem bir hadîs-i şerif ferman ediyor ki:
+
+@@ 71
+⟦A1: اَبِى الْبَنَاتِ مَرْزُوقٌ⟧
+
+@@ 72
+Yani: "Kızların babasının rızkına bereket düşer."
+
+@@ 73
+Demek kız çocukları âhirzamanda çoğalır. Hem mübarek ve rızıkları bereketli olur. Ben çok zaman evvel bu nevi hadîslerin sırrını bilmiyordum. Cenab-ı Hakk'a şükür ki, ⟦P24⟧ bu âhirde bir derece o sırrı anladım. Gayet kısaca bir işaret edeceğiz:
+
+@@ 74
+Nev'-i beşerde yavrular, sair hayvanlar gibi çabuk kendi kendine mâlik olmadığından, yaşamakta hayvanın iki-üç ay yerine, on sene, belki daha ziyade şefkatli bir himayete muhtaç olduklarından, bu sır için cins-i hayvana muhalif olarak insandaki veledlerine karşı şefkat, bir seciye-i fıtrî olarak devam etmek lâzım gelmiş. Hem iktidarsız yavrulara ve zaîf vâlidelerine tam yardım ve himaye etmek hikmetiyle erkeklerde de haysiyet, namus seciyesi fıtratında dercedilmiş. Bu namusta hâlis ve ücretsiz, mukabelesiz, samimî bir kahramanlık dercedilmiş. Fakat o seciye bazı esbab ile bir derece bozulduğu için, samimî ve hâlis kahramanlık seciyesi ekseriyette zaîflemiş. Fakat kadınlarda o seciye-i fıtriye olan şefkat kahramanlığı bozulmamış. Bu seciye-i fıtrî ehl-i İslâmda, âhirzamanda büyük bir hizmet ve hayat-ı içtimaiyede, İslâmiyet dairesinde bir esas olacağına o gibi hadîs-i şerifler işaret edip remzen haber veriyorlar.
+
+== 75 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+== 77 (tekrar; ÇEVRİLMEYECEK) بِاسْمِه۪ سُبْحَانَهُ وَاِنْ مِنْ شَيْءٍ اِلَّا يُسَبِّحُ بِحَمْدِه۪ 
+   → بِاسْمِهِ سُبْحَانَهُ وَاِنْ مِنْ شَيْءٍ اِلَّا يُسَبِّحُ بِحَمْدِه۪［あらゆる欠如から超絶し給うアッラーの御名によって。「称讃をもってかれを讃美しないものは、何一つとしてな…
+
+== (… arada 13 tekrar birimi daha …)
+
+== 92 (tekrar; ÇEVRİLMEYECEK) Eğer hizmet-i Kur'aniye ve imaniyede yardımcı bir hanım bulsa alır. Hizmetine zarar vermez. Lillahilhamd bu neviden çok Nur talebeleri var, zevceleri onlardan g…
+
+== 94 (tekrar; ÇEVRİLMEYECEK) بِاسْمِه۪ سُبْحَانَهُ 
+   → بِاسْمِهِ سُبْحَانَهُ［あらゆる欠如から超絶し給うアッラーの御名によって］
+
+@@ 95
+(Hanımlar Rehberi'nde iki-üç defa zikredilen ⟦A1: عَلَيْكُمْ بِد۪ينِ الْعَجَائِزِ⟧ [Meali: "Âhirzamanda, ihtiyare kadınların samimî dinlerine ve kuvvetli itikadlarına tâbi' olunuz." İmam-i Gazâli, İhyâu Ulûmi'd-Dîn, 3:75.] hadîs-i şerifinin sırrı münasebetiyle, İhtiyarlar Risalesi'nden yedi "Rica" ona zeyledildi.)
+
+== 96 (tekrar; ÇEVRİLMEYECEK) BİRİNCİ RİCA:
+   → 第一の希望：
+
+== 97 (tekrar; ÇEVRİLMEYECEK) Ey sinn-i kemale gelen muhterem ihtiyar kardeşler ve ihtiyare hemşireler! Ben de sizin gibi ihtiyarım. İhtiyarlık zamanında arasıra bulduğum ricaları ve o rical…
+   → 円熟の齢に達した、敬うべき老いたる兄弟たちよ、老いたる姉妹たちよ！　私もまた、あなた方と同じく老いた身である。老いの日々に折にふれて見いだした数々の希望と、それらの希望のうちにある慰めの光とに、あなた方をもあずからせたいという願いから、わが…
+
+== (… arada 67 tekrar birimi daha …)
+
+== 184 (tekrar; ÇEVRİLMEYECEK) Memleketimiz Avrupa'ya kıyas edilmez. Çünki orada düello gibi çok şiddetli vasıtalarla açık-saçıklık içinde namus bir derece muhafaza edilir. İzzet-i nefis sahi…
+   → われらの国は、ヨーロッパと比べることはできない。なぜなら、かの地では、決闘のようなきわめて激しい手段によって、あらわな装いのうちにあっても、名誉がある程度まで守られるからである。自尊心ある者の妻に汚れた視線を向ける者は、まず自分の首に屍衣を…
+
+== 185 (tekrar; ÇEVRİLMEYECEK) Şehirliler; köylülere, bedevilere bakıp tesettürü kaldıramaz. Çünki köylerde, bedevilerde, derd-i maişet meşgalesiyle ve bedenen çalışmak ve yorulmak münasebeti…
+   → 都市の人々は、村人や遊牧の民を見て、ヒジャーブを廃することはできない。なぜなら、村や遊牧の民においては、生計の苦労に忙しく、体を使って働き、疲れているために、しかも都市の女たちに比べて人目を引くことの少ない、罪のない働き手であり、いくらか粗…
+
+@@ 187
+(Mektubat'tan alınmıştır)
+
+== 188 (tekrar; ÇEVRİLMEYECEK) Yedinci Mektub
+   → 第七の書簡
+
+== 189 (tekrar; ÇEVRİLMEYECEK) بِاسْمِهِ سُبْحَانَهُ وَاِنْ مِنْ شَيْءٍ اِلَّا يُسَبِّحُ بِحَمْدِه۪ 
+   → بِاسْمِهِ سُبْحَانَهُ وَاِنْ مِنْ شَيْءٍ اِلَّا يُسَبِّحُ بِحَمْدِه۪［あらゆる欠如から超絶し給うアッラーの御名によって。「称讃をもってかれを讃美しないものは、何一つとしてな…
+
+== (… arada 10 tekrar birimi daha …)
+
+== 202 (tekrar; ÇEVRİLMEYECEK) اَلْبَاقِى هُوَ الْبَاقِى 
+   → اَلْبَاق۪ى هُوَ الْبَاق۪ى［永続なる御方、ただかれのみが永続し給う］
+
+== 203 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+@@ 205 [başlık]
+(Münazarat namındaki risalenin bir parçasıdır)
+
+@@ 206
+S- Taaddüd-ü zevcat gibi bazı mesaili, bazı ecnebiler serrişte ederek, medeniyet nokta-i nazarında şeriata bazı evham ve şübehatı îrad ediyorlar.
+
+@@ 207
+C- Şimdilik mücmelen bir kaide söyleyeceğim. Tafsilini müstakil bir risale ile beyan etmek fikrindeyim.
+
+@@ 208
+İşte İslâmiyet'in ahkâmı iki kısımdır:
+
+== 209 (tekrar; ÇEVRİLMEYECEK) Birisi:
+   → 第一は、
+
+@@ 210
+Şeriat ona müessistir, bu ise hüsn-ü hakikî ve hayr-ı mahzdır.
+
+== 211 (tekrar; ÇEVRİLMEYECEK) İkincisi:
+   → 第二は、
+
+@@ 212
+Şeriat, muaddildir. Yani gayet vahşi ve gaddar bir suretten çıkarıp, ehven-üş şer ve muaddel ve tabiat-ı beşere tatbiki mümkün ve tamamen hüsn-ü hakikîye geçebilmek için zaman ve zeminden alınmış bir surete ifrağ etmiştir. Çünki tabiat-ı beşerde umumen hükümferma olan bir emri birden ref' etmek, bir tabiat-ı beşeri birden kalbetmek iktiza eder. ⟦P66⟧ Binaenaleyh şeriat vâzı-ı esaret değildir, belki en vahşi suretten böyle tamamen hürriyete yol açacak ve geçebilecek bir surete indirmiştir, ta'dil etmiştir.
+
+@@ 213
+Hem de dörde kadar taaddüd-ü zevcat tabiata, akla, hikmete muvafık olmakla beraber şeriat bir taneden dörde çıkarmamış, belki sekiz-dokuzdan dörde indirmiştir. Bahusus taaddüdde öyle şerait koymuştur ki; ona müraat etmekle hiçbir mazarrata müeddi olmaz. Bazı noktada şer olsa da, ehven-i şerdir. Ehven-i şer ise bir adalet-i izafiyedir.
+
+@@ 215 [başlık]
+(Otuzikinci Söz'ün Üçüncü Mevkıfından)
+
+== 216 (tekrar; ÇEVRİLMEYECEK) İKİNCİ NOKTANIN İKİNCİ MEBHASI
+   → 第二の論点の第二の論題
+
+== 217 (tekrar; ÇEVRİLMEYECEK) Ehl-i dalaletin vekili, tutunacak ve dalaletini ona bina edecek hiçbir şey bulamadığı ve mülzem kaldığı zaman şöyle diyor ki:
+   → 迷誤の徒の代理人は、よりすがるべきものも、己の迷誤をその上に築くべきものも、何一つ見いだせず、論破されて言葉に窮したとき、次のように言う。
+
+== (… arada 7 tekrar birimi daha …)
+
+== 225 (tekrar; ÇEVRİLMEYECEK) Şirk ve dalaletin ve fısk ve sefahetin yolu, insanı nihayet derecede sukut ettiriyor. Hadsiz elemler içinde nihayetsiz ağır bir yükü zaîf ve âciz beline yükleti…
+   → 多神崇拝（シルク）と迷誤との道、背徳と放蕩との道は、人間を、この上ない深みへと転落させる。限りない苦しみのうちに、果てしなく重い荷を、そのか弱く無力な腰に負わせる。なぜなら、人間は、至高なるアッラーを知らず、かれへの委託（タワックル）をなさ…
+
+== 226 (tekrar; ÇEVRİLMEYECEK) Evet şu elîm elemi ve dehşetli manevî azabı hissetmemek için, ehl-i dalalet ibtal-i his nev'inden gaflet sarhoşluğuyla muvakkaten hissetmez. Fakat hissedeceği z…
+
+@@ 228
+Hem şu haldeki insan, merhamet ve şefkate lâyık değildir. Çünki kendi kendine bu dehşetli vaziyeti veriyor. Sekizinci Söz'de kuyuya girmiş iki kardeşin müvazene-i halinde denildiği gibi; nasıl bir adam, güzel bir bahçede, güzel bir ziyafette, güzel ahbablar içinde, nezahetli, tatlı, namuslu, hoş, meşru bir lezzet ve eğlenceye kanaat etmeyip, gayr-ı meşru ve mülevves bir lezzet için çirkin ve necis bir şarabı içse, sarhoş olup kendini kış ortasında, pis bir yerde ve hattâ canavarlar içinde tahayyül etse, titreyip bağırıp çağırsa nasıl merhamete lâyık değil. Çünki ehl-i namus ve mübarek arkadaşlarını canavar tasavvur eder, onlara karşı hakaret eder. Hem ziyafetteki leziz taamları ve temiz kapları mülevves, pis taşlar tasavvur eder, kırmağa başlar. Hem mecliste muhterem kitabları ve manidar mektubları manasız ve âdi nakışlar tasavvur eder, yırtarak ayak altına atar ve hâkeza... Böyle bir şahıs, nasıl merhamete müstehak değildir, belki tokata müstehaktır. ⟦P71⟧ Öyle de: Sû'-i ihtiyarından neş'et eden küfür sarhoşluğuyla ve dalalet divaneliğiyle Sâni'-i Hakîm'in şu misafirhane-i dünyasını, tesadüf ve tabiat oyuncağı olduğunu tevehhüm edip ve cilve-i esma-i İlahiyeyi tazelendiren masnuatın, zamanın geçmesiyle vazifelerinin bittiğinden âlem-i gayba geçmelerini, adem ile i'dam tasavvur ederek ve tesbihat sadâlarını, zeval ve firak-ı ebedî vaveylâsı olduklarını tahayyül ettiğinden ve mektubat-ı Samedaniye olan şu mevcudat sahifelerini, manasız, karmakarışık tasavvur ettiğinden ve âlem-i rahmete yol açan kabir kapısını zulümat-ı adem ağzı tasavvur ettiğinden ve eceli ise, hakikî ahbablara visal daveti olduğu halde, bütün ahbablardan firak nöbeti tasavvur ettiğinden; hem kendini dehşetli bir azab-ı elîmde bırakıyor, hem mevcudatı, hem Cenab-ı Hakk'ın esmasını, hem mektubatını inkâr ve tezyif ve tahkir ettiğinden, merhamete ve şefkate lâyık olmadığı gibi, şiddetli bir azaba da müstehaktır. Hiçbir cihette merhamete lâyık değildir.
+~~ BENZER sozler:03897
+~~ KAYNAK FARKLARI (benzer → bu): “değil,” → “değildir,”
+~~ bu birimde ortak kısım: “Hem şu haldeki insan, merhamet … müstehak değildir, belki tokata müstehaktır.”
+~~ MEVCUT ÇEVİRİSİ: また、このようなありさまの人間は、憐れみと慈愛とに値しない。なぜなら、この恐るべき境遇を、自分で自分に与えているからである。第八の言葉において、井戸に入った二人の兄弟のありさまを比べ合わせたところで述べたように、たとえばある男が、美しい庭園で、見事な宴のさなか、よき友たちに囲まれながら、清らかで、甘美で、品位ある、快い、許された悦びと楽しみとに満足せず、許されざる穢れた悦びのために、醜く不浄な酒を飲んで酔い、自分は真冬に、汚らわしい場所に、それどころか野獣たちのただなかにいるのだと思い込み、震え、叫びわめいたとしよう。その男は、憐れみに値しないであろう。なぜなら、彼は、品位ある、祝福された仲間たちを野獣と思い描き、彼らを侮辱するからである。また、宴席にある美味なる食べ物と清らかな器とを、穢れた汚い石ころと思い描き、打ち砕き始める。また、その集いの席にある、尊ぶべき書物と意味深い書簡とを、意味のない、ありふれた模様と思い描き、引き裂いて足もとに投げ捨てる、等々……。このような者は、憐れみを受けるに値しないばかりか、むしろ平手打ちを受けるに値するのである。
+~~ BENZER sozler:03898
+~~ KAYNAK FARKLARI (benzer → bu): “” → “ise,”
+~~ bu birimde ortak kısım: “Öyle de: Sû'-i ihtiyarından neş'et … Hiçbir cihette merhamete lâyık değildir.”
+~~ MEVCUT ÇEVİRİSİ: それと同じように、この人間は、己の意志の悪用から生じた不信仰の酔いと、迷誤の狂気とによって、英明なる造り主の、この客舎たる現世を、偶然と自然との玩具であると妄想する。また、アッラーの御名の顕れを絶えず新たにしてゆく御作品が、時の移ろいとともにその務めを終え、不可視界へと移ってゆくのを、無に帰せしめる処刑であると思い描き、その讃美（タスビーフ）の響きを、衰滅と永遠の別離とを嘆く悲鳴であると思いなす。また、サマドなる御方（万物が必要として求め、自らは何ものも必要とされない御方）の書簡⟦P634⟧である、この存在物の諸頁を、意味のない、乱雑きわまるものと思い描く。また、慈悲の世界へと道を開く墓の扉を、無の闇の口と思い描く。また、定められた寿命（アジャル）は、真の親しい者たちとの再会への招きであるというのに、これを、すべての親しい者たちとの別離の番と思い描く。かくして彼は、己自身を恐るべき痛ましい責め苦のうちに置くとともに、存在物をも、至高なるアッラーの御名をも、その書簡をも、否認し、貶め、侮辱する。それゆえ、憐れみと慈愛とに値しないばかりか、激しい責め苦にこそ値する。いかなる面からも、憐れみには値しないのである。
+
+== 229 (tekrar; ÇEVRİLMEYECEK) İşte ey bedbaht ehl-i dalalet ve sefahet! Şu dehşetli sukuta karşı ve ezici me'yusiyete ⟦P72⟧ mukabil; hangi tekemmülünüz, hangi fünununuz, hangi kemaliniz, han…
+   → されば、不運なる迷誤と放蕩の徒よ！　この恐るべき転落に対して、この押しつぶすような絶望に対して、おまえたちのいかなる向上が、いかなる学問が、いかなる完成が、いかなる文明が、いかなる進歩が、立ち向かいうるというのか。人間の魂が、この上なく切実…
+
+== 231 (tekrar; ÇEVRİLMEYECEK) Hem dahi, ey bedbaht ehl-i dalalet ve gaflet! "Gayr-ı meşru bir muhabbetin neticesi, merhametsiz azab çekmektir." kaidesi sırrınca, siz, fıtratınızdaki Cenab-ı …
+   → さらにまた、不運なる迷誤と無自覚の徒よ！　「許されざる愛の結末は、無慈悲な責め苦を味わうことである」という法則の秘義によって、おまえたちは、己の天性（フィトラ）のうちにある、至高なるアッラーの御本質と御属性と御名とに向けられるべき愛と知（マ…
+
+== (… arada 10 tekrar birimi daha …)
+
+== 246 (tekrar; ÇEVRİLMEYECEK) Hem der: "Ey insan! Onun esma ve sıfâtına ait istidad-ı muhabbetini, sair bekasız mevcudata verme; faidesiz mahlukata dağıtma. Çünki âsâr ve mahlukat fânidirler…
+   → また言う。「人間よ！　かれの御名と御属性とに属すべき、あなたの愛の素質を、永続することのないほかの存在物に与えるな。益のない被造物に、まき散らすな。なぜなら、作品と被造物とは、はかないものだからである。しかし、それらの作品と御作品とのうちに…
+
+== 247 (tekrar; ÇEVRİLMEYECEK) İşte şu müvazene, ehl-i dalaletle ehl-i imanın hayat ve vazife cihetindeki mahiyetlerine işaret eden ⟦P81⟧ لَقَدْ خَلَقْنَا اْلاِنْسَانَ ف۪ٓى اَحْسَنِ تَقْو۪يمٍ…
+   → さて、この比較については、迷誤の徒と信仰の徒との、生と務めという面における本質を示唆する、لَقَدْ خَلَقْنَا اْلاِنْسَانَ ف۪ٓى اَحْسَنِ تَقْو۪يمٍ ٭ ثُمَّ رَدَدْنَاهُ ا…
+
+@@ 249
+Şu âyet, mefhum-u muvafık ile şöyle ferman ediyor: "Ehl-i dalaletin ölmesiyle, semavat ve zemin, onların üstünde ağlamıyorlar." Ve mefhum-u muhalif ile delalet ediyor ki: "Ehl-i imanın dünyadan gitmesiyle, semavat ve zemin, onların üstünde ağlıyor." Yani: Ehl-i dalalet, madem semavat ve arzın vazifelerini inkâr ediyor. Manalarını bilmiyor. Onların kıymetlerini ıskat ediyor. Sâni'lerini tanımıyor. Onlara karşı bir hakaret, bir adavet ettiğinden elbette semavat ve zemin, onlara ağlamak değil, belki onlara nefrin, yani beddua ederler ve onların gebermesiyle memnun olurlar. Ve mefhum-u muhalif ile ⟦P82⟧ der: "Semavat ve arz, ehl-i imanın ölmesiyle ağlarlar." Zira ehl-i iman ise (çünki) semavat ve arzın vazifelerini bilir. Hakikî hakikatlarını tasdik ediyor. Ve onların ifade ettikleri manaları iman ile anlıyor. "Ne kadar güzel yapılmışlar, ne kadar güzel hizmet ediyorlar." diyor. Ve onlara lâyık kıymeti veriyor ve ihtiram ediyor. Cenab-ı Hak hesabına onlara ve onlar âyine oldukları esmaya muhabbet ediyor. İşte bu sır içindir ki, semavat ve zemin, ağlar gibi ehl-i imanın zevaline mahzun oluyorlar.
+~~ BENZER sozler:03913
+~~ KAYNAK FARKLARI (benzer → bu): “eder,” → “yani beddua ederler ve”
+~~ MEVCUT ÇEVİRİSİ: この御言葉は、言葉に沿う含意によって、こう仰せになっている。「迷誤の徒が死ぬとき、諸天と大地とは、彼らの上に泣きはしない」。そして、反対の含意によって、こう指し示している。「信仰の徒がこの世を去るとき、諸天と大地とは、彼らの上に泣く」。すなわち、迷誤の徒は、諸天と大地との務めを否認し、その意味を知らず、その価値を貶め、その造り主を知らない。それらに対して、侮辱をなし、敵意を抱くのである。それゆえ、当然のこととして、諸天と大地とは、彼らのために泣くどころか、むしろ彼らを呪い、彼らがくたばることを喜ぶ。そして、反対の含意によって、こう言う。「諸天と大地とは、信仰の徒が死ぬとき、泣く」。なぜなら、信仰の徒は、諸天と大地との務めを知り、その真の実相を肯定し、それらが言い表している意味を、信仰によって理解するからである。「なんと美しく造られていることか、なんと美しく奉仕していることか」と言い、それらにふさわしい価値を認め、敬意を払う。至高なるアッラーのために、それらを愛し、それらが鏡となっている御名を愛する。まさにこの秘義のゆえに、諸天と大地とは、泣くかのように、信仰の徒が世を去ることを悲しむのである。
+
+== 250 (tekrar; ÇEVRİLMEYECEK) MÜHİM BİR SUAL:
+   → 重要な問い
+
+== 251 (tekrar; ÇEVRİLMEYECEK) Diyorsunuz ki: "Muhabbet, ihtiyarî değil. Hem ihtiyac-ı fıtrîye binaen, leziz taamları ve meyveleri severim. Peder ve vâlide ve evlâdlarımı severim. Refika-i ha…
+   → あなたがたは言う。「愛は、意志によるものではない。また、私は、天性の必要に基づいて、美味なる食べ物と果実とを愛する。父と母と子どもたちとを愛する。生涯の伴侶を愛する。友と親しい者たちとを愛する。預言者たちと聖者たちとを愛する。自らの生と、若…
+
+== (… arada 14 tekrar birimi daha …)
+
+== 267 (tekrar; ÇEVRİLMEYECEK) Hem baharı; Cenab-ı Hakk'ın nurani esmalarının en latif, güzel nakışlarının sahifesi ve Sâni'-i Hakîm'in antika san'atının en müzeyyen ve şaşaalı bir meşher-i s…
+   → また、春を、至高なるアッラーの光に満ちた御名の、最も精妙で美しい紋様の頁であり、英明なる造り主の、たぐいまれな匠の技の、最も飾り立てられた、絢爛たる展覧の場であるという面から、思索しつつ愛することは、至高なるアッラーの御名を愛することである…
+
+== 268 (tekrar; ÇEVRİLMEYECEK) Hem dünyayı; âhiretin mezraası ve esma-i İlahiyenin âyinesi ve Cenab-ı Hakk'ın mektubatı ve muvakkat bir misafirhanesi cihetinde sevmek, -nefs-i emmare karışmam…
+   → また、現世を、来世の畑であり、アッラーの御名の鏡であり、至高なるアッラーの書簡であり、そのかりそめの客舎であるという面から愛することは――悪を命ずるナフスが混じらないという条件のもとで――至高なるアッラーに属するものとなる。
+
+@@ 269
+Elhasıl: Dünyayı ve ondaki mahlukatı mana-yı harfiyle sev. Mana-yı ismiyle sevme. "Ne kadar güzel yapılmış" de. "Ne kadar güzeldir" deme. Ve kalbin bâtınına, başka muhabbetlerin girmesine meydan verme. Çünki bâtın-ı kalb, âyine-i Samed'dir ve ona mahsustur.
+~~ BENZER sozler:03933
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “Dünyayı ve ondaki mahlukatı mana-yı … âyine-i Samed'dir ve ona mahsustur.”
+~~ MEVCUT ÇEVİRİSİ: 現世と、そこにある被造物とを、他を指し示す意味（文字的意味）において愛せよ。自らを示す意味（名詞的意味）において愛するな。「なんと美しく造られていることか」と言え。「なんと美しいことか」と言うな。そして、心の内奥に、ほかの愛が入り込む余地を与えるな。なぜなら、心の内奥は、サマドなる御方の鏡であり、かれにのみ固有のものだからである。
+
+== 270 (tekrar; ÇEVRİLMEYECEK) اَللّٰهُمَّ ارْزُقْنَا حُبَّكَ وَ حُبَّ مَا يُقَرِّبُنَا اِلَيْكَ  de.
+   → اَللّٰهُمَّ ارْزُقْنَا حُبَّكَ وَ حُبَّ مَا يُقَرِّبُنَا اِلَيْكَ［「アッラーよ！　私たちに、あなたへの愛と、私たちをあなたに近づけるものへの愛とを授け給え」］と言え。
+
+== 271 (tekrar; ÇEVRİLMEYECEK) İşte bütün ta'dad ettiğimiz muhabbetler, eğer bu suretle olsa, hem elemsiz bir lezzet verir, hem bir cihette zevalsiz bir visaldir. Hem muhabbet-i İlahiyeyi ziy…
+   → さて、われわれが数え上げたすべての愛は、もしこのような形であるならば、苦しみのない悦びを与えるとともに、一面において、衰滅することのない結びつきである。また、⟦P641⟧アッラーへの愛を増し加える。また、許された愛である。また、悦びそのもの…
+
+== (… arada 31 tekrar birimi daha …)
+
+== 306 (tekrar; ÇEVRİLMEYECEK) Bahar gibi zînetli meşherlere muhabbet ise: Madem san'at-ı İlahiyeyi seyran itibariyledir. O baharın gitmesiyle, temaşa lezzeti zâil olmaz. Çünki bahar yaldızlı…
+   → 春のように美しく飾られた展示の場への、あなたの愛は、といえば――／それは、⟦P646⟧アッラーの匠の技を観賞するという点からのものであるから、その春が去っても、眺める喜びは消え去らない。なぜなら、春が、金彩を施した手紙のように伝えた意味の数…
+
+== 307 (tekrar; ÇEVRİLMEYECEK) Dünyaya muhabbetin ise: Madem Cenab-ı Hakk'ın namınadır. O vakit dünyanın dehşetli mevcudatı, sana ünsiyetli bir arkadaş hükmüne geçer. Mezraa-i âhiret cihetiyl…
+
+@@ 308
+İşte bazı mahbubların, Kur'anın irşad ettiği surette olduğu vakit, herbirisinden yüzde ancak bir letafetini gösterdik. Kur'anın gösterdiği yolda olmazsa, yüzden bir mazarratına işaret ettik. Şimdi şu mahbublarınŠßÍr-ı bekada, âlem-i âhirette, Kur'an-ı Hakîm'in âyât-ı beyyinatıyla işaret ettiği neticeleri işitmek ve anlamak istersen, işte o çeşit meşru muhabbetlerin dâr-ı âhiretteki neticelerini bir Mukaddeme ve dokuz İşaret"le herbirisinin yüzden bir faidesini icmalen göstereceğiz:
+~~ BENZER sozler:03977
+~~ KAYNAK FARKLARI (benzer → bu): “mahbubların dâr-ı” → “mahbublarınŠßÍr-ı”; “” → “herbirisinin”
+~~ MEVCUT ÇEVİRİSİ: さて、愛されるもののいくつかについて、その愛がクルアーンの導き示すとおりのものである場合の、それぞれの麗しさを、百のうちただ一つだけ示した。クルアーンの示す道によらない場合については、百のうち一つの害を指し示した。いま、これらの愛されるものが、永続の館、来世の世界において結ぶ、英知に満ちたクルアーンがその明白なる御言葉によって指し示している結果を聞き、理解したいと望むなら、そのような正当な愛の数々が来世の館において結ぶ結果を、一つの序論と九つの「示唆」とをもって、百のうち一つの益だけ、概略的に示すこととしよう。
+
+== 309 (tekrar; ÇEVRİLMEYECEK) MUKADDİME:
+   → 序論
+
+== 310 (tekrar; ÇEVRİLMEYECEK) Cenab-ı Hak celil uluhiyetiyle, cemil rahmetiyle, kebir rububiyetiyle, kerim re'fetiyle, azîm kudretiyle, latif hikmetiyle, şu küçük insanın vücudunu bu kadar h…
+   → 至高なるアッラーは、その威厳に満ちた神性（ウルーヒーヤ）と、その美しき慈悲と、その偉大なる主性（ルブービーヤ）と、その寛大なる情けと、その壮大なる御力と、その精妙なる叡智とをもって、この小さな人間の身体を、これほど多くの感覚と感情、これほど…
+
+== (… arada 41 tekrar birimi daha …)
+
+== 363 (tekrar; ÇEVRİLMEYECEK) Vefat eden çocuk, bir Hâlık-ı Rahîm'in mahluku, memlukü, abdi ve bütün heyetiyle onun masnu'u ve ona ait olarak ebeveyninin bir arkadaşı idi ki; muvakkaten ebev…
+   → 亡くなった子供は、慈愛深き創造主の被造物であり、所有物であり、しもべであり、その全身をもってかれの御作品であり、かれに属する者として、父母の仲間だったのであって、一時、父母の監督に委ねられたのである。かれは、父と母をその子に仕える者となさっ…
+
+== 364 (tekrar; ÇEVRİLMEYECEK) Dördüncü Nokta:
+   → 第四の論点
+
+@@ 365
+Eğer dünya ebedî olsaydı, insan içinde ebedî kalsaydı ve firak ebedî olsaydı; elîmane teessürat ve me'yusane teellümatın bir manası olurdu. Fakat madem dünya bir misafirhanedir; vefat eden çocuk nereye gitmişse, siz de biz de oraya gideceğiz. Ve hem bu vefat yalnız ona mahsus değil, umumî bir caddedir. Hem madem müfarakat dahi ebedî değil; ileride hem ⟦P116⟧ berzahta, hem Cennet'te görüşülecektir.
+~~ BENZER mektubat:00598
+~~ KAYNAK FARKLARI (benzer → bu): “” → “yalnız”
+~~ MEVCUT ÇEVİRİSİ: もし現世が永遠のものであり、人間がその中で永遠にとどまり、別離が永遠のものであったなら、痛ましい悲しみにも、絶望的な苦悩にも、何らかの意味があったであろう。しかし、現世が一つの宿である以上、亡くなった子供がどこへ行ったのであれ、あなたがたもわれわれも、そこへ行くのである。しかも、この死はその子だけのものではなく、万人の通る大路である。また、別離も永遠ではない以上、やがて、中間界（バルザフ）においても、楽園においても、相まみえるのである。
+
+== 366 (tekrar; ÇEVRİLMEYECEK) اَلْحُكْمُ لِلّٰهِ  demeli.. O verdi, O aldı. "Elhamdülillahi alâküllihal" sabır ile şükretmeli.
+   → اَلْحُكْمُ لِلّٰهِ［「裁定はアッラーに属す」（ガーフィル章40:12）］と言うべきである。かれが与え給い、かれが召し給うた。「アルハムドゥリッラーヒ・アラ・クッリ・ハール（いかなる有様においても、称讃はアッラーに属す）」と…
+
+== 367 (tekrar; ÇEVRİLMEYECEK) Beşinci Nokta:
+   → 第五の論点：
+
+== (… arada 3 tekrar birimi daha …)
+
+== 371 (tekrar; ÇEVRİLMEYECEK) اَلْبَاقِى هُوَ الْبَاقِى 
+   → اَلْبَاق۪ى هُوَ الْبَاق۪ى［永続なる御方、ただかれのみが永続し給う］
+
+== 372 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+@@ 374
+(Keza, çocuk vefatıyla münasebetdar bir mektub parçası)
+
+== 375 (tekrar; ÇEVRİLMEYECEK) بِاسْمِه۪ سُبْحَانَهُ 
+   → بِاسْمِهِ سُبْحَانَهُ［あらゆる欠如から超絶し給うアッラーの御名によって］
+
+@@ 376
+"Çocuk Ta'ziyenamesi" isimli risaledeki ⟦A1: يَطوُفُ عَلَيْهِمْ وِلْدَانٌ مُخَلَّدُونَ⟧ [Meali: "Etraflarında ebediyen yaşlanmayacak çocuklar dolaşır." Vâkıa Sûresi, 56:17.] âyetine dair, bir kısım eski tefsirler demişler ki: "Cennet'te çocuktan gayet ihtiyara kadar herkes otuzüç yaşında olacak." Bunun hakikatı, Allahu a'lem şu olacak; sarih âyet ⟦A2: وِلْدَانٌ⟧ [Meali: Çocuklar.] tabiri ile ifade ediyor ki: Feraiz-i şer'iyeyi yapmaya mecbur olmayan ve mesnuniyet cihetiyle de yapmayan ve kabl-el büluğ vefat eden çocuklar, Cennet'e lâyık ve sevimli çocuk olarak kalacaklar. Fakat yedi yaşına gelen çocukları, namaz gibi farzlara peder ve vâlideleri onları alıştırmak için teşvikkârane emretmek ⟦P119⟧ ve on yaşına girse şiddetle namaz kıldırmak ve alıştırmak şeriatta var. Demek vâcib olmadığı halde, nafile nev'inde yedi yaşından hadd-i büluğa kadar, büyükler gibi namaz kılıp oruç tutan çocuklar; mütedeyyin büyükler gibi mükâfat görmek için otuzüç yaşında olacaklar diye bir kısım tefsirler bu noktayı izah etmeden umum çocuklara teşmil etmişler, has iken âmm zannetmişler.
+~~ BENZER emirdag2:00569
+~~ KAYNAK FARKLARI (benzer → bu): “” → “ki:”; “ki:” → “”; “” → “ile”; “eder” → “ediyor”; “yapmağa” → “yapmaya”; “şer'an” → “”; “bir çocuğa” → “çocukları,”; “nev'inden” → “nev'inde”; “büyük mükâfatı” → “mükâfat”; “tefsir” → “tefsirler”
+~~ bu birimde ortak kısım: “bir kısım eski tefsirler demişler … teşmil etmişler, has iken âmm”; benzer metinde ortak kısım: “bir kısım eski tefsirler demişler: … teşmil etmişler. Has iken âmm”
+~~ MEVCUT ÇEVİRİSİ (yalnız ilgili bölge; %KOPYA tam metni getirir): この兄弟は、いくつかのことを尋ねている。『リサーレイ・ヌール』は、問いの必要を残しておらず、私に代わってあらゆることに答えている。ただ、子供の弔慰に関する論考にある⟨Arapça⟩［「永遠に幼きままの子供たちが、彼らのまわりを巡る」（出来事章56:17）］についての彼の問いに関しては、こうである。一部の古い解釈（タフスィール）の書は、「楽園においては、子供からきわめて年老いた者に至るまで、すべての人が三十三歳となる」と述べている。その真理は、アッラーこそ最もよく知り給うが、次のようなものであろう。すなわち、明白なる御言葉（アーヤ）にある⟨Arapça⟩［「子供たち」］という表現は、次のことを言い表している。シャリーア（聖法）によって義務（ファルド）とされたことを行なう責めを負わず、またスンナとしてもそれを行なわず、成年に達する前に亡くなった子供たちは、楽園にふさわしい、愛らしい子供のままにとどまるのである。しかし、シャリーアによれば、七歳になった子供には、礼拝のような義務に慣れさせるため、父と母とが励ますようにそれを命じ、十歳になったなら、厳しく礼拝を行なわせ、慣れさせることが、定められている。つまり、必須（ワージブ）ではないにもかかわらず、任意の行いとして、七歳から成年に達するまで、大人たちのように礼拝を行ない、断食をする子供たちは、信心深い大人たちのように大いなる報いを得るために、三十三歳となるというのである。一部の解釈の書は、この点を明らかにしないまま、それをすべての子供たちに当てはめた。特殊なものであるのに、一般的なものと思われたのである。
+
+== 377 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+@@ 379 [başlık]
+Emirdağı'nın manidar bir hatırası
+
+@@ 380
+Beş seneden beri teneffüs için Emirdağı'nın etrafında faytonla gezdiğim zaman garib bir tarzda, bir yaşından yedi yaşına kadar küçücük çocuklar vâlide ve pederlerine karşı gösterdikleri alâkadan ziyade bir iştiyakla faytonuma koşup elime sarılıyorlardı. Hattâ bir defa fayton altına düştükleri halde, hârika bir tarzda zarar görmeden kurtuldular.
+~~ BENZER emirdag2:00780
+~~ KAYNAK FARKLARI (benzer → bu): “bir-iki” → “bir”; “düşüp” → “düştükleri halde,”
+~~ MEVCUT ÇEVİRİSİ: この五年来、外の空気を吸うために馬車でエミルダーの周辺を巡るとき、不思議なことに、一歳から七歳までの幼い子供たちが、母や父に示す愛着にもまさる慕情をもって私の馬車に駆け寄り、私の手にすがりついてくるのであった。それどころか、一、二度は、馬車の下に落ちながら、驚くべきことに、何の害も受けずに助かったのである。
+
+@@ 381
+Hiç beni görmeyen, bilmeyen bir, iki veya üç yaşındaki çocuklar yalın ayak dikenler içinde koşa koşa faytona yetişiyorlar. Büyük adamlar gibi temenna edip elinizi öpelim diyorlardı. Bu hale hem ben, hem kardeşlerim ve görenler hayret ediyorduk. Bu hal bir mahalleye mahsus değil, her tarafta hattâ köylerinde dahi aynı hal devam ediyordu.
+~~ BENZER emirdag2:00781
+~~ KAYNAK FARKLARI (benzer → bu): “ve” → “”; “” → “veya”; “yaşında” → “yaşındaki”; “derlerdi.” → “diyorlardı.”; “” → “dahi”
+~~ benzer metinde ortak kısım: “hiç beni görmeyen, bilmeyen bir … köylerinde aynı hal devam ediyordu.”
+~~ MEVCUT ÇEVİRİSİ: さらには、私を一度も見たことがなく、知りもしない一歳、二歳、三歳の子供たちまでが、裸足で茨のなかを走りに走って、馬車に追いついてくる。そして、大人のように手を額に当てて挨拶をし、「お手に口づけさせてください」と言うのであった。このありさまには、私も、わが兄弟たちも、それを見た人々も、驚嘆していた。このありさまは、一つの街区に限られたものではなく、至るところで、それどころかその村々においてさえ、同じありさまが続いていた。
+
+@@ 382
+Beni aldatmayan bir hatıra-i hakikat ile benim ve arkadaşlarımın kanaatimiz geldi ki; bu masum taifenin masumiyetleri cihetiyle, sevk-i fıtrî denilen bir hiss-i kabl-el vuku' ⟦P121⟧ ile, Risale-i Nur'un bu memlekette masum çocuklara ve kendilerine çok menfaati olacak diye, akıl ve fikirleri derketmediği halde, o masumane his ile ve Risale-i Nur'un manası itibariyle tercümanına, analarına yalvarmalarından ziyade bir iştiyak ile koşuyorlar.
+~~ BENZER emirdag2:00782
+~~ KAYNAK FARKLARI (benzer → bu): “” → “ve”; “annesine yalvarmasından” → “analarına yalvarmalarından”
+~~ bu birimde ortak kısım: “Beni aldatmayan bir hatıra-i hakikat … yalvarmalarından ziyade bir iştiyak ile”; benzer metinde ortak kısım: “Beni aldatmayan bir hatıra-i hakikat … yalvarmasından ziyade bir iştiyak ile”
+~~ MEVCUT ÇEVİRİSİ: 私を欺くことのない、心に浮かんだ一つの真実の思いによって、私も友らも、次のような確信を得た。すなわち、この無垢な者たちは、その無垢さのゆえに、天性の促しと呼ばれる一種の予感によって、『リサーレイ・ヌール』がこの国において、無垢な子供たちに、また自分たち自身に、多くの益をもたらすであろうと感じていた。そして、理性と思索はそれを捉えていないにもかかわらず、その無垢な感覚をもって、『リサーレイ・ヌール』の意味のゆえに、その代弁者のもとへ、母にせがむにもまさる慕情をもって駆け寄っていたのである。
+
+@@ 383
+Biz de bir hiss-i kabl-el vuku' ile hissediyoruz ki, ileride bu masum küçücük mahluklar içinden büyük Nurcular çıkacak. Ve ileride Nur'un has şakirdleri olacak ki, bu vaziyeti gösteriyorlar.
+~~ BENZER emirdag2:00783
+~~ KAYNAK FARKLARI (benzer → bu): “küçük” → “”; “mahluklarda” → “küçücük mahluklar içinden”
+~~ MEVCUT ÇEVİRİSİ: われらもまた、一種の予感によって、次のように感じている。将来、この小さく無垢な被造物たちのなかから、大いなるヌールジュ（ヌールの学徒）たちが現れるであろう。将来、『ヌール』の特別な弟子となるがゆえに、この子らは、このようなありさまを示しているのである。
+
+@@ 384
+Ben de bu nevi küçücük masumları, dünyada evlâdım bulunmadığından evlâd-ı maneviye olarak dualarıma umumen dâhil ettim. Her sabah bunları da Nur talebeleri ile beraber dualarımda yâd ediyorum.
+~~ BENZER emirdag2:00784
+~~ KAYNAK FARKLARI (benzer → bu): “” → “dünyada”; “olmadığından” → “bulunmadığından”
+~~ MEVCUT ÇEVİRİSİ: 私もまた、実の子がないので、このような幼く無垢な者たちを、精神的な子として、みな残らずわが祈願のうちに加えた。毎朝、この子らのことをも、ヌールの学徒たちとともに、わが祈願のなかで思い起こしている。
+
+@@ 385
+Hem onlardan bir masumu, kırk yaşındaki lâkayd bir adama tercih etmeme sebeb, bunlar günahsız olduklarından ve samimî bir alâka göstermelerinden elbette onları sevk eden bir hakikat var diye, ben de büyüklere temenna ettiğim gibi, onların temennalarına mukabele ediyordum.
+
+@@ 386
+Hem masumiyetleri, hem ileride tam Nurcu olmalarına binaen, dualarını kendi hakkımda makbul olacak diye onlara der idim: "Madem siz benim ⟦P122⟧ evlâd-ı maneviyem oldunuz. Ben size dua ediyorum. Sizin günahınız olmadığı için, duanız benim hakkımda inşâallah makbuldür. Siz de bana dua ediniz. Çünki ben, ziyade hastayım."
+~~ BENZER emirdag2:00786
+~~ KAYNAK FARKLARI (benzer → bu): “derdim:” → “der idim:”; “de” → “”; “Siz de” → “Sizin”
+~~ bu birimde ortak kısım: “Hem masumiyetleri, hem ileride tam … de bana dua ediniz. Çünki”; benzer metinde ortak kısım: “Hem masumiyetleri, hem ileride tam … de bana dua ediniz. Çünki”
+~~ MEVCUT ÇEVİRİSİ: また、彼らが無垢であることと、将来まったきヌールジュとなることとに基づき、その祈願が私のために受け入れられるであろうと思って、私は彼らにこう言っていた。「あなたたちは私の精神的な子となったのだから、私もあなたたちのために祈願しよう。あなたたちには罪がないのだから、あなたたちの祈願は、私のために、インシャーアッラー（アッラーの御心ならば）、受け入れられる。あなたたちも私のために祈願しておくれ。私は病がとても重いのだから」と。
+
+@@ 387
+Benim ve yanımdaki kardeşlerimin kuvvetli bir ihtimal ile kanaatımız geliyor ki, masonlar ve zındıkların plânı ile bolşevizm tarzında gençleri terbiye etmek için bir vakit bazı mektebler açıldığı ve sonra değişen bu mekteblerde gençleri ifsada çalışmalarına mukabil, İslâmiyetin kahraman bayraktarı olan Türk milletinin masum küçücük yavruları, nuranî bir intibah ve bir hiss-i kabl-el vuku' ile Nurlardan ders almaları gençlerin başına gelen o belaya karşı bir mukabeledir. Ve inşâallah o yavruların hem kendileri, hem gençler, mason ve dinsizlerin ve zındıkların şerlerinden kurtulmalarına bir işarettir ki, bu acib vaziyeti gösteriyorlar.
+~~ BENZER emirdag2:00787
+~~ KAYNAK FARKLARI (benzer → bu): “mekteblerle” → “mekteblerde”; “çalıştıklarına” → “çalışmalarına”; “küçük” → “küçücük”; “ki,” → “Ve”; “” → “dinsizlerin ve”; “kurtulmasına” → “kurtulmalarına”
+~~ bu birimde ortak kısım: “yanımdaki kardeşlerimin kuvvetli bir ihtimal … ki, bu acib vaziyeti gösteriyorlar.”; benzer metinde ortak kısım: “yanımdaki kardeşlerimin kuvvetli bir ihtimal … ki, bu acib vaziyeti gösteriyorlar.”
+~~ MEVCUT ÇEVİRİSİ: 私と、私のそばにいるわが兄弟たちとは、有力な見込みをもって、次のような確信に至っている。かつて、フリーメイソンと隠れたる背教者（ズィンディーク）たちの企てによって、ボルシェヴィズム流に青年たちを教育するための幾つかの学校が開かれ、その後、姿を変えたそれらの学校をもって、青年たちを堕落させようとする働きかけがなされた。それに対して、イスラームの英雄的な旗手であるトルコ国民の無垢な幼子たちが、光に満ちた目覚めと予感とによって『ヌール』の諸書から教えを受けることは、青年たちの頭上に降りかかったあの災いに対する、一つの応答である。それは、インシャーアッラー、その幼子たち自身も、青年たちも、フリーメイソンと隠れたる背教者たちの悪から救われることの一つのしるしであり、それゆえに、この子らは、この驚くべきありさまを示しているのである。
+
+== 388 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+@@ 389
+Evet, bu vaziyeti biz de gözümüzle görüyoruz.
+
+== 390 (tekrar; ÇEVRİLMEYECEK) Hizmetinde bulunan Nur Talebeleri
+   → 師にお仕えするヌールの学徒たち
+
+## Sonraki bağlam (çevrilmeyecek)
+(Onyedinci Lem'anın bir parçasıdır)
+ONİKİNCİ NOTA
