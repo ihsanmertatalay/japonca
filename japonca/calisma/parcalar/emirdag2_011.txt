@@ -1,0 +1,482 @@
+# PARÇA emirdag2_011 — Emirdağ Lâhikası 2 (sayfa 163–185)
+
+## Terimler (bu parçada geçenler; bağlayıcı)
+fatir → 創始者（ファーティル）
+kerim → 寛大なる御方  ※Kur'an-ı Kerim'de 尊き
+hakimiyet → 統治・主権
+rahmet i ilahiye → アッラーの慈悲
+rahmet → 慈悲
+sikke → 刻印
+kuran i hakim → 英知に満ちたクルアーン
+mucize → 奇跡  ※mu'cizat 諸奇跡
+ayet i kerime → 尊き御言葉（アーヤ）
+ayet → 御言葉（アーヤ）  ※Kur'an âyeti; kevnî delil manasında 徴; sayı verirken 節
+sure → 章  ※sure adı §7
+tefsir → 解釈（タフスィール）  ※eser için 注釈書
+hadis i serif → 尊きハディース
+hadis → ハディース
+farz → 義務（ファルド）  ※farz-ı kifaye 連帯義務, farz-ı ayn 個人義務
+ezan i muhammedi → ムハンマドの礼拝の呼びかけ（アザーン）
+ezan → 礼拝の呼びかけ（アザーン）
+teslim → 帰順  ※silah/evrak teslimi vb. ise bağlama göre
+fikir → 思索・考え
+ubudiyet → しもべとしての務め（ウブーディーヤ）
+iman → 信仰（イーマーン）  ※parantez yalnız ilk geçişte
+hakikat i kuraniye → クルアーンの真理
+hakikat → 真理  ※bir şeyin iç yüzü manasında 真実相・実相
+hakaik → 諸真理
+kufr u mutlak → 絶対的不信仰
+kufur → 不信仰
+fasik → 背徳者
+dinsiz → 無宗教の  ※dinsizlik 無宗教
+ahiret → 来世
+gayb → 不可視（ガイブ）  ※gaybî 不可視界よりの
+dunya → 現世  ※yerküre/âlem manasında 世界
+imkan → 可能性（イムカーン）  ※kelâm; mümkinat 可能的存在
+alem → 世界
+kanun u → 法則
+esbab → 諸原因  ※sebeb 原因
+tabiiyyun → 自然主義者
+maddiyyun → 唯物論者
+feylesof → 哲学者
+muhal → 不可能  ※farz-ı muhal: 不可能を仮定するならば
+yakin → 確信  ※mekân/zaman yakınlığına dikkat
+rafizi → ラーフィド派
+nefis → ナフス（自我）  ※bölümde ilk geçişten sonra ナフス; "nefsinde/nefs-i emirde" gibi deyimlere dikkat
+enaniyet → 我執
+ruh → 魂  ※霊魂; "Ruh-ul Kudüs" 聖なる霊
+vicdan → 良心
+zaaf → 弱さ
+nokta i istinad → 拠り所
+siddik → 誠実なる  ※(R.A.) lakabı: スィッディーク
+husn u zan → 好意的な見方
+hamiyet → 義侠心  ※hamiyet-i milliye 民族への義侠心, -diniye 宗教への義侠心
+bela → 試練・災い
+kanaat → 足るを知ること  ※kanaat-ı kat'iye ise 確信
+keramet → 聖者の奇瑞（カラーマ）
+ehl i siyaset → 政治家たち
+ehl i vukuf → 鑑定委員会  ※mahkeme bilirkişisi
+nasara → キリスト教徒
+alem i islam → イスラーム世界
+risale i nur → 『リサーレイ・ヌール』  ※kitap külliyatı; 『』ile
+nur risale → 『ヌール』の諸論考
+nurlar → 『ヌール』の諸書  ※Risale-i Nur kasdediliyorsa; değilse 光
+nur talebe → ヌールの学徒
+risale → 論考
+risaleler → 諸論考
+bediuzzaman → ベディウッザマン  ※(時代の比類なき人)
+said nursi → サイード・ヌルスィー
+said → サイード
+ustad → 師  ※hitapta わが師よ／師; Üstadımız われらの師
+sozler → 『言葉集』  ※tek söz: 第〜の言葉
+soz → 言葉  ※Yirminci Söz: 第二十の言葉
+mektub → 書簡  ※Yirminci Mektub: 第二十の書簡; sıradan mektup: 手紙
+sikke i tasdik i gaybi → 『不可視界よりの承認の刻印』
+asa yi musa → 『ムーサーの杖』  ※kitap adı; mucize ise ムーサーの杖
+genclik rehberi → 『青年の導き』
+munazarat → 『対論』
+hizmet → 奉仕
+medreset uz zehra → メドレセトゥッ・ゼフラー（光輝の学院）
+medrese → メドレセ（イスラーム学院）
+husrev → フスレヴ
+tahiri → ターヒリ
+sungur → スングル
+galib → ガーリプ
+hakki → ハック
+hoca → 師（ホジャ）
+efendi → エフェンディ
+musa → ムーサー
+nemrud → ナムルード
+emirdag → エミルダー
+eskisehir → エスキシェヒル
+denizli → デニズリ
+afyon → アフヨン
+van → ヴァン
+bitlis → ビトリス
+nurs → ヌルス
+diyarbakir → ディヤルバクル
+istanbul → イスタンブル
+ankara → アンカラ
+anadolu → アナトリア
+sam → ダマスカス
+avrupa → ヨーロッパ
+kurd → クルド人
+turk → トルコ人
+harb i umumi → 世界大戦  ※Birinci: 第一次世界大戦
+hurriyet → 自由  ※Hürriyetin ilanı/devri: 立憲自由（1908年）
+istibdad → 専制
+mesihat i islamiye → イスラーム長老府
+diyanet riyaseti → 宗務庁
+heyet i vekile → 内閣
+mahkeme i temyiz → 破毀院
+demokrat → 民主党  ※Demokratlar 民主党員たち
+muddeiumumi → 検察官
+beraet → 無罪判決
+mudafaa → 弁明  ※müdafaat 諸弁明（法廷弁論）
+milliyet → 民族性  ※milliyetçilik/menfî milliyet: 否定的民族主義, müsbet milliyet: 肯定的民族意識
+irkcilik → 人種主義
+unsur → 元素・要素  ※kavmî bağlamda 民族
+hakim → 英明なる御方（ハキーム）  ※Hakîm (hikmet sahibi); Hâkim (hükmeden) ise 統治者・裁定者; mahkeme hâkimi 裁判官; felsefeci "hakîm/hükema" 哲人
+alim → 全知なる御方  ※Alîm; âlim/ülema (şahıs): 学者
+halim → 寛容なる御方
+sirr i teklif → 責務を課すこと（タクリーフ）
+hak → 真理・権利・正当  ※bağlama göre; ihkak-ı hak 権利の実現
+zevk → 内なる味わい（ザウク）  ※manevî
+mazhar → 顕れの場
+ziya → 光輝  ※nur'dan ayrı
+desise → 策略  ※şeytanın desisesi
+lillahilhamd → リッラーヒル・ハムド（称讃はアッラーにこそ属す）
+sadaka → 施し（サダカ）
+hisset → 吝嗇
+firenk → 西洋人
+illet → 原因  ※hikmet mukabili
+tesanud → 連帯
+tevfik → 御助け（タウフィーク）
+komite → 秘密組織  ※gizli
+terbiye i islamiye → イスラームの教育
+tesettur → ヒジャーブ（身を覆うこと）
+acluni kesful hafa → アジュルーニー『カシュフル・ハファー』
+ayasofya → アヤソフィア
+el acluni kesful hafa → アジュルーニー『カシュフル・ハファー』
+maarif vekili → 教育大臣
+sadik → サードゥク  ※şahıs
+mertebe → 位階  ※Lem'a-i Arabiye
+kull → 全体（クッル）
+kulli → 普遍なるもの（クッリー）
+cuzi → 個別なるもの（ジュズイー）
+maslahat → 福利
+sikk → シック  ※kâhin
+firenk illeti → 「フランク病」（梅毒）
+mudur → 行政長  ※nahiye müdürü
+mevcud → 存在し給う御方（マウジュード）  ※isim
+kelime → 句（第一の句…第十一の句）  ※Yirminci Mektub'un onbir kelimesi
+muvaffakiyet → （授けられた）成功
+tasdik → 真実と認めること（タスディーク）  ※tasavvur mukabili
+hurriyet i vicdan → 良心の自由
+niyaz → 懇願（ニヤーズ）
+munasebet → 結びつき  ※kelimeler/harfler arası
+teavun → 助け合い
+mucib → 応え給う御方（ムジーブ）  ※isim
+bolsevizm → ボルシェヴィズム
+agir ceza mahkemesi → 重罪裁判所
+zabita → 治安当局
+meclis i mebusan → 国民議会
+mecmua → 集成  ※Nur mecmuaları
+nokta → 『ヌクタ（点）』  ※risale adı
+gayret → 峻厳さ（ガイラ）  ※İlahî izzet ve gayret
+suret → 様相  ※Onuncu Söz'deki On İki Suret
+merhem → 膏薬
+medar → 根拠  ※Birinci Medar
+muddei → 主張者  ※şirk davacısı
+lillah → リッラー（アッラーのために）
+istiyak → 慕情
+darulfunun → 大学（ダーリュルフュヌーン）
+istida → 請願書
+nazar → まなざし（ナザル）
+istibdad i mutlak → 絶対的専制
+rehber → 『青年の導き』  ※Gençlik Rehberi
+delalet → 証し  ※remiz ve işaretten kuvvetli derece
+haber → 述語（ハバル）  ※nahiv
+benlik → 「我」の意識
+ittihadcilar → 「統一と進歩」派の人々
+terakki → 上昇  ※belâgat, tedelli zıddı
+cebr → 強制（ジャブル）
+hamza → ハムザ  ※Eski Said'in talebesi
+luzum → 必然の結びつき  ※mantık
+esas → 事件番号  ※numarası
+karar → 判決番号  ※numarası
+takib → 間を置かずに続くこと（タアキーブ）  ※fâ-i takibiye
+sultan resad → スルターン・レシャト
+kanun u esasi → 根本法
+vilayat i sarkiye → 東部諸州
+maarif dairesi → 教育省の庁舎
+islamiyet milliyeti → イスラームという民族性
+mebus → 国会議員
+sark darulfununu → 東部の大学
+heyet i hakime → 裁判官の方々
+sahib → 持ち主なる御方（サーヒブ）  ※ism-i İlahî
+sahid → 証人なる御方（シャーヒド）  ※ism-i İlahî
+salih → サーリフ  ※A.S.
+sorgu hakimi → 予審判事
+tecrid → 隔離
+kanaat i vicdaniye → 良心の心証  ※mahkeme
+muddeiumum → 検察官
+yeni harfler → 新文字
+tahir → ターヒル  ※Nur talebesi
+mustafa acet → ムスタファ・アジェト
+turkculuk → トルコ主義
+mason → フリーメイソン
+
+## Önceki bağlam (çevrilmeyecek)
+İttihad-ı İslâm Partisi:
+Yüzde altmış-yetmişi tam mütedeyyin olmak şartıyla, şimdiki siyaset başına geçebilir. Dini, siyasete âlet etmemeğe, belki siyaseti dine âlet etmeğe çalışabilir. Fakat çok zamandan beri terbiye-i İslâmiye zedelenmesiyle ve şimdiki siyasetin cinayetine karşı dini siyasete âlet etmeğe mecbur olacağından, şimdilik o parti başa geçmemek lâzımdır.
+Halk Partisi ise:
+
+## BİRİMLER
+
+@@ 1188
+Hakikaten acib ve zevkli bir rüşvet-i umumîyi kanunlar perdesinde bazı memurlara verdikleri için, yirmisekiz senelik bütün cinayatıyla başkaların cinayatı ve İttihadcıların mason kısmının seyyiatları da o partiye yükletildiği halde, Demokratlara bir cihette galib hükmündedirler. Çünki ubudiyetin noksaniyetiyle enaniyet kuvvet bulur, nemrudçuluklar çoğalır. Bu benlik zamanında, memuriyet hakikatta bir hizmetkârlık olduğu halde; bir hâkimiyet, bir ağalık, bir nemrudçuluk ile nefse gayet zevkli bir hâkimiyet mertebesini bir kısım memurlara rüşvet olarak verdiği için, bütün o acib cinayetlerle ve kendinden olmayan ceridelerin neşriyatıyla beraber bana yapılan muamelelerinden hissettim ki bir cihette manen Demokratlara galib geliyorlar. Halbuki İslâmiyet'in bir kanun-u esasîsi olan hadîs-i şerifte ⟦A1: سَيِّدُ الْقَوْمِ خَادِمُهُمْ⟧ [Meali: "Milletin efendisi, onlara hizmet edendir." el-Mağribî, Câmiuş-Şeml, 1:450, hadis no: 1668, el-Aclûnî, Keşfül-Hafâ, 2:463.] yani: Memuriyet, emirlik ise reislik değil; millete bir hizmetkârlıktır. Demokratlık, hürriyet-i vicdan, İslâmiyet'in bu kanun-u esasîsine dayanabilir. Çünki kuvvet kanunda olmazsa şahsa geçer. İstibdad mutlak keyfî olur.
+
+@@ 1189
+Millet Partisi ise:
+
+@@ 1190
+Eğer İttihad-ı İslâm'daki esas olan İslâmiyet milliyeti ki, Türkçülük onun içinde mezcolmuş bir millet olsa; o Demokrat'ın manasındadır. Dindar Demokratlara iltihak etmeye mecbur olur. Firenk illeti tabir ettiğimiz ırkçılık, unsurculuk fikriyle Avrupa, âlem-i İslâmı parçalamak için içimize bu firenk illetini aşılamış. Fakat bu hastalık ve fikir, gayet zevkli ve cazibedar bir halet-i ruhiye verdiği için pekçok zararları ve tehlikeleriyle beraber, bu zevk hatırı için her millet cüz'î-küllî bu fikre iştiyak gösteriyorlar.
+
+@@ 1191
+Şimdiki terbiye-i İslâmiyenin za'fiyetiyle ve terbiye-i medeniyenin galebesiyle ekseriyet kazanarak başa geçerse; ekseriyet teşkil etmeyen ve ancak yüzde otuzu hakikî Türk olan ve yüzde yetmişi başka unsurlardan olanlar; hem hakikî Türklerin hem hâkimiyet-i İslâmiyenin aleyhine cephe almaya mecbur olacaklar. Çünki İslâmiyet'in bir kanun-u esasîsi olan bu âyet-i kerime:
+
+@@ 1192
+⟦A1: وَ لَا تَزِرُ وَازِرَةٌ وِزْرَ اُخْرٰى⟧ [Meali: Enâm Sûresi, 6:164; İsrâ Sûresi, 17:15; Fâtır Sûresi, 35:18; Zümer Sûresi, 39:7.] dır. Yani, birisinin günahıyla başkası muahaze ve mes'ul olmaz. Halbuki ırkçılık damarıyla, bir adamın cinayetiyle masum bir kardeşini, belki de akrabasını, belki de aşiretinin ⟦P164⟧ efradını öldürmekte kendini haklı zanneder. O vakit hakikî adalet yapılmadığı gibi, şiddetli bir zulüm de yol bulur. Çünki "Bir masumun hakkı, yüz câniye feda edilmez" diye İslâmiyet'in bir kanun-u esasîsidir. Bu ise çok ehemmiyetli bir mes'ele-i vataniyedir ve hâkimiyet-i İslâmiyeye büyük bir tehlikedir.
+
+@@ 1193
+Madem hakikat budur, ey dindar ve dine hürmetkâr Demokratlar! Siz bu iki partinin gayet kuvvetli ve zevkli ve cazibedar nokta-i istinadlarına mukabil, daha ziyade maddî ve manevî cazibedar nokta-i istinad olan hakaik-i İslâmiyeyi nokta-i istinad yapmaya mecbursunuz. Yoksa sizin yapmadığınız eskiden beri cinayetleri, nasıl eski partiye yüklüyorlarsa, size de yükleyip; Halkçılar ırkçılığı elde edip, tam sizi mağlub etmeye bir ihtimal-i kavî ile hissettim ve İslâmiyet namına telaş ediyorum.
+
+== 1194 (sonra çevrilecek, ATLA) (Haşiye): Eskilerin lüzumsuz keyfî kanunları ve sû'-i istimalleri neticesiyle, belki de tahrikleriyle zuhur eden Ticanî mes'elesini ve ağır cezalarını dindar Demokratlara yüklememek ve âlem-i İslâm na…
+
+@@ 1195
+Nasıl Ezan-ı Muhammediye'nin (A.M.) neşriyle Demokratlar on derece kuvvet bulduğu gibi, öyle de Ayasofya'yı da beşyüz sene devam eden vaziyet-i kudsiyesine çevirmektir. Ve âlem-i İslâmda çok hüsn-ü tesir yapan ve bu vatan ahalisine âlem-i İslâmın hüsn-ü teveccühünü kazandıran, bu yirmi sene mahkemeler bir muzır cihetini bulamadıkları ve beş mahkeme de beraetine karar verdikleri Risale-i Nur'un resmen serbestiyetini dindar Demokratlar ilân etmelidirler. Tâ, bu yaraya bir merhem vurmalı. O vakit âlem-i İslâmın teveccühünü kazandıkları gibi, başkalarının zalimane kabahatı da onlara yüklenmez fikrindeyim.
+
+== 1196 (sonra çevrilecek, ATLA) Dindar Demokratlar, hususan Adnan Menderes gibi zâtların hatırları için, otuzbeş seneden beri terkettiğim siyasete bir-iki gün baktım ve bunu yazdım.…
+
+== 1197 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+@@ 1198
+Ve bu hakikata yakînen şahid olup tasdik eden Risale-i Nur Talebeleri:
+
+@@ 1199
+Mehmed Çalışkan, Mustafa Acet, Hamza, Sadık, Halîm, Raşid, Ahmed Hüsrev, Sungur, Tahirî, Nuri vesaire...
+
+@@ 1200
+(Haşiye): Üstad diyor ki: Bu içtimaî, siyasî mes'ele mücmel olarak ihtar edildi. Ve tabiratta lüzumsuz zararlı kelimeleri siz tebdil edebilirsiniz. Merkezlerden münasib gördüğünüz yerlere sû'-i tesir yapmamak şartıyla gönderebilirsiniz.
+
+@@ 1202
+[Üstadımız Bedîüzzaman Said Nursî, Samsun'da münteşir Büyük Cihad gazetesinde neşrolup orada muhakemesi görülen bu müdafaayı İstanbul mahkemesinde okumuş ve mahkeme beraetle nihayet bulmuştur.]
+
+== 1203 (tekrar; ÇEVRİLMEYECEK) Gizli düşmanlarımız bu Ramazan-ı Şerifte, tekrar adliyeyi benim aleyhime sevkettiler. Mes'ele de, bir gizli komünist komitesiyle alâkadardır.
+
+== 1204 (tekrar; ÇEVRİLMEYECEK) Birisi:
+   → 第一は、
+
+== 1205 (sonra çevrilecek, ATLA) Bütün bütün kanun hilafına olarak, beni tek başımla ve yalnız olarak kırda ve dağda otururken, üç silâhlı jandarma ile bir başçavuş yanıma gönderdiler. "Sen başına şapka giymiyorsun" diye, zorla beni …
+
+== 1206 (sonra çevrilecek, ATLA) Böyle beş vecihle kanunsuzluk edip, kanun namına beş vecihle İslâm kanunlarını kıran adam, hakikî kanunsuzluk ile ittiham edilmek lâzım gelirken, onların o acib kanunsuzluğu ve bahanesiyle iki seneden…
+
+@@ 1207
+Meselâ: Ona teklif eden demiş: "Ben, emir kuluyum." Kaç vecihle kanunsuz, cebrî keyfî kanunla emir olur mu ki, emir kuluyum desin.
+
+== 1208 (sonra çevrilecek, ATLA) Evet Kur'an-ı Hakîm'de, Yahudi ve Nasranilere başda benzememek için ona dair âyet olduğu gibi, يَٓا اَيُّهَا الَّذ۪ينَ اٰمَنُٓوا اَط۪يعُوا اللّٰهَ وَ اَط۪يعُوا الرَّسُولَ وَ اُ۬ولِى الْاَمْرِ مِنْكُمْ…
+
+== 1209 (tekrar; ÇEVRİLMEYECEK) (Haşiye): Rus'un Başkumandanı kasden önünden üç defa geçtiği halde ayağa kalkmayan ve tenezzül etmeyen ve onun i'dam tehdidine karşı izzet-i İslâmiyeyi muhafaza…
+
+== (… arada 10 tekrar birimi daha …)
+
+== 1221 (tekrar; ÇEVRİLMEYECEK) Nurcular, üstadlarıyla içtima etmiyorlar ve etmeye de mecbur değiller. Kendilerini üstadlarıyla içtimaa mecburiyet hissetmiyorlar. Ders almak için beraber bulun…
+
+== 1222 (sonra çevrilecek, ATLA) Hem ellerinden geldiği kadar ücretsiz istinsah ederler. Muhtaçlara mukabelesiz…
+
+@@ 1223
+{(*): 25 sene müddetle el yazması ile Anadolu'da neşri bu şekilde olmuştur.} veriyorlar ki, okusunlar ve dinlesinler. Bu suretle büyük bir memleket büyük bir dershane hükmünde oluyor.
+
+== 1224 (sonra çevrilecek, ATLA) İhvan-ı Müslimîn ise: Umumî merkezlerde mürşid ve reisleriyle görüşmek ve emirler ve dersler almak için ziyaretine giderler. Ve ⟦P169⟧ o umumî cem'iyetin şubelerinde de o büyük üstadla ve naibleriyle …
+
+== 1225 (tekrar; ÇEVRİLMEYECEK) Üçüncü Fark:
+   → 第三の違い：
+
+== (… arada 26 tekrar birimi daha …)
+
+== 1254 (tekrar; ÇEVRİLMEYECEK) Meselâ: Bir hanede veya bir gemide bir masum ile on câni bulunsa, hakikî adaletle ve emniyet ve asayiş düstur-u esasîsi ile o masumu kurtarıp tehlikeye atmamak …
+
+== 1255 (tekrar; ÇEVRİLMEYECEK) İşte bu kanun-u esasî-i Kur'anî hükmünce, asayiş ve emniyet-i dâhiliyeye ilişmek, on câni yüzünden doksan masumu tehlikeye atmak, gazab-ı İlahînin celbine vesil…
+
+@@ 1256
+İslâmiyet'in ikinci bir kanun-u esasîsi şu hadîs-i şeriftir:
+
+== 1257 (sonra çevrilecek, ATLA) سَيِّدُ الْقَوْمِ خَادِمُهُمْ  hakikatıyla, memuriyet bir hizmetkârlıktır; bir hâkimiyet ve benlik için tahakküm âleti değil. Bu zamanda terbiye-i İslâmiyenin noksaniyetiyle ve ubudiyetin za'fiyetiyle…
+
+== 1258 (tekrar; ÇEVRİLMEYECEK) Şimdi Adnan Menderes gibi, "İslâmiyet'in ve dinin îcablarını yerine getireceğiz" diyene ve mezkûr iki kanun-u esasîye karşı muhalefet edip tam zıddına olarak ik…
+
+== 1259 (tekrar; ÇEVRİLMEYECEK) Birisi:
+   → 第一は、
+
+== 1260 (sonra çevrilecek, ATLA) Birinci kanun-u esasîye muhalif olarak, bir câni yüzünden kırk masumu kesmiş, bir köyü de yakmış. Bu derecede bir istibdad-ı mutlak, her nefsin zevkine geçecek memuriyete bir hâkimiyet suretinde rüşve…
+
+@@ 1261
+İkinci hücum da:
+
+== 1262 (sonra çevrilecek, ATLA) İslâmiyet milliyet-i kudsiyesini bırakıp -evvelkisi gibi- bir câni yüzünden yüz masumun hakkını çiğneyebilen, zahiren bir milliyetçilik ve hakikatta ırkçılık damarıyla hem hürriyetperver dindar Demokr…
+
+== 1263 (sonra çevrilecek, ATLA) Meselâ: İslâmiyet milliyeti ile dörtyüz milyon hakikî kardeşin her gün اَللّٰهُمَّ اغْفِرْ لِلْمُؤْمِن۪ينَ وَ الْمُؤْمِنَاتِ  dua-yı umumîsiyle manevî yardım görmek yerine, ırkçılık dörtyüz milyon müb…
+
+== (… arada 10 tekrar birimi daha …)
+
+== 1275 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+== 1277 (tekrar; ÇEVRİLMEYECEK) بِاسْمِه۪ سُبْحَانَهُ 
+   → بِاسْمِهِ سُبْحَانَهُ［あらゆる欠如から超絶し給うアッラーの御名によって］
+
+@@ 1278
+Samsun Mahkemesi'nden Sorgu ve Savcının Büyük Cihad'da intişar eden bir şekvama dair beni Samsun Ağır Ceza Mahkemesi'ne vermelerine dair bir davetiye geldi. Bana okudular. İçinde yalnız dört nokta nazar-ı ehemmiyete alınabilir gördüm:
+
+== 1279 (tekrar; ÇEVRİLMEYECEK) Birincisi:
+   → 第一は、
+
+@@ 1280
+Büyük Cihad'ın müdür-ü mes'ulü mahkemede müddeiumumîye demiş ki: "Said Nursî o makaleyi bana göndermiş. Ben de neşrettim."
+
+@@ 1281
+Bu mes'elenin hakikatı şudur: Ben hasta iken Emirdağı'ndaki kardeşlerim yanıma geldiler. Emirdağı'nda başıma gelen zalimane hâdiseye dair konuştuk. Hem hastalıklı, hem hiddetli, hem Ankara'ya şekva suretinde bir şeyler söylemiştim. Yanımdaki hizmetçim kaleme ⟦P177⟧ aldı. Nur talebelerinin tensibiyle Ankara'daki bir-iki Nur talebesine gönderip, tâ bazı dindar meb'uslara göstersinler. Bu hastalığımda bana sıkıntı verilmesin. Hem gönderilmiş. Bazı meb'uslar da görmüş. Ve bilmediğimiz bir zâtın hoşuna giderek Büyük Cihad müdürüne göndermiş. Ben kasem ederim ki, o zamandan şimdiye kadar bilmiyorum ki kim göndermiş. Fakat neşrolduktan sonra bir nüsha buraya gelmiş. Yeni harfleri bilmediğim için bana birisi okudu. Ben memnun oldum. Allah razı olsun neşredenlere dedim. Gerçi otuzbeş seneden beri siyaseti terketmişim. Fakat Büyük Cihad gibi hâlisane dine hizmet eden o cerideye ve onun sahib ve muharrirlerine din namına minnetdar oldum ve Allah razı olsun dedim. Haberim olmadan ve para da vermeden daima bana o mübarek gazete gönderiliyordu.
+
+== 1282 (tekrar; ÇEVRİLMEYECEK) İkinci Nokta:
+   → 第二の論点
+
+@@ 1283
+Benim Samsun'daki Ağır Ceza mahkemesine sevkedilmekliğime dairdir. Bu noktada bunu kat'iyyen beyan ediyorum ki, Samsun havalisinde hususan Büyük Cihad dairesine mensub mübarek âhiret kardeşlerim ve Nur talebelerini ziyaretle görmek için oraya gitmek isterdim. Fakat doktorların raporlarıyla kat'î iktidarsızlığım o dereceye gelmiş ki; beş dakikalık karşımdaki, bu mes'elenin başlangıcı ve esası olan mahkemeye, birbuçuk senedir bana haber verdikleri halde gidemiyorum. Mecburiyetle müddeiumumî ve hâkim vazifesini gören sorgu hâkimi yanıma geldiler. Medar-ı sual ve cevab Büyük Cihad gazetesini de getirdiler. Gazetenin bazı sözleri benim sözlerim içine karıştırılmış. Ben de onlara cevablarını vermiştim. Eğer farazâ Ağır Ceza bu ehemmiyetsiz mes'eleye ehemmiyet verse, benim mahkememi Eskişehir'e nakline müsaade etsin ki, orada sıhhiye heyetinden iki aylık raporlu zehir hastalığı ile şiddetli hasta bulunduğumdan bizzât bulunabilirim. Yoksa imkânı yoktur.
+
+== 1284 (tekrar; ÇEVRİLMEYECEK) Üçüncü Nokta:
+   → 第三の論点：
+
+@@ 1285
+Savcı ve sorgu hâkimi 163'üncü maddeye dayanıp Said Nursî'yi dini siyasete âlet ve asayişe zararlı propaganda diye itham ediyorlar. Bu noktanın hakikatını yirmidokuz senedir beş-altı mahkeme ve beş-altı vilayetin zabıtaları ve 133 parça kitablarımı ve binlerce umum mektublarımı elde ettikleri halde ve dinsiz komitelerin tahriki ile safdil bazı memurları aldatmalarıyla kat'iyyen iki mes'eleden başka medar-ı mes'uliyet bulmadıklarına delil: İki sene bütün mektublarım ve kitablarım Denizli Ağır Ceza Mahkemesi'yle Ankara Ağır Ceza Mahkemesi ve Mahkeme-i Temyiz de müttefikan hem benim beraetime, hem bütün ⟦P178⟧ kitabların iadesine karar vermeleri ve beş-altı vilayette yalnız tesettüre dair bir âyetin tefsiri bahanesiyle bir tek mahkeme hafifçe ceza vermek istedi. Kat'î ve kuvvetli cevabıma karşı mecburiyetle mes'eleyi kanaat-ı vicdaniyeye çevirdiler. Demek onlar da medar-ı mes'uliyet bulamadılar. Bu noktayı izah için Afyon mahkeme reisine gönderdiğim istidayı size de bera-yı malûmat gönderiyorum.
+
+== 1286 (tekrar; ÇEVRİLMEYECEK) Elhasıl:
+   → 要するに
+
+@@ 1287
+Aynı nakarat beş-altı mahkemede tekrar edilmiş ve medar-ı mes'uliyet bulamamışlar. Şimdi Samsun savcısı ve sorgusu yirmisekiz seneki nakaratı aynen tekrar ediyorlar: "Şahsî nüfuz temin için propaganda yapıp dini siyasete âlet ediyor." Beş mahkemede dörtyüz sahife kadar olan cerh edilmemiş müdafaatıma, benim bedelime havale ediyorum. Beni konuşturmaktan ise, ona baksınlar.
+
+== 1288 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+== 1290 (tekrar; ÇEVRİLMEYECEK) بِاسْمِه۪ سُبْحَانَهُ 
+   → بِاسْمِهِ سُبْحَانَهُ［あらゆる欠如から超絶し給うアッラーの御名によって］
+
+@@ 1291
+Samsun'dan gelen tebliğnameye karşı kısaca cevabımı Samsun Heyet-i Hâkimesine takdim ediyorum:
+
+== 1292 (tekrar; ÇEVRİLMEYECEK) Birincisi:
+   → 第一は、
+
+@@ 1293
+Ben makalemi kendim göndermemişim. Bütün buradaki dostlarım biliyorlar.
+
+== 1294 (tekrar; ÇEVRİLMEYECEK) İkincisi:
+   → 第二は、
+
+@@ 1295
+Benim gizli düşmanlarımın sû'-i kasdıyla zehir tesemmümü ile şiddetli hastalığımdan yanımdaki câmiye on defada ancak bir defa gidebiliyorum. Bu Samsun Mahkemesi'ni yakınımızdaki Eskişehir'e naklini kanunen taleb ediyorum.
+
+@@ 1297
+[Gayet ehemmiyetli bir hâdise, bir istida ve bir şekvadır]
+
+@@ 1298
+Pakistan'da çıkan "Essıddık" namındaki mühim bir mecmua elimize geçti. Baktık ki; elli sahifelik o mecmuanın yarısına yakın kısmı Risale-i Nur'un bazı makaleleridir. Ve bilhâssa başında Risale-i Nur'dan Yirmiikinci Mektub'un birinci mebhasını gayet ehemmiyetle ve takdir ile âlem-i İslâm'a ⟦A1: اِنَّمَا الْمُؤْمِنُونَ اِخْوَةٌ⟧ [Meali: "Müminler kardeştirler." Hucûrât Sûresi, 48:10.] âyetine bir davetname hükmünde yazdığını gördük. Şimdi o arabî mecmuanın tercüme ettiği risalenin aslı olan Türkçesini efkâr-ı âmmeye, hususan bu hükûmet-i İslâmiyenin reislerine ve meb'uslarına bir sene evvel verildiği gibi, yine bera-yı malûmat takdim etmek için iki-üç sebeb var:
+
+== 1299 (tekrar; ÇEVRİLMEYECEK) Birincisi:
+   → 第一は、
+
+@@ 1300
+Risale-i Nur'dan Sikke-i Tasdik-i Gaybî Mecmuası'nda yazılan kat'î yüzer işaratın ve emaratın delaletiyle ve çok hâdiselerin o delaleti tasdiki ile sabit olmuş ki: Risale-i Nur, manevî tahribata ve anarşilik ve bolşevizm, tabiiyyun ve maddiyyunluğa ve şükûk ve şübehata ve küfr-ü mutlaka karşı bir sedd-i Kur'anî hizmetini bi-hakkın îfa etmesiyle bu vatanı bu tehlikeli dünya fırtınası içinde muhafazaya bir vesile olduğu ve bir sadaka-i makbule hükmüne geçip İkinci Harb-i Umumî'nin belasına ve başka memleketlerde vuku' bulan belaların bu memlekete girmesine mümanaatla manevî bir siper teşkil ettiği bedahetle aşikâr olmuştur. Bu müddeayı Risale-i Nur'a nazar eden en muannid feylesoflar da tasdik etmeye mecbur kalmışlardır. İşte o Risale-i Nur beşyüz bin talebesiyle ve altıyüz bin nüshasıyla herkesin kalbinde iman dersiyle bir yasakçı bırakıp asayişi temin etmekle, ⟦A1: وَ لَا تَزِرُ وَازِرَةٌ وِزْرَ اُخْرٰى⟧ [Meali: Enâm Sûresi, 6:164; İsrâ Sûresi, 17:15; Fâtır Sûresi, 35:18; Zümer Sûresi, 39:7.] yani birinin günahıyla başkası mes'ul olamaz diye olan Kur'anın bir kanun-u esasîsini tatbike çalışmasıyla ve milyonlarla okuyanlar içinde hiçbirisi onu okumaktan zarar görmemesiyle bu zamanda bir mu'cize-i Kur'aniye ve bu vatan ⟦P180⟧ ve millet için bir vesile-i def'-i bela olduğu isbat edildiği halde ve yirmibeş seneden beri gizli, ifsadçı, anarşi hesabına çalışan komiteler desiseleriyle mahkemeleri aleyhine sevkedip çalıştıkları ve beş vilayette beş büyük mahkeme Risale-i Nur'un eczalarını inceden inceye tedkik edip medar-ı mes'uliyet bir tek nokta bulamayıp beraet verdikleri ve sonra da yirmi yerde yirmi adliye ayrıca alâkadar olup, mûcib-i mes'uliyet bir cihet olmadığından suç yok diye karar verdikleri ve Afyon Mahkemesi de iki defa iadesine karar verdiği halde risalelerin iadesini ve tamam intişarını iktiza eden kanunî, hukukî esbab-ı mûcibe mevcud iken, beş seneden beri gizli komitelerin aldatmaları ve desiseleriyle ve bahanelerle Afyon Mahkemesi'nde beş senedir o mübarek risalelerin sahiblerine teslimi te'hir edilmektedir. Halbuki büyük emniyet dairelerince, zabıtaca sabit olduğu gibi; yüzbinler Nur talebelerinde ve yüzbinler Nur nüshalarında hiçbir zarar, bir vukuat görülmemesi, kaydedilmemesi gösteriyor ki, Risale-i Nur asayişin temel taşına hizmet eden bir sadaka-i makbule hükmündedir. Maddî ve manevî tehlikelerden bu memleketi muhafazaya vesile olduğu tahakkuk eden bir hakikat-ı Kur'aniyedir.
+
+@@ 1301
+Risale-i Nur'un ehemmiyetli bir parçası olan ve binler gençleri vatan, millet ve asayişin menfaatine terbiye eden Gençlik Rehberi'nin mahkemesi dolayısıyla Üstadımız hasta halinde iki defa İstanbul'a mahkemeye gidip yüzyirmi polisin kalabalığı dağıtmaya çalıştığı o mahkemede Gençlik Rehberi'nin hem müellifine hem naşirine ittifakla beraet ve ayrıca Rehber'in de içinde bulunduğu umum risalelere beş mahkeme beraet vermişken; onbeş günde teslimi lâzım gelen Gençlik Rehberi'nin onbeş aydan beri teslim edilmemesi ile Denizli ve Ankara Ağır Ceza Mahkemeleri beş ayda beraet ve iadesine karar verdikleri halde, Afyon Mahkemesi beş sene teslimi te'hir etmesiyle ve Diyarbakır havalisine, vilayat-ı şarkıyeye iman, din ve asayiş noktasında yüz vaiz kadar menfaatı bulunan bir zâtın kendi parasıyla aldığı hususî Nur nüshalarını -haklarında beş mahkemenin beraet kararı olmasına rağmen- müsadere edip vatana, millete faideli hizmetine mani' olmasıyla o sadaka-i makbule hükmündeki vesile-i def'-i bela bu suretle gizlendiğinden, bir buçuk milyar lira zarara vesile olan bu bela fırsat buldu, geldi denilebilir. Eğer beş mahkemenin ve İstanbul'un verdiği beraet neticesiyle o Gençlik Rehberi intişar etseydi, onun dersiyle intibaha gelen ve gelecek olan Müslüman gençler elbette başkalarının veyahut ihtilâlcilerin ifsadına meydan vermeyerek bir buçuk milyar lira zarardan bu milleti kurtarmaya ⟦P181⟧ sa'y ü gayret edecek idiler. Birbuçuk milyar liralık bu lekenin zuhuruna meydan vermeyecektiler...
+
+@@ 1302
+Evet, Üstadımız Eski Harb-i Umumî'de Rusya'daki esaretinde anlamış ki; manevî tahribat ile gençleri ifsad eden tehlike memleketimize de gelecek diye telaş edip, bütün kuvvetiyle o vakitten beri tahribat-ı maneviyeye bir siper olmak için Gençlik Rehberi gibi çok eserler yazdı. Kur'an-ı Hakîm'in derslerini neşretti. Lillahilhamd pekçok gençleri kurtarmaya vesile oldu... Şimdi ehl-i siyaset madem müsalemet-i umumiyeyi ve ittihad-ı milleti istiyor; çabuk, Pakistan'ın dahi ehemmiyetle nazara alıp ve Essıddık mecmuasında neşrettiği risalenin intişarına müsaade etsin.
+
+== 1304 (tekrar; ÇEVRİLMEYECEK) بِاسْمِه۪ سُبْحَانَهُ 
+   → بِاسْمِهِ سُبْحَانَهُ［あらゆる欠如から超絶し給うアッラーの御名によって］
+
+@@ 1305
+Kur'an-ı Hakîm'in bir kanun-u esasîsi olan ⟦A1: وَ لَا تَزِرُ وَازِرَةٌ وِزْرَ اُخْرٰى⟧ [Meali: Enâm Sûresi, 6:164; İsrâ Sûresi, 17:15; Fâtır Sûresi, 35:18; Zümer Sûresi, 39:7.] sırrıyla; birisinin hatasıyla başkası, hattâ kardeşi de olsa mes'ul olamaz. Şimdi yüz otuz risalede bir tek risalenin yüz sahifesinde bir sahife muannid insafsızların nazarında hata bile olsa, o yüzbin sahife olan yüz otuz kitabı mes'ul edecek dünyada bir kanun var mı? Halbuki bu otuz sene zarfında beş mahkeme aynı kitablara beraet vermişler. Hem Malatya mes'elesi münasebetiyle yirmi mahkeme de alâkadar olmuştular. O yirmi mahkeme bir suç bulamıyoruz dedikleri halde ve altı yüzbin nüshası dâhilde ve hariçte intişar ettiği halde hiç kimseye zarar vermemesi ve Avrupa'da en yüksek mekteb içinde Nur'un dershanesi diye ayırdıkları yerde Hristiyanlar dahi onları okuması ve âlem-i İslâm'da gayet takdir ile intişar etmesi, hattâ Pakistan'da çıkan Es-sıddık mecmuasının Risale-i Nur'un bir risalesini neşredip Diyanet Riyasetine göndermesi ve bu kadar intişarıyla beraber hiçbir âlim ona itiraz etmemesi gibi hakikatlar gösteriyor ki; elbette Diyanet dairesi Nurları himaye etmek hakikî bir vazifesidir. Diyanet dairesi, Meşihat-ı İslâmiye gibi yalnız Türkiye'nin din muallimi değil, belki umum âlem-i İslâm'a Meşihat-ı İslâmiye yerine alâkası, nezareti, münasebeti var. Âlem-i İslâm o Diyanet dairesine karşı tam hüsn-ü zan etmek, ⟦P182⟧ sû'-i tevehhüm etmemek, hususan bu zamanda ziyade lüzumu var. Hem de Türkiye ile ittifak etmeyen İslâmî hükûmetlerde o mübarek daireye karşı sû'-i tevehhüm gelmemesine büyük bir vesilesi olan ve âlem-i İslâmın her tarafında belki Avrupa'da takdire mazhar olmuş Risale-i Nur, o Diyanet dairesini hem şerefini muhafaza ediyor, hem âlem-i İslâm'a karşı o dairenin bir eseri olarak intişarı gayet lâzım ve zarurî olduğunu, bu noktayı ehl-i vukuf tam nazara alsınlar. Onun için bîçare Said Nursî ve Nur talebelerinden yüz derece ziyade Diyanet Riyaseti a'zâları, hocaları alâkadar olmak lâzım. Tâ ki, Risale-i Nur dinsizlerin taarruzlarına karşı muhafaza ve himaye edilsin. Mükerrer beraetler verildiği halde intişarına mani' olan desisecileri susturmak lâzım...
+
+== 1306 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+== 1308 (tekrar; ÇEVRİLMEYECEK) بِاسْمِه۪ سُبْحَانَهُ 
+   → بِاسْمِهِ سُبْحَانَهُ［あらゆる欠如から超絶し給うアッラーの御名によって］
+
+== 1309 (tekrar; ÇEVRİLMEYECEK) اَلسَّلَامُ عَلَيْكُمْ وَ رَحْمَةُ اللّٰهِ وَ بَرَكَاتُهُ 
+   → اَلسَّلَامُ عَلَيْكُمْ وَ رَحْمَةُ اللّٰهِ وَ بَرَكَاتُهُ［あなたがたの上に、平安と、アッラーの慈悲と、その祝福とがあらんことを］
+
+@@ 1310
+Ankara'da bir kardeşimizden Asâ-yı Musa ve Gençlik Rehberi'ni bahane ederek umum Nur risalelerini almak için gelmişler. O kardeşimiz Ağır Ceza Mahkemesi'nin Asâ-yı Musa hakkındaki beraet kararını gösterince Asâ-yı Musa'yı almaktan vazgeçmişler. Buldukları ve götürmek üzere gözlerinin önüne koydukları on kadar Gençlik Rehberi'nin de üzerine kendileri farkında olmayarak bazı kitablar koymuşlar. Giderken Gençlik Rehberi'ni de ne kadar aramışlarsa da bulamamışlar. Bu suretle Gençlik Rehberi kendi kerametiyle kendini muhafaza etmiş. Asâ-yı Musa ve Gençlik Rehberi hariç; birer tane aldıkları mecmua ve risaleleri de emniyetten tekrar iade etmişler.
+
+== 1311 (tekrar; ÇEVRİLMEYECEK) اَلْبَاقِى هُوَ الْبَاقِى 
+   → اَلْبَاق۪ى هُوَ الْبَاق۪ى［永続なる御方、ただかれのみが永続し給う］
+
+== 1312 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+@@ 1314
+Heyet-i Vekile'ye ve Tevfik İleri'ye
+
+@@ 1315
+Arzediyoruz ki: Şark Üniversitesi hakkında çok kıymetdar hizmetinizi Üstadımıza söyledik. O dedi: Ben hasta olmasaydım, ben de o mes'ele için vilayat-ı şarkıyeye gidecektim. Ben bütün ruh-u canımla Maarif Vekili'ni tebrik ediyorum. Hem ellibeş seneden beri, Medreset-üz Zehra namında Şark Üniversitesinin tesisine çalışmak ve o üniversiteyi biri Van'da, biri Diyarbekir'de, biri de Bitlis'te olmak üzere üç tane veya hiç olmazsa bir tane Van'da tesis etmek için, Hürriyetten evvel İstanbul'a geldim. Hürriyet çıktı, o mes'ele de geri kaldı.
+
+@@ 1316
+Sonra İttihadcılar zamanında Sultan Reşad'ın Rumeli'ye seyahatı münasebetiyle Kosova'ya gittim. O vakit Kosova'da büyük bir İslâmî dârülfünun tesisine teşebbüs edilmişti. Ben orada hem İttihadcılara, hem Sultan Reşad'a dedim ki:
+
+@@ 1317
+"Şark böyle bir dârülfünuna daha ziyade muhtaç ve âlem-i İslâmın merkezi hükmündedir." O vakit bana va'd ettiler. Sonra Balkan harbi çıktı, o medrese yeri istila edildi. Ben de dedim ki: "Öyle ise o yirmi bin altun lirayı Şark dârülfünununa veriniz." Kabul ettiler.
+
+@@ 1318
+Ben de Van'a gittim. Ve bin lira ile Van gölü kenarında Artemit'te temelini attıktan sonra harb-i umumî çıktı. Tekrar geri kaldı.
+
+@@ 1319
+Esaretten kurtulduktan sonra İstanbul'a geldim. Hareket-i Milliyeye hizmetimden dolayı Ankara'ya çağırdılar. Ben de gittim. Sonra dedim: Bütün hayatımda bu dârülfünunu takib ediyorum. Sultan Reşad ve İttihadcılar yirmibin altun lirayı verdiler. Siz de o kadar ilâve ediniz. Onlar yüz ellibin banknot vermeye karar verdiler. Ben dedim: Bunu meb'uslar imza etmelidirler.
+
+@@ 1320
+Bazı meb'uslar dediler: "Yalnız sen medrese usûlü ile sırf İslâmiyet noktasında gidiyorsun. Halbuki şimdi garblılara benzemek lâzım."
+
+@@ 1321
+Dedim: O vilayat-ı şarkıye Âlem-i İslâm'ın bir nevi merkezi hükmünde, fünun-u cedide yanında ulûm-u diniye de lâzım ve elzemdir. Çünki ekser enbiya şarkta ve ekser hükema garbda gelmesi gösteriyor ki, ⟦P184⟧ şarkın terakkiyatı din ile kaimdir.
+~~ BENZER tarihce:01013
+~~ KAYNAK FARKLARI (benzer → bu): “hükmündedir;” → “hükmünde,”; “enbiyanın” → “enbiya”; “” → “ve”; “hükemanın” → “hükema”
+~~ bu birimde ortak kısım: “O vilayat-ı şarkıye Âlem-i İslâm'ın … gelmesi gösteriyor ki, şarkın terakkiyatı”; benzer metinde ortak kısım: “O vilayat-ı şarkıye, âlem-i İslâmın … gelmesi gösteriyor ki; şarkın terakkiyatı”
+~~ MEVCUT ÇEVİRİSİ (yalnız ilgili bölge; %KOPYA tam metni getirir): ベディウッザマンは言う。「かの東部諸州は、イスラーム世界の一種の中心にもひとしい。そこでは、近代の諸学と並んで、宗教の諸学もまた必要であり、しかもこのうえなく必要なのである。なぜなら、預言者たちの多くが東方に、哲人たちの多くが西方に現れたことは、東方の進歩が宗教によって成り立つことを示しているからである。ほかの諸州では、もっぱら近代の諸学だけを教えさせるとしても、東方においては、いずれにせよ、民族と祖国との福利の名において、宗教の諸学が根本とならなければならない。
+
+@@ 1322
+{(Haşiye): Hattâ o zamandan evvel Türk olmayan bir talebem vardı. Eski medresemde hamiyetli ve gayet zeki o talebem ulûm-u diniyeden aldığı hamiyet dersiyle her vakit derdi: "Sâlih bir Türk elbette fâsık kardeşimden, babamdan bana daha ziyade kardeş ve akrabadır." Sonra aynı talebe tali'sizliğinden sırf maddî fünun-u cedide okumuş. Sonra ben dört sene sonra onun ile görüştüm. Hamiyet-i milliye bahsi oldu. O dedi ki: "Ben şimdi Râfızî bir Kürdü, sâlih bir Türk hocasına tercih ederim." Ben de "Eyvah" dedim. "Sen ne kadar bozulmuşsun." Bir hafta çalıştım, onu kurtardım, eski hakikatlı hamiyetine çevirdim. Sonra Meclis-i Meb'usandaki bana muhalefet eden meb'uslara dedim: "O talebenin evvelki hali Türk milletine ne kadar lüzumu var ve ikinci halinin ne kadar vatan menfaatına uygun olmadığını fikrinize havale ediyorum. Demek farz-ı muhal olarak siz başka yerde dünyayı dine tercih edip siyasetçe dine ehemmiyet vermeseniz de, herhalde şark vilayetlerinde din tedrisatına a'zamî ehemmiyet vermek lâzım." O vakit bana muhalif meb'uslar da çıkıp o layihamı yüz altmışüç meb'us imza ettiler. Bu kadar imzayı taşıyan bir istidayı, elbette yirmiyedi sene istibdad-ı mutlak onu bozamamış.}
+~~ BENZER tarihce:01014
+~~ KAYNAK FARKLARI (benzer → bu): “dersi ile” → “dersiyle”; “ve” → “”; “kardeştir” → “kardeş”; “talihsizliğinden,” → “tali'sizliğinden”; “esaretten gelince onunla konuştum.” → “onun ile görüştüm.”
+~~ bu birimde ortak kısım: “Türk olmayan bir talebem vardı. … bir Türk hocasına tercih ederim."”; benzer metinde ortak kısım: “Türk olmayan bir talebem vardı. … bir Türk hocasına tercih ederim.”
+~~ MEVCUT ÇEVİRİSİ: 以前、私には、トルコ人ではない一人の学徒がいた。私の昔のメドレセにいた、義侠心に富み、きわめて聡明なその学徒は、宗教の諸学から得た義侠心の教えによって、いつもこう言っていた。『正しき行いのトルコ人は、背徳者である兄弟や父よりも、私にとって必ずや、いっそう兄弟であり、身内です』。その後、その同じ学徒は、不運にも、もっぱら物質的な近代の諸学だけを学んだ。その後、私が――四年の後に――捕虜の身から帰って来た時、彼と語り合った。話は、民族への義侠心のことに及んだ。彼は言った。『今の私は、正しき行いのトルコ人の師（ホジャ）よりも、ラーフィド派のクルド人のほうを選びます』。
+~~ BENZER tarihce:01016
+~~ KAYNAK FARKLARI (benzer → bu): “” → “ve”; “hali,” → “halinin”; “menfaatine” → “menfaatına”; “her halde” → “herhalde”
+~~ bu birimde ortak kısım: “"O talebenin evvelki hali Türk … vilayetlerinde din tedrisatına a'zamî ehemmiyet”; benzer metinde ortak kısım: “O talebenin evvelki hali, Türk … vilayetlerinde din tedrisatına a'zamî ehemmiyet”
+~~ MEVCUT ÇEVİRİSİ: さて、議員諸氏よ！　かの学徒の初めの状態が、トルコの民にとってどれほど必要なものであるか、また、その第二の状態が、祖国の利益にどれほどかなわないものであるか、それをあなた方の考えに委ねる。してみれば――不可能を仮定するならば――たとえあなた方が、ほかの地において現世を宗教よりも重んじ、政治のうえで宗教に重きを置かないとしても、東部諸州においては、いずれにせよ、宗教の教育に最大の重きを置かなければならないのである」。
+
+@@ 1323
+Başka vilayetlerde sırf fünun-u cedide okutturursanız da şarkta herhalde millet, vatan maslahatı namına, ulûm-u diniye esas olmalıdır. Yoksa Türk olmayan müslümanlar, Türk'e hakikî kardeşliği hissedemiyecek. Şimdi bu kadar düşmanlara karşı teavün ve tesanüde mecburuz.
+~~ BENZER tarihce:01013
+~~ KAYNAK FARKLARI (benzer → bu): “okuttursanız” → “okutturursanız”; “her halde” → “herhalde”; “kardeşliğini hissedemeyecek.” → “kardeşliği hissedemiyecek.”
+~~ bu birimde ortak kısım: “Başka vilayetlerde sırf fünun-u cedide … düşmanlara karşı teavün ve tesanüde”; benzer metinde ortak kısım: “Başka vilayetlerde sırf fünun-u cedide … düşmanlara karşı, teavün ve tesanüde”
+~~ MEVCUT ÇEVİRİSİ (yalnız ilgili bölge; %KOPYA tam metni getirir): なぜなら、預言者たちの多くが東方に、哲人たちの多くが西方に現れたことは、東方の進歩が宗教によって成り立つことを示しているからである。ほかの諸州では、もっぱら近代の諸学だけを教えさせるとしても、東方においては、いずれにせよ、民族と祖国との福利の名において、宗教の諸学が根本とならなければならない。さもなくば、トルコ人でないムスリムたちは、トルコ人に対する真の兄弟愛を感じることができないであろう。今、これほど多くの敵を前にして、われらは助け合いと連帯とを必要としている。さらに、このことについて、真実に満ちた一つの例を、あなた方にお話ししよう。
+
+@@ 1324
+Şimdi ben zehir hastalığı ile ziyade rahatsız vaziyette ve çok ihtiyarlık sebebiyle ellibeş senelik bir gaye-i hayatımı görüp takib etmekten mahrum kaldığım gibi, Ankara'ya gidip şark terakkiyatının anahtarı olan bu müesseseye çalışanları ruh u canımla tebrik etmekten dahi mahrum kalıyorum.
+
+@@ 1325
+Yalnız otuzbeş sene evvel Ebuzziya matbaasında tab'edilen Münazarat ve Saykal-ül İslâmiye namındaki eserim elbette Maarif Vekili'nin nazarından kaçmamış. Benim bedelime o eser konuşsun. Ben hayatımdan ümidim kesilmiş gibiyim. Fakat o azîm üniversitenin temelleri ve esasatı ve manevî bir proğramı ve muazzam bir tedrisatı nev'inden Risale-i Nur'un yüzelli risalesini kendime tevkil ediyorum. Bu vatan ve milletin istikbalinin fedakâr genç üniversite talebelerine ve maarif dairesine arzedip bu mes'elede muvaffakıyete mazhar olan Tevfik İleri'nin bu bîçare Said'e bedel Risale-i Nur'a himayetkârane sahib çıkmasını rahmet-i İlahiyeden niyaz ediyorum.
+
+== 1326 (tekrar; ÇEVRİLMEYECEK) اَلْبَاقِى هُوَ الْبَاقِى 
+   → اَلْبَاق۪ى هُوَ الْبَاق۪ى［永続なる御方、ただかれのみが永続し給う］
+
+@@ 1327
+Çok hasta, çok ihtiyar, garib, tecrid içinde
+
+== 1328 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+@@ 1329
+Doğu Üniversitesi hakkında, tahrifçi bir gazeteye cevabdır:
+
+@@ 1330
+Muhalif bir partinin şiddetli ve tenkidçi tarafından bir mensubu, yani Ulus'un 1.1954 tarihli nüshasında yazılan Atatürk Üniversitesi hakkındaki makaleye cevab hükmünde o üniversitenin hakikatını beyan ediyoruz. Şöyle ki:
+
+## Sonraki bağlam (çevrilmeyecek)
+Şimdi Atatürk Üniversitesi namı verilen bu dârülfünunun küşadına Üstadımız Said Nursî 50 seneden beri büyük bir gayretle çalışmıştır. Üstadımız İttihadcılara muhalif olduğu halde onlar ve Sultan Reşad bu dârülfünunun inşası için 19 bin altun tahsis etmiş, Van'da üstadımız temellerini atmıştı. Fakat 
+Bu Şark Üniversitesi'nin o cihanşümul kıymet ve ehemmiyetini bir bahr-i ummandan bir katre takdim eder misillü iki-üç nokta olarak arzederiz:

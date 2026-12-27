@@ -1,0 +1,788 @@
+# PARÇA asamusa_004 — Asâ-yı Mûsa (sayfa 177–270)
+
+## Terimler (bu parçada geçenler; bağlayıcı)
+vacib ul vucud → 必然的に在る御方
+kadir i zulcelal → 威厳あふれる全能の御方
+rahman → 慈悲あまねく御方（ラフマーン）
+munim → 恵み主
+kerim → 寛大なる御方  ※Kur'an-ı Kerim'de 尊き
+nakkas → 彩りの匠
+hakem → 裁定者（ハカム）
+adl → 公正（アドル）
+ferd → 無二なる御方（ファルド）  ※İsm-i Ferd
+ism i azam → 最大の御名（イスム・アーザム）
+esma i husna → 最も美しき御名（美名）
+musemma → 御名の主  ※isim için 名指されるもの
+sifat → 属性  ※Allah için 御属性
+tecelli → 顕現
+cilve → 顕れ
+celal → 威厳（ジャラール）  ※cemal ile karşıt kullanımda
+cemal → 美（ジャマール）
+kemal → 完全性  ※kemal-i intizam: 完全なる秩序; kemalât: 諸々の完成・完全性
+rububiyet → 主性（ルブービーヤ）  ※養い育て統べる主としての働き
+hakimiyet → 統治・主権
+azamet → 偉大さ
+kudret → 御力  ※insan/mahluk için 力
+hikmet → 叡智  ※felsefe/tabiî ilim manasında 哲学・学問; "hikmet-i beşeriye" 人間の哲学
+inayet → 恩顧
+rahmet → 慈悲
+sikke → 刻印
+kuran i hakim → 英知に満ちたクルアーン
+kur an i mu ciz → 奇跡の語りなるクルアーン  ※Kur'an-ı Mu'ciz-ül Beyan
+kuran i kerim → 尊きクルアーン
+mucize → 奇跡  ※mu'cizat 諸奇跡
+ayat i tekviniye → 創造における徴
+ayet → 御言葉（アーヤ）  ※Kur'an âyeti; kevnî delil manasında 徴; sayı verirken 節
+ayat → 御言葉・徴
+sure → 章  ※sure adı §7
+tefsir → 解釈（タフスィール）  ※eser için 注釈書
+nazim → 構成（ナズム）  ※Kur'an nazmı; şiir ise 韻文
+peygamber → 預言者
+risalet i ahmediye → ムハンマドの使徒性  ※Ahmediye: アフマドの使徒性
+risalet → 使徒性
+sahs i manevi → 精神的共同人格  ※bir şahıs hakkında 霊的人格
+seriat → シャリーア（聖法）
+vacib → 必須（ワージブ）  ※kelâm/felsefede 必然（的存在）
+namaz → 礼拝
+ramazan i serif → 尊きラマダーン月
+ramazan → ラマダーン月
+tesbih → 讃美（タスビーフ）  ※alet ise 数珠
+hamd → 称讃
+sena → 賛辞
+fikir → 思索・考え
+iman → 信仰（イーマーン）  ※parantez yalnız ilk geçişte
+hakikat → 真理  ※bir şeyin iç yüzü manasında 真実相・実相
+hakaik → 諸真理
+kufur → 不信仰
+hidayet → 導き
+gaflet → 無自覚（ガフラ）  ※アッラーを忘れた状態
+sefahet → 放蕩
+hasir → 復活（ハシュル）  ※haşr-i cismanî 肉体の復活, haşr-i a'zam 最大の復活
+mahser → 召集の場（マフシャル）
+mizan → 秤（ミーザーン）  ※düzen/ölçü manasında 均衡・尺度
+sirat → スィラートの橋
+sirat i mustakim → 真っすぐな道
+kabir → 墓
+ahiret → 来世
+melaike → 天使
+cin → ジン
+gayb → 不可視（ガイブ）  ※gaybî 不可視界よりの
+alem i emir → 命令の世界
+dunya → 現世  ※yerküre/âlem manasında 世界
+baki → 永続する
+beka → 永続
+zeval → 衰滅
+ezeli → 無始の
+sermedi → 常久の
+mevcudat → 存在物
+kainat → 万有  ※bağlama göre 宇宙
+alem → 世界
+nizam → 秩序
+tabiat → 自然
+feylesof → 哲学者
+muhal → 不可能  ※farz-ı muhal: 不可能を仮定するならば
+temsil → 譬え
+kalb → 心  ※organ ise 心臓
+ruh → 魂  ※霊魂; "Ruh-ul Kudüs" 聖なる霊
+akil → 理性
+mahiyet → 本質
+istidad → 素質
+fitrat → 天性（フィトラ）  ※yaratılış manasında 創造
+ehl i kufur → 不信仰の徒
+avam → 一般の人々
+havas → 選ばれた人々
+risale i nur → 『リサーレイ・ヌール』  ※kitap külliyatı; 『』ile
+nurlar → 『ヌール』の諸書  ※Risale-i Nur kasdediliyorsa; değilse 光
+nur talebe → ヌールの学徒
+risale → 論考
+bediuzzaman → ベディウッザマン  ※(時代の比類なき人)
+ustad → 師  ※hitapta わが師よ／師; Üstadımız われらの師
+soz → 言葉  ※Yirminci Söz: 第二十の言葉
+mektub → 書簡  ※Yirminci Mektub: 第二十の書簡; sıradan mektup: 手紙
+lem a → 閃光  ※Otuzuncu Lem'a: 第三十の閃光
+sualar → 『光線集』
+sua → 光線  ※Yedinci Şua: 第七の光線
+tarihce i hayat → 『生涯史』  ※genel isim ise 生涯の歴史
+zerre → 微粒子
+tilsim → 謎・封印された秘密（ティルスム）
+hizmet → 奉仕
+hakki → ハック
+hilmi → ヒルミ
+emin → エミン
+imam i ali → アリー  ※İmam-ı Ali: イマーム・アリー
+mevlana → マウラーナー  ※Rumî
+mevlana cami → マウラーナー・ジャーミー
+ibn i sina → イブン・スィーナー
+farabi → ファーラービー
+eskisehir → エスキシェヒル
+medine i munevvere → 光輝のマディーナ
+medine → マディーナ
+zihayat → 生命あるもの
+manzume i semsiye → 太陽系
+seyyarat → 惑星
+hakim → 英明なる御方（ハキーム）  ※Hakîm (hikmet sahibi); Hâkim (hükmeden) ise 統治者・裁定者; mahkeme hâkimi 裁判官; felsefeci "hakîm/hükema" 哲人
+rahim → 慈愛深き御方（ラヒーム）
+alim → 全知なる御方  ※Alîm; âlim/ülema (şahıs): 学者
+kadir → 全能なる御方  ※Kadîr; Leyle-i Kadir ayrıdır
+vedud → 慈しみ深く愛し給う御方
+ism i → 御名  ※İsm-i Rahman: 「慈悲あまねく御方」の御名
+lisan i hal → あり様の言葉（無言の言葉）
+hilkat → 創造
+icad → 存在を与えること
+hak → 真理・権利・正当  ※bağlama göre; ihkak-ı hak 権利の実現
+vucud → 存在  ※beden manasında 身体
+kufv → 比類
+pencere → 窓（第二十一の窓）  ※Yirmibirinci Pencere
+bereket → 祝福（バラカ）
+tercuman → 代弁者  ※mecazî
+vesselam → 平安あれ（ワッサラーム）
+mazhar → 顕れの場
+ziya → 光輝  ※nur'dan ayrı
+kesret → 多
+kabiliyet → 受容力
+ummi → 読み書きを学ばれなかった（ウンミー）
+elif → アリフ
+malik → 所有し給う御方（マーリク）  ※ism-i İlahî
+aktab → 枢軸（クトゥブ）たる大聖者たち
+masdar → 源泉  ※müessir kaynak
+mistar → 罫を引くための型
+istigna → 自足の驕り  ※menfî manada
+dellal → 触れ役  ※Kur'an dellâlı
+cemil → 美しき御方（ジャミール）  ※ism-i
+habib i rahmani → 慈悲あまねく御方に愛されし御方
+ayine i samedani → サマドなる御方の鏡
+kitab i kebir i kainat → 万有という大いなる書物
+hassa → 特質  ※hayatın hâssaları
+tanzim → 秩序づけ  ※fiil-i tanzim
+mertebe → 位階  ※Lem'a-i Arabiye
+istirak → 主権の分かち合い  ※hâkimiyette
+dellal i saltanat → 王権を告げ知らせる布告者
+sema → 旋舞（サマーウ）  ※Mevlevî
+tilsim i kainat → 万有の封印された秘密（ティルスム）
+ferman i azam → 至大なる勅令
+sikk → シック  ※kâhin
+mevzu → 捏造（マウドゥーウ）  ※hadis
+mevcud → 存在し給う御方（マウジュード）  ※isim
+ibn i rusd → イブン・ルシュド
+tasdik → 真実と認めること（タスディーク）  ※tasavvur mukabili
+muktezi → 要請する事由
+mahser i acaib → 諸々の驚異の集う場
+ism i hak → 「真理なる御方（ハック）」の御名
+hakikat i hasriye → 復活の真理
+mecmua → 集成  ※Nur mecmuaları
+hulf ul vad → 約束を違えること
+nokta → 『ヌクタ（点）』  ※risale adı
+habib → 愛されし者（ハビーブ）
+makam → 語りの場  ※belâgat
+suret → 様相  ※Onuncu Söz'deki On İki Suret
+hazine i hassa → 王室の御金庫
+vuzuh → 明快さ
+mukellef → 責務を課された者（ムカッラフ）
+ilanname → 布告書
+zat i muciznuma → 奇跡を示される御方
+ihya → 生かすこと（生命を与えること）  ※hayat vermek
+hakikat i hariciye → 外界に実在する真理
+medar → 根拠  ※Birinci Medar
+ukul → 諸々の知性体（ウクール）  ※felsefî akıllar
+fail → 行為の主（ファーイル）  ※nahiv
+istida → 請願書
+rehber → 『青年の導き』  ※Gençlik Rehberi
+misafirhane → 客舎
+delalet → 証し  ※remiz ve işaretten kuvvetli derece
+haber → 述語（ハバル）  ※nahiv
+kitab i kebir → 大いなる書物
+dar i ahiret → 来世の館
+latife → 精妙な機能（ラティーファ）  ※insandaki
+cevher → 実体（ジャウハル）  ※kelâm
+esas → 事件番号  ※numarası
+cevhere → 宝玉のごとき実体（ジャウハラ）
+saltanat → 王権（の実質）  ※mana-yı saltanat
+istikamet → まっすぐであること（イスティカーマ）
+mevsuf → 御属性を具え給う御方  ※Allah hakkında
+akli gozune inmis → 理性が目にまで下り落ちた
+burhan → ブルハン  ※şahıs
+izhar → 『イズハール』  ※kitap
+zahir → 外に顕れたる御方  ※isim
+
+## Önceki bağlam (çevrilmeyecek)
+اَلْحَمْدُ لِلّٰهِ عَلٰى د۪ينِ اْلاِسْلَامِ وَ كَمَالِ اْلا۪يمَانِ [Meali: Bize ihsan ettiği İslâm dini ve mükemmel iman nimeti sebebiyle Allaha hamd olsun.]
+سُبْحَانَكَ لَا عِلْمَ لَنَٓا اِلَّا مَا عَلَّمْتَنَٓا اِنَّكَ اَنْتَ الْعَل۪يمُ الْحَك۪يمُ [Meali: "Seni her türlü noksandan tenzih ederiz. Senin bize öğrettiğinden başka bilgimiz yoktur. Muhakkak ki Sen, ilmi ve hikmeti herşeyi kuşatan Alîm-i Hakîmsin." Bakara Sûresi, 2:32.]
+
+## BİRİMLER
+
+@@ 802 [başlık]
+Dördüncü Hüccet-i İmaniye
+
+@@ 803
+Otuzuncu Lem'anın İkinci Nüktesi ⟦A1: وَاِنْ مِنْ شَيْءٍ اِلَّا عِنْدَنَا خَزَٓائِنُهُ وَمَا نُنَزِّلُهُٓ اِلَّا بِقَدَرٍ مَعْلُومٍ⟧ [Meali: "Hiçbir şey yoktur ki, hazineleri Bizim yanımızda olmasın. Herşeyi Biz belirli bir miktarla indiririz." Hicr Sûresi, 15:21.] âyetinin bir nüktesi ve bir ism-i a'zam veyahud ism-i a'zamın altı nurundan bir nuru olan "Adl" isminin bir cilvesi, Birinci Nükte gibi Eskişehir Hapishanesinde uzaktan uzağa göründü. Onu yakınlaştırmak için yine temsil yoluyla deriz:
+~~ BENZER lemalar:01919
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “⟨Arapça⟩ âyetinin bir nüktesi ve … için yine temsil yoluyla deriz:”
+~~ MEVCUT ÇEVİRİSİ: ⟨Arapça⟩［「いかなるものであれ、その宝庫がわれらのもとにないものはない。われらはそれを、ただ定められた量をもってのみ下すのである」（ヒジュル章15:21）］という御言葉（アーヤ）の一つの機微と、一つの最大の御名（イスム・アーザム）、あるいは最大の御名の六つの光のうちの一つの光である「公正（アドル）」の御名の一つの顕れとが、第一の機微と同じように、エスキシェヒルの監獄において、遠くかなたから姿を見せた。それを近くへ引き寄せるために、ここでもまた譬えの道によって述べよう。
+
+== 804 (tekrar; ÇEVRİLMEYECEK) Şu kâinat öyle bir saraydır ki, o sarayda mütemadiyen tahrib ve tamir içinde çalkalanan bir şehir var.. ve o şehirde her vakit harb ve hicret içinde kaynayan bi…
+   → この万有は、次のような宮殿である。その宮殿の中には、絶え間ない破壊と修復のうちに揺れ動く一つの都市がある。その都市の中には、いつの時も戦いと移住のうちに沸き立つ一つの国がある。その国の中には、いつの時も死と生のうちに転変する一つの世界がある…
+
+== 805 (tekrar; ÇEVRİLMEYECEK) İşte cesed-i hayvanînin hüceyratından ve kandaki küreyvat-ı hamra ve beyzadan ve zerratın tahavvülâtından ve cihazat-ı bedeniyenin ⟦P178⟧ tenasübünden tut, tâ d…
+   → 見よ、動物の身体の細胞、血液の中の赤血球と白血球、微粒子の変転、身体の諸器官の釣り合いから始まって、海の収入と支出、地下の泉の収入と消費、動物と植物の誕生と死、秋と春の破壊と修復、諸元素と星々の務めと運行、さらには死と生、光輝と闇、熱さと寒…
+
+== (… arada 4 tekrar birimi daha …)
+
+== 810 (tekrar; ÇEVRİLMEYECEK) Bir sineğin hakk-ı hayatını rahîmane muhafaza eden bir rahmet, bir hikmet; acaba haşri getirmemekle umum zîşuurların hadsiz hukuk-u hayatlarını ve nihayetsiz me…
+   → 一匹の蠅の生きる権利を、慈愛深く守る慈悲、そして叡智が、いったい、復活をもたらさないことによって、すべての意識あるものたちの限りない生きる権利と、果てしない存在物の果てしない権利とを、失わせることがあろうか。また、こう言い表すことが許される…
+
+== 811 (tekrar; ÇEVRİLMEYECEK) Evet âhireti inkâr etmek isteyen adam, evvelce bütün dünyayı bütün hakaikıyla inkâr etmeli. Yoksa, dünya bütün hakaikıyla, yüzbin lisanla onu tekzib ederek bu y…
+   → そうである。来世を否認しようとする者は、まず、現世のすべてを、そのあらゆる真理もろともに否認しなければならない。さもなくば、現世は、そのあらゆる真理をもって、十万の舌をもって彼の言葉を偽りとし、この嘘において彼が十万倍もの嘘つきであることを…
+
+@@ 813 [başlık]
+Beşinci Hüccet-i İmaniye
+
+== 814 (tekrar; ÇEVRİLMEYECEK) İsm-i A'zam'ın altı nurundan üçüncü nuruna işaret eden
+   → 最大の御名の六つの光のうち、第三の光を指し示す
+
+@@ 815
+Üçüncü Nükte ⟦A1: اُدْعُ اِلٰى سَب۪يلِ رَبِّكَ بِالْحِكْمَةِ⟧ [Meali: "Rabbinin yoluna hikmetle çağır." Nahl Sûresi, 16:125.] âyetinin bir nüktesi ve bir İsm-i A'zam veya İsm-i A'zam'ın altı nurundan bir nuru olan "İsm-i Hakem"in bir cilvesi Ramazan-ı Şerifte görüldü. Ona yalnız bir işaret olarak "Beş Nokta"dan ibaret Üçüncü Nükte acele olarak yazıldı; müsvedde halinde kaldı.
+~~ BENZER lemalar:01931
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “⟨Arapça⟩ âyetinin bir nüktesi ve … olarak yazıldı; müsvedde halinde kaldı.”
+~~ MEVCUT ÇEVİRİSİ: ⟨Arapça⟩［「叡智をもって、あなたの主の道へと招け」（蜜蜂章16:125）］という御言葉の一つの機微と、一つの最大の御名、あるいは最大の御名の六つの光のうちの一つの光である「裁定者（ハカム）」の御名の一つの顕れとが、尊きラマダーン月に見えた。それへのほんの一つの示唆として、五つの論点から成る第三の機微が急いで書かれ、草稿のまま残された。
+
+@@ 816
+Üçüncü Nükte'nin Birinci Noktası:
+
+== 817 (tekrar; ÇEVRİLMEYECEK) Onuncu Söz'de işaret edildiği gibi: İsm-i Hakem'in tecelli-i a'zamı şu kâinatı öyle bir kitab hükmüne getirmiş ki, her sahifesinde yüzer kitab yazılmış.. ve her…
+   → 第十の言葉で示唆したとおり、「裁定者」の御名の最大の顕現は、この万有を、次のような一巻の書物となした。その一頁ごとに幾百もの書物が書かれ、その一行ごとに幾百もの頁が収められ、その一語ごとに幾百もの行があり、その一文字ごとに幾百もの語があり、…
+
+== 818 (tekrar; ÇEVRİLMEYECEK) Evet bu kitab-ı kebirin bir sahifesi, zemin yüzüdür. O sahifede nebatat, hayvanat taifeleri adedince kitablar, birbiri içinde, beraber, bir vakitte, yanlışsız, …
+   → そうである。この大いなる書物の一頁は、大地の面である。その頁には、植物と動物の種族の数だけの書物が、互いに入り交じり、ともに、同じ時に、誤りなく、きわめて完全なるかたちで、春の季節に書かれるのが、目に見えている。この頁の一行は、一つの庭園で…
+
+== (… arada 3 tekrar birimi daha …)
+
+== 822 (tekrar; ÇEVRİLMEYECEK) Ve hâkeza.. buna kıyasen kâinat kitabının bütün satırları, sahifeleri böyle İsm-i Hakem ve Hakîm'in cilvesiyle yalnız herbir sahifesi değil, belki herbir satırı…
+   → かくのごとし……。これに準じて、万有という書物のすべての行、すべての頁は、「裁定者」にして「英明なる御方」の御名の顕れによって、ただその一頁一頁のみならず、一行一行、一語一語、一文字一文字、一点一点に至るまで、それぞれが一つの奇跡とされてい…
+
+== 823 (tekrar; ÇEVRİLMEYECEK) Evet bu Kur'an-ı Azîm-i Kâinat'ın herbir âyet-i tekviniyesi, o âyetin noktaları ve hurufu adedince mu'cizeler gösterdiklerinden, elbette serseri tesadüf, kör ku…
+   → そうである。万有というこの偉大なるクルアーンの、創造の徴（アーヤ）の一つ一つは、その徴の点と文字の数だけの奇跡を示している。それゆえ、さまよう偶然や、盲目の力や、目的もなく、秤もなく、意識もない自然が、かの叡智に満ち、すべてを見通す洞察に満…
+
+@@ 824
+Üçüncü Nükte'nin İkinci Noktası:
+
+== 825 (tekrar; ÇEVRİLMEYECEK) "İki Mes'ele"dir.
+   → これは「二つの問題」から成る。
+
+== 826 (tekrar; ÇEVRİLMEYECEK) Birinci Mes'ele:
+   → 第一の問題
+
+== 827 (tekrar; ÇEVRİLMEYECEK) Onuncu Söz'de beyan edildiği gibi.. nihayet kemalde bir cemal ve nihayet cemalde bir kemal, elbette kendini görmek ve göstermek ve teşhir etmek istemesi; en esa…
+   → 第十の言葉で明らかにしたとおり、極みに達した完全性のうちにある美と、極みに達した美のうちにある完全性とが、自らを見、自らを示し、披露することを望むのは、最も根本的な法則である。そして、この根本的な普遍の原則にもとづいて、万有という大いなる書…
+
+== 828 (tekrar; ÇEVRİLMEYECEK) İşte ey gafil insan! Bu Hâkim-i Hakem-i Hakîm-i Zülcelali Velcemal, sana karşı kendisini herbir mahlukuyla böyle hadsiz ve parlak tarzlarda tanıttırmak ve sevdi…
+   → さあ、無自覚な人間よ！　威厳と美とを具え給う、この統治者にして裁定者にして英明なる御方が、その被造物の一つ一つをもって、このように限りない、輝かしい仕方で、おまえに対して御自らを知らしめ、愛させることを望んでおられるというのに、おまえが、か…
+
+@@ 829
+İkinci Noktanın İkinci Mes'elesi:
+
+== 830 (tekrar; ÇEVRİLMEYECEK) Bu kâinatın Sâni'-i Kadîr ve Hakîm'inin mülkünde iştirak yeri yoktur. Çünki herşeyde nihayet derecede intizam bulunduğundan, şirki kabul edemez. Çünki müteaddid…
+   → この万有の、全能にして英明なる造り主の王国には、参与の余地はない。なぜなら、あらゆるものに極度の整然たる秩序があり、それは多神崇拝（シルク）を容れ得ないからである。というのも、いくつもの手が一つの⟦P313⟧仕事に入り混じれば、その仕事は乱…
+
+== 831 (tekrar; ÇEVRİLMEYECEK) Halbuki bu kâinat öyle bir tarzda yaratılmış ki; bir çekirdeği halketmek için, bir ağacı halkedebilir bir kudret lâzımdır. Ve bir ağacı halketmek için de kâinat…
+   → ところが、この万有は、次のような仕方で創造されている。すなわち、一粒の種を創造するためには、一本の樹を創造し得る御力が必要であり、一本の樹を創造するためにもまた、万有を創造し得る御力が必要なのである。そして、もし万有の内に指を差し入れる同位…
+
+== (… arada 17 tekrar birimi daha …)
+
+== 850 (tekrar; ÇEVRİLMEYECEK) İkinci Mes'ele:
+   → 第二の問題
+
+== 851 (tekrar; ÇEVRİLMEYECEK) İsm-i Hakem ve Hakîm, bedahet derecesinde Resul-i Ekrem Aleyhissalâtü Vesselâm'ın risaletine delalet ve istilzam ediyor denilebilir. Evet madem gayet manidar bi…
+   → 「裁定者」と「英明なる御方」との御名は、自明と言えるほどに、最も高貴なる使徒（彼に祝福と平安あれ）の使徒性を指し示し、それを必然のものとしている、と言うことができる。そうである。きわめて意味深い書物は、それを教え授ける師を求める。きわめて麗…
+
+@@ 852
+Evet nasılki İsm-i Hakîm'in cilve-i a'zamı ile, a'zamî derecede risalet-i Ahmediyeyi iktiza ediyor; öyle de esma-i hüsnadan Allah, Rahman, Rahîm, Vedud, Mün'im, Kerim, Cemil, Rab gibi çok isimlerin herbiri, kâinatta görünen bir cilve-i a'zamla, a'zamî derecede ve mertebe-i kat'iyyette risalet-i Ahmediyeyi (A.M.) istilzam ederler.
+~~ BENZER lemalar:01974
+~~ KAYNAK FARKLARI (benzer → bu): “Hakem ve” → “”
+~~ MEVCUT ÇEVİRİSİ: そうである。「裁定者」と「英明なる御方」との御名の最大の顕れが、最大の度合いにおいてムハンマドの使徒性を要請するのと同じように、最も美しき御名のうち、アッラー、慈悲あまねく御方（ラフマーン）、慈愛深き御方（ラヒーム）、慈しみ深く愛し給う御方（ワドゥード）、恵み主（ムンイム）、寛大なる御方（カリーム）、美しき御方（ジャミール）、主（ラッブ）のごとき多くの御名の一つ一つもまた、万有に見られる最大の顕れをもって、最大の度合いにおいて、決定的な確かさの段階において、ムハンマドの使徒性（彼に祝福と平安あれ）を必然のものとするのである。
+
+== 853 (tekrar; ÇEVRİLMEYECEK) Meselâ: İsm-i Rahman'ın cilvesi olan rahmet-i vasia, o Rahmeten lil-âlemîn ile tezahür eder. Ve İsm-i Vedud'un cilvesi olan tahabbüb-ü İlahî ve taarrüf-ü Rabban…
+   → たとえば、「慈悲あまねく御方」の御名の顕れである広大なる慈悲は、かの「諸世界への慈悲」なる御方によって現れ出る。「慈しみ深く愛し給う御方」の御名の顕れである、アッラーが御自らを愛させ給うことと、主が御自らを知らしめ給うこととは、かの万有の主…
+
+@@ 854
+Elhasıl: Madem kâinat mevcuddur ve inkâr edilmiyor; elbette kâinatın renkleri, zînetleri, ışıkları, ziyaları, sıfatları, hayatları, rabıtaları hükmünde olan hikmet, inayet, rahmet, cemal, nizam, mizan, zînet gibi meşhud hakikatlar, hiçbir cihetle inkâr edilmez. Madem o sıfatların, fiillerin inkârı mümkün değildir; elbette o sıfatların mevsufu ve o fiillerin fâili ve o ziyaların güneşi olan Zât-ı Vâcib-ül Vücud, Hakîm, Kerim, Rahîm, Cemil, Hakem, Adl dahi hiçbir cihetle inkâr edilmez ve inkârı kabil olmaz. Ve elbette o sıfatların ve o fiillerin medar-ı zuhurları, belki medar-ı kemalleri, belki medar-ı tahakkukları olan rehber-i ekber, muallim-i ekmel ve dellâl-ı a'zam ve tılsım-ı kâinatın keşşafı ve âyine-i Samedanî ve Habib-i ⟦P189⟧ Rahmanî olan Muhammed Aleyhissalâtü Vesselâm'ın risaleti hiçbir cihetle inkâr edilmez. Âlem-i hakikatın ve hakikat-ı kâinatın ziyaları gibi, bunun risaleti dahi kâinatın en parlak bir ziyasıdır.
+~~ BENZER lemalar:01977
+~~ KAYNAK FARKLARI (benzer → bu): “bu” → “o”
+~~ bu birimde ortak kısım: “Madem kâinat mevcuddur ve inkâr … kâinatın en parlak bir ziyasıdır.”
+~~ MEVCUT ÇEVİRİSİ: 万有は存在しており、それは否認されない。であるからには、万有の色彩、装飾、明かり、光輝、属性、生命、紐帯に等しいものである、叡智、恩顧、慈悲、美、秩序、均衡、装飾のごとき、目に見えて明らかな諸真理は、いかなる面においても否認され得ない。これらの属性と働きとを否認することは不可能である。であるからには、それらの属性を具え給う御方、それらの働きを行い給う御方、それらの光輝の太陽であられる、必然的に在る御方、英明にして、寛大にして、慈愛深く、美しく、裁定者にして、公正なる御方もまた、いかなる面においても否認されず、その否認は可能ではない。そして、それらの属性とそれらの働きとが現れ出るための軸、さらには完成するための軸、さらには実現するための軸であられる、最も偉大なる導き手、最も完全なる師、最大の触れ役、万有の謎（ティルスム）を解き明かす御方、サマドなる御方の鏡、慈悲あまねく御方に愛されし御方であるムハンマド（彼に祝福と平安あれ）の使徒性は、いかなる面においても否認され得ない。真理の世界の光輝、万有の真実相の光輝と同じように、この御方の使徒性もまた、万有の最も輝かしい一つの光輝なのである。
+
+== 855 (tekrar; ÇEVRİLMEYECEK) عَلَيْهِ وَعَلٰٓى اٰلِه۪ وَصَحْبِهِ الصَّلَاةُ وَالسَّلَامُ بِعَدَدِ عَاشِرَاتِ الْاَيَّامِ وَذَرَّاتِ الْاَنَامِ 
+   → عَلَيْهِ وَعَلٰٓى اٰلِهِ وَصَحْبِهِ الصَّلَاةُ وَالسَّلَامُ بِعَدَدِ عَاشِرَاتِ الْاَيَّامِ وَذَرَّاتِ الْاَنَامِ［日々のうちの…
+
+== 856 (tekrar; ÇEVRİLMEYECEK) سُبْحَانَكَ لَا عِلْمَ لَنَٓا اِلَّا مَا عَلَّمْتَنَٓا اِنَّكَ اَنْتَ الْعَل۪يمُ الْحَك۪يمُ 
+   → سُبْحَانَكَ لَا عِلْمَ لَنَٓا اِلَّا مَا عَلَّمْتَنَٓا اِنَّكَ اَنْتَ الْعَل۪يمُ الْحَك۪يمُ［「あなたに讃えあれ。あなたがわれらに教え給うたもののほか…
+
+@@ 858 [başlık]
+Altıncı Hüccet-i İmaniye
+
+@@ 859
+(Onuncu Söz'ün Dokuzuncu Hakikatı)
+
+== 860 (tekrar; ÇEVRİLMEYECEK) Bâb-ı ihya ve imatedir. İsm-i Hayy-u Kayyum'un, Muhyî ve Mümit'in cilvesidir.
+   → 生を与えることと死を与えることの門である。「永生にして自存なる御方（ハイイ・カイユーム）」の御名と、「生を与え給う御方（ムフイー）」「死を与え給う御方（ムミート）」の御名の顕れである。
+
+== 861 (tekrar; ÇEVRİLMEYECEK) Hiç mümkün müdür ki: Ölmüş, kurumuş koca Arzı ihya eden ve o ihya içinde herbiri beşer haşri gibi acib, üçyüz binden ziyade enva'-ı mahlukatı haşr u neşredip ku…
+   → はたして、ありうることであろうか。死んで枯れ果てた広大なる大地に生を与え、その蘇りのうちに、一つひとつが人間の復活のように驚くべき、三十万種を超える被造物を甦らせては地に広めて、その御力を示し、その甦りと広がりのうちに、極度の混在と入り交じ…
+
+== (… arada 6 tekrar birimi daha …)
+
+== 868 (tekrar; ÇEVRİLMEYECEK) Hem bu bahar haşrine benzeyen, dünyanın her devrinde, her asrında, hattâ gece gündüzün tebdilinde hattâ cevv-i havada bulutların icad u ifnasında haşre nümune v…
+   → さらにまた、あなたは自らの目で見ている。かれが、この春の復活に似たものとして、世界のあらゆる時期に、あらゆる世紀に、さらには昼と夜との交替に、さらには大気のうちに雲を生じさせては消し去ることに、復活の雛形となり、類例となり、徴候となる彩りを…
+
+== 869 (tekrar; ÇEVRİLMEYECEK) فَانْظُرْ اِلٰى اٰثَارِ رَحْمَتِ اللّٰهِ كَيْفَ يُحْيِى الْاَرْضَ بَعْدَ مَوْتِهَا اِنَّ ذٰلِكَ لَمُحْيِى الْمَوْتٰى وَهُوَ عَلٰى كُلِّ شَيْءٍ قَد۪يرٌ 
+   → فَانْظُرْ اِلٰٓى اٰثَارِ رَحْمَتِ اللّٰهِ كَيْفَ يُحْيِى الْاَرْضَ بَعْدَ مَوْتِهَا اِنَّ ذٰلِكَ لَمُحْيِى الْمَوْتٰى وَ…
+
+@@ 870
+Elhasıl: Haşre mani' hiçbir şey yoktur. Muktezi ise her şeydir. Evet mahşer-i acaib olan şu koca Arzı, âdi bir hayvan gibi imate ve ihya eden ve beşer ve hayvana hoş bir beşik, güzel bir gemi yapan ve Güneş'i onlara şu misafirhanede ışık verici ve ısındırıcı bir lâmba eden, seyyaratı meleklerine tayyare yapan bir zâtın, bu derece muhteşem ve sermedî rububiyeti ve bu derece muazzam ve muhit hâkimiyeti; elbette yalnız böyle geçici, devamsız, bîkarar, ehemmiyetsiz, mütegayyir, bekasız, nâkıs, tekemmülsüz umûr-u dünya üzerinde kurulmaz ve durmaz. Demek ona şayeste, daimî, berkarar, zevalsiz, muhteşem bir diyar-ı âher var. Başka bâki bir memleketi vardır. Bizi onun için çalıştırır. Oraya davet eder ve oraya nakledeceğine; zahirden hakikate geçen ve kurb-u huzuruna müşerref olan bütün ervah-ı neyyire ashabı, bütün kulûb-u münevvere aktabı, bütün ukûl-ü nuraniye erbabı şehadet ediyorlar ve bir mükâfat ve mücazat ihzar ettiğini müttefikan haber veriyorlar ve mükerreren pek ⟦P193⟧ kuvvetli va'd ve pek şiddetli tehdid eder, naklederler.
+~~ BENZER sozler:00466
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “Haşre mani' hiçbir şey yoktur. … pek şiddetli tehdid eder, naklederler.”
+~~ MEVCUT ÇEVİRİSİ: 復活を妨げるものは、何一つない。一方、万物のことごとくが、復活を必然のものとして求めている。まことに、数々の驚異の集う場であるこの広大なる大地を、ありふれた一頭の動物のように死なせ、また甦らせ、人間と動物とのために、それを心地よい揺り籠、美しい船とし、太陽を、この宿の館において彼らに光を与え、暖を与える灯火とし、惑星をその天使たちの飛行の乗り物とし給う御方の、これほどまでに壮麗にして常久なる主性と、これほどまでに壮大にしてすべてを包む統治とは、当然ながら、ただこのような、過ぎゆく、続くことなき、定まりなき、取るに足りない、移り変わる、永続なき、欠けたる、完成に至ることなき現世の事柄の上にのみ築かれ、成り立つものではない。すなわち、かれには、かれにふさわしい、恒常の、揺るぎなき、衰滅なき、壮麗なるもう一つの国がある。これとは別の、永続する王国がある。かれはわれらを、そのために働かせ給う。そこへと招き給う。そして、かれがわれらをそこへ移し給うことを、外面から真理へと至り、その御前近くに侍る栄誉を得た、光り輝く魂の持ち主たちのすべて、照らされた心の極（クトゥブ）たちのすべて、光に満ちた理性の持ち主たちのすべてが証言している。また、かれが報いと罰とを用意しておられることを、声を一つにして伝え、かれが繰り返し、きわめて力強く約束し、きわめて激しく警告し給うことを、語り伝えているのである。
+
+@@ 871
+Hulf-ül va'd ise hem zillet, hem tezellüldür. Hiçbir cihetle celal ve kudsiyetine yanaşamaz. Hulf-ül vaîd ise ya afvdan, ya acizden gelir. Halbuki küfür; cinayet-i mutlakadır,
+~~ BENZER sozler:00467
+~~ KAYNAK FARKLARI (benzer → bu): “celal-ü” → “celal ve”
+~~ MEVCUT ÇEVİRİSİ: 約束を違えることは、卑しさであり、また自らを卑しめることである。それは、いかなる面においても、その聖性の威厳（ジャラール）に近づくことができない。警告したことを行わないのは、赦しによるか、あるいは無力によるかのいずれかである。しかるに不信仰は、絶対的な罪悪であって、
+
+== 872 (tekrar; ÇEVRİLMEYECEK) {(Haşiye): Evet küfür, mevcudatın kıymetini ıskat ve manasızlıkla ittiham ettiğinden, bütün kâinata karşı bir tahkir ve mevcudat âyinelerinde cilve-i esmayı ink…
+   → 〔原注：まことに不信仰は、存在物の価値を失墜させ、無意味であるとの咎を着せるがゆえに、万有のすべてに対する侮辱であり、存在物という鏡における御名の顕れを否認するがゆえに、アッラーのすべての御名に対する軽侮であり、存在物が唯一性に対してなす証…
+
+== 873 (tekrar; ÇEVRİLMEYECEK) اِنَّ الشِّرْكَ لَظُلْمٌ عَظ۪يمٌ  şu manayı ifade eder.} afva kabil değil. Kadîr-i Mutlak ise, acizden münezzeh ve mukaddestir. Şahidler, muhbirler ise; meslekl…
+   → اِنَّ الشِّرْكَ لَظُلْمٌ عَظ۪يمٌ［「まことに、多神崇拝（シルク）は甚大なる不正である。」（ルクマーン章31:13）］という御言葉は、この意味を表している。〕赦しを受けうるものではない。そして絶対的に全能なる御…
+
+== 874 (tekrar; ÇEVRİLMEYECEK) Elhasıl: Dünyada bundan daha doğru bir haber, daha sağlam bir dava, daha zahir bir hakikat olamaz. Demek, şübhesiz dünya bir mezraadır. Mahşer ise bir beyderdir…
+   → 要するに、この世において、これよりも正しい知らせ、これよりも確かな主張、これよりも明らかな真理はありえない。つまり、疑いなく、現世は一つの耕地である。召集の場は打穀場であり、収穫の庭である。楽園と火獄とは、それぞれ一つの貯蔵庫である。
+
+@@ 876 [başlık]
+Yedinci Hüccet-i İmaniye
+
+@@ 877
+(Otuzüçüncü Mektub'un Onyedinci Penceresi)
+
+== 878 (tekrar; ÇEVRİLMEYECEK) اِنَّ فِى السَّمٰوَاتِ وَالْاَرْضِ لَاٰيَاتٍ لِلْمُؤْمِن۪ينَ 
+   → اِنَّ فِى السَّمٰوَاتِ وَالْاَرْضِ لَاٰيَاتٍ لِلْمُؤْمِن۪ينَ［「まことに、諸天と大地とのうちには、信仰する者たちへの数々の徴がある」（跪く時章45:3）］
+
+== 879 (tekrar; ÇEVRİLMEYECEK) Zeminin yüzünü yaz zamanında temaşa edip görüyoruz ki: İcad-ı eşyada müşevveşiyeti iktiza eden ve intizamsızlığa sebeb olan nihayetsiz sehavet ve bir cûd-u mutl…
+   → 地の面を夏の時に打ち眺めると、次のことが見えてくる。事物に存在を与えるにあたって、本来ならば混乱を招き、秩序の乱れの原因となるはずの、果てしない気前のよさと、一つの絶対の惜しみなさとが、この上なき調和と整然たる秩序とのうちに現れている。さあ…
+
+== (… arada 6 tekrar birimi daha …)
+
+== 886 (tekrar; ÇEVRİLMEYECEK) İşte bütün rûy-i zeminde gayet kıymetdarlık ile beraber hadsiz ucuzluk; ve hadsiz ucuzluk içinde hadsiz ihtilat ve karışıklık ile beraber hadsiz imtiyaz ve tefr…
+   → かくして、地表の全面において、この上なき価値の高さとともにある、限りない安価さ。その限りない安価さのうちに、限りない混淆と入り混じりとともにある、限りない識別と区別。その限りない識別と区別のうちに、はなはだしい隔たりとともにある、極みに達し…
+
+== 887 (tekrar; ÇEVRİLMEYECEK) Şimdi ey bîçare cahil, gafil, muannid, muattıl! Bu hakikat-ı uzmayı ne ile tefsir edebilirsin? Bu nihayet derecede mu'cize ve hârika keyfiyeti ne ile izah edebi…
+   → さて、哀れなる、無知にして無自覚、頑迷にして、造り主を否む者よ！　この至大なる真理を、おまえは何をもって解釈できるのか。この極みに達した奇跡のごとき、驚嘆すべきありようを、⟦P667⟧何をもって説明できるのか。この限りなく不可思議な匠の技の…
+
+@@ 890 [başlık]
+Sekizinci Hüccet-i İmaniye
+
+== 891 (tekrar; ÇEVRİLMEYECEK) Münacat
+   → 密やかな祈願（ムナージャート）
+
+== 892 (tekrar; ÇEVRİLMEYECEK) Bu Sekizinci Hüccet-i İmaniye; vücub-u vücuda ve vahdaniyete delalet ettiği gibi, hem delail-i kat'iyye ile rububiyetin ihatasına ve kudretinin azametine delale…
+   → この「信仰の第八の明証」は、御存在の必然性と唯一性とを指し示すとともに、決定的な諸証拠をもって、主性が万物を取り囲んでいることと、その御力の偉大さとを指し示す。また、その統治が万物を取り囲んでいることと、その慈悲がすべてを包み込んでいること…
+
+== (… arada 44 tekrar birimi daha …)
+
+== 950 (tekrar; ÇEVRİLMEYECEK) Kur'andan ve münacat-ı Nebeviye olan Cevşen-ül Kebir'den aldığım bu dersimi, bir ibadet-i tefekküriye olarak, Rabb-ı Rahîmimin dergâhına arzetmekte kusur etmişs…
+   → クルアーンと、預言者の密やかな祈願（ムナージャート）である『ジャウシャン・アルカビール』（大いなる鎧）とから授かったこの学びを、省察（タファックル）の崇拝行為（イバーダ）として、わが慈愛深き主の御許に捧げるにあたり、もし私に至らぬところがあ…
+
+== 951 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+@@ 953 [başlık]
+Dokuzuncu Hüccet-i İmaniye
+
+@@ 954
+(Dokuzuncu Şua'ın Mukaddeme-i Haşriyesi)
+
+== 955 (tekrar; ÇEVRİLMEYECEK) بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ 
+   → بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ［「慈悲あまねく慈愛深きアッラーの御名によって」］
+
+== 956 (tekrar; ÇEVRİLMEYECEK) فَسُبْحَانَ اللّٰهِ ح۪ينَ تُمْسُونَ وَح۪ينَ تُصْبِحُونَ ٭ وَلَهُ الْحَمْدُ فِى السَّمٰوَاتِ وَالْاَرْضِ وَعَشِيًّا وَح۪ينَ تُظْهِرُونَ ٭ يُخْرِجُ الْحَىَّ مِنَ …
+   → فَسُبْحَانَ اللّٰهِ ح۪ينَ تُمْسُونَ وَح۪ينَ تُصْبِحُونَ ٭ وَلَهُ الْحَمْدُ فِى السَّمٰوَاتِ وَالْاَرْضِ وَعَشِيًّا وَح۪ي…
+
+== (… arada 37 tekrar birimi daha …)
+
+== 1005 (tekrar; ÇEVRİLMEYECEK) Elbette ve elbette ve herhalde iman-ı billahın yüzer nüktesinden bu altı mademlerdeki hakikatların muktezasıyla; kıyamet kopacak, haşir ve neşir olacak, dâr-ı m…
+   → 必ずや、必ずや、そして疑いなく、アッラーへの信仰の幾百もの機微のうちの、これら六つの「……である以上」に含まれる諸々の真理の要請するところによって、終末（キヤーマ）は起こり、復活と蘇りは行われ、懲罰と報奨との館は開かれるであろう。それは、上…
+
+== 1006 (tekrar; ÇEVRİLMEYECEK) Elhasıl:
+   → 要するに
+
+@@ 1007
+Madem Allah var, elbette âhiret vardır...
+~~ BENZER sozler:00561
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ benzer metinde ortak kısım: “Madem Allah var, elbette âhiret … Allah var, elbette âhiret vardır...”
+~~ MEVCUT ÇEVİRİSİ: 要するに、アッラーがおわす以上、来世は必ずや在る……
+
+== 1008 (tekrar; ÇEVRİLMEYECEK) Hem nasılki mezkûr üç erkân-ı imaniye onları isbat eden bütün delilleriyle haşre şehadet ve delalet ederler. Öyle de وَ بِمَلٰٓئِكَتِه۪ وَ بِالْقَدَرِ خَيْرِه۪ …
+   → また、上に述べた信仰の三つの柱が、それらを立証するすべての証拠とともに、復活を証言し、示しているのと同じように、وَ بِمَلٰٓئِكَتِه۪ وَ بِالْقَدَرِ خَيْرِه۪ وَ شَرِّه۪ مِنَ اللّٰ…
+
+== 1009 (tekrar; ÇEVRİLMEYECEK) Melaikenin vücudunu ve vazife-i ubudiyetlerini isbat eden bütün deliller ve hadsiz müşahedeler, mükâlemeler, dolayısıyla âlem-i ervahın ve âlem-i gaybın ve âlem…
+   → 天使の存在と、そのしもべとしての務め（ウブーディーヤ）とを立証するすべての証拠、また、天使についての数限りない目撃と、天使との数限りない対話とは、ひいては、霊魂の世界、不可視界、永続の世界、来世の世界、そして、いずれジンと人間とによって賑わ…
+
+== 1010 (tekrar; ÇEVRİLMEYECEK) Hem Yirmialtıncı Söz olan "Risale-i Kader"de "İman-ı Bilkader" rüknünü ⟦P224⟧ isbat eden bütün deliller; dolayısıyla haşre ve neşr-i suhufa ve mizan-ı ekberdeki…
+   → また、第二十六の言葉である『定命の論考』において、「定命（カダル）への信仰」という柱を立証するすべての証拠は、ひいては、復活と、記録の書巻が開かれることと、最大の秤（ミーザーン）における行いの計量とをも示している。なぜなら、万物の定めを、わ…
+
+== 1011 (tekrar; ÇEVRİLMEYECEK) Elhasıl:
+   → 要するに
+
+@@ 1012
+İmanın beş rüknü bütün delilleriyle, haşir ve neşrin vukuuna ve vücuduna ve dâr-ı âhiretin vücuduna ve açılmasına delalet edip isterler ve şehadet edip taleb ederler. İşte bu hakikat-ı haşriyenin azametine tam muvafık böyle azametli ve sarsılmaz direkleri ve bürhanları bulunduğu içindir ki; Kur'an-ı Mu'ciz-ül Beyan'ın hemen hemen üçten birisini haşir ve âhiret teşkil ediyor ve onu bütün hakaikına temel taşı ve üss-ül esas yapıyor ve herşeyi onun üstüne bina ediyor. (Mukaddeme nihayet buldu.)
+~~ BENZER sozler:00565
+~~ KAYNAK FARKLARI (benzer → bu): “” → “bu”; “birisi” → “birisini”; “âhireti” → “âhiret”
+~~ bu birimde ortak kısım: “İmanın beş rüknü bütün delilleriyle, … herşeyi onun üstüne bina ediyor.”; benzer metinde ortak kısım: “İmanın beş rüknü bütün delilleriyle, … herşeyi onun üstüne bina ediyor.”
+~~ MEVCUT ÇEVİRİSİ: 要するに、信仰の五つの柱は、そのすべての証拠をもって、復活と蘇りとの到来と存在、また来世の館の存在と、それが開かれることとを示して、これを必要とし、証言して、これを求めている。復活の真理の偉大さにまったくふさわしい、このように偉大で揺るぎない柱と論証とがあるからこそ、奇跡の語りなるクルアーンのほぼ三分の一は復活と来世とから成り、クルアーンは、それを自らのすべての真理の礎石、根本の土台となし、万事をその上に築いているのである。
+
+== 1014 (tekrar; ÇEVRİLMEYECEK) Baştaki âyetin mu'cizane işaret ettikleri dokuz tabaka berahin-i haşriyeye dair dokuz makamdan "Birinci Makam":
+   → （冒頭の御言葉（アーヤ）が奇跡のごとくに示唆する、復活（ハシュル）の論証の九つの層に関わる九つの部のうち、「第一部」：）
+
+@@ 1015
+⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ فَسُبْحَانَ اللّٰهِ ح۪ينَ تُمْسُونَ وَح۪ينَ تُصْبِحُونَ ٭ وَلَهُ الْحَمْدُ فِى السَّمٰوَاتِ وَالْاَرْضِ وَعَشِيًّا وَح۪ينَ تُظْهِرُونَ ٭ يُخْرِجُ الْحَىَّ مِنَ الْمَيِّتِ وَيُخْرِجُ الْمَيِّتَ مِنَ الْحَىِّ وَيُحْيِى الْاَرْضَ بَعْدَ مَوْتِهَا وَكَذٰلِكَ تُخْرَجُونَ⟧ [Meali: "Akşama erdiğinizde ve sabaha kavuştuğunuzda Allahı tesbih edin. Göklerde ve yerde olanların hamd ve senâsı Ona mahsustur. Gündüzün sonuna doğru ve öğle vaktine erişince de Allahı tesbih edip namaz kılın. Ölüden diriyi, diriden ölüyü O çıkarır. Ölümünden sonra yeryüzünü O diriltir. Siz de kabirlerinizden böyle çıkarılacaksınız." Rum Sûresi, 30:17-19.] olan fıkradaki ferman-ı haşre dair buradaki gösterdiği bürhan-ı bahiri ve hüccet-i katıası beyan ve izah edilecek inşâallahür-Rahman...
+~~ BENZER sozler:00570
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “⟨Arapça⟩ olan fıkradaki ferman-ı haşre … katıası beyan ve izah edilecek”; benzer metinde ortak kısım: “⟨Arapça⟩ olan fıkradaki ferman-ı haşre … katıası beyan ve izah edilecek”
+~~ MEVCUT ÇEVİRİSİ: ⟨Arapça⟩［「されば、汝らが夕べを迎えるときにも、朝を迎えるときにも、アッラーに讃えあれ。諸天と地において、称讃はかれに属す。日の傾くときにも、汝らが真昼を迎えるときにも、かれに讃えあれ。かれは死せるものから生けるものを出だし、生けるものから死せるものを出だし、大地をその死の後に甦らせ給う。汝らもまた、そのように出だされるのである」（ローマ人章30:17-19）］という一節にある、復活の勅命に関して、この一節がここに示している輝かしい論証と決定的な明証とが、説き明かされ、解説されるであろう。インシャーアッラー（アッラーの御心ならば）。
+
+@@ 1017 [başlık]
+Onuncu Hüccet-i İmaniye
+
+== 1018 (tekrar; ÇEVRİLMEYECEK) Yirminci Mektub
+   → 第二十の書簡
+
+== 1019 (tekrar; ÇEVRİLMEYECEK) بِاسْمِهِ سُبْحَانَهُ وَاِنْ مِنْ شَيْءٍ اِلَّا يُسَبِّحُ بِحَمْدِه۪ 
+   → بِاسْمِهِ سُبْحَانَهُ وَاِنْ مِنْ شَيْءٍ اِلَّا يُسَبِّحُ بِحَمْدِه۪［あらゆる欠如から超絶し給うアッラーの御名によって。「称讃をもってかれを讃美しないものは、何一つとしてな…
+
+== (… arada 41 tekrar birimi daha …)
+
+== 1061 (tekrar; ÇEVRİLMEYECEK) Yani: Her hayır, onun elindedir. Her yaptığınız hayrat, onun defterine geçer. Her işlediğiniz a'mal-i sâliha, yanında kaydedilir. İşte şu kelime, cinn ü inse ni…
+   → すなわち、あらゆる善は、かれの御手にある。あなたがたのなすあらゆる善行は、かれの帳簿に入る。あなたがたの行うあらゆる正しき行いは、その御許に記録される。この語句は、ジンと人間とに呼びかけて、吉報を与え、こう言う。
+
+== 1062 (tekrar; ÇEVRİLMEYECEK) Ey bîçareler! Mezaristana göçtüğünüz zaman, "Eyvah! Malımız harab olup, sa'yimiz heba oldu; şu güzel ve geniş dünyadan gidip, dar bir toprağa girdik." demeyiniz…
+   → 哀れなる者たちよ！　墓地へ移り行くとき、「ああ、何ということか！　われらの財は滅び、われらの努力は無駄になった。この美しく広い世界を去って、狭い土の中に入ってしまった」と言ってはならない。嘆き叫んで、絶望してはならない……。なぜなら、あなた…
+
+@@ 1063
+Evet geçen baharın defter-i a'malinin sahifeleri ve hidematının sandukçaları olan tohumları, çekirdekleri muhafaza eden.. ve ikinci bir baharda gayet şaşaalı, belki yüz derece aslından daha bereketli bir tarzda muhafaza eden, neşreden Kadîr-i Zülcelal; elbette sizin de netaic-i hayatınızı öyle muhafaza ediyor ve hizmetinize pek kesretli bir surette mükâfat verecektir.
+~~ BENZER mektubat:01895
+~~ KAYNAK FARKLARI (benzer → bu): “” → “bir”
+~~ MEVCUT ÇEVİRİSİ: まことに、過ぎし春の、行いの記録簿の頁であり、その奉仕の小箱である、種子と核とを守り保ち、そして次の春に、きわめて華麗な、いや、元のものよりも百倍も豊かな祝福をもって、それらを守り保ち、繰り広げ給う、威厳あふれる全能の御方は、必ずや、あなたがたの生の結果をも、そのように守り保っておられ、あなたがたの奉仕に、きわめて豊かな形で報い給うであろう。
+
+== 1064 (tekrar; ÇEVRİLMEYECEK) ONUNCU KELİME:
+   → 第十の語句：
+
+== 1065 (tekrar; ÇEVRİLMEYECEK) وَ هُوَ عَلٰى كُلِّ شَيْءٍ قَد۪يرٌ 
+   → وَ هُوَ عَلٰى كُلِّ شَيْءٍ قَد۪يرٌ［「そしてかれは万事に全能であられる」（フード章11:4、ローマ人章30:50、相談章42:9、大権章67:1）］
+
+== (… arada 6 tekrar birimi daha …)
+
+== 1072 (tekrar; ÇEVRİLMEYECEK) Ey insan! Bilir misin nereye gidiyorsun ve nereye sevk olunuyorsun? Otuzikinci Söz'ün âhirinde denildiği gibi: Dünyanın bin sene mes'udane hayatı, bir saat haya…
+   → 人間よ！　あなたは知っているか、どこへ行こうとしているのか、どこへ送られてゆくのかを。第三十二の言葉の終わりに述べられているとおり、現世の千年の幸福な生も、楽園の生の一時間に及ばない。そして、その楽園の生の千年でさえ、その美を仰ぎ見る一時間…
+
+== 1073 (tekrar; ÇEVRİLMEYECEK) Hem şu kelime şöyle müjde veriyor, diyor ki: Ey insan! Fenaya, ademe, hiçliğe, zulümata, nisyana, çürümeye, dağılmaya ve kesrette boğulmaya gittiğinizi tevehhüm…
+   → また、この語句は次のように吉報を与えて、こう言う。人間よ！　消滅へ、無へ、虚無へ、闇へ、忘却へ、腐朽へ、離散へ、多のうちに溺れることへと向かっているのだなどと、思い違いをして考えてはならない！　あなたがたは、消滅へではなく、永続へと向かって…
+
+@@ 1075 [başlık]
+Onbirinci Hüccet-i İmaniye
+
+@@ 1076
+(Yirmiikinci Söz'ün Birinci Makamı)
+
+== 1077 (tekrar; ÇEVRİLMEYECEK) بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ 
+   → بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ［「慈悲あまねく慈愛深きアッラーの御名によって」］
+
+== 1078 (tekrar; ÇEVRİLMEYECEK) وَيَضْرِبُ اللّٰهُ الْاَمْثَالَ لِلنَّاسِ لَعَلَّهُمْ يَتَذَكَّرُونَ ٭ وَ تِلْكَ الْاَمْثَالُ نَضْرِبُهَا لِلنَّاسِ لَعَلَّهُمْ يَتَفَكَّرُونَ 
+   → وَيَضْرِبُ اللّٰهُ الْاَمْثَالَ لِلنَّاسِ لَعَلَّهُمْ يَتَذَكَّرُونَ ٭ وَ تِلْكَ الْاَمْثَالُ نَضْرِبُهَا لِلنَّاسِ لَعَ…
+
+== (… arada 43 tekrar birimi daha …)
+
+== 1122 (tekrar; ÇEVRİLMEYECEK) {(Haşiye-14): Unsurlar, madenler ise pek çok muntazam vazifeleri bulunan ve izn-i Rabbanî ile her muhtacın imdadına koşan ve emr-i İlahî ile herbir yere giren, …
+   → 〔原注14：元素と鉱物とは、空気、水、光輝、土という諸元素を指す。それらは、きわめて多くの整然たる務めを担い、主の御許しによって、困窮するすべてのものの救いに駆けつけ、アッラーの御命令によって、あらゆる所に入り込んで助けをもたらし、生命に必…
+
+== 1123 (tekrar; ÇEVRİLMEYECEK) Âdeta memleketten çıkan herşey, o maddelerden yapılıyor. Demek o maddeler kimin mülkü ise, bütün ondan yapılan şeyler de onundur. Tarla kimin ise, mahsulât da o…
+   → いわば、この国から生み出されるすべてのものは、それらの素材から造られている。つまり、それらの素材が誰の所有であるにせよ、そこから造られるすべてのものもまた、その御方のものである。畑が誰かのものであれば、その収穫もまたその人のものである。海が…
+
+@@ 1124
+Hem bak, bu dokunan şeyler, bu nescolunan münakkaş kumaşlar, ⟦P240⟧ bir tek maddeden yapılıyor. O maddeyi getiren, ihzar eden ve ip haline getiren, elbette bilbedahe birdir. Çünki o iş, iştirak kabul etmez. Öyle ise bütün nescolunan san'atlı şeyler, ona mahsustur. Hem de bak, bu dokunan, yapılan şeylerin herbir cinsi, bütün memleketin her tarafında bulunuyor; bütün ebna-yı cinsleriyle öyle intişar etmiş; beraber olarak birbiri içinde, bir tarzda, bir anda yapılıyor, nescediliyor. Demek tek bir zâtın işidir, tek bir emirle hareket ediyor. Yoksa böyle bir anda, bir tarzda, bir keyfiyette, bir heyette ittifak ve muvafakat, muhaldir. Öyle ise bu san'atlı şeylerin herbirisi, o gizli zâtın bir ilânnamesi hükmünde, onu gösteriyor.
+~~ BENZER sozler:01841
+~~ KAYNAK FARKLARI (benzer → bu): “” → “tek”; “tek” → “”; “” → “tek”; “tek” → “”
+~~ MEVCUT ÇEVİRİSİ: また、見よ。織られてゆくこれらのもの、織り上げられてゆくこれらの彩り豊かな布は、ただ一つの素材から造られている。その素材をもたらし、調え、糸に仕立てられる御方は、明々白々に、必ずやただ独りである。なぜなら、その営みは、共同で携わる者を受け入れないからである。それゆえ、織り上げられた、匠の技になるすべてのものは、その御方にのみ属する。さらにまた、見よ。織られ、造られてゆくこれらのものは、そのどの種類をとっても、国じゅうの至る所に見いだされる。その同類のすべてとともに広く行き渡り、互いに入り混じりながら、ともに、一つの様式で、一つの瞬間に、造られ、織られてゆく。つまり、これはただ独りの御方の営みであり、ただ一つの命令によって動いているのである。さもなくば、このように、一つの瞬間に、一つの様式で、一つの性質で、一つの姿かたちで一致し、符合することは、不可能である。それゆえ、これらの、匠の技になるものの一つ一つは、かの隠れたる御方の布告書のごときものとして、その御方を示しているのである。
+
+== 1125 (tekrar; ÇEVRİLMEYECEK) Güya herbir çiçekli kumaş, herbir san'atlı makine, herbir tatlı lokma, o mu'ciznüma zâtın birer sikkesi, birer hâtemi, birer nişanı, birer turrası hükmünde; lis…
+   → あたかも、花模様の布の一枚一枚、匠の技になる機械の一台一台、甘い一口一口の食べ物が、かの奇跡を示す御方の一つの刻印、一つの封印、一つのしるし、一つの御紋章のごときものであって、あり様の言葉をもって、その一つ一つがこう言う。「私がどなたの匠の…
+
+== 1127 (tekrar; ÇEVRİLMEYECEK) Elhasıl:
+   → 要するに
+
+@@ 1128
+Nasıl bu memleketin anasırı, memlekete muhit birer maddedir. Onların mâliki de, bütün memlekete mâlik bir tek zât olabilir. Öyle de, bütün memlekette intişar eden san'atlar, birbirine benzediği ve bir tek sikke izhar ettikleri için, bütün memleket yüzünde intişar eden masnular, herbir şeye hükmeden tek bir zâtın san'atları olduğunu gösteriyorlar.
+~~ BENZER sozler:01843
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ benzer metinde ortak kısım: “Nasıl bu memleketin anasırı, memlekete … bir zâtın san'atları olduğunu gösteriyorlar.”
+~~ MEVCUT ÇEVİRİSİ: 要するに、この国の諸元素は、その一つ一つが、国を包み込んでいる素材である。それらの所有者もまた、国全体を所有されるただ独りの御方でしかあり得ない。それと同じように、国じゅうに広く行き渡っている匠の作品は、互いに似通っており、ただ一つの刻印を現しているがゆえに、国の面全体に広く行き渡っているこれらの御作品は、一つ一つのものすべてを統べ治められるただ独りの御方の匠の作品であることを示しているのである。
+
+== 1129 (tekrar; ÇEVRİLMEYECEK) İşte ey arkadaş! Madem şu memlekette, yani şu saray-ı muhteşemde bir birlik alâmeti vardır; bir vahdet sikkesi var. Çünki bir kısım şeyler, bir iken; ihatası va…
+   → さあ、友よ！　この国には、すなわちこの壮麗なる宮殿には、一つであることのしるしがあり、一性の刻印がある。なぜなら、あるものは、一つでありながら、すべてを包み込んでいるからである。またあるものは、数多くありながら――しかし、互いに似通い、至る…
+
+== 1130 (tekrar; ÇEVRİLMEYECEK) Bununla beraber sen ⟦P241⟧ buna dikkat et ki, bir perde-i gaybdan kalınca bir ip çıkıyor.
+   → それとともに、次のことに注意を払え。不可視の帳から、一本の太めの紐が出ている。
+
+== (… arada 16 tekrar birimi daha …)
+
+== 1147 (tekrar; ÇEVRİLMEYECEK) {(Haşiye-19): Gemi tarihe ve cezire ise Asr-ı Saadet'e işarettir. Şu asrın zulümatlı sahilinde, mimsiz medeniyetin giydirdiği libastan soyunup, zamanın denizine…
+   → 〔原注19：船とは歴史を、島とは至福の時代を指している。この世紀の闇に包まれた岸辺で、「ミームの字を欠いた文明」［訳注：トルコ語の「文明（メデニイェト）」から頭の文字ミームを除くと、「卑しさ（デニイェト）」となる。］の着せた衣を脱ぎ捨て、時…
+
+== 1148 (tekrar; ÇEVRİLMEYECEK) {(Haşiye-20): Bin nişan ise, ehl-i tahkik yanında bine baliğ olan mu'cizat-ı Ahmediyedir. (A.S.M.)} ziyade nişanları var. Ne kadar kuvvetli söylüyor. Ne kadar t…
+   → 〔原注20：千の勲章とは、究明の学徒の認めるところでは千に及ぶ、アフマド（彼に祝福と平安あれ）の奇跡である。〕をも超えて帯びておられることか。いかに力強く語っておられることか。いかに心地よい語らいをしておられることか。この十五日の間に、私は…
+
+@@ 1149
+{(Haşiye-21): Mühim lâmba Kamer'dir ki, onun işaretiyle iki parça olmuş. Yani: Mevlâna Câmî'nin dediği gibi; "Hiç yazı yazmayan o ümmi zât, parmak kalemiyle sahife-i semavîde bir elif yazmış; bir kırkı, iki elli yapmış." Yani; şakktan evvel, kırk olan mime benzer; şakktan sonra iki hilâl oldu, elliden ibaret olan iki nuna benzedi.} onun işaretiyle, bir iken ikileşiyor. Demek, bu memleket bütün mevcudatıyla onun memuriyetini tanıyor. Onu "O gaybî zât-ı mu'ciznümanın has ve doğru bir tercümanı, bir dellâl-ı saltanatı ve tılsımının keşşafı ve evamirinin tebliğine emin bir elçisi" olduğunu biliyorlar gibi, onu dinleyip itaat ediyorlar. İşte bu zâtın her söylediği sözü, etrafındaki bütün aklı başında olanlar: "Evet, evet doğrudur" derler, tasdik ederler. Belki şu memlekette dağlar, ağaçlar, bütün memleketleri ışıklandıran büyük nur lâmbası,
+~~ BENZER sozler:01864
+~~ KAYNAK FARKLARI (benzer → bu): “” → “"O”; “bir” → “”; “en” → “”; “tercümanıdır,” → “tercümanı,”; “biliyor” → “biliyorlar”
+~~ MEVCUT ÇEVİRİSİ: 〔原注21：重要な灯火とは月である。月は、かの方の指し示しによって、二つに割れた。すなわち、マウラーナー・ジャーミーが言ったとおりである。「一度も文字を書かれたことのない、読み書きを学ばれなかった（ウンミー）かの方は、指の筆をもって、天の頁に一つのアリフを書かれ、一つの四十を、二つの五十とされた」。すなわち、割れる前の月は、数価において四十である文字ミームに似ていたが、割れた後は二つの三日月となって、五十である文字ヌーン二つに似たのである。〕かの方の指し示しによって、一つであったものが二つとなる。してみれば、この国は、その存在物のすべてをもって、かの方の任務を認めているのである。かの方が、「奇跡を示される見えざる御方の、最も近しく正しい代弁者であり、その王権を告げ知らせる布告者であり、その謎を解き明かす者であり、その諸々の命令を伝えるに信頼すべき使者である」ことを知っているかのように、かの方に耳を傾け、従っている。かくして、この方の語る言葉の一つ一つに、その周りにいる理性の確かな者は皆、「そうです、そうです、まことにそのとおりです」と言って、これを確証する。いや、この国の山々も、木々も、そしてすべての国々を照らす大いなる光の灯火も、
+
+@@ 1150
+{(Haşiye-22): Büyük bir nur lâmbası Güneş'tir ki; arzın şarktan geri dönmesiyle yeniden Güneş'in görünmesi, kucağında Peygamber'in (A.S.M.) yatmasıyla ikindi namazını kılmayan İmam-ı Ali (R.A.) o mu'cizeye binaen ikindi namazını edaen kılmış.} onun işaret ve emirlerine baş eğmesiyle, "Evet, evet her dediğin doğrudur" derler.
+~~ BENZER sozler:01865
+~~ KAYNAK FARKLARI (benzer → bu): “o zâtın” → “onun”
+~~ MEVCUT ÇEVİRİSİ: 〔原注22：大いなる光の灯火とは太陽である。大地が東から逆に戻ることによって、太陽がふたたび姿を現し、自らの膝に預言者（彼に祝福と平安あれ）が身を横たえておられたために午後（アスル）の礼拝を行なっていなかったイマーム・アリー（アッラーのご満悦が彼にあれ）は、その奇跡によって、午後の礼拝を定刻内のものとして果たした。〕かの方の指し示しと命令とに頭を垂れることによって、「そうです、そうです、あなたの仰せになることは、みなそのとおりです」と言うのである。
+
+@@ 1151
+İşte ey sersem arkadaş! Şu padişahın hazine-i hâssasına mahsus bin nişan taşıyan şu nuranî muhteşem ve ciddî zâtın bütün kuvvetiyle, bütün memleketin ileri gelenlerinin taht-ı tasdikinde bahsettiği bir Zât-ı Mu'ciznümadan ve zikrettiği evsafından ve tebliğ ettiği evamirinde, hiçbir vecihle hilaf ve hile bulunabilir mi? Bunda hilaf-ı hakikat kabilse; şu sarayı, şu lâmbaları, şu cemaati hem vücudlarını, hem hakikatlarını tekzib etmek lâzım gelir. Eğer haddin varsa buna karşı itiraz parmağını uzat. Gör, nasıl parmağın bürhan kuvvetiyle kırılıp, senin gözüne sokulacak.
+~~ BENZER sozler:01866
+~~ KAYNAK FARKLARI (benzer → bu): “ve” → “”; “pek” → “”
+~~ MEVCUT ÇEVİRİSİ: さて、愚昧なる友よ！　かの王の御金庫にのみ属する千の勲章を帯びた、この光に満ち、壮麗で、きわめて真摯なる方が、その力のすべてをもって、⟦P290⟧国中の主だった者たちの承認のもとに語っておられる、奇跡を示される御方のこと、また、かの方の述べるその御方の諸属性と、伝えるその御方の諸々の命令とのうちに、いかなる面からであれ、偽りや欺きがありうるであろうか。もしここに真実に反するものがありうるならば、この宮殿も、この灯火の数々も、この集団も、その存在と真実相とをともに、偽りとしなければならなくなる。もしできるものなら、これに対して異議の指を突き出してみよ。その指が、論証の力によっていかにへし折られ、おまえ自身の目に突き入れられるかを見るがよい。
+
+== 1152 (tekrar; ÇEVRİLMEYECEK) Onikinci Bürhan
+   → 第十二の論証
+
+== 1153 (tekrar; ÇEVRİLMEYECEK) Gel, ey bir parça aklı başına gelen birader! Bütün onbir bürhan kuvvetinde bir bürhan daha göstereceğim. İşte bak: Yukarıdan inen ve herkes ona hayretinden veya…
+   → さあ来い、いささか正気に返った兄弟よ！　これまでの十一の論証のすべてに匹敵する力をもった論証を、もう一つ示そう。そら、見よ。上方より下り、誰もが驚嘆のゆえに、あるいは畏敬のゆえに、この上ない注意をもって見つめている、この光に満ちた勅令
+
+== 1154 (tekrar; ÇEVRİLMEYECEK) {(Haşiye-23): Nuranî ferman Kur'ana ve üstündeki turra ise i'cazına işarettir.} bak. O bin nişanlı zât, onun ⟦P245⟧ yanına durmuş, o fermanın mealini umuma beya…
+   → 〔原注23：光に満ちた勅令とは、クルアーンを指し、その上にある御紋章とは、その奇跡性（イウジャーズ）を指している。〕を見よ。千の勲章を帯びたかの方は、その傍らに立って、その勅令の意味するところを、すべての者に説き明かしておられる。この勅令は…
+
+== 1155 (tekrar; ÇEVRİLMEYECEK) Elhasıl:
+   → 要するに
+
+@@ 1156
+O Ferman-ı A'zam, güneş gibi o Zât-ı A'zam'ı gösterir; kör olmayan görür.
+~~ BENZER sozler:01870
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ benzer metinde ortak kısım: “O Ferman-ı A'zam, güneş gibi … A'zam'ı gösterir; kör olmayan görür.”
+~~ MEVCUT ÇEVİRİSİ: 要するに、かの至大なる勅令は、太陽のように、かの至大なる御方を示している。盲目でない者は、それを見る。
+
+== 1157 (tekrar; ÇEVRİLMEYECEK) İşte ey arkadaş! Aklın başına gelmiş ise, bu kadar kâfi... Eğer bir sözün varsa, şimdi söyle.
+   → さて、友よ！　正気に返ったのであれば、これだけで十分であろう……。もし何か言うことがあるなら、いま言うがよい。
+
+== 1158 (tekrar; ÇEVRİLMEYECEK) O inadcı adam cevaben dedi ki: "Ben, senin bu bürhanlarına karşı yalnız derim: "Elhamdülillah inandım. Hem güneş gibi parlak ve gündüz gibi aydın bir tarzda ina…
+   → その頑なな男は、答えて言った。「私は、あなたのこれらの論証に対して、ただこう言うばかりだ。アルハムドゥリッラー（称讃はアッラーに属す）、私は信じた。しかも、太陽のように輝かしく、真昼のように明らかに信じた。この国には、完全性あふれる唯一の所…
+
+== 1159 (tekrar; ÇEVRİLMEYECEK) Tevhidin hakikat-ı uzmasına ve "Âmentü Billah" imanına işaret eden hikâye-i temsiliye tamam oldu. Fazl-ı Rahman, feyz-i Kur'an, nur-u iman sayesinde tevhid-i ha…
+   → 唯一性の信仰の至大なる真理と、「アーマントゥ・ビッラー（私はアッラーを信ずる）」という信仰（イーマーン）とを指し示す譬えの物語は、ここに完結した。これより、慈悲あまねく御方の恩恵と、クルアーンの恩沢と、信仰の光とに助けられて、真のタウヒード…
+
+@@ 1160
+{(*): Bu kısım, Yirmiikinci Söz'dedir.}
+
+== 1161 (tekrar; ÇEVRİLMEYECEK) وَ مِنَ اللّٰهِ التَّوْف۪يقُ وَ الْهِدَايَةُ 
+   → وَ مِنَ اللّٰهِ التَّوْف۪يقُ وَ الْهِدَايَةُ［御助け（タウフィーク）と導きとは、アッラーより来るものである］
+
+== 1163 (tekrar; ÇEVRİLMEYECEK) بِاسْمِهِ سُبْحَانَهُ وَاِنْ مِنْ شَيْءٍ اِلَّا يُسَبِّحُ بِحَمْدِه۪ 
+   → بِاسْمِهِ سُبْحَانَهُ وَاِنْ مِنْ شَيْءٍ اِلَّا يُسَبِّحُ بِحَمْدِه۪［あらゆる欠如から超絶し給うアッラーの御名によって。「称讃をもってかれを讃美しないものは、何一つとしてな…
+
+== 1164 (tekrar; ÇEVRİLMEYECEK) اَلسَّلَامُ عَلَيْكُمْ وَ رَحْمَةُ اللّٰهِ وَ بَرَكَاتُهُ اَبَدًا دَائِمًا 
+   → اَلسَّلَامُ عَلَيْكُمْ وَ رَحْمَةُ اللّٰهِ وَ بَرَكَاتُهُ اَبَدًا دَائِمًا［あなたがたの上に、平安と、アッラーの慈悲と、その祝福とが、永遠に、絶えることなくあらんこと…
+
+@@ 1165
+Şu kâinat semasının gurubu olmayan, manevî güneşi Kur'an-ı Kerim; şu mevcudat kitab-ı kebirinin âyât-ı tekviniyesini okutturmak, mahiyetini göstermek için şuaları hükmünde olan envârını neşrediyor. Beşerin aklını tenvir ile sırat-ı müstakimi gösteriyor. Beşeriyet âleminde her ferd; hilkatindeki maksadlar ve fıtratındaki arzular ve istikametindeki gayesini, o hidayet güneşinin nuru ile görür ve bilir. O hidayet nurunun tecellisine mazhar olanlar; kalb kabiliyeti nisbetinde ona âyinedarlık ederek yakınlık kesbeder. Eşya ve hayatın mahiyeti; o nur ile tezahür ederek ancak o nur ile görünür, anlaşılır ve bilinir.
+~~ BENZER stgayb:02058
+~~ KAYNAK FARKLARI (benzer → bu): “olan” → “”; “Ukûl-ü beşeri” → “Beşerin aklını”; “makasıdı” → “maksadlar”; “metalibi” → “arzular”; “anlar” → “”; “kurbiyet” → “yakınlık”; “görülür,” → “görünür,”
+~~ MEVCUT ÇEVİRİSİ: この万有という天の、沈むことのない精神的な太陽である尊きクルアーンは、この存在物という大いなる書の、創造における徴を読ませ、その本質を示すために、自らの光線にも等しい諸々の光を広めています。人類の諸々の理性を照らして、真っすぐな道を示しています。人類の世界において、一人ひとりは、自らの創造にこめられた諸々の目的と、自らの天性（フィトラ）にひそむ諸々の求めと、自らの正しい歩みの目指すところとを、かの導きの太陽の光によって見、理解し、知るのです。その導きの光の顕現の、顕れの場となる者たちは、心の受容力に応じて、それを映す鏡となることによって、近接（クルビーヤ）を得ます。事物と生命との本質は、その光によって明らかに現れ、ただその光によってのみ見え、理解され、知られるのです。
+
+@@ 1166
+Ezelî Güneş'in manevî hidayet nurlarını temsil eden Kur'an-ı Kerim, akıl ve kalb gözüyle hak ve hakikatı görmeyi temin eder. Onun nurundan uzakta kalanlar zulmette kalırlar. Zira her şey nur ile görünür, anlaşılır ve bilinir.
+
+@@ 1167
+İşte şu hakikatın manevî ve sermedî güneşi olan Kur'an-ı Kerim'in nur tecellisine bu asrımızda Nur ismiyle müsemma olan Risale-i Nur'un şahs-ı manevîsi mazhar olmuştur.
+~~ BENZER stgayb:02060
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “manevî ve sermedî güneşi olan … Nur'un şahs-ı manevîsi mazhar olmuştur.”; benzer metinde ortak kısım: “manevî ve sermedî güneşi olan … Nur'un şahs-ı manevîsi mazhar olmuştur.”
+~~ MEVCUT ÇEVİRİSİ (yalnız ilgili bölge; %KOPYA tam metni getirir): さて、この大いなる書の、精神的にして常久の太陽である尊きクルアーンの、光の顕現の場となったのは、私たちのこの世紀においては、「ヌール（光）」という名をもつ『リサーレイ・ヌール』の精神的共同人格です。その『ヌール』の諸書は、闇から離れることを望まない蝙蝠の性をもち、無自覚（ガフラ）の眠りによって己の昼を夜となす放蕩の崇拝者、理性が目にまで下りてしまった者、闇のうちにとどまって目の見えなくなった者たちに対し、また、道に迷った者たちに対して、探照灯のように、その光を信仰の諸真理へと向けて、まったくの盲目ではない者たちに、真っすぐな道を示しています。
+
+@@ 1168
+O nurlar ki; zulmetten ayrılmak istemeyen yarasa tabiatlı, gaflet uykusuyla gündüzünü gece yapan, sefahetperest, aklı gözüne inmiş, zulmette kalarak gözü görmez olanlara ve yolunu şaşıranlara karşı projeksiyon gibi nurlarını iman hakikatlarına tevcih ederek sırat-ı müstakimi büsbütün kör olmayanlara gösteriyor. Nur topuzunu ehl-i küfür ve münkirlerin başına vurup: "Ya aklını başından çıkar at, hayvan ol. Yahutta aklını başına al, insan ol." diyor.
+~~ BENZER stgayb:02060
+~~ KAYNAK FARKLARI (benzer → bu): “Zulümattan” → “zulmetten”; “istemiyen” → “istemeyen”; “uykusu ile” → “uykusuyla”; “zulümatta” → “zulmette”; “Yahut da” → “Yahutta”; “alarak” → “al,”
+~~ benzer metinde ortak kısım: “O Nurlar ki: Zulümattan ayrılmak … başına alarak insan ol." diyor.”
+~~ MEVCUT ÇEVİRİSİ (yalnız ilgili bölge; %KOPYA tam metni getirir): さて、この大いなる書の、精神的にして常久の太陽である尊きクルアーンの、光の顕現の場となったのは、私たちのこの世紀においては、「ヌール（光）」という名をもつ『リサーレイ・ヌール』の精神的共同人格です。その『ヌール』の諸書は、闇から離れることを望まない蝙蝠の性をもち、無自覚（ガフラ）の眠りによって己の昼を夜となす放蕩の崇拝者、理性が目にまで下りてしまった者、闇のうちにとどまって目の見えなくなった者たちに対し、また、道に迷った者たちに対して、探照灯のように、その光を信仰の諸真理へと向けて、まったくの盲目ではない者たちに、真っすぐな道を示しています。光の棍棒を不信仰の徒と否定者たちの頭に打ち下ろして、「理性を頭から抜き取って投げ捨て、動物となれ。さもなくば、理性を取り戻して、人間となれ」と言っているのです。
+
+@@ 1169
+İlim bir nur olduğuna göre, Risale-i Nur'un ilme olan en derin vukufunu gösterecek bir-iki delile kısaca işaret ederiz:
+~~ BENZER stgayb:02061
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “nur olduğuna göre, Risale-i Nur'un … olan en derin vukufunu gösterecek”; benzer metinde ortak kısım: “nur olduğuna göre, Risale-i Nur'un … olan en derin vukufunu gösterecek”
+~~ MEVCUT ÇEVİRİSİ: 知識は一種の光なのですから、学問に対する『リサーレイ・ヌール』のきわめて深い通暁を示す、一、二の証拠を、手短に指し示しましょう。
+
+== 1170 (tekrar; ÇEVRİLMEYECEK) Evvelâ:
+   → 第一に、
+
+@@ 1171
+Şunu hatırlamalıyız ki; Risale-i Nur başka kitabları değil, yalnız Kur'an-ı Kerim'i üstad olarak tanıması ve ona hizmet etmesi itibariyle makbuliyeti hakkında bizim bu mevzuda söz söylememize ⟦P247⟧ hacet bırakmıyor. Biz ancak ilim erbabı nazarında, Risale-i Nur'un değerini belirtmek için deriz ki:
+~~ BENZER stgayb:02063
+~~ KAYNAK FARKLARI (benzer → bu): “belki” → “”; “mabeyninde” → “nazarında,”
+~~ bu birimde ortak kısım: “Şunu hatırlamalıyız ki; Risale-i Nur … erbabı nazarında, Risale-i Nur'un değerini”; benzer metinde ortak kısım: “Şunu hatırlamalıyız ki, Risale-i Nur, … erbabı mabeyninde Risale-i Nur'un değerini”
+~~ MEVCUT ÇEVİRİSİ: 次のことを思い起こさなければなりません。『リサーレイ・ヌール』は、ほかの書物ではなく、ただ尊きクルアーンのみを師と認め、⟦P249⟧それに奉仕しているのですから、それが嘉納されていることについて、私たちがこの主題で言葉を述べる必要を残してはいません。ただ、学問の徒のあいだで『リサーレイ・ヌール』の価値を際立たせるために、付け加えて、こう申し上げるのみです。
+
+@@ 1172
+Risale-i Nur şimdiye kadar hiçbir ilim adamının tam bir vuzuh ile isbat edemediği en muğlak mes'eleleri, gayet kolay bir şekilde en basit avam tabakasından tut da en yüksek havas tabakasına kadar herkesin istidadı nisbetinde anlayabileceği bir tarzda şübhesiz tam ikna' edici bir şekilde izah ve isbat etmesidir. Bu hususiyet, hemen hemen hiçbir ilim adamının eserinde yoktur.
+~~ BENZER stgayb:02064
+~~ KAYNAK FARKLARI (benzer → bu): “vuzuhla” → “vuzuh ile”; “basit” → “kolay”; “âmi” → “basit”; “tâ” → “da”; “âlî” → “yüksek”; “” → “tam”; “ve yakînî” → “”
+~~ MEVCUT ÇEVİRİSİ: 『リサーレイ・ヌール』は、これまでいかなる学者もまったき明快さをもって証明することのできなかった、最も難解な諸問題を、きわめて平易な形で、最も素朴な一般の人々の層から、最も高い、選ばれた人々の層に至るまで、誰もがその素質に応じて理解できるような仕方で、疑いなく、説得力をもって、確信を与える形で説き明かし、証明しています。この特質は、ほとんどいかなる学者の著作にも見られません。
+
+== 1173 (tekrar; ÇEVRİLMEYECEK) İkincisi:
+   → 第二は、
+
+@@ 1174
+Bütün Nur eserleri; Kur'an-ı Kerim'in bir kısım âyetlerinin tefsiri olup onun manevî parıltıları olduğunu her hususta göstermesidir.
+
+== 1175 (tekrar; ÇEVRİLMEYECEK) Üçüncüsü:
+   → 第三は、
+
+@@ 1176
+İnsanların en derin ihtiyaçlarına kat'î delil ve bürhanlarla ilmî mahiyette cevab vermesidir. Meselâ: Allah'ın varlığı, âhiret ve sair iman rükünlerini, bir zerrenin lisan-ı hal ve kal suretinde tercümanlığını yaparak isbat etmesidir. En meşhur İslâm feylesoflarından İbn-i Sina, Farabî, İbn-i Rüşd bu mes'elelerde bütün mevcudatı delil olarak gösterdikleri halde, Risale-i Nur o hakikatları bir zerre ve bir çekirdek lisanıyla isbat ediyor. Eğer Risale-i Nur'un ilmî kudretini şimdi onlara göstermek mümkün olsa idi, onlar hemen diz çöküp Risale-i Nur'dan ders alacaklar idi.
+~~ BENZER stgayb:02068
+~~ KAYNAK FARKLARI (benzer → bu): “Vâcib-ül Vücud'un” → “Allah'ın”; “ve” → “”; “etmesi,” → “etmesidir.”; “mesleklerde” → “mes'elelerde”; “aynen” → “”; “veya” → “ve”; “mümkin olsaydı;” → “mümkün olsa idi,”
+~~ bu birimde ortak kısım: “İnsanların en derin ihtiyaçlarına kat'î … diz çöküp Risale-i Nur'dan ders”; benzer metinde ortak kısım: “İnsanların en derin ihtiyaçlarına, kat'î … diz çöküp Risale-i Nur'dan ders”
+~~ MEVCUT ÇEVİRİSİ: 人間の最も深い必要に対して、決定的な証拠と論証とをもって、学問的な性質をもつ答えを与えていることです。たとえば、必然的に在る御方の存在と、来世と、そのほかの信仰の諸々の柱とを、一つの微粒子の、あり様の言葉（無言の言葉）と口に出す言葉との形で、その代弁者となって証明しています。最も名高いイスラームの哲学者たちに数えられるイブン・スィーナー、ファーラービー、イブン・ルシュドは、これらの道筋において、すべての存在物を証拠として示しました。それに対して、『リサーレイ・ヌール』は、それらの真理を、そのまま、一つの微粒子や一粒の種の言葉をもって証明しているのです。もし、『リサーレイ・ヌール』の学問的な力を、今、彼らに示すことができたなら、彼らはただちに膝を折って、『リサーレイ・ヌール』から教えを受けたことでしょう。
+
+== 1177 (tekrar; ÇEVRİLMEYECEK) Dördüncüsü:
+   → 第四は、
+
+== 1178 (tekrar; ÇEVRİLMEYECEK) Risale-i Nur, insanın senelerce uğraşarak elde edemeyeceği bilgileri komprime hülâsalar nev'inden kısa bir zamanda temin etmesidir.
+   → 『リサーレイ・ヌール』が、人間が幾年にもわたって努めても得ることのできない知識を、錠剤に凝縮した要約のような形で、短い時間のうちに得させることです。
+
+== (… arada 3 tekrar birimi daha …)
+
+== 1182 (tekrar; ÇEVRİLMEYECEK) Risale-i Nur kuvvetli ve kudsî ve imanî bir tefekkür semeresi olup, bütün mevcudatın lisan-ı hal ve kal suretinde tercümanlığını yapar. Aynı zamanda iman hakika…
+   → 『リサーレイ・ヌール』が、力強く、聖なる、信仰による省察（タファックル）の果実であって、あり様の言葉と口に出す言葉との形で、すべての存在物の代弁者となっていることです。それと同時に、信仰の諸真理を、知識による確信（イルム・アルヤキーン）と、…
+
+== 1183 (tekrar; ÇEVRİLMEYECEK) Yedincisi:
+   → 第七は、
+
+@@ 1184
+Risale-i Nur, esas bakımından bütün ilimleri câmi' oluşudur. Âdeta ilim iplikleriyle dokunmuş müzeyyen bir kumaş gibidir. Ve şimdiye kadar hiçbir ilim erbabı tarafından söylenmemiş ve her ilme olan vukufunu tebarüz ettiren vecizeler mecmuasıdır. Misal olarak birkaçını zikrederek, heyet-i mecmuası hakkında bir fikir ⟦P248⟧ edinmek isteyenlere Risale-i Nur bahrına müracaat etmelerini tavsiye ederiz.
+~~ BENZER stgayb:02076
+~~ KAYNAK FARKLARI (benzer → bu): “iplikleri ile” → “iplikleriyle”; “” → “bir”; “en derin” → “”
+~~ bu birimde ortak kısım: “bütün ilimleri câmi' oluşudur. Âdeta … isteyenlere Risale-i Nur bahrına müracaat”; benzer metinde ortak kısım: “bütün ilimleri câmi' oluşudur. Adeta … isteyenlere, Risale-i Nur bahrına müracaat”
+~~ MEVCUT ÇEVİRİSİ: 『リサーレイ・ヌール』が、あらゆる学問を包み集めていることです。それは、いわば学問の糸で織り上げられた、美しく飾られた織物のようです。そしてまた、これまでいかなる学問の徒によっても語られたことのない、あらゆる学問に対するそのきわめて深い通暁を際立たせる、箴言の集成です。例としてその幾つかを挙げ、その全体について一つの考えを得たいと望む方々には、『リサーレイ・ヌール』という海に赴かれることをお勧めします。
+
+@@ 1185
+1- Sivrisineğin gözünü halkeden, güneşi dahi o halk etmiştir.
+
+@@ 1186
+2- Pirenin midesini tanzim eden Manzume-i Şemsiyeyi de o tanzim etmiştir.
+~~ BENZER mektubat:03709
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “Pirenin midesini tanzim eden Manzume-i … Şemsiyeyi de o tanzim etmiştir.”; benzer metinde ortak kısım: “Pirenin midesini tanzim eden, Manzume-i … Şemsiye'yi de o tanzim etmiştir.”
+~~ MEVCUT ÇEVİRİSİ: 六、蚤の胃を整え給うた御方こそが、太陽系をも整え給うたのである。
+
+@@ 1187
+3- Bir zerreyi icad etmek için, bütün kâinatı icad edecek bir kudret-i gayr-ı mütenahî lâzımdır. Zira şu kitab-ı kebir-i kâinatın her bir harfinin, bahusus zîhayat herbir harfinin, her bir cümlesine müteveccih birer yüzü ve nâzır birer gözü vardır.
+~~ BENZER mektubat:03714
+~~ KAYNAK FARKLARI (benzer → bu): “herbir” → “her bir”; “herbir” → “her bir”; “” → “ve”
+~~ bu birimde ortak kısım: “icad etmek için, bütün kâinatı … ve nâzır birer gözü vardır.”; benzer metinde ortak kısım: “icad etmek için, bütün kâinatı … yüzü, nâzır birer gözü vardır.”
+~~ MEVCUT ÇEVİRİSİ: 十一、一つの点を、まさにそのあるべき場所に在らしめるには、万有のすべてに存在を与え得る、果てしない御力が必要である。なぜなら、この万有という大いなる書の、どの文字にも、とりわけ生命あるどの文字にも、そのどの文へも向けられた一つの顔、見つめる一つの眼があるからである。
+
+@@ 1188
+4- Tabiat; misalî bir matbaadır, tâbi' değil. Nakıştır, nakkaş değil. Mistardır, masdar değil. Nizamdır, nâzım değil. Kanundur, kudret değil. Şeriat-ı iradiyedir, hakikat-ı hariciye değil.
+~~ BENZER mektubat:03716
+~~ KAYNAK FARKLARI (benzer → bu): “değil; kabildir, fâil” → “”
+~~ bu birimde ortak kısım: “Tabiat; misalî bir matbaadır, tâbi' … Şeriat-ı iradiyedir, hakikat-ı hariciye değil.”; benzer metinde ortak kısım: “Tabiat, misalî bir matbaadır, tâbi' … şeriat-ı iradiyedir, hakikat-ı hariciye değil.”
+~~ MEVCUT ÇEVİRİSİ: 十三、自然は、像としての印刷所であって、印刷者ではない。文様であって、彩りの匠ではない。受け手であって、行為者ではない。罫を引くための型であって、源泉ではない。秩序であって、秩序を立てる者ではない。法則であって、御力ではない。意志に基づく法（シャリーア）であって、外に実在する実体ではない。
+
+@@ 1189
+5- Sabit, daim, fıtrî kanunlar gibi; ruh dahi âlem-i emirden, sıfat-ı iradeden gelmiş ve kudret ona vücud-u hissî giydirmiştir. Ve bir seyyale-i latifeyi o cevhere sadef etmiştir.
+
+@@ 1190
+Ve hâkeza binlerce vecizeler var.
+
+== 1191 (tekrar; ÇEVRİLMEYECEK) اَلْبَاق۪ى هُوَ الْبَاق۪ى 
+   → اَلْبَاق۪ى هُوَ الْبَاق۪ى［永続なる御方、ただかれのみが永続し給う］
+
+@@ 1192
+Üniversite Nur Talebelerinden
+
+@@ 1193
+Mustafa Hilmi
+
+== 1195 (tekrar; ÇEVRİLMEYECEK) (Ankara Üniversitesi Nur Talebelerinin Bir Mektubu)
+
+== 1196 (tekrar; ÇEVRİLMEYECEK) Aziz sıddık kardeşlerimiz!
+
+== (… arada 15 tekrar birimi daha …)
+
+== 1217 (tekrar; ÇEVRİLMEYECEK) İstanbul Üniversitesi Nur Talebeleri namına
+
+== 1220 (tekrar; ÇEVRİLMEYECEK) بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ 
+
+@@ 1222
+[Medine-i Münevvere'de bulunan mühim bir âlimin Bedîüzzaman Hazretlerinin Tarihçe-i Hayatı için yazdığı bir "Önsöz"dür.]
+
+== 1223 (tekrar; ÇEVRİLMEYECEK) Büyük İkbal'e ait olan "Önsöz"de demiştim ki: Büyüklerin tarih-i hayatları okunurken, ulvî menkıbeler söylenip, aziz hatıraları anılırken; insan, başka bir âlem…
+   → かつて、偉大なるイクバールに寄せた「序文」の中で、私はこう述べた。「偉大な人々の生涯の歴史が読まれ、その崇高な逸話が語られ、その貴き思い出が偲ばれるとき、人は、別の世界に足を踏み入れたことを感じる。清らかこの上ない愛の情の、崇高な火がその心…
+
+== 1224 (tekrar; ÇEVRİLMEYECEK) Tarihe şerefler veren erler anılırken
+   → 歴史に栄誉を与えた勇士らの、偲ばれるとき
+
+== (… arada 32 tekrar birimi daha …)
+
+== 1259 (tekrar; ÇEVRİLMEYECEK) Mevsim bütün ömrünce ılık gölgeli bir yaz
+   → その生涯を通じて、季節は、木陰ほのかに温かき夏
+
+== 1260 (tekrar; ÇEVRİLMEYECEK) Cennet'teki âlemleri dünyada görür de
+   → 楽園の諸世界を、この世にありながら見るがゆえに
+
+@@ 1261
+Mahvolsa eğilmez sıra dağlar gibi derde
+
+== 1262 (tekrar; ÇEVRİLMEYECEK) En sarp uçurumlar gelip etrafını sarsa
+   → この上なく険しい断崖が、迫り来てまわりを囲もうとも
+
+== 1263 (tekrar; ÇEVRİLMEYECEK) Ay batsa, güneş sönse, ufuklar da kararsa
+   → 月は沈み、太陽は消え、地平もまた闇に閉ざされようとも
+
+== (… arada 47 tekrar birimi daha …)
+
+== 1312 (tekrar; ÇEVRİLMEYECEK) Bakınız, Üstad; Mektubat ünvanını taşıyan şaheserin İkinci Mektub'unda bu mühim noktayı altı vecih ile ne kadar asil bir iman ve irfan şuuru ile izah eder:
+   → 見ていただきたい。師は、『書簡集』と題する傑作の第二の書簡において、この重要な点を、六つの側面にわたって、何と気高い信仰と知恵との自覚をもって説き明かしていることか。
+
+== 1313 (tekrar; ÇEVRİLMEYECEK) "Birincisi: Ehl-i dalalet, ehl-i ilmi; ilmi vasıta-i cer etmekle ⟦P263⟧ itham ediyorlar. İlmi ve dini kendilerine medar-ı maişet yapıyorlar deyip insafsızcasına…
+   → 「第一に、迷誤の徒は、学識者たちを、知識を利得の手段としていると咎め立てている。『彼らは知識と宗教とを、自らの生計の手立てにしている』と言って、理不尽にも彼らを攻撃している。それゆえ、これを、行いをもって否定せねばならない。
+
+@@ 1314
+İkincisi: Neşr-i hak için Enbiyaya ittiba' etmekle mükellefiz. Kur'an-ı Hakîm'de, hakkı neşredenler ⟦A1: اِنْ اَجْرِىَ اِلَّا عَلَى اللّٰهِ ٭ اِنْ اَجْرِىَ اِلَّا عَلَى اللّٰهِ⟧ [Meali: "Benim mükâfâtımı vermek ancak Allaha aittir." Hûd Sûresi, 11:29.] diyerek, insanlardan istiğna göstermişlerdir."
+
+== 1315 (tekrar; ÇEVRİLMEYECEK) İşte Risale-i Nur Külliyatı'nın mazhar olduğu İlahî fütuhat, hep bu Enbiya mesleğinde sebat kahramanlığının şaheser misali ve hârikulâde neticesidir. Ve bu saye…
+   → 『リサーレイ・ヌール』全集が顕れの場となった、アッラーよりの勝利の開けは、ことごとく、預言者たちのこの道筋に踏みとどまる英雄的な姿の、傑作とも言うべき範例であり、その驚くべき結果である。そして、このことによって、師は、学問の尊厳を、世界にも…
+
+== 1316 (tekrar; ÇEVRİLMEYECEK) Artık herkesin uğrunda esir olduğu maaş, rütbe, servet ve daha nice bin şahsî ve maddî menfaatlerle aslâ alâkası olmayan bir insan, nasıl olur da gönüller fâtih…
+   → 誰もがそのために虜となっている俸給、地位、富、さらになお幾千もの個人的・物質的な利益と、断じて関わりを持たぬ人が、どうして人々の心の征服者とならずにいようか。信仰ある心が、どうしてその恩沢と光とに満たされずにいようか。
+
+== (… arada 58 tekrar birimi daha …)
+
+== 1376 (tekrar; ÇEVRİLMEYECEK) Kur'ana her zaman beşerin ihtiyacı var.
+   → 人類は、いつの世も、クルアーンを必要とする。
+
+== 1377 (tekrar; ÇEVRİLMEYECEK) Ali Ulvî Kurucu
+   → アリ・ウルヴィ・クルジュ
+
+## Sonraki bağlam (çevrilmeyecek)
+

@@ -2,7 +2,7 @@
 """Yeni (tekrar olmayan) birimleri çeviri parçalarına böler. Kullanım: parcala.py <kod> [...]"""
 import sys, os, re, json, glob, difflib
 from ortak import *
-HEDEF = 26000
+HEDEF = int(os.environ.get('HEDEF', 26000))
 def terimler():
     R = []
     for l in open(os.path.join(KOK, 'japonca', 'terimler.tsv'), encoding='utf-8'):
@@ -40,7 +40,7 @@ def benzer_goster(u, k, ja):
     fark = ['“%s” → “%s”' % (' '.join(a[o[1]:o[2]])[:160], ' '.join(b[o[3]:o[4]])[:160]) for o in ops if o[0] != 'equal' and o[1] >= a1 and o[2] <= a2 and o[3] >= b1 and o[4] <= b2]
     ja = AR_RUN.sub('⟨Arapça⟩', ja).replace('\n', '⏎')
     kisim = ''
-    if a2 - a1 < .6 * len(a) and len(ja) > 300:
+    if a2 - a1 < .75 * len(a) and len(ja) > 300:
         p1, p2 = max(0, a1 / len(a) - .15), min(1, a2 / len(a) + .15)
         x, y = int(p1 * len(ja)), int(p2 * len(ja))
         x = max([0] + [m.end() for m in re.finditer('。', ja[:x])]); z = ja.find('。', y); y = len(ja) if z < 0 else z + 1
@@ -77,7 +77,12 @@ def yaz(kod, no, U, i, j, R, D, yol, yalniz=None):
         bekle.append(num)
         m, L = ayikla(u['metin'])
         s = '@@ %d%s\n%s' % (num, ' [başlık]' if u['tur'] == 'baslik' else '', m)
-        ben = [(h, D.kaynak[h]['metin'], D.coz(h)) for h in hazir if oran(u, [h], D) >= .12 or oran(D.kaynak[h], [u['id']], D) >= .3]
+        ben = []; kalan = altili(u['metin']); top0 = len(kalan)
+        while hazir and len(ben) < 4:          # birimi en çok örten benzerleri açgözlü seç
+            h = max(hazir, key=lambda h: len(kalan & altili(D.kaynak[h]['metin'])))
+            x = altili(D.kaynak[h]['metin']); kz = len(kalan & x)
+            if kz < max(3, .1 * top0) and kz < .3 * len(x): break
+            ben.append((h, D.kaynak[h]['metin'], D.coz(h))); kalan = kalan - x; hazir.remove(h)
         if ayni: s += '\n~~ (bu parçadaki @@ %s ile kısmen aynı; ortak kısımların çevirisi aynı olsun)' % ', '.join(str(int(h.split(':')[1])) for h in ayni)
         for h, k, jt in ben[:4]:
             g = benzer_goster(u, k, jt)
@@ -87,7 +92,16 @@ def yaz(kod, no, U, i, j, R, D, yol, yalniz=None):
     if not bekle:
         if os.path.exists(yol): os.remove(yol)
         return 0
-    govde = '\n\n'.join(ic)
+    kis2 = []; run = []
+    def bosalt():
+        if len(run) > 5: kis2.extend(run[:2] + ['== (… arada %d tekrar birimi daha …)' % (len(run) - 4)] + run[-2:])
+        else: kis2.extend(run)
+        run.clear()
+    for x in ic:
+        if x.startswith('== '): run.append(x)
+        else: bosalt(); kis2.append(x)
+    bosalt()
+    govde = '\n\n'.join(kis2)
     bk = set(bekle)
     T = sec_terim(R, '\n'.join(re.sub(r'\[Meali:.*?\]', lambda m: m.group(0)[7:], u['metin']) for u in B if int(u['id'].split(':')[1]) in bk))
     onc = [u['metin'] for u in U[max(0, i - 3):i] if u['tur'] != 'ayrac']

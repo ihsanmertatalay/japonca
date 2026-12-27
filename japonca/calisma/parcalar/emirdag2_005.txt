@@ -1,0 +1,446 @@
+# PARÇA emirdag2_005 — Emirdağ Lâhikası 2 (sayfa 69–83)
+
+## Terimler (bu parçada geçenler; bağlayıcı)
+fatir → 創始者（ファーティル）
+vahid i ehad → 唯一にして独一なる御方
+ferd → 無二なる御方（ファルド）  ※İsm-i Ferd
+tecelli → 顕現
+kemal → 完全性  ※kemal-i intizam: 完全なる秩序; kemalât: 諸々の完成・完全性
+hakimiyet → 統治・主権
+azamet → 偉大さ
+kudret → 御力  ※insan/mahluk için 力
+hikmet → 叡智  ※felsefe/tabiî ilim manasında 哲学・学問; "hikmet-i beşeriye" 人間の哲学
+inayet i ilahiye → アッラーの御恩顧
+inayet → 恩顧
+ihsan → 恵与  ※tasavvuf bağlamında 善美（イフサーン）
+sefkat → 慈愛
+merhamet → 憐れみ
+kader i ilahi → アッラーの定命
+kader → 定命（カダル）
+kuran i hakim → 英知に満ちたクルアーン
+i caz → 奇跡性（イウジャーズ）  ※i'caz 模倣を許さぬ奇跡性; îcaz (kısalık) ise 簡潔さ
+mucize → 奇跡  ※mu'cizat 諸奇跡
+ayet → 御言葉（アーヤ）  ※Kur'an âyeti; kevnî delil manasında 徴; sayı verirken 節
+sure → 章  ※sure adı §7
+tefsir → 解釈（タフスィール）  ※eser için 注釈書
+peygamber → 預言者
+sunnet → スンナ
+ehl i sunnet → スンナの民  ※Ehl-i Sünnet ve Cemaat: スンナと共同体の民
+kebair → 大罪
+takva → 敬畏（タクワー）
+zekat → 浄財（ザカート）
+fikir → 思索・考え
+sukur → 感謝
+ibadet → 崇拝行為（イバーダ）
+iman → 信仰（イーマーン）  ※parantez yalnız ilk geçişte
+hakaik i imaniye → 信仰の諸真理
+hakaik i kuraniye → クルアーンの諸真理
+hakikat → 真理  ※bir şeyin iç yüzü manasında 真実相・実相
+hakaik → 諸真理
+tevhid → 唯一性の信仰（タウヒード）
+serik → 同位者  ※şürekâ 諸々の同位者
+kufr u mutlak → 絶対的不信仰
+kufur → 不信仰
+hidayet → 導き
+dinsiz → 無宗教の  ※dinsizlik 無宗教
+kabir → 墓
+ahiret → 来世
+hayat i ictimaiye → 社会生活
+esfel i safilin → 低きものの最も低き所
+cin → ジン
+ecel → 定められた寿命（アジャル）
+dunya → 現世  ※yerküre/âlem manasında 世界
+kainat → 万有  ※bağlama göre 宇宙
+alem → 世界
+kanun u → 法則
+felsefe → 哲学
+ehl i felsefe → 哲学の徒
+yakin → 確信  ※mekân/zaman yakınlığına dikkat
+mutezile → ムウタズィラ派
+kalb → 心  ※organ ise 心臓
+ruh → 魂  ※霊魂; "Ruh-ul Kudüs" 聖なる霊
+akil → 理性
+vicdan → 良心
+istidad → 素質
+fitrat → 天性（フィトラ）  ※yaratılış manasında 創造
+fakr → 貧しさ（欠乏）
+nokta i istinad → 拠り所
+ihlas → 至誠（イフラース）
+ucb → 自惚れ
+uhuvvet → 同胞愛
+muhabbet → 愛
+adavet → 敵意
+husn u zan → 好意的な見方
+hamiyet → 義侠心  ※hamiyet-i milliye 民族への義侠心, -diniye 宗教への義侠心
+musibet → 災厄
+bela → 試練・災い
+sabir → 忍耐
+kanaat → 足るを知ること  ※kanaat-ı kat'iye ise 確信
+gunah → 罪
+nev i beser → 人類
+velayet → 聖者性（ワラーヤ）
+isaret i gaybiye → 不可視界よりの示唆
+ehl i iman → 信仰の徒
+ehl i hakikat → 真理の徒
+ehl i ilim → 学識者
+ehl i dunya → 現世の徒
+ehl i siyaset → 政治家たち
+ehl i takva → 敬畏の徒
+nasara → キリスト教徒
+alem i islam → イスラーム世界
+risale i nur → 『リサーレイ・ヌール』  ※kitap külliyatı; 『』ile
+nur risale → 『ヌール』の諸論考
+nurlar → 『ヌール』の諸書  ※Risale-i Nur kasdediliyorsa; değilse 光
+nurcu → ヌールジュ（ヌールの学徒）  ※Nurculuk ヌールジュ運動, 用法に注意
+nur talebe → ヌールの学徒
+risale → 論考
+risaleler → 諸論考
+eski said → 旧サイード
+yeni said → 新サイード
+said → サイード
+ustad → 師  ※hitapta わが師よ／師; Üstadımız われらの師
+mektub → 書簡  ※Yirminci Mektub: 第二十の書簡; sıradan mektup: 手紙
+lem a → 閃光  ※Otuzuncu Lem'a: 第三十の閃光
+asa yi musa → 『ムーサーの杖』  ※kitap adı; mucize ise ムーサーの杖
+zerre → 微粒子
+mucizat i kuraniye → 『クルアーンの奇跡』  ※Yirmibeşinci Söz
+zulfikar → 『ズルフィカール』  ※kitap; kılıç ise 剣ズルフィカール
+hizmet i kuraniye → クルアーンへの奉仕
+hizmet i imaniye → 信仰への奉仕
+hizmet → 奉仕
+medrese → メドレセ（イスラーム学院）
+bayram → バイラム  ※dinî bayram: 祭り（イード）
+hakki → ハック
+hoca → 師（ホジャ）
+musa → ムーサー
+zulkarneyn → ズルカルナイン
+afyon → アフヨン
+istanbul → イスタンブル
+mekke i mukerreme → 栄えあるマッカ
+mekke → マッカ
+medine i munevvere → 光輝のマディーナ
+medine → マディーナ
+misir → エジプト
+avrupa → ヨーロッパ
+rus → ロシア人  ※Rusya ロシア
+harb i umumi → 世界大戦  ※Birinci: 第一次世界大戦
+demokrat → 民主党  ※Demokratlar 民主党員たち
+beraet → 無罪判決
+medeniyet → 文明
+milliyet → 民族性  ※milliyetçilik/menfî milliyet: 否定的民族主義, müsbet milliyet: 肯定的民族意識
+zisuur → 意識あるもの
+hakim → 英明なる御方（ハキーム）  ※Hakîm (hikmet sahibi); Hâkim (hükmeden) ise 統治者・裁定者; mahkeme hâkimi 裁判官; felsefeci "hakîm/hükema" 哲人
+alim → 全知なる御方  ※Alîm; âlim/ülema (şahıs): 学者
+hak → 真理・権利・正当  ※bağlama göre; ihkak-ı hak 権利の実現
+pencere → 窓（第二十一の窓）  ※Yirmibirinci Pencere
+la mevcude illa hu → ラー・マウジューダ・イッラー・フー（かれのほかに存在するものはなし）
+vesselam → 平安あれ（ワッサラーム）
+mazhar → 顕れの場
+ziya → 光輝  ※nur'dan ayrı
+mesreb → 流儀
+marifetullah → アッラーを知ること（マアリファトゥッラー）
+kesret → 多
+kabiliyet → 受容力
+meslek → 道筋  ※velayet mesleği
+ummi → 読み書きを学ばれなかった（ウンミー）
+masiva → アッラー以外のもの（マースィワー）
+marifet i ilahiye → アッラーを知ること（マアリファ）
+huzur → 御前にあるという自覚（フズール）  ※gafletin zıddı
+sedd i zulkarneyn → ズルカルナインの障壁
+sadaka → 施し（サダカ）
+mubtedi → ビドアの徒
+hisset → 吝嗇
+deha → 天才的知性  ※kör, bir gözlü dehâ
+malik → 所有し給う御方（マーリク）  ※ism-i İlahî
+dustur → 規範
+hodfurusluk → 自己の売り込み
+hassa → 特質  ※hayatın hâssaları
+kull → 全体（クッル）
+kulli → 普遍なるもの（クッリー）
+cuzi → 個別なるもの（ジュズイー）
+fikra → 小節（第六の小節）  ※Yirminci Mektub, İkinci Makam
+zaruret → やむを得ぬ必要  ※fıkhî
+inziva → 隠遁
+faal → 思いのままに為し給う御方（ファッアール）
+feraiz → 義務（ファルド）とされたこと
+maslahat → 福利
+huzur u daimi → 絶えざる御前の自覚（フズール）
+la meshude illa hu → ラー・マシュフーダ・イッラー・フー（かれのほかに見られるものはなし）
+mevcud → 存在し給う御方（マウジュード）  ※isim
+yezid → ヤズィード
+kelime → 句（第一の句…第十一の句）  ※Yirminci Mektub'un onbir kelimesi
+tarafgirlik → 党派心
+inad → 強情
+garazkarane → 私怨に駆られた
+mahviyet → 己を無とするへりくだり
+icaz i manevi → 内なる意味における奇跡性  ※Kur'an'ın
+muvaffakiyet → （授けられた）成功
+marifet → 知（マアリファ）
+tasdik → 真実と認めること（タスディーク）  ※tasavvur mukabili
+hacer ul esved → 黒石（ハジャル・アスワド）
+asir → 一くだり（アシュル）
+munasebet → 結びつき  ※kelimeler/harfler arası
+zabita → 治安当局
+kararname → 決定書  ※mahkeme
+mecmua → 集成  ※Nur mecmuaları
+nokta → 『ヌクタ（点）』  ※risale adı
+huve → 「かれ」（フワ）  ※ene mukabili
+menba → 源泉  ※Birinci Menba'
+rakib → 見守り給う御方（ラキーブ）  ※ism-i İlahî
+fazl → 恵み
+engizisyon → 異端審問
+suret → 様相  ※Onuncu Söz'deki On İki Suret
+mubah → 許容された（ムバーフ）
+huve nuktesi → 「フワ（かれ）」の機微
+tahattur → 想起
+selamet → 健全さ  ※kelâmda
+medar → 根拠  ※Birinci Medar
+kafi → すべてを満ち足らわせ給う御方  ※esmâ
+cemahir i muttefika i islamiye → イスラーム諸共和国の連合
+itikad → 信条（イウティカード）  ※ilim mertebesi
+nass → 明文（ナッス）
+fihriste → 目録
+istida → 請願書
+nazar → まなざし（ナザル）
+delalet → 証し  ※remiz ve işaretten kuvvetli derece
+haber → 述語（ハバル）  ※nahiv
+helal → 合法（ハラール）
+kurdistan → クルディスタン
+nasir → 刊行者
+terakki → 上昇  ※belâgat, tedelli zıddı
+marife → 定形（マアリファ）
+esas → 事件番号  ※numarası
+karar → 判決番号  ※numarası
+tevkif → 授け示されて定まったもの（タウキーフ）  ※esma
+ibn i kesir → イブン・カスィール
+tefsirul kuranil azim → 『偉大なるクルアーンの解釈』
+icazet → 免許（イジャーザ）
+tokat → 平手打ち  ※manevî
+kanun u esasi → 根本法
+irtica → 反動
+komunizm → 共産主義
+islamiyet milliyeti → イスラームという民族性
+mebus → 国会議員
+sahib → 持ち主なる御方（サーヒブ）  ※ism-i İlahî
+evrak i muzirra → 有害文書
+cemiyet → 結社
+izhar → 『イズハール』  ※kitap
+seciye → 品性
+
+## Önceki bağlam (çevrilmeyecek)
+…rreleri, yalnız ve yalnız bütün kâinatı ihata eden bir ilim ve iradenin, sem' ve basarın sahibi bir zâtın ve hiçbir şey ona ağır gelmeyen ve en büyük şey, en küçük şey gibi kudretine kolay gelen bir Kadîr-i Mutlak'ın kudreti ve iradesi ve ilmiyle bu mu'cizat-ı kudrete mazhar oluyorlar. Yoksa, temevvücat-ı havaiyede mevcudiyeti tevehhüm edilen serseri tesadüfün ve kör kuvvetin ve sağır tabiatın icadına yer vermek; her bir zerreyi, bütün zemin yüzündeki küre-i havaiyede bulunan her şeyi görür, bilir ve yapar hâkim-i mutlak etmektir. Bu ise yüz bin derece akıldan uzak, muhal muhaller içinde bir hurafedir. Ehl-i dalalet gelsinler, mezhebleri ne kadar akıldan uzak ve hurafe olduklarını görsünler.
+Üçüncü Nokta:
+…anevî kelimat çiçeklerine saksılık eden bu kapçıktaki bir avuç havanın ⟦P69⟧ gösterdikleri mu'cizat-ı kudretten bu hakikat anlaşılıyor ki: Her bir zerre Cenab-ı Hakk'ı zâtıyla ve sıfâtıyla tarif eder ve isbat eder. Bütün kâinatı teftiş eden hükemalar ve ülemalar büyük ve geniş delillerle, Zât-ı Vâcib-ül Vücud'un vücudunu ve vahdetini isbat etmek için bütün kâinatı nazara alırlar. Sonra marifetullahı tam elde ediyorlar. Halbuki nasıl Güneş çıktığı vakit bir zerrecik cam, aynı deniz yüzü gibi Güneş'i gösteriyor ve o Güneş'e işaret ediyor. Öyle de, bu bir avuç havadaki her bir zerre de mezkûr hakikate binaen aynen kâinat denizindeki cilve-i tevhidi, sıfât-ı kemaliyle kendilerinde gösteriyorlar.
+
+## BİRİMLER
+
+@@ 583
+İşte Kur'an-ı Hakîm'in manevî mu'cizesinin bir lem'ası olan Risale-i Nur bu hakikatı izahatıyla isbat etmesi içindir ki; müdakkik bir Nurcu, huzur-u daimî kazanmak ve marifetullahı her vakit tahattur etmek için ve huzur-u daimî hatırı için "Lâ mevcude illâ Hû" demeğe mecbur olmuyor. Ve yine bir kısım ehl-i hakikatın daimî huzuru bulmak için "Lâ meşhude illâ Hû" dedikleri gibi, o Nurcu böyle demeye muhtaç olmuyor. Belki ⟦A1: وَ ف۪ى كُلِّ شَيْءٍ لَهُ اٰيَةٌ تَدُلُّ عَلٰى اَنَّهُ وَاحِدٌ⟧ [Meali: "Her bir şeyde, Onun bir olduğuna delâlet eden bir âyet vardır." İbnü-Mutezin bir şiirinden alınmıştır. İbn-i Kesîr, Tefsîrül-Kuranil-Azîm, 1:24.] parlak hakikatının kudsî penceresi ona kâfi geliyor. Bu kudsî Arabî fıkranın kısacık bir izahı şudur ki:
+
+@@ 584
+Evet herkesin bu âlemde birer âlemi var, birer kâinatı var. Âdeta zîşuurlar adedince birbiri içinde hadsiz kâinatlar, âlemler var. Herkesin hususî âleminin ve kâinatının ve dünyasının direği kendi hayatıdır. Nasıl herkesin elinde bir âyinesi bulunsa ve bir büyük saraya mukabil tutsa, herkes bir nevi saraya, âyinesi içinde sahib olur. Öyle de herkesin hususî bir dünyası var. Bir kısım ehl-i hakikat bu hususî dünyasını "Lâ mevcude illâ Hû" diye inkâr etmekle, terk-i masiva sırrıyla Cenab-ı Hakk'a karşı huzur-u daimî ve marifet-i İlahiye bulur. Ve bir kısım ehl-i hakikat da yine daimî marifet ve huzuru bulmak için "Lâ meşhude illâ Hû" deyip kendi hususî dünyasını nisyan hapsine sokar, fânilik perdesini üstüne çeker; ⟦P70⟧ huzuru bulmakla bütün ömrünü bir nevi ibadet hükmüne getirir.
+
+@@ 585
+Şimdi bu zamanda Kur'anın i'caz-ı manevîsiyle tezahür eden ⟦A1: وَ ف۪ى كُلِّ شَيْءٍ لَهُ اٰيَةٌ تَدُلُّ عَلٰى اَنَّهُ وَاحِدٌ⟧ [Meali: "Her bir şeyde, Onun bir olduğuna delâlet eden bir âyet vardır." İbnü-Mutezin bir şiirinden alınmıştır. İbn-i Kesîr, Tefsîrül-Kuranil-Azîm, 1:24.] sırrıyla, yani zerrelerden yıldızlara kadar her şeyde bir pencere-i tevhid var ve doğrudan doğruya Zât-ı Vâhid-i Ehad'i sıfâtıyla bildiren âyetleri, yani delaletleri ve işaretleri var. İşte Hüve Nüktesi'yle bu mezkûr hakikat-ı kudsiyeye ve imaniyeye ve huzuriyeye icmalen işaretler vardır. Risale-i Nur, bu hakikatı izahatıyla isbat etmiş. Eski zamandaki ehl-i hakikat bir derece mücmelen ve muhtasaran beyan etmişler. Demek bu dehşetli zaman, daha ziyade bu hakikata muhtaçtır ki, Kur'an-ı Hakîm'in i'cazıyla bu hakikat tafsilâtıyla ihsan edilmiş, Nur Risaleleri de bu hakikata bir naşir olmuşlar.
+
+== 586 (tekrar; ÇEVRİLMEYECEK) اَلْبَاقِى هُوَ الْبَاقِى 
+   → اَلْبَاق۪ى هُوَ الْبَاق۪ى［永続なる御方、ただかれのみが永続し給う］
+
+== 587 (tekrar; ÇEVRİLMEYECEK) Kardeşiniz
+   → あなたがたの兄弟
+
+== 588 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+@@ 590
+Dindar ve hamiyetkâr ve vatanperver milletvekillerine şunu arzediyorum:
+
+@@ 591
+Mekke-i Mükerreme'de Hacer-ül Esved yanında hürmet için konulduğunu hacıların gördükleri Zülfikar Mu'cizat-ı Kur'aniye mecmuasıyla Medine-i Münevvere'de de Peygamber Aleyhissalâtü Vesselâm'ın kabri üzerinde konulduğunu gördükleri Asâ-yı Musa mecmuası gibi Risale-i Nur'un bir kısım eczaları, âlem-i İslâm'ın bizimle hakikî uhuvvetini temine vesile oldukları halde; müsadere edilmek suretiyle dört seneden beri evrak-ı muzırra gibi dosyalar içinde mahkeme mahzenlerinde çürütülmek suretiyle imhasına çalışıldığı ve dört mahkeme beraetine ve serbestiyetine karar verdikleri ve biz de çok defa makamata istida ile müracaat edip serbestiyetini istediğimiz ve hem Başbakan'ın "Din propagandası yüzünden şimdiye kadar bu vatana hiçbir zarar gelmediğini" söylediği halde, bu dindarların serbestiyeti hakkındaki kanunun tasdikinin ta'cili ve takdimi lâzım gelirken te'hir edilmesi, dindar meb'usların nazar-ı millette "kendilerine düşen en ehemmiyetli dinî vazifelerini yapmıyorlar" diye dindarların bir telaşları var. Biz de telaş ediyoruz ki dâhilî, gizli dinsizler ⟦P71⟧ ve komünizm hesabına çalışan hainler bu vaziyetten istifade etmemeleri için, bu gelecek hakikatı sizlere beyan etmeye hamiyeten mecbur oldum. O hakikat da budur ki:
+
+@@ 592
+Demokrat dindar milletvekillerine bir hakikatı ihtar:
+
+@@ 593
+Bugünlerde hastalığım itibariyle kışın pek şiddetli hiddetine tahammül edemedim. Çok tecrübelerimle, umumî bir hatanın neticesinde hava ile zemin zelzele ile ve fırtına ile gazab-ı İlahîyi haber vermek nevinden hiddet ediyorlar gibi âdete muhalif bir vaziyet gösterdiler. Ben de bundan bir manevî fırtınaya alâmet hissettim. Kalbime geldi ki: "Acaba yine İslâmiyet ve hakaik-i imaniye zararına bir hata-yı umumî mi meydana geldi?" Âdetim olmadığı halde ve dünya siyasetini terk ettiğim halde bu nokta için sordum: "Ne var? Cerideler ne haber veriyorlar?"
+
+@@ 594
+Bana dediler ki: "Din propagandasını yapan dindarların serbestiyet kanunu geri kalmış. Fakat solcular hakkındaki kanunu ta'cil edip tasdik etmişler."
+
+@@ 595
+Kalbime geldi ki: Bu vatan ve İslâmiyet'in maslahatı, her şeyden evvel dindarların serbestiyeti hakkındaki kanunun hem ta'cil, hem tasdik ve hem de çabuk mekteblerde tatbik edilmesi elzemdir. Çünki bu tasdik ile Rusya'daki kırk milyona yakın Müslüman'ı, hem dörtyüz milyon âlem-i İslâm'ın manevî kuvvetini bir ihtiyat kuvveti olarak bu vatana kazandırmakla beraber komünistin manevî tahribatına karşı şimdiye kadar Rus'un Amerika ve İngiliz'e karşı tecavüzünden ziyade, bin senelik adavetinden dolayı en evvel bize tecavüz etmesi adavetinin muktezası iken; o tecavüzü durduran, şübhesiz hakaik-i Kur'aniye ve imaniyedir. Öyle ise bu vatanda her şeyden evvel o acib kuvvete karşı hakaik-i Kur'aniye ve imaniyeyi bilfiil elde tutup dinsizliğin önüne kuvvetli bir Sedd-i Zülkarneyn gibi bir sedd-i Kur'anî yapılması lâzım ve elzemdir. Çünki dinsizlik Rus'u, şimdiye kadar yarı Çin'i ve yarı Avrupa'yı istila ettiği halde; bize karşı tecavüz ettirmeyip tevkif ettiren, hakaik-i imaniye ve Kur'aniyedir. Yoksa Ruslar'ın tahribat nev'inden manevî kuvvetlerine karşı, adliyenin binden birine maddî ceza vermesiyle; serserilere ve fakirlere, zenginlerin malını peşkeş çeken ve hevesli gençlere ehl-i namusun kızlarını ve ailelerini mubah kılan ve az bir zamanda Avrupa'nın yarısını elde eden bir kuvvete karşı, ancak ve ancak manevî bombalar lâzım ki, o da hakaik-i Kur'aniye ve imaniye atom bombası olup o dehşetli solculuk ⟦P72⟧ cereyanını durdursun. Yoksa adliye vasıtasıyla yüzden birine verilen maddî ceza ile bu küllî kuvvet tevkif edilmez.
+
+@@ 596
+Onun için dindar milletvekilleri bu ta'cili lâzım gelen hakikatı te'hir etmelerinden, çok defa tecrübelerle gördüğümüz gibi bu defa da küre-i hava şiddetli soğuğu ile buna itiraz ediyor.
+
+@@ 597
+İki dehşetli harb-i umumînin neticesinde beşerde hasıl olan bir intibah-ı kavî ve beşerin tam uyanması cihetiyle kat'iyyen dinsiz bir millet yaşamaz. Rus da dinsiz kalamaz, geri dönüp Hristiyan da olamaz. Olsa olsa küfr-ü mutlakı kıran ve hak ve hakikata dayanan ve hüccet ve delile istinad eden ve aklı ve kalbi ikna' eden Kur'an ile bir musalaha veya tâbi' olabilir. O vakit dörtyüz milyon ehl-i Kur'ana kılınç çekemez.
+
+== 598 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+== 600 (tekrar; ÇEVRİLMEYECEK) Aziz, sıddık kardeşlerim!
+   → 親愛なる、誠実なる兄弟たちよ！
+
+== 601 (tekrar; ÇEVRİLMEYECEK) Evvelâ:
+   → 第一に、
+
+@@ 602
+Mevlid-i Şerifinizi ruh u canımızla tebrik ediyoruz ve muvaffakıyetinizi ve Nurların fevkalâde tesirli intişarlarını sizlere müjde ediyoruz ve Nurcuları tebrik ediyoruz.
+
+== 603 (tekrar; ÇEVRİLMEYECEK) Sâniyen:
+   → 第二に、
+
+@@ 604
+Bu mübarek gecede pek şiddetli bir ihtar kalbime geldi ki: İstanbul'daki Üniversiteciler Eski Said ile Yeni Said'in Tarihçe-i Hayatındaki hârikaları yazmaları münasebetiyle iki fikir meydana gelmiş:
+
+@@ 605
+Birisi: Dostlarda benim haddimden pek ziyade, fevkalâde bir nevi velayet gibi bir hüsn-ü zan hasıl olmuş. Ve muarızlarda ve ehl-i felsefede de pek hârika bir dehâ zannı ve hattâ bazılarında da kuvvetli bir sihir tevehhümüyle haddimden bin derece ziyade bir tevehhüm hasıl olmuş. Ve bu manaya dair çok yerlerde "Bunun hakikatı nedir?" diye maddî ve manevî izahı benden istenilmişti. Ben de bu geceki şiddetli ihtar için çok mukaddematlı bir hakikatı beyan etmeye mecbur oldum.
+
+== 606 (tekrar; ÇEVRİLMEYECEK) Birinci Mukaddeme:
+   → 第一の前提：
+
+@@ 607
+Nasılki bir çam ağacının buğday tanesi kadar bir çekirdeği, koca çam ağacına bir mebde' oluyor. Kudret-i İlahî o acib ağacı o çekirdekten halkediyor. Milyondan ancak bir hisse o çekirdekte bulunurken, o çekirdek kader ⟦P73⟧ kalemiyle yazılan manevî bir fihriste olmuş. Yoksa bir köy kadar fabrikalar lâzımdır ki o acib ağaç, dal ve budaklarıyla teşkil edilsin. İşte azamet ve kudret-i İlahînin bir delili de budur ki, bir zerreden dağ gibi şeyleri halkeder. İşte aynen bunun gibi, hiçbir mahviyet ve tevazu niyetiyle olmayarak, bütün kanaatimle ilân ediyorum ki: Benim hizmetim ve sergüzeşte-i hayatım, bir nevi çekirdek hükmüne geçmiş. İnayet-i İlahiye ile bu zamanda ehemmiyetli bir hizmet-i imaniyeye mebde' olmak için Kur'andan gelen ve meyvedar bir şecere-i âliye olan Nur Risalelerini ihsan etmiş. Ben bunu kasemle temin ediyorum ki, bütün hayatımda geçen o hârikalardan dolayı ben kendimde kat'iyyen bir kabiliyet ve bir meziyet ve o fevkalâdeliğe bir liyakat görmüyordum. Hayret hayret içinde kalıyordum. Değil fevkalâde bir dehâ veyahut fevkalâde bir velayet, belki kendi kendimi idare edecek ve hayat-ı içtimaiye ile münasebetdar olacak bir kabiliyet görmüyordum. Gerçi zahiren hodfüruşluk gibi bazı hâlât hayatımda görünmüştü. O da ihtiyarım haricinde halkların hüsn-ü zannını tekzib etmemek için bir nevi hodfüruşluk gibi oluyordu.
+
+@@ 608
+Fakat halkların hüsn-ü zannı gibi hakikatte olmadığını ve dünyaya yaramadığımı, böyle bin derece haddimden fazla bir teveccühe mazhar olduğumu bütün bütün hilaf-ı hakikat telakki ediyordum. Fakat Cenab-ı Hakk'a yüzbin şükür olsun ki yetmiş-seksen senelik hayatımın sonlarında onun hikmetini ihsan-ı İlahiye ile bir derece bildik ve kısaca bir kısmına işaret edeceğim. Ve çok nümunelerinden bir kısım nümunelerini beyan ediyorum:
+
+@@ 609
+Birinci Nümune:
+
+@@ 610
+Medrese usûlünce hiç olmazsa onbeş sene tahsil-i ilim lâzım geliyor ki hakaik-i diniye ve ulûm-u İslâmiye tam elde edilsin. O zamanda Said'de, değil hârika bir zekâ veya bir manevî kuvvet; belki bütün istidad ve kabiliyetinin haricinde bir acib tarz ile bir-iki sene Sarf ve Nahiv mebadisini gördükten sonra üç ayda acib bir tarzda kırk-elli kitabı güya okumuş ve icazet almış gibi bir halet göründü.
+
+@@ 611
+Bu hal altmış sene sonra doğrudan doğruya gösterdi ki, o vaziyet ulûm-u imaniyeyi üç-dört ayda, kısa bir zamanda ellere verebilecek bir tefsir-i Kur'anî çıkacak ve o bîçare Said de onun hizmetinde bulunacak işaretiyle; hem bir zaman gelecek ki, değil onbeş sene belki bir sene de ulûm-u imaniyeyi ders alacak medreseler ele geçmeyecek ve azalacak bir zamana bir nevi işaret-i gaybiye gibi manalar hatıra geliyor.
+
+== 612 (tekrar; ÇEVRİLMEYECEK) İkinci Nümune:
+
+@@ 613
+O eski zamanda, Said'in o çocukluk zamanında büyük âlimlerle münazarasını ve o âlimlerin suallerine cevab vermesini; hattâ kendisi hiç sual etmeden âlimlerin en müşkil suallerine doğru cevab vermesini, ben kat'iyyen itiraf ediyorum ve itikad ediyorum ki: O hal ne hârika zekâvetimden ve ne de acib istidadımdan neş'et etmiş değildir. Ben de bîçare, mübtedi, sersem, gürültücü bir çocuk iken; hiç böyle değil büyük âlimlere cevab vermek belki küçük hocalara, hattâ küçük talebelere de mağlub olur bir halde iken doğru cevab vermekliğim, kat'iyyen istidadımdan ve zekâvetimden gelmemiş olduğuna kanaat-ı kat'iyyem var. Yetmiş senedir de hayret ediyordum. Şimdi ihsan-ı İlahî ile bir hikmetini anladım ki: Çekirdek gibi medrese ilimlerine bir ağaç ihsan edilecek ve o ağacın hizmetinde bulunana karşı pek çok rakibleri ve muarızları bulunacak. İşte bu zamanda İslâmlar içinde muhtelif meşrebler ve meslekler sahibleri birbirisini tenkid etmek ve eserine mukabil eserler neşretmek; Mu'tezile ve Ehl-i Sünnet gibi birbirini kırmak âdetiyle bu zamanda o Nur ağacının hizmetkârının başına vuracak ve rekabet veya meşreb muhalefetiyle en tesirlisi ve en müdhişi medrese hocaları olmak lâzım gelirken, Cenab-ı Hakk'a yüz bin şükür olsun ki eskiden beri devam etmekte olan o âdete muhalif olarak Risale-i Nur en ziyade ülemanın damarlarına dokundurduğu halde hocaların Nurlara karşı tenkidkârane eserler yazamadıklarının sebebi: O zamanda o çocuk Said'in ülemanın suallerine karşı doğru cevab vermesi, ülemanın cesaretini kırmış ki, hiçbir yerde kıskanç hocalardan, hem meşrebçe Said'e çok muhalif oldukları halde Nur Risaleleri'ne karşı mukabil çıkmamaları; bu halin bir hikmeti olduğuna kanaatim gelmiş. Yoksa böyle acib bir zamanda ehl-i medresenin itirazı başlasaydı, dinsizlik tarafdarları olan gizli düşmanlarımız hem Nurları, hem ülemayı çürütmek için ehemmiyetli bir vesile yapacaklardı. Cenab-ı Hakk'a hadsiz şükrolsun ki, en ziyade Nurların dokunduğu resmî ülema, aleyhinde bulunamadılar.
+
+@@ 614
+Üçüncü Nümune:
+
+@@ 615
+Eski Said'in çocukluk zamanından beri hem kendisi, hem babası fakir oldukları halde, başkalarının sadaka ve hediyelerini almadığının ve alamadığının ve şiddetli muhtaç olduğu halde hediyeleri mukabilsiz kabul etmediğinin ve Kürdistan âdeti talebelerin tayinatı ahalinin evlerinden verildiği ve zekatla masrafları yapıldığı halde, Said hiçbir vakit tayin almağa gitmediğinin ve zekatı dahi bilerek almadığının bir hikmeti, şimdi kat'î kanaatımla şudur ki: Âhir ömrümde Risale-i Nur gibi sırf imanî ve uhrevî bir ⟦P75⟧ hizmet-i kudsiyeyi dünyaya âlet etmemek ve menafi'-i şahsiyeye vesile yapmamak için o makbul âdete ve o zararsız seciyeye karşı bana bir nefret ve bir kaçınmak ve şiddet-i fakr u zarureti kabul edip elini insanlara açmamak haleti verilmişti ki, Risale-i Nur'un hakikî bir kuvveti olan hakikî ihlas kırılmasın. Ve bunda bir işaret-i manevî hissediyordum ki: Gelecek zamanda maişet derdiyle ehl-i ilmin mağlubiyeti, bu ihtiyaçtan gelecektir.
+
+@@ 616
+Dördüncü Nümune:
+
+@@ 617
+Yeni Said ihtiyarlığında bütün bütün siyasetten ve dünyadan kendini çekmeğe çalıştığı halde, ehl-i dünyanın bütün bütün kanuna ve insafa ve vicdana hattâ insanlığa muhalif bir tarzda eşedd-i zulüm ile yirmisekiz sene işkencelerle ezdiklerine ve bir sineğin ısırmasına tahammül etmeyen o bîçare Said'in baltalarla başına vurduklarına ve ihanetin en şeni'lerini yaptıklarına karşı, emsalsiz bir sabır ve tahammül ona ihsan olunması ve gayet asabî ve sinirli olduğu gibi, fıtraten korkak olmadığı halde "Ecel birdir, tegayyür etmez" hakikatına imanından gelen büyük bir cesaretle beraber en korkak, en miskin bir vaziyette sükût edip sabretmesi; hattâ bir mikdar sonra o işkenceler sonunda ruhuna bir ferah verilmesinin bir hikmeti, kanaat-ı kat'iyyemle budur ki: Kur'an-ı Hakîm'in hakaik-i imaniyesini tefsir eden Risale-i Nur'u hiçbir şeye ve şahsî menfaatlerine ve manevî kemalâtlarına âlet yapmamak ve hakikî ihlası kırmamak için ehl-i siyaset Said hakkında "dini siyasete âlet yapmak" vehmini verip; tâ Said işkencelerle, hapislerle dini siyasete âlet etmesin diye ehl-i siyasetin zalimane hükümleri altında kader-i İlahî Nur'daki hakikî ihlası kırmamak için Said'e şefkatli tokatlar vurup "Sakın sakın, hakaik-i imaniyenin tefsiri olan Risale-i Nur'u kendi şahsî menfaatlerine ve hattâ manevî kemalâtlarına ve belalardan ve muzır şeylerden kurtulmaklığına âlet yapma. Tâ ki Nur'un en büyük kuvveti olan ihlas-ı hakikî zedelenmesin!" diye kader-i İlahînin şefkatli tokatları olduğuna kat'î kanaat ediyorum. Hattâ her ne vakit sırf âhiretime şahsî ibadetle ziyade meşguliyetim sebebiyle Nur'un hizmetini bıraktığım aynı zamanda ehl-i dünya bana musallat olup bana azab verdiğine kat'î kanaat getirmişim. Bu dördüncü nümunenin izahını en son yazılan mektublardan, ehl-i siyaset, Said'i dini siyasete âlet yapar diye hapislere atması ve sonra Said onun hikmetini yani kaderin şefkat tokatları olduğunu anlamasıyla onları helâl etmesi ve kendi tahammülünün hikmetini anlamasına dair olan o mektuba havale ediyoruz.
+
+@@ 618
+Beşinci Nümune:
+
+@@ 619
+Bu bîçare Said'in gayet muhtaç olduğu ⟦P76⟧ ve yetmiş seneden beri o san'atla meşgul olması ve bazı gün ikiyüz sahife kadar tashihe mecbur olmasıyla beraber on yaşındaki zeki bir çocuğun on günde muvaffak olduğu yazı kadar bir yazıya mâlik olamadığına hayret ediliyordu. Halbuki Said bütün bütün istidadsız değildir. Hem de nesebî kardeşlerinin hepsinin de güzel yazıları olduğu halde, bu kadar yazıya muhtaç iken böyle yarım ümmi vaziyetinin hikmeti, kanaat-ı kat'iyyemle şudur ki: Bir zaman gelecek ki, cüz'î ve şahsî iktidarlar, kuvvetler mukabele edemeyecek dehşetli ve manevî düşmanların hücumu zamanında güzel yazı sahiblerini ruh u canıyla aramak ve hizmetine şerik etmek ve o çekirdeğin etrafında su, hava, nur gibi o manevî ağaca hizmet etmek için o şahsî ve cüz'î hizmeti, küllî ve umumî ve kuvvetli ve bir kaleme mukabil binler kalemi bulmak hikmetiyle ve buz parçası gibi benliğini o mübarek havuz içinde eritmesiyle hakikî ihlası elde etmek ve bu suretle imana hizmet etmek hikmetiyle olmuş.
+
+== 620 (tekrar; ÇEVRİLMEYECEK) اَلْبَاقِى هُوَ الْبَاقِى 
+   → اَلْبَاق۪ى هُوَ الْبَاق۪ى［永続なる御方、ただかれのみが永続し給う］
+
+== 622 (tekrar; ÇEVRİLMEYECEK) Aziz, sıddık kardeşlerim!
+   → 親愛なる、誠実なる兄弟たちよ！
+
+@@ 623
+Ruh u canımızla mübarek bayramınızı tebrik ediyoruz. İnşâallah âlem-i İslâm'ın da büyük bir bayramına yetişirsiniz. Cemahir-i Müttefika-i İslâmiye'nin kudsî kanun-u esasiyelerinin menbaı olan Kur'an-ı Hakîm, istikbale tam hâkim olup beşeriyete tam bir bayramı getireceğine çok emareler var.
+
+== 624 (tekrar; ÇEVRİLMEYECEK) Sâniyen:
+   → 第二に、
+
+@@ 625
+Şübhe kalmadı ki Nur Risaleleri ve Talebeleri, hıfz u inayet-i İlahiyeye mazhardırlar ki; bu zamanın hassasiyetle ve bazı keyfî kanunlarla pek hiddetli bir inad ile uzun zamandan beri Nur Talebelerine ancak yüzde bir nisbetinde zarar verebildiler. Nur'un faal talebelerinden altı yüz talebesinin mahkemelerle meşgul edilmesine dehşetli bir plân varken, yalnız altı talebeye muvakkaten ilişildi. Hattâ Nur kahramanının yazdığı gibi, yirmibeş adliye mahkemeleri yüzbinler nüshalarında ve yüzbinler talebelerinde medar-ı mes'uliyet bir şey bulamıyorlar ve o kesretli adliyelerin "Nurlarda suç yok ve bulamıyoruz" demeleri kat'î bir delildir. Çünki benim İstanbul ve Afyon gibi mahkemelerimde, onların o hassas ve sû'-i istimal edilebilir kanunlarına tam aykırı olarak söylediğim ⟦P77⟧ halde beni mes'ul etmedikleri gibi, Nurlar da medeniyetin zalimane kanunlarını zîr ü zeber ettikleri halde, medar-ı mes'uliyet suç bulamadıkları kat'iyyen gösteriyor ki: Nurlardaki hakikat, karşısındaki muarızları mağlub ederek adliyeleri de insafa getirmiştir. İnayet-i İlahiye, Kur'anın bir mu'cize-i maneviyesi olan Risale-i Nur'u muarızlarından muhafaza ediyor. Muarızların hücumu ise, Nurların parlamasına ve intişarına vesile oluyor.
+
+== 627 (tekrar; ÇEVRİLMEYECEK) Üstadımız diyor ki:
+
+@@ 628
+"Yirmisekiz sene zarfında hükûmetin resmî adamlarından bana rast gelenler, hep sıkıntı verdikleri halde, zabıtanın bana hiç sıkıntı vermediği gibi, bazı himayetkârane vaziyeti göstermelerinin hikmetini şimdi izhar ediyorum ki: Nur Talebeleri ve Risaleleri, manevî bir zabıta hükmünde asayiş ve emniyeti muhafazaya -hem kudsî bir şekilde- çalıştıkları ve herkesin kalbinde nasihatlarıyla iman cihetinde bir yasakçı bıraktıkları tahakkuk etmiş. Zabıta bunu manen hissetmiş ki, bize her vakit dost göründü. Bunun sırrı budur ki:
+
+@@ 629
+Kur'anın bir kanun-u esasîsiyle, yüzde doksan masuma zarar gelmemek için, on câni yüzünden asayişi bozmaya çalışanları men' ediyorlar. Birisinin günahı ile başkası mes'ul olamaz. Bu sırra binaen şimdi asayişi bozmaya çalışan manevî, dehşetli kuvvetler mevcud olduğu halde; Fransa, Mısır, Fas, İran gibi yerlerden daha ziyade bu mübarek memlekette çalışıldığı halde emniyet ve asayişi bozamadıklarının en büyük sebebi, altıyüz bin Nur nüshaları ve beşyüz bin Nur Talebeleri zabıtaya bir manevî kuvvet olarak o manevî tahribata karşı dayandıklarını zabıta manen hissetmişler ki; yirmisekiz seneden beri resmî memurlara muhalif olarak Nurlara insafkârane ve merhametkârane vaziyet gösteriyorlar."
+
+@@ 630
+Hem Üstadımız diyor ki:
+
+@@ 631
+"Ben derim: Bu zamanda hocalardan hattâ sofilerden ziyade zabıta efradı ehl-i takva olup kebairden kendilerini muhafaza ve feraizi yapmasını vazifeleri iktiza ediyor ve ona ihtiyac-ı şedid var. Tâ ki karşısındaki manevî tahribatçılara karşı, asayiş ve emniyet-i umumiyeye ait vazifelerini tam yapabilsinler."
+
+@@ 632
+Hizmetindeki Nur Talebeleri
+
+@@ 634
+[Üstadımızın çok evvel yazmış olduğu zîrdeki mektubu, şahsî nüfuz temin ve dini siyasete âlet etmek ittihamlarına tam bir cevab olduğundan kararnameye ilhak edilmiştir.]
+
+== 635 (tekrar; ÇEVRİLMEYECEK) Konuşan yalnız hakikattır
+
+== 636 (sonra çevrilecek, ATLA) Risale-i Nur'da isbat edilmiştir ki: Bazan zulüm içinde adalet tecelli eder. Yani insan bir sebeble bir haksızlığa, bir zulme maruz kalır; başına bir felâket gelir; hapse de mahkûm olur; zindana da at…
+
+== 637 (sonra çevrilecek, ATLA) Ben şimdi düşünüyorum. Yirmisekiz senedir vilayet vilayet, kasaba kasaba dolaştırılıyorum. Mahkemeden mahkemeye sürükleniyorum. Bana bu zalimane işkenceleri yapanların bana atfettikleri suç nedir? Din…
+
+== 638 (sonra çevrilecek, ATLA) Onlar bu ittihamı kasden mi yaptılar, yoksa bir vehme mi kapıldılar? İster kasıd olsun, ister vehim olsun; ben böyle bir suçla münasebet ve alâkam olmadığını kemal-i kat'iyyetle yakînen ve vicdanen bi…
+
+@@ 639
+Bir çeyrek asırdır bu suallerin cevablarını bulamıyordum. Bana zulüm ve işkence yaptıklarının hakikî sebebini şimdi anladım. Ben kemal-i teessürle söylüyorum ki, benim suçum: Hizmet-i Kur'aniyemi maddî ve manevî terakkiyatıma, kemalâtıma âlet yapmakmış.
+
+== 640 (tekrar; ÇEVRİLMEYECEK) Şimdi bunu anlıyorum, hissediyorum, Allah'a binlerle şükrediyorum ki:
+
+== 641 (sonra çevrilecek, ATLA) Uzun seneler ihtiyarım haricinde olarak hizmet-i imaniyemi maddî ve manevî kemalât ve terakkiyatıma ve azabdan ve Cehennem'den kurtulmama ve hattâ saadet-i ebediyeme vesile yapmaklığıma, yahut herhang…
+
+== (… arada 2 tekrar birimi daha …)
+
+== 644 (sonra çevrilecek, ATLA) İşte Nur Risaleleri'nin büyük denizlerin büyük dalgaları gibi gönüller üzerinde husule getirdiği heyecanın, kalblerde ve ruhlarda yaptığı tesirin sırrı budur; başka bir şey değildir. Risale-i Nur'un b…
+
+== 645 (tekrar; ÇEVRİLMEYECEK) Âdil kadere de derim ki: Ben senin bu şefkatli tokatlarına müstehak idim. Yoksa herkes gibi gayet meşru ve zararsız olan bir yol tutarak şahsımı düşünseydim, ma…
+
+@@ 646
+Benimle beraber çok talebelerim de türlü türlü musibetlere, eza ve cefalara maruz kaldılar, ağır imtihanlar geçirdiler. Benim gibi onlar da bütün haksızlıklara ve haksız hareket edenlere karşı bütün haklarını helâl etmelerini isterim. Çünki onlar bilmeyerek, kader-i İlahînin sırlarına, derin tecellilerine akıl erdiremeyerek bizim ⟦P81⟧ davamıza, hakikat-ı imaniyenin inkişafına hizmet ettiler. Bizim vazifemiz onlar için yalnız hidayet temennisinden ibarettir. Bize eza ve cefa edenlere karşı, hiçbir talebemin kalbinde zerre kadar intikam emeli beslememesini ve onlara mukabil Risale-i Nur'a sadakat ve sebatla çalışmalarını tavsiye ederim.
+
+== 647 (tekrar; ÇEVRİLMEYECEK) Ben çok hastayım. Ne yazmaya, ne söylemeye tâkatim kalmadı. Belki de bunlar son sözlerim olur. Medreset-üz Zehra'nın Risale-i Nur Talebeleri bu vasiyetimi unutm…
+
+@@ 649
+[Kardeşlerim! Sizce münasib ise Başvekil'e ve dindar meb'uslara verilmek üzere, ihtara binaen yazdırılmış gayet ehemmiyetli bir hakikattır.]
+
+== 650 (tekrar; ÇEVRİLMEYECEK) Mukaddeme:
+   → 序論
+
+@@ 651
+Kırk seneye yakın siyaseti terkettiğimden ve ekser hayatım bir nevi inzivada geçtiğinden, hayat-ı içtimaiye ve siyasiye ile meşgul olmadığımdan büyük bir tehlikeyi göremiyordum. Bugünlerde o tehlikenin hem millet-i İslâmiyeye ve hem de bu memleket ve hükûmet-i İslâmiyeye büyük bir zarar vermeye zemin hazırlamakta olduğunu hissettim. Mecburiyetle, İslâmiyet milliyeti ve hâkimiyeti ve memleketin selâmeti için çalışan ehl-i siyaset ve cem'iyet-i beşeriyeye hamiyet ile çalışanlar için bana manevî bir ihtar edildiğinden üç noktayı beyan edeceğim:
+
+== 652 (tekrar; ÇEVRİLMEYECEK) Birinci Nokta:
+   → 第一の論点
+
+@@ 653
+Gazeteleri dinlemediğim halde bir-iki senedir "irtica ile ittiham" kelimesi mütemadiyen tekrar edildiğini işitiyordum. Eski Said kafasıyla dikkat ettim, kat'iyyen gördüm ki: Siyaseti dinsizliğe âlet yapan ve beşerdeki en dehşetli vahşet ve bedeviliğin bir kanun-u esasîsine irticaa çalışan ve hamiyet maskesini başına geçiren gizli İslâmiyet düşmanları gaddarane bir ittiham ile; ehl-i İslâmiyet ve hamiyet-i diniye ve kuvvet-i imaniye cihetiyle değil dini siyasete âlet yapmak, belki de siyaseti dine âlet ve tâbi' yapmakla; tâ İslâmiyet'in kuvvet-i maneviyesinden bu hükûmet-i İslâmiyeyi tam kuvvetlendirmek ve dörtyüz milyon hakikî kardeşi arkasında ihtiyat kuvveti bulundurmak ve bir kısım zalim Avrupa'nın dilenciliğinden kurtulmak için çalışanlara pek haksız olarak irtica damgasını vurup onları memlekete zararlı tevehhüm etmeleri, yerden göğe kadar hadsiz bir haksızlıktır. Nümunelerinden birinci nümunesi, ⟦P82⟧ bu asrın dehşetli zulmüne karşı bir sed olarak İkinci Nokta'da beyan etmek zamanı geldi. Menşeleri iki kanun-u esasîye istinad eden iki irtica var:
+
+== 654 (tekrar; ÇEVRİLMEYECEK) Biri:
+   → 第一は、
+
+@@ 655
+Siyasî ve içtimaî ki, hakikî irticadır. Onun kanun-u esasîsi çok sû'-i istimale ve zulme medar olmuştur.
+
+== 656 (tekrar; ÇEVRİLMEYECEK) İkincisi:
+   → 第二は、
+
+@@ 657
+İrtica namı verilen hakikî bir terakki ve adaletin esasıdır.
+
+== 658 (tekrar; ÇEVRİLMEYECEK) İkinci Nokta:
+   → 第二の論点
+
+@@ 659
+Beşerin vahşet ve bedevilik zamanlarındaki bir kanun-u esasîsine medeniyet namına dine hücum edenler, irtica ile o vahşete ve bedeviliğe dönüyorlar. Beşerin selâmet, adalet ve sulh-u umumîsini mahveden o dehşetli vahşiyane kanun-u esasî, şimdi bizim bu bîçare memleketimize girmek istiyor. Garazkârane ve anudane particilik gibi bazı cereyanları aşılamağa başlaması gibi bir ihtilaf görülüyor. O kanun-u esasî de budur:
+
+@@ 660
+Bir taifeden, bir cereyandan, bir aşiretten bir ferdin hatasıyla o taifenin, o cereyanın, o aşiretin bütün ferdleri mahkûm ve düşman ve mes'ul tevehhüm ediliyor. Bir hata, binler hata hükmüne geçiriliyor. İttifak ve ittihadın temel taşı olan kardeşlik ve vatandaşlık, muhabbet ve uhuvveti zîr ü zeber ediyor. Evet birbirine karşı gelen muannid ve muarız kuvvetler, kuvvetsiz oluyorlar. Bu kuvvetsizlikle zaîflendiği için millete ve memlekete ve vatana âdilane hizmete muvaffak olunamadığından maddî ve manevî bir nevi rüşvet vermeğe mecbur oluyorlar ki, dinsizleri kendilerine taraftar yapmak için... O gaddar, engizisyonane ve bedeviyane ve vahşiyane bu mezkûr kanun-u esasîye karşı; ayn-ı adalet olan bu semavî ve kudsî ⟦A1: وَ لَا تَزِرُ وَازِرَةٌ وِزْرَ اُخْرٰى⟧ [Meali: Enâm Sûresi, 6:164; İsrâ Sûresi, 17:15; Fâtır Sûresi, 35:18; Zümer Sûresi, 39:7.] nass-ı kat'îsiyle Kur'anın bir kanun-u esasîsi muhabbet ve uhuvvet-i hakikiyeyi temin eden ve bu millet-i İslâmiyeyi ve memleketi büyük tehlikeden kurtaran bu kanun-u esasî ki: Birisinin hatasıyla başkası mes'ul olamaz. Kardeşi de olsa, aşireti ve taifesi de olsa, partisi de olsa o cinayete şerik sayılmaz. Olsa olsa o cinayete bir nevi tarafgirlikle yalnız manevî günahkâr olup âhirette mes'ul olur; dünyada değil. Eğer bu kanun-u esasî çabuk düstur-u esasî yapılmazsa, hayat-ı içtimaiye-i beşeriye, iki harb-i umumînin gösterdiği tahribatın emsaliyle esfel-i safilîn olan o vahşi irticaa düşecek.
+
+@@ 661
+İşte Kur'anın bu gibi kudsî kanun-u esasîsine irtica namını veren ⟦P83⟧ bedbahtlar, vahşet ve bedeviliğin dehşetli bir kanun-u esasîsi olarak kabul ettikleri şimdiki öylelerinin siyasetinin bir nokta-i istinadı şudur ki: "Cemaatin selâmeti için ferd feda edilir. Vatanın selâmeti için eşhasın hukuku nazara alınmaz. Devletin siyasetinin selâmeti için cüz'î zulümler nazara alınmaz." diye, bir tek câni yüzünden bir köyü mahvetmekle bin masumun hakkını nazara almaz. Bir tek câninin yüzünden bin adamın kılınçtan geçmesini caiz görür. Bir adamın yaralanması ile binler masumu sıkıntıya verdirir. Ve ikiyüz adamı kurşuna dizilmesini, o bahane ile nazara almaz. Birinci Harb-i Umumîde üçbin adamın câniyane siyaset hatalarıyla otuz milyon bîçare nev'-i beşer aynı harbde mahvedildiği gibi, binler misaller var.
+
+@@ 662
+İşte bu vahşiyane irticaın bu dehşetli zulümlerine karşı gelen Kur'an şakirdlerinin Kur'anın yüzer kanun-u esasîsinden ⟦A1: وَ لَا تَزِرُ وَازِرَةٌ وِزْرَ اُخْرٰى⟧ [Meali: Enâm Sûresi, 6:164; İsrâ Sûresi, 17:15; Fâtır Sûresi, 35:18; Zümer Sûresi, 39:7.] âyetinin ders verdiği kanun-u esasîsi ile adalet-i hakikiyeyi ve ittihadı ve uhuvveti temin etmeğe çalışan ehl-i iman fedakârlarına "mürteci" namını verip onları müttehem etmek; mel'un Yezid'in zulmünü, adalet-i Ömeriyeye tercih etmek misillü en vahşi ve zalimane bir engizisyon kanununu, beşerin en yüksek terakkiyatına ve adaletine medar olan Kur'anın mezkûr kanun-u esasîsine tercih etmek hükmündedir.
+
+## Sonraki bağlam (çevrilmeyecek)
+Hükûmet-i İslâmiye ile bu memleketin selâmetine çalışan ehl-i siyasetin mezkûr hakikatı nazara alması lâzımdır. Yoksa üç veya dört cereyanın muannidane muaraza etmeleriyle, o kuvvetler, muaraza sebebiyle zayıflar. Memleketin menfaatine ve asayişine sarfedilecek o zayıf kuvvetle hâkimiyetini -hattâ i
+Madem bu ittifaksızlıktan gelen za'fiyet ve kuvvetsizlik sebebiyle ecnebinin politikasına ve ehemmiyetsiz muvakkat yardımlarına karşı bu acib manevî rüşvetler veriliyor. Dörtyüz milyon kardeşin uhuvvetine, milyarlar ecdadın mesleğine ehemmiyet verilmiyor gibi bir mana hükmediyor. Ve asayiş ve siyase

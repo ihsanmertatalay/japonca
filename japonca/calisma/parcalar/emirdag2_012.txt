@@ -1,0 +1,520 @@
+# PARÇA emirdag2_012 — Emirdağ Lâhikası 2 (sayfa 185–200)
+
+## Terimler (bu parçada geçenler; bağlayıcı)
+fatir → 創始者（ファーティル）
+rahman → 慈悲あまねく御方（ラフマーン）
+rahimiyet → 慈愛深さ（ラヒーミーヤ）
+tecelli → 顕現
+kemal → 完全性  ※kemal-i intizam: 完全なる秩序; kemalât: 諸々の完成・完全性
+rahmet i ilahiye → アッラーの慈悲
+hikmet → 叡智  ※felsefe/tabiî ilim manasında 哲学・学問; "hikmet-i beşeriye" 人間の哲学
+rahmet → 慈悲
+sefkat → 慈愛
+riza yi ilahi → アッラーのご満悦
+emr i ilahi → アッラーの御命令
+kaza → 定めの執行（カダー）  ※"kaza ve kader" 定めの執行と定命; yargı/kazâ-i maaş gibi başka manaya dikkat
+kuran i hakim → 英知に満ちたクルアーン
+ayet → 御言葉（アーヤ）  ※Kur'an âyeti; kevnî delil manasında 徴; sayı verirken 節
+sure → 章  ※sure adı §7
+tefsir → 解釈（タフスィール）  ※eser için 注釈書
+seair i islamiye → イスラームの標章
+amel i salih → 善行  ※a'mal-i sâliha
+namaz → 礼拝
+ezan i muhammedi → ムハンマドの礼拝の呼びかけ（アザーン）
+ezan → 礼拝の呼びかけ（アザーン）
+ramazan i serif → 尊きラマダーン月
+ramazan → ラマダーン月
+leyle i kadir → 御稜威の夜（ライラトゥル・カドル）
+cevsen ul kebir → 『ジャウシャン・アルカビール』（大いなる鎧）  ※kısa: 『ジャウシャン』
+evrad → 日課の唱念（ウィルド）
+dua → 祈願  ※du'a
+hamd → 称讃
+fikir → 思索・考え
+sukur → 感謝
+ibadet → 崇拝行為（イバーダ）
+iman → 信仰（イーマーン）  ※parantez yalnız ilk geçişte
+hakaik i imaniye → 信仰の諸真理
+hakaik i kuraniye → クルアーンの諸真理
+hakikat → 真理  ※bir şeyin iç yüzü manasında 真実相・実相
+hakaik → 諸真理
+tevhid → 唯一性の信仰（タウヒード）
+kufr u mutlak → 絶対的不信仰
+kufur → 不信仰
+dalalet → 迷誤
+dinsiz → 無宗教の  ※dinsizlik 無宗教
+kabir → 墓
+ahiret → 来世
+hayat i ictimaiye → 社会生活
+cin → ジン
+seytan → シャイターン
+dunya → 現世  ※yerküre/âlem manasında 世界
+baki → 永続する
+mevcudat → 存在物
+mahlukat → 被造物
+kainat → 万有  ※bağlama göre 宇宙
+alem → 世界
+esbab → 諸原因  ※sebeb 原因
+felsefe → 哲学
+feylesof → 哲学者
+devr → 循環と無限遡及  ※kelâm terimi devr ve teselsül
+yakin → 確信  ※mekân/zaman yakınlığına dikkat
+nefs i emmare → 悪を命ずるナフス（ナフス・アンマーラ）
+nefis → ナフス（自我）  ※bölümde ilk geçişten sonra ナフス; "nefsinde/nefs-i emirde" gibi deyimlere dikkat
+kalb → 心  ※organ ise 心臓
+ruh → 魂  ※霊魂; "Ruh-ul Kudüs" 聖なる霊
+vicdan → 良心
+mahiyet → 本質
+hiss i kabl el vuku → 予感
+zaaf → 弱さ
+ihlas → 至誠（イフラース）
+adavet → 敵意
+hamiyet → 義侠心  ※hamiyet-i milliye 民族への義侠心, -diniye 宗教への義侠心
+musibet → 災厄
+sabir → 忍耐
+kanaat → 足るを知ること  ※kanaat-ı kat'iye ise 確信
+tarikat → タリーカ（スーフィー教団の道）
+veli → 聖者（ワリー）  ※evliya 聖者たち
+murid → 弟子（ムリード）
+naksi → ナクシュバンディー  ※şah-ı nakşibend シャー・ナクシュバンド
+ehl i iman → 信仰の徒
+ehl i hakikat → 真理の徒
+ehl i dunya → 現世の徒
+nasara → キリスト教徒
+alem i islam → イスラーム世界
+risale i nur → 『リサーレイ・ヌール』  ※kitap külliyatı; 『』ile
+nur risale → 『ヌール』の諸論考
+nurlar → 『ヌール』の諸書  ※Risale-i Nur kasdediliyorsa; değilse 光
+nur talebe → ヌールの学徒
+risale → 論考
+risaleler → 諸論考
+said nursi → サイード・ヌルスィー
+said → サイード
+ustad → 師  ※hitapta わが師よ／師; Üstadımız われらの師
+sozler → 『言葉集』  ※tek söz: 第〜の言葉
+soz → 言葉  ※Yirminci Söz: 第二十の言葉
+mektub → 書簡  ※Yirminci Mektub: 第二十の書簡; sıradan mektup: 手紙
+elhuccetuzzehra → 『輝ける明証』
+hastalar risalesi → 『病者の論考』
+lemaat → 『閃耀（レメアート）』
+katre → 『雫（カトラ）』
+habbe → 『種粒（ハッバ）』
+hizmet i kuraniye → クルアーンへの奉仕
+hizmet i imaniye → 信仰への奉仕
+hizmet → 奉仕
+medreset uz zehra → メドレセトゥッ・ゼフラー（光輝の学院）
+medrese → メドレセ（イスラーム学院）
+cami ul ezher → アズハル
+tahiri → ターヒリ
+zubeyr → ズベイル
+bayram → バイラム  ※dinî bayram: 祭り（イード）
+molla → モッラー
+hakki → ハック
+mustafa kemal → ムスタファ・ケマル
+ibrahim → イブラーヒーム  ※Türk şahıs: イブラヒム
+isparta → ウスパルタ
+barla → バルラ
+afyon → アフヨン
+egirdir → エイルディル
+van → ヴァン
+nurs → ヌルス
+urfa → ウルファ
+istanbul → イスタンブル
+ankara → アンカラ
+anadolu → アナトリア
+sam → ダマスカス
+bagdad → バグダード
+misir → エジプト
+avrupa → ヨーロッパ
+asya → アジア
+rus → ロシア人  ※Rusya ロシア
+turk → トルコ人
+harb i umumi → 世界大戦  ※Birinci: 第一次世界大戦
+demokrat → 民主党  ※Demokratlar 民主党員たち
+muddeiumumi → 検察官
+beraet → 無罪判決
+mudafaa → 弁明  ※müdafaat 諸弁明（法廷弁論）
+unsur → 元素・要素  ※kavmî bağlamda 民族
+kure i arz → 地球
+zihayat → 生命あるもの
+hakim → 英明なる御方（ハキーム）  ※Hakîm (hikmet sahibi); Hâkim (hükmeden) ise 統治者・裁定者; mahkeme hâkimi 裁判官; felsefeci "hakîm/hükema" 哲人
+kadir → 全能なる御方  ※Kadîr; Leyle-i Kadir ayrıdır
+halim → 寛容なる御方
+sirr i teklif → 責務を課すこと（タクリーフ）
+hak → 真理・権利・正当  ※bağlama göre; ihkak-ı hak 権利の実現
+mazhar → 顕れの場
+feyiz → 恩沢
+ziya → 光輝  ※nur'dan ayrı
+arif → 知者（アーリフ）
+barekallah → バーラカッラー（アッラーの祝福あれ）
+hazine i rahmet → 慈悲の宝庫
+ab i hayat → 命の水
+sefkat tokadi → 慈愛の平手打ち
+huzur → 御前にあるという自覚（フズール）  ※gafletin zıddı
+sadaka → 施し（サダカ）
+hisset → 吝嗇
+dustur → 規範
+hillet → フッラ（深き友愛）
+komite → 秘密組織  ※gizli
+insa → 築き上げること（インシャー）
+tiryak → 霊薬
+elhamdulillahi alakullihal → アルハムドゥリッラーヒ・アラ・クッリ・ハール（いかなる状態にあっても、称讃はアッラーに属す）
+ayet i hasbiye → ハスビーヤの御言葉
+kull → 全体（クッル）
+kulli → 普遍なるもの（クッリー）
+cuzi → 個別なるもの（ジュズイー）
+istirak → 主権の分かち合い  ※hâkimiyette
+tesehhud → 礼拝の信仰告白の座（タシャッフド）
+zaruret → やむを得ぬ必要  ※fıkhî
+inziva → 隠遁
+muhakkik → 究明の学者／究明を極めた
+aziz → 威力並びなき御方（アズィーズ）  ※esmâ
+anane → 伝承者の連鎖（アンアナ）  ※sened zinciri
+mevcud → 存在し給う御方（マウジュード）  ※isim
+hukuk u umumiye → 公の権利
+irfan → 知恵（イルファーン）
+tasdik → 真実と認めること（タスディーク）  ※tasavvur mukabili
+niyaz → 懇願（ニヤーズ）
+riza → 満悦（リダー）  ※makam
+munasebet → 結びつき  ※kelimeler/harfler arası
+sah i naksibend → シャー・ナクシュバンド
+menzil → 宿（第二の宿、第三の宿）  ※Âyetü'l-Kübra seyyahının ikinci/üçüncü menzili
+seair → 標章  ※saltanat-ı rububiyetin
+mucib → 応え給う御方（ムジーブ）  ※isim
+zabita → 治安当局
+meclis i mebusan → 国民議会
+seyyid → サイイド（預言者の子孫）  ※sıfat
+inkilab → 変転
+mecmua → 集成  ※Nur mecmuaları
+nokta → 『ヌクタ（点）』  ※risale adı
+menba → 源泉  ※Birinci Menba'
+makam → 語りの場  ※belâgat
+fazl → 恵み
+gayret → 峻厳さ（ガイラ）  ※İlahî izzet ve gayret
+imtisal → 命令への服従
+suret → 様相  ※Onuncu Söz'deki On İki Suret
+meyve → 『果実の論考』  ※Risalesi
+temessul → 映現（タマッスル）
+merhem → 膏薬
+ihya → 生かすこと（生命を与えること）  ※hayat vermek
+selamet → 健全さ  ※kelâmda
+medar → 根拠  ※Birinci Medar
+muddei → 主張者  ※şirk davacısı
+kafi → すべてを満ち足らわせ給う御方  ※esmâ
+istiyak → 慕情
+darulfunun → 大学（ダーリュルフュヌーン）
+muhakkikin → 究明の学者たち
+tedbir → 差配すること  ※fiil-i İlahî
+nazar → まなざし（ナザル）
+rehber → 『青年の導き』  ※Gençlik Rehberi
+mubarekat → 祝福されたもの  ※teşehhüd
+tayyibat → 善く清らかなもの（タイイバート）
+haber → 述語（ハバル）  ※nahiv
+helal → 合法（ハラール）
+kurdistan → クルディスタン
+ittihadcilar → 「統一と進歩」派の人々
+nasir → 刊行者
+terakki → 上昇  ※belâgat, tedelli zıddı
+luzum → 必然の結びつき  ※mantık
+taciz → 相手の無力を思い知らせること（タアジーズ）  ※belâgat: âciz bırakma
+esas → 事件番号  ※numarası
+karar → 判決番号  ※numarası
+takib → 間を置かずに続くこと（タアキーブ）  ※fâ-i takibiye
+sultan resad → スルターン・レシャト
+tokat → 平手打ち  ※manevî
+irtica → 反動
+komunizm → 共産主義
+mebus → 国会議員
+sark darulfununu → 東部の大学
+sirket i maneviye → 精神的な共同事業
+sahib → 持ち主なる御方（サーヒブ）  ※ism-i İlahî
+sahid → 証人なる御方（シャーヒド）  ※ism-i İlahî
+salih → サーリフ  ※A.S.
+tecrid → 隔離
+tahir → ターヒル  ※Nur talebesi
+zahir → 外に顕れたる御方  ※isim
+seciye → 品性
+
+## Önceki bağlam (çevrilmeyecek)
+Said Nursî
+Doğu Üniversitesi hakkında, tahrifçi bir gazeteye cevabdır:
+Muhalif bir partinin şiddetli ve tenkidçi tarafından bir mensubu, yani Ulus'un 1.1954 tarihli nüshasında yazılan Atatürk Üniversitesi hakkındaki makaleye cevab hükmünde o üniversitenin hakikatını beyan ediyoruz. Şöyle ki:
+
+## BİRİMLER
+
+@@ 1331
+Şimdi Atatürk Üniversitesi namı verilen bu dârülfünunun küşadına Üstadımız Said Nursî 50 seneden beri büyük bir gayretle çalışmıştır. Üstadımız İttihadcılara muhalif olduğu halde onlar ve Sultan Reşad bu dârülfünunun inşası için 19 bin altun tahsis etmiş, Van'da üstadımız temellerini atmıştı. Fakat harb-i umumînin vukuuyla geri kalmıştı. Sonra devr-i cumhuriyetin ibtidasında Üstadımız Said Nursî'nin Ankara'da meclis-i meb'usana istenilmesiyle üstadımız tekrar teşebbüse geçmişti. Orada üstadımız o zamanın idaresine tam muhalif ve siyaseti bütün bütün terkettiği ve bazı cihetle de muhalif olduğunu ve dünyanıza karışmayacağım dediği ve hattâ Mustafa Kemal'e "Namaz kılmayan haindir" dediği ve onun teklif ettiği büyük servet, maaş, şark vaiz-i umumîliği gibi büyük tekliflerini kabul etmediği halde, şark dârülfünununun tesisi için 150 bin banknotun 200 meb'ustan 163 meb'usun imzası ve Mustafa Kemal'in tasdikiyle verilmesine karar verilmişti. Demek ki şarkın en mühim mes'elesi, o zaman o üniversiteydi. Şimdi yirmi derece daha ziyade ihtiyaç var. Nihayet yine üstadımızın maddî ve manevî gayret ve teşvikleri neticesiyle yapılmasına bu hükûmet-i İslâmiye zamanında karar verildi.
+
+@@ 1332
+Bu Şark Üniversitesi'nin o cihanşümul kıymet ve ehemmiyetini bir bahr-i ummandan bir katre takdim eder misillü iki-üç nokta olarak arzederiz:
+
+== 1333 (tekrar; ÇEVRİLMEYECEK) Birincisi:
+   → 第一は、
+
+@@ 1334
+Bu dârülfünun hem İran, hem Arabistan, hem Mısır ve Afganistan, hem Pakistan ve Türkistan ve Anadolu'nun merkezinde bir kalb hükmündedir. Ve hem bir Câmi-ül Ezher, bir Medreset-üz Zehra'dır.
+
+== 1335 (tekrar; ÇEVRİLMEYECEK) İkincisi:
+   → 第二は、
+
+@@ 1336
+Şimdi umum beşerde sulh-u umumî için yani beşerin ifsad edilmemesi için çareler aranıyor, paktlar kuruluyor. Ve madem bu hükûmet-i İslâmiye musalahat-ı umumiye ve hükûmetin selâmeti için Yugoslavya'ya tâ İspanya'ya kadar onları okşayarak dostluk kurmaya çalışıyor. İşte bunların çare-i yegânesinin bir delili olarak gösteriyoruz ki, tesis edilecek Şark Dârülfünununun ⟦P186⟧ ilk müteşebbisinin bir ders kitabı olan ve ulûm-u müsbete ve fenniye ile ulûm-u imaniyeyi barıştıran ve bu otuz seneden beri bütün feylesoflara meydan okuyan ve resmî ülemaya dokunduğu ve eski hükûmetle resmen mübareze ettiği halde bütün bunlar tarafından takdir ve tahsine mazhar olan ve mahkemelerde beraet kazanan Risale-i Nur'un bu vatan ve millete temin ettiği asayiş ve emniyettir ki; İslâm memleketlerinde, hususan Fas'ta, Mısır ve Suriye ve İran gibi yerlerde vuku' bulan dâhilî karışıklıkların bu vatanda görülmemesidir. İşte nasılki bu vatan ve millette Risale-i Nur -emniyet ve asayişin ihlâline sair memleketlerden daha ziyade esbab bulunmasına rağmen- asayişi temin etmesi gösteriyor ki; o Doğu Üniversitesi'nin tesisi, beşeri müsalemet-i umumiyeye mazhar kılacaktır. Çünki şimdi tahribat manevî olduğu için ona mukabil tamirci manevî bir atom bombası lâzımdır. İşte bu zamanda tahribatın manevî olduğuna ve ona karşı mukabelenin de ancak tamirci manevî atom bombasıyla mümkün olabileceğine kat'î bir delil olarak üniversitenin mebde' ve çekirdeği olan Risale-i Nur'un bu otuz sene içerisinde Avrupa'dan gelen dehşetli dalalet ve felsefe ve dinsizlik hücumlarına bir sed teşkil etmesidir. O manevî tahribata karşı Risale-i Nur tamirci ve manevî bir atom bombası olmuş.
+
+== 1337 (tekrar; ÇEVRİLMEYECEK) Üçüncüsü:
+   → 第三は、
+
+@@ 1338
+Evet, Şark Üniversitesi bir merkez olarak âlem-i İslâm'ı ve tâ bütün Asya'yı alâkadar edecek bir mahiyet ve ehemmiyette olduğundan altmış milyon değil, altmış milyar da masraf yapılsa elyaktır.
+
+@@ 1339
+Yeni Ulus Gazetesi muhalif olduğu için, bu mes'eleyi perde ederek yeni iktidarın bazı büyük memurlarından bu mes'eleye çalışanlara bir nevi irtica süsünü vermek istiyor. Halbuki bu mes'ele en yüksek terakki ve sulh-u umumînin medarıdır. Bu müessese bu hükûmet-i İslâmiyeye, bazı şeair-i İslâmiyeden Arabî ezan-ı Muhammedî ve din dersleri gibi pek çok kuvvet verecek. Belki bu hükûmetin istikbalinde tarihlerde kemal-i takdir ve tahsinle yâdedilmesine en parlak bir vesile olacaktır.
+
+@@ 1340
+Bu mes'elenin ihyasıyla hasıl olan nur ve feyiz, Demokrat hükûmetin en büyük ve cihandeğer bir hizmeti olarak ebede kadar misli görülmemiş bir parlaklıkla lemaan edecektir ve beynelmilel bir itibarı temin edecektir.
+
+@@ 1341
+Üstadımızın hastalığı münasebetiyle hizmetinde bulunan Nur Talebeleri
+
+@@ 1343
+Mahkememizin te'hiriyle işlerin Ankara Mahkemesi'ne havale edilmesinde çok hayır var. Şimdi hem Isparta Mahkemesi, hem Van'da Molla Hamid'in ve Diyarbekir'de Mehmed Kaya'nın kitablarının iadesi ve Afyon; hepsi Ankara'ya bakıyor. Ankara'da olacak hayırlı bir netice ile inşâallah her tarafta birden işlerimiz halledilmiş olacak. Hem böyle bir vakitte Nurlardaki hakaik-i imaniyeye, hususan Ankara'da nazarların çevirilmesi lâzımmış. İnşâallah bu mes'elemizin oraya gönderilmesi, mühim bir intibaha vesile olacak.
+
+== 1344 (tekrar; ÇEVRİLMEYECEK) Kardeşiniz
+   → あなたがたの兄弟
+
+@@ 1345
+Zübeyr
+
+@@ 1347
+Üstadın ziyaretçilere dair bir mektubu
+
+@@ 1348
+Umum dostlarıma, hususan ziyaretçilere dair bir özrümü beyan etmeye mecbur oldum:
+
+== 1349 (sonra çevrilecek, ATLA) Ekser hayatım inzivada geçtiği gibi, otuz-kırk senedir tarassud ve taarruza maruz kaldığımdan, zaruretsiz sohbet etmekten çekinip tevahhuş ediyorum. Hem eskiden beri maddî ve manevî hediyeler bana ağı…
+
+== 1350 (sonra çevrilecek, ATLA) Risale-i Nur'u okumak, on defa benimle görüşmekten daha kârlıdır. Zâten benimle görüşmek; âhiret, iman, Kur'an hesabınadır. Dünya ile alâkamı kestiğim için, dünya hesabına görüşmek manasızdır. Âhiret,…
+
+== 1351 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+@@ 1353
+Çok muhterem kardeşimiz Sâlih,
+
+@@ 1354
+Üstadımız sana ve iki dindar ve hakikî milletvekillerine çok selâm ve dua eder, sana ve onlara "Bin bârekâllah" der.
+
+== 1355 (tekrar; ÇEVRİLMEYECEK) Üstadımız diyor ki:
+
+@@ 1356
+"Ben çok zaman evvel bekliyordum ki, Urfa tarafında Nurlara karşı kuvvetli eller sahib olmağa çıksın. Çünki orası hem Anadolu'nun, hem Arabistan'ın, hem Kürdistan'ın bir nevi merkezi hükmündedir. Nurlar orada yerleşse, o üç memlekette intişarına vesile olur. Cenab-ı Hakk'a hadsiz şükrediyorum ki, Seyyid Sâlih gibi gençliğin bir kahramanı ve o havalinin çok kıymetdar ve hamiyetkâr ve dindar iki milletvekili Nurlara sahib çıkmağa başladılar. Ben de kendi paramla aldığım ve zehir hastalığının fazla rahatsızlığı içinde tashih ettiğim bana mahsus bir kısım mecmualarımı onlara gönderiyorum. Çok yerlerden ve çok mühim zâtlar tarafından istedikleri halde, ben Urfa'yı her yere tercih ediyorum. İnşâallah bir kısım daha onlara göndereceğim.
+
+@@ 1357
+Seyyid Sâlih ve hamiyetkâr milletvekilleri orada inşâallah Kur'an ve imana tam hizmet edecek ve orayı Isparta'daki Medreset-üz Zehra ve Mısır'daki Câmi-ül Ezher'in küçük bir nümunesi haline getirmeye vesile olmaya ve Şam ve Bağdad'daki medrese-i İslâmiyenin bir nümunesini açmaya yol açmalarını rahmet-i İlahiyeden ümid ediyoruz.
+
+@@ 1358
+Hem madem Risale-i Nur'un mesleği hıllettir. Ve Urfa ise, İbrahim Halilullah'ın bir menzilidir. İnşâallah hıllet-i İbrahimiye parlayacaktır. Hem ihtimal-i kavîdir ki, bu dehşetli semli hastalıktan kurtulsam, gelecek kışta Urfa'ya gitmeyi cidden arzu ediyorum."
+
+@@ 1359
+Üstadımızın sözü bitti. Biz de tekrar selâm ve arz-ı hürmet ederiz.
+
+@@ 1360
+Risale-i Nur hizmetinde bulunan kardeşiniz
+
+@@ 1361
+Ziya ve Mehmed
+
+@@ 1362
+Bütün Urfa halkına, çoluk ve çocuğuna ve mezarda yatanlarına her sabah dua ediyorum. Ve bütün Urfalılara selâm ediyorum. Urfa taşıyla, toprağıyla mübarektir. Ben çok hastayım. Onlar da bana dua etsinler.
+
+== 1363 (tekrar; ÇEVRİLMEYECEK) اَلْبَاقِى هُوَ الْبَاقِى 
+   → اَلْبَاق۪ى هُوَ الْبَاق۪ى［永続なる御方、ただかれのみが永続し給う］
+
+== 1364 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+== 1366 (tekrar; ÇEVRİLMEYECEK) بِاسْمِه۪ سُبْحَانَهُ وَاِنْ مِنْ شَيْءٍ اِلَّا يُسَبِّحُ بِحَمْدِه۪ 
+   → بِاسْمِهِ سُبْحَانَهُ وَاِنْ مِنْ شَيْءٍ اِلَّا يُسَبِّحُ بِحَمْدِه۪［あらゆる欠如から超絶し給うアッラーの御名によって。「称讃をもってかれを讃美しないものは、何一つとしてな…
+
+== 1367 (tekrar; ÇEVRİLMEYECEK) اَلسَّلَامُ عَلَيْكُمْ وَ رَحْمَةُ اللّٰهِ وَ بَرَكَاتُهُ اَبَدًا دَائِمًا 
+   → اَلسَّلَامُ عَلَيْكُمْ وَ رَحْمَةُ اللّٰهِ وَ بَرَكَاتُهُ اَبَدًا دَائِمًا［あなたがたの上に、平安と、アッラーの慈悲と、その祝福とが、永遠に、絶えることなくあらんこと…
+
+== 1368 (tekrar; ÇEVRİLMEYECEK) Aziz, sıddık kardeşlerim!
+   → 親愛なる、誠実なる兄弟たちよ！
+
+@@ 1369
+Âlem-i İslâm'da Leyle-i Kadir telakki edilen bu Ramazan-ı Şerifin yirmiyedinci gecesinde bir nevi tesemmüm ile şiddetli bir mide hastalığı içinde sinirlerimi ve vicdan ve kalbimi istila eder gibi bir diğer dehşetli hastalık hissettim. Bu maddî ve manevî iki dehşetli hastalık içerisinde şefkat hissi ile bütün zîhayatların elemleri hatıra geldi. Şahsî hastalığımdan daha ziyade elîm bir halet-i ruhiyeyi hissettim. Bununla beraber seksen küsur seneye varan ömrümün sonunda seksen sene manevî bir ibadeti kazandıran en son Leyle-i Kadre lâyık çalışamıyacağım diye, sâbık iki dehşetli hastalıktan daha şiddetli hazîn bir me'yusiyet içinde a'saba gelen ve nefs-i emmarenin vazifesini gören bir elîm his beni ezdiği aynı zamanda Âyet-i Hasbiyenin bir sırrı imdadıma yetişti. Bu üç hastalığı izale edip Cenab-ı Hakk'a hadsiz şükür olsun ki, hilaf-ı me'mul bir tarzda dayandım. Bu üç hastalığıma da böyle üç merhem sürüldü:
+
+@@ 1370
+Maddî hastalığın -Hastalar Risalesi'nde isbat edildiği gibi- bir saat hastalık, sâbir ve mütevekkil insanlara, hiç olmazsa on saat ibadet ve Leyle-i Kadir'de ise daha ziyade ibadet hükmüne geçtiği gibi; benim de bu Leyle-i Kadir'deki hastalığım, iktidarsızlığımla yapamadığım Leyle-i Kadir'deki hizmetin yerine geçmesi ile, tam şifa verici bir merhem oldu. Ve bütün zîhayatın hastalık ve elemlerinden şefkat sırrıyla bana gelen teellüm marazını birden rahîmiyet-i İlahiyenin tecellisiyle yani mahlukları yaratanın şefkat ve rahîmiyeti ve rahmeti tam kâfi olmasından onların elemlerini, onlar için bir nevi lezzete veya ⟦P190⟧ mükâfata çevirdiğinden, o rahmet-i İlahiyeden daha ileri şefkati sürmek manasız ve haksız olduğundan ve şefkatten gelen elemi, bir manevî sürura ve lezzete çevirdi. Yalnız merhem değil, belki şifa da verdi. Ve en son ömrümde en ziyade kıymetdar manevî bir hazineyi kaybetmekteki manevî eleme karşı, Nur'un has şakirdlerinin her birisi şirket-i maneviye sırrıyla umum namına dahi dua ile ve amel-i sâlih ile çalıştıklarından hem El-Hüccet-üz Zehra'da, hem Nur Anahtarı'nda izah edilen teşehhüdde ve Fatiha'da bütün mevcudat ve zîhayat cemaatinin dualarına ve tevhiddeki davalarına iştirak suretiyle, hususan toprak, hava, su ve nur unsurları birer dil olmasıyla topraktan çıkan bütün hayat hediyeleri ve sudan mübarekât ve tebrikât ve havadan şükür ve ibadetin temessülleri ve Nur unsurundan maddî ve manevî tayyibatlar, güzellikler tarzında, teşehhüdde ve Fatiha'da kâinattaki bütün nimetlerden gelen şükürler ve hamdler ve bütün mahlukatın hususan zîhayatların küllî ibadetleri ve bütün istianeleri ve doğru yolda giden bütün ehl-i hakikata ve ehl-i imanın yolundan gidenlere manevî refakat etmekle onların dualarına ve davalarına tasdik suretinde âmînlerle iştirak ederek, âmîn demekle hissedar olmanın küllî sırrı o gece imdadıma geldi. Gayet hasta, zayıf, me'yus bir halde cüz'î bir hizmet edememekteki manevî elîm hastalığıma öyle bir tiryak oldu ki; ben hakikaten en sağlam hallerimde ve en genç zamanlarımda, en zevkli ve lezzetli evradımda bulamadığım bir manevî süruru hissettim. Ve hadsiz şükür edip, o dehşetli hastalığıma razı oldum. "Elhamdülillahi biadedi âşirati dekaik-ı şehr-i Ramazane fî külli zaman" dedim.
+
+== 1371 (tekrar; ÇEVRİLMEYECEK) اَلْبَاقِى هُوَ الْبَاقِى 
+   → اَلْبَاق۪ى هُوَ الْبَاق۪ى［永続なる御方、ただかれのみが永続し給う］
+
+== 1372 (tekrar; ÇEVRİLMEYECEK) Kardeşiniz
+   → あなたがたの兄弟
+
+== 1373 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+== 1374 (tekrar; ÇEVRİLMEYECEK) بِاسْمِه۪ سُبْحَانَهُ 
+   → بِاسْمِهِ سُبْحَانَهُ［あらゆる欠如から超絶し給うアッラーの御名によって］
+
+@@ 1375
+Üstadımız der:
+
+@@ 1376
+"Benimle görüşmek isteyen aziz kardeşlerime beyan ediyorum ki: İnsanlarla görüşmeye zaruret olmadıkça tahammülüm kalmadığından, hem şimdi tesemmümden, za'fiyetten, ihtiyarlıktan ve hasta bulunmuş olmaktan dolayı fazla konuşamıyorum. Buna mukabil, kat'iyyen size haber veriyorum ki: Risale-i Nur'un herbir kitabı bir Said'dir. Siz hangi kitaba baksanız benimle karşı karşıya görüşmekten on defa ziyade hem faydalanır, hem hakikî bir surette benimle görüşmüş olursunuz. Ben şuna karar vermiştim ki; Allah için benimle görüşmek isteyenleri görüşmediklerine bedel her sabah okuduklarıma, dualarıma dâhil ediyorum ve etmekte devam edeceğim."
+
+@@ 1377
+Şimdi bir-iki aydır Üstadımız bir hizmetkârıyla dahi konuşamıyor. Konuştuğu vakit bir hararet başlıyor. Bunun hikmetini bir ihtara binaen söyledi ki: Risale-i Nur bana hiç ihtiyaç bırakmıyor. Konuşmaya lüzum kalmadı. Hem ben âciz şahsımla binler dostlarımdan yirmi-otuz dostla konuşabilirim. Yirmi adamın hatırı için binler adamın hatırını rencide etmemek için konuşmaktan men'edildim ihtimali kavîdir. Hususî görüşmediğim için mazur görsünler. Hattâ bayramda musafaha etmek ve ona bakmaya tahammül edemiyor.
+
+@@ 1378
+{(Haşiye): Şimdi hem Ankara, hem İstanbul, hem Samsun, hem Antalya Risale-i Nur'un neşrine başladığı cihetle; gizli din düşmanı komiteler o neşriyata karşı bir evham vermemek için, şimdilik has dostları da kabul etmemeye mecbur oldu. Tâ, Sözler'in tab'ı tamam oluncaya kadar.}
+
+@@ 1379
+Onun için hatırları kırılmasın.
+
+@@ 1381
+[Dört sene evvel Üstadımız hastalığı yüzünden beni Ankara'da Risale-i Nur'un mahkemeleri ile alâkadar işlerini takib için tevkil ettiği zaman, bazı meb'uslara gönderdiğimiz ilişik mektubumuzu yeniden sizlere ve muhterem meb'usların nazar-ı irfanlarına takdim ediyoruz. Buna sebeb, aynı mes'elenin devam etmesidir. Bilhâssa son aylarda şark vilayetlerinde kurulması için teşebbüse geçilen yeni üniversitedir.]
+
+@@ 1382
+Risale-i Nur'un bu otuz senelik zamanda dâhil ve hariçteki fevkalâde intişarıyla her tarafta hüsn-ü tesiri ve şark vilayetlerinde ellibeş seneden beri büyük bir dârülfünunun kurulmasına çalışması, birbirini takib eden ve birbirini tamamlayan bu zamanda âlem-i İslâmı şiddetli alâkadar eden iki mühim mes'eledir. Bu iki netice-i azîme; hem bu milleti, hususan şark vilayetlerini hem dörtyüz milyon İslâm milletlerini, hem sulh-u umumîye muhtaç Hristiyanlık dünyasını da alâkadar edip ve tesirini gösteren medar-ı iftihar iki ehemmiyetli hâdisedir. İslâm Dininin ve Kur'an hakikatlarının küllî ve umumî iki naşiri ve ilâncısıdır.
+
+@@ 1383
+Üstadımız ellibeş seneden beri a'zamî gayretle ve müteaddid vesilelerle şarkî Anadolu'da Câmi-ül Ezher'e muvafık Medreset-üz Zehra namıyla bir İslâm üniversitesinin kurulması için çalışmış ve bunun kat'î lüzumunu daima ileri sürmüştür. Reisicumhur'a ve Başvekil'e hitaben onları bu mes'eleden tebrik eden Üstadımızın yazısında denildiği gibi, Şark dârülfünunu âlem-i İslâm'ın bir nevi merkezinde olarak beyn-el İslâm medar-ı iftihar bir makam kazanacaktır. O vilayetlerde medfun çok aziz ve mübarek binlerle ülema ve ârifîn, şüheda ve muhakkikîn ecdadlarımızın mazideki pek kıymetli ve kudsî hizmet-i diniyeleri, manevî, bâki hasletleri bu dârülfünunla dahi tecessüm ederek vazife-i imaniyelerini daha geniş bir sahada yapacaklardır.
+
+@@ 1384
+Şark Üniversitesi'nin bir nevi proğramı olmaya lâyık üss-ül esas dersi ise, Kur'an-ı Hakîm'in hakaik-i imaniyesini tefsir eden ve bütün mes'elelerini fünun-u akliye ile ve delail-i mantıkıye ve müsbete ile tesbit ettiren ve makulatla ders veren Risale-i Nur'dur ki; yeni asrın üniversitelerinde ve mekteblerinde okutulmaya şâyandır.
+
+@@ 1385
+Risale-i Nur şarkî Anadolu'da yer yer kurulmuş ve yüzyıllardan beri o havalide manevî âb-ı hayat menba'ları vazifesini görmüş bulunan medreselerinin ve üstadlarının bir talebesi vasıtasıyla zuhur etmiştir ki; bu son münevver meyveleriyle o muhterem üstadlar, yeniden vazife başına geçip vazife-i tenviriyelerini ve hizmet-i Kur'aniyelerini bu suretle cihanşümul bir vüs'ate inkılab ettirmelerini bütün ruhumuzla ümid ve rahmet-i İlahiyeden temenni ve niyaz ediyoruz. Bu duamıza zaman ve zeminin şerait-i hayatiyesi ve müsalemet-i umumiyenin lüzumu da "âmîn, âmîn" diyor ve diyecektir.
+
+@@ 1386
+Evet şarktaki ilim ve irfan faaliyetinin bir semeresi ve netice-i külliyesi olan Risale-i Nur, şark dârülfünununun İslâmiyet noktasında bir proğramı olması hasebiyle İslâmiyet'e, bu millete ve âlem-i İslâm'a hizmete çalışanları şiddetle alâkadar etmektedir. Ve şimdi Amerika'da ve Avrupa'da, Nur Risalelerini istemeleri ve oralarda intişarı, bu müddeamızın fevkalâde ehemmiyetini gösterir.
+
+== 1387 (tekrar; ÇEVRİLMEYECEK) Mustafa Sungur
+   → ムスタファ・スングル
+
+@@ 1389
+Yazıları beş vecihle iftira ve yalan olduğunu gördüğüm bir gazeteyi bana okudular. Böyle iftiraların hem Isparta'ya, hem neşredenlere büyük zararı var.
+
+@@ 1390
+Birinci Yalan:
+
+@@ 1391
+Nur Risalelerini okuyanlara mürid ve tarîkat diye beni tarîkat dersi vermekle ittiham ediyor. Halbuki beni tanıyanlar biliyorlar ki: Mahkemelerde de sabit olduğu gibi; ben tarîkat dersi değil, imanın, Kur'anın hakikatlarını ders veriyorum. Dersimi dinleyenlere Nur Talebesi denir. Mesleğimiz tarîkat değil, imanın hakikatlarıdır.
+
+@@ 1392
+İkinci Yalanı:
+
+@@ 1393
+İftira eden gazete başka bir gazeteyi kendine teşrik etmekle bazı yanlış tabirler karıştırmasıyla diyor ki: "Eğirdir gençleri Said ve müridleriyle mücadeleye başladılar." Kat'iyyen bunun aslı olmadığını bütün Isparta ve Eğirdir gençleri biliyorlar. Hattâ Isparta ve Eğirdir gençleri bunu işittikleri vakit hiddetle protesto ediyorlar. Yalnız Ankara'da bulunan Eğirdir'li genç olmayan bir adam, otuz sene evvel benimle görüşmesini az tenkidkârane yazmış. Buna, "Gençler mücadeleye başladılar" namını vermek ne kadar ⟦P194⟧ zahir bir yalandır. Halbuki, kim olursa olsun bütün gençlere karşı daima kardeş nazarıyla bakıyorum. Bana yahut talebelerime karşı Isparta ve Eğirdir'de hiçbir gencin mücadelesini işitmemişim.
+
+@@ 1394
+Üçüncü İftirası:
+
+@@ 1395
+O iftira eden gazete başka birisinin diliyle diyor ki: "Said ve müridleri gizli siyaset çeviriyorlar. Emniyeti bozmak tarzında nizamatı değiştirmeye çalışıyorlar." Bunun yalan olduğuna yirmisekiz senede beş mahkeme beraet vermesiyle gösteriyor ki; siyasetle hiçbir alâkam yok. Ve hiçbir emare bulunmaması bunun ne kadar iftira olduğunu gösteriyor. Hattâ otuzbeş seneden beri siyasetten çekildiğimi bütün dostlarım biliyorlar. Bu hakikat mahkemeler tarafından da sabit olmuştur.
+
+@@ 1396
+Dördüncü İftirası:
+
+@@ 1397
+Said Nursî bazı kadınlara şeytandır demiş. Bu iftiranın aslı: "Eskiden büyük şehirlerde açık-saçık, çıplaklık derecesinde hususan yarım çıplak Hristiyan kızları şeytan kumandasında ahlâk-ı İslâmiyeye zarar veriyorlar." İşte böyle birkaç tane açık gezenler hakkındaki bir sözü başka surete çevirip mutlak kadınlara teşmil ederek tabiri çirkinleştirip istimal etmesi, pek çirkin ve zahir bir iftiradır. Kadınlarla muhavere namındaki risalemde, kadınlara büyük bir hürmet ve ehemmiyet ve kıymet verdiğimi hattâ şefkat cihetinde erkeklerden pek ileri olduklarından Risale-i Nur'un mühim bir esası şefkat olduğundan, bu mübarek hemşirelerimi "Muhterem Hemşirelerim" namıyla yâdediyorum. Onların samimiyet ve ihlaslarını ziyade görüyorum...
+
+@@ 1398
+Beşinci Hakaretkârane İftirası:
+
+@@ 1399
+Gerilemek ve irtica, yani İslâmiyet ahkâmına, ahlâkına dönmek manasıyla "mel'un fikir" tabiri kullanması; küre-i arzı titretecek kâfirane bir iftira olduğu gibi, yalnız Ispartalılara ve Nur talebelerine değil, belki âlem-i İslâm'a karşı bir ihanettir.
+
+@@ 1400
+Çok hasta ve çok ihtiyar
+
+== 1401 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+@@ 1403
+[Üstadımızın köylerde dolaştığına dair çıkarılan uydurma habere karşı bir cevabdır; mûcib-i merak hiçbir şey yoktur.]
+
+@@ 1404
+Üstadımız Said Nursî'nin iki seneden beri misafir bulunduğu Isparta emniyetine bir maruzatımızdır.
+
+@@ 1405
+1- Üstadımız Said Nursî otuz seneden beri bu Anadolu memleketinde gezdiği bütün vilayet ve kazalarda kendisini zabıtanın bir misafiri olarak telakki etmiş ve zabıta efradı daima dostane ve himayetkârane muamele göstermiştir. Kur'anın hakikî ve parlak bir tefsiri olan Risale-i Nur'u Isparta'da otuz sene evvel te'life başlayan Üstadımız hakaik-i imaniyeye gayet tesirli bir surette hizmet etmekle tamamen âhirete müteveccih olan bu hizmetinin dünyevî bir faidesi olarak, iman sebebiyle kalblerde fenalığa karşı daimî bir yasakçı bırakmıştır. Onun neticesidir ki, asayişin teminine vesile olmuştur. Evet Üstadımız adalet-i hakikiyeyi ifade eden ⟦A1: وَ لَا تَزِرُ وَازِرَةٌ وِزْرَ اُخْرٰى⟧ [Meali: Enâm Sûresi, 6:164; İsrâ Sûresi, 17:15; Fâtır Sûresi, 35:18; Zümer Sûresi, 39:7.] yani "Birisinin hatasıyla başkası mes'ul olamaz" âyet-i Kur'aniyesi ve "Bir masumun hakkı yüz şerir için dahi feda edilemez" gibi düstur-u Kur'aniye gereğince, yüzde on zalimler yüzünden doksan masumlara zarar vermek, hakikî adalete, evamir-i Kur'aniyeye tamamen zıddır diye her tarafta neşretmiş ve kendisine zulüm yapılmasına karşı, millet-i İslâmiyenin selâmeti için "Ben, değil dünya hayatımı belki âhiret hayatımı da feda ediyorum" demiş ve demektedir.
+
+@@ 1406
+Risale-i Nur'un hakaik-i imaniye dersleriyle ve bütün mahkemelerde beraeti netice veren müdafaalarındaki Kur'anî hakikatlarla hayat-ı içtimaiyenin uhrevî ve dünyevî saadetine rehber olan hakaikı ders veren ve dolayısıyla asayişin muhafazasına ve emniyet-i umumiyenin teminine en büyük bir vesile Üstadımız olduğu, hayat-ı içtimaiyenin saadetiyle alâkadar hamiyetperver zâtların tasdikiyle sabittir. Otuz seneden beri müteaddid tedkikler ve mahkemelerin beraet kararları vermesiyle ve şimdi de tamamen serbest bulunmasıyla ve eserleri büyük bir vüs'atle her tarafta, Anadolu'da ve âlem-i ⟦P196⟧ İslâm'ın merkezlerinde ve garb memleketlerinin bazılarında yayılarak takdir ve tebriklere mazhar olmasıyla, en ince esrarına kadar büyük bir dikkat ve ehemmiyetle her hali tedkik edilen Üstadımızın mûcib-i mes'uliyet hiçbir hali gösterilememiştir.
+
+@@ 1407
+Bir tarafta komünizm gibi din, ahlâk ve an'ane aleyhinde olup pek müdhiş bir tahribatla yarı Avrupa'yı, Çin'i istila eden, umum dünyaya karşı müfsid, yırtıcı rejim-i küfrîsine mukabil, milletler devletler mabeyninde tedbir aldıran ve bununla beraber haricî, gizli ifsad komiteleri de bu vatan aleyhinde müdhiş bir herc ü merce çalıştıkları bir zamanda; biz otuz senelik pek hâlis ve tesirli geniş bir hizmeti ibraz ederek ve Üstadımız Said Nursî'nin eserleri olan Risale-i Nur nüshalarından yüzbinlerinin intişarıyla ve yüzbinleri geçen okuyucularının hüsn-ü halini göstererek ve zabıtaca Nur Talebelerinden asayiş aleyhinde bir tekinin gösterilmemesini şahid tutarak deriz ve kat'iyyen sabittir ki; Risale-i Nur o tahribatçı cereyanı durduran Kur'anî ve imanî bir seddir. İnsaflı zabıta ehli de bu tahakkuk etmiş hakikata şehadet ediyorlar. İman hizmetinin manevî, uhrevî faidelerinden kat'-ı nazar, dünyevî, millete ait mühim bir faidesini vaktiyle Üstadımız şu suretle ifade etmiştir ki, zaman bunun ne kadar doğru olduğunu göstermiştir.
+
+@@ 1408
+O zaman demiş: Şimdi bu memleketin, bu vatan ve milletin saadet-i hayatiye ve ebediyesi noktasında iki müdhiş cereyan var:
+
+== 1409 (tekrar; ÇEVRİLMEYECEK) Birisi:
+   → 第一は、
+
+@@ 1410
+Şimalde çıkan dehşetli dinsizlik cereyanının bu vatanı manevî istilasına karşı, Kur'an'ın hakikatları ve imanın nurlarıyla mukabele etmektir. Çünki o dinsizlik cereyanı manevî tahribat nev'inden olduğundan, karşısında bir manevî mukabele olmalıdır. Hakaik-i Kur'aniyenin lemaatı olan Risale-i Nur manevî tamirci bir atom bombası olarak, bu dalalet cereyanına mukabele edebilir ve etmiştir.
+
+== 1411 (tekrar; ÇEVRİLMEYECEK) İkincisi:
+   → 第二は、
+
+@@ 1412
+Bin seneden beri İslâmiyet'in kahraman bir ordusu ve bayraktarı olan Türk milletine âlem-i İslâm'ın adavetini izale etmek, Türkler yine eskisi gibi İslâmiyet'in kahramanıdırlar kanaatını verdirmektir. Bu suretle dörtyüz milyon hakikî kardeşleri bu millete kazandırmakla saadet-i hayatiyesine en ehemmiyetli bir hizmeti îfa eylemektir ki, Risale-i Nur iman hakikatlarını bu vatanda neşrederek bu azîm faideyi fiilen göstermiştir.
+
+@@ 1413
+Risale-i Nur'un bir talebesi evvelce elinde Nur Risaleleriyle ve oradan çıkardığı mev'izelerle şark hudud bölgesinde Ruslar'ın o zamanda ⟦P197⟧ o havalideki propagandalarını durdurmuştu. Bu suretle bir tek talebe bir ordu kadar vatana, millete ve asayişe hizmet etmiştir. Risale-i Nur'un gaye ve maksadı tamamen uhrevî ve rıza-yı İlahî dairesinde imana hizmet etmek olduğundan, netice verdiği sair dünyevî iyilikler, dolayısıyla hayat-ı içtimaiyeye ait bir faidesidir.
+
+@@ 1414
+2- Otuz-kırk seneden beri inzivada tecrid, hastalık ve hapis gibi sebeblerle zaruret olmadıkça insanlarla görüşmeye tahammülü olmadığı için hariçten gelen dostlarını daima hatırlarını kırarak onları geri çevirmesi ve akşamdan ertesi gününün sabahına kadar hizmetçileri dahi yanına kabul etmemesi öyle bir hakikattır ki, bu kadar zahir ve gözle görünen bu hakikat karşısında başka bir söz söylemeye lüzum yoktur. Üstadımız Said Nursî'nin eskiden beri bir fıtrî seciyesidir ki, inziva ve insanlarla zaruret olmadıkça görüşmemek bir düstur-u hayatı olmuştur. Hattâ hayatta kalan tek bir kardeşini dahi yakın bir şehirde iken otuz seneden beri görmediği halde görüşmek için yanına çağırmamıştır. Hem hizmetçileri de akşamdan ertesi gün sabaha kadar şiddetli bir zaruret olmadıkça odasına girememektedirler. Şiddetli hastalığı ve görüşmeye tahammülü olmaması sebebiyle, hariçten gelen çok dostlarının hatırlarını incitip görüşmeden geri çeviriyor. Üstadımızla otuz seneden beri alâkadar olup dostane vaziyet gösteren zabıtaya asayiş noktasında Risale-i Nur'la pek ehemmiyetli hârika hizmeti sabit olan Üstadımızın bütün hali mahkemelerce medar-ı tedkik olmakla hiçbir hali zabıtaca gizli kalmadığından, bazı gizli din düşmanlarının onun hakkındaki uydurmalarıyla otuz senelik bir müşahedeye dayanan müsbet kanaatı bozmamak, hukuk-u umumiyeyi temine çalışanların vazifeleri iktizasıdır.
+
+@@ 1415
+3- Üstadımız hastadır, hattâ cumaya dahi çıkamamaktadır. Arasıra hava almaya pek ziyade muhtaç oluyor. Bu sebebden pek nâdir olarak kendine mahsus bir odası bulunan ve otuz sene evvel on sene ikamet ettiği Barla Köyü'ne gider, bir müddet kalır gelir. Bazan da burada yaz mevsiminde insanların bulunmadığı, şehrin haricindeki mahallere giderek iki-üç saat teneffüs eder gelir. İhtiyarlığı, hastalığı dolayısıyla yayan yürüyememekte olduğundan ve halkın hürmetkâr vaziyetiyle rahatsız etmemesi için, bu basit gidip-gelmeyi otomobil ile yapar. Bunun haricinde hiçbir köye, meskûn hiçbir mahalle, hattâ otuz senelik dostları bulunan yerlere dahi mezkûr sebeblerle gitmiyor.
+
+@@ 1416
+İşte hal ve vaziyet bundan ibarettir. Hakikat-ı hal de budur.
+
+== 1417 (tekrar; ÇEVRİLMEYECEK) Hizmetinde bulunan
+
+@@ 1418
+Tahirî, Zübeyr
+
+@@ 1419
+[Haşiye: Çok yerlerde neşredilen ve müddeînin huzursuzluk ittihamının ademini gösteren ve Ankara Emniyet Umum Müdürlüğüne verilen bir hakikattir.]
+
+@@ 1420
+Nur Talebeleri Asayişçidirler
+
+@@ 1421
+Asayişi muhafaza ettiklerinin delil-i kat'îsi şudur: Altı vilayetin altı zabıta dairesi, altıyüz bin talebelerin yirmisekiz sene zarfında haksız muamelelere maruz kaldıkları halde hiçbir vukuatlarını kaydedememeleri; hattâ Afyon Savcısının asayiş ittihamına mukabil, Üstadımız demiş: "Bu yirmisekiz senede bir tek vukuatı gösterebilir misiniz? Madem gösteremediniz, nasıl bu ittihamı ileri sürüyorsunuz? Yalnız küçük bir talebenin, başka bir mes'eleden küçük bir vukuatından başka ve altıyüz bin talebeden hiçbir vukuatları olmadığı kat'î isbat eder ki, asayişi Nur Talebeleri muhafaza ediyorlar." diye Afyon'da savcıya demiş ve susturmuştur.
+
+== 1423 (tekrar; ÇEVRİLMEYECEK) بِاسْمِه۪ سُبْحَانَهُ 
+   → بِاسْمِهِ سُبْحَانَهُ［あらゆる欠如から超絶し給うアッラーの御名によって］
+
+== 1424 (tekrar; ÇEVRİLMEYECEK) Aziz kardeşlerim!
+   → 親愛なるわが兄弟たちよ！
+
+@@ 1425
+Bu defa motorlu kayık içinde Eğirdir'den Barla'ya giderken denizin dehşetli emsalsiz fırtınası leyle-i kadirdeki dehşetli hastalık gibi zahmet noktasını kaldırıp büyük bir rahmete vesile olduğunu sizlere müjde veriyorum. Altı arkadaş ile beraber şehid olmak, yedi ihtimalden altı ihtimal ile deniz bize geniş bir kabir olmak için zemin hazırlandı. Fakat o hal altında mükerrer tecrübelerle yağmurun Risale-i Nur'la alâkadarlığı ve şimdi çok zamandır yağmura şiddetli ihtiyaç olduğu bu zamanda, Risale-i Nur'un gizli düşmanlarının tehlikesinden ve geniş plânından kurtulmasına bir işaret olarak o dehşetli haletimiz bir sadaka-i makbule hükmüne geçtiği remziyle, o rahmet-i İlahîden gelen emr-i Rahmanîyi imtisalindeki iştiyak ile yağmurun bir annesi olan bu deniz, o rahmete dair emr-i İlahîyi gayet heyecanla ve iştiyak ile acelelik ile getirmek için, bir şefkat tokadı nev'inden Nur Talebeleri olan bizim başımızı tokat ile yüzümüzü ve gözümüzü yağmurla okşadı. Biz bu haleti zahiren hiddet, manen şefkatkârane okşamak nev'inde gördük.
+
+@@ 1426
+Ben daha fırtına ⟦P199⟧ ve yağmur başlamadan evvel hiss-i kabl-el vuku' ile hazine-i rahmete bir anahtar olacak dehşetli ve heyecanlı bir musibet hissettiğimden mütemadiyen Cevşen'i ve Şah-ı Nakşibend'in virdini okuyordum. Denizin o dehşeti içinde kemal-i şevk ile o mübarek denizi kabir olarak kabul ediyordum. Böyle kaza ile vefat eden şehid hükmünde olduğu gibi, şehid de veli hükmünde olmasından altı arkadaşıma acımadım. Yalnız içinde bulunan çocuğa bir parça acıdım. O kayığın makinesi bozulduğu ve yelkeni de rüzgâr onun aksiyle geldiği için faide vermediğini ve denizin mevcleri de pek büyük; evvelâ kayığa ve zahiren bize hücum etmesiyle beraber kayığın içine girmediği için kemal-i sabır ve şükürle karşıladık ve sâlimen sahile çıktık. "Elhamdülillahi alâküllihal" dedik.
+
+== 1427 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+== 1429 (tekrar; ÇEVRİLMEYECEK) Üstadımız diyor ki:
+
+@@ 1430
+Ben elli-altmış senedir küfr-ü mutlaka karşı imana hizmet etmek ve küfr-ü mutlakın neticesi olan anarşilikten milleti kurtarmak için bütün kuvvetimle iman hizmetindeki ihlasın neticesi olan asayişi muhafaza ile, bir câni yüzünden on masumu zulümden kurtarmak için rahatımı, şerefimi, haysiyetimi hattâ lüzum olsa hayatımı feda etmekle herbir tazyikata, manasız, lüzumsuz şeylere karşı sabır ve tahammül ettim. İşte benim otuz-kırk senedir bu hizmet-i imaniye için, benim hakkımda habbeyi kubbe yapıp bir bardak suda fırtına çıkarıp beni taciz ettikleri halde, sırf hizmet-i imaniyenin bir neticesi olan asayiş için sabır ve tahammül ettim. Bir misali:
+
+@@ 1431
+Beş mahkeme huzurunda hiç benim kıyafetime ilişilmediği halde ve mütemadiyen gezdiğim halde ve hattâ İstanbul'da mahkememde yüzyirmi polis bulunduğu halde, aynı kıyafetime ilişmediler ve iki ay İstanbul'da yaya gezdiğim halde mümanaat etmediler ve ilişmeye hiç kimsenin hakkı yok. Çünki hem münzevi hem de câmiye gitmiyor ve çarşıda kalabalık yerlerde gezmiyor, yalnız otomobili ile çıkıyor. İnsanlarla zaruret olmadan konuşmayan.. yalnız teneffüs için dağlar başında ve hâlî yerlerde geziyor. Şimdi ehl-i dünyanın hiçbir hakkı yoktur ki vaziyetime, halime ilişsinler.
+
+@@ 1432
+Bir seyahat münasebetiyle ve otomobili içinde İstanbul'a en mühim bir mes'ele-i imaniye için gitmesinden, şimdi İstanbul'un bazı resmî adamları yirmi cihette kanunsuz bir tarzda kanun namına Üstadımızı bir bardak suda fırtına koparmak nev'inden milyonlar fedakâr talebeleri bulunan bir zâta, sinek kanadı kadar bir ehemmiyeti olmayan bir mes'ele için resmî adamları yanına göndermek olan yüz cihette ehemmiyetsiz, manasız ve bir habbeyi yüz kubbe yapmak gibi bu şeye karşı Üstadımız diyor: "Madem iman hizmetinde ihlas-ı etemle, anarşiliği durdurmakla, asayişi muhafaza etmekle sabır ve tahammül gerektir. Ben de bunun için rahatımı, haysiyetimi feda ediyorum. Onları da helâl ediyorum."
+
+## Sonraki bağlam (çevrilmeyecek)
+Üstadımızın bu defa İstanbul'a gitmesi münasebetiyle İstanbul müddeiumumîliğince ifadesinin alınması için yanına gelen iki memura Üstadımız dedi: "Ben daha evvel bu mes'ele için mahkemede ifade vermiştim ve mahkeme tahkikat yapmış, neticede beraet vermiş. Başka diyeceğim yok." diyerek Samsun mahkeme
+Hizmetinde bulunan Nur Talebeleri

@@ -1,0 +1,615 @@
+# PARÇA emirdag2_008 — Emirdağ Lâhikası 2 (sayfa 116–131)
+
+## Terimler (bu parçada geçenler; bağlayıcı)
+cenab i hak → 至高なるアッラー  ※Cenab-ı Hak(k)
+vacib ul vucud → 必然的に在る御方
+zat i zulcelal → 威厳あふれる御方
+sani i hakim → 英明なる造り主
+sani → 造り主  ※Sâni' (masnu' = 御作品, san'at = 匠の技・御業)
+halik i kulli sey → 万物の創造主
+halik → 創造主
+fatir → 創始者（ファーティル）
+kadir i mutlak → 絶対的に全能なる御方
+kadir i zulcelal → 威厳あふれる全能の御方
+alim i mutlak → 絶対的に全知なる御方
+allam ul guyub → 不可視なるものをことごとく知り給う御方
+rahman → 慈悲あまねく御方（ラフマーン）
+vahidiyet → 包括的唯一性（ワーヒディーヤ）  ※bütün mahlukata birden bakan birlik
+ehadiyet → 独一性（アハディーヤ）  ※her bir şeyde görünen birlik
+vahdaniyet → 唯一性
+mabud → 崇拝される御方  ※bâtıl için 崇拝の対象
+hafiz → 守護し給う御方  ※Allah'ın ismi Hafîz; hâfız (şahıs): クルアーン暗誦者; unvan 「ハーフズ・アリ」
+adl → 公正（アドル）
+esma i husna → 最も美しき御名（美名）
+esma i ilahiye → アッラーの御名
+sifat → 属性  ※Allah için 御属性
+tecelli → 顕現
+cilve → 顕れ
+cemal → 美（ジャマール）
+kemal → 完全性  ※kemal-i intizam: 完全なる秩序; kemalât: 諸々の完成・完全性
+kudret i ilahiye → アッラーの御力
+kudret i ezeliye → 無始の御力
+kudret → 御力  ※insan/mahluk için 力
+irade i ilahiye → アッラーの御意志
+rahmet i ilahiye → アッラーの慈悲
+hikmet → 叡智  ※felsefe/tabiî ilim manasında 哲学・学問; "hikmet-i beşeriye" 人間の哲学
+ihsan → 恵与  ※tasavvuf bağlamında 善美（イフサーン）
+rahmet → 慈悲
+merhamet → 憐れみ
+kader → 定命（カダル）
+cuz i ihtiyari → 限られた自由意志
+kesb → 獲得（カスブ）
+levh i mahfuz → 護られた書板
+ars i azam → 至大なる玉座（アルシュ）
+ars → 玉座（アルシュ）
+sunnetullah → アッラーの慣行
+i caz → 奇跡性（イウジャーズ）  ※i'caz 模倣を許さぬ奇跡性; îcaz (kısalık) ise 簡潔さ
+mucizat i ahmediye → アフマド（彼に祝福と平安あれ）の奇跡  ※(A.S.M.) kaynakta yoksa dua ibaresini ekleme
+mucize → 奇跡  ※mu'cizat 諸奇跡
+ayet i kerime → 尊き御言葉（アーヤ）
+ayet → 御言葉（アーヤ）  ※Kur'an âyeti; kevnî delil manasında 徴; sayı verirken 節
+sure → 章  ※sure adı §7
+ilham → 霊感（イルハーム）
+tefsir → 解釈（タフスィール）  ※eser için 注釈書
+belagat → 修辞の妙（バラーガ）  ※ilm-i belâgat 修辞学
+fahr i kainat → 万有の誉れなる御方
+resul i ekrem → 最も高貴なる使徒
+muhammed i arabi → アラビアの人ムハンマド
+peygamber → 預言者
+resul → 使徒
+risalet → 使徒性
+mirac → 昇天（ミウラージュ）
+hadis i serif → 尊きハディース
+hadis → ハディース
+sunnet → スンナ
+ummet → 共同体（ウンマ）
+salavat → 預言者への祝福祈願（サラワート）
+seriat → シャリーア（聖法）
+seair i islamiye → イスラームの標章
+vacib → 必須（ワージブ）  ※kelâm/felsefede 必然（的存在）
+namaz → 礼拝
+ezan → 礼拝の呼びかけ（アザーン）
+leyle i regaib → 希求の夜（ラガーイブの夜）
+suhur u selase → 聖なる三か月
+dua → 祈願  ※du'a
+munacat → 密やかな祈願（ムナージャート）
+tesbih → 讃美（タスビーフ）  ※alet ise 数珠
+tehlil → 唯一性の唱念（タフリール）
+tekbir → タクビール
+hamd → 称讃
+sena → 賛辞
+sukur → 感謝
+ubudiyet → しもべとしての務め（ウブーディーヤ）
+ibadet → 崇拝行為（イバーダ）
+iman → 信仰（イーマーン）  ※parantez yalnız ilk geçişte
+hakikat → 真理  ※bir şeyin iç yüzü manasında 真実相・実相
+hakaik → 諸真理
+tevhid → 唯一性の信仰（タウヒード）
+serik → 同位者  ※şürekâ 諸々の同位者
+kufran i nimet → 恩恵への忘恩
+dalalet → 迷誤
+ehl i dalalet → 迷誤の徒
+gaflet → 無自覚（ガフラ）  ※アッラーを忘れた状態
+ehl i gaflet → 無自覚の徒
+dinsiz → 無宗教の  ※dinsizlik 無宗教
+kabir → 墓
+ahiret → 来世
+hayat i bakiye → 永続する生
+hayat i ictimaiye → 社会生活
+saadet i ebediye → 永遠の幸福
+cennet → 楽園  ※cennet-i a'lâ 至高の楽園, Firdevs フィルダウス
+cehennem → 火獄
+kevser → カウサル
+melaike → 天使
+seytan → シャイターン
+ecnebi → 外国の
+gayb → 不可視（ガイブ）  ※gaybî 不可視界よりの
+dunya → 現世  ※yerküre/âlem manasında 世界
+baki → 永続する
+zeval → 衰滅
+ezeli → 無始の
+ebedi → 永遠の
+imkan → 可能性（イムカーン）  ※kelâm; mümkinat 可能的存在
+mevcudat → 存在物
+mahlukat → 被造物
+kainat → 万有  ※bağlama göre 宇宙
+alem → 世界
+kanun u → 法則
+esbab → 諸原因  ※sebeb 原因
+tabiat → 自然
+maddiyyun → 唯物論者
+felsefe → 哲学
+tesaduf → 偶然
+muhal → 不可能  ※farz-ı muhal: 不可能を仮定するならば
+temsil → 譬え
+mana yi harfi → 他を指し示す意味（文字的意味）
+yakin → 確信  ※mekân/zaman yakınlığına dikkat
+kalb → 心  ※organ ise 心臓
+ruh → 魂  ※霊魂; "Ruh-ul Kudüs" 聖なる霊
+akil → 理性
+vicdan → 良心
+mahiyet → 本質
+kuvve i hafiza → 記憶力
+ihlas → 至誠（イフラース）
+siddik → 誠実なる  ※(R.A.) lakabı: スィッディーク
+musibet → 災厄
+kanaat → 足るを知ること  ※kanaat-ı kat'iye ise 確信
+rizk → 糧（リズク）
+veli → 聖者（ワリー）  ※evliya 聖者たち
+kesf → 霊的開示（カシュフ）  ※fennî keşif: 発見
+isaret i gaybiye → 不可視界よりの示唆
+ihbar i gaybi → 不可視事の告知
+ehl i iman → 信仰の徒
+ehl i vukuf → 鑑定委員会  ※mahkeme bilirkişisi
+alem i islam → イスラーム世界
+risale i nur → 『リサーレイ・ヌール』  ※kitap külliyatı; 『』ile
+nurlar → 『ヌール』の諸書  ※Risale-i Nur kasdediliyorsa; değilse 光
+nurcu → ヌールジュ（ヌールの学徒）  ※Nurculuk ヌールジュ運動, 用法に注意
+risale → 論考
+sozler → 『言葉集』  ※tek söz: 第〜の言葉
+soz → 言葉  ※Yirminci Söz: 第二十の言葉
+mektubat → 『書簡集』  ※mektubat-ı Samedaniye ise サマドなる御方の書簡
+mektub → 書簡  ※Yirminci Mektub: 第二十の書簡; sıradan mektup: 手紙
+lem alar → 『閃光集』
+lem a → 閃光  ※Otuzuncu Lem'a: 第三十の閃光
+sua → 光線  ※Yedinci Şua: 第七の光線
+divan i harb i orfi → 戒厳令軍法会議  ※kitap adıysa 『』
+zerre → 微粒子
+mucizat i kuraniye → 『クルアーンの奇跡』  ※Yirmibeşinci Söz
+siracunnur → 『光の灯火（スィラージュンヌール）』
+zulfikar → 『ズルフィカール』  ※kitap; kılıç ise 剣ズルフィカール
+hizmet i imaniye → 信仰への奉仕
+hizmet i nuriye → 『ヌール』への奉仕
+hizmet → 奉仕
+medreset uz zehra → メドレセトゥッ・ゼフラー（光輝の学院）
+medrese → メドレセ（イスラーム学院）
+bayram → バイラム  ※dinî bayram: 祭り（イード）
+bekir → ベキル
+buhari → ブハーリー
+muslim → ムスリム（ハディース学者）  ※Buharî ve Müslim: 『ブハーリー』『ムスリム』の両正伝集
+tirmizi → ティルミズィー
+ebu bekir → アブー・バクル
+ebu cehil → アブー・ジャフル
+adem → アーダム  ※aleyhisselâm; "adem" (yokluk) ise 無
+davud → ダーウード
+yunus → ユーヌス
+firavun → フィルアウン
+isparta → ウスパルタ
+istanbul → イスタンブル
+mekke → マッカ
+rus → ロシア人  ※Rusya ロシア
+bedir → バドル
+hurriyet → 自由  ※Hürriyetin ilanı/devri: 立憲自由（1908年）
+mesrutiyet → 立憲制
+istibdad → 専制
+beraet → 無罪判決
+mudafaa → 弁明  ※müdafaat 諸弁明（法廷弁論）
+unsur → 元素・要素  ※kavmî bağlamda 民族
+hakim → 英明なる御方（ハキーム）  ※Hakîm (hikmet sahibi); Hâkim (hükmeden) ise 統治者・裁定者; mahkeme hâkimi 裁判官; felsefeci "hakîm/hükema" 哲人
+alim → 全知なる御方  ※Alîm; âlim/ülema (şahıs): 学者
+kadir → 全能なる御方  ※Kadîr; Leyle-i Kadir ayrıdır
+mudebbir → 差配し給う御方
+lisan i hal → あり様の言葉（無言の言葉）
+vehim → 妄想・思い過ごし
+hilkat → 創造
+icad → 存在を与えること
+hak → 真理・権利・正当  ※bağlama göre; ihkak-ı hak 権利の実現
+vucud → 存在  ※beden manasında 身体
+kufv → 比類
+vesselam → 平安あれ（ワッサラーム）
+musned → 『ムスナド』
+ahsen i takvim → 最も美しき姿
+mazhar → 顕れの場
+feyiz → 恩沢
+ziya → 光輝  ※nur'dan ayrı
+asfiya → 清められし人々（アスフィヤー）
+hazine i rahmet → 慈悲の宝庫
+tevatur → 多数一致伝承（タワートゥル）
+futur → 倦怠
+futuhat → 勝利の開け
+sadaka → 施し（サダカ）
+manevi tevatur → 意味上の多数一致伝承
+malik → 所有し給う御方（マーリク）  ※ism-i İlahî
+dustur → 規範
+tesanud → 連帯
+manevi kazanc → 精神的な稔り
+sofestai → ソフィスト（詭弁論者）
+insa → 築き上げること（インシャー）
+rica → 希望  ※İhtiyarlar Risalesi bölümü
+beddua → 災いあれとの祈願
+baskumandan → 総司令官
+allam → ことごとく知り給う御方（アッラーム）
+kull → 全体（クッル）
+kulli → 普遍なるもの（クッリー）
+cuzi → 個別なるもの（ジュズイー）
+zaruret → やむを得ぬ必要  ※fıkhî
+vazife i fitriye → 天性に備わる務め
+muvazene → 均衡
+mudur → 行政長  ※nahiye müdürü
+aziz → 威力並びなき御方（アズィーズ）  ※esmâ
+mevcud → 存在し給う御方（マウジュード）  ※isim
+gar i hira → ヒラーの洞窟
+ubeyy ibn i halef → ウバイイ・イブン・ハラフ
+muvatta → 『ムワッタア』
+kelime → 句（第一の句…第十一の句）  ※Yirminci Mektub'un onbir kelimesi
+muvaffakiyet → （授けられた）成功
+marifet → 知（マアリファ）
+irfan → 知恵（イルファーン）
+tasdik → 真実と認めること（タスディーク）  ※tasavvur mukabili
+asir → 一くだり（アシュル）
+okka → オッカ
+seair → 標章  ※saltanat-ı rububiyetin
+divan i riyaset → 議長府
+inkilab → 変転
+nokta → 『ヌクタ（点）』  ※risale adı
+huve → 「かれ」（フワ）  ※ene mukabili
+mahrec → 調音点
+ehl i tabiat → 自然主義の徒
+arsin → 腕尺（アルシュン）
+kamil insanlar → 円熟した人々
+imtisal → 命令への服従
+biat → 忠誠の誓い（バイア）
+suret → 様相  ※Onuncu Söz'deki On İki Suret
+kalem i kudret → 御力の筆
+huve nuktesi → 「フワ（かれ）」の機微
+meyve → 『果実の論考』  ※Risalesi
+hikmet i felsefe → 哲学の知恵
+hikmet i kuraniye → クルアーンの叡智
+asil → 根本（第〜の根本）  ※On İki Asıl başlıkları
+hasene → 善（ハサナ）  ※sevab birimi
+dua yi fiili → 行為による祈願
+tenasuh → 霊魂の転生
+medar → 根拠  ※Birinci Medar
+hale → ハレー彗星  ※kuyruklu yıldız
+kafi → すべてを満ち足らわせ給う御方  ※esmâ
+istiyak → 慕情
+divan → 詩集（ディーワーン）  ※şiir
+nazar → まなざし（ナザル）
+rehber → 『青年の導き』  ※Gençlik Rehberi
+misafirhane → 客舎
+delalet → 証し  ※remiz ve işaretten kuvvetli derece
+haber → 述語（ハバル）  ※nahiv
+ulfet → 慣れ親しみ（ウルファ）
+tahkik → 究明（タフキーク）  ※iman
+marife → 定形（マアリファ）
+camid → 非派生の語（ジャーミド）  ※gramer
+luzum → 必然の結びつき  ※mantık
+taciz → 相手の無力を思い知らせること（タアジーズ）  ※belâgat: âciz bırakma
+telahuk u efkar → 思想の積み重ね
+ibn i kesir → イブン・カスィール
+tahiyye → 挨拶の讃え（タヒーヤ）
+tefsirul kuranil azim → 『偉大なるクルアーンの解釈』
+kiyas → 推論（キヤース）  ※mantık
+mebus → 国会議員
+divan i harb → 軍法会議
+sahib → 持ち主なる御方（サーヒブ）  ※ism-i İlahî
+sahid → 証人なる御方（シャーヒド）  ※ism-i İlahî
+salih → サーリフ  ※A.S.
+hareket ordusu → 行動軍（ハレケト・オルドゥス）
+nuriye → ヌーリイェ
+tesbihat → 讃美の唱念（タスビーハート）  ※namaz sonrası
+gazve → 遠征（ガズワ）
+zahir → 外に顕れたる御方  ※isim
+seciye → 品性
+ebu davud → アブー・ダーウード  ※hadis imamı
+
+## Önceki bağlam (çevrilmeyecek)
+Sonra herkesin hususî dünyasındaki gibi, benim de hususî dünyamın ikinci unsuru olan su unsuru dahi, küllî bir lisan olarak bütün zerratı ile, hususan zîhayatların menşe'lerine ve yaşamalarına hizmetleri noktalarında, trilyonlar, katrilyonlar adedince اَلْمُبَارَكَاتُ [Meali: Mübarek şeyler, tebrik ve berekete sebep olan yaratıklar.] kelime-i mübarekesini lisan-ı hal ile kâinatta neşrediyor.
+… iradesi bulunmak lâzımdır. Bu ise, suyun zerratı adedince muhaldir. Öyle ise bir Kadîr-i Zülcelal'in ve bir Rahman-ı Rahîm'in hadsiz kudret ve rahmet ve hikmet ve iradesiyle o mübareklerin, o hadsiz mu'cizata mazhariyetleri cihetinde bütün o mübarekler adedince اَلْمُبَارَكَاتُ لِلّٰهِ kelimesini külliyetiyle söylediklerinden, bütün mahlukat namına, Mi'rac Gecesinde, netice-i hilkat-i ⟦P116⟧ âlem olan Peygamberimiz Aleyhissalâtü Vesselâm اَلْمُبَارَكَاتُ لِلّٰهِ demiş. Yani: Bütün bu medar-ı tebrik ve mâşâallah ve bârekâllah dediren bütün haletler ve san'atlar Zât-ı Zülcelal'in kudretine mahsus olduğundan, bütün o hadsiz اَلْمُبَارَكَاتُ لِلّٰهِ leri Cenab-ı Hakk'a, huzuruyla hediye ediyor.
+Sonra, herkesin hususî dünyasındaki hava unsuru dahi bir hüve kadar herbir avuç havadaki herbir zerre, mazhar oldukları santrallık, âhize ve nâkilelik vazifeleri içinde bütün duaları ve salavatları ve ricaları ve ibadetleri ifade eden اَلصَّلَوَاتُ لِلّٰهِ cümlesini lisan-ı halleriyle dedikleri için; hava unsuru küllî bir lisan olarak o hadsiz kelimatlarını katrilyonlar belki kentrilyonlar adedince söyleyerek Sâni'lerine, Hâlıklarına takdim ettiklerinden onların namlarına o küllî mana ile Resul-i Ekrem Aleyhissalâtü Vesselâm Cenab-ı Hakk'a, اَلصَّلَوَاتُ لِلّٰهِ diye takdim etmiştir.
+
+## BİRİMLER
+
+@@ 886
+Yani: "Bütün dualar ve ihtiyaçtan gelen ricalar ve nimetten çıkan şükürler ve ibadetler ve namazlar, Hâlık-ı Külli Şey'e mahsustur." Çünki "Hüve Nüktesi"nin haşiyesinde denildiği gibi: Ya, hüve kadar bir avuç havanın herbir zerresi, umum dilleri bilecek ve söyleyenlerin yerlerini görecek ve yakın-uzak herşeyi işitecek ve her şiveyi ve her harfin tarzını tam bilecek ve çok işleri beraber, şaşırmadan görecek bir kudret-i mutlaka ve irade-i tâmmeye mâlik olacak. Bu ise hava zerreleri adedince muhal olmasından, elbette ve elbette şübhesiz ve kat'î bir zaruretle o zerrelerin herbiri, Sâni'-i Hakîm'i bütün sıfâtıyla gösterip şehadet eder. Âdeta küçük bir mikyasta âlemin büyük şehadeti kadar şehadetleri vardır.
+
+@@ 887
+Demek zerrat-ı havaiye adedince salavatları ifade eden, Mi'rac-ı Ahmedî Aleyhissalâtü Vesselâm'da ⟦A1: اَلصَّلَوَاتُ لِلّٰهِ⟧ denilmiştir.
+
+@@ 888
+Sonra ⟦A1: اَلطَّيِّبَاتُ⟧ [Meali: Kâmil insanların ve Allaha yakın meleklerin nurlu ve yüksek ibadetleri.] kelime-i tayyibe söylendiği vakit, birden "nâr" ile "nur" unsuru yani, hararetli ve hararetsiz maddî ve manevî nur unsuru bir küllî dil olarak hadsiz ve nihayetsiz bir surette lisan-ı hal ile hadsiz diller ile ⟦A2: اَلطَّيِّبَاتُ لِلّٰهِ⟧ [Meali: "Bütün tahiyyeler, bütün mübarek şeyler, bütün salâvat ve duâlar ve bütün kelimat-ı tayyibe Allaha mahsustur." Buhari, Ezân: 148, 150, el-Amel Fis-Salât: 4; Müslim, Salât: 56, 60, 62; Ebû Dâvud, Salât: 178; Tirmizî, Salât: 100, Nikâh: 17; Muvatta, Nidâ: 53, 55; Müsned, 1:292, 376, 382-4:409.] diyor. Yani: "Bütün güzel sözler, güzel manalar, hârika güzel cemaller ve bütün kâinatın yüzünde cemalleri görünen ezelî esma-i hüsnanın cilveleri ve başta enbiyalar, evliyalar, asfiyalar olarak bütün ehl-i imanın imanları ile kâinatın ve mahlukatın görünen güzellikleri ve ehl-i imanın imanlarından neş'et eden güzel sözler, hamdler, şükürler, tevhidler, tehliller, tesbihler, tekbirler, ⟦A3: اِلَيْهِ يَصْعَدُ الْكَلِمُ الطَّيِّبُ⟧ [Meali: "Güzel sözler Ona yükselir." Fâtır Sûresi, 35:10.] sırrı ile arş-ı a'zam tarafına giden o kelimat-ı tayyibeleri ve dünyanın üç aded yüzünden gayet güzel olan esma-i İlahiyeye âyinelik eden birinci yüzündeki hadsiz güzellikler, tayyibeler ve dünyanın âhiret tarlası olan ikinci yüzündeki hadsiz hasenatlar, hayırlar ve manevî meyveler ve güzellikler, tamamıyla ezel-ebed sultanı Kadîr-i Zülcelal'e mahsustur." diye, nâr ve nur unsurunun bu küllî dili ile bu küllî ubudiyeti, Mabud-u Zülcelal'e takdim etmek manasında olarak, Fahr-i Kâinat Aleyhissalâtü Vesselâm umum mahlukat hesabına ⟦A4: اَلطَّيِّبَاتُ لِلّٰهِ⟧ [Meali: "Bütün tahiyyeler, bütün mübarek şeyler, bütün salâvat ve duâlar ve bütün kelimat-ı tayyibe Allaha mahsustur." Buhari, Ezân: 148, 150, el-Amel Fis-Salât: 4; Müslim, Salât: 56, 60, 62; Ebû Dâvud, Salât: 178; Tirmizî, Salât: 100, Nikâh: 17; Muvatta, Nidâ: 53, 55; Müsned, 1:292, 376, 382-4:409.] demiş. Çünki maddî ve manevî nur unsuru, mazhar oldukları vazifelerinin umumu hem beraber, hem ayrı ayrı Zât-ı Vâcib-ül Vücud'a işaret ve şehadet ettikleri milyarlar nümuneleri var.
+
+@@ 889
+Evet nur ve nâr unsuru toprak, hava ve ma' unsurları gibi gayet kat'î ve bedihî ve zarurî bir surette o nümunelerle gösteriyor ki: Bütün esbab yalnız bir perdedir. Bütün icadlar ve tesirler, Zât-ı Kadîr-i Zülcelal'indir. Çünki nur, aynen vücud ve hayat gibi, kudret-i İlahiyenin perdesiz bizzât mübaşeretine lâyık olmasından, esbab-ı zahirî hiçbir cihette perde olmadığından, vâhidiyet içinde ehadiyeti gösterir. Gayet cüz'î ve küçük bir vazifede, küllî ve geniş bir delil-i ehadiyete işaret eder ki, "Hüve Nüktesi" haşiyeleriyle bunu gayet kısaca isbat ediyor. İşte milyarlar nümunelerinden iki küçük nümunesinden:
+
+== 890 (tekrar; ÇEVRİLMEYECEK) Birisi:
+   → 第一は、
+
+@@ 891
+Manevî nurun -ilim suretinde- beşerin kafasında cilvesinin bir cüz'îsi, tırnak kadar kuvve-i hâfızaya mâlik bir adamın kafasında, doksan kitabın kelimatı yazılmış. Ve üç ayda, her günde üç saat meşgul olarak, hâfızasının sahifesinin yalnız o kısmını ancak tamam edebilmiş. Aynı adam, seksen sene ömründe gördüğü ve işittiği ve merakını tahrik eden ve ona hoş gelen manaları ve kelimeleri ve suretleri ve savtları o tırnak kadar kuvve-i hâfızanın sahifesinde istediği vakitte müracaat edip bir büyük kütübhane kadar bütün mahfuzatının aynı şeylerini orada bütün istediklerini mevcud ve muntazam yazılmış ve dizilmiş görüyor.
+
+@@ 892
+İşte bu tırnak kadar kuvve-i hâfızanın, bahr-i umman gibi bir vüs'ati ve güneş gibi bir ihatalı nuru ve bir ziya-i manevîsi ve zemin yüzü kadar geniş sahifeleri olmazsa bu hal olamaz. Bu ise yüzbinler derece muhal muhal içinde ve imkânsız olduğundan; elbette ve elbette bu küçücük tırnak kadar hâfıza; Levh-i Mahfuz, bir sahife-i kader ve kudreti olan Alîm-i Mutlak'ın ilim ve hikmet ve kudreti ile, o Levh-i Mahfuz'un bir nümunesini beşerin kafasında halk eylemesine kudsî bir şehadet eder.
+
+@@ 893
+İkinci cüz'î ve küçücük bir nümunesi:
+
+@@ 894
+Elektriktir. Bir adam, elektrik lâmbasının acib vaziyetini tedkik etmiş. Bakıyor ki, yüzer düğmelerdeki ve merkezlerdeki ve demir ve ip tellerindeki zerreler ve maddeler camid, şuursuz, hareketsiz oldukları halde yalnız gayet cüz'î bir temas neticesinde, on kilometre yeri dolduran karanlık derhal gider ve yerini yarım sâniyede dolduran bir nur vücuda gelir. Bu gözle görünen karanlığın birden kaybolması ve yine gözle görünen o zulmet kadar nurun vücuda gelmesi elbette bir hayal değil, ya o temas eden camid, şuursuz zerreler, hadsiz bir kuvveti ve bir nuru kendilerinde taşımakla beraber; birden yüz kilometre yerlere elini uzatıp, karanlığı süpürüp, temizleyip nurları dolduracak. Bu ise bütün şeytanlar ve dinsizler, maddiyyunlar toplansalar; bunu bir sofestaîye de kabul ettiremezler.
+
+@@ 895
+{(Haşiye): Yalnız aldatmak için bazı derin ve ehemmiyetli hakikatlara bir isim takıp, güya o hakikat anlaşılmış gibi âdileştiriyorlar. Meselâ: Bu elektrik kuvveti imiş deyip, o ince ve derin hakikatı ehemmiyetsiz yapıp âdi gösteriyorlar. Halbuki kudretin o mu'cizesinin hikmetleri iki sahife ile ancak ifade edildiği halde; bir tek isim takmakla, o hakikatı ve o küllî hikmeti gizleyip, gayet küçük ve basit bir perdesini yerine ikame ederek; o mu'cizeli eseri, kör kuvvete ve serseri tesadüfe ve mevhum tabiata isnad edip, Ebu Cehil'den daha echel bir dereceye düşüyorlar. İşte irade-i İlahiyenin namuslarının ünvanları olan âdetullah kanunlarının birisine, beşer aczinden mahiyetini bilemediği o kanunun mahiyetine elektrik namını verip, tenvirdeki hârika mu'cize-i kudreti âdileştirmekle ve malûm birşey imiş gibi elektrik kuvveti diye bir isim takmakla, bunun gibi çok hârikulâde mu'cizat-ı kudret-i İlahiyeyi cahilane âdileştiriyorlar.}
+
+@@ 896
+Veyahut bütün kâinata hükmü geçen ve bütün nurlar, onun Nur isminden feyiz alan ve ⟦P119⟧ ve Nur-un Nur ve Hâlık-un Nur ve Müdebbir-un Nur olan Kadîr-i Zülcelal'in ve Allâm-ül Guyub'un ve Alîm-i Mutlak'ın kudreti ile ve hikmeti ile olacak. İşte bu iki nümuneye kıyasen hadsiz nümuneler var.
+
+@@ 897
+İşte ⟦A1: اَلطَّيِّبَاتُ لِلّٰهِ⟧ [Meali: "Bütün tahiyyeler, bütün mübarek şeyler, bütün salâvat ve duâlar ve bütün kelimat-ı tayyibe Allaha mahsustur." Buhari, Ezân: 148, 150, el-Amel Fis-Salât: 4; Müslim, Salât: 56, 60, 62; Ebû Dâvud, Salât: 178; Tirmizî, Salât: 100, Nikâh: 17; Muvatta, Nidâ: 53, 55; Müsned, 1:292, 376, 382-4:409.] bütün kâinattaki nurları, güzellikleri, tayyibeleri ve kelimat-ı tayyibeleri ve hayırları ve kemalâtları Zât-ı Zülcelal'e nur unsuru diliyle kâinat takdim ettiği gibi; netice-i hilkat-i kâinat ve sebeb-i hilkat-i âlem olan Muhammed Aleyhissalâtü Vesselâm dahi namlarına meb'us olduğu kâinattaki bütün mevcudat hesabına, Mi'rac Gecesinde o küllî mana ile ⟦A2: اَلطَّيِّبَاتُ لِلّٰهِ⟧ [Meali: "Bütün tahiyyeler, bütün mübarek şeyler, bütün salâvat ve duâlar ve bütün kelimat-ı tayyibe Allaha mahsustur." Buhari, Ezân: 148, 150, el-Amel Fis-Salât: 4; Müslim, Salât: 56, 60, 62; Ebû Dâvud, Salât: 178; Tirmizî, Salât: 100, Nikâh: 17; Muvatta, Nidâ: 53, 55; Müsned, 1:292, 376, 382-4:409.] demiş.
+
+@@ 898
+Resul-i Ekrem (Aleyhissalâtü Vesselâm biadedi zerrati'l-enam) bu dört kelimat-ı cemileyi selâm yerinde söyledikten sonra, -Risale-i Nur'da izah edildiği gibi- Cenab-ı Hak ⟦A1: اَلسَّلَامُ عَلَيْكَ اَيُّهَا النَّبِىُّ⟧ [Meali: Ey Peygamber, Allahın selâmı üzerine olsun.] demesiyle, bütün ümmeti öyle diyeceklerine işaret ve manevî emr ü ferman ve kabul hükmünde mukabele etmiş. Birden Peygamber ⟦A2: اَلسَّلَامُ عَلَيْنَا وَ عَلٰى عِبَادِ اللّٰهِ الصَّالِح۪ينَ⟧ [Meali: Bize ve Allahın salih kullarına selâm olsun.] demekle, o kudsî selâmı hem kendine, hem ümmetine, hem bütün kendinden evvelki emsallerine tamim edip, küllî ve umumî bir selâm suretinde gösterip; bütün mahlukatın meb'usu olması noktasında onlara da o selâmı teşmil etmiş.
+
+@@ 899
+Ümmeti ise her namazda ⟦A1: اَلسَّلَامُ عَلَيْكَ اَيُّهَا النَّبِىُّ⟧ [Meali: Ey Peygamber, Allahın selâmı üzerine olsun.] demeleri, o selâm-ı İlahîdeki emr ü fermana bir imtisaldir. Hem ona karşı biat etmektir ve her gün biatını yani memuriyetini ⟦P120⟧ kabul ve getirdiği fermanlara itaatlerini tecdid ve tazelemektir. Hem risaletini bir tebriktir. Hem umum âlem-i İslâm her gün bu kelime ile onun getirdiği saadet-i ebediye müjdesine karşı bir teşekkürdür.
+
+@@ 900
+Evet her insan, kendi vücudunun mahvolması ile müteellim olduğu gibi; hanesinin harab olması ile de elem çekiyor. Ve vatanının bozulması ile gayet müteessir oluyor. Ahbabının firak ve vefatıyla derinden derine kalbi acıyor. Dünya kadar büyük, has ve hususî dünyasının zeval ve firak ve âhirde tamamen mahvolmasını düşünmesi, manevî bir cehennem gibi ruhunu ve vicdanını yandırıyor.
+
+@@ 901
+İşte aklı başında herbir adam ruhsuz, kalbsiz, akılsız olmamak şartıyla bilecek ki: Muhammed-i Arabî Aleyhissalâtü Vesselâm'ın Mi'rac Gecesinde gözü ile gördüğü saadet-i ebediyenin müjdesini ve ehl-i imanın Cennet'teki hayat-ı bâkiyesinin beşaretini ve insanın alâkadar olduğu sevdiklerinin mahvolmadıklarını ve onların zevallerinden sonra yine görüşmelerinin muhakkak olacağının gayet sürurlu, manevî hediyesine karşı umum âlem-i İslâm her gün çok defa ⟦A1: اَلسَّلَامُ عَلَيْكَ اَيُّهَا النَّبِىُّ⟧ [Meali: Ey Peygamber, Allahın selâmı üzerine olsun.] dediği gibi; onun da getirdiği hediye-i maneviyesiyle hem kâinat sahifeleri ve tabakaları mektubat-ı Samedaniye olmasına; hem mahlukatın hakikî kıymetleri ve kemalâtları onun risaleti ile tezahür etmesine mukabil bütün mahlukat manen ⟦A2: اَلسَّلَامُ عَلَيْكَ اَيُّهَا النَّبِىُّ⟧ [Meali: Ey Peygamber, Allahın selâmı üzerine olsun.] bu mezkûr hakikatın lisanı ile derler. Ve ümmet mabeyninde şeair-i İslâmiyeden olan birbirine ⟦A3: اَلسَّلَامُ عَلَيْكُمْ⟧ [Meali: Her türlü noksan sıfatlardan yüce olan Allahın adıyla. Allahın selâmı üzerinize olsun.] demeleri sünnet olması, bu büyük hakikatın şuaı olmasındandır.
+
+== 902 (tekrar; ÇEVRİLMEYECEK) اَلْبَاقِى هُوَ الْبَاقِى 
+   → اَلْبَاق۪ى هُوَ الْبَاق۪ى［永続なる御方、ただかれのみが永続し給う］
+
+== 903 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+== 905 (tekrar; ÇEVRİLMEYECEK) بِاسْمِه۪ سُبْحَانَهُ 
+   → بِاسْمِهِ سُبْحَانَهُ［あらゆる欠如から超絶し給うアッラーの御名によって］
+
+== 906 (tekrar; ÇEVRİLMEYECEK) اَلسَّلَامُ عَلَيْكُمْ وَ رَحْمَةُ اللّٰهِ وَ بَرَكَاتُهُ اَبَدًا دَٓائِمًا 
+   → اَلسَّلَامُ عَلَيْكُمْ وَ رَحْمَةُ اللّٰهِ وَ بَرَكَاتُهُ اَبَدًا دَائِمًا［あなたがたの上に、平安と、アッラーの慈悲と、その祝福とが、永遠に、絶えることなくあらんこと…
+
+== 907 (tekrar; ÇEVRİLMEYECEK) Aziz, sıddık kardeşlerim!
+   → 親愛なる、誠実なる兄弟たちよ！
+
+@@ 908
+Evvelen: Seksen sene bir manevî ömr-ü bâki kazandıran şuhur-u selâsenizi ve mübarek kudsî gecelerinizi ve leyle-i regaibinizi ve leyle-i mi'racınızı ve leyle-i beratınızı ve leyle-i kadrinizi ruh u canımızla tebrik ve herbir Nurcunun manevî kazançları ve duaları umum kardeşleri hakkında makbuliyetini rahmet-i İlahiyeden rica ve hizmet-i Nuriyede muvaffakıyetinizi tebrik ederiz.
+
+== 909 (tekrar; ÇEVRİLMEYECEK) Sâniyen:
+   → 第二に、
+
+@@ 910
+Tesemmüm vesilesiyle nisyan-ı mutlak hastalığının musibeti, benim hakkımda bir nimet ve merhamet hükmüne ve bazı hakaikin keşfine bir anahtar olduğunu bana çok acımamak için haber veriyorum. Fakat yine duanızı ruh u canımla rica ediyorum.
+
+@@ 911
+Evet şimdi Siracünnur başındaki münacatı okudum. Ülfet ve âdet ve yeknesaklık perdeleri altında çok hârika hakikatler gizleniyor gördüm. Bilhâssa ehl-i gaflet ve ehl-i tabiat ve felsefenin dinsiz kısmı, bu âdetullah kanunlarının perdesi altında çok mu'cizat-ı kudret-i İlahiyeyi görmeyip; dağ gibi bir hakikatı, zerre gibi bir âdi esbaba isnad eder, yükletir. Kadîr-i Mutlak'ın, her şeydeki marifet yolunu seddeder. Ondaki nimetleri kör olup görmeyerek, şükür ve hamd kapısını kapıyorlar.
+
+@@ 912
+Meselâ: Bir tek kelimeyi aynı anda milyon, belki milyar kelime olarak, cilve-i kudret sahife-i havada istinsah ettiği gibi;
+
+@@ 913
+⟦A1: اِلَيْهِ يَصْعَدُ الْكَلِمُ الطَّيِّبُ⟧ [Meali: "Güzel sözler Ona yükselir." Fâtır Sûresi, 35:10.] âyetinin remziyle her kelime-i tayyibe, bütün küre-i havada birden, âdeta zamansız, kalem-i kudret ile istinsah edildiği gibi; manevî ve makbul hakikatların bir yazar-bozar tahtası hükmünde olan küre-i havada kudretin acib bir mu'cizesinin zaman-ı Âdem'den beri ülfet perdesi altında ehl-i gaflet nazarında saklandığı gibi; şimdi radyo namı verdikleri ayn-ı hakikat ile sabit olmuş ki: İçinde hadsiz bir ilim ve hikmet ve irade bulunan gayr-ı mütenahî bir kudret-i ezeliyenin cilvesi, her zerre-i havaîde hazır ve nâzırdır ki; hadsiz ayrı ayrı kelimeler herbir zerre-i havaînin küçücük kulağına girip, incecik dilinden çıktığı halde karışmıyor, bozulmuyor, şaşırmıyor.
+
+@@ 914
+Demek bütün esbab toplansa, tek bir zerrenin bu vazife-i fıtriyesindeki cilve-i kudret-i kudsiyeyi hiçbir cihette yapamadığı; ve bu her zerrenin hadsiz ince küçük kulağında ve dilinde gayet hârika san'ata hiçbir cihette hiçbir parmak karışmadığı için, ehl-i dalalet ve ehl-i gaflet ülfet, âdet, kanunluk, yeknesaklık perdesi ile saklayıp; âdi bir isim takıp, muvakkat kendilerini aldatıyorlar.
+
+@@ 915
+Meselâ: Ondördüncü Söz'ün Zeyli'nin haşiyesinde denildiği gibi: Pek çok mu'cizatlı bir usta, bir tırnak kadar bir odun parçasından yüz okka muhtelif taamları, yüz arşın muhtelif kumaşları yapsa; bir adam, o odun parçasını gösterip dese: "Bu işler tabiî ve tesadüfî olarak bundan olmuş." O ustanın hârika san'atlarını, hünerlerini hiçe indirse; ne derece bir hamakat ve dalalette bir hurafet ve hezeyan olduğu gibi; aynen öyle de:
+~~ BENZER sozler:00945
+~~ KAYNAK FARKLARI (benzer → bu): “çok mu'cizatlı bir usta,” → “”; “hamakattır.” → “hamakat ve dalalette bir hurafet ve hezeyan olduğu gibi;”
+~~ bu birimde ortak kısım: “bir tırnak kadar bir odun … olduğu gibi; aynen öyle de:”; benzer metinde ortak kısım: “bir tırnak kadar bir odun … bir hamakattır. Aynen öyle de...”
+~~ MEVCUT ÇEVİRİSİ (yalnız ilgili bölge; %KOPYA tam metni getirir): 一人の兵卒、あるいは一個大隊の勝ち戦を、軍の一つの規律と法則とに帰して、その司令官から、その君主から、その政府から、そして意図された軍事行動から、関わりを断ち切ってしまうような、反逆の狂人となるのである。また、一粒の種から、実をつける一本の木に存在が与えられるように、多くの奇跡のごとき技を具えた一人の名匠が、爪ほどの大きさの一片の木切れから、百オッカのさまざまな食べ物と、百腕尺（アルシュン）のさまざまな布とを造り出したとする。ある男がその木切れを指し示して、「これらの品々は、自然に、偶然に、これから出来たのだ」と言い、その名匠の驚くべき技芸と腕前の数々を無に等しいものへと貶めるならば、それはどれほどの愚かさであろうか。まさにそれと同じく……。
+
+@@ 916
+Çam ve incir ağacı gibi binler hârika san'atları tazammun eden bir mu'cize-i kudreti, nohut gibi iki çekirdeği gösterip: "Bunlar bundan olmuş" demek; veya küre-i havayı bir konferans meydanı ve zemin yüzünü bir dershane ve bir mekteb-i irfan hükmüne getiren ve hadsiz nimetleri tazammun eden ve hadsiz şükürler ile mukabele etmek lâzımken ve beşerin saadet-i ebediyesindeki ihsanat-ı İlahiyenin bir muaccel
+
+@@ 917
+{(Haşiye): Bu kelimede büyük bir hakikat hazinesinin anahtarına işaret var.} nümunesi ve hiçbir şübheyi bırakmayan ve doğrudan doğruya hazine-i rahmetten ihsan edilen bir hediye-i Rahmaniyeye radyo namını takmakla, bu elektrik ve havanın temevvücatı namını vermek ile, o yüzbin nimetlere küfran perdesini çekmek, -aynen o misal gibi- maddiyyunların ve ehl-i dalaletin hadsiz bir divanelikleridir ki; hadsiz bir cinayet olup, hadsiz bir azaba onları müstehak eder.
+
+@@ 918
+İşte kardeşlerim hakikaten bugün, Siracünnur'un başındaki münacatı tashih niyetiyle okudum. Kuvve-i hâfızam tam söndüğü için, birden o münacatın hakikatlerine karşı -güya seksen yaşında iken yeni dünyaya gelmişim gibi- birden ülfet ve âdetleri bilmiyor gibi, o malûm âdetler perde olamadı. Kemal-i şevk ile tam istifade edip okudum. Pek hârika gördüm. Ve anladım ki: Gizli düşmanlarımız bir kısım resmî memurları aldatıp, Siracünnur'un âhirini bahane ederek müsaderesine; yani başındaki münacatın intişar etmemesine çalıştıklarına kanaatim geldi. Rehber'deki Hüve Nüktesi gibi bu münacat da, Siracünnur'a dinsizler tarafından hücumunun bir sebebidir.
+
+== 919 (tekrar; ÇEVRİLMEYECEK) Sâlisen:
+   → 第三に、
+
+@@ 920
+Size bütün ruh u canımızla müjde veriyoruz ki; Nurculardaki tam ihlas ve hakikî sadakat ve sarsılmaz tesanüd vesilesiyle başımıza gelen bütün musibetler, hizmet-i imaniyemiz noktasında büyük nimetlere çevrilmiş ve perde altında hatır u hayale gelmeyen Nur'un fütuhatları oluyor.
+
+@@ 921
+Meselâ, Isparta'dan buraya yani İstanbul'a mahkemeye gelmekliğim için yüz banknot, otomobile mecburiyetle verildi. Sizi temin ediyorum ki; yalnız bu mes'elede ve yalnız Rehber'e ait ve yalnız benim şahsıma ait meydana gelen ve gelmeye başlayan netice-i hizmete ikibin banknot verseydim yine ucuz sayacaktım. Umuma ait neticeleri de buna kıyas edilsin.
+
+== 922 (tekrar; ÇEVRİLMEYECEK) اَلْبَاقِى هُوَ الْبَاقِى 
+   → اَلْبَاق۪ى هُوَ الْبَاق۪ى［永続なる御方、ただかれのみが永続し給う］
+
+@@ 923
+Duanıza muhtaç, hasta kardeşiniz
+
+== 924 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+@@ 926
+Nur Âleminin Bir Anahtarı'nın Bir Haşiyesi
+
+@@ 927
+Bu Nur Anahtarı'nın radyo bahsine dair, iki üniversiteli ile, bir gün hareket etmekte olan, hiçbir telle bağlı bulunmayan bir otomobilde bulunan radyo ile, uzakta bir mevlid-i şerif dinliyorduk. O iki Nurcu üniversitelilere dedim:
+
+@@ 928
+Nur'da dahi hayat, vücud gibi doğrudan doğruya kudret-i İlahiyenin perdesiz tecellisi bedahetle göründüğüne bir delil budur ki: Şimdi bu makinecikteki tırnak kadar bir hava, manevî az bir nur, yalnız bu mevlidden gelen kelimeleri dinler, söyler değil, belki binler, milyonlar kelimeleri aynı anda dinler, söyler ki binler istasyondaki ayrı ayrı kelimeleri şimdiki işittiğimiz kelimeler gibi işitir ve işittirebilir, bize söyleyebilir. Demek en cüz'î en küllî olur.
+
+@@ 929
+Hem o küçücük, parçacık hava, küre-i hava kadar vazife görür. En küçük, en büyük küre-i hava kadar büyür.
+
+@@ 930
+Eğer cilve-i kudret-i ezeliyeye verilmezse; öyle acib bir hurafeli tezad olur ki; hiçbir hayale gelmez. Bir şey zıddına inkılabı muhal olduğundan; böyle binler derece en cüz'î, zıddı olan en küllî olmak.. en küçük, en büyük olmak.. en camid, cahil, şuursuz, âciz; en muktedir, en dirayetli ve iradetli ve şuurlu olmak lâzım gelir ki; yüzer tezad ve muhaller ve hurafetler içinde, emsali bulunmaz bir hurafedir.
+
+@@ 931
+Demek bilbedahe kudret-i ezeliyenin bir cilvesidir. Ve o cilveyi küre-i havada umumen temsil eden bu gelen hadîs-i şerifin meali gösteriyor. Şöyle ki:
+
+@@ 932
+Bir melaike var, kırk bin başı var. Her başında, kırk bin dil var. Her bir dilde, kırk bin tesbihat yapıyor. Altmışdört trilyon tesbihat aynı anda söylüyor. Demek küre-i hava, bu melaike gibidir. Yani; bu melaikenin tesbihatı adedince her kelime-i tayyibe, hava sahifesinde yazılıyor.
+
+@@ 933
+Küre-i hava diyor ki: "Bu hadîs, benden veya bana nezarete memur melekten haber veriyor. Çünki insandaki bütün konuşmalar ve sair bütün hadsiz sesler, karışmaları içinde karıştırılmadan tam hurufatıyla ve söyleyenlerin şiveleriyle, mümtaz sesleriyle söylenmek gösterir ki; küllî bir şuurla yapılan bu iş, yalnız tek bir zerrenin vazifesi; ne bana -yani küre-i havaya- ve ne de bütün esbaba ⟦P125⟧ vermesi hiçbir cihet-i imkânı yok. Demek her yerde hazır, nâzır ehadiyet cilvesiyle ve içinde ihatalı bir irade, muhit bir ilim bulunan bir kudret-i ezeliyenin cilvesidir. Buna milyonlar şahidlerinden birisi radyodur."
+
+@@ 934
+Onüçüncü Söz'de hikmet-i Kur'aniye ile hikmet-i felsefeyi müvazene bahsinde denilmiş olan mes'elenin meali budur ki: Felsefe-i insaniye, gayet hârikulâde mu'cizat-ı kudret-i İlahiyenin mu'cizat-ı rahmeti üstüne âdiyat perdesi çeker. O âdiyat altındaki vahdaniyet delillerini ve o hârika nimetlerini görmüyor, göstermiyor. Fakat âdetten huruç etmiş hususî bazı cüz'iyatı görür, ehemmiyet verir.
+
+@@ 935
+Meselâ: Hilkat-i insaniyedeki kudret mu'cizelerini görmüyor, ehemmiyet vermiyor. Fakat kaideden çıkmış iki başlı, üç ayaklı bir insanı görüp, istiğrab ve velvele-i hayret ile nazar-ı dikkati celb eder. Küllî, umumî mu'cizatı âdet perdesinde saklar. Cüz'î ve kanundan çıkmış ve taifesinden ayrılmış maddeleri medar-ı ibret yapar.
+
+@@ 936
+Hem meselâ: -Hayvandan, insandan- yavruların pek hârika, pek mu'cizatlı iaşelerini âdi görüp ehemmiyet vermiyor. Fakat bir vakit Amerika'da bir gazetenin neşrettiği gibi; taifesinden çıkmış, milletinden ayrılmış, denizin dibine girmiş bir böceğin, bir yeşil yaprak rızık olarak ağzına verilmesini gören balıkçılar ağlamışlar, şaşaa ile ilân etmişler.
+
+@@ 937
+Halbuki en cüz'î bir yavruda, memedeki âb-ı kevser gibi rızkında, onun gibi binler mu'cizat-ı rahmet ve ihsan var. Felsefe-i beşeriye görmüyor ki şükür etsin. O Rahmanürrahîm'i tanısın, şükür ile mukabele etsin.
+
+@@ 938
+İşte hikmet-i Kur'aniye, o âdiyat perdesini yırtar. O küllî, umumî hârika mu'cizeleri ve fevkalâde nimetleri beşere ders verir; Allah'ı tanıttırır. Küllî şükür namına ubudiyete sevkeder.
+
+@@ 939
+İşte felsefe-i beşeriyenin en acib, en antika hatasından birisi de şudur ki: Cüz'-i ihtiyarîsi ve iradesi, en zahir ve küçük fiili olan söylemeye kâfi gelmiyor, icad edemiyor. Yalnız havayı harflerin mahrecine sokuyor. Bu cüz'î kesb ile Cenab-ı Hak, onun o kesbine binaen o kelimatı halkeder. Havaya da binler nüsha yazar. Bu kadar icaddan insanın eli kısa olduğu halde, bütün esbab-ı kâinat âciz kaldıkları bir hârika küllî mu'cizat-ı kudrete, beşer icadı namını vermek; ne kadar büyük bir hata olduğunu zerre kadar şuuru bulunan anlar.
+
+@@ 940
+İşte bunun bir misali, yüzbin hârikaları tazammun eden bir kanun-u İlahîyi, beşerin istifadesine vesile olmak için bir keşfiyat, yani fiilî dualarına bir nevi kabul hükmünde bir ilham-ı İlahî ile keşfolan radyo ile, beşer istifadesine vesile olan bîçare, âciz-i mutlak bir insana; "Hah!.. Radyoyu filan keşşaf icad etti ve elektrik kuvvetini buldu. Ve bazı keşşaflar da, beşerin kafasını okumak için bir madde icad etmeye çalışıyorlar."
+
+@@ 941
+Evet Cenab-ı Hak bu kâinatı, insana lâzım ve lâyık her şeyi içinde halketmiş bir misafirhanedir. Ziyafetler nev'inde bazı zaman ve asırlarda gizli kalmış nimetlerini dua-yı fiilî olan telahuk-u efkârdan ileri gelen taharriyat neticesinde ellerine ihsan eder. Buna karşı şükür etmek lâzım gelirken, bir küfran-ı nimet nev'inden âdi, âciz bir insanın icadı, hüneri nazarıyla bakıp sonra o küllî bir şuur ve ilim ve irade ve rahmet ve ihsanın neticesi olan o hârikaları unutturup, yalnız ince bir perdesini gösterip; şuursuz tesadüfe, tabiata ve camid maddelere havale edip, ahsen-i takvimde olan insaniyetin mahiyetine zıd bir cehl-i mutlak kapısını açmaktır. Öyle ise ⟦A1: وَ ف۪ى كُلِّ شَيْءٍ لَهُ اٰيَةٌ تَدُلُّ عَلٰى اَنَّهُ وَاحِدٌ⟧ [Meali: "Her bir şeyde, Onun bir olduğuna delâlet eden bir âyet vardır." İbnü-Mutezin bir şiirinden alınmıştır. İbn-i Kesîr, Tefsîrül-Kuranil-Azîm, 1:24.] düsturuyla, mahlukata mana-yı harfiyle bakmak elzemdir ki insan, insan olsun.
+
+== 942 (tekrar; ÇEVRİLMEYECEK) سُبْحَانَكَ لَا عِلْمَ لَنَٓا اِلَّا مَا عَلَّمْتَنَٓا اِنَّكَ اَنْتَ الْعَل۪يمُ الْحَك۪يمُ 
+   → سُبْحَانَكَ لَا عِلْمَ لَنَٓا اِلَّا مَا عَلَّمْتَنَٓا اِنَّكَ اَنْتَ الْعَل۪يمُ الْحَك۪يمُ［「あなたに讃えあれ。あなたがわれらに教え給うたもののほか…
+
+@@ 944
+⟦A1: بِاسْمِه۪ سُبْحَانَهُ وَاِنْ مِنْ شَيْءٍ اِلَّا يُسَبِّحُ بِحَمْدِه۪ وَ بِه۪ نَسْتَع۪ينُ⟧
+
+== 945 (tekrar; ÇEVRİLMEYECEK) اَلسَّلَامُ عَلَيْكُمْ وَ رَحْمَةُ اللّٰهِ وَ بَرَكَاتُهُ اَبَدًا دَٓائِمًا 
+   → اَلسَّلَامُ عَلَيْكُمْ وَ رَحْمَةُ اللّٰهِ وَ بَرَكَاتُهُ اَبَدًا دَائِمًا［あなたがたの上に、平安と、アッラーの慈悲と、その祝福とが、永遠に、絶えることなくあらんこと…
+
+== 946 (tekrar; ÇEVRİLMEYECEK) Aziz, sıddık kardeşlerim!
+   → 親愛なる、誠実なる兄弟たちよ！
+
+== 947 (tekrar; ÇEVRİLMEYECEK) Evvelâ:
+   → 第一に、
+
+@@ 948
+Bugünlerde Sure-i Ankebut'ta, ⟦A1: مَثَلُ الَّذ۪ينَ اتَّخَذُوا مِنْ دُونِ اللّٰهِ اَوْلِيَٓاءَ كَمَثَلِ الْعَنْكَبُوتِ اتَّخَذَتْ بَيْتًا وَاِنَّ اَوْهَنَ الْبُيُوتِ لَبَيْتُ الْعَنْكَبُوتِ لَوْ كَانُوا يَعْلَمُونَ⟧ âyetini okurken birden şiddetli bir vehim geldi ki: "En zayıf hane örümceğin hanesidir. Allah'a şerik yapanlar farazâ bilseler. Yani, imana gelmeyen Kureyş rüesaları eğer bilseler..." manasında olan bu âyetin belâgatına münasib bir vaziyet görülmedi.
+
+@@ 949
+Birden aynı zamanda Zülfikar Mu'cizat-ı Ahmediye'yi tashih için açtım. Birden şu satırlar nazarıma ilişti: "Birinci Hâdise: Manevî tevatür derecesinde bir şöhret ile, Resul-i Ekrem Aleyhissalâtü Vesselâm, Ebu Bekir-i Sıddık ile küffarın tazyikinden kurtulmak için tahassün ettikleri Gâr-ı Hira'nın kapısında, iki nöbetçi gibi iki güvercinin gelip beklemeleri ve örümcek dahi perdedar gibi, hârika bir tarzda, kalın bir ağ ile mağara kapısını örtmesidir.
+~~ BENZER mektubat:01279
+~~ KAYNAK FARKLARI (benzer → bu): “şöhretle,” → “şöhret ile,”; “Bekir-is” → “Bekir-i”; “takibinden” → “tazyikinden”; “güvercin” → “güvercinin”
+~~ bu birimde ortak kısım: “Manevî tevatür derecesinde bir şöhret … ağ ile mağara kapısını örtmesidir.”; benzer metinde ortak kısım: “Manevî tevatür derecesinde bir şöhretle, … ağ ile mağara kapısını örtmesidir.”
+~~ MEVCUT ÇEVİRİSİ (yalnız ilgili bölge; %KOPYA tam metni getirir): 意味上の多数一致伝承の域に達するほど広く知られているところによれば、最も高貴なる使徒（彼に祝福と平安あれ）がアブー・バクル・スィッディークとともに、不信仰者たちの追跡から逃れるために身を寄せられたヒラーの洞窟の入り口に、二羽の鳩が、二人の見張り番のようにやって来て番をし、蜘蛛もまた、帳を司る侍従のように、驚くべき仕方で、厚い巣によって洞窟の入り口を覆ったのである。さらに、クライシュ族の首領の一人で、バドルの戦いにおいて最も高貴なる使徒（彼に祝福と平安あれ）の手によって討たれたウバイイ・イブン・ハラフが、その洞窟を眺めた。仲間たちは言った。「洞窟に入ろう」。彼は言った。「どうして入れようか。
+
+@@ 950
+Hattâ rüesa-yı Kureyş'ten, Resul-i Ekrem Aleyhissalâtü Vesselâm'ın eliyle Gazve-i Bedir'de öldürülen Übeyy İbn-i Halef mağaraya bakmış. Arkadaşları demişler: Mağaraya girelim. O demiş: "Nasıl girelim? Burada bir ağ görüyorum ki, Muhammed (A.M.) tevellüd etmeden bu ağ yapılmış gibidir."
+~~ BENZER mektubat:01279
+~~ KAYNAK FARKLARI (benzer → bu): “eli ile” → “eliyle”; “Hazret-i” → “”; “” → “(A.M.)”
+~~ benzer metinde ortak kısım: “Hattâ rüesa-yı Kureyş'ten, Resul-i Ekrem … etmeden bu ağ yapılmış gibidir.”
+~~ MEVCUT ÇEVİRİSİ (yalnız ilgili bölge; %KOPYA tam metni getirir): 意味上の多数一致伝承の域に達するほど広く知られているところによれば、最も高貴なる使徒（彼に祝福と平安あれ）がアブー・バクル・スィッディークとともに、不信仰者たちの追跡から逃れるために身を寄せられたヒラーの洞窟の入り口に、二羽の鳩が、二人の見張り番のようにやって来て番をし、蜘蛛もまた、帳を司る侍従のように、驚くべき仕方で、厚い巣によって洞窟の入り口を覆ったのである。さらに、クライシュ族の首領の一人で、バドルの戦いにおいて最も高貴なる使徒（彼に祝福と平安あれ）の手によって討たれたウバイイ・イブン・ハラフが、その洞窟を眺めた。仲間たちは言った。「洞窟に入ろう」。彼は言った。「どうして入れようか。ここに見える蜘蛛の巣は、まるでムハンマドが生まれる前に張られたもののようだ。それに、この二羽の鳩が、ほら、そこにとまっている。人がいるなら、あんなところにとまっているものか」。このように、祝福された鳩の一団が、マッカ征服の折にもまた、最も高貴なる使徒（彼に祝福と平安あれ）の頭上に影をつくったことを、偉大なるイマーム、イブン・ワフブが伝えている。
+
+@@ 951
+Birden bu âyet-i kerimenin iki harfinde yani ⟦A1: لَوْ⟧ [Meali: Şayet.] harflerinde bir mu'cize gördüm ki, benim vehmim yerine yüksek bir lem'a-i i'cazı bildim. Şöyle ki:
+
+@@ 952
+Sure-i Ankebut Mekke'de nâzil olduğu için Kureyş'in imana gelmeyen reisleri Peygamber Aleyhissalâtü Vesselâm'a sû'-i kasd edeceklerini ve o sû'-i kasdın içinde en zayıf ve en küçük bir hayvan olan bir örümcek o reislerin o şiddetli hücumlarına karşı mukabele edip galebe edecek.
+
+@@ 953
+Yani örümceğin hanesi olan ağ en zayıf bir perde iken o kuvvetli reisleri mağlub edeceğini göstermekle âyet diyor ki: "En zayıf bir hayvana mağlub olacaklarını farazâ bilseydiler, bu cinayete ve bu sû'-i kasda teşebbüs etmeyeceklerdi."
+
+@@ 954
+İşte ⟦A1: الْيَوْمَ نُنَجّ۪يكَ بِبَدَنِكَ⟧ [Meali: "Bugün gark olan cesedine necat vereceğim." Yûnus Sûresi, 10:92.] âyetinde bir kelime ile bir mu'cize-i tarihiye gösterildiği gibi
+
+@@ 955
+{(Haşiye): Mu'cizat-ı Kur'aniye'de ⟦A1: َالْيَوْمَ نُنَجّ۪يكَ بِبَدَنِكَ⟧ [Meali: "Bugün gark olan cesedine necat vereceğim." Yûnus Sûresi, 10:92.] âyetiyle gark olan Firavun'a der: "Bugün gark olan cesedine necat vereceğim, demesiyle umum Firavunların tenasüh fikrine binaen cenazelerini mumyalamakla maziden alıp müstakbeldeki ensal-i âtiyenin temaşagâhına göndermek olan mevt-âlûd, ibretnüma bir düstur-u hayatiyelerini ifade etmekle beraber, şu asr-ı âhirde o gark olan Firavun'un aynı cesedi olarak keşfolunan bir beden, o mahall-i gark denizinden sahile atıldığı gibi, zamanın denizinden asırların mevcelerinin üstünde şu asır sahiline atılacağı mu'cizane bir işaret-i gaybiye ifade eder.
+~~ BENZER sozler:02516
+~~ KAYNAK FARKLARI (benzer → bu): “senin” → “”; “ünvanıyla” → “demesiyle”; “mevceleri” → “mevcelerinin”; “atılacağını,” → “atılacağı”
+~~ bu birimde ortak kısım: “gark olan Firavun'a der: "Bugün … sahiline atılacağı mu'cizane bir işaret-i”; benzer metinde ortak kısım: “Gark olan Firavuna der: "Bugün … sahiline atılacağını, mu'cizane bir işaret-i”
+~~ MEVCUT ÇEVİRİSİ: 溺れゆくフィルアウンに対して、「今日、溺れたおまえの身体に救いを与えよう」と言う。この表題をもって、転生の考えに基づいて亡骸をミイラにし、それを過去から取って、未来に来たる諸世代の観覧の場へと送り出すという、すべてのフィルアウンたちの、死にまみれた、戒めを示す、生の一原則を言い表している。それとともに、この末の世紀において、かの溺れたフィルアウンのまさにその身体として発見された一つの身体が、その溺れた場所の海から岸辺へと打ち上げられたように、時の海から、諸世紀の波の上に乗って、この世紀の岸辺へと打ち上げられるであろうことを、すなわち、一つの奇跡的な、不可視界よりの示唆を、奇跡性の一つの閃光を、そして、このただ一つの語が一つの奇跡であることを言い表している。
+
+@@ 956
+(Haşiyenin haşiyesi): Bu asırda ecnebiler aynı Firavun'un cesedini bulmuşlar. Müzehanelerine götürdükleri, ceridelerle neşredilmiştir.}
+
+@@ 957
+Mekke'de nâzil olan bu surenin de, bu ⟦A1: لَوْ كَانُوا يَعْلَمُونَ⟧ [Meali: "Eğer bilmiş olsalardı." Ankebut Sûresi, 29:41.] âyetinde görülen remz ile Gâr-ı Hira hâdisesinde hârika bir hıfz-ı İlahîye ve ihbar-ı gaybî nev'inden bir mu'cize-i Nebeviyeye işaret ile bir lem'a-i i'caz gösterip o sureye Ankebut namı vermek ve onun ehemmiyetsiz ağına ehemmiyet vermek tam yerinde olup, bu âyete gelen şübhe ve evhamları esasıyla reddettiğini gördüm. Cenab-ı Hakk'a hadsiz şükrettim ki, Kur'anın surelerinde ve âyetlerinde hattâ cümlelerinde ve kelimelerinde de i'caz lem'aları olduğu gibi, harflerinde de vardır bildim.
+
+== 958 (tekrar; ÇEVRİLMEYECEK) اَلْبَاقِى هُوَ الْبَاقِى 
+   → اَلْبَاق۪ى هُوَ الْبَاق۪ى［永続なる御方、ただかれのみが永続し給う］
+
+== 959 (tekrar; ÇEVRİLMEYECEK) Hasta kardeşiniz
+   → あなたがたの病める兄弟
+
+== 960 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+== 961 (tekrar; ÇEVRİLMEYECEK) بِاسْمِه۪ سُبْحَانَهُ 
+   → بِاسْمِهِ سُبْحَانَهُ［あらゆる欠如から超絶し給うアッラーの御名によって］
+
+== 962 (tekrar; ÇEVRİLMEYECEK) اَلسَّلَامُ عَلَيْكُمْ وَ رَحْمَةُ اللّٰهِ وَ بَرَكَاتُهُ اَبَدًا دَائِمًا 
+   → اَلسَّلَامُ عَلَيْكُمْ وَ رَحْمَةُ اللّٰهِ وَ بَرَكَاتُهُ اَبَدًا دَائِمًا［あなたがたの上に、平安と、アッラーの慈悲と、その祝福とが、永遠に、絶えることなくあらんこと…
+
+@@ 963
+Aziz, sıddık, sarsılmaz, sebatkâr, fedakâr kardeşlerim!
+
+== 964 (tekrar; ÇEVRİLMEYECEK) Evvelâ:
+   → 第一に、
+
+@@ 965
+⟦A1: وَ الْفَجْرِ وَ لَيَالٍ عَشْرٍ⟧ [Meali: "Yemin olsun fecre. Ve on geceye." Fecr Sûresi, 89:1-2.] senasına mazhar o gecelerinizi ve bayramınızı ruh u canımla tebrik ederim. Ve şiddetli hastalığımın şifasına dualarınızı isterim.
+
+== 966 (tekrar; ÇEVRİLMEYECEK) Sâniyen:
+   → 第二に、
+
+@@ 967
+Nurların parlak fütuhatına bir derece mümanaat fikriyle gizli dinsizler bir kısım resmî memurları âlet ederek keyfî kanunlarla ilişiyorlar. Ve has Nurcuların az bir kısmına fütur vermek için çalışıyorlar. Ezcümle bu mübarek günlerde İstanbul'dan Rehber hakkında dinsizlik damarı ile yazılan
+
+@@ 968
+{(Haşiye): Size bera-yı malûmat bilâhere gönderilecektir.} ehl-i vukuf raporunu bana gönderdiler. Ben şiddetli ve semli hastalığım için onlara cevab vermesini sizlere havale ediyorum.
+
+@@ 969
+Oniki sene evvel yazılan ve aflar ve beraetler gören ve beş mahkemenin eline geçip ilişilmeyen ve iade edilen ve onbin adama hususan gençlere zararsız menfaat veren ve zeyilleri ile beraber büyük müdafaatımda bu vatana büyük faidesi isbat edilen bu eser hakkında, Medreset-üz Zehra ve şubeleri o ehl-i vukufu susturmak ve kanun namına tam kanunsuzluk ettiklerini ve adliyede adalet hesabına dehşetli zulüm ettiklerini ve Rehber hakkında dini siyasete âlet etmek var demelerine mukabil o vukufsuz ehl-i vukuf siyaseti ve adlî vazifelerini dinsizliğe âlet etmek istediklerini delillerle göstermek vazifesini o Nurcu kardeşlere havale ediyorum.
+
+== 970 (tekrar; ÇEVRİLMEYECEK) اَلْبَاقِى هُوَ الْبَاقِى 
+   → اَلْبَاق۪ى هُوَ الْبَاق۪ى［永続なる御方、ただかれのみが永続し給う］
+
+== 971 (tekrar; ÇEVRİLMEYECEK) Hasta kardeşiniz
+   → あなたがたの病める兄弟
+
+== 972 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+@@ 973
+Ehl-i vukuf raporuna hafif bir itiraz tarzında hakikat-ı hali beyan etmektir
+
+@@ 974
+Dinî hissiyatı siyasete âlet ediyorum diye ithamlarına karşı deriz:
+
+@@ 975
+Bütün hayatımı ve beni tanıyanları işhad ediyorum ki; değil dini siyasete âlet, belki siyasî olduğum zamanda dahi, bütün kuvvetimle siyasetleri dine âlet ve tâbi' yapmaya çalıştığımı, bütün tarih-i hayatım ve dostlarım şehadet ettikleri gibi, Hürriyetin başında şeriat isteyenleri astıkları bir zamanda, Hareket Ordusu'nun dehşetli divan-ı harb-i örfîsinde, aynı günde onbeş adam asıldığı bir zamanda, Divan-ı Harb-i Örfî reisi ve a'zâları dediler ki: "Sen mürtecisin, Şeriat istemişsin" sözlerine mukabil demiş: "Şeriatın bir tek mes'elesine ruhumu feda etmeye hazırım. Eğer Meşrutiyet bir fırkanın istibdadından ibaret ve hilaf-ı Şeriat hareket ise, bütün dünya şahid olsun ki ben mürteciyim." diyen bir adam, i'dama beş para ehemmiyet vermeyen ve dünyasını, her şeyini Şeriata feda eden hiç mümkün müdür ki: Dini, şeriatı bir şeye ve bir siyasete âlet yapsın. Buna ihtimal veren sofestaî de olamaz.
+
+@@ 976
+Hem bir masumun hatırı, bu vatanda on zalim gaddarlara siyaset yolu ile ilişmek büyük bir hata bilen, on zalim cinayetkâr ve kendine işkence edenlere karşı mukabele etmeyen, hattâ beddua da etmeyen bir adam ve asayişe ilişmemek hayatına bir düstur yapan bir adamı, dini siyasete ve dolayısıyla asayişe dokunur manasında ittiham etmek, elbette dehşetli bir garaz ile ittiham eder. Yirmi sekiz senede emsalsiz ihanetler, işkenceler, azablar verildiği halde, mahkemelerin tahkikatı ile, yüz binler fedakâr dostları varken, altı vilayetin ve altı mahkemenin tahkikatı ile bir vukuat talebesinde bulunmayan bir adam, asayişe ya vatana, siyasete zararı var diyen, elbette yerden göğe kadar haksızdır.
+
+@@ 977
+Zannetmesinler ki, ben bu zalimane ithamlara karşı kendimi mes'uliyetten veya mahkûmiyetten kurtarmak içindir. Sizi temin ediyorum ki, beni tam bilen dostlarım da tasdik ediyorlar ki; bu yirmisekiz senede, ölüm hayattan ziyade bana faideli ve kabir on defa bana hapisten ziyade medar-ı rahat ve hapis on defa bu çeşit serbestiyetten ⟦P131⟧ daha istirahatıma faideli olduğunu kat'iyyen kanaatım var. Eğer bazı dostlarım mahzun olmasaydı ben daimî hapiste kalacaktım.
+
+@@ 978
+Eğer şer'an intihar caiz olsaydı elbette Rus'un Başkumandanının ve İstanbul'u işgal eden itilafçıların Başkumandanlarının kendini i'dam etmek vaziyetlerine ve divan-ı riyasette elli meb'usun huzurunda ilk Reisicumhurun şiddetli hiddetine karşı tezellüle tenezzül etmeyen bir adam, elbette pek çok defa bir âdi jandarma ve gardiyanın ve âdi bir memurun tahkirkârane ihanetleri ve iftiraları ve tazibleri ve ağır tacizlerini gören adama, elbette ölüm yüz defa hayattan daha ziyade ona hoş gelir.
+
+@@ 979
+Madem Rehber'i bahane edip, böyle hiç hatır u hayale gelmeyen bir evham ile ittiham ediliyorum. Ben ve kardeşlerim Rehber'in hakikatıyla, hem imanımızı hem ahlâkımızı tehlikeden kurtardığımız için deriz ki: Rehber onbeş sene evvel te'lif edilmiş, üç defa tab' ile binler nüshası ve el yazısı ile onbinler nüshası bu vatanda iştiyak ile okunmak suretinde intişar ettiği halde; yüzbin adam okuyucu hiç kimseden muvafık, muhalif, dindar, dinsizden hiçbirisi dememiş "ondan zarar gördük" veya "vatan ve millete zararı var" işitmedik. Öyle bir zarar olsaydı, bu ehemmiyetli bir mes'ele olduğu için intişar edecekti. Halbuki bundan yüz bine yakın şahid gösteririz ki; biz ondan imanımızı kurtardık, seciye-i milliyemizi onunla düzelttik, istifade ettik diye yüz bin şahidi bu davamıza lüzum olsa göstereceğiz.
+
+@@ 980
+Acaba bir adamın on hasenesi olsa, bir küçük yanlışı nazara alınmadığı halde, böyle yüz bin hasene ve faide sahibi bir eserin vehmî, asılsız bir kusur tevehhümüyle medar-ı mes'uliyet olabilir mi? Hiç, dünyada hayat-ı içtimaiyeye temas eden hiçbir kanun böyle bir hale suç diyebilir mi?
+
+@@ 981
+O eseri tedkik eden ulûm-u İslâmiye ve diniyeye mâlik olmayan ehl-i vukufun suç unsuru diye gösterdikleri:
+
+== 982 (tekrar; ÇEVRİLMEYECEK) Birincisi:
+   → 第一は、
+
+@@ 983
+"Lâikliğe aykırıdır, dini siyasete âlet ediyor."
+
+@@ 984
+Halbuki müellifi otuzbeş seneden beri siyaseti terk edip bir gazeteyi okumamış ve şakirdlerine de "siyasetle meşgul olmayınız" daima demesi, bu suç unsurunu tamamıyla keser.
+
+== 985 (tekrar; ÇEVRİLMEYECEK) İkincisi:
+   → 第二は、
+
+@@ 986
+"Dinî tedrisata taraftar olmak bir suç gösterilmiş."
+
+## Sonraki bağlam (çevrilmeyecek)
+Buna karşı deriz: Dünyada buna suç diyen hiçbir ehl-i iman bulunmaz. Hususan hapisteki olanlar içindeki bîçarelere teselli suretinde ders vermiş. Tedrisata taraftarlığını o zaman söylemiş. Bu ise o cümleyi de, bütün bütün manasız olduğunu gösterir. Hattâ hapisteki üçyüz adamın az bir zamanda Risale-
+Üçüncüsü:

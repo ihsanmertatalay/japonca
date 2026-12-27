@@ -1,0 +1,570 @@
+# PARÇA emirdag2_013 — Emirdağ Lâhikası 2 (sayfa 200–216)
+
+## Terimler (bu parçada geçenler; bağlayıcı)
+cenab i hak → 至高なるアッラー  ※Cenab-ı Hak(k)
+rahimiyet → 慈愛深さ（ラヒーミーヤ）
+rahmet i ilahiye → アッラーの慈悲
+hikmet → 叡智  ※felsefe/tabiî ilim manasında 哲学・学問; "hikmet-i beşeriye" 人間の哲学
+inayet → 恩顧
+ihsan → 恵与  ※tasavvuf bağlamında 善美（イフサーン）
+rahmet → 慈悲
+sefkat → 慈愛
+merhamet → 憐れみ
+sure → 章  ※sure adı §7
+tefsir → 解釈（タフスィール）  ※eser için 注釈書
+sahs i manevi → 精神的共同人格  ※bir şahıs hakkında 霊的人格
+hadis → ハディース
+mezheb → 法学派
+takva → 敬畏（タクワー）
+ezan i muhammedi → ムハンマドの礼拝の呼びかけ（アザーン）
+ezan → 礼拝の呼びかけ（アザーン）
+evrad → 日課の唱念（ウィルド）
+dua → 祈願  ※du'a
+teslim → 帰順  ※silah/evrak teslimi vb. ise bağlama göre
+fikir → 思索・考え
+iman → 信仰（イーマーン）  ※parantez yalnız ilk geçişte
+hakaik i kuraniye → クルアーンの諸真理
+hakikat → 真理  ※bir şeyin iç yüzü manasında 真実相・実相
+hakaik → 諸真理
+gaflet → 無自覚（ガフラ）  ※アッラーを忘れた状態
+dinsiz → 無宗教の  ※dinsizlik 無宗教
+berzah → 中間界（バルザフ）
+kabir → 墓
+ahiret → 来世
+hayat i uhreviye → 来世の生
+hayat i ictimaiye → 社会生活
+cennet → 楽園  ※cennet-i a'lâ 至高の楽園, Firdevs フィルダウス
+ruhani → 霊的存在  ※ruhaniyat 霊的存在たち; sıfat ise 霊的な
+ecnebi → 外国の
+dunya → 現世  ※yerküre/âlem manasında 世界
+fani → はかない・滅びゆく
+baki → 永続する
+imkan → 可能性（イムカーン）  ※kelâm; mümkinat 可能的存在
+alem → 世界
+esbab → 諸原因  ※sebeb 原因
+mana yi harfi → 他を指し示す意味（文字的意味）
+mana yi ismi → 自らを示す意味（名詞的意味）
+nefis → ナフス（自我）  ※bölümde ilk geçişten sonra ナフス; "nefsinde/nefs-i emirde" gibi deyimlere dikkat
+enaniyet → 我執
+kalb → 心  ※organ ise 心臓
+ruh → 魂  ※霊魂; "Ruh-ul Kudüs" 聖なる霊
+akil → 理性
+vicdan → 良心
+sirr i → 秘義  ※latife olarak sır: 秘奥（スィッル）
+mahiyet → 本質
+hiss i kabl el vuku → 予感
+ihlas → 至誠（イフラース）
+uhuvvet → 同胞愛
+muhabbet → 愛
+izzet → 尊厳
+kanaat → 足るを知ること  ※kanaat-ı kat'iye ise 確信
+iktisad → 節度・倹約
+sevab → 報奨
+keramet → 聖者の奇瑞（カラーマ）
+ehl i ilim → 学識者
+ehl i dunya → 現世の徒
+ehl i vukuf → 鑑定委員会  ※mahkeme bilirkişisi
+nasara → キリスト教徒
+yahudi → ユダヤ教徒
+alem i islam → イスラーム世界
+risale i nur → 『リサーレイ・ヌール』  ※kitap külliyatı; 『』ile
+nur risale → 『ヌール』の諸論考
+nurlar → 『ヌール』の諸書  ※Risale-i Nur kasdediliyorsa; değilse 光
+nurcu → ヌールジュ（ヌールの学徒）  ※Nurculuk ヌールジュ運動, 用法に注意
+nur talebe → ヌールの学徒
+risale → 論考
+risaleler → 諸論考
+kulliyat → 全集
+bediuzzaman → ベディウッザマン  ※(時代の比類なき人)
+said nursi → サイード・ヌルスィー
+said → サイード
+ustad → 師  ※hitapta わが師よ／師; Üstadımız われらの師
+sozler → 『言葉集』  ※tek söz: 第〜の言葉
+soz → 言葉  ※Yirminci Söz: 第二十の言葉
+mektub → 書簡  ※Yirminci Mektub: 第二十の書簡; sıradan mektup: 手紙
+tarihce i hayat → 『生涯史』  ※genel isim ise 生涯の歴史
+zeyl → 補遺
+hizmet i imaniye → 信仰への奉仕
+hizmet → 奉仕
+medreset uz zehra → メドレセトゥッ・ゼフラー（光輝の学院）
+medrese → メドレセ（イスラーム学院）
+cami ul ezher → アズハル
+husrev → フスレヴ
+suleyman → スレイマン  ※peygamber/Kanuni: スライマーン／スレイマン1世
+tahiri → ターヒリ
+zubeyr → ズベイル
+ceylan → ジェイラン  ※Türkçe kelime olarak ガゼル
+sungur → スングル
+bayram → バイラム  ※dinî bayram: 祭り（イード）
+husnu → ヒュスニュ
+hakki → ハック
+imam i gazali → ガザーリー  ※İmam-ı: イマーム・ガザーリー
+imam i ali → アリー  ※İmam-ı Ali: イマーム・アリー
+omer → ウマル  ※sahabe; Türk şahıs オメル
+hasan → ハサン
+huseyin → フサイン  ※Türk şahıs: ヒュセイン
+ibrahim → イブラーヒーム  ※Türk şahıs: イブラヒム
+firavun → フィルアウン
+isparta → ウスパルタ
+emirdag → エミルダー
+eskisehir → エスキシェヒル
+denizli → デニズリ
+afyon → アフヨン
+nurs → ヌルス
+istanbul → イスタンブル
+ankara → アンカラ
+konya → コンヤ
+anadolu → アナトリア
+sam → ダマスカス
+misir → エジプト
+turk → トルコ人
+hurriyet → 自由  ※Hürriyetin ilanı/devri: 立憲自由（1908年）
+diyanet riyaseti → 宗務庁
+halk partisi → 人民党
+demokrat → 民主党  ※Demokratlar 民主党員たち
+muddeiumumi → 検察官
+beraet → 無罪判決
+mudafaa → 弁明  ※müdafaat 諸弁明（法廷弁論）
+alem i insaniyet → 人類世界
+milliyet → 民族性  ※milliyetçilik/menfî milliyet: 否定的民族主義, müsbet milliyet: 肯定的民族意識
+irkcilik → 人種主義
+unsur → 元素・要素  ※kavmî bağlamda 民族
+hakim → 英明なる御方（ハキーム）  ※Hakîm (hikmet sahibi); Hâkim (hükmeden) ise 統治者・裁定者; mahkeme hâkimi 裁判官; felsefeci "hakîm/hükema" 哲人
+alim → 全知なる御方  ※Alîm; âlim/ülema (şahıs): 学者
+sirr i teklif → 責務を課すこと（タクリーフ）
+hak → 真理・権利・正当  ※bağlama göre; ihkak-ı hak 権利の実現
+vucud → 存在  ※beden manasında 身体
+zevk → 内なる味わい（ザウク）  ※manevî
+mazhar → 顕れの場
+ziya → 光輝  ※nur'dan ayrı
+kesret → 多
+meslek → 道筋  ※velayet mesleği
+desise → 策略  ※şeytanın desisesi
+sevr → サウル（牛）  ※melek/burç/öküz
+nesir → ナスル（鷲）  ※hamele-i arş meleği
+senirkent → セニルケント
+hisset → 吝嗇
+tesanud → 連帯
+nefisperest → ナフスに仕える者
+komite → 秘密組織  ※gizli
+tesettur → ヒジャーブ（身を覆うこと）
+rica → 希望  ※İhtiyarlar Risalesi bölümü
+beddua → 災いあれとの祈願
+sadik → サードゥク  ※şahıs
+kull → 全体（クッル）
+kulli → 普遍なるもの（クッリー）
+cuzi → 個別なるもの（ジュズイー）
+zaruret → やむを得ぬ必要  ※fıkhî
+ihyau ulumid din → 『宗教諸学の再興』
+vekil → 委ねられる御方（ワキール）  ※ni'mel vekil
+sahsiyet i maneviye → 霊的人格  ※Hz. Peygamber
+adil → 公正なる御方（アーディル）  ※ism-i İlahî
+tecerrud → （物質からの）超脱  ※maddeden
+mevcud → 存在し給う御方（マウジュード）  ※isim
+sahsiyet → 人格
+varis → すべてを受け継ぎ給う御方（ワーリス）  ※ism-i İlahî
+seyda → セイダー
+muvaffakiyet → （授けられた）成功
+tasdik → 真実と認めること（タスディーク）  ※tasavvur mukabili
+sohbet → 同伴（ソフバ）のもたらす特質  ※hâssa-i sohbet
+munasebet → 結びつき  ※kelimeler/harfler arası
+dava vekili → 弁護人  ※Risale-i Nur hakkında
+inkilab → 変転
+sam i serif → 貴きダマスカス（シャーム）
+murur u zaman → 時効
+mecmua → 集成  ※Nur mecmuaları
+niyet → 意図（ニーヤ）
+nokta → 『ヌクタ（点）』  ※risale adı
+fazl → 恵み
+gayret → 峻厳さ（ガイラ）  ※İlahî izzet ve gayret
+suret → 様相  ※Onuncu Söz'deki On İki Suret
+ikaz → 警醒  ※Yirmibirinci Söz'ün beş ikazı
+ihya → 生かすこと（生命を与えること）  ※hayat vermek
+asil → 根本（第〜の根本）  ※On İki Asıl başlıkları
+selamet → 健全さ  ※kelâmda
+medar → 根拠  ※Birinci Medar
+muddei → 主張者  ※şirk davacısı
+lillah → リッラー（アッラーのために）
+kafi → すべてを満ち足らわせ給う御方  ※esmâ
+itikad → 信条（イウティカード）  ※ilim mertebesi
+sozler mecmuasi → 『言葉集』
+tedbir → 差配すること  ※fiil-i İlahî
+tavzif → 務めを授けること  ※fiil-i İlahî
+nazar → まなざし（ナザル）
+rehber → 『青年の導き』  ※Gençlik Rehberi
+haber → 述語（ハバル）  ※nahiv
+helal → 合法（ハラール）
+ittihadcilar → 「統一と進歩」派の人々
+tahkik → 究明（タフキーク）  ※iman
+hamza → ハムザ  ※Eski Said'in talebesi
+luzum → 必然の結びつき  ※mantık
+zevki → 味わわれるもの（ザウキー）  ※i'caz
+mersin → メルスィン
+esas → 事件番号  ※numarası
+karar → 判決番号  ※numarası
+takib → 間を置かずに続くこと（タアキーブ）  ※fâ-i takibiye
+tokat → 平手打ち  ※manevî
+manevi evlad → 精神上のわが子
+mebus → 国会議員
+sahib → 持ち主なる御方（サーヒブ）  ※ism-i İlahî
+kanaat i vicdaniye → 良心の心証  ※mahkeme
+cemiyet → 結社
+muddeiumum → 検察官
+tahakkum → 力ずくの支配
+zaif → 弱い（ダイーフ）  ※hadis
+tahir → ターヒル  ※Nur talebesi
+avukat → 弁護士
+fedai → 献身の勇士（フェダーイー）  ※İslâm/Nur fedaileri
+esref edib → エシュレフ・エディプ
+turkculuk → トルコ主義
+mukaddesat → 聖なるもの
+sevr muahedesi → セーヴル条約
+
+## Önceki bağlam (çevrilmeyecek)
+Ben elli-altmış senedir küfr-ü mutlaka karşı imana hizmet etmek ve küfr-ü mutlakın neticesi olan anarşilikten milleti kurtarmak için bütün kuvvetimle iman hizmetindeki ihlasın neticesi olan asayişi muhafaza ile, bir câni yüzünden on masumu zulümden kurtarmak için rahatımı, şerefimi, haysiyetimi hattâ lüzum olsa hayatımı feda etmekle herbir tazyikata, manasız, lüzumsuz şeylere karşı sabır ve tahammül ettim. İşte benim otuz-kırk senedir bu hizmet-i imaniye için, benim hakkımda habbeyi kubbe yapıp bir bardak suda fırtına çıkarıp beni taciz ettikleri halde, sırf hizmet-i imaniyenin bir neticesi olan asayiş için sabır ve tahammül ettim. Bir misali:
+Beş mahkeme huzurunda hiç benim kıyafetime ilişilmediği halde ve mütemadiyen gezdiğim halde ve hattâ İstanbul'da mahkememde yüzyirmi polis bulunduğu halde, aynı kıyafetime ilişmediler ve iki ay İstanbul'da yaya gezdiğim halde mümanaat etmediler ve ilişmeye hiç kimsenin hakkı yok. Çünki hem münzevi hem de câmiye gitmiyor ve çarşıda kalabalık yerlerde gezmiyor, yalnız otomobili ile çıkıyor. İnsanlarla zaruret olmadan konuşmayan.. yalnız teneffüs için dağlar başında ve hâlî yerlerde geziyor. Şimdi ehl-i dünyanın hiçbir hakkı yoktur ki vaziyetime, halime ilişsinler.
+Bir seyahat münasebetiyle ve otomobili içinde İstanbul'a en mühim bir mes'ele-i imaniye için gitmesinden, şimdi İstanbul'un bazı resmî adamları yirmi cihette kanunsuz bir tarzda kanun namına Üstadımızı bir bardak suda fırtına koparmak nev'inden milyonlar fedakâr talebeleri bulunan bir zâta, sinek kanadı kadar bir ehemmiyeti olmayan bir mes'ele için resmî adamları yanına göndermek olan yüz cihette ehemmiyetsiz, manasız ve bir habbeyi yüz kubbe yapmak gibi bu şeye karşı Üstadımız diyor: "Madem iman hizmetinde ihlas-ı etemle, anarşiliği durdurmakla, asayişi muhafaza etmekle sabır ve tahammül gerektir. Ben de bunun için rahatımı, haysiyetimi feda ediyorum. Onları da helâl ediyorum."
+
+## BİRİMLER
+
+@@ 1433
+Üstadımızın bu defa İstanbul'a gitmesi münasebetiyle İstanbul müddeiumumîliğince ifadesinin alınması için yanına gelen iki memura Üstadımız dedi: "Ben daha evvel bu mes'ele için mahkemede ifade vermiştim ve mahkeme tahkikat yapmış, neticede beraet vermiş. Başka diyeceğim yok." diyerek Samsun mahkemesine giden ve İstanbul mahkemesinde okuduğu ifadatını tekrar söyledi. Hem eskiden aldığı birkaç rapor var ki, hastalığı dolayısıyla başını sarmaya mecburdur ve şiddetli nezleden ve hastalıklardan dolayı istirahata ve tebdil-i havaya ihtiyacı vardır. Daimî bir yerde kalması sıhhatine münafîdir. Daha evvel lüzum da olmadığı için, bu raporları göstermeye tenezzül etmiyordu, lüzum görmüyordu.
+
+@@ 1434
+Hizmetinde bulunan Nur Talebeleri
+
+@@ 1435
+Tahirî, Zübeyr, Sungur, Hüsnü, Bayram
+
+@@ 1437
+Üstadımızın Vasiyetnamesi
+
+@@ 1438
+Hem benim şahsımın, hem Risale-i Nur'un şahs-ı manevîsinin sermayesini, kendilerini Risale-i Nur'un hizmetine vakfedenlerin tayinlerine vermek, hususan nafakasını çıkaramıyanlara vermek lâzımdır.
+
+@@ 1439
+Şimdiye kadar birkaç senedir tayinatları verilen Nur talebeleri, haslara malûm olmuş. Ben de yanımda şimdi bulunan kardeşlerimi kendime vâris ve benim vazifemi yapmaya çalışmak lâzım. Tesanüdü de tam muhafaza etsinler.
+
+@@ 1440
+Evet, bu vasiyetnameyi tasdik ediyorum.
+
+== 1441 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+@@ 1442
+Vasiyetnamenin Haşiyesidir
+
+@@ 1443
+Üstadımız âhir ömründe insanların sohbetinden men'edildiği cihetle anladı ki, bu zamanda şahsiyet cihetiyle insanlara zarar verecek haller var. Risale-i Nur'un mesleğindeki a'zamî ihlas için bu hastalık verilmiş. Çünki bu zamanda, şan şeref perdesi altında riyakârlık yer aldığından a'zamî ihlas ile bütün bütün enaniyeti terk lâzımdır. Dostlar uzaktan ruhuma Fatiha okusunlar, manevî dua ve ziyaret etsinler. Kabrimin yanına gelmesinler. Fatiha uzaktan da olsa ruhuma gelir. Risale-i Nur'daki a'zamî ihlas ile bütün bütün terk-i enaniyet için buna bir manevî sebeb hissediyorum. Kendini Risale-i Nur'a vakfetmiş olan yanımda bulunanlardan nöbetle birer adam kabrimin yakınında olup, bu manayı lüzumsuz ziyarete gelenlere bildirsinler.
+
+== 1444 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+@@ 1446
+Menderes'in Konya Nutkuna Dair Açıklaması
+
+@@ 1447
+Başvekil, sözlerinin maksadlı olarak tefsirlere tâbi' tutulduğunu söylüyor. (Hususî muhabirimizden.)
+
+@@ 1448
+Ankara: Başvekil Adnan Menderes Konya'da söylemiş olduğu nutuk dolayısıyla yapılan neşriyat üzerine Zafer Gazetesi'nin sorduğu bir suali şu şekilde cevablandırmıştır:
+
+@@ 1449
+"Konya'da Hükûmet Meydanı'nda büyük bir kütle halinde toplanmış bulunan çok muhterem Konya'lı vatandaşlarıma karşı söylediğim nutkun lâiklik telakkimiz hakkındaki kısmını sû'-i niyet sahibi kalemlerde nasıl tefsire tâbi' tutulduğunu, ben de esefle müşahede ettim. Bunlardan bir kısım sözlerimin kardeşi kardeşe kırdıracak bir mahiyette olduğunu, bir kısmı sağ politikacılara meydan açtığını ve mukaddesatçılık yasağını ortadan kaldırdığını ve netice itibariyle Türk inkılablarının büyük esaslarından birini zedelediğini ifade etmişlerdir.
+
+@@ 1450
+Bütün bu yazılarda dikkatime çarpan cihet, Konya'daki sözlerimin takib olunan maksadlara ve elde edilmek istenilen neticelere göre tahrif edilmiş olmasıdır. Mes'elenin iyice anlaşılması için evvelâ Konya'daki sözlerimi bir kerre daha ve o günkü Anadolu Ajansı'nda neşredildiği gibi tekrar etmek isterim. O gün aynen şöyle demiştim:
+
+@@ 1451
+Şimdi size lâiklik telakkimizden de bahsetmek istiyorum. Lâiklik bir taraftan din ile siyasetin birbirinden ayrılması, diğer taraftan ise vicdan hürriyeti manasına gelir. Din ile siyasetin kat'î surette birbirinden ayrılması esasında en küçük tereddüde dahi tahammülümüz yoktur. Vicdan hürriyeti bahsine gelince: Türk Milleti Müslüman'dır ve Müslüman olarak kalacaktır. Evvelâ kendine ve gelecek nesillere dinini telkin etmesi, onun esasını ve kaidelerini öğretmesi, ebediyen Müslüman kalmasının münakaşa götürmez bir şartıdır. Halbuki mekteblerde din dersi olmayınca evlâdına kendi dinini telkin etmek ve öğretmek isteyen vatandaşlar, bu imkânlardan mahrum edilmiş olurlar. Müslüman çocuğu dinini öğrenmek gibi pek tabiî bir haktan mahrum edilmemek îcab eder. Böyle mahrumiyet ve imkânsızlık, vicdan hürriyetine uygundur denilmez. Bu itibarla orta mekteblerimize din dersleri koymak, yerinde bir tedbir olacaktır.
+
+@@ 1452
+Dinsiz bir cem'iyetin, bir milletin payidar olabileceğine inanmıyoruz. En ileri milletlerin dahi din ile siyaset ve dünya işlerini birbirinden ayırdıktan sonra ne derece dinlerine bağlı kaldıklarını biliyoruz. Bugünkü seviye ile asil milletimize taassub isnadı reva görülemez. Milletimiz dinine sımsıkı bağlı olduğu kadar, umumiyetle dini en temiz duygularla benimsemektedir. İslâmlık, milletimizin vicdanında en musaffa seviyesini bulmuştur. Müslümanlığı ve onun esaslarını, farîzalarını ve kaidelerini kifayetle telkin edip öğretecek öğretmenlerimizin yetiştirilmesine ayrıca gayret sarfedilecektir. Gelecek sene lise derecesinde ilk me'zunlarını verecek olan Konya İmam-Hatib Mektebi'nin ileri seviyede din tahsili veren bir tedris müessesesi haline getirilmesi ve bu müesseselerin benzerlerinin yurtta fazlalaştırılması uygun olacaktır." demiştir.
+
+@@ 1453
+"Konya nutkumun bu kısmını muhterem Türk efkârı karşısında öylece tekrar ettikten sonra, şunu ehemmiyetle tebarüz ettirmek isterim ki: Beyanatım, herhangi bir iltibasa mahal vermeyecek kadar açıktır. Yapılacak tefsirlerde, ileri sürülecek mütalaalarda bu açık metne sadık kalmak esastır. Hiç kimse benim söylediğim sözleri tahrif hakkına sahib olmadığı gibi, hiçbir zaman aklımdan geçmeyen maksadı ve niyetleri bana atfetmeye, kimsenin hakkı olmamak lâzım gelir."
+
+@@ 1454
+(Haşiye): Başvekil'in Konya'daki ehemmiyetli nutku için umum Nur talebeleri ve mektebli masum çocuklar namına bir tebrik yazacaktım. Şimdi kalbime geldi: Risale-i Nur'un serbestiyetine dair müdafaatlarımızın ve ehemmiyetli bir avukatımızın ehl-i ⟦P203⟧ vukufa cevabının arkasında o nutku, Risale-i Nur'un serbestiyetine dair bir sebeb ve sened göstermekle Anadolu'daki Müslümanlar'ı ve Nur'un bütün talebelerini ona bir manevî kuvvet ve duacı yapmak, Ezan-ı Muhammedî'nin ilânı onlara nasıl bir manevî kuvvet hükmüne geçti; bu nutukla Risale-i Nur'un serbestiyeti dahi, ona bir manevî kuvvet hükmüne geçmesi için ona tebrik yerine, dava vekilimizin haklı müdafaasında bir haşiye yaptık. (*)
+
+@@ 1455
+Rehber'in müsaderesine bahaneleri reddeden avukat Mihri'nin müdafaatı gibi, Konya'da Başvekil'in bu nutku da o bahaneleri reddeden bir hakikattır.
+
+@@ 1456
+(*) Bu müdafaa, Eşref Edib'in neşrettiği küçük Tarihçe-i Hayattadır.
+
+== 1458 (tekrar; ÇEVRİLMEYECEK) بِاسْمِه۪ سُبْحَانَهُ 
+   → بِاسْمِهِ سُبْحَانَهُ［あらゆる欠如から超絶し給うアッラーの御名によって］
+
+@@ 1459
+Üstadımız Said Nursî diyor ki:
+
+@@ 1460
+"Madem Isparta benim hakikî bir memleketimdir. Ben ruh u canımla bu hakikî memleketime ve insanlarına hayır kazandırmak istiyorum. Şimdi çok mühim olan hayır da şudur:
+
+@@ 1461
+Afyon nasılki bütün Risale-i Nur Külliyatını iade etmekle âlem-i İslâm ve hattâ âlem-i insaniyette çok büyük bir hayra vesile oldu ve sekiz seneden beri olan hatayı hiçe indirip afvettirdi. Bu mübarek Isparta dahi âlem-i İslâm nazarında Mısır Câmi-ül Ezher'i ve eski Şam-ı Şerif mübarekiyetine mazhar olduğundan, elbette Risale-i Nur'u sahiblerine iade etmekle hasıl olacak çok büyük şeref noktasında Afyon'dan geri kalmayacak. Belki yirmi derece ileri gidecek. Isparta'nın âdil adliyesi, vatanperver demokratı ve dindar halkı bu hayr-ı azîmi memleketlerine kazandırmak ve Afyon'un mazhar olduğu şereften yüz derece ziyade bir şerefi kendilerine temin etmek için, bu mübarek Isparta'nın mahsulü olan Nur Risalelerinin iadesine çalışsınlar. Nasılki Isparta'nın bir meb'usu olan Tahsin Tola, Ankara ve Afyon'un Risale-i Nur iadesinde yüz adam kadar faide verip, bu hayr-ı azîmin yarısını Isparta'lılara kazandırdı."
+
+== 1462 (tekrar; ÇEVRİLMEYECEK) Hizmetinde bulunan
+
+== 1463 (tekrar; ÇEVRİLMEYECEK) Nur Talebeleri
+
+@@ 1465
+Üstadımız izzet-i ilmiyeyi muhafaza için eski zamandan beri en büyük reislere tezellül etmedi. Hem halkların hediyesini kabul etmiyordu. Şimdi ise Üstadımız hem zayıf olduğu halde, ehl-i ilme bir mahzuru olmayan hediyeyi ise hastalıkla alamıyor. Hattâ biz hizmetkârlarından dahi en küçük bir şeyi mukabelesiz yiyemiyor. Yese hasta oluyor. Bu haleti, hiçbir şeye âlet olmayan Risale-i Nur'daki a'zamî ihlasın muhafazası için, bir hastalık suretini aldı. Ve hastalıkla bu kaidesini bozmaktan men'ediliyor itikadındayız. Hattâ Risale-i Nur'un her tarafta neşir ve intişarının büyük bir bayramı münasebetiyle, ehl-i ilme lâzım olan musafaha ve sohbet etmekten ve bu mübarek bayramda da en has talebeleri ve kardeşleriyle musafaha ve sohbetten ve ona bakmaktan da şiddetle sıkılıp, a'zamî ihlasın muhafazası için bir hastalık haleti alarak men'edildiği ona ihtar edildi. Hattâ bizler gördük ki, bu mübarek bayramda şiddetli hastalığı için talebelerine dedi: "Benim kabrimi gayet gizli bir yerde, bir-iki talebemden başka hiç kimse bilmemek lâzım geliyor. Bunu vasiyet ediyorum. Çünki dünyada sohbetten beni men'eden bir hakikat, elbette vefatımdan sonra da o hakikat bu surette beni mecbur ediyor."
+
+@@ 1466
+Biz de Üstadımızdan sorduk:
+
+@@ 1467
+Kabri ziyarete gelenler Fatiha okur, hayır kazanır. Acaba siz ne hikmete binaen kabrinizi ziyaret etmeyi men'ediyorsunuz?
+
+@@ 1468
+Cevaben Üstadımız dedi ki: "Bu dehşetli zamanda, eski zamandaki Firavunların dünyevî şan ü şeref arzusuyla heykeller ve resimler ve mumyalarla nazar-ı beşeri kendilerine çevirmeleri gibi, enaniyet ve benliğin verdiği gafletle, heykeller ve resimler ve gazetelerle nazarları, mana-yı harfîden mana-yı ismîyle tamamen kendilerine çevirtmeleri ve uhrevî istikbalden ziyade dünyevî istikbali hayal edinmiş olmaları ile; eski zamandaki lillah için ziyarete mukabil ehl-i dünya kısmen bu hakikate muhalif olarak mevtanın dünyevî şan ü şerefine ziyade ehemmiyet verir, öyle ziyaret ediyorlar. Ben de Risale-i Nur'daki a'zamî ihlası kırmamak için ve o ihlasın sırrıyla, kabrimi bildirmemeyi vasiyet ediyorum. Hem şarkta, hem garbda, hem kim olursa olsun okudukları Fatihalar o ruha gider.
+
+@@ 1469
+Dünyada beni sohbetten men'eden bir hakikat, elbette vefatımdan sonra da o hakikat bu suretle beni sevab cihetiyle değil, dünya cihetiyle men'etmeye mecbur edecek." dedi.
+
+@@ 1470
+Hizmetinde bulunan Talebeleri
+
+@@ 1472
+[Üstadımızın Afyon Mahkeme Heyetine gönderdiği yazının suretidir]
+
+@@ 1473
+Bugün sizi tebrik ve size teşekkür için Afyon'a geldim. Çoktan beri kitablarımızın zayi' olmaması için ziyade muhafaza ettiğinize teşekkür ederim. Ve şimdi Ankara'ya göndereceğinizden sizi tebrik ederim. On sene evvel hususî olarak birisinin birisine yazdığı ve bazan da benim namımla yazılıp imzam bulunmayan ve neşrolmayan hususî mektublar evvelce mahkemenizce tedkik edilip medar-ı mes'uliyet bir şey bulunmadığından nazar-ı itibara alınmadı. Hem mürur-u zamana uğramış ve neşredilmemiş ve af kanunları görmüş, malûmatım olmamış ve Risale-i Nur kitablarıyla alâkası olmayan mektubları, yeniden nazar-ı dikkate almak, hem ehl-i adaleti hem ehl-i vukufu lüzumsuz meşgul edeceğinden böyle işgal etmemesi ve işimizin te'hire uğramaması için mezkûr hususî mektublarım o mübarek kitablara takılmaması adaletinizden temenni ediyoruz.
+
+@@ 1474
+Bu mübarek adliye iki defa o kitabların beraetle iadesine karar verdiği halde, bazı esbaba binaen mahpus kalmış aynı kitabları bazan tamamını, bazan ele geçirilen kısmını beş mahkemenin iade ettiklerini ve beş emniyet dairesi de sahiblerine teslim ettiklerini size haber veriyoruz. İnşâallah adaletiniz ve hüsn-ü niyetiniz bu defa da iadesine vesile olacak.
+
+== 1475 (tekrar; ÇEVRİLMEYECEK) Hasta
+
+== 1476 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+== 1478 (tekrar; ÇEVRİLMEYECEK) بِاسْمِه۪ سُبْحَانَهُ 
+   → بِاسْمِهِ سُبْحَانَهُ［あらゆる欠如から超絶し給うアッラーの御名によって］
+
+@@ 1479
+Sayın Adnan Menderes!
+
+@@ 1480
+Otuzbeş seneden beri siyaseti terk eden Üstadımız Bedîüzzaman Hazretleri, şimdi Kur'an ve İslâmiyet ve vatan hesabına bütün kuvvetiyle ve talebeleriyle, dersleriyle Demokrat Parti'nin iktidarda kalmasını muhafazaya çalıştığına, biz Demokrat Parti mensubları ve Nur Talebeleri kat'î kanaatimiz gelmiştir.
+
+@@ 1481
+Üstadımızdan, ne için Demokrat Parti'yi muhafazaya çalıştığını sorduk, cevaben:
+
+@@ 1482
+"Eğer Demokrat Parti düşse, ya Halk Partisi veya Millet Partisi iktidara gelecek. Halbuki Halk Partisi, İttihadcıların bozuk kısmının cinayetleri ve hem cumhuriyetin birinci reisinin Sevr Muahedesiyle ve çok siyasî desiselerin icbarıyla, onbeş senede yaptığı icraatının kısm-ı a'zamı tamamıyla eski partiye yüklendiği için, bu asil Türk milleti ihtiyarıyla o partiyi kat'iyyen iktidara getirmeyecek. Çünki Halk Partisi iktidara gelecek olursa, komünist kuvveti aynı partinin altında bu vatana hâkim olacaktır. Halbuki bir Müslüman kat'iyyen komünist olamaz, anarşist olur. Bir Müslüman hiçbir zaman ecnebilerle mukayese edilemez. İşte bunun için hayat-ı içtimaiye ve vatanımıza dehşetli bir tehlike teşkil eden bu partinin iktidara gelmemesi için, Demokrat Parti'yi, Kur'an ve vatan ve İslâmiyet namına muhafazaya çalışıyorum" dedi.
+
+@@ 1483
+"Milletçilere gelince:
+
+@@ 1484
+Eğer bu partide sırf İslâmiyet esas olsa,
+
+@@ 1485
+{(Haşiye): İslâmiyet milleti her şeye kâfidir. Din, dil bir ise, millet de birdir. Din bir ise, yine millet birdir.}
+
+@@ 1486
+Demokrat Parti'ye yardım ettiği gibi, muhalif ve muarız olmayarak, iktidara gelmesine çalışmaz. Eğer bu partide ırkçılık ve Türkçülük fikri esas ise, birden ⟦P207⟧ hakikî Türk olmayan bu vatandaki ekseriyetin ancak onda üçü Türktür, kalan kısmı da başka milletlerle karışmıştır. O zaman Hürriyetin başında olduğu gibi bu asil ve masum Türk milleti aleyhine bir milliyetçilik tarafgirliği meydana gelecek, o vakit hakikî Türkler'i ecnebiler boyunduruğu altına girmeye mecbur edecek. Veya Türkleşmiş sair unsurdan olan ve bu vatanda mevcud ırkçılık ve unsurculuk damarıyla bir ecnebiye istinad ile masum Türk milletini tahakkümleri altına alacaklar. Bu durum ise dehşetli, tehlikeli olduğundan; Kur'an ve vatan ve millet hesabına, dindar ve dine hürmetkâr Demokrat Parti'nin iktidarda kalmasını temin etmeleri için ders veriyorum." dedi.
+
+== 1487 (tekrar; ÇEVRİLMEYECEK) Sayın Adnan Menderes,
+
+@@ 1488
+Bütün gayesi vatan ve milletin selâmeti uğruna çalışan ve ders veren Üstadımız Bedîüzzaman gibi mübarek ve muhterem bir zâtın Demokrat Parti'ye yaptığı yardımı kıskanan Halk Partisi ve Millet Partisi elemanları, iktidar partisi yapıyormuşçasına çeşit çeşit bahane ve eziyet yaparak Üstadımızı Demokrat Parti'den soğutmak için var kuvvetleriyle çalıştıklarına kat'î kanaatımız gelmiş.
+
+@@ 1489
+Sizin gibi "Dinin îcablarını yerine getireceğiz, din bu memleket için hiçbir tehlike teşkil etmez" diyen bir başvekilden; vatan, millet, İslâmiyet adına partimize maddî ve manevî büyük yardımları dokunan bu mübarek Üstadımızın kitablarının ve kendisinin tamamen serbest bırakılarak bir daha rahatsız edilmemesinin teminini saygı ve hürmetlerimizle rica ediyoruz.
+
+@@ 1490
+Demokratlar a'zâlarından Nur talebeleri:
+
+@@ 1491
+Mustafa, Nuri, Nuri, Hamza, Süleyman, Hasan, Seyda, Receb, İbrahim, Faruk, Muzaffer, Tahir, Sadık, Mehmed
+
+@@ 1493
+Demokratlara büyük bir hakikatı ihtar
+
+@@ 1494
+Şimdi Kur'an, İslâmiyet ve bu vatan zararına üç cereyan var:
+
+== 1495 (tekrar; ÇEVRİLMEYECEK) Birincisi:
+   → 第一は、
+
+@@ 1496
+Komünist, dinsizlik cereyanı. Bu cereyan yüzde otuz-kırk adama zarar verebilir.
+
+== 1497 (tekrar; ÇEVRİLMEYECEK) İkincisi:
+   → 第二は、
+
+@@ 1498
+Eskiden beri müstemlekâtların, Türklerle alâkalarını kesmek için, Türkiye dairesinde dinsizliği neşretmek için; ifsad komitesi namında bir komite. Bu da yüzde on-yirmi adamı bozabilir.
+
+== 1499 (tekrar; ÇEVRİLMEYECEK) Üçüncüsü:
+   → 第三は、
+
+@@ 1500
+Garplılaşmak ve Hristiyanlara benzemek ve bir nevi Purutluk mezhebini İslâmlar içinde yerleştirmeye çalışan ve dinde hissesi olmayan bir kısım siyasîler heyetidir. Bu cereyan yüzde belki binde birisini, Kur'an ve İslâmiyet aleyhine çevirebilir.
+
+@@ 1501
+Biz Kur'an hizmetkârları ve Nurcular, evvelki iki cereyana karşı daima Kur'an hakikatlerini muhafazaya çalışmışız. Mümkün olduğu kadar dünyaya ve siyasete bakmamaya mesleğimiz bizi mecbur ediyormuş. Şimdi mecburiyetle bakmaya lüzum oldu. Gördük ki:
+
+@@ 1502
+Demokratlar, evvelki iki müdhiş cereyana karşı bize (Nurculara) yardımcı hükmünde olabilirler. Hem onların dindar kısmı daima o iki dehşetli cereyana mesleklerince muarızdırlar. Yalnız dinde hissesi az olan bir kısım garblılaşmak ve garblılara tam benzemek mesleğini takib edenler ise, üçüncü cereyana bir yardım ediyorlar. Madem o cereyanın yüzde ancak birisini belki binden birisini Purutlar ve Hristiyan gibi yapmaya çevirebilirler. Çünki İngiliz ikiyüz sene zarfında tahakküm ettiği ikiyüz milyon İslâm'dan ikiyüz adamı Purutluğa çevirememiş ve çeviremez.
+
+@@ 1503
+Hem hiçbir tarihte bir İslâm, Hristiyan olduğunu ve kanaatle başka bir dini İslâmiyete tercih etmiş olduğu işitilmediğinden, iktidar partisinde bulunan az bir kısım, dinin zararına siyaset namıyla üçüncü cereyana yardım etse de; madem o Demokrat Partisi, meslek itibariyle öteki iki cereyan-ı azîmenin durmasında ve def'etmesinde mecburî vazifeleri olmasından, bu vatana ve İslâmiyete büyük bir faidesi dokunabilir.
+
+@@ 1504
+Bu cihetten biz, Demokratları iktidar yerinde muhafaza etmeye Kur'an menfaatına kendimizi mecbur biliyoruz. Onlardan hayır beklemek değil; belki dehşetli, baştaki iki cereyana siyasetlerince muârız oldukları için; onların az bir kısmı dine verdikleri zararı, vücudun ⟦P209⟧ parçalanmasına bedel, yalnız bir parmağı kesmek gibi pek cüz'î bir zararla pek küllî bir zarardan kurtulmamıza sebeb oluyorlar bildiğimizden, o iktidar partisinin lehinde ehl-i dini yardıma davet ediyoruz. Ve dinde lâübali kısmını dahi cidden ikaz edip "Aman çabuk hakikat-ı İslâmiyeye yapışınız" ihtar ediyoruz ki; vatan ve millet ve onların hayatı ve saadeti, hakaik-i Kur'aniyeye dayanmak ve bütün âlem-i İslâmı arkasında ihtiyat kuvveti yapmak ve uhuvvet-i İslâmiye ile dörtyüz milyon kardeşi bulmak ve Amerika gibi din lehinde ciddî çalışan muazzam bir devleti kendine hakikî dost yapmak, iman ve İslâmiyet'le olabilir.
+
+@@ 1505
+Biz bütün Nurcular ve Kur'an hizmetkârları, onlara hem haber veriyoruz, hem İslâmiyet'e hizmette muvaffakıyetlerine dua ediyoruz, hem de rica ediyoruz ki: Bu memleketin bir ehemmiyetli mahsulü ve vatanda ve şimdi âlem-i İslâmda pek büyük faidesi ve hizmeti bulunan Risale-i Nur'u, müsaderelerden kurtarıp neşrine hizmet etsinler. Bu vatandaki dindarları kendine taraftar etsinler ve selâmeti bulsunlar.
+
+== 1506 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+@@ 1508
+Medar-ı ibret ve hayret ve şükrandır ki:
+
+@@ 1509
+Yirmidokuz senedir, elli seneden beri benimle muarız gizli düşman komiteler bütün desiseleriyle aleyhimde adliyeyi, hükûmeti sevketmeye çalışırken ve her desiseye baş vururken.. yüzotuz kitabımı, binler mektublarımı tedkik ve taharri için adliyenin nazarını celbetmiş. O adliyeler beşi kat'î beraet ve umum kitabları suç yok diye iadeye karar vermeleri ve geçen Malatya hâdisesi münasebetiyle yine gizli düşmanlarımız hükûmetin ve adliyenin nazar-ı dikkatini bizlere çevirmeye çalıştıkları halde, yirmiüç mahkeme demişler ki: "Suç bulamıyoruz".
+
+@@ 1510
+{(Haşiye): Denizli'de bütün Risale-i Nur eczaları iade edilmesi ve İstanbul'da ve Ankara'da ele geçen bütün risaleleri iade etmeleri ve Tarsus-Mersin'de ellerine geçen umum risaleleri iade etmeleri ve dört ay Ankara bütün risaleleri tedkik ile iadesine ve beraetine karar vermeleri ve o beraet ve iadeyi Temyiz dört defa tasdik etmesi ve en ziyade uğraşan Afyon, dört sene sonra iki defa beraet ve iadesine karar vermesi gösteriyor ki; adliyeler tamamıyla hakikî adaletle iş görmüşler ki, yeni şeylerin ehemmiyeti kalmıyor.}
+
+@@ 1511
+Acaba benim gibi dünya ehli ile münasebeti pek az ve Risale-i Nur gibi hakikatı hiçbir şeye feda etmeyen, ⟦P210⟧ yüzotuz kitabında bu kadar aleyhimizde bahane arayanlar varken hiçbir suç bulunmaması ve yalnız Eskişehir'in bir tek mes'ele olan tesettürden başka o da cevab verildikten sonra kanaat-ı vicdaniyeye çevrilmesi.. halbuki, Nur talebeleri gibi takvaya tarafdar olanlardan bir tek adamın on mektubunda on günde onu mes'ul edecek bazı maddeler bulunur. Bu kadar hadsiz bir derecede kesretli bir şeyde medar-ı mes'uliyet adliyeler gösterememesi iki şeyden hâlî değil:
+
+@@ 1512
+Ya kat'iyyen bir inayet ve hıfz-ı İlahiyedir ki, bu cihette merhametini, rahîmiyetini Nur talebeleri, Kur'an hizmetkârları hakkında gösteriyor ki; bize temas eden bütün adliyeleri böyle hârika bir adalete ve hiçbir cihette haksızlık yapmamaya ve böyle aleyhimizde binler esbab varken o hakikat-ı kudsiye-i Kur'aniyenin bir hizmetine yardım etmişler. Biz de bütün ruh u canımızla onlara teşekkür ederiz.
+
+@@ 1513
+Eski zaman adliyelerinin önünde padişahlar, fukaralarla diz çöküp muhakeme olması ve Hazret-i Ömer (R.A.) adaleti zamanında âdi bir Hristiyanla; Hazret-i Ali (R.A.), âdi bir Yahudi ile muhakeme olması ile gösterilen, adliyedeki haktan başka hiçbir şeye âlet olmadığını gösteren adliyelik adaletinin bu sırr-ı azîmine bizimle alâkadar olan bu adliyeler -bize temas eden cihette- mazhar olmuşlar. Onun içindir ki, yirmisekiz senedir bu kadar işkenceler, hapisler, tazyikatlar gördüğüm halde, hiçbir adliye adamlarına, bu sırr-ı azîme binaen değil küsmek ve beddua, bilakis kalben bir minnetdarlık, bir nevi teşekkür, bir tebrik var.
+
+== 1514 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+== 1516 (tekrar; ÇEVRİLMEYECEK) بِاسْمِه۪ سُبْحَانَهُ وَاِنْ مِنْ شَيْءٍ اِلَّا يُسَبِّحُ بِحَمْدِه۪ 
+   → بِاسْمِهِ سُبْحَانَهُ وَاِنْ مِنْ شَيْءٍ اِلَّا يُسَبِّحُ بِحَمْدِه۪［あらゆる欠如から超絶し給うアッラーの御名によって。「称讃をもってかれを讃美しないものは、何一つとしてな…
+
+== 1517 (tekrar; ÇEVRİLMEYECEK) اَلسَّلَامُ عَلَيْكُمْ وَ رَحْمَةُ اللّٰهِ وَ بَرَكَاتُهُ اَبَدًا دَائِمًا 
+   → اَلسَّلَامُ عَلَيْكُمْ وَ رَحْمَةُ اللّٰهِ وَ بَرَكَاتُهُ اَبَدًا دَائِمًا［あなたがたの上に、平安と、アッラーの慈悲と、その祝福とが、永遠に、絶えることなくあらんこと…
+
+== 1518 (tekrar; ÇEVRİLMEYECEK) Aziz, sıddık, vefadar, fedakâr kardeşlerim!
+
+== 1519 (tekrar; ÇEVRİLMEYECEK) Evvelen:
+   → 第一に、
+
+@@ 1520
+Bütün ruh u canımla fevkalâde nuranî hizmet-i imaniyenizi tebrik ederim.
+
+== 1521 (tekrar; ÇEVRİLMEYECEK) Sâniyen:
+   → 第二に、
+
+@@ 1522
+Ankara'da dindar Ahrarların kongresinde beni Diyanet Riyaseti dairesinde bir vazife ile tavzif etmeyi hararetle istemelerine ve Medreset-üz Zehra'nın Nur talebelerini, bu mes'elede bana kabul ettirmekte vasıta yapmalarına karşı derim: O toplantıda bu teklifi yapan meb'uslara ve dindar arkadaşlarına çok teşekkür ve çok selâm ve muvaffakıyetlerine çok dua ederiz. Fakat ben ziyade zaîf ve şiddetli hasta ve ihtiyar ve kabir kapısında ve perişan olduğumdan, o kudsî vazifeyi yapmaya iktidarım olmamasından benim yerimde Risale-i Nur'un şahs-ı manevîsi, benim bedelime Nur şakirdlerinin has ve hâlis ve İslâmiyet'in hakikî fedakârlarının şahsiyet-i maneviyesi, o kudsî vazifeyi şimdiye kadar gayr-ı resmî perde altında yaptıkları gibi, inşâallah resmî bir surette dahi yapabilecekler. Onlara havale ederiz.
+
+== 1523 (tekrar; ÇEVRİLMEYECEK) اَلْبَاقِى هُوَ الْبَاقِى 
+   → اَلْبَاق۪ى هُوَ الْبَاق۪ى［永続なる御方、ただかれのみが永続し給う］
+
+== 1524 (tekrar; ÇEVRİLMEYECEK) Duanıza muhtaç kardeşiniz
+   → あなた方の祈願を必要とする兄弟
+
+== 1525 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+== 1527 (tekrar; ÇEVRİLMEYECEK) بِاسْمِه۪ سُبْحَانَهُ 
+   → بِاسْمِهِ سُبْحَانَهُ［あらゆる欠如から超絶し給うアッラーの御名によって］
+
+@@ 1528
+[İmanın dünyada dahi bir nevi Cennet lezzetini benim hayatımda temin ettiğine dair:]
+
+@@ 1529
+Ben dokuz yaşından beri şefkatli vâlidemi görmediğimden sohbetinde bulunamadım. O hürmetli muhabbetten mahrum kaldığım ve üç hemşiremi de onbeş yaşımdan sonra göremediğim, Allah rahmet ⟦P212⟧ etsin vâlidemle beraber berzah âlemlerine gittikleri için dünyanın çok zevkli, lezzetli olan uhuvvetkârane sohbetlerinden, merhamet ve hürmetten mahrum kaldığımdan ve üç kardeşimden iki kardeşimi elli seneden beri görmediğimden (Allah onlara rahmet etsin) öyle kıymetdar, dindar, âlim iki kardeşimin sohbetinden, hürmetkârane muhabbet, merhametkârane şefkatteki sürurdan mahrum kaldığımdan bu dünyada Risale-i Nur'un imanda Cennet çekirdeği bulunduğunu gösterdiği gibi, bugün dört fedakâr hizmetimde bulunan manevî evlâdlarımla bir seyahat ettiğim zaman, imandaki Cennet çekirdeğinin bir zerreciği kat'iyyen ruhuma ihtar edildi.
+
+@@ 1530
+Ömrümde mücerred kaldığımdan dünyada çocuklarım olmamasından, çocuklara karşı şefkatkârane zevklerinden, memnuniyetlerinden de mahrum kaldığım ile beraber bu noksaniyeti hissetmiyordum. Bugün bu dört yarama mukabil, Cenab-ı Hak gayet zevkli bir manayı ihsan etti. Üç cihetle tedavi etti.
+
+== 1531 (tekrar; ÇEVRİLMEYECEK) Birincisi:
+   → 第一は、
+
+@@ 1532
+Risale-i Nur'da beyan edilen hadîs-i şerifteki ⟦A1: عَلَيْكُمْ بِد۪ينِ الْعَجَائِزِ⟧ [Meali: İmam-i Gazâli, İhyâu Ulûmid-Dîn, 3:75.] sırrıyla, ihtiyar kadınların Risale-i Nur cihetinde hârika istifadeleri ve zevk-i ruhanîleri merhume vâlidemin merhametkârane hususî şefkatinden gelen lezzete mukabil küllî ve umumî bir surette binler vâlideleri rahmet-i İlahiye bana ihsan ettiği gibi, üç merhume hemşirelerimin şefkatkârane, kardeşane sevinç ve sürurlarına bedel, yüzbinler genç hanımları bana hemşire nev'inde Risale-i Nur cihetiyle verip duaları ile ve Nurlarla alâkadarlıkları ile hemşirelerim yüzünden kaybettiğim üç faide yerine binler faide-i manevî ve sürur-u ruhî ihsan etmiş. Bu ikinci kısmın hakikat olduğuna çok delil ve emareleri var, kardeşlerim biliyorlar.
+
+@@ 1533
+Hem merhum kardeşimin vefatıyla fedakârane dünyadaki maddî, manevî muavenetlerinden ve muhabbet ve şefkatlerinden mahrumiyetime bedel, rahmet-i İlahiye o hususî iki-üç kardeş yerine yüzbinler hakikî kardeş gibi hakikî şefkat, muavenet ve yardım eden, hattâ değil yalnız dünya hayatını belki hayat-ı uhreviye sermayesini de Risale-i Nur'un hizmetinde bana yardım etmek için fedai kardeşleri ihsan etmiş.
+
+@@ 1534
+Dünyada evlâdlarım olmadığından gayet zevkli olan çocuklara şefkat meziyetinden mahrumiyetime bedel, bir-iki çocuk şefkatine bedel yüzbinlerle masumları ki, ileride Risale-i Nur'la beslenmeleri cihetiyle, bu hususî, cüz'î üç şefkatkârane vaziyeti yüzbinlere çevirdi. Buna dair çok emareleri var. Hattâ bana hizmet edenler ⟦P213⟧ biliyorlar ki, peder ve vâlidesinden çok ziyade bir şefkat, bir hürmet, bir bağlılık masum çocukların bana karşı Bolvadin'de ve Emirdağı'ndaki ekser yollarda göstermeleri; bu cüz'î, şahsî, hususî zevki, lezzeti, şefkatkârane hürmeti binler küllî ve umumî bir surete çevirdiğine çok misalleri var.
+
+@@ 1535
+Mübarek bir kısım zîruhlarda hiss-i kabl-el vuku' olduğu gibi, masum çocukların bir hiss-i kabl-el vuku' ile Risale-i Nur'un onlara dünyevî, uhrevî bir babalıkla terbiye ve muhafaza etmesini ruhları hissetmiş ki, Nur'un hizmetkârına babalarından ve vâlidelerinden daha şiddetli bir hürmet gösteriyorlar. Hattâ benim hiç görmediğim, tanımadığım üç yaşındaki bir kız çocuğu yalın ayak dikenlere basarak, koşarak geldi. Hattâ pekçok dostlarım Bolvadin'de bulunduğu için otomobil ile çok hızlı gittiğimiz halde kurtulamıyoruz. Hattâ her yerde hiç beni işitip görmedikleri halde, peder ve vâlidesine gösterdikleri alâkayı göstermeleri benim hakkımda; nefsim, hevesim cismanî cihetinde dahi imanda bir Cennet çekirdeği var olduğunu gördüm.
+
+== 1536 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+== 1538 (tekrar; ÇEVRİLMEYECEK) بِاسْمِه۪ سُبْحَانَهُ 
+   → بِاسْمِهِ سُبْحَانَهُ［あらゆる欠如から超絶し給うアッラーの御名によって］
+
+@@ 1539
+Üstadımızı ziyarete gelip de görüşemiyenlerin ve biz görüştürmeden gidenlerin hatırları kırılmamak için Üstadımızın gizli hârika bir ahval-i ruhiyesini beyan etmeye mecbur olduk. Hattâ bugün bir parça dikkatsizlik ettiğimizden, gayet çok muhtaç olduğu hizmetimize nihayet vermek niyet ettiği halde, şimdiki yazacağımız şey hatırına geldi; bizi de afvetti, helâl etti. İşte hakikat budur:
+
+@@ 1540
+Biz de kat'iyyen anladık ki: Üstadımız ekser hayatını tecerrüdle geçirdiği gibi, bütün hayatında hediyeleri kabul etmemek ve mukabilsiz hediyeler onu hasta etmek gibi, şimdi hürmet ve dostluk cihetiyle onunla görüşmek ona gayet ağır geliyor. Hattâ mükerreren biz de anladık: Musafaha etmek, elini öpmek, kendine tokat vurmak gibi ruhen müteessir oluyor. Ve ona bakmaktan, dikkat etmekten de şiddetle müteessir oluyor. Hattâ hizmetinde biz bulunduğumuz halde, zaruret olmadan bakamıyoruz. Bunun sırr ve hikmetini kat'iyyen anladık ki:
+
+@@ 1541
+Risale-i Nur'un esas mesleği hakikî ihlas olmak cihetiyle şimdiki tezahür, sohbet etmek, fazla hürmet etmek; bu enaniyet zamanında bir nefisperestlik, riyakârlık, tasannu' alâmeti olmak cihetiyle ona şiddetle dokunuyor. Çünki der: "Benimle görüşmek isteyen, eğer âhiret için, Risale-i Nur için ise; Risale-i Nur bana kat'iyyen ihtiyaç bırakmamış. Milyonlar nüshası her birisi on Said kadar faide veriyor. Eğer dünya cihetiyle ve dünyaya ait işler için görüşmek ise: O, dünyayı şiddetle terkettiği için, dünyaya dair şeyleri malayani, vakti zayi' etmek olduğu için cidden sıkılır. Eğer Risale-i Nur'un hizmetine, intişarına ait olsa; bana hizmet eden hakikî fedakâr talebelerim ve manevî evlâdlarım ve kardeşlerim benim bedelime görüşmeleri kâfi, bana hiç ihtiyaç yok. Uzun yerlerden uzak memleketlerden gelenlerle beraber başka kardeşlerimizin de hatırları kırılmasın. Çünki, on seneden beridir her sabah okuduğu ve başkaları onu tevkil ettiği evrad okumasında sevabı bağışladığı vakit der ki:
+
+@@ 1542
+"Yâ Rabbi! Benimle görüşmek için gelip görüşmeden dönenlerin defter-i a'maline de yazılsın." diye ruhlarına hediye ediyor. Üstadımızın bu halini kardeşlerimize beyan ediyoruz.
+
+== 1543 (tekrar; ÇEVRİLMEYECEK) اَلْبَاقِى هُوَ الْبَاقِى 
+   → اَلْبَاق۪ى هُوَ الْبَاق۪ى［永続なる御方、ただかれのみが永続し給う］
+
+== 1544 (tekrar; ÇEVRİLMEYECEK) Hizmetinde bulunan
+
+== 1545 (tekrar; ÇEVRİLMEYECEK) Nur Talebeleri
+
+@@ 1547
+[İleri Gazetesi'nin 13 Nisan 1957 tarihli nüshasından alınmıştır]
+
+@@ 1548
+Üstad Bedîüzzaman'ın uğurlu elleriyle yeni bir câmiin temeli atıldı.
+
+@@ 1549
+Üstad Bedîüzzaman Said Nursî "3. Eğitim Tümeni" câmiine harç koydu. (Isparta hususî muhabirimiz bildiriyor.)
+
+@@ 1550
+Isparta'nın geçen yıllarda teşekkül etmiş bulunan Üçüncü Eğitim Tümeni için yaptırılmasına karar verilen câmiin temeli, tertib edilen muazzam bir merasimle atılmış ve bu törene Isparta'da bulunan Risale-i Nur müellifi Üstad Bedîüzzaman Said Nursî Hazretleri de davet olunmuşlardır. Büyük bir alâka ile karşılanan Üstad, törenden sonra uğurlu elleriyle temele ilk harcı koymuşlar ve dualarda bulunmuşlardır.
+
+@@ 1552
+Hüseyin Avni ve Tahsin Tola ile bir hasbihaldir
+
+@@ 1553
+Biz Nur şakirdleri Üstadımızın hizmetinde ve mesleğinde bulunduğumuzdan, siyasetlerle alâkamız yoktur. Fakat Demokratlar Nurların neşrine müsaadekâr olmaları ve eskiden beri Nur'un men'ine dair zulümleri yapmadıklarından, Demokratın hatırı için seçimlerle alâkadar olduk. Evvelki defa gibi bu defa da Nurcuların epey faidesi, Demokrat lehine oldu. Üstadımıza ve Nurlara en ziyade faidesi dokunan eski Adliye Vekili Hüseyin Avni ve Senirkent meb'usu Tahsin Tola herkesten ziyade kazanmaları lâzım iken kazanmamaları bizi çok müteessir etti diye Üstadımıza söyledik. Bize dedi ki:
+
+@@ 1554
+"Müteessir olmayınız. Ben de sizinle beraber olarak onları tebrik etmeliyiz. Çünki iki sene zarfında elli sene kadar hükûmete, vatana, millete, dine, asayişe hizmet ettiklerine delil-i kat'î, kerametkârane Üstadımızın ona müracaatı olmadan Rehber'in kurtulmasını arzu ettiği aynı dakikada müsadere edilen ikiyüz Rehber'in bize iadesine emir vermesiyle ikiyüz bin adam Rehber'den istifade etmesiyle ona duacı olması; ve Tahsin Tola'nın ehemmiyetli çalışmasıyla Sözler mecmuası resmen Ankara'da tab'edilmesiyle hem asayişe, hem Demokrata, hem bu vatan ve millete yüz sene meb'usluk etmek kadar faidesi oldu. Şimdi bu kadar manevî, hakikî, hususan bâki ve uhrevî kâr onlara yeter. Bir-iki sene memuriyet ve meb'usluğa çalışmakla o bâki elmas gibi hizmetlerini, kırılacak fâni şişeye âlet yapmamak gerektir. Onun için ben onları tebrik ediyorum. Siz de onları tebrik ediniz, dua ediniz. Hattâ ben Tahsin Tola'nın tekrar meb'us olmasını istedim, tâ Nurlara hizmet etsin; fakat onun evvelki hizmeti kâfi geliyor. Kapıyı açmış, daha ihtiyaç kalmadı."
+
+@@ 1555
+Nur Talebelerinden
+
+@@ 1556
+Mehmed Kaya, Hüsrev, Tahirî, Sungur, Zübeyr, Ceylan, Bayram
+
+@@ 1557
+(Haşiye): Üstadımız dedi ki: Dünya cihetiyle meb'us olmadığından, ayda bir mikdar banknot kaybetti. Şimdi onun hizmetiyle Sözler mecmuasının neşriyle milyonlar adamlar içinde yalnız benim hisseme mukabil bir şey lâzım olsaydı; ben -elli bin lira kadar bana faide oldu- eğer param olsa idi, böyle azîm bir yekûn ona verecektim. Şimdi bu hakikatı nazar-ı dikkate almak lâzım gelirken tekrar meb'us olsaydı, bu hakikat nazara alınmayacaktı. Onun için bazı dinsiz zalimlerin parmağıyla kazanmadığından müteessir olmasın.
+
+== 1559 (tekrar; ÇEVRİLMEYECEK) بِاسْمِه۪ سُبْحَانَهُ 
+   → بِاسْمِهِ سُبْحَانَهُ［あらゆる欠如から超絶し給うアッラーの御名によって］
+
+@@ 1560
+Vasiyetnamenin Bir Zeyli
+
+@@ 1561
+Eşref Edib'in neşrettiği Tarihçe-i Hayatın otuzuncu sahifesindeki Said'in hususiyetlerinden altı nümunesinden yedinci nümunesi ki, mukabelesiz hediyeyi ömründe kabul etmemek, kanaat ve iktisada istinaden, şiddet-i fakrıyla beraber altmış-yetmiş sene evvelki kendi talebelerinin tayinatını da kendisi verdiği acib vaziyetin şimdiki bir misali ve bir sırrı kaç senedir anlaşıldı diye vasiyetnamenin âhirinde bunu yazmanın zamanı geldi.
+
+## Sonraki bağlam (çevrilmeyecek)
+Evet şiddet-i fakr u istiğna ile hediye almamakla beraber Cenab-ı Hakk'a hadsiz şükür olsun ki, yasak olmayan daktilo makinesi ile intişar eden Risale-i Nur'un verdiği sermaye ile şimdi manevî Medreset-üz Zehra'nın dört-beş vilayetinde hayatını Risale-i Nur'a vakfeden ve nafakasına çalışmaya zaman b
+Medar-ı hayrettir ki, o eski zamanda Evkaf'tan beş talebenin tayinatını Van'da Eski Said kabul etmiş. O az para ile bazan talebesi yirmiye, otuza, altmışa kadar çıktığı halde kendi talebelerinin tayinatını kendisi veriyordu. O kanaat ve iktisadın bereketiyle ve kendi beş-altı mavzer tüfeğini satmakl

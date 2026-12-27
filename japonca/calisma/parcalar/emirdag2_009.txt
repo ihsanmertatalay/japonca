@@ -1,0 +1,473 @@
+# PARÇA emirdag2_009 — Emirdağ Lâhikası 2 (sayfa 132–146)
+
+## Terimler (bu parçada geçenler; bağlayıcı)
+vahdaniyet → 唯一性
+adl → 公正（アドル）
+kemal → 完全性  ※kemal-i intizam: 完全なる秩序; kemalât: 諸々の完成・完全性
+hikmet → 叡智  ※felsefe/tabiî ilim manasında 哲学・学問; "hikmet-i beşeriye" 人間の哲学
+ihsan → 恵与  ※tasavvuf bağlamında 善美（イフサーン）
+sefkat → 慈愛
+merhamet → 憐れみ
+kader i ilahi → アッラーの定命
+kader → 定命（カダル）
+kaza → 定めの執行（カダー）  ※"kaza ve kader" 定めの執行と定命; yargı/kazâ-i maaş gibi başka manaya dikkat
+kuran i hakim → 英知に満ちたクルアーン
+kur an i mu ciz → 奇跡の語りなるクルアーン  ※Kur'an-ı Mu'ciz-ül Beyan
+i caz → 奇跡性（イウジャーズ）  ※i'caz 模倣を許さぬ奇跡性; îcaz (kısalık) ise 簡潔さ
+mucize → 奇跡  ※mu'cizat 諸奇跡
+ayet i kerime → 尊き御言葉（アーヤ）
+ayet → 御言葉（アーヤ）  ※Kur'an âyeti; kevnî delil manasında 徴; sayı verirken 節
+sure → 章  ※sure adı §7
+ilham → 霊感（イルハーム）
+tefsir → 解釈（タフスィール）  ※eser için 注釈書
+sahs i manevi → 精神的共同人格  ※bir şahıs hakkında 霊的人格
+namaz → 礼拝
+leyle i kadir → 御稜威の夜（ライラトゥル・カドル）
+tovbe → 悔悟（タウバ）
+sena → 賛辞
+fikir → 思索・考え
+tefekkur → 省察（タファックル）
+sukur → 感謝
+iman i billah → アッラーへの信仰
+iman → 信仰（イーマーン）  ※parantez yalnız ilk geçişte
+hakaik i imaniye → 信仰の諸真理
+hakaik i kuraniye → クルアーンの諸真理
+hakikat → 真理  ※bir şeyin iç yüzü manasında 真実相・実相
+hakaik → 諸真理
+tevhid → 唯一性の信仰（タウヒード）
+kufur → 不信仰
+munafik → 偽信者
+dalalet → 迷誤
+hidayet → 導き
+gaflet → 無自覚（ガフラ）  ※アッラーを忘れた状態
+sefahet → 放蕩
+dinsiz → 無宗教の  ※dinsizlik 無宗教
+irtidad → 背教  ※mürted 背教者
+hasir → 復活（ハシュル）  ※haşr-i cismanî 肉体の復活, haşr-i a'zam 最大の復活
+kiyamet → 終末（キヤーマ）  ※kıyamet günü 復活の日
+mahkeme i kubra → 最大の法廷
+hesab → 清算  ※âhiret hesabı
+kabir → 墓
+ahiret → 来世
+hayat i bakiye → 永続する生
+hayat i dunyeviye → 現世の生
+melaike → 天使
+cin → ジン
+seytan → シャイターン
+ecnebi → 外国の
+dunya → 現世  ※yerküre/âlem manasında 世界
+fani → はかない・滅びゆく
+ebedi → 永遠の
+imkan → 可能性（イムカーン）  ※kelâm; mümkinat 可能的存在
+kainat → 万有  ※bağlama göre 宇宙
+alem → 世界
+nizam → 秩序
+tabiiyyun → 自然主義者
+maddiyyun → 唯物論者
+yakin → 確信  ※mekân/zaman yakınlığına dikkat
+nefis → ナフス（自我）  ※bölümde ilk geçişten sonra ナフス; "nefsinde/nefs-i emirde" gibi deyimlere dikkat
+kalb → 心  ※organ ise 心臓
+ruh → 魂  ※霊魂; "Ruh-ul Kudüs" 聖なる霊
+akil → 理性
+vicdan → 良心
+mahiyet → 本質
+istidad → 素質
+fitrat → 天性（フィトラ）  ※yaratılış manasında 創造
+acz → 無力  ※âciz 無力なる
+fakr → 貧しさ（欠乏）
+zaaf → 弱さ
+ihlas → 至誠（イフラース）
+muhabbet → 愛
+sabir → 忍耐
+kanaat → 足るを知ること  ※kanaat-ı kat'iye ise 確信
+gunah → 罪
+nev i beser → 人類
+ehl i iman → 信仰の徒
+ehl i ilim → 学識者
+ehl i vukuf → 鑑定委員会  ※mahkeme bilirkişisi
+ehl i insaf → 公正な人々
+alem i islam → イスラーム世界
+risale i nur → 『リサーレイ・ヌール』  ※kitap külliyatı; 『』ile
+nur risale → 『ヌール』の諸論考
+nurcu → ヌールジュ（ヌールの学徒）  ※Nurculuk ヌールジュ運動, 用法に注意
+nur talebe → ヌールの学徒
+risale → 論考
+risaleler → 諸論考
+kulliyat → 全集
+bediuzzaman → ベディウッザマン  ※(時代の比類なき人)
+said nursi → サイード・ヌルスィー
+said → サイード
+ustad → 師  ※hitapta わが師よ／師; Üstadımız われらの師
+soz → 言葉  ※Yirminci Söz: 第二十の言葉
+mektub → 書簡  ※Yirminci Mektub: 第二十の書簡; sıradan mektup: 手紙
+zerre → 微粒子
+genclik rehberi → 『青年の導き』
+hutbe i samiye → 『ダマスカスの説教』
+sunuhat → 『閃き』
+lemaat → 『閃耀（レメアート）』
+hizmet → 奉仕
+medrese → メドレセ（イスラーム学院）
+tekke → 修道場（テッケ）
+suleyman → スレイマン  ※peygamber/Kanuni: スライマーン／スレイマン1世
+ceylan → ジェイラン  ※Türkçe kelime olarak ガゼル
+sungur → スングル
+bayram → バイラム  ※dinî bayram: 祭り（イード）
+husnu → ヒュスニュ
+galib → ガーリプ
+hakki → ハック
+osman → ウスマーン  ※sahabe; Türk şahıs オスマン
+isparta → ウスパルタ
+eskisehir → エスキシェヒル
+denizli → デニズリ
+afyon → アフヨン
+istanbul → イスタンブル
+ankara → アンカラ
+sam → ダマスカス
+cami i emevi → ウマイヤ・モスク
+bagdad → バグダード
+misir → エジプト
+avrupa → ヨーロッパ
+turk → トルコ人
+harb i umumi → 世界大戦  ※Birinci: 第一次世界大戦
+hurriyet → 自由  ※Hürriyetin ilanı/devri: 立憲自由（1908年）
+istibdad → 専制
+diyanet riyaseti → 宗務庁
+mahkeme i temyiz → 破毀院
+demokrat → 民主党  ※Demokratlar 民主党員たち
+beraet → 無罪判決
+tecrid i mutlak → 完全な隔離
+medeniyet → 文明
+unsur → 元素・要素  ※kavmî bağlamda 民族
+ruy i zemin → 地表
+hayvanat → 動物
+esir maddesi → エーテル  ※savaş bağlamında 捕虜
+hakim → 英明なる御方（ハキーム）  ※Hakîm (hikmet sahibi); Hâkim (hükmeden) ise 統治者・裁定者; mahkeme hâkimi 裁判官; felsefeci "hakîm/hükema" 哲人
+alim → 全知なる御方  ※Alîm; âlim/ülema (şahıs): 学者
+kadir → 全能なる御方  ※Kadîr; Leyle-i Kadir ayrıdır
+taklid → 模倣
+hak → 真理・権利・正当  ※bağlama göre; ihkak-ı hak 権利の実現
+batil → 虚偽・偽り
+vucud → 存在  ※beden manasında 身体
+maruf → 知られ給う御方（マアルーフ）  ※esma
+mazhar → 顕れの場
+ziya → 光輝  ※nur'dan ayrı
+meslek → 道筋  ※velayet mesleği
+fitne → 騒乱（フィトナ）  ※sahabe devri
+mucahede → 奮闘（ムジャーハダ）
+teveccuh u nas → 人々の注目と好意
+dustur → 規範
+fazilet → 徳
+iseviler → イーサーの教えに従う人々（キリスト教徒）
+ahiret hemsirelerim → 来世の姉妹たち
+terbiye i islamiye → イスラームの教育
+tesettur → ヒジャーブ（身を覆うこと）
+sadik → サードゥク  ※şahıs
+kull → 全体（クッル）
+kulli → 普遍なるもの（クッリー）
+fikra → 小節（第六の小節）  ※Yirminci Mektub, İkinci Makam
+zaruret → やむを得ぬ必要  ※fıkhî
+inziva → 隠遁
+vekil → 委ねられる御方（ワキール）  ※ni'mel vekil
+muhakkik → 究明の学者／究明を極めた
+vesika → 許可証  ※sürgün için
+mudur → 行政長  ※nahiye müdürü
+aziz → 威力並びなき御方（アズィーズ）  ※esmâ
+anane → 伝承者の連鎖（アンアナ）  ※sened zinciri
+mevzu → 捏造（マウドゥーウ）  ※hadis
+mevcud → 存在し給う御方（マウジュード）  ※isim
+kelime → 句（第一の句…第十一の句）  ※Yirminci Mektub'un onbir kelimesi
+garazkarane → 私怨に駆られた
+hukuk u umumiye → 公の権利
+icaz i manevi → 内なる意味における奇跡性  ※Kur'an'ın
+marifet → 知（マアリファ）
+tasdik → 真実と認めること（タスディーク）  ※tasavvur mukabili
+asir → 一くだり（アシュル）
+mefahir i milliye → 民族的栄誉
+hurriyet i vicdan → 良心の自由
+munasebet → 結びつき  ※kelimeler/harfler arası
+itirazname → 異議申立書
+agir ceza mahkemesi → 重罪裁判所
+zabita → 治安当局
+kararname → 決定書  ※mahkeme
+inkilab → 変転
+murur u zaman → 時効
+nokta → 『ヌクタ（点）』  ※risale adı
+makam → 語りの場  ※belâgat
+fazl → 恵み
+meyelan → 傾き（マイラーン）
+sari → 聖法を定め給うた御方
+mukadderat → 定められた事ども
+gayret → 峻厳さ（ガイラ）  ※İlahî izzet ve gayret
+din i hak → 真の教え
+suret → 様相  ※Onuncu Söz'deki On İki Suret
+asil → 根本（第〜の根本）  ※On İki Asıl başlıkları
+hasene → 善（ハサナ）  ※sevab birimi
+medar → 根拠  ※Birinci Medar
+hale → ハレー彗星  ※kuyruklu yıldız
+lillah → リッラー（アッラーのために）
+itikad → 信条（イウティカード）  ※ilim mertebesi
+hutbe → 説教（フトバ）
+teshir → 従えること  ※fiil-i İlahî
+istida → 請願書
+nazar → まなざし（ナザル）
+istibdad i mutlak → 絶対的専制
+rehber → 『青年の導き』  ※Gençlik Rehberi
+sebilurresad → 『セビリュルレシャド』  ※gazete
+haber → 述語（ハバル）  ※nahiv
+nafi → 益を授け給う御方（ナーフィウ）  ※ism-i İlahî
+mukadder → 言外に想定されている  ※lafız
+terakki → 上昇  ※belâgat, tedelli zıddı
+marife → 定形（マアリファ）
+bismark → ビスマルク
+devir → 循環論  ※mantık
+mersin → メルスィン
+esas → 事件番号  ※numarası
+komunizm → 共産主義
+heyet i hakime → 裁判官の方々
+sahib → 持ち主なる御方（サーヒブ）  ※ism-i İlahî
+sahid → 証人なる御方（シャーヒド）  ※ism-i İlahî
+tecrid → 隔離
+cemiyet → 結社
+fedai → 献身の勇士（フェダーイー）  ※İslâm/Nur fedaileri
+burhan → ブルハン  ※şahıs
+mukaddesat → 聖なるもの
+zahir → 外に顕れたる御方  ※isim
+manevi hastalik → 霊的な病
+
+## Önceki bağlam (çevrilmeyecek)
+Halbuki müellifi otuzbeş seneden beri siyaseti terk edip bir gazeteyi okumamış ve şakirdlerine de "siyasetle meşgul olmayınız" daima demesi, bu suç unsurunu tamamıyla keser.
+İkincisi:
+"Dinî tedrisata taraftar olmak bir suç gösterilmiş."
+
+## BİRİMLER
+
+@@ 987
+Buna karşı deriz: Dünyada buna suç diyen hiçbir ehl-i iman bulunmaz. Hususan hapisteki olanlar içindeki bîçarelere teselli suretinde ders vermiş. Tedrisata taraftarlığını o zaman söylemiş. Bu ise o cümleyi de, bütün bütün manasız olduğunu gösterir. Hattâ hapisteki üçyüz adamın az bir zamanda Risale-i Nur'la ıslah olması, cinayetlerden tövbe ederek ve bütün onlar namaz kılmaları, alâkadar memurların nazar-ı dikkatlerini celbetmiş. O memurların bir kısmı demişler: "Onbeş sene hapiste kalmasının faidesi kadar, onbeş hafta Risale-i Nur faide vermiş." Bunu hapisteki Rehber'i yazana söylemişler. Müellifi de demiş: Yüz otuz kitabdan ibaret olan Risale-i Nur ve onun küçük bir parçası olan Rehber'i, tamamıyla olmasa da okuyan adam, elbette onbeş sene hapisteki cezadan, medresede ders okumak kadar istifade eder, ıslah-ı hal eder, fenalıklardan tövbe eder. Acaba böyle bir temenni, bir teşvik ve beni hapse sokanlar da tasdik ettikleri halde, suç olabilir mi?
+
+== 988 (tekrar; ÇEVRİLMEYECEK) Üçüncüsü:
+   → 第三は、
+
+@@ 989
+"Tesettür ve terbiye-i İslâmiye taraftarıdır" diye suç göstermiş.
+
+@@ 990
+Bu ise hem Eskişehir, hem Denizli, hem Afyon'da, hem Afyon'un mahkemesinin kararnamesinde de neşredildiği gibi; onbeş sene evvel Eskişehir'de tesettür taraftarlığım için mahkeme bana ilişmiş. Ben de hem mahkemeye, hem Mahkeme-i Temyiz'e bu cevabı vermişim:
+
+@@ 991
+Bin üçyüz elli senede ve her asırda üçyüz elli milyon müslümanların kudsî bir düstur-u hayat-ı içtimaîsi ve üçyüz elli bin tefsirin manalarının ittifaklarına iktidaen ve bin üçyüz elli senede geçmiş ecdadlarımızın itikadlarına ittibaen tesettür hakkındaki bir âyet-i kerimeyi tefsir eden bir adamı ittiham eden, elbette zemin yüzünde adalet varsa, bu ittihamı şiddetle reddeder ve o ittihama göre hüküm verilse nakz ve reddedecek.
+
+@@ 992
+Bu âyet-i kerimenin tesettür emri kadınlara büyük bir merhamet olduğunu ve kadınları sefaletten kurtardığını, Risale-i Nur kat'î isbat ettiği gibi, Sebilürreşad'ın 115'inci sayısındaki: "Ehl-i iman âhiret hemşirelerime" ünvanı olan bir makalem isbat eder.
+
+== 993 (tekrar; ÇEVRİLMEYECEK) Dördüncüsü:
+   → 第四は、
+
+@@ 994
+"Şahsî nüfuz temin etmek" bir suç unsuru gösterilmiş. Sebebi de "Risale-i Nur'un şahs-ı manevîsi namına konuşuyorum" demesi ve "kalbe ihtar edildi", "hatırıma geldi", "kalbime geldi", "Risale-i Nur hem mekteb, hem medrese, hem tekke faidesini veriyormuş." Ehl-i vukuf bu cümleyi medar-ı ittiham etmiş.
+
+@@ 995
+Cevaben deriz: Bir adam kabir kapısında seksenden geçmiş, kırk seneden beri kendisini inzivaya alıştırmış, yirmisekiz seneden beri tecrid-i mutlak ve hapis ve nefiy içinde bütün bütün dünyadan küsmüş, otuzbeş sene gazeteleri okumamış, dinlememiş, mukabelesiz ömründe hediye kabul etmemiş, en yakın akrabasından hattâ kardeşinden hiç mukabelesiz birşey kabul etmemiş, hürmetten, teveccüh-ü nâstan kaçmak için halklarla görüşmemek için zaruret olmadan kendine düstur yapmış. Ve bütün dostların medihlerini kendi şahsına almayarak, ya Nurcuların heyetine, ya Risale-i Nur'un şahs-ı manevîsine havale etmiş. Ve dermiş: "Ben lâyık değilim. Haddim de değil. Ben bir hizmetkârım, çekirdek gibi çürüdüm gittim. Risale-i Nur ise, Kur'an-ı Hakîm'in tefsiridir, manasıdır."
+
+@@ 996
+Hemen herkesin dediği gibi; hatırıma geldi, yahut fikrime geldi, yahut fikrime ihtar edildi gibi tabirleri herkes istimal ediyor. Benim de bunu söylemekten maksadım bu ki: "Benim hünerim, benim zekâm değil. Sünuhat kabîlinden demektir. Bu da herkesin dediği gibi bir sözdür. Eğer vukufsuz ehl-i vukufun verdiği mana ilham da olsa; hayvanattan tut, tâ melaikelere, tâ insanlara, tâ herkese bir nevi ilhama ve sünuhata mazhar oldukları, ehl-i fen ve ehl-i ilim ittifak etmişler. Buna suç diyen, ilim ve fenni inkâr etmek lâzım gelir.
+
+== 997 (tekrar; ÇEVRİLMEYECEK) Beşincisi:
+   → 第五は、
+
+@@ 998
+Müellif cazibedar bir fitnenin esiri olmak ihtimali olan bir nesli, Risale-i Nur'dan meded umanlara verdiği cevablarla kurtaracağına kanidir. Ehl-i vukuf bu cümleyi de medar-ı ittiham etmişler. Yüzbin şahidle isbat edilen ve meydana gelen zahir bir hakikatı kanaat ettim demesini medar-ı suç yapmak, ne derece manasız olduğunu dikkat eden anlar.
+
+== 999 (tekrar; ÇEVRİLMEYECEK) Altıncısı:
+   → 第六は、
+
+@@ 1000
+"Siyasiyyun, içtimaiyyun, ahlâkiyyunların kulakları çınlasın!" demesini bir suç mevzuu göstermişler. Halbuki gençleri tehlikelerden kurtarmak için kısa ve rahat bir çareyi keşfettiğini siyasiyyun, ahlâkiyyun da bunu tervic etsinler manasında demiş: "Kulakları çınlasın!" Buna suç diyen, insaniyet itibariyle çok suçlu olmak gerektir.
+
+== 1001 (tekrar; ÇEVRİLMEYECEK) Yedincisi:
+   → 第七は、
+
+@@ 1002
+Fitneyi ateşlendiren ve talim eden irtidadkâr bir şahs-ı manevînin mevcud olduğunu ve bu manevî şahsın hayaline göründüğünü söylemekte, fakat kim olduğunu bildirmemektedir. Ehl-i vukuf medar-ı ittiham etmişler. Acaba dünyada insî ve cinnî şeytanlar hiç boş dururlar mı? Onların daima fenalıkları yapmak ve yaptırmakla meşgul olduklarından, bu vukufsuz ehl-i vukuf hiç bilmemişler mi ki, manasız ilişiyorlar. Madem manevî demiş, madem kim ⟦P134⟧ olduğunu bildirmemiş, dünyada hiçbir mahkeme böyle manevî bir adama, yani bir şeytana hakaret ettin, diye seni mahkemeye vereceğiz diyen, elbette sözüne zerre mikdar ehemmiyet verilmez bir hezeyan hükmündedir.
+
+== 1003 (tekrar; ÇEVRİLMEYECEK) Sekizincisi:
+   → 第八は、
+
+@@ 1004
+Doğrudan doğruya Kur'an-ı Mu'ciz-ül Beyan'ın i'caz-ı manevîsinden süzülen ve çıkan ve tevellüd eden Risale-i Nur esaslarına dayandığı müellif tarafından mükerreren ve musırrane beyan ve iddia edilmekte ve böylece propaganda dinî delillere, telkinlere istinad ettiğini söylemekle suç unsuru gösterilmektedir.
+
+@@ 1005
+Bunu bütün Risale-i Nur'u okuyanların tasdikiyle hususan meşhur Mısır, Şam, Bağdad, Pakistan ve Diyanet Riyasetinin dairesinin üleması tasdik ile, Risale-i Nur doğrudan doğruya hakikî bir tefsir-i Kur'anîdir ve Kur'anın malı ve lemaatıdır, dedikleri halde, bu cümleyi medar-ı suç yapanlardan mahkeme-i kübra-i haşirde bu hatasının sebebi sorulacak.
+
+== 1006 (tekrar; ÇEVRİLMEYECEK) حَسْبُنَا اللّٰهُ وَنِعْمَ الْوَك۪يلُ 
+   → حَسْبُنَا اللّٰهُ وَنِعْمَ الْوَك۪يلُ［「われらにはアッラーで十分である。何とすばらしい、委ねられる御方（ワキール）であられることか」（イムラーン家章3:173）］
+
+@@ 1007
+Hasta
+
+== 1008 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+@@ 1010
+[1952'de İstanbul'da görülen Gençlik Rehberi mahkemesine, ehl-i vukufa cevaben verilen itiraznamedir.]
+
+@@ 1011
+Birinci Ağır Ceza Mahkemesine
+
+@@ 1012
+Risale-i Nur eczalarından Gençlik Rehberi'nin tab'ı ve intişarı münasebetiyle müellifi Bedîüzzaman Said Nursî'nin mahkemeye verildiğini ve Gençlik Rehberi'nin mahiyetini tedkik için bilirkişi namıyla hakikatları tamamen tahrif ederek dinsiz ve İslâmiyet düşmanları mahiyetinde mütalaa edip suç mevzuu çıkaran ehl-i vukufun raporunu okuduk.
+
+@@ 1013
+130 parçadan müteşekkil iman, ilim ve fazilet hazinesi hükmündeki Risale-i Nur Külliyatı'ndan bu Gençlik Rehberi bir cüz'ü olması ve Risale-i Nur'daki yüksek hakikatlara ruh u canlarıyla bağlanarak o eserler hazinesini bu milletin maddî-manevî hayatında bir saadet rehberi olduğunu isbat edip bildiğimizden, Rehber'in aleyhindeki o bilirkişi isnadlarını red ve ehl-i vukufun vukufsuzluklarını bütün kuvvetimizle yüzlerine çarparak ilân ve isbat ediyoruz. Ve mahkeme heyetine arzediyoruz ki:
+
+@@ 1014
+Verilen ehl-i vukuf raporu, vatan ve milletin hayatına, tarihine, an'anesine, mukaddesatına, kanununa tamamen yabancı, hâlihazır kanunlara iftira eden, hükûmeti tahkir eden, bin yıllık bu milletin tarihini tezyif ile bütün bir milletin ecdadını tahkir eden ve bugün bu vatanda yaşayan yirmi milyon kardeşlerimizin maneviyatına taarruz eden bir sû'-i kasdın örneğidir. Mahkeme-i adalet bunu nazar-ı itibara alması gayr-ı mümkündür.
+
+@@ 1015
+İşte biz de, bilirkişi ismini alıp bu sû'-i kasd vesikasını imza edenlere soruyoruz: Bu millet, hâşâ dinsiz midir? Bu millet yüzyıllar boyunca dinden ve imandan hâşâ mahrum bir vaziyette en sefih millet midir? Bu millet ve bu milletin parlak tarihini altunla yaldızlayan bir ecdad, bütün hayatlarında dünyaya sefahet ve dalalet dağıtan küfür yolu üzerinde mi yürümüşler? İstanbul'u feth ile dünya hayatında yeni bir devir açan, şarka-garba Kur'anın bayraktarlığı vazifesiyle nur-u hidayet, ilim ve fazilet saçan, Avrupa'ya hakikî medeniyeti ders veren ve İslâmî medeniyetin ziyasıyla beşeriyeti aydınlatan ve koskoca bir tarih, onların kahramanlığıyla dolu olan Yıldırımlar, ⟦P136⟧ Fatihler, Selimler ve Süleymanlar ve onların mensub olduğu bir millet, yazdığının tamamen aksine olarak; maneviyatı sönmüş, dinden haberi yok, İslâmiyet'i neşreden başka millet, o kumandanlar başka bir milletin tarihinde, tarih yalan söylüyor, Türkler İslâmiyet'in kahramanı olarak Kur'anın bayraktarlığını bütün milletler üstünde bir şeref tacı olarak taşıdıkları yalandır, öyle mi? Veyahut bu millet, hakikat-ı İslâmiyeden aldığı bir ders ile kadınlarını ve kızlarını âdâb-ı Kur'aniye zînetiyle zînetlendirip kadınlığın haysiyet ve şerefini muhafaza ederek onların âdi ve kıymetsiz olmalarına mani' olduğu, yalan! Uzun asırlarda İslâm-Türk kahramanları namıyla maruf olmuş ve ahlâk ve namusun, haysiyet ve şerefin kemaline yetişmiş bildiğimiz ve iftihar ettiğimiz ecdadımız, annelerimiz, bizim iftiharımızın aksine olarak emr-i Kur'an'a ittiba etmemişler, güzelliğin hakikatını terbiye-i İslâmiye dairesinde âdâb-ı Kur'aniye zînetiyle zînetlenmek değil, vücudlarını çıplak olarak teşhir etmekte bilmişler, öyle mi?
+
+@@ 1016
+Ey ehl-i insaf ve ey tarihiyle, mukaddesatıyla, kahraman ve mübarek ecdadıyla iftihar eden nesl-i hazır! Geliniz, görünüz. Tarihinizi ve İslâmiyetinizi tahkir eden bir sû'-i kasd vesikasını yazan ve imza edenlere; hayatınızın hayatı, ruhunuzun ruhu bildiğiniz İslâmiyetiniz namına ve kâinatı ondört asır ışıklandıran ve kudsî ve İlahî düsturlarıyla bin seneden beri milyonlar ecdadınızı nurlandıran ve ebedî saadete sevkeden Kur'anınız namına ve o düstur-u Kur'ana ittiba' eden yüzer milyon ecdadınız namına, ahlâk-ı hasene ve namus muhafazası yolunda İslâmî terbiyenin ziyasıyla nurlanan ve terbiye alan ve kadınlığın hakikî manasını ve hakikî güzelliğini yaşayışlarıyla ve giyinişleriyle ve hayatlarıyla gösteren annelerinizin ve ninelerinizin ve hemşirelerinizin namına o müfterilere, o tezyif ve tahkir savuranlara teessüfünüzü, tekdirinizi ve reddinizi bildiriniz.
+
+@@ 1017
+İşte o müfteriler, yaşı sekseni bulmuş, zehirlerden şiddetli hasta, dinî hizmetinden dolayı ömrü hapishanelerde çürütülmüş bir İslâm kahramanınız; şimdi bütün münevverlerin ve çok ediblerin ve terbiyecilerin, vatan ve milletperverlerin şikayet ettikleri ahlâksızlığın ve fuhuş tehlikesinden muhafaza için gençlere iyi ahlâk, yüksek namus, iman ve fazilet dersi veren, vatana-millete bir uzv-u nâfi' haline gelmelerini temin eden, adalet ve asayiş lehinde en birinci kuvvet olarak memleket ve milletin saadetine hizmet eden Gençlik Rehberi ⟦P137⟧ adlı eserinin müsaderesine ve müellif-i muhtereminin mahkûmiyetine sebeb olmak için diyorlar:
+
+@@ 1018
+Bedîüzzaman tesettür taraftarıdır. Kadınların yarı çıplak, açık dolaşmalarına, İslâmiyet'e karşı muharebede şeytan kumandasına verilen fırkalar olarak tasvir etmekte; kadınların bugünkü içtimaî hayatta açık bacak ve yarım çıplak giyinmelerini günah saymakta, Bedîüzzaman hâlihazır bu açık, yarım çıplak giyinişleri evlenmelere mani' olup fuhşa teşvik edici mahiyetinde görmektedir. Ve yine Bedîüzzaman'a göre, kadını güzelleştiren şey ve kadının hakikî ve daimî güzelliği içtimaî hayatta yer alan süslenmek, vücudlarını teşhir etmek olmayıp, terbiye-i İslâmiye dairesinde âdâb-ı Kur'aniye zînetidir. Bedîüzzaman dinî tedrisat taraftarıdır. Risale-i Nur adı verdiği dinî tedrisat sayesinde mahkûmların onbeş haftada ıslah olacaklarını (ki, Denizli ve Afyon hapishaneleri; adliyenin, gardiyan ve müdürlerin şehadetiyle sabittir) söylemektedir. Bedîüzzaman, cazibedar bir fitneye esir olan gençlerin din hakikatlarıyla ve Nur'un imanî dersleriyle kurtulacaklarına kani'dir. İşte bu fikirleriyle suçludur. Kanunen mahkûm edilmesi lâzımdır diyorlar. İşte bunlar güya ehl-i vukuf namında, memleket gençliğine adalet ve hak ve hürriyet derslerini verecek profesörler veya hukuk doçentleridir.
+
+@@ 1019
+İşte ey adalet-i hakikiyenin mümessilleri sıfatıyla hukuk-u umumiyeyi ve haysiyet-i milliyeyi muhafaza eden hâkimler! Gençlik Rehberi'nin imanî dersleri ve ahlâkî telkinleri, bu ehl-i vukuf raporundaki gibi bir suç mevzuu olarak kabul ediliyorsa ve müellifi bu büyük hizmetinden dolayı mes'ul tutuluyorsa, eğer öyleyse, o zaman yukarıda arzettiğimiz bu millete, bin yıllık tarihine, an'anesine, idarî ve örfî kanunlarına, bu milletin ebedî medar-ı iftiharı olmuş mukaddes dinine, mukaddes İslâmiyet hakikatlarına, kudsî Kur'an derslerine ve o kudsî hakikatlara sarılarak İslâmî medeniyeti kemal-i şaşaa ile dünyaya ilân eden bir aziz ecdada ve onların haysiyetine, hukukuna, maneviyatına savrulan tahkir ve tezyifleri, indirilen darbeleri ve söylenen iğrenç iftiraları kabul etmeniz lâzımdır. Bu büyük, manevî cinayetleri hoş görüp kabul etmekle, ismî ehl-i vukufların, suç isnad ettikleri Gençlik Rehberi suç sayılabilir. Ve ancak o cihetle müellifi mahkûm ve Rehber'i neşreden talebeleri muahaze olunabilir. Yoksa adalet-i kanun ve hürriyet-i fikir ve vicdan düsturuyla mahkûmiyeti ve muhakemesi mümkün değildir. Hürriyet-i fikir ve hürriyet-i vicdan düsturunu en geniş manasıyla tatbik eden Cumhuriyet idaresinin demokrasi kanunlarıyla aslâ kabil-i te'lif değildir.
+
+@@ 1020
+Eğer Gençlik Rehberi'nin intişarıyla dinî terbiyeyi ders veriyor, bu ise lâikliğe aykırıdır diye ittiham olunuyorsa, o halde lâikliğin manası nedir? Biz de soruyoruz. Lâiklik İslâmiyet düşmanlığı mıdır? Lâiklik, dinsizlik midir? Lâiklik, dinsizliği kendilerine bir din ittihaz edenlerin dine taarruz hürriyeti midir? Lâiklik, din hakikatlarını beyan edenlerin, imanî dersleri neşredenlerin ağızlarına kilit, ellerine kelepçe vuran bir istibdad-ı mutlak düsturu mudur?
+
+@@ 1021
+Lâiklik, bir vicdan ve fikir hürriyeti olduğuna göre, dinsizler ve din düşmanları, İslâmiyet aleyhinde her çeşit hücumları, taarruzları yapar, anarşik fikirlerini o hürriyet-i vicdan ve fikir bahanesiyle neşreder de; fakat bir İslâm âlimi o hürriyet-i fikir düsturuna istinaden bin yıldan beri İslâmiyet'in serdarı olmuş bir millet içinde ve o milletin bin yıllık an'anesine, kanunlarına ittiba' ederek ve yine o milletin saadeti uğrunda, ahlâk ve namusun muhafazası yolunda dinî bir ders beyan etmesi lâikliğe aykırıdır diye suçlu gösterilir, devletin nizamlarını dinî inançlara uydurmak istiyor diye mahkur gösterilir. Biz böyle bir gayr-ı mümkünün, mümkün olmasına ihtimal vermiyoruz. Adaletin buna müsaade etmiyeceğini şübhesiz biliyoruz.
+
+@@ 1022
+Hakikat-ı halde, geçen mahkemelerin beraetler vererek tamamen iade ettikleri Risale-i Nur'un 130 parçasından bir parçası olan Gençlik Rehberi, vatan ve milletin saadetinde en birinci vesilelerden birisidir. O eserleri okuyup, onların dersleriyle sefahet ve dalaletin girdablarından kurtulduklarını mahkemelerde söyleyen yüzler Nur talebeleri ve şimdi bizzât o eserlerle vatan ve millete nâfi' bir uzuv haline geldiklerini hayatlarıyla ve hizmetleriyle isbat eden binler Türk gençleri bizler, o asılsız isnadları, o müfterilerin yüzlerine çarpıyoruz.
+
+@@ 1023
+Hakikaten ne kadar acıdır ki: Asayişin teminine, ahlâkın muhafazasına vesile olmuş, adliyeye ve zabıtaya binler faydası bulunmuş bir eser, bugün hakikatın tamamen aksine olarak suçlu gösterilip zararlı tevehhüm edilmek isteniyor. Artık bu kadar bedihî bir zıddiyet karşısında insaf ve vicdan sahiblerinin vicdanlarına ve insaflarına havale edip üstadımız hakkında o ehl-i vukufun; dini siyasete âlet ediyor demelerine mukabil biz de diyoruz: O ehl-i vukuf, adliyeyi dinsizliğe âlet ediyor.
+
+@@ 1024
+Bilirkişi raporunda bir isnad da; müellif, Risale-i Nur şahs-ı manevîsi namına konuşmaktadır. Kalbe ihtar edildi, leyle-i kadirde kalbe gelen bir mes'ele-i mühimme gibi bazı cümleleri ele alarak, bununla şahsî nüfuz temin etmek maksadının müellifte bulunduğudur.
+
+@@ 1025
+Bu kadar asılsız ve manasız bir isnad karşısında insan, o bilirkişi namını alanların bilirkişi mahiyetinden tamamen uzak olduklarına hükmedip o cehaletleri ve o vukufsuzlukları karşısında hayrette kalıyor. Hiç olmazsa, ehl-i vukuf, hürmeten bu ciheti dikkatle mütalaa etseydiler, kendileri bu derece cehalet deresine atılmaktan belki bir derece kurtulurlardı. Bu asılsız isnada karşı evvelâ: Bütün Risale-i Nur eserleri ve mektubları ve üstadımızın bütün hayatı en kat'î delildir ki; o aziz zât bütün gayretini, bütün hizmetini hak uğrunda ve yalnız hak için yapmış ve yalnız Hakk'ın hatırı için konuşmuş. O suretâ ehl-i vukuf, Nur Külliyatı'ndan yalnız küçük bir cüz'ünü okumakla ve dinsizlikte taassub göstererek illâ ki bir suç isnad edebilmek için bu iftirayı savurmuşlar. Halbuki o aziz zât, Risale-i Nur dersini izah ederken diyor: En büyük dersimiz; acz, fakr, şefkat ve tefekkürdür.
+
+@@ 1026
+Hakikat-ı halde o aziz zât, büyük ve küllî hizmetleriyle, en câniyane işkencelere sabır ve tahammül ederek, mücahede-i maneviyesinde devam edip küfür ve dalaletin bîaman hücumlarını, maddiyyun ve tabiiyyunun küfrî mesleklerini Kur'an-ı Hakîm'in hakaik-i imaniyesinden aldığı Nur hakikatlarıyla parçalayarak ve o Nur'un 130 risalesinin yüzbinler nüshalarını, imanî dersleriyle ona minnetdar kalan yüzbinler müştak talebeleriyle her tarafa neşreden.. dinsizliğin, bilhâssa komünistliğin bu vatandaki hücumuna mani' olan iman hakikatlarını en kat'î delil ve bürhanlarla isbat ederek küfür ve dalaletin bâtıl mesleklerini Kur'anın elmas kılıncı hükmündeki iman-ı billah ve vahdaniyet-i İlahiye hüccetleriyle parça parça eden ve o nur eserleri şimdi âlem-i İslâm'ın büyük merkezlerinde kemal-i takdir ve istihsanla neşredilen ve geçen sene Türkiye'yi ziyarete gelen Pakistan'lı bir vekil, kırk-elli üniversite talebesine:
+
+@@ 1027
+"Kardeşlerim, ben âlem-i İslâm'da aradığımı Türkiye'de buldum. Bedîüzzaman yalnız sizin değil, o bütün âlem-i İslâm'ındır. Ve yakın bir zamanda bütün İslâm âlemi onu anlayacaktır. Siz bu Nur eserlerine dikkatle bakın. Ben bunu doksan milyon İslâmlar içinde neşredeceğim. Benim âlem-i İslâm hakkında pekçok endişelerim ve Üstad'a pekçok soracaklarım vardı. Bir saat kadar yanında yalnız onu dinlemekle bütün endişelerim zâil olup, bütün suallerime cevab aldıktan sonra şimdi Pakistan'a âlem-i İslâm'ın mukadderatı hakkında büyük müjdelerle gidiyorum. Ben Türk ve İslâm tarihini tedkik ettim. Evet çok kahramanlar, çok İslâm fedaileri ve çok vatanperverler gelmişler. Hepsi büyük fedakârlık ve kahramanlıkla millete, vatana hizmet etmişler. Fakat ⟦P140⟧ o hizmetlerinin neticesinde lâyık oldukları mükâfat onlara verilmiş. Her birisi birer mükâfata mazhar olmuşlar. Fakat bugün Üstad yirmi küsur seneden beri bu milletin saadet-i dünyeviyesi ve uhreviyesi için tarife imkân olmayan zulüm ve işkenceler içerisinde işte bu eserleri te'lif ve neşrederek bu millet içerisinde din aleyhindeki cereyanların intişarına mani' olan Bedîüzzaman'ın evinde bugün bir lâmbası bile yok. İşte o her şeyi terkederek yalnız ve yalnız dine hizmet için çalışmıştır. Elbette âlem-i İslâm yakında böyle bir zâtı eserleriyle tanıyacaktır." diye Ali Ekber Şah gibi bir İslâm âlimi ve mütefekkirinin takdir ve tahsinine mazhar olan ve şimdi Demokrat milletvekillerinden bazıları: "Bedîüzzaman'ın Nur Risalelerini okuyan, ders alan ve o eserleri neşreden Nur Talebeleri bu hizmetleriyle bu memlekette komünistliğin yayılmasına sed oldular. Madem hükûmetimiz komünizmin aleyhindedir. Öyle ise, Nurculara o hizmetlerinden dolayı minnetdardır." diye milletvekillerince dahi hizmeti takdir edilen ve serapa bütün Risale-i Nur eczaları her bir nüshası, binler kelime ve cümleleriyle o zâtın mahiyetine, hizmetine, yirmibeş yıllık faaliyetine ve neşriyatının küllî faydalarına şehadet ve işaret ettikleri bir zât.. evet, işte o acz ve fakr dersini kendisine meslek edinen ve talebelerine ders veren bir zât; hakikat-ı halde yukarıda bir derece arzettiğimiz o küllî hizmetlerinin neticesinde talebelerinin ve bütün ehl-i imanın en büyük medh ü senalarına, hürmet ve muhabbetlerine en lâyık, en elyak ve kabul etmesi hakkı iken, bilakis o aziz zât, kendisini ziyarete gelenlere ve Risale-i Nur eserlerini okuyup o eserleri ilim ve iman hakikatları dersinde, asrın bütün ilim ve isbatları üstünde görerek hayran kalanların en samimî hürmet ve senalarından mütemadiyen kaçınmış ve müteaddid mektublarında: "Ben de sizin bu ders-i Kur'aniyede bir ders arkadaşınızım. Ben en ziyade muhtaç ve fakir olduğumdan, bu kudsî hakikatlar en evvel bana ihsan edilmiştir. Ben makam sahibi değilim. Ben kendimi beğenmiyorum. Beni beğenenleri de beğenmiyorum. Kardeşlerim, sizi bütün bütün kaçırmamak için nefsimin gizli çok kusurlarını söylemiyorum." diye kendisine yapılan medihleri ve hürmetleri reddetmiş. Ve gaye-i hayatını yalnız hakaik-i imaniyenin neşrine hizmet bilmiş. Dünyevî bütün menfaatları, o hizmeti uğrunda feda etmiş.
+
+@@ 1028
+Ve işte bütün hayatı bilâ-istisna bu feragata ve bu hakikata şehadet eden bir zâta, en haksızların dahi yapamayacakları bir isnadı bu ehl-i vukuf isimli kimseler yapmışlar. Hattâ "Leyle-i Kadir'de ⟦P141⟧ İhtar Edilen Bir Mes'ele-i Mühimme" diye Rehber'deki çok mühim bir hakikata nazar etmeyerek, bu ihtar kelimesinden de şahsî nüfuz temin ettiğine bir delil göstermişler. Halbuki bu ihtar kelimesi o yüksek hakikatların ehemmiyetine öyle bir şümulü var ki, ancak o hakikatı okumak lâzımdır. İşte o parça ikinci harb-i umumînin sonunda nev'-i beşerin dehşetli zulümleri ve tahribatları neticesindeki dehşetli me'yusiyetleriyle dehşetli vicdan azablarını ve dünya hayatının bütün bütün fâni ve muvakkat olması ve medeniyet fantaziyelerinin uyutucu ve aldatıcı olduğunun umuma görünmesiyle, fıtrat-ı beşeriyedeki yüksek istidadatın dehşetli yaralanmasını ve Kur'anın elmas kılıncı altında gaflet ve dalaletin parçalandığını ve bu sebeble dünya hayatının geçici ve muvakkat olmasından, beşeriyet hayat-ı bâkiyeyi arayacağını ve ebedî hayatı ve daimî saadeti ancak Kur'anın müjde verdiğini isbat ile pek parlak izahtan sonra diyor: "Elbette nev'-i beşer, bütün bütün aklını kaybetmezse, maddî veya manevî bir kıyamet başlarına kopmazsa; İsveç, Norveç, Finlandiya ve İngiltere'nin Kur'anı kabul etmeye çalışan meşhur hatibleri ve Amerika'nın din-i hakkı arayan ehemmiyetli cem'iyeti gibi rûy-i zeminin geniş kıt'aları ve büyük hükûmetleri Kur'an-ı Mu'ciz-ül Beyan'ı arayacaklar ve hakikatlerini anladıktan sonra bütün ruh u canlarıyla sarılacaklar. Çünki bu hakikat noktasında kat'iyyen Kur'anın misli yoktur ve olamaz ve hiçbir şey bu mu'cize-i ekberin yerini tutamaz."
+~~ BENZER sozler:00833
+~~ KAYNAK FARKLARI (benzer → bu): “” → “uyutucu ve”; “ve uyutucu olduğu” → “olduğunun”; “ve” → “”; “” → “dehşetli yaralanmasını”; “mahiyet-i insaniyesinin umumî bir surette dehşetli yaralanmasıyla ve gaflet ve dalaletin, sert ve sağır olan tabiatın,” → “”; “parçalanmasıyla ve” → “”; “en boğucu, aldatıcı en geniş perdesi olan siyaset-i rûy-i zeminin pek çirkin, pek gaddarane hakikî sureti görünmesiyle elbette” → “parçalandığını”; “elbette hiç şübhe yok ki: Şimalde, garbda, Amerika'da emareleri göründüğüne binaen nev'-i beşerin maşuk-u mecazîsi olan hayat-ı dünyeviye, böyle çirkin” → “bu sebeble dünya hayatının geçici”; “geçici” → “muvakkat”; “fıtrat-ı beşerin hakikî sevdiği, aradığı” → “beşeriyet”; “bütün kuvvetiyle arayacak” → “arayacağını”; “elbette hiç şübhe yok ki: Bin üçyüzaltmış senede, her asırda üçyüzelli milyon şakirdi bulunan” → “ebedî hayatı”; “her hükmüne ve davasına milyonlar ehl-i hakikat tasdik” → “daimî saadeti ancak Kur'anın müjde verdiğini isbat”; “imza basan ve her dakikada milyonlar hâfızların kalbinde kudsiyet ile bulunup lisanlarıyla beşere ders veren ve hiçbir kitabda emsali bulunmayan bir tarzda, beş” → “pek parlak izahtan sonra diyor:”; “etmeğe” → “etmeye”
+~~ bu birimde ortak kısım: “ve dünya hayatının bütün bütün … bu mu'cize-i ekberin yerini tutamaz."”; benzer metinde ortak kısım: “ve dünya hayatının bütün bütün … bu mu'cize-i ekberin yerini tutamaz.”
+~~ MEVCUT ÇEVİRİSİ: 人類は、今次の世界大戦の、極度の不正と極度の専制とにより、その無慈悲な破壊により、ただ一人の敵のために幾百もの罪なき人々を悲惨に陥れたことにより、敗者たちの恐るべき絶望により、勝者たちの、恐るべき焦燥と、その統治を守ることができず、その大いなる破壊を償うことができないことから来る恐るべき良心の責め苦とにより、また、現世の生がまったくはかなく一時のものであり、文明の華美が人を欺き眠らせるものであることが、万人の目に明らかになったことにより、人間の天性にある高い素質と、人間の本質とが、全般にわたって恐るべき傷を負ったことにより、無自覚と迷誤とが、そして硬く耳の聞こえぬ自然が、クルアーンのダイヤモンドの剣のもとに打ち砕かれたことにより、さらに、無自覚と迷誤との、最も息を詰まらせ、人を欺く、最も広い帳である地表の政治の、まことに醜く、まことに残酷な、その真の姿が露わになったことにより、もはや断じて断じて、いささかの疑いもない。すなわち、北方に、西方に、アメリカに、その徴が現れていることからすれば、人類の仮初めの恋人である現世の生が、これほどまでに醜く過ぎ去りゆくものであるがゆえに、人類は、人間の天性が真に愛し、探し求めている永続する生を、その全力をもって探し求めるであろう。そしてまた、断じていささかの疑いもないことがある。千三百六十年にわたり、各世紀に三億五千万の学徒をもち、その規定と主張との一つひとつに、幾百万の真理の徒が承認をもって署名を押し、一分ごとに、幾百万の暗誦者（ハーフィズ）たちの心の中に聖性をもって宿り、その舌を通して人類に教えを授け、いかなる書物にも類例のない仕方で、人類に永続する生と永遠の幸福との吉報を告げ、全人類の傷を癒す、奇跡の語りなるクルアーンが、その激しく、力強く、繰り返される幾千もの御言葉によって、それどころか、明示的に、また示唆的に、幾万回となく主張し、告げ知らせている。そして、揺るぎなき確固たる証拠と、疑いの余地なき限りない明証とをもって、永続する生の吉報を確かさをもって告げ、永遠の幸福を教えているのである。それゆえに、人類が、⟦P155⟧まったくその理性を失うのでないかぎり、また、物質的な、あるいは精神的な終末（キヤーマ）が彼らの頭上に襲いかかるのでないかぎり、必ずや、クルアーンを受け入れようと努めているスウェーデン、ノルウェー、フィンランド、そしてイギリスの名高い説教者たちや、真の教えを探し求めるアメリカの重要な団体のように、地表の広大な諸大陸も、大いなる諸政府も、奇跡の語りなるクルアーンを探し求め、その諸真理を理解したのち、魂と命のすべてをもって、それにすがりつくであろう。なぜなら、この真理の点において、クルアーンに並ぶものは断じてなく、また、あり得ず、いかなるものも、この最大の奇跡の代わりを務めることはできないからである。
+
+@@ 1029
+Ey muhterem hâkimler! Yalnız son cümlesini nümune olarak size arzettiğimiz bu ehemmiyetli fıkranın başında yazılan ihtar kelimesi bir suça mesned olabilir mi? Bu yazı şahsî bir nüfuz temini için mi yazılmış? Yoksa nev'-i beşerin, Kur'an hakikatlarını aramaya başladığını beyan ile istikbalde Kur'anın beşeriyete hâkim olacağını mı haber veriyor ve isbat ediyor? Bu hususu yüksek takdirinize havale ediyoruz.
+
+@@ 1030
+Evet Risale-i Nur müellifi, Kur'anın dersinden aldığı ve ayn-ı hakikat olan bu ihtarları beyan etmesi, beyan ve isbat ettiği derslerin ve mevzuların hakkaniyetine bir hüccet içindir. Evet, ayn-ı hak ve hakikat olduğunu dikkatle bakanlar görebilirler. Ve bir derya-yı iman ve bir hazine-i tevhid ve bir umman-ı hikmet halinde coşan bir hârikanın, istikbalin nesillerinde ve milyonlar kalb ve gönüllerde nasıl kemal-i şaşaa ile yaşayacağını ve alkışlanacağını hissedebilirler. Ve Türk milletinin bin yıllık kudsî mefahir-i milliyesine mümasil yine ⟦P142⟧ Türk milletinin dünyaya örnek olmuş kahraman ecdadının yerinde İslâmiyet hakikatlarına sarılarak yine Kur'anın bayraktarlığı vazifesiyle istikbalin kıt'alarında hâkim-i manevî olacağını hissedebilirler. Bu çok yüksek ve çok ehemmiyetli hakikatları tam anlayabilmek için, Bedîüzzaman'ın bundan kırk sene evvel 1327'de Şam'da Câmi-ül Emevî'de, içinde yüz ehl-i ilim bulunan onbin kişilik bir cemaata hitaben îrad buyurdukları Hutbe-i Şamiye eserini okumak lâzımdır. Şimdi o eserin tercümesini yapmak lütfunda bulunan o aziz zât, o zamanda perişan ve esaret altında bulunan İslâm âlemine pek azîm müjdelerle medeniyetin seyyiatı hasenatına galib gelmesine mukabil, istikbalde İslâmiyet'in kuvvetiyle medeniyetin mehasini galebe ederek Şems-i İslâmiyet'in büyük milletler ve kıt'alar üzerinde hâkim olacağını beyan ve isbat ederek haber veriyor.
+
+@@ 1031
+Madem o ehl-i vukuf ismini alanlar, "kalbe ihtar edilen bir mes'ele" cümlesinde hakikata nüfuz edemiyerek yanlış mana çıkarmışlar. 1327'den tâ 1371 senesinden sonraki âlem-i İslâm'ın mukadderatına nazar eden Hutbe-i Şamiye'deki hakikatlar dahi -bilirkişilerin yanlış anladıkları veya yanlış mana verdikleri- bu "ihtar" kelimesinin hakikatını ve geniş manasını çok yüksek bir hakikat halinde gösterdiğinden Hutbe-i Şamiye eserinin tercümesini mahkemeye arzediyoruz. Ve yalnız burada eserde isbat edilen mes'elelerin âhirinde zikredilen birkaç cümleyi yazarak takdim ediyoruz:
+
+@@ 1032
+"Evet, ben kendi hesabıma aldığım dersime binaen ey İslâm cemaatı! Müjde veriyorum ki: Şimdiki âlem-i İslâm'ın saadet-i dünyeviyesi, bahusus Osmanlıların saadeti ve bilhâssa İslâm'ın terakkisi ve onların uyanması ve intibahı ile olan Arab'ın saadetinin fecr-i sadıkının emareleri inkişafa başlıyor ve saadet güneşinin de çıkması yakınlaşmış. Ben dünyaya işittirecek bir derecede kanaat-ı kat'iyyemle derim: İstikbal yalnız ve yalnız İslâmiyet'in olacak ve hâkim, hakaik-i Kur'aniye ve imaniye olacak. Öyle ise şimdiki kader-i İlahî ve kısmetimize razı olmalıyız ki; bize parlak istikbal, ecnebilere müşevveş bir mazi düşmüş."
+~~ BENZER tarihce:00718
+~~ KAYNAK FARKLARI (benzer → bu): “derse” → “dersime”; “” → “ve”; “intibahıyla” → “uyanması ve intibahı ile”; “Ye'sin rağmına olarak” → “”
+~~ bu birimde ortak kısım: “"Evet, ben kendi hesabıma aldığım … çıkması yakınlaşmış. Ben dünyaya işittirecek”; benzer metinde ortak kısım: “Evet ben kendi hesabıma aldığım … rağmına olarak ben dünyaya işittirecek”
+~~ MEVCUT ÇEVİRİSİ: 「アル＝アマル（希望）」、すなわち、アッラーの慈悲に強く希望を抱くことである。しかり、私は、私自身が受けた教えに基づいて言う。イスラームの会衆よ！ 吉報を告げよう。今日のイスラーム世界の現世における幸福、とりわけオスマンの人々の幸福、そしてなかんずく、その目覚めによってイスラームの進歩がもたらされるアラブの人々の幸福の、その真の曙光の兆しが、現れ始めている。幸福の太陽が昇ることもまた、近づいている。絶望に抗して、私は、全世界に聞かせるほどに、
+~~ BENZER tarihce:00719
+~~ KAYNAK FARKLARI (benzer → bu): yok
+~~ bu birimde ortak kısım: “derecede kanaat-ı kat'iyyemle derim: İstikbal … hakaik-i Kur'aniye ve imaniye olacak.”; benzer metinde ortak kısım: “derecede kanaat-ı kat'iyyemle derim: İstikbal … hakaik-i Kur'aniye ve imaniye olacak.”
+~~ MEVCUT ÇEVİRİSİ (yalnız ilgili bölge; %KOPYA tam metni getirir): ルーミー暦1327年に起こるかのように吉報を告げ、その遅れる原因を念頭に置かなかったのである。〕揺るぎない確信をもって言う。⟦P90⟧未来は、ただただイスラームのものとなるであろう。そして、統治するものは、クルアーンの諸真理と信仰の諸真理となるであろう。私は、この主張のために、多くの論証から教えを受けてきた。今、それらの論証のうち、いくつかの前提を伴う、一つ半の論証を述べることにする。
+
+== 1033 (tekrar; ÇEVRİLMEYECEK) "Eğer biz ahlâk-ı İslâmiyenin ve hakaik-i imaniyenin kemalâtını ef'alimizle izhar etsek, sair dinlerin tâbileri elbette cemaatlerle İslâmiyet'e girecekler. Belk…
+   → もしわれらが、イスラームの品性と信仰の諸真理との完全性を、われらの行いによって現し示すならば、他の諸宗教に従う人々は、必ずや、集団をなしてイスラームに入るであろう。それどころか、地球の幾つかの大陸と国家もまた、イスラームに身を寄せるであろう…
+
+@@ 1034
+"Ey bu Câmi-ül Emevî'deki kardeşlerim gibi âlem-i İslâmın câmi-i kebirinde olan kardeşlerim! Siz de ibret alınız. Bu kırkbeş senedeki hâdisattan ibret alınız. Tam aklınızı başınıza alınız. Ey mütefekkir ve akıl sahibi ve kendini münevver telakki edenler! Hasıl-ı kelâm: Biz Kur'an şakirdleri olan Müslümanlar, bürhana tâbi' oluyoruz; akıl ve fikir ve kalbimizle hakaik-i imaniyeye giriyoruz. Başka dinlerin tâbileri gibi ruhbanı taklid için bürhanı bırakmıyoruz. Onun için akıl ve ilim ve fen hükmettiği istikbalde, elbette bürhan-ı aklîye istinad eden ve bütün hükümlerini akla tesbit ettiren Kur'an hükmedecek."
+~~ BENZER tarihce:00726
+~~ KAYNAK FARKLARI (benzer → bu): “bazı efradları” → “tâbileri”; “ruhbanları” → “ruhbanı”; “fennin” → “fen”
+~~ bu birimde ortak kısım: “Biz Kur'an şakirdleri olan Müslümanlar, … akla tesbit ettiren Kur'an hükmedecek."”
+~~ MEVCUT ÇEVİRİSİ: われら、クルアーンの学徒たるムスリムは、論証に従う。理性と思考と心とをもって、信仰の諸真理のうちに入る。他の宗教の一部の人々のように、聖職者たちを模倣するために論証を捨てることはしない。それゆえ、理性と学と科学とが支配する未来においては、必ずや、理性による論証に拠って立ち、そのすべての裁定を理性に確証させるクルアーンが、治めるであろう。
+~~ BENZER tarihce:00724
+~~ KAYNAK FARKLARI (benzer → bu): “bu dehşetli” → “”
+~~ bu birimde ortak kısım: “Emevî'deki kardeşlerim gibi âlem-i İslâmın … ve kendini münevver telakki edenler!”; benzer metinde ortak kısım: “Emevî'deki kardeşlerim gibi âlem-i İslâm'ın … ve kendini münevver telakki edenler!”
+~~ MEVCUT ÇEVİRİSİ: おお、このウマイヤ・モスクにいるわが兄弟たちと同じく、イスラーム世界という大いなるモスクにいるわが兄弟たちよ！ あなたがたもまた、教訓を得よ。この四十五年の間の、この恐るべき出来事の数々から教訓を得よ。しっかりと正気を取り戻せ。おお、思索する者、理性をもつ者、みずからを開明の人とみなす者たちよ！
+
+@@ 1035
+"Evet şimdi olmasa da otuz-kırk sene sonra fen ve hakikî marifet ve medeniyetin mehasini o üç kuvveti tam techiz edip, cihazatını verip o dokuz mani'leri mağlub edip dağıtmak için taharri-i hakikat meyelanını ve insaf ve muhabbet-i insaniyeyi o dokuz düşman taifesinin cephesine göndermiş, inşâallah yarım asır sonra onları darmadağın edecek."
+~~ BENZER tarihce:00739
+~~ KAYNAK FARKLARI (benzer → bu): “bu” → “o”; “sekiz” → “dokuz”; “insafı” → “insaf”; “insaniyeti,” → “insaniyeyi”; “sekiz” → “dokuz”; “sekiz” → “”; “Şimdi onları kaçırmağa başlamış.” → “”
+~~ MEVCUT ÇEVİRİSİ: しかり、たとえ今ではなくとも、三十年、四十年の後に、科学と、真の知識と、文明の諸々の美点という、この三つの力が余すところなく整えられ、その装備を授けられて、かの八つの障害を打ち負かし、散り散りにするように、真理探究への傾きと、公正の心と、人間愛とが、その八つの敵の部隊の、八つの戦線へと送り出されている。それらは今、敵を敗走させ始めている。インシャーアッラー、半世紀の後には、敵をちりぢりに打ち散らすであろう。
+
+@@ 1036
+"İşte Amerika ve Avrupa tarlaları böyle dâhî muhakkikleri (Mister Karlayl ve Bismark gibi) mahsulât vermesine istinaden ben de bütün kanaatimle derim: Avrupa ve Amerika İslâmiyet ile hamiledir. Günün birinde bir İslâmî devlet doğuracak."
+
+@@ 1037
+"Hem de İslâmiyet güneşinin tutulmasına (inkisafına) ve beşeri tenvir etmesine mümanaat eden perdeler açılmaya başlamışlar. O mümanaat edenler çekilmeye başlıyorlar. Kırkbeş sene evvel o fecrin emaresi göründü. 71'de fecr-i sadıkı başladı veya başlayacak."
+~~ BENZER tarihce:00727
+~~ KAYNAK FARKLARI (benzer → bu): “” → “tutulmasına”; “emareleri” → “emaresi”; “Yetmişbir'de” → “71'de”; “sadık” → “sadıkı”
+~~ benzer metinde ortak kısım: “Hem de İslâmiyet güneşinin inkişafına … fecr-i sadık başladı veya başlayacak.”
+~~ MEVCUT ÇEVİRİSİ: また、イスラームの太陽が輝き出て、人類を照らすことを妨げていた諸々の帳が、開き始めている。それを妨げていた者たちは、退き始めている。四十五年前に、その曙光の兆しが見えた。ヒジュラ暦1371年に、真の曙光が始まった。あるいは、始まるであろう。たとえこれが偽りの曙光であったとしても、三十年、四十年の後には、真の曙光が現れるであろう。
+
+@@ 1038
+"Ey Câmi-i Emevî'de kardeşlerim! Ve yarım asır sonraki âlem-i İslâm Câmii'ndeki ihvanlarım! Baştan buraya kadar olan mukaddemeler netice vermiyor mu ki: İstikbalin kıt'alarında hakikî ve manevî hâkim ve beşeri, dünyevî ve uhrevî saadete sevkedecek yalnız İslâmiyet'tir ve İslâmiyet'e inkılab etmiş ve tahrifattan ve hurafattan sıyrılacak İsevîler'in hakikî dinidir ki: Kur'ana tâbi' olur, ittifak eder."
+~~ BENZER tarihce:00743
+~~ KAYNAK FARKLARI (benzer → bu): “Acaba” → “”; “olacak” → “”; “dünyevî-uhrevî” → “dünyevî ve uhrevî”; “” → “tahrifattan ve”; “tahrifattan” → “”
+~~ bu birimde ortak kısım: “kardeşlerim! Ve yarım asır sonraki … ki: Kur'ana tâbi' olur, ittifak”; benzer metinde ortak kısım: “kardeşlerim ve yarım asır sonraki … ki Kur'an'a tâbi olur, ittifak”
+~~ MEVCUT ÇEVİRİSİ: おお、ウマイヤ・モスクにいるわが兄弟たちよ、そして、半世紀後のイスラーム世界というモスクにいるわが同胞たちよ！ 初めからここまでの諸前提は、次の結論をもたらさないであろうか。すなわち、未来の諸大陸において、真の、精神的な統治者となり、人類を現世と来世の幸福へと導くのは、ただイスラームのみであり、また、イスラームへと変転し、諸々の迷信と改竄とを脱ぎ捨てるであろう、イーサーの教えに従う人々（キリスト教徒）の真の宗教のみであって、それはクルアーンに従い、これと同盟するのである。
+
+@@ 1039
+Muhterem heyet-i hâkime! Risale-i Nur müellifi aleyhindeki bütün iftiralara ve isnadlara karşı hukukî en kat'î cevab olarak, üç mahkemenin ve üç ehl-i vukufların tedkikten sonra eserleri iade etmeleridir.
+
+@@ 1040
+Hem Üstadımızın yirmiyedi senelik hayatı ve yüzotuz parça kitabı ve mektubları, üç mahkeme ve hükûmet memurları tarafından tam tedkik edildiği ve aleyhinde çalışan zalim, mürted ve münafıklara karşı mecbur olduğu, hattâ i'damı için gizli emir verildiği halde, dini siyasete âlet ettiğine dair en ufak bir emare bulamamaları, dini siyasete âlet etmediğini kat'î isbat ediyor. Hayatını yakından tanıyan biz Nur şakirdleri ise, bu fevkalâde hale karşı hayranlık duymakta ve Risale-i Nur dairesindeki hakikî ihlasa bir delil saymaktayız.
+~~ BENZER tarihce:00776
+~~ KAYNAK FARKLARI (benzer → bu): “da” → “”; “halde,” → “”; “Ve” → “”; “Nur'un” → “Nur”
+~~ bu birimde ortak kısım: “yüzotuz parça kitabı ve mektubları, … hakikî ihlasa bir delil saymaktayız.”; benzer metinde ortak kısım: “yüzotuz parça kitabı ve mektubları, … hakikî ihlasa bir delil saymaktayız.”
+~~ MEVCUT ÇEVİRİSİ: （原注1）：われらの師の百三十編の書物と手紙とは、三つの法廷と政府の官吏たちとによって余すところなく調べられました。しかも師は、師に敵対して働く、圧制的な背教者たちと偽信者たちとに対して、やむを得ぬ立場にも置かれており、師を死刑に処するための秘密の命令までも下されていました。それにもかかわらず、宗教を政治の道具としたという、いささかの兆しさえも見いだされなかったことは、師が宗教を政治の道具とされなかったことを、確実に証明しています。そして、師のご生涯を身近に知るわれらヌールの学徒は、この並々ならぬ有り様に対して驚嘆の念を抱き、これを『リサーレイ・ヌール』の圏内における真の至誠の一つの証拠とみなしています。ヌールの学徒たち〕
+
+@@ 1041
+Bu itibarla onu bazı iftiralarla çürütmek isteyen, vatan ve milletin saadeti lehindeki hizmetlerinin aleyhindeki gizli, zalim düşmanlarının plânlarını âdilane kararınızla mahvedeceğinizi ve müfterilerin yanlış isnadlarını yüzlerine çarpacağınızı adalet ve vicdanınızdan bekler, hürmetlerimizi takdim ederiz.
+
+@@ 1042
+Eskişehir Nur Talebelerinden:
+
+@@ 1043
+Yaşar, Osman Toprak, Ahmed, Osman, Ceylan, Şükrü, Bayram, Sungur, Hüsnü
+
+@@ 1045
+Heyet-i Sıhhiyeye
+
+@@ 1046
+Onbeş sene evvel Rehber'in başında yazıldığı gibi, bazı gençler kendilerinin hayat-ı dünyeviye ve uhreviyesini muhafaza için yanıma geldiler. Ben de onlara lillah için o Rehber dersini verdim.
+
+@@ 1047
+O Risale bir-iki haşiye müstesna hem Isparta Hükûmeti hem Denizli mahkemesinde, hem Ankara'nın Ağırceza ve Temyiz mahkemesinin iki sene ellerinde kalması neticesinde beraet kazanması ve tamamen Risale-i Nur Külliyatı Rehber de içinde olduğu halde iade edilmesi ve bir nüshası Ankara Emniyet Müdürü'nün eline geçmesiyle (Rehber'in başında yazıldığı gibi) bir tek kelimesine ilişmesi ile âhirinde gelen cümleyi okuyunca hakikatı anlaması ve intişarına mani' olmaması,
+
+@@ 1048
+Hem binlerce nüsha intişar ettiği halde hiçbir yerde bir zarar, bir itiraz görülmemesi, hattâ Mersin'in Tarsus kazasında birkaç Nur kitablarını müsadere ederek Gençlik Rehberi de içinde olduğu halde Ankara'ya gönderilip, tedkik ettirildikten sonra, vilayetin emriyle tamamen serbesttir diye, resmî vesika vermeleri ve İstanbul'da tab' edildiği zamanda kanunen beş-altı makama gönderildiği ve ellerinde beş-altı ay kaldığı halde ilişmemeleri, Rehber'in ehemmiyetini ve kanunen dahi serbest olduğunu isbat ediyor.
+
+@@ 1049
+Sonra binden fazla gençler Ankara ve sair vilayetlerin mekteblerinde ondan vatan, millet, ahlâk cihetinde istifade ettikleri ve hiç kimse zarar görmediği halde, birden hiçbir medar-ı mes'uliyet olmayan bir-iki kelimeye yanlış mana vermek, meselâ "Gençlik Rehberi" namını vermekle bir suç mevzuu yapmışlar.
+
+@@ 1050
+Biri de müellifi tab' etmemiş, kendi bîçare hasta yatağında iken, gençler tab' ettikleri halde, şahsî nüfuz temini için yazılmış diye, suç mevzuu yapıp tab' edene değil de, müellifini ağır cezaya vermek, hem zorla oraya celbetmek, halbuki onbeş sene evvel yazılmış ve af kanunu ve mürur-u zamanı, hem beraeti görmüş; öyle ise bütün bütün kanunsuz olarak bir garaza binaen müellifine bu kadar musırrane ilişiyorlar.
+
+@@ 1051
+Ben de diyorum ki: On vecihle kanunsuz, bu kadar musırrane, hastalığım zamanında iktidarım harici beni mahkemeye vermenin sebebi, Rehber'in vatana, millete, asayişe pek büyük faydası olduğu için, anarşilik ve dinsizlik hesabına ilişiyorlar diye ihtimal veriyorum.
+
+@@ 1052
+Şimdi bu kanun namına garazkârane kanunsuzluk hesabına beni cebren, zorla İstanbul'a mahkemeye sevketmekte, benim çok ihtiyarlık za'fiyetim ve zehirli şiddetli hastalığım kat'iyyen tıbben, fennen mazeret-i kat'î olduğu gibi; dört defa o noktadan rapor alıp, onlara gönderdiğimiz halde, yine ısrarla beni zorlamakta olduklarından, pek şiddetli ruhuma dokunmuş, daha benim mahkeme ve idare huzurunda konuşmak iktidarım haricindedir. Konuşsam da vatan, millet ve asayişe zarar vermek fikriyle çalışan ve beni hilaf-ı kanun muhakeme edenlerin yüzüne vurmaya mecbur olacağım. Daha bu kadar zulme tahammül edemiyeceğim. Bu ise ehemmiyetli başka bir nevi hastalıktır. Hem vatana bu manevî hastalık, zarar vermek ihtimali var.
+
+## Sonraki bağlam (çevrilmeyecek)
+Şimdi Heyet-i Sıhhiye'den ricam, beni tanıyanlar ve benimle yakından alâkadar olanlar ve hizmet edenler biliyorlar ki, gizli düşmanlarım müteaddid defadır beni zehirliyorlar. Tegaddi edemiyorum. Hattâ hizmetçimle beş dakikadan fazla konuşamıyorum.
+Hem başımda şiddetli ve devamlı nezle ve bir gözüm o nezleden ağrıyor ve akıyor. Müzmin kulunç ve şiddetli sancı ile hastayım.

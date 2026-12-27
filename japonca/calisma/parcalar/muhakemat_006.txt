@@ -264,6 +264,16 @@ mugalata → 詭弁
 takib → 間を置かずに続くこと（タアキーブ）  ※fâ-i takibiye
 musavere → 相談（ムシャーワラ）
 telahuk u efkar → 思想の積み重ね
+istikamet → まっすぐであること（イスティカーマ）
+mubellig → 伝達者
+kiyas → 推論（キヤース）  ※mantık
+sahib → 持ち主なる御方（サーヒブ）  ※ism-i İlahî
+sahid → 証人なる御方（シャーヒド）  ※ism-i İlahî
+tecrid → 隔離
+cemiyet → 結社
+burhan → ブルハン  ※şahıs
+izhar → 『イズハール』  ※kitap
+zahir → 外に顕れたる御方  ※isim
 
 ## Önceki bağlam (çevrilmeyecek)
 Kelâmı öyle ifrağ etmek ve istidad vermektir ki: Pek çok füru'ların tohumlarını mutazammın ve pek çok ahkâma me'haz ve pek çok maânîye ve vücuh-u muhtelifeye delalet etmektir. Güya bu istidadı tazammun ile kelâmın kuvve-i nâmiyesinin kuvvetine telvih eder ve hasılatının kesretini gösterir. Sanki o füru' ve vücuhların mahşeri olan mes'elede cem'eder, tâ ki mezaya ve mehasinini müvazenet edip herbir fer'i bir garaza sevk ve herbir vechi bir vazifeye tayin eder.
@@ -612,6 +622,10 @@ Vehim ve tenbih:
 
 @@ 601
 Herbir nev'in bir âdemi ve bir büyük pederi olduğundan silsilelerdeki tenasülden neş'et eden vehm-i bâtıl o âdemlerde, o evvel pederlerinde tevehhüm olunmaz. Evet hikmet, fenn-i tabakat-ül arz ve ilm-i hayvanat ve nebatat lisanıyla iki yüz bini mütecaviz olan enva'ın âdemleri hükmünde olan mebde-i evvellerinin herbirinin müstakillen hudûsuna şehadet ettiği gibi; mevhum ve itibarî olan kavanin ve şuursuz olan esbab-ı tabiiye ise, bu kadar hayretfeza silsileler ve bu silsileleri teşkil eden ve efrad denilen dehşetengiz hadsiz makine-i acibe-i İlahiyenin tasni' ve icadına adem-i kabiliyetleri cihetiyle herbir ferd ve herbir nevi', müstakillen Sâni'-i Hakîm'in yed-i kudretinden çıktığını ilân ve izhar ediyor. Evet Sâni'-i Zülcelal herşeyin cebhesinde hudûs ve imkân damgasını koymuştur.
+~~ BENZER mesnevi:01927
+~~ KAYNAK FARKLARI (benzer → bu): “mebde'lerinin her birinin” → “mebde-i evvellerinin herbirinin müstakillen”; “kör” → “”; “birer” → “hadsiz”; “icad” → “tasni'”; “inşasına” → “icadına”; “her bir” → “herbir”; “her bir” → “ve herbir”; “dest-i” → “yed-i”; “çıktıklarını” → “çıktığını”
+~~ bu birimde ortak kısım: “âdemleri hükmünde olan mebde-i evvellerinin … kudretinden çıktığını ilân ve izhar”; benzer metinde ortak kısım: “âdemleri hükmünde olan mebde'lerinin her … kudretinden çıktıklarını ilân ve izhar”
+~~ MEVCUT ÇEVİRİSİ: 動物学と植物学とは、二十万を超える諸々の種の、それぞれの大いなる父祖、それぞれのアーダムに当たる始祖たちの、その一つ一つの⟦P253⟧生起を証言している。それとともに、想像上の、観念上のものである諸法則も、盲目で意識なき自然の諸原因も、かくも驚嘆をかき立てる諸々の連鎖と、その連鎖を形づくる、個体と呼ばれる、畏怖を呼び起こす、アッラーの御業なる驚くべき機械の一つ一つとに、存在を与え、それを築き上げる受容力をもたない。それゆえに、一つ一つの個体、一つ一つの種は、それぞれ独立に、英明なる造り主の御力の御手から出たものであることを、宣べ告げ、明らかに示しているのである。
 
 == 602 (tekrar; ÇEVRİLMEYECEK) Tenbih:
    → 警告
