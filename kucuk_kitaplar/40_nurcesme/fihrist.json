@@ -1,0 +1,194 @@
+[
+ {
+  "baslik": "NUR ÇEŞMESİ",
+  "sayfa": 4,
+  "seviye": 0,
+  "yol": "NUR ÇEŞMESİ"
+ },
+ {
+  "baslik": "Tamirci Atom Bombasından Bir Nümune",
+  "sayfa": 5,
+  "seviye": 0,
+  "yol": "Tamirci Atom Bombasından Bir Nümune"
+ },
+ {
+  "baslik": "Altıncı Mes'ele",
+  "sayfa": 6,
+  "seviye": 0,
+  "yol": "Altıncı Mes'ele"
+ },
+ {
+  "baslik": "Yedinci Mes'ele",
+  "sayfa": 14,
+  "seviye": 0,
+  "yol": "Yedinci Mes'ele"
+ },
+ {
+  "baslik": "Sekizinci Mes'elenin Bir Hülâsası",
+  "sayfa": 38,
+  "seviye": 0,
+  "yol": "Sekizinci Mes'elenin Bir Hülâsası"
+ },
+ {
+  "baslik": "Münacat Risalesi",
+  "sayfa": 50,
+  "seviye": 0,
+  "yol": "Münacat Risalesi"
+ },
+ {
+  "baslik": "Onbirinci Hüccet-i İmaniye",
+  "sayfa": 82,
+  "seviye": 0,
+  "yol": "Onbirinci Hüccet-i İmaniye"
+ },
+ {
+  "baslik": "Yirmiikinci Söz'ün Birinci Makamı",
+  "sayfa": 82,
+  "seviye": 0,
+  "yol": "Yirmiikinci Söz'ün Birinci Makamı"
+ },
+ {
+  "baslik": "Tabiat Risalesi",
+  "sayfa": 107,
+  "seviye": 0,
+  "yol": "Tabiat Risalesi"
+ },
+ {
+  "baslik": "Mukaddime",
+  "sayfa": 110,
+  "seviye": 1,
+  "yol": "Tabiat Risalesi > Mukaddime"
+ },
+ {
+  "baslik": "AMMA BİRİNCİ YOL Kİ",
+  "sayfa": 111,
+  "seviye": 1,
+  "yol": "Tabiat Risalesi > AMMA BİRİNCİ YOL Kİ"
+ },
+ {
+  "baslik": "BİRİNCİSİ",
+  "sayfa": 111,
+  "seviye": 2,
+  "yol": "Tabiat Risalesi > AMMA BİRİNCİ YOL Kİ > BİRİNCİSİ"
+ },
+ {
+  "baslik": "İKİNCİ MUHAL",
+  "sayfa": 113,
+  "seviye": 2,
+  "yol": "Tabiat Risalesi > AMMA BİRİNCİ YOL Kİ > İKİNCİ MUHAL"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ MUHAL",
+  "sayfa": 114,
+  "seviye": 2,
+  "yol": "Tabiat Risalesi > AMMA BİRİNCİ YOL Kİ > ÜÇÜNCÜ MUHAL"
+ },
+ {
+  "baslik": "AMMA İKİNCİ MES'ELE\"",
+  "sayfa": 115,
+  "seviye": 1,
+  "yol": "Tabiat Risalesi > AMMA İKİNCİ MES'ELE\""
+ },
+ {
+  "baslik": "BİRİNCİSİ",
+  "sayfa": 115,
+  "seviye": 2,
+  "yol": "Tabiat Risalesi > AMMA İKİNCİ MES'ELE\" > BİRİNCİSİ"
+ },
+ {
+  "baslik": "İKİNCİ MUHAL",
+  "sayfa": 116,
+  "seviye": 2,
+  "yol": "Tabiat Risalesi > AMMA İKİNCİ MES'ELE\" > İKİNCİ MUHAL"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ MUHAL",
+  "sayfa": 117,
+  "seviye": 2,
+  "yol": "Tabiat Risalesi > AMMA İKİNCİ MES'ELE\" > ÜÇÜNCÜ MUHAL"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ KELİME\"",
+  "sayfa": 119,
+  "seviye": 1,
+  "yol": "Tabiat Risalesi > ÜÇÜNCÜ KELİME\""
+ },
+ {
+  "baslik": "BİRİNCİSİ",
+  "sayfa": 119,
+  "seviye": 2,
+  "yol": "Tabiat Risalesi > ÜÇÜNCÜ KELİME\" > BİRİNCİSİ"
+ },
+ {
+  "baslik": "İKİNCİ MUHAL",
+  "sayfa": 120,
+  "seviye": 2,
+  "yol": "Tabiat Risalesi > ÜÇÜNCÜ KELİME\" > İKİNCİ MUHAL"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ MUHAL",
+  "sayfa": 124,
+  "seviye": 2,
+  "yol": "Tabiat Risalesi > ÜÇÜNCÜ KELİME\" > ÜÇÜNCÜ MUHAL"
+ },
+ {
+  "baslik": "Otuzikinci Söz'ün Birinci Mevkıfı",
+  "sayfa": 136,
+  "seviye": 0,
+  "yol": "Otuzikinci Söz'ün Birinci Mevkıfı"
+ },
+ {
+  "baslik": "Pencereler Risalesi'nden",
+  "sayfa": 154,
+  "seviye": 0,
+  "yol": "Pencereler Risalesi'nden"
+ },
+ {
+  "baslik": "Otuzuncu Lem'anın Beşinci Nüktesi'nden",
+  "sayfa": 160,
+  "seviye": 0,
+  "yol": "Otuzuncu Lem'anın Beşinci Nüktesi'nden"
+ },
+ {
+  "baslik": "Yirmiikinci Söz'ün İkinci Makamı'ndan",
+  "sayfa": 177,
+  "seviye": 0,
+  "yol": "Yirmiikinci Söz'ün İkinci Makamı'ndan"
+ },
+ {
+  "baslik": "bir inkâra kırk sene evvel verdiği kat'î cevab",
+  "sayfa": 184,
+  "seviye": 0,
+  "yol": "bir inkâra kırk sene evvel verdiği kat'î cevab"
+ },
+ {
+  "baslik": "İkinci Mes'ele-i Mühimme'dir",
+  "sayfa": 186,
+  "seviye": 1,
+  "yol": "bir inkâra kırk sene evvel verdiği kat'î cevab > İkinci Mes'ele-i Mühimme'dir"
+ },
+ {
+  "baslik": "Büyük Cihad Gazetesinin 20.6.1952 tarih 67 no.lu nüshasında neşredilmiştir.",
+  "sayfa": 202,
+  "seviye": 0,
+  "yol": "Büyük Cihad Gazetesinin 20.6.1952 tarih 67 no.lu nüshasında neşredilmiştir."
+ },
+ {
+  "baslik": "Urfa kahramancıklarının oranın savcılarını susturan müdafaalarıdır",
+  "sayfa": 207,
+  "seviye": 0,
+  "yol": "Urfa kahramancıklarının oranın savcılarını susturan müdafaalarıdır"
+ },
+ {
+  "baslik": "Bir Zeyl",
+  "sayfa": 227,
+  "seviye": 0,
+  "yol": "Bir Zeyl"
+ },
+ {
+  "baslik": "Zeyl",
+  "sayfa": 229,
+  "seviye": 0,
+  "yol": "Zeyl"
+ }
+]

@@ -1,0 +1,200 @@
+[
+ {
+  "baslik": "MEYVE RİSALESİ",
+  "sayfa": 4,
+  "seviye": 0,
+  "yol": "MEYVE RİSALESİ"
+ },
+ {
+  "baslik": "Birincisi",
+  "sayfa": 5,
+  "seviye": 0,
+  "yol": "Birincisi"
+ },
+ {
+  "baslik": "İkinci Mes'elenin Hülâsası",
+  "sayfa": 8,
+  "seviye": 0,
+  "yol": "İkinci Mes'elenin Hülâsası"
+ },
+ {
+  "baslik": "Üçüncü Mes'ele",
+  "sayfa": 14,
+  "seviye": 0,
+  "yol": "Üçüncü Mes'ele"
+ },
+ {
+  "baslik": "Dördüncü Mes'ele",
+  "sayfa": 21,
+  "seviye": 0,
+  "yol": "Dördüncü Mes'ele"
+ },
+ {
+  "baslik": "Beşinci Mes'ele",
+  "sayfa": 25,
+  "seviye": 0,
+  "yol": "Beşinci Mes'ele"
+ },
+ {
+  "baslik": "Altıncı Mes'ele",
+  "sayfa": 27,
+  "seviye": 0,
+  "yol": "Altıncı Mes'ele"
+ },
+ {
+  "baslik": "Yedinci Mes'ele",
+  "sayfa": 35,
+  "seviye": 0,
+  "yol": "Yedinci Mes'ele"
+ },
+ {
+  "baslik": "Sekizinci Mes'elenin Bir Hülâsası",
+  "sayfa": 60,
+  "seviye": 0,
+  "yol": "Sekizinci Mes'elenin Bir Hülâsası"
+ },
+ {
+  "baslik": "Birincisi",
+  "sayfa": 60,
+  "seviye": 1,
+  "yol": "Sekizinci Mes'elenin Bir Hülâsası > Birincisi"
+ },
+ {
+  "baslik": "İkinci meyvesi ve hayat-ı şahsiyeye bakan bir faidesi",
+  "sayfa": 62,
+  "seviye": 1,
+  "yol": "Sekizinci Mes'elenin Bir Hülâsası > İkinci meyvesi ve hayat-ı şahsiyeye bakan bir faidesi"
+ },
+ {
+  "baslik": "Hayat-ı şahsiyeye ait üçüncü bir faidesi",
+  "sayfa": 63,
+  "seviye": 1,
+  "yol": "Sekizinci Mes'elenin Bir Hülâsası > Hayat-ı şahsiyeye ait üçüncü bir faidesi"
+ },
+ {
+  "baslik": "Dördüncü bir faidesi ki, insanın hayat-ı içtimaiyesine bakıyor",
+  "sayfa": 64,
+  "seviye": 1,
+  "yol": "Sekizinci Mes'elenin Bir Hülâsası > Dördüncü bir faidesi ki, insanın hayat-ı içtimaiyesine bakıyor"
+ },
+ {
+  "baslik": "Birinci Nükte",
+  "sayfa": 75,
+  "seviye": 1,
+  "yol": "Sekizinci Mes'elenin Bir Hülâsası > Birinci Nükte"
+ },
+ {
+  "baslik": "İkinci Nükte",
+  "sayfa": 76,
+  "seviye": 1,
+  "yol": "Sekizinci Mes'elenin Bir Hülâsası > İkinci Nükte"
+ },
+ {
+  "baslik": "Dokuzuncu Mes'ele",
+  "sayfa": 89,
+  "seviye": 0,
+  "yol": "Dokuzuncu Mes'ele"
+ },
+ {
+  "baslik": "Birinci Nokta",
+  "sayfa": 91,
+  "seviye": 1,
+  "yol": "Dokuzuncu Mes'ele > Birinci Nokta"
+ },
+ {
+  "baslik": "İkinci Nokta",
+  "sayfa": 98,
+  "seviye": 1,
+  "yol": "Dokuzuncu Mes'ele > İkinci Nokta"
+ },
+ {
+  "baslik": "Üçüncü Nokta",
+  "sayfa": 100,
+  "seviye": 1,
+  "yol": "Dokuzuncu Mes'ele > Üçüncü Nokta"
+ },
+ {
+  "baslik": "Onuncu Mes'ele",
+  "sayfa": 101,
+  "seviye": 0,
+  "yol": "Onuncu Mes'ele"
+ },
+ {
+  "baslik": "Emirdağı Çiçeği",
+  "sayfa": 101,
+  "seviye": 1,
+  "yol": "Onuncu Mes'ele > Emirdağı Çiçeği"
+ },
+ {
+  "baslik": "Ehemmiyetli Bir Sual",
+  "sayfa": 112,
+  "seviye": 1,
+  "yol": "Onuncu Mes'ele > Ehemmiyetli Bir Sual"
+ },
+ {
+  "baslik": "İkinci Bir Sual",
+  "sayfa": 114,
+  "seviye": 1,
+  "yol": "Onuncu Mes'ele > İkinci Bir Sual"
+ },
+ {
+  "baslik": "Bu Onuncu Mes'eleye bir hâtime olarak iki haşiyedir",
+  "sayfa": 121,
+  "seviye": 1,
+  "yol": "Onuncu Mes'ele > Bu Onuncu Mes'eleye bir hâtime olarak iki haşiyedir"
+ },
+ {
+  "baslik": "Birincisi",
+  "sayfa": 121,
+  "seviye": 2,
+  "yol": "Onuncu Mes'ele > Bu Onuncu Mes'eleye bir hâtime olarak iki haşiyedir > Birincisi"
+ },
+ {
+  "baslik": "İkinci Haşiye",
+  "sayfa": 122,
+  "seviye": 2,
+  "yol": "Onuncu Mes'ele > Bu Onuncu Mes'eleye bir hâtime olarak iki haşiyedir > İkinci Haşiye"
+ },
+ {
+  "baslik": "Birinci kısım neticeleri,",
+  "sayfa": 123,
+  "seviye": 1,
+  "yol": "Onuncu Mes'ele > Birinci kısım neticeleri,"
+ },
+ {
+  "baslik": "İkinci kısım hikmetleri ise",
+  "sayfa": 124,
+  "seviye": 1,
+  "yol": "Onuncu Mes'ele > İkinci kısım hikmetleri ise"
+ },
+ {
+  "baslik": "Onuncu Mes'ele münasebetiyle Hüsrev'in üstadına yazdığı mektub",
+  "sayfa": 126,
+  "seviye": 1,
+  "yol": "Onuncu Mes'ele > Onuncu Mes'ele münasebetiyle Hüsrev'in üstadına yazdığı mektub"
+ },
+ {
+  "baslik": "Onbirinci Mes'ele",
+  "sayfa": 130,
+  "seviye": 0,
+  "yol": "Onbirinci Mes'ele"
+ },
+ {
+  "baslik": "Hâtime",
+  "sayfa": 147,
+  "seviye": 0,
+  "yol": "Hâtime"
+ },
+ {
+  "baslik": "Hüsrev'in \"Meyve'nin Onbirinci Mes'elesi\" münasebetiyle yazdığı mektub",
+  "sayfa": 160,
+  "seviye": 0,
+  "yol": "Hüsrev'in \"Meyve'nin Onbirinci Mes'elesi\" münasebetiyle yazdığı mektub"
+ },
+ {
+  "baslik": "Isparta'daki umum Risale-i Nur talebeleri namına",
+  "sayfa": 162,
+  "seviye": 0,
+  "yol": "Isparta'daki umum Risale-i Nur talebeleri namına"
+ }
+]

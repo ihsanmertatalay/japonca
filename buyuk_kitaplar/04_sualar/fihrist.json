@@ -1,0 +1,1892 @@
+[
+ {
+  "baslik": "ŞUÂLAR",
+  "sayfa": 4,
+  "seviye": 0,
+  "yol": "ŞUÂLAR"
+ },
+ {
+  "baslik": "İkinci Şua",
+  "sayfa": 5,
+  "seviye": 0,
+  "yol": "İkinci Şua"
+ },
+ {
+  "baslik": "İhtar",
+  "sayfa": 5,
+  "seviye": 1,
+  "yol": "İkinci Şua > İhtar"
+ },
+ {
+  "baslik": "yedinci nükte-i a'zam",
+  "sayfa": 6,
+  "seviye": 1,
+  "yol": "İkinci Şua > yedinci nükte-i a'zam"
+ },
+ {
+  "baslik": "Birinci Makam",
+  "sayfa": 7,
+  "seviye": 1,
+  "yol": "İkinci Şua > Birinci Makam"
+ },
+ {
+  "baslik": "Birinci Makam'ın Birinci Meyvesi",
+  "sayfa": 7,
+  "seviye": 2,
+  "yol": "İkinci Şua > Birinci Makam > Birinci Makam'ın Birinci Meyvesi"
+ },
+ {
+  "baslik": "Tevhidin İkinci Meyvesi",
+  "sayfa": 12,
+  "seviye": 2,
+  "yol": "İkinci Şua > Birinci Makam > Tevhidin İkinci Meyvesi"
+ },
+ {
+  "baslik": "Üçüncü Meyve",
+  "sayfa": 15,
+  "seviye": 2,
+  "yol": "İkinci Şua > Birinci Makam > Üçüncü Meyve"
+ },
+ {
+  "baslik": "İkinci Makam",
+  "sayfa": 18,
+  "seviye": 1,
+  "yol": "İkinci Şua > İkinci Makam"
+ },
+ {
+  "baslik": "Birincisi",
+  "sayfa": 18,
+  "seviye": 2,
+  "yol": "İkinci Şua > İkinci Makam > Birincisi"
+ },
+ {
+  "baslik": "Vahdaniyetin ikinci muktezisi",
+  "sayfa": 22,
+  "seviye": 2,
+  "yol": "İkinci Şua > İkinci Makam > Vahdaniyetin ikinci muktezisi"
+ },
+ {
+  "baslik": "Tevhidin üçüncü muktezisi",
+  "sayfa": 26,
+  "seviye": 2,
+  "yol": "İkinci Şua > İkinci Makam > Tevhidin üçüncü muktezisi"
+ },
+ {
+  "baslik": "Üçüncü Makam",
+  "sayfa": 28,
+  "seviye": 1,
+  "yol": "İkinci Şua > Üçüncü Makam"
+ },
+ {
+  "baslik": "Birinci Alâmet ve Hüccet",
+  "sayfa": 28,
+  "seviye": 2,
+  "yol": "İkinci Şua > Üçüncü Makam > Birinci Alâmet ve Hüccet"
+ },
+ {
+  "baslik": "İkinci Alâmet ve Hüccet",
+  "sayfa": 29,
+  "seviye": 2,
+  "yol": "İkinci Şua > Üçüncü Makam > İkinci Alâmet ve Hüccet"
+ },
+ {
+  "baslik": "Sualin Birinci Şıkkı",
+  "sayfa": 30,
+  "seviye": 3,
+  "yol": "İkinci Şua > Üçüncü Makam > İkinci Alâmet ve Hüccet > Sualin Birinci Şıkkı"
+ },
+ {
+  "baslik": "Sualin ikinci şıkkı",
+  "sayfa": 31,
+  "seviye": 3,
+  "yol": "İkinci Şua > Üçüncü Makam > İkinci Alâmet ve Hüccet > Sualin ikinci şıkkı"
+ },
+ {
+  "baslik": "Üçüncü Hüccet ve Alâmet",
+  "sayfa": 32,
+  "seviye": 2,
+  "yol": "İkinci Şua > Üçüncü Makam > Üçüncü Hüccet ve Alâmet"
+ },
+ {
+  "baslik": "Hâtime",
+  "sayfa": 36,
+  "seviye": 1,
+  "yol": "İkinci Şua > Hâtime"
+ },
+ {
+  "baslik": "Birinci Mes'ele",
+  "sayfa": 37,
+  "seviye": 2,
+  "yol": "İkinci Şua > Hâtime > Birinci Mes'ele"
+ },
+ {
+  "baslik": "İkinci Mes'ele",
+  "sayfa": 37,
+  "seviye": 2,
+  "yol": "İkinci Şua > Hâtime > İkinci Mes'ele"
+ },
+ {
+  "baslik": "Üçüncü Mes'ele",
+  "sayfa": 37,
+  "seviye": 2,
+  "yol": "İkinci Şua > Hâtime > Üçüncü Mes'ele"
+ },
+ {
+  "baslik": "Amma bir dördüncü mes'ele",
+  "sayfa": 38,
+  "seviye": 2,
+  "yol": "İkinci Şua > Hâtime > Amma bir dördüncü mes'ele"
+ },
+ {
+  "baslik": "Tevhidî bir münacat ve mukaddimesi",
+  "sayfa": 41,
+  "seviye": 1,
+  "yol": "İkinci Şua > Tevhidî bir münacat ve mukaddimesi"
+ },
+ {
+  "baslik": "Üçüncü Şua",
+  "sayfa": 42,
+  "seviye": 0,
+  "yol": "Üçüncü Şua"
+ },
+ {
+  "baslik": "Mukaddime",
+  "sayfa": 42,
+  "seviye": 1,
+  "yol": "Üçüncü Şua > Mukaddime"
+ },
+ {
+  "baslik": "Münacat",
+  "sayfa": 43,
+  "seviye": 1,
+  "yol": "Üçüncü Şua > Münacat"
+ },
+ {
+  "baslik": "Dördüncü Şua",
+  "sayfa": 60,
+  "seviye": 0,
+  "yol": "Dördüncü Şua"
+ },
+ {
+  "baslik": "Birinci Mertebe-i Nuriye-i Hasbiye",
+  "sayfa": 61,
+  "seviye": 1,
+  "yol": "Dördüncü Şua > Birinci Mertebe-i Nuriye-i Hasbiye"
+ },
+ {
+  "baslik": "İkinci Mertebe-i Nuriye-i Hasbiye",
+  "sayfa": 64,
+  "seviye": 1,
+  "yol": "Dördüncü Şua > İkinci Mertebe-i Nuriye-i Hasbiye"
+ },
+ {
+  "baslik": "Üçüncü Mertebe-i Nuriye-i Hasbiye",
+  "sayfa": 66,
+  "seviye": 1,
+  "yol": "Dördüncü Şua > Üçüncü Mertebe-i Nuriye-i Hasbiye"
+ },
+ {
+  "baslik": "Dördüncü Mertebe-i Nuriye-i Hasbiye",
+  "sayfa": 69,
+  "seviye": 1,
+  "yol": "Dördüncü Şua > Dördüncü Mertebe-i Nuriye-i Hasbiye"
+ },
+ {
+  "baslik": "Beşinci Mertebe-i Nuriye-i Hasbiye",
+  "sayfa": 71,
+  "seviye": 1,
+  "yol": "Dördüncü Şua > Beşinci Mertebe-i Nuriye-i Hasbiye"
+ },
+ {
+  "baslik": "Birinci Mes'ele",
+  "sayfa": 71,
+  "seviye": 2,
+  "yol": "Dördüncü Şua > Beşinci Mertebe-i Nuriye-i Hasbiye > Birinci Mes'ele"
+ },
+ {
+  "baslik": "İkinci Mes'ele",
+  "sayfa": 71,
+  "seviye": 2,
+  "yol": "Dördüncü Şua > Beşinci Mertebe-i Nuriye-i Hasbiye > İkinci Mes'ele"
+ },
+ {
+  "baslik": "Üçüncü Mes'ele",
+  "sayfa": 72,
+  "seviye": 2,
+  "yol": "Dördüncü Şua > Beşinci Mertebe-i Nuriye-i Hasbiye > Üçüncü Mes'ele"
+ },
+ {
+  "baslik": "Birinci Vecih",
+  "sayfa": 72,
+  "seviye": 3,
+  "yol": "Dördüncü Şua > Beşinci Mertebe-i Nuriye-i Hasbiye > Üçüncü Mes'ele > Birinci Vecih"
+ },
+ {
+  "baslik": "İkinci Vecih",
+  "sayfa": 72,
+  "seviye": 3,
+  "yol": "Dördüncü Şua > Beşinci Mertebe-i Nuriye-i Hasbiye > Üçüncü Mes'ele > İkinci Vecih"
+ },
+ {
+  "baslik": "Üçüncü Vecih",
+  "sayfa": 72,
+  "seviye": 3,
+  "yol": "Dördüncü Şua > Beşinci Mertebe-i Nuriye-i Hasbiye > Üçüncü Mes'ele > Üçüncü Vecih"
+ },
+ {
+  "baslik": "Dördüncü Mes'ele",
+  "sayfa": 73,
+  "seviye": 2,
+  "yol": "Dördüncü Şua > Beşinci Mertebe-i Nuriye-i Hasbiye > Dördüncü Mes'ele"
+ },
+ {
+  "baslik": "Altıncı Mertebe-i Nuriye-i Hasbiye",
+  "sayfa": 73,
+  "seviye": 1,
+  "yol": "Dördüncü Şua > Altıncı Mertebe-i Nuriye-i Hasbiye"
+ },
+ {
+  "baslik": "Birinci Bürhan",
+  "sayfa": 74,
+  "seviye": 2,
+  "yol": "Dördüncü Şua > Altıncı Mertebe-i Nuriye-i Hasbiye > Birinci Bürhan"
+ },
+ {
+  "baslik": "İkinci Bürhan'ın",
+  "sayfa": 75,
+  "seviye": 2,
+  "yol": "Dördüncü Şua > Altıncı Mertebe-i Nuriye-i Hasbiye > İkinci Bürhan'ın"
+ },
+ {
+  "baslik": "Birinci Nokta",
+  "sayfa": 76,
+  "seviye": 3,
+  "yol": "Dördüncü Şua > Altıncı Mertebe-i Nuriye-i Hasbiye > İkinci Bürhan'ın > Birinci Nokta"
+ },
+ {
+  "baslik": "İkinci Nokta",
+  "sayfa": 76,
+  "seviye": 3,
+  "yol": "Dördüncü Şua > Altıncı Mertebe-i Nuriye-i Hasbiye > İkinci Bürhan'ın > İkinci Nokta"
+ },
+ {
+  "baslik": "Üçüncü Nokta",
+  "sayfa": 76,
+  "seviye": 3,
+  "yol": "Dördüncü Şua > Altıncı Mertebe-i Nuriye-i Hasbiye > İkinci Bürhan'ın > Üçüncü Nokta"
+ },
+ {
+  "baslik": "Dördüncü Nokta",
+  "sayfa": 76,
+  "seviye": 3,
+  "yol": "Dördüncü Şua > Altıncı Mertebe-i Nuriye-i Hasbiye > İkinci Bürhan'ın > Dördüncü Nokta"
+ },
+ {
+  "baslik": "Beşinci Nokta",
+  "sayfa": 78,
+  "seviye": 3,
+  "yol": "Dördüncü Şua > Altıncı Mertebe-i Nuriye-i Hasbiye > İkinci Bürhan'ın > Beşinci Nokta"
+ },
+ {
+  "baslik": "Üçüncü Bürhan'ın",
+  "sayfa": 79,
+  "seviye": 2,
+  "yol": "Dördüncü Şua > Altıncı Mertebe-i Nuriye-i Hasbiye > Üçüncü Bürhan'ın"
+ },
+ {
+  "baslik": "Birinci Nükte",
+  "sayfa": 79,
+  "seviye": 3,
+  "yol": "Dördüncü Şua > Altıncı Mertebe-i Nuriye-i Hasbiye > Üçüncü Bürhan'ın > Birinci Nükte"
+ },
+ {
+  "baslik": "İkinci Nükte",
+  "sayfa": 80,
+  "seviye": 3,
+  "yol": "Dördüncü Şua > Altıncı Mertebe-i Nuriye-i Hasbiye > Üçüncü Bürhan'ın > İkinci Nükte"
+ },
+ {
+  "baslik": "Üçüncü Nükte",
+  "sayfa": 80,
+  "seviye": 3,
+  "yol": "Dördüncü Şua > Altıncı Mertebe-i Nuriye-i Hasbiye > Üçüncü Bürhan'ın > Üçüncü Nükte"
+ },
+ {
+  "baslik": "Altıncı Şua",
+  "sayfa": 92,
+  "seviye": 0,
+  "yol": "Altıncı Şua"
+ },
+ {
+  "baslik": "Birinci Sual",
+  "sayfa": 92,
+  "seviye": 1,
+  "yol": "Altıncı Şua > Birinci Sual"
+ },
+ {
+  "baslik": "İkinci Sual",
+  "sayfa": 95,
+  "seviye": 1,
+  "yol": "Altıncı Şua > İkinci Sual"
+ },
+ {
+  "baslik": "Birinci Cihet",
+  "sayfa": 95,
+  "seviye": 2,
+  "yol": "Altıncı Şua > İkinci Sual > Birinci Cihet"
+ },
+ {
+  "baslik": "İkinci Cihet",
+  "sayfa": 96,
+  "seviye": 2,
+  "yol": "Altıncı Şua > İkinci Sual > İkinci Cihet"
+ },
+ {
+  "baslik": "Üçüncü Cihet",
+  "sayfa": 96,
+  "seviye": 2,
+  "yol": "Altıncı Şua > İkinci Sual > Üçüncü Cihet"
+ },
+ {
+  "baslik": "Yedinci Şua",
+  "sayfa": 98,
+  "seviye": 0,
+  "yol": "Yedinci Şua"
+ },
+ {
+  "baslik": "Mukaddeme",
+  "sayfa": 100,
+  "seviye": 1,
+  "yol": "Yedinci Şua > Mukaddeme"
+ },
+ {
+  "baslik": "Âyet-ül Kübra",
+  "sayfa": 105,
+  "seviye": 1,
+  "yol": "Yedinci Şua > Âyet-ül Kübra"
+ },
+ {
+  "baslik": "1.Mertebe@Bu âyet-i",
+  "sayfa": 105,
+  "seviye": 2,
+  "yol": "Yedinci Şua > Âyet-ül Kübra > 1.Mertebe@Bu âyet-i"
+ },
+ {
+  "baslik": "2.Mertebe@Sonra, dünya",
+  "sayfa": 106,
+  "seviye": 2,
+  "yol": "Yedinci Şua > Âyet-ül Kübra > 2.Mertebe@Sonra, dünya"
+ },
+ {
+  "baslik": "3.Mertebe@Sonra o seyahat",
+  "sayfa": 110,
+  "seviye": 2,
+  "yol": "Yedinci Şua > Âyet-ül Kübra > 3.Mertebe@Sonra o seyahat"
+ },
+ {
+  "baslik": "4.Mertebe@Sonra o mütefekkir",
+  "sayfa": 111,
+  "seviye": 2,
+  "yol": "Yedinci Şua > Âyet-ül Kübra > 4.Mertebe@Sonra o mütefekkir"
+ },
+ {
+  "baslik": "5.Mertebe@Sonra dağlar",
+  "sayfa": 113,
+  "seviye": 2,
+  "yol": "Yedinci Şua > Âyet-ül Kübra > 5.Mertebe@Sonra dağlar"
+ },
+ {
+  "baslik": "6.Mertebe@Sonra, o yolcu",
+  "sayfa": 114,
+  "seviye": 2,
+  "yol": "Yedinci Şua > Âyet-ül Kübra > 6.Mertebe@Sonra, o yolcu"
+ },
+ {
+  "baslik": "7.Mertebe@Sonra, seyahat",
+  "sayfa": 116,
+  "seviye": 2,
+  "yol": "Yedinci Şua > Âyet-ül Kübra > 7.Mertebe@Sonra, seyahat"
+ },
+ {
+  "baslik": "8.Mertebe@Sonra o mütefekkir",
+  "sayfa": 117,
+  "seviye": 2,
+  "yol": "Yedinci Şua > Âyet-ül Kübra > 8.Mertebe@Sonra o mütefekkir"
+ },
+ {
+  "baslik": "9.Mertebe@Sonra imanın",
+  "sayfa": 119,
+  "seviye": 2,
+  "yol": "Yedinci Şua > Âyet-ül Kübra > 9.Mertebe@Sonra imanın"
+ },
+ {
+  "baslik": "10.Mertebe@Sonra, imanın",
+  "sayfa": 119,
+  "seviye": 2,
+  "yol": "Yedinci Şua > Âyet-ül Kübra > 10.Mertebe@Sonra, imanın"
+ },
+ {
+  "baslik": "11.Mertebe@Sonra kema",
+  "sayfa": 120,
+  "seviye": 2,
+  "yol": "Yedinci Şua > Âyet-ül Kübra > 11.Mertebe@Sonra kema"
+ },
+ {
+  "baslik": "12-13.Mertebe@Sonra, pür",
+  "sayfa": 121,
+  "seviye": 2,
+  "yol": "Yedinci Şua > Âyet-ül Kübra > 12-13.Mertebe@Sonra, pür"
+ },
+ {
+  "baslik": "14-15.Mertebe@Sonra âlem",
+  "sayfa": 123,
+  "seviye": 2,
+  "yol": "Yedinci Şua > Âyet-ül Kübra > 14-15.Mertebe@Sonra âlem"
+ },
+ {
+  "baslik": "16.Mertebe@Sonra o dünya",
+  "sayfa": 127,
+  "seviye": 2,
+  "yol": "Yedinci Şua > Âyet-ül Kübra > 16.Mertebe@Sonra o dünya"
+ },
+ {
+  "baslik": "17.Mertebe@Sonra, bu",
+  "sayfa": 133,
+  "seviye": 2,
+  "yol": "Yedinci Şua > Âyet-ül Kübra > 17.Mertebe@Sonra, bu"
+ },
+ {
+  "baslik": "18.Mertebe@Sonra, bir",
+  "sayfa": 140,
+  "seviye": 2,
+  "yol": "Yedinci Şua > Âyet-ül Kübra > 18.Mertebe@Sonra, bir"
+ },
+ {
+  "baslik": "19.Mertebe@Sonra, dünyaya",
+  "sayfa": 144,
+  "seviye": 2,
+  "yol": "Yedinci Şua > Âyet-ül Kübra > 19.Mertebe@Sonra, dünyaya"
+ },
+ {
+  "baslik": "İkinci Bâb",
+  "sayfa": 150,
+  "seviye": 1,
+  "yol": "Yedinci Şua > İkinci Bâb"
+ },
+ {
+  "baslik": "Birinci menzil@Beraber gittiler",
+  "sayfa": 150,
+  "seviye": 2,
+  "yol": "Yedinci Şua > İkinci Bâb > Birinci menzil@Beraber gittiler"
+ },
+ {
+  "baslik": "Birinci Hakikat",
+  "sayfa": 150,
+  "seviye": 3,
+  "yol": "Yedinci Şua > İkinci Bâb > Birinci menzil@Beraber gittiler > Birinci Hakikat"
+ },
+ {
+  "baslik": "İkinci Hakikat",
+  "sayfa": 151,
+  "seviye": 3,
+  "yol": "Yedinci Şua > İkinci Bâb > Birinci menzil@Beraber gittiler > İkinci Hakikat"
+ },
+ {
+  "baslik": "Üçüncü Hakikat",
+  "sayfa": 151,
+  "seviye": 3,
+  "yol": "Yedinci Şua > İkinci Bâb > Birinci menzil@Beraber gittiler > Üçüncü Hakikat"
+ },
+ {
+  "baslik": "Dördüncü Hakikat",
+  "sayfa": 152,
+  "seviye": 3,
+  "yol": "Yedinci Şua > İkinci Bâb > Birinci menzil@Beraber gittiler > Dördüncü Hakikat"
+ },
+ {
+  "baslik": "Ef'a ve Âsâr menzili@Sonra o sük",
+  "sayfa": 153,
+  "seviye": 2,
+  "yol": "Yedinci Şua > İkinci Bâb > Ef'a ve Âsâr menzili@Sonra o sük"
+ },
+ {
+  "baslik": "Birincisi",
+  "sayfa": 154,
+  "seviye": 3,
+  "yol": "Yedinci Şua > İkinci Bâb > Ef'a ve Âsâr menzili@Sonra o sük > Birincisi"
+ },
+ {
+  "baslik": "İkinci Hakikat",
+  "sayfa": 155,
+  "seviye": 3,
+  "yol": "Yedinci Şua > İkinci Bâb > Ef'a ve Âsâr menzili@Sonra o sük > İkinci Hakikat"
+ },
+ {
+  "baslik": "Üçüncü Hakikat",
+  "sayfa": 157,
+  "seviye": 3,
+  "yol": "Yedinci Şua > İkinci Bâb > Ef'a ve Âsâr menzili@Sonra o sük > Üçüncü Hakikat"
+ },
+ {
+  "baslik": "Birinci Sır",
+  "sayfa": 158,
+  "seviye": 4,
+  "yol": "Yedinci Şua > İkinci Bâb > Ef'a ve Âsâr menzili@Sonra o sük > Üçüncü Hakikat > Birinci Sır"
+ },
+ {
+  "baslik": "İkinci Sır",
+  "sayfa": 159,
+  "seviye": 4,
+  "yol": "Yedinci Şua > İkinci Bâb > Ef'a ve Âsâr menzili@Sonra o sük > Üçüncü Hakikat > İkinci Sır"
+ },
+ {
+  "baslik": "Dördüncü Hakikat",
+  "sayfa": 161,
+  "seviye": 3,
+  "yol": "Yedinci Şua > İkinci Bâb > Ef'a ve Âsâr menzili@Sonra o sük > Dördüncü Hakikat"
+ },
+ {
+  "baslik": "Beşinci Hakikat",
+  "sayfa": 162,
+  "seviye": 3,
+  "yol": "Yedinci Şua > İkinci Bâb > Ef'a ve Âsâr menzili@Sonra o sük > Beşinci Hakikat"
+ },
+ {
+  "baslik": "Üçüncü menzil@Sonra, o",
+  "sayfa": 166,
+  "seviye": 2,
+  "yol": "Yedinci Şua > İkinci Bâb > Üçüncü menzil@Sonra, o"
+ },
+ {
+  "baslik": "Birinci Hakikat",
+  "sayfa": 166,
+  "seviye": 3,
+  "yol": "Yedinci Şua > İkinci Bâb > Üçüncü menzil@Sonra, o > Birinci Hakikat"
+ },
+ {
+  "baslik": "İkinci Hakikat",
+  "sayfa": 168,
+  "seviye": 3,
+  "yol": "Yedinci Şua > İkinci Bâb > Üçüncü menzil@Sonra, o > İkinci Hakikat"
+ },
+ {
+  "baslik": "Üçüncü Hakikat",
+  "sayfa": 170,
+  "seviye": 3,
+  "yol": "Yedinci Şua > İkinci Bâb > Üçüncü menzil@Sonra, o > Üçüncü Hakikat"
+ },
+ {
+  "baslik": "Dördüncü Hakikat",
+  "sayfa": 172,
+  "seviye": 3,
+  "yol": "Yedinci Şua > İkinci Bâb > Üçüncü menzil@Sonra, o > Dördüncü Hakikat"
+ },
+ {
+  "baslik": "Dokuzuncu Şua",
+  "sayfa": 180,
+  "seviye": 0,
+  "yol": "Dokuzuncu Şua"
+ },
+ {
+  "baslik": "Mukaddeme",
+  "sayfa": 182,
+  "seviye": 1,
+  "yol": "Dokuzuncu Şua > Mukaddeme"
+ },
+ {
+  "baslik": "Birinci Nokta",
+  "sayfa": 182,
+  "seviye": 2,
+  "yol": "Dokuzuncu Şua > Mukaddeme > Birinci Nokta"
+ },
+ {
+  "baslik": "Birincisi",
+  "sayfa": 182,
+  "seviye": 3,
+  "yol": "Dokuzuncu Şua > Mukaddeme > Birinci Nokta > Birincisi"
+ },
+ {
+  "baslik": "İkinci delil",
+  "sayfa": 182,
+  "seviye": 3,
+  "yol": "Dokuzuncu Şua > Mukaddeme > Birinci Nokta > İkinci delil"
+ },
+ {
+  "baslik": "Üçüncü delil",
+  "sayfa": 183,
+  "seviye": 3,
+  "yol": "Dokuzuncu Şua > Mukaddeme > Birinci Nokta > Üçüncü delil"
+ },
+ {
+  "baslik": "Dördüncü delil",
+  "sayfa": 183,
+  "seviye": 3,
+  "yol": "Dokuzuncu Şua > Mukaddeme > Birinci Nokta > Dördüncü delil"
+ },
+ {
+  "baslik": "İkinci Nokta",
+  "sayfa": 184,
+  "seviye": 2,
+  "yol": "Dokuzuncu Şua > Mukaddeme > İkinci Nokta"
+ },
+ {
+  "baslik": "Onbirinci Şua",
+  "sayfa": 192,
+  "seviye": 0,
+  "yol": "Onbirinci Şua"
+ },
+ {
+  "baslik": "Meyve Risalesi",
+  "sayfa": 193,
+  "seviye": 1,
+  "yol": "Onbirinci Şua > Meyve Risalesi"
+ },
+ {
+  "baslik": "Birincisi",
+  "sayfa": 193,
+  "seviye": 2,
+  "yol": "Onbirinci Şua > Meyve Risalesi > Birincisi"
+ },
+ {
+  "baslik": "İkinci Mes'elenin Hülâsası",
+  "sayfa": 195,
+  "seviye": 2,
+  "yol": "Onbirinci Şua > Meyve Risalesi > İkinci Mes'elenin Hülâsası"
+ },
+ {
+  "baslik": "Üçüncü Mes'ele",
+  "sayfa": 198,
+  "seviye": 2,
+  "yol": "Onbirinci Şua > Meyve Risalesi > Üçüncü Mes'ele"
+ },
+ {
+  "baslik": "Dördüncü Mes'ele",
+  "sayfa": 202,
+  "seviye": 2,
+  "yol": "Onbirinci Şua > Meyve Risalesi > Dördüncü Mes'ele"
+ },
+ {
+  "baslik": "Beşinci Mes'ele",
+  "sayfa": 204,
+  "seviye": 2,
+  "yol": "Onbirinci Şua > Meyve Risalesi > Beşinci Mes'ele"
+ },
+ {
+  "baslik": "Altıncı Mes'ele",
+  "sayfa": 205,
+  "seviye": 2,
+  "yol": "Onbirinci Şua > Meyve Risalesi > Altıncı Mes'ele"
+ },
+ {
+  "baslik": "Yedinci Mes'ele",
+  "sayfa": 209,
+  "seviye": 2,
+  "yol": "Onbirinci Şua > Meyve Risalesi > Yedinci Mes'ele"
+ },
+ {
+  "baslik": "Sekizinci Mes'elenin Bir Hülâsası",
+  "sayfa": 222,
+  "seviye": 2,
+  "yol": "Onbirinci Şua > Meyve Risalesi > Sekizinci Mes'elenin Bir Hülâsası"
+ },
+ {
+  "baslik": "Birincisi",
+  "sayfa": 222,
+  "seviye": 3,
+  "yol": "Onbirinci Şua > Meyve Risalesi > Sekizinci Mes'elenin Bir Hülâsası > Birincisi"
+ },
+ {
+  "baslik": "İkinci meyvesi ve hayat-ı şahsiyeye bakan bir faidesi",
+  "sayfa": 223,
+  "seviye": 3,
+  "yol": "Onbirinci Şua > Meyve Risalesi > Sekizinci Mes'elenin Bir Hülâsası > İkinci meyvesi ve hayat-ı şahsiyeye bakan bir faidesi"
+ },
+ {
+  "baslik": "Hayat-ı şahsiyeye ait üçüncü bir faidesi",
+  "sayfa": 223,
+  "seviye": 3,
+  "yol": "Onbirinci Şua > Meyve Risalesi > Sekizinci Mes'elenin Bir Hülâsası > Hayat-ı şahsiyeye ait üçüncü bir faidesi"
+ },
+ {
+  "baslik": "Dördüncü bir faidesi ki, insanın hayat-ı içtimaiyesine bakıyor",
+  "sayfa": 224,
+  "seviye": 3,
+  "yol": "Onbirinci Şua > Meyve Risalesi > Sekizinci Mes'elenin Bir Hülâsası > Dördüncü bir faidesi ki, insanın hayat-ı içtimaiyesine bakıyor"
+ },
+ {
+  "baslik": "Birinci Nükte",
+  "sayfa": 229,
+  "seviye": 3,
+  "yol": "Onbirinci Şua > Meyve Risalesi > Sekizinci Mes'elenin Bir Hülâsası > Birinci Nükte"
+ },
+ {
+  "baslik": "İkinci Nükte",
+  "sayfa": 230,
+  "seviye": 3,
+  "yol": "Onbirinci Şua > Meyve Risalesi > Sekizinci Mes'elenin Bir Hülâsası > İkinci Nükte"
+ },
+ {
+  "baslik": "Dokuzuncu Mes'ele",
+  "sayfa": 237,
+  "seviye": 2,
+  "yol": "Onbirinci Şua > Meyve Risalesi > Dokuzuncu Mes'ele"
+ },
+ {
+  "baslik": "Birinci Nokta",
+  "sayfa": 238,
+  "seviye": 3,
+  "yol": "Onbirinci Şua > Meyve Risalesi > Dokuzuncu Mes'ele > Birinci Nokta"
+ },
+ {
+  "baslik": "İkinci Nokta",
+  "sayfa": 241,
+  "seviye": 3,
+  "yol": "Onbirinci Şua > Meyve Risalesi > Dokuzuncu Mes'ele > İkinci Nokta"
+ },
+ {
+  "baslik": "Üçüncü Nokta",
+  "sayfa": 242,
+  "seviye": 3,
+  "yol": "Onbirinci Şua > Meyve Risalesi > Dokuzuncu Mes'ele > Üçüncü Nokta"
+ },
+ {
+  "baslik": "Onuncu Mes'ele",
+  "sayfa": 243,
+  "seviye": 2,
+  "yol": "Onbirinci Şua > Meyve Risalesi > Onuncu Mes'ele"
+ },
+ {
+  "baslik": "Bu Onuncu Mes'eleye bir hâtime olarak iki haşiyedir",
+  "sayfa": 253,
+  "seviye": 3,
+  "yol": "Onbirinci Şua > Meyve Risalesi > Onuncu Mes'ele > Bu Onuncu Mes'eleye bir hâtime olarak iki haşiyedir"
+ },
+ {
+  "baslik": "Birincisi",
+  "sayfa": 253,
+  "seviye": 4,
+  "yol": "Onbirinci Şua > Meyve Risalesi > Onuncu Mes'ele > Bu Onuncu Mes'eleye bir hâtime olarak iki haşiyedir > Birincisi"
+ },
+ {
+  "baslik": "İkinci Haşiye",
+  "sayfa": 253,
+  "seviye": 4,
+  "yol": "Onbirinci Şua > Meyve Risalesi > Onuncu Mes'ele > Bu Onuncu Mes'eleye bir hâtime olarak iki haşiyedir > İkinci Haşiye"
+ },
+ {
+  "baslik": "Onbirinci Mes'ele",
+  "sayfa": 257,
+  "seviye": 2,
+  "yol": "Onbirinci Şua > Meyve Risalesi > Onbirinci Mes'ele"
+ },
+ {
+  "baslik": "Hâtime",
+  "sayfa": 266,
+  "seviye": 2,
+  "yol": "Onbirinci Şua > Meyve Risalesi > Hâtime"
+ },
+ {
+  "baslik": "Bir İhtar",
+  "sayfa": 268,
+  "seviye": 3,
+  "yol": "Onbirinci Şua > Meyve Risalesi > Hâtime > Bir İhtar"
+ },
+ {
+  "baslik": "Hatıra gelebilen bir sualin cevabıdır",
+  "sayfa": 268,
+  "seviye": 3,
+  "yol": "Onbirinci Şua > Meyve Risalesi > Hâtime > Hatıra gelebilen bir sualin cevabıdır"
+ },
+ {
+  "baslik": "Onbirinci Mes'elenin Haşiyesinin Bir Lâhikasıdır.",
+  "sayfa": 270,
+  "seviye": 3,
+  "yol": "Onbirinci Şua > Meyve Risalesi > Hâtime > Onbirinci Mes'elenin Haşiyesinin Bir Lâhikasıdır."
+ },
+ {
+  "baslik": "Onikinci Şua",
+  "sayfa": 278,
+  "seviye": 0,
+  "yol": "Onikinci Şua"
+ },
+ {
+  "baslik": "Bu gelen kısım çok ehemmiyetlidir",
+  "sayfa": 286,
+  "seviye": 1,
+  "yol": "Onikinci Şua > Bu gelen kısım çok ehemmiyetlidir"
+ },
+ {
+  "baslik": "Mühim Bir Suale Hakikatlı Bir Cevabdır.",
+  "sayfa": 289,
+  "seviye": 1,
+  "yol": "Onikinci Şua > Mühim Bir Suale Hakikatlı Bir Cevabdır."
+ },
+ {
+  "baslik": "Bu defaki küçük müdafaatımda demiştim",
+  "sayfa": 292,
+  "seviye": 1,
+  "yol": "Onikinci Şua > Bu defaki küçük müdafaatımda demiştim"
+ },
+ {
+  "baslik": "Onüçüncü Şua",
+  "sayfa": 293,
+  "seviye": 0,
+  "yol": "Onüçüncü Şua"
+ },
+ {
+  "baslik": "Ondördüncü Şua",
+  "sayfa": 347,
+  "seviye": 0,
+  "yol": "Ondördüncü Şua"
+ },
+ {
+  "baslik": "İfademin Kısacık Bir Tetimmesi",
+  "sayfa": 347,
+  "seviye": 1,
+  "yol": "Ondördüncü Şua > İfademin Kısacık Bir Tetimmesi"
+ },
+ {
+  "baslik": "Afyon Müddeiumumîsi ve Mahkeme Reisi ve A'zâlarına",
+  "sayfa": 357,
+  "seviye": 1,
+  "yol": "Ondördüncü Şua > Afyon Müddeiumumîsi ve Mahkeme Reisi ve A'zâlarına"
+ },
+ {
+  "baslik": "Afyon Mahkemesinin bizi ittiham etmesine karşı itiraznamenin tetimmesidir",
+  "sayfa": 368,
+  "seviye": 1,
+  "yol": "Ondördüncü Şua > Afyon Mahkemesinin bizi ittiham etmesine karşı itiraznamenin tetimmesidir"
+ },
+ {
+  "baslik": "Afyon hükûmet ve mahkemesine ve zabıtasına daha birkaç nokta maruzatım var",
+  "sayfa": 376,
+  "seviye": 1,
+  "yol": "Ondördüncü Şua > Afyon hükûmet ve mahkemesine ve zabıtasına daha birkaç nokta maruzatım var"
+ },
+ {
+  "baslik": "Ankara'nın altı makamatına ve Afyon Ağır Ceza Mahkemesine verilen müdafaanın itirazname tetimmesi ve lâhikasıdır",
+  "sayfa": 381,
+  "seviye": 1,
+  "yol": "Ondördüncü Şua > Ankara'nın altı makamatına ve Afyon Ağır Ceza Mahkemesine verilen müdafaanın itirazname tetimmesi ve lâhikasıdır"
+ },
+ {
+  "baslik": "İddianamede benim hakkımda dört esas var",
+  "sayfa": 383,
+  "seviye": 1,
+  "yol": "Ondördüncü Şua > İddianamede benim hakkımda dört esas var"
+ },
+ {
+  "baslik": "İddianamede sebeb-i ittiham İkinci Mes'ele",
+  "sayfa": 385,
+  "seviye": 1,
+  "yol": "Ondördüncü Şua > İddianamede sebeb-i ittiham İkinci Mes'ele"
+ },
+ {
+  "baslik": "Afyon Mahkemesine iddianameye karşı verilen itirazname tetimmesinin bir zeylidir",
+  "sayfa": 393,
+  "seviye": 1,
+  "yol": "Ondördüncü Şua > Afyon Mahkemesine iddianameye karşı verilen itirazname tetimmesinin bir zeylidir"
+ },
+ {
+  "baslik": "Heyet-i Vekile'ye gönderilmiş bir istidadır. Heyet-i Vekile'ye gayet ehemmiyetli bir ricam var",
+  "sayfa": 399,
+  "seviye": 1,
+  "yol": "Ondördüncü Şua > Heyet-i Vekile'ye gönderilmiş bir istidadır. Heyet-i Vekile'ye gayet ehemmiyetli bir ricam var"
+ },
+ {
+  "baslik": "Ehl-i vukufun insaflı hocalarından üç sualim var",
+  "sayfa": 403,
+  "seviye": 1,
+  "yol": "Ondördüncü Şua > Ehl-i vukufun insaflı hocalarından üç sualim var"
+ },
+ {
+  "baslik": "Hata-Savab Cedvelinin Zeylidir",
+  "sayfa": 422,
+  "seviye": 1,
+  "yol": "Ondördüncü Şua > Hata-Savab Cedvelinin Zeylidir"
+ },
+ {
+  "baslik": "Temyiz Mahkemesi Riyasetine",
+  "sayfa": 446,
+  "seviye": 1,
+  "yol": "Ondördüncü Şua > Temyiz Mahkemesi Riyasetine"
+ },
+ {
+  "baslik": "Risale-i Nur'un hakkaniyetine bir nümune",
+  "sayfa": 460,
+  "seviye": 1,
+  "yol": "Ondördüncü Şua > Risale-i Nur'un hakkaniyetine bir nümune"
+ },
+ {
+  "baslik": "Adem-i müracaatımın sebeblerinden sekizincisi",
+  "sayfa": 476,
+  "seviye": 1,
+  "yol": "Ondördüncü Şua > Adem-i müracaatımın sebeblerinden sekizincisi"
+ },
+ {
+  "baslik": "Gençlik Rehberi'nin küçük bir haşiyesi",
+  "sayfa": 479,
+  "seviye": 1,
+  "yol": "Ondördüncü Şua > Gençlik Rehberi'nin küçük bir haşiyesi"
+ },
+ {
+  "baslik": "Başta müdür olarak hapsin heyet-i idaresine sureten ehemmiyetsiz, fakat bence çok ehemmiyetli bir maruzatım var.",
+  "sayfa": 483,
+  "seviye": 1,
+  "yol": "Ondördüncü Şua > Başta müdür olarak hapsin heyet-i idaresine sureten ehemmiyetsiz, fakat bence çok ehemmiyetli bir maruzatım var."
+ },
+ {
+  "baslik": "Müjdeli ve tabiri çıkmış latif bir rü'ya",
+  "sayfa": 488,
+  "seviye": 1,
+  "yol": "Ondördüncü Şua > Müjdeli ve tabiri çıkmış latif bir rü'ya"
+ },
+ {
+  "baslik": "Başbakanlığa, Adliye Bakanlığına, Dâhiliye Bakanlığına",
+  "sayfa": 495,
+  "seviye": 1,
+  "yol": "Ondördüncü Şua > Başbakanlığa, Adliye Bakanlığına, Dâhiliye Bakanlığına"
+ },
+ {
+  "baslik": "İkinci kısım tefsir ise",
+  "sayfa": 516,
+  "seviye": 1,
+  "yol": "Ondördüncü Şua > İkinci kısım tefsir ise"
+ },
+ {
+  "baslik": "Bedîüzzaman'ın akıllara hayret veren bir seciyesi",
+  "sayfa": 524,
+  "seviye": 1,
+  "yol": "Ondördüncü Şua > Bedîüzzaman'ın akıllara hayret veren bir seciyesi"
+ },
+ {
+  "baslik": "Mustafa Sungur'un Temyiz Layihasıdır",
+  "sayfa": 556,
+  "seviye": 1,
+  "yol": "Ondördüncü Şua > Mustafa Sungur'un Temyiz Layihasıdır"
+ },
+ {
+  "baslik": "Beşinci Şua",
+  "sayfa": 578,
+  "seviye": 0,
+  "yol": "Beşinci Şua"
+ },
+ {
+  "baslik": "Birinci Nokta",
+  "sayfa": 579,
+  "seviye": 1,
+  "yol": "Beşinci Şua > Birinci Nokta"
+ },
+ {
+  "baslik": "İkinci Nokta",
+  "sayfa": 579,
+  "seviye": 1,
+  "yol": "Beşinci Şua > İkinci Nokta"
+ },
+ {
+  "baslik": "Üçüncü Nokta",
+  "sayfa": 579,
+  "seviye": 1,
+  "yol": "Beşinci Şua > Üçüncü Nokta"
+ },
+ {
+  "baslik": "Birincisi",
+  "sayfa": 579,
+  "seviye": 2,
+  "yol": "Beşinci Şua > Üçüncü Nokta > Birincisi"
+ },
+ {
+  "baslik": "İkincisi",
+  "sayfa": 580,
+  "seviye": 2,
+  "yol": "Beşinci Şua > Üçüncü Nokta > İkincisi"
+ },
+ {
+  "baslik": "Dördüncü Nokta",
+  "sayfa": 580,
+  "seviye": 1,
+  "yol": "Beşinci Şua > Dördüncü Nokta"
+ },
+ {
+  "baslik": "Beşinci Nokta",
+  "sayfa": 581,
+  "seviye": 1,
+  "yol": "Beşinci Şua > Beşinci Nokta"
+ },
+ {
+  "baslik": "Beşinci Şua'ın İkinci Makamı ve Mes'eleleri",
+  "sayfa": 583,
+  "seviye": 1,
+  "yol": "Beşinci Şua > Beşinci Şua'ın İkinci Makamı ve Mes'eleleri"
+ },
+ {
+  "baslik": "Birinci Mes'ele",
+  "sayfa": 583,
+  "seviye": 2,
+  "yol": "Beşinci Şua > Beşinci Şua'ın İkinci Makamı ve Mes'eleleri > Birinci Mes'ele"
+ },
+ {
+  "baslik": "İkinci Mes'ele",
+  "sayfa": 583,
+  "seviye": 2,
+  "yol": "Beşinci Şua > Beşinci Şua'ın İkinci Makamı ve Mes'eleleri > İkinci Mes'ele"
+ },
+ {
+  "baslik": "Üçüncü Mes'ele",
+  "sayfa": 583,
+  "seviye": 2,
+  "yol": "Beşinci Şua > Beşinci Şua'ın İkinci Makamı ve Mes'eleleri > Üçüncü Mes'ele"
+ },
+ {
+  "baslik": "Dördüncü Mes'ele",
+  "sayfa": 584,
+  "seviye": 2,
+  "yol": "Beşinci Şua > Beşinci Şua'ın İkinci Makamı ve Mes'eleleri > Dördüncü Mes'ele"
+ },
+ {
+  "baslik": "Beşinci Mes'ele",
+  "sayfa": 584,
+  "seviye": 2,
+  "yol": "Beşinci Şua > Beşinci Şua'ın İkinci Makamı ve Mes'eleleri > Beşinci Mes'ele"
+ },
+ {
+  "baslik": "Altıncı Mes'ele",
+  "sayfa": 584,
+  "seviye": 2,
+  "yol": "Beşinci Şua > Beşinci Şua'ın İkinci Makamı ve Mes'eleleri > Altıncı Mes'ele"
+ },
+ {
+  "baslik": "Yedinci Mes'ele",
+  "sayfa": 585,
+  "seviye": 2,
+  "yol": "Beşinci Şua > Beşinci Şua'ın İkinci Makamı ve Mes'eleleri > Yedinci Mes'ele"
+ },
+ {
+  "baslik": "Sekizinci Mes'ele",
+  "sayfa": 585,
+  "seviye": 2,
+  "yol": "Beşinci Şua > Beşinci Şua'ın İkinci Makamı ve Mes'eleleri > Sekizinci Mes'ele"
+ },
+ {
+  "baslik": "Dokuzuncu Mes'ele",
+  "sayfa": 585,
+  "seviye": 2,
+  "yol": "Beşinci Şua > Beşinci Şua'ın İkinci Makamı ve Mes'eleleri > Dokuzuncu Mes'ele"
+ },
+ {
+  "baslik": "Onuncu Mes'ele",
+  "sayfa": 585,
+  "seviye": 2,
+  "yol": "Beşinci Şua > Beşinci Şua'ın İkinci Makamı ve Mes'eleleri > Onuncu Mes'ele"
+ },
+ {
+  "baslik": "Onbirinci Mes'ele",
+  "sayfa": 586,
+  "seviye": 2,
+  "yol": "Beşinci Şua > Beşinci Şua'ın İkinci Makamı ve Mes'eleleri > Onbirinci Mes'ele"
+ },
+ {
+  "baslik": "Onikinci Mes'ele",
+  "sayfa": 586,
+  "seviye": 2,
+  "yol": "Beşinci Şua > Beşinci Şua'ın İkinci Makamı ve Mes'eleleri > Onikinci Mes'ele"
+ },
+ {
+  "baslik": "Onüçüncü Mes'ele",
+  "sayfa": 587,
+  "seviye": 2,
+  "yol": "Beşinci Şua > Beşinci Şua'ın İkinci Makamı ve Mes'eleleri > Onüçüncü Mes'ele"
+ },
+ {
+  "baslik": "Ondördüncü Mes'ele",
+  "sayfa": 587,
+  "seviye": 2,
+  "yol": "Beşinci Şua > Beşinci Şua'ın İkinci Makamı ve Mes'eleleri > Ondördüncü Mes'ele"
+ },
+ {
+  "baslik": "Onbeşinci Mes'ele",
+  "sayfa": 588,
+  "seviye": 2,
+  "yol": "Beşinci Şua > Beşinci Şua'ın İkinci Makamı ve Mes'eleleri > Onbeşinci Mes'ele"
+ },
+ {
+  "baslik": "Onaltıncı Mes'ele",
+  "sayfa": 588,
+  "seviye": 2,
+  "yol": "Beşinci Şua > Beşinci Şua'ın İkinci Makamı ve Mes'eleleri > Onaltıncı Mes'ele"
+ },
+ {
+  "baslik": "Onyedinci Mes'ele",
+  "sayfa": 589,
+  "seviye": 2,
+  "yol": "Beşinci Şua > Beşinci Şua'ın İkinci Makamı ve Mes'eleleri > Onyedinci Mes'ele"
+ },
+ {
+  "baslik": "Onsekizinci Mes'ele",
+  "sayfa": 589,
+  "seviye": 2,
+  "yol": "Beşinci Şua > Beşinci Şua'ın İkinci Makamı ve Mes'eleleri > Onsekizinci Mes'ele"
+ },
+ {
+  "baslik": "Ondokuzuncu Mes'ele",
+  "sayfa": 590,
+  "seviye": 2,
+  "yol": "Beşinci Şua > Beşinci Şua'ın İkinci Makamı ve Mes'eleleri > Ondokuzuncu Mes'ele"
+ },
+ {
+  "baslik": "Yirminci Mes'ele",
+  "sayfa": 591,
+  "seviye": 2,
+  "yol": "Beşinci Şua > Beşinci Şua'ın İkinci Makamı ve Mes'eleleri > Yirminci Mes'ele"
+ },
+ {
+  "baslik": "bir tetimme olarak üç küçük mes'eledir.",
+  "sayfa": 593,
+  "seviye": 2,
+  "yol": "Beşinci Şua > Beşinci Şua'ın İkinci Makamı ve Mes'eleleri > bir tetimme olarak üç küçük mes'eledir."
+ },
+ {
+  "baslik": "Birinci Mes'ele",
+  "sayfa": 593,
+  "seviye": 3,
+  "yol": "Beşinci Şua > Beşinci Şua'ın İkinci Makamı ve Mes'eleleri > bir tetimme olarak üç küçük mes'eledir. > Birinci Mes'ele"
+ },
+ {
+  "baslik": "İkinci Mes'ele",
+  "sayfa": 593,
+  "seviye": 3,
+  "yol": "Beşinci Şua > Beşinci Şua'ın İkinci Makamı ve Mes'eleleri > bir tetimme olarak üç küçük mes'eledir. > İkinci Mes'ele"
+ },
+ {
+  "baslik": "Üçüncü Küçük Mes'ele",
+  "sayfa": 595,
+  "seviye": 3,
+  "yol": "Beşinci Şua > Beşinci Şua'ın İkinci Makamı ve Mes'eleleri > bir tetimme olarak üç küçük mes'eledir. > Üçüncü Küçük Mes'ele"
+ },
+ {
+  "baslik": "Onbeşinci Şua",
+  "sayfa": 597,
+  "seviye": 0,
+  "yol": "Onbeşinci Şua"
+ },
+ {
+  "baslik": "Elhüccetüzzehra",
+  "sayfa": 597,
+  "seviye": 1,
+  "yol": "Onbeşinci Şua > Elhüccetüzzehra"
+ },
+ {
+  "baslik": "Birinci Makam",
+  "sayfa": 597,
+  "seviye": 2,
+  "yol": "Onbeşinci Şua > Elhüccetüzzehra > Birinci Makam"
+ },
+ {
+  "baslik": "Üç Kısımdır",
+  "sayfa": 597,
+  "seviye": 3,
+  "yol": "Onbeşinci Şua > Elhüccetüzzehra > Birinci Makam > Üç Kısımdır"
+ },
+ {
+  "baslik": "Birinci Kelime",
+  "sayfa": 598,
+  "seviye": 4,
+  "yol": "Onbeşinci Şua > Elhüccetüzzehra > Birinci Makam > Üç Kısımdır > Birinci Kelime"
+ },
+ {
+  "baslik": "İkinci Kelime",
+  "sayfa": 599,
+  "seviye": 4,
+  "yol": "Onbeşinci Şua > Elhüccetüzzehra > Birinci Makam > Üç Kısımdır > İkinci Kelime"
+ },
+ {
+  "baslik": "Üçüncü Kelime",
+  "sayfa": 599,
+  "seviye": 4,
+  "yol": "Onbeşinci Şua > Elhüccetüzzehra > Birinci Makam > Üç Kısımdır > Üçüncü Kelime"
+ },
+ {
+  "baslik": "Dördüncü Kelime",
+  "sayfa": 600,
+  "seviye": 4,
+  "yol": "Onbeşinci Şua > Elhüccetüzzehra > Birinci Makam > Üç Kısımdır > Dördüncü Kelime"
+ },
+ {
+  "baslik": "Beşinci Kelime",
+  "sayfa": 600,
+  "seviye": 4,
+  "yol": "Onbeşinci Şua > Elhüccetüzzehra > Birinci Makam > Üç Kısımdır > Beşinci Kelime"
+ },
+ {
+  "baslik": "Altıncı Kelime",
+  "sayfa": 601,
+  "seviye": 4,
+  "yol": "Onbeşinci Şua > Elhüccetüzzehra > Birinci Makam > Üç Kısımdır > Altıncı Kelime"
+ },
+ {
+  "baslik": "Yedinci Kelime",
+  "sayfa": 601,
+  "seviye": 4,
+  "yol": "Onbeşinci Şua > Elhüccetüzzehra > Birinci Makam > Üç Kısımdır > Yedinci Kelime"
+ },
+ {
+  "baslik": "Sekizinci Kelime",
+  "sayfa": 602,
+  "seviye": 4,
+  "yol": "Onbeşinci Şua > Elhüccetüzzehra > Birinci Makam > Üç Kısımdır > Sekizinci Kelime"
+ },
+ {
+  "baslik": "Dokuzuncu Kelime",
+  "sayfa": 603,
+  "seviye": 4,
+  "yol": "Onbeşinci Şua > Elhüccetüzzehra > Birinci Makam > Üç Kısımdır > Dokuzuncu Kelime"
+ },
+ {
+  "baslik": "Onuncu Kelime",
+  "sayfa": 605,
+  "seviye": 4,
+  "yol": "Onbeşinci Şua > Elhüccetüzzehra > Birinci Makam > Üç Kısımdır > Onuncu Kelime"
+ },
+ {
+  "baslik": "Onbirinci Kelime",
+  "sayfa": 606,
+  "seviye": 4,
+  "yol": "Onbeşinci Şua > Elhüccetüzzehra > Birinci Makam > Üç Kısımdır > Onbirinci Kelime"
+ },
+ {
+  "baslik": "Fatiha-i Şerife'nin Bir Muhtasar Hülâsası",
+  "sayfa": 608,
+  "seviye": 3,
+  "yol": "Onbeşinci Şua > Elhüccetüzzehra > Birinci Makam > Fatiha-i Şerife'nin Bir Muhtasar Hülâsası"
+ },
+ {
+  "baslik": "Birinci Kelime",
+  "sayfa": 608,
+  "seviye": 4,
+  "yol": "Onbeşinci Şua > Elhüccetüzzehra > Birinci Makam > Fatiha-i Şerife'nin Bir Muhtasar Hülâsası > Birinci Kelime"
+ },
+ {
+  "baslik": "İkinci Kelime",
+  "sayfa": 609,
+  "seviye": 4,
+  "yol": "Onbeşinci Şua > Elhüccetüzzehra > Birinci Makam > Fatiha-i Şerife'nin Bir Muhtasar Hülâsası > İkinci Kelime"
+ },
+ {
+  "baslik": "Üçüncü Kelime",
+  "sayfa": 609,
+  "seviye": 4,
+  "yol": "Onbeşinci Şua > Elhüccetüzzehra > Birinci Makam > Fatiha-i Şerife'nin Bir Muhtasar Hülâsası > Üçüncü Kelime"
+ },
+ {
+  "baslik": "Dördüncü Kelime",
+  "sayfa": 611,
+  "seviye": 4,
+  "yol": "Onbeşinci Şua > Elhüccetüzzehra > Birinci Makam > Fatiha-i Şerife'nin Bir Muhtasar Hülâsası > Dördüncü Kelime"
+ },
+ {
+  "baslik": "Beşinci Kelime",
+  "sayfa": 612,
+  "seviye": 4,
+  "yol": "Onbeşinci Şua > Elhüccetüzzehra > Birinci Makam > Fatiha-i Şerife'nin Bir Muhtasar Hülâsası > Beşinci Kelime"
+ },
+ {
+  "baslik": "Altıncı Kelime",
+  "sayfa": 615,
+  "seviye": 4,
+  "yol": "Onbeşinci Şua > Elhüccetüzzehra > Birinci Makam > Fatiha-i Şerife'nin Bir Muhtasar Hülâsası > Altıncı Kelime"
+ },
+ {
+  "baslik": "Yedinci Kelime",
+  "sayfa": 615,
+  "seviye": 4,
+  "yol": "Onbeşinci Şua > Elhüccetüzzehra > Birinci Makam > Fatiha-i Şerife'nin Bir Muhtasar Hülâsası > Yedinci Kelime"
+ },
+ {
+  "baslik": "Sekizinci Kelime",
+  "sayfa": 617,
+  "seviye": 4,
+  "yol": "Onbeşinci Şua > Elhüccetüzzehra > Birinci Makam > Fatiha-i Şerife'nin Bir Muhtasar Hülâsası > Sekizinci Kelime"
+ },
+ {
+  "baslik": "Dokuzuncu Kelime",
+  "sayfa": 618,
+  "seviye": 4,
+  "yol": "Onbeşinci Şua > Elhüccetüzzehra > Birinci Makam > Fatiha-i Şerife'nin Bir Muhtasar Hülâsası > Dokuzuncu Kelime"
+ },
+ {
+  "baslik": "Üçüncü Medrese-i Yusufiye'nin tek bir dersinin Üçüncü Kısmı",
+  "sayfa": 620,
+  "seviye": 3,
+  "yol": "Onbeşinci Şua > Elhüccetüzzehra > Birinci Makam > Üçüncü Medrese-i Yusufiye'nin tek bir dersinin Üçüncü Kısmı"
+ },
+ {
+  "baslik": "Mukaddime",
+  "sayfa": 620,
+  "seviye": 4,
+  "yol": "Onbeşinci Şua > Elhüccetüzzehra > Birinci Makam > Üçüncü Medrese-i Yusufiye'nin tek bir dersinin Üçüncü Kısmı > Mukaddime"
+ },
+ {
+  "baslik": "Birinci İşaret",
+  "sayfa": 621,
+  "seviye": 4,
+  "yol": "Onbeşinci Şua > Elhüccetüzzehra > Birinci Makam > Üçüncü Medrese-i Yusufiye'nin tek bir dersinin Üçüncü Kısmı > Birinci İşaret"
+ },
+ {
+  "baslik": "İkinci İşaret",
+  "sayfa": 621,
+  "seviye": 4,
+  "yol": "Onbeşinci Şua > Elhüccetüzzehra > Birinci Makam > Üçüncü Medrese-i Yusufiye'nin tek bir dersinin Üçüncü Kısmı > İkinci İşaret"
+ },
+ {
+  "baslik": "Birincisi",
+  "sayfa": 622,
+  "seviye": 4,
+  "yol": "Onbeşinci Şua > Elhüccetüzzehra > Birinci Makam > Üçüncü Medrese-i Yusufiye'nin tek bir dersinin Üçüncü Kısmı > Birincisi"
+ },
+ {
+  "baslik": "İkinci Şehadet",
+  "sayfa": 623,
+  "seviye": 4,
+  "yol": "Onbeşinci Şua > Elhüccetüzzehra > Birinci Makam > Üçüncü Medrese-i Yusufiye'nin tek bir dersinin Üçüncü Kısmı > İkinci Şehadet"
+ },
+ {
+  "baslik": "Üçüncü Küllî Şehadet",
+  "sayfa": 623,
+  "seviye": 4,
+  "yol": "Onbeşinci Şua > Elhüccetüzzehra > Birinci Makam > Üçüncü Medrese-i Yusufiye'nin tek bir dersinin Üçüncü Kısmı > Üçüncü Küllî Şehadet"
+ },
+ {
+  "baslik": "Dördüncü Şehadet",
+  "sayfa": 624,
+  "seviye": 4,
+  "yol": "Onbeşinci Şua > Elhüccetüzzehra > Birinci Makam > Üçüncü Medrese-i Yusufiye'nin tek bir dersinin Üçüncü Kısmı > Dördüncü Şehadet"
+ },
+ {
+  "baslik": "Beşinci, Altıncı, Yedinci, Sekizinci Küllî Şehadetler",
+  "sayfa": 625,
+  "seviye": 4,
+  "yol": "Onbeşinci Şua > Elhüccetüzzehra > Birinci Makam > Üçüncü Medrese-i Yusufiye'nin tek bir dersinin Üçüncü Kısmı > Beşinci, Altıncı, Yedinci, Sekizinci Küllî Şehadetler"
+ },
+ {
+  "baslik": "Dokuzuncusu",
+  "sayfa": 627,
+  "seviye": 4,
+  "yol": "Onbeşinci Şua > Elhüccetüzzehra > Birinci Makam > Üçüncü Medrese-i Yusufiye'nin tek bir dersinin Üçüncü Kısmı > Dokuzuncusu"
+ },
+ {
+  "baslik": "Onuncusu",
+  "sayfa": 627,
+  "seviye": 4,
+  "yol": "Onbeşinci Şua > Elhüccetüzzehra > Birinci Makam > Üçüncü Medrese-i Yusufiye'nin tek bir dersinin Üçüncü Kısmı > Onuncusu"
+ },
+ {
+  "baslik": "Onbirincisi",
+  "sayfa": 627,
+  "seviye": 4,
+  "yol": "Onbeşinci Şua > Elhüccetüzzehra > Birinci Makam > Üçüncü Medrese-i Yusufiye'nin tek bir dersinin Üçüncü Kısmı > Onbirincisi"
+ },
+ {
+  "baslik": "Onikincisi",
+  "sayfa": 628,
+  "seviye": 4,
+  "yol": "Onbeşinci Şua > Elhüccetüzzehra > Birinci Makam > Üçüncü Medrese-i Yusufiye'nin tek bir dersinin Üçüncü Kısmı > Onikincisi"
+ },
+ {
+  "baslik": "Onüçüncü Şehadet",
+  "sayfa": 628,
+  "seviye": 4,
+  "yol": "Onbeşinci Şua > Elhüccetüzzehra > Birinci Makam > Üçüncü Medrese-i Yusufiye'nin tek bir dersinin Üçüncü Kısmı > Onüçüncü Şehadet"
+ },
+ {
+  "baslik": "Ondördüncü Şehadet",
+  "sayfa": 629,
+  "seviye": 4,
+  "yol": "Onbeşinci Şua > Elhüccetüzzehra > Birinci Makam > Üçüncü Medrese-i Yusufiye'nin tek bir dersinin Üçüncü Kısmı > Ondördüncü Şehadet"
+ },
+ {
+  "baslik": "Onbeşinci Şehadet",
+  "sayfa": 631,
+  "seviye": 4,
+  "yol": "Onbeşinci Şua > Elhüccetüzzehra > Birinci Makam > Üçüncü Medrese-i Yusufiye'nin tek bir dersinin Üçüncü Kısmı > Onbeşinci Şehadet"
+ },
+ {
+  "baslik": "Elhüccetüzzehra'nın İkinci Makamı",
+  "sayfa": 635,
+  "seviye": 2,
+  "yol": "Onbeşinci Şua > Elhüccetüzzehra > Elhüccetüzzehra'nın İkinci Makamı"
+ },
+ {
+  "baslik": "Onbeş Delilden Birincisi",
+  "sayfa": 646,
+  "seviye": 3,
+  "yol": "Onbeşinci Şua > Elhüccetüzzehra > Elhüccetüzzehra'nın İkinci Makamı > Onbeş Delilden Birincisi"
+ },
+ {
+  "baslik": "İkinci Delil",
+  "sayfa": 646,
+  "seviye": 3,
+  "yol": "Onbeşinci Şua > Elhüccetüzzehra > Elhüccetüzzehra'nın İkinci Makamı > İkinci Delil"
+ },
+ {
+  "baslik": "Üçüncü Delil",
+  "sayfa": 647,
+  "seviye": 3,
+  "yol": "Onbeşinci Şua > Elhüccetüzzehra > Elhüccetüzzehra'nın İkinci Makamı > Üçüncü Delil"
+ },
+ {
+  "baslik": "Dördüncü Delil",
+  "sayfa": 647,
+  "seviye": 3,
+  "yol": "Onbeşinci Şua > Elhüccetüzzehra > Elhüccetüzzehra'nın İkinci Makamı > Dördüncü Delil"
+ },
+ {
+  "baslik": "İhtar",
+  "sayfa": 648,
+  "seviye": 3,
+  "yol": "Onbeşinci Şua > Elhüccetüzzehra > Elhüccetüzzehra'nın İkinci Makamı > İhtar"
+ },
+ {
+  "baslik": "Beşinci ve Altıncı Delil",
+  "sayfa": 648,
+  "seviye": 3,
+  "yol": "Onbeşinci Şua > Elhüccetüzzehra > Elhüccetüzzehra'nın İkinci Makamı > Beşinci ve Altıncı Delil"
+ },
+ {
+  "baslik": "Yedinci, Sekizinci Delil",
+  "sayfa": 649,
+  "seviye": 3,
+  "yol": "Onbeşinci Şua > Elhüccetüzzehra > Elhüccetüzzehra'nın İkinci Makamı > Yedinci, Sekizinci Delil"
+ },
+ {
+  "baslik": "Dokuzuncu, Onuncu Delil",
+  "sayfa": 650,
+  "seviye": 3,
+  "yol": "Onbeşinci Şua > Elhüccetüzzehra > Elhüccetüzzehra'nın İkinci Makamı > Dokuzuncu, Onuncu Delil"
+ },
+ {
+  "baslik": "Onbirinci Delil",
+  "sayfa": 651,
+  "seviye": 3,
+  "yol": "Onbeşinci Şua > Elhüccetüzzehra > Elhüccetüzzehra'nın İkinci Makamı > Onbirinci Delil"
+ },
+ {
+  "baslik": "Birinci Şua",
+  "sayfa": 685,
+  "seviye": 0,
+  "yol": "Birinci Şua"
+ },
+ {
+  "baslik": "Birinci Sual",
+  "sayfa": 685,
+  "seviye": 1,
+  "yol": "Birinci Şua > Birinci Sual"
+ },
+ {
+  "baslik": "İkinci Sual",
+  "sayfa": 685,
+  "seviye": 1,
+  "yol": "Birinci Şua > İkinci Sual"
+ },
+ {
+  "baslik": "Birincisi",
+  "sayfa": 687,
+  "seviye": 2,
+  "yol": "Birinci Şua > İkinci Sual > Birincisi"
+ },
+ {
+  "baslik": "Risale-i Nur'a bakan Birinci Cümlesi",
+  "sayfa": 687,
+  "seviye": 3,
+  "yol": "Birinci Şua > İkinci Sual > Birincisi > Risale-i Nur'a bakan Birinci Cümlesi"
+ },
+ {
+  "baslik": "İkinci cümlesi",
+  "sayfa": 688,
+  "seviye": 3,
+  "yol": "Birinci Şua > İkinci Sual > Birincisi > İkinci cümlesi"
+ },
+ {
+  "baslik": "Üçüncü Cümlesi",
+  "sayfa": 688,
+  "seviye": 3,
+  "yol": "Birinci Şua > İkinci Sual > Birincisi > Üçüncü Cümlesi"
+ },
+ {
+  "baslik": "Dördüncü Cümlesi",
+  "sayfa": 688,
+  "seviye": 3,
+  "yol": "Birinci Şua > İkinci Sual > Birincisi > Dördüncü Cümlesi"
+ },
+ {
+  "baslik": "Beşinci Cümlesi",
+  "sayfa": 689,
+  "seviye": 3,
+  "yol": "Birinci Şua > İkinci Sual > Birincisi > Beşinci Cümlesi"
+ },
+ {
+  "baslik": "Tenbih",
+  "sayfa": 691,
+  "seviye": 3,
+  "yol": "Birinci Şua > İkinci Sual > Birincisi > Tenbih"
+ },
+ {
+  "baslik": "Resail-in Nur'a işaret eden İkinci Âyet",
+  "sayfa": 692,
+  "seviye": 2,
+  "yol": "Birinci Şua > İkinci Sual > Resail-in Nur'a işaret eden İkinci Âyet"
+ },
+ {
+  "baslik": "Üçüncü Âyet-i Meşhure",
+  "sayfa": 693,
+  "seviye": 2,
+  "yol": "Birinci Şua > İkinci Sual > Üçüncü Âyet-i Meşhure"
+ },
+ {
+  "baslik": "Dördüncü Âyet-i Meşhure",
+  "sayfa": 693,
+  "seviye": 2,
+  "yol": "Birinci Şua > İkinci Sual > Dördüncü Âyet-i Meşhure"
+ },
+ {
+  "baslik": "Beşinci Âyet",
+  "sayfa": 694,
+  "seviye": 2,
+  "yol": "Birinci Şua > İkinci Sual > Beşinci Âyet"
+ },
+ {
+  "baslik": "Altıncı Âyet",
+  "sayfa": 698,
+  "seviye": 2,
+  "yol": "Birinci Şua > İkinci Sual > Altıncı Âyet"
+ },
+ {
+  "baslik": "Yedinci Âyet",
+  "sayfa": 699,
+  "seviye": 2,
+  "yol": "Birinci Şua > İkinci Sual > Yedinci Âyet"
+ },
+ {
+  "baslik": "Sekizinci Âyet",
+  "sayfa": 699,
+  "seviye": 2,
+  "yol": "Birinci Şua > İkinci Sual > Sekizinci Âyet"
+ },
+ {
+  "baslik": "Dokuzuncu Âyet",
+  "sayfa": 700,
+  "seviye": 2,
+  "yol": "Birinci Şua > İkinci Sual > Dokuzuncu Âyet"
+ },
+ {
+  "baslik": "Onuncu Âyet",
+  "sayfa": 700,
+  "seviye": 2,
+  "yol": "Birinci Şua > İkinci Sual > Onuncu Âyet"
+ },
+ {
+  "baslik": "Onbirinci Âyet",
+  "sayfa": 700,
+  "seviye": 2,
+  "yol": "Birinci Şua > İkinci Sual > Onbirinci Âyet"
+ },
+ {
+  "baslik": "Onikinci Âyet",
+  "sayfa": 700,
+  "seviye": 2,
+  "yol": "Birinci Şua > İkinci Sual > Onikinci Âyet"
+ },
+ {
+  "baslik": "Onüçüncü Âyet",
+  "sayfa": 701,
+  "seviye": 2,
+  "yol": "Birinci Şua > İkinci Sual > Onüçüncü Âyet"
+ },
+ {
+  "baslik": "Ondördüncü Âyet",
+  "sayfa": 701,
+  "seviye": 2,
+  "yol": "Birinci Şua > İkinci Sual > Ondördüncü Âyet"
+ },
+ {
+  "baslik": "Onbeşinci Âyet",
+  "sayfa": 703,
+  "seviye": 2,
+  "yol": "Birinci Şua > İkinci Sual > Onbeşinci Âyet"
+ },
+ {
+  "baslik": "Onaltıncı Âyet",
+  "sayfa": 703,
+  "seviye": 2,
+  "yol": "Birinci Şua > İkinci Sual > Onaltıncı Âyet"
+ },
+ {
+  "baslik": "Onyedinci Âyet",
+  "sayfa": 704,
+  "seviye": 2,
+  "yol": "Birinci Şua > İkinci Sual > Onyedinci Âyet"
+ },
+ {
+  "baslik": "Onsekizinci Âyet",
+  "sayfa": 705,
+  "seviye": 2,
+  "yol": "Birinci Şua > İkinci Sual > Onsekizinci Âyet"
+ },
+ {
+  "baslik": "Ondokuzuncu Âyet",
+  "sayfa": 705,
+  "seviye": 2,
+  "yol": "Birinci Şua > İkinci Sual > Ondokuzuncu Âyet"
+ },
+ {
+  "baslik": "Yirminci Âyet",
+  "sayfa": 706,
+  "seviye": 2,
+  "yol": "Birinci Şua > İkinci Sual > Yirminci Âyet"
+ },
+ {
+  "baslik": "Yirmibirinci Âyet veya Âyetler",
+  "sayfa": 706,
+  "seviye": 2,
+  "yol": "Birinci Şua > İkinci Sual > Yirmibirinci Âyet veya Âyetler"
+ },
+ {
+  "baslik": "Yirmiikinci Âyet ve Âyetler",
+  "sayfa": 709,
+  "seviye": 2,
+  "yol": "Birinci Şua > İkinci Sual > Yirmiikinci Âyet ve Âyetler"
+ },
+ {
+  "baslik": "Yirmiüçüncü Âyet",
+  "sayfa": 710,
+  "seviye": 2,
+  "yol": "Birinci Şua > İkinci Sual > Yirmiüçüncü Âyet"
+ },
+ {
+  "baslik": "Yirmidördüncü Âyet ve Âyetler",
+  "sayfa": 710,
+  "seviye": 2,
+  "yol": "Birinci Şua > İkinci Sual > Yirmidördüncü Âyet ve Âyetler"
+ },
+ {
+  "baslik": "Yirmibeşinci Âyet",
+  "sayfa": 714,
+  "seviye": 2,
+  "yol": "Birinci Şua > İkinci Sual > Yirmibeşinci Âyet"
+ },
+ {
+  "baslik": "Yirmialtıncı Âyet",
+  "sayfa": 716,
+  "seviye": 2,
+  "yol": "Birinci Şua > İkinci Sual > Yirmialtıncı Âyet"
+ },
+ {
+  "baslik": "Yirmiyedinci Âyet",
+  "sayfa": 718,
+  "seviye": 2,
+  "yol": "Birinci Şua > İkinci Sual > Yirmiyedinci Âyet"
+ },
+ {
+  "baslik": "Yirmisekizinci Âyet",
+  "sayfa": 719,
+  "seviye": 2,
+  "yol": "Birinci Şua > İkinci Sual > Yirmisekizinci Âyet"
+ },
+ {
+  "baslik": "Yirmidokuzuncu Âyet",
+  "sayfa": 720,
+  "seviye": 2,
+  "yol": "Birinci Şua > İkinci Sual > Yirmidokuzuncu Âyet"
+ },
+ {
+  "baslik": "Yirmidokuzuncu Âyetin sehvine dair tafsilât",
+  "sayfa": 723,
+  "seviye": 2,
+  "yol": "Birinci Şua > İkinci Sual > Yirmidokuzuncu Âyetin sehvine dair tafsilât"
+ },
+ {
+  "baslik": "Üçüncü Âyet",
+  "sayfa": 724,
+  "seviye": 3,
+  "yol": "Birinci Şua > İkinci Sual > Yirmidokuzuncu Âyetin sehvine dair tafsilât > Üçüncü Âyet"
+ },
+ {
+  "baslik": "Dördüncü Âyetin",
+  "sayfa": 725,
+  "seviye": 3,
+  "yol": "Birinci Şua > İkinci Sual > Yirmidokuzuncu Âyetin sehvine dair tafsilât > Dördüncü Âyetin"
+ },
+ {
+  "baslik": "Beşinci Âyette",
+  "sayfa": 726,
+  "seviye": 3,
+  "yol": "Birinci Şua > İkinci Sual > Yirmidokuzuncu Âyetin sehvine dair tafsilât > Beşinci Âyette"
+ },
+ {
+  "baslik": "Sekizinci Şua",
+  "sayfa": 727,
+  "seviye": 0,
+  "yol": "Sekizinci Şua"
+ },
+ {
+  "baslik": "Birincisi",
+  "sayfa": 728,
+  "seviye": 1,
+  "yol": "Sekizinci Şua > Birincisi"
+ },
+ {
+  "baslik": "İkinci Remz",
+  "sayfa": 731,
+  "seviye": 1,
+  "yol": "Sekizinci Şua > İkinci Remz"
+ },
+ {
+  "baslik": "Üçüncü Remz",
+  "sayfa": 733,
+  "seviye": 1,
+  "yol": "Sekizinci Şua > Üçüncü Remz"
+ },
+ {
+  "baslik": "Birincisi",
+  "sayfa": 734,
+  "seviye": 2,
+  "yol": "Sekizinci Şua > Üçüncü Remz > Birincisi"
+ },
+ {
+  "baslik": "İkincisi",
+  "sayfa": 734,
+  "seviye": 2,
+  "yol": "Sekizinci Şua > Üçüncü Remz > İkincisi"
+ },
+ {
+  "baslik": "Üçüncüsü",
+  "sayfa": 734,
+  "seviye": 2,
+  "yol": "Sekizinci Şua > Üçüncü Remz > Üçüncüsü"
+ },
+ {
+  "baslik": "Dördüncü Remz",
+  "sayfa": 737,
+  "seviye": 1,
+  "yol": "Sekizinci Şua > Dördüncü Remz"
+ },
+ {
+  "baslik": "Beşinci Remz",
+  "sayfa": 740,
+  "seviye": 1,
+  "yol": "Sekizinci Şua > Beşinci Remz"
+ },
+ {
+  "baslik": "Altıncı Remz",
+  "sayfa": 742,
+  "seviye": 1,
+  "yol": "Sekizinci Şua > Altıncı Remz"
+ },
+ {
+  "baslik": "Yedinci Remz",
+  "sayfa": 744,
+  "seviye": 1,
+  "yol": "Sekizinci Şua > Yedinci Remz"
+ },
+ {
+  "baslik": "Sekizinci Remz",
+  "sayfa": 748,
+  "seviye": 1,
+  "yol": "Sekizinci Şua > Sekizinci Remz"
+ },
+ {
+  "baslik": "Birinci Sual",
+  "sayfa": 748,
+  "seviye": 2,
+  "yol": "Sekizinci Şua > Sekizinci Remz > Birinci Sual"
+ },
+ {
+  "baslik": "İkinci Sual",
+  "sayfa": 749,
+  "seviye": 2,
+  "yol": "Sekizinci Şua > Sekizinci Remz > İkinci Sual"
+ },
+ {
+  "baslik": "Birincisi",
+  "sayfa": 749,
+  "seviye": 2,
+  "yol": "Sekizinci Şua > Sekizinci Remz > Birincisi"
+ },
+ {
+  "baslik": "İkincisi",
+  "sayfa": 750,
+  "seviye": 2,
+  "yol": "Sekizinci Şua > Sekizinci Remz > İkincisi"
+ },
+ {
+  "baslik": "Üçüncüsü",
+  "sayfa": 750,
+  "seviye": 2,
+  "yol": "Sekizinci Şua > Sekizinci Remz > Üçüncüsü"
+ },
+ {
+  "baslik": "Yirmidokuzuncu Lem'adan İkinci Bâb",
+  "sayfa": 753,
+  "seviye": 1,
+  "yol": "Sekizinci Şua > Yirmidokuzuncu Lem'adan İkinci Bâb"
+ },
+ {
+  "baslik": "Birinci Nokta",
+  "sayfa": 753,
+  "seviye": 2,
+  "yol": "Sekizinci Şua > Yirmidokuzuncu Lem'adan İkinci Bâb > Birinci Nokta"
+ },
+ {
+  "baslik": "İkinci Nokta",
+  "sayfa": 755,
+  "seviye": 2,
+  "yol": "Sekizinci Şua > Yirmidokuzuncu Lem'adan İkinci Bâb > İkinci Nokta"
+ },
+ {
+  "baslik": "Üçüncü Nokta",
+  "sayfa": 756,
+  "seviye": 2,
+  "yol": "Sekizinci Şua > Yirmidokuzuncu Lem'adan İkinci Bâb > Üçüncü Nokta"
+ },
+ {
+  "baslik": "Dördüncü Nokta",
+  "sayfa": 756,
+  "seviye": 2,
+  "yol": "Sekizinci Şua > Yirmidokuzuncu Lem'adan İkinci Bâb > Dördüncü Nokta"
+ },
+ {
+  "baslik": "Beşinci Nokta",
+  "sayfa": 757,
+  "seviye": 2,
+  "yol": "Sekizinci Şua > Yirmidokuzuncu Lem'adan İkinci Bâb > Beşinci Nokta"
+ },
+ {
+  "baslik": "Altıncı Nokta",
+  "sayfa": 757,
+  "seviye": 2,
+  "yol": "Sekizinci Şua > Yirmidokuzuncu Lem'adan İkinci Bâb > Altıncı Nokta"
+ },
+ {
+  "baslik": "Yedinci Nokta",
+  "sayfa": 758,
+  "seviye": 2,
+  "yol": "Sekizinci Şua > Yirmidokuzuncu Lem'adan İkinci Bâb > Yedinci Nokta"
+ },
+ {
+  "baslik": "Sekizinci Nokta",
+  "sayfa": 759,
+  "seviye": 2,
+  "yol": "Sekizinci Şua > Yirmidokuzuncu Lem'adan İkinci Bâb > Sekizinci Nokta"
+ },
+ {
+  "baslik": "Dokuzuncu Nokta",
+  "sayfa": 760,
+  "seviye": 2,
+  "yol": "Sekizinci Şua > Yirmidokuzuncu Lem'adan İkinci Bâb > Dokuzuncu Nokta"
+ },
+ {
+  "baslik": "İÇİNDEKİLER",
+  "sayfa": 763,
+  "seviye": 0,
+  "yol": "İÇİNDEKİLER"
+ }
+]

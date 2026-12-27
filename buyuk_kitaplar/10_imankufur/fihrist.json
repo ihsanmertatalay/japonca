@@ -1,0 +1,470 @@
+[
+ {
+  "baslik": "İman ve Küfür",
+  "sayfa": 4,
+  "seviye": 0,
+  "yol": "İman ve Küfür"
+ },
+ {
+  "baslik": "Bu asırda ikinci dehşetli hal",
+  "sayfa": 10,
+  "seviye": 0,
+  "yol": "Bu asırda ikinci dehşetli hal"
+ },
+ {
+  "baslik": "Birinci Söz",
+  "sayfa": 13,
+  "seviye": 0,
+  "yol": "Birinci Söz"
+ },
+ {
+  "baslik": "İkinci Söz",
+  "sayfa": 16,
+  "seviye": 0,
+  "yol": "İkinci Söz"
+ },
+ {
+  "baslik": "Üçüncü Söz",
+  "sayfa": 19,
+  "seviye": 0,
+  "yol": "Üçüncü Söz"
+ },
+ {
+  "baslik": "Dördüncü Söz",
+  "sayfa": 22,
+  "seviye": 0,
+  "yol": "Dördüncü Söz"
+ },
+ {
+  "baslik": "Beşinci Söz",
+  "sayfa": 25,
+  "seviye": 0,
+  "yol": "Beşinci Söz"
+ },
+ {
+  "baslik": "Altıncı Söz",
+  "sayfa": 28,
+  "seviye": 0,
+  "yol": "Altıncı Söz"
+ },
+ {
+  "baslik": "Yedinci Söz",
+  "sayfa": 34,
+  "seviye": 0,
+  "yol": "Yedinci Söz"
+ },
+ {
+  "baslik": "Sekizinci Söz",
+  "sayfa": 40,
+  "seviye": 0,
+  "yol": "Sekizinci Söz"
+ },
+ {
+  "baslik": "Onikinci Söz",
+  "sayfa": 49,
+  "seviye": 0,
+  "yol": "Onikinci Söz"
+ },
+ {
+  "baslik": "İKİNCİ ESAS",
+  "sayfa": 49,
+  "seviye": 1,
+  "yol": "Onikinci Söz > İKİNCİ ESAS"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ ESAS",
+  "sayfa": 50,
+  "seviye": 1,
+  "yol": "Onikinci Söz > ÜÇÜNCÜ ESAS"
+ },
+ {
+  "baslik": "Onüçüncü Sözün İkinci Makamı",
+  "sayfa": 51,
+  "seviye": 0,
+  "yol": "Onüçüncü Sözün İkinci Makamı"
+ },
+ {
+  "baslik": "Onyedinci Söz",
+  "sayfa": 72,
+  "seviye": 0,
+  "yol": "Onyedinci Söz"
+ },
+ {
+  "baslik": "Kalbe Farisî Olarak Tahattur Eden Bir Münacat",
+  "sayfa": 77,
+  "seviye": 1,
+  "yol": "Onyedinci Söz > Kalbe Farisî Olarak Tahattur Eden Bir Münacat"
+ },
+ {
+  "baslik": "Birinci Levha",
+  "sayfa": 91,
+  "seviye": 1,
+  "yol": "Onyedinci Söz > Birinci Levha"
+ },
+ {
+  "baslik": "İkinci Levha",
+  "sayfa": 92,
+  "seviye": 1,
+  "yol": "Onyedinci Söz > İkinci Levha"
+ },
+ {
+  "baslik": "Yirmiüçüncü Söz",
+  "sayfa": 93,
+  "seviye": 0,
+  "yol": "Yirmiüçüncü Söz"
+ },
+ {
+  "baslik": "Birinci Mebhas",
+  "sayfa": 93,
+  "seviye": 1,
+  "yol": "Yirmiüçüncü Söz > Birinci Mebhas"
+ },
+ {
+  "baslik": "Birinci Nokta",
+  "sayfa": 93,
+  "seviye": 2,
+  "yol": "Yirmiüçüncü Söz > Birinci Mebhas > Birinci Nokta"
+ },
+ {
+  "baslik": "İkinci Nokta",
+  "sayfa": 95,
+  "seviye": 2,
+  "yol": "Yirmiüçüncü Söz > Birinci Mebhas > İkinci Nokta"
+ },
+ {
+  "baslik": "Üçüncü Nokta",
+  "sayfa": 98,
+  "seviye": 2,
+  "yol": "Yirmiüçüncü Söz > Birinci Mebhas > Üçüncü Nokta"
+ },
+ {
+  "baslik": "Dördüncü Nokta",
+  "sayfa": 99,
+  "seviye": 2,
+  "yol": "Yirmiüçüncü Söz > Birinci Mebhas > Dördüncü Nokta"
+ },
+ {
+  "baslik": "Beşinci Nokta",
+  "sayfa": 101,
+  "seviye": 2,
+  "yol": "Yirmiüçüncü Söz > Birinci Mebhas > Beşinci Nokta"
+ },
+ {
+  "baslik": "İkinci Mebhas",
+  "sayfa": 105,
+  "seviye": 1,
+  "yol": "Yirmiüçüncü Söz > İkinci Mebhas"
+ },
+ {
+  "baslik": "Birinci Nükte",
+  "sayfa": 105,
+  "seviye": 2,
+  "yol": "Yirmiüçüncü Söz > İkinci Mebhas > Birinci Nükte"
+ },
+ {
+  "baslik": "İkinci Nükte",
+  "sayfa": 108,
+  "seviye": 2,
+  "yol": "Yirmiüçüncü Söz > İkinci Mebhas > İkinci Nükte"
+ },
+ {
+  "baslik": "Üçüncü Nükte",
+  "sayfa": 111,
+  "seviye": 2,
+  "yol": "Yirmiüçüncü Söz > İkinci Mebhas > Üçüncü Nükte"
+ },
+ {
+  "baslik": "Dördüncü Nükte",
+  "sayfa": 117,
+  "seviye": 2,
+  "yol": "Yirmiüçüncü Söz > İkinci Mebhas > Dördüncü Nükte"
+ },
+ {
+  "baslik": "Beşinci Nükte",
+  "sayfa": 119,
+  "seviye": 2,
+  "yol": "Yirmiüçüncü Söz > İkinci Mebhas > Beşinci Nükte"
+ },
+ {
+  "baslik": "Yirmidördüncü Söz'den",
+  "sayfa": 123,
+  "seviye": 0,
+  "yol": "Yirmidördüncü Söz'den"
+ },
+ {
+  "baslik": "Beşinci Dal",
+  "sayfa": 123,
+  "seviye": 1,
+  "yol": "Yirmidördüncü Söz'den > Beşinci Dal"
+ },
+ {
+  "baslik": "Birinci Meyve",
+  "sayfa": 123,
+  "seviye": 2,
+  "yol": "Yirmidördüncü Söz'den > Beşinci Dal > Birinci Meyve"
+ },
+ {
+  "baslik": "İkinci Meyve",
+  "sayfa": 126,
+  "seviye": 2,
+  "yol": "Yirmidördüncü Söz'den > Beşinci Dal > İkinci Meyve"
+ },
+ {
+  "baslik": "Üçüncü Meyve",
+  "sayfa": 129,
+  "seviye": 2,
+  "yol": "Yirmidördüncü Söz'den > Beşinci Dal > Üçüncü Meyve"
+ },
+ {
+  "baslik": "Dördüncü Meyve",
+  "sayfa": 130,
+  "seviye": 2,
+  "yol": "Yirmidördüncü Söz'den > Beşinci Dal > Dördüncü Meyve"
+ },
+ {
+  "baslik": "Beşinci Meyve",
+  "sayfa": 131,
+  "seviye": 2,
+  "yol": "Yirmidördüncü Söz'den > Beşinci Dal > Beşinci Meyve"
+ },
+ {
+  "baslik": "Yirmibeşinci Söz'den İkinci Cilve@İkinci Cilve",
+  "sayfa": 133,
+  "seviye": 0,
+  "yol": "Yirmibeşinci Söz'den İkinci Cilve@İkinci Cilve"
+ },
+ {
+  "baslik": "Meyve Risalesinden 10.meselenin hatimesi iki haşiye@Onuncu mes'elenin",
+  "sayfa": 141,
+  "seviye": 0,
+  "yol": "Meyve Risalesinden 10.meselenin hatimesi iki haşiye@Onuncu mes'elenin"
+ },
+ {
+  "baslik": "Yirmialtıncı Söz'den",
+  "sayfa": 144,
+  "seviye": 0,
+  "yol": "Yirmialtıncı Söz'den"
+ },
+ {
+  "baslik": "Üçüncü Mebhas'ın sonu",
+  "sayfa": 144,
+  "seviye": 1,
+  "yol": "Yirmialtıncı Söz'den > Üçüncü Mebhas'ın sonu"
+ },
+ {
+  "baslik": "DÖRDÜNCÜ MEBHAS",
+  "sayfa": 145,
+  "seviye": 1,
+  "yol": "Yirmialtıncı Söz'den > DÖRDÜNCÜ MEBHAS"
+ },
+ {
+  "baslik": "Hâtime",
+  "sayfa": 147,
+  "seviye": 1,
+  "yol": "Yirmialtıncı Söz'den > Hâtime"
+ },
+ {
+  "baslik": "Otuzuncu Söz'den Birinci Maksad@Birinci Maksad",
+  "sayfa": 149,
+  "seviye": 0,
+  "yol": "Otuzuncu Söz'den Birinci Maksad@Birinci Maksad"
+ },
+ {
+  "baslik": "Otuzikinci Söz'den İkinci Nokta'nın İkinci Mebhası@İkinci Nokta",
+  "sayfa": 166,
+  "seviye": 0,
+  "yol": "Otuzikinci Söz'den İkinci Nokta'nın İkinci Mebhası@İkinci Nokta"
+ },
+ {
+  "baslik": "Birinci Lem'a",
+  "sayfa": 176,
+  "seviye": 0,
+  "yol": "Birinci Lem'a"
+ },
+ {
+  "baslik": "Onyedinci Lem'adan Beşinci Nota@Beşinci Nota",
+  "sayfa": 180,
+  "seviye": 0,
+  "yol": "Onyedinci Lem'adan Beşinci Nota@Beşinci Nota"
+ },
+ {
+  "baslik": "Yirmidördüncü Lem'a",
+  "sayfa": 190,
+  "seviye": 0,
+  "yol": "Yirmidördüncü Lem'a"
+ },
+ {
+  "baslik": "Birinci Hikmet",
+  "sayfa": 190,
+  "seviye": 1,
+  "yol": "Yirmidördüncü Lem'a > Birinci Hikmet"
+ },
+ {
+  "baslik": "İkinci Hikmet",
+  "sayfa": 192,
+  "seviye": 1,
+  "yol": "Yirmidördüncü Lem'a > İkinci Hikmet"
+ },
+ {
+  "baslik": "Üçüncü Hikmet",
+  "sayfa": 193,
+  "seviye": 1,
+  "yol": "Yirmidördüncü Lem'a > Üçüncü Hikmet"
+ },
+ {
+  "baslik": "Birinci Mektub'un Dördüncü Suali",
+  "sayfa": 197,
+  "seviye": 0,
+  "yol": "Birinci Mektub'un Dördüncü Suali"
+ },
+ {
+  "baslik": "Dokuzuncu Mektub'dan",
+  "sayfa": 200,
+  "seviye": 0,
+  "yol": "Dokuzuncu Mektub'dan"
+ },
+ {
+  "baslik": "Yirmidokuzuncu Mektub'dan Beşinci Risale olan Beşinci Kısım@Beşinci Risale",
+  "sayfa": 204,
+  "seviye": 0,
+  "yol": "Yirmidokuzuncu Mektub'dan Beşinci Risale olan Beşinci Kısım@Beşinci Risale"
+ },
+ {
+  "baslik": "Gençlik Rehberi'nden",
+  "sayfa": 209,
+  "seviye": 0,
+  "yol": "Gençlik Rehberi'nden"
+ },
+ {
+  "baslik": "Birden ihtar edilen bir mes'ele-i mühimme",
+  "sayfa": 213,
+  "seviye": 0,
+  "yol": "Birden ihtar edilen bir mes'ele-i mühimme"
+ },
+ {
+  "baslik": "Meyve Risalesi'nden",
+  "sayfa": 215,
+  "seviye": 0,
+  "yol": "Meyve Risalesi'nden"
+ },
+ {
+  "baslik": "İkinci Mes'elenin Hülâsası",
+  "sayfa": 215,
+  "seviye": 1,
+  "yol": "Meyve Risalesi'nden > İkinci Mes'elenin Hülâsası"
+ },
+ {
+  "baslik": "Üçüncü Mes'ele",
+  "sayfa": 220,
+  "seviye": 1,
+  "yol": "Meyve Risalesi'nden > Üçüncü Mes'ele"
+ },
+ {
+  "baslik": "Dördüncü Mes'ele",
+  "sayfa": 225,
+  "seviye": 1,
+  "yol": "Meyve Risalesi'nden > Dördüncü Mes'ele"
+ },
+ {
+  "baslik": "Sekizinci Mes'elenin Bir Hülâsası",
+  "sayfa": 228,
+  "seviye": 1,
+  "yol": "Meyve Risalesi'nden > Sekizinci Mes'elenin Bir Hülâsası"
+ },
+ {
+  "baslik": "Birincisi",
+  "sayfa": 228,
+  "seviye": 2,
+  "yol": "Meyve Risalesi'nden > Sekizinci Mes'elenin Bir Hülâsası > Birincisi"
+ },
+ {
+  "baslik": "İkinci meyvesi ve hayat-ı şahsiyeye bakan bir faidesi",
+  "sayfa": 229,
+  "seviye": 2,
+  "yol": "Meyve Risalesi'nden > Sekizinci Mes'elenin Bir Hülâsası > İkinci meyvesi ve hayat-ı şahsiyeye bakan bir faidesi"
+ },
+ {
+  "baslik": "Hayat-ı şahsiyeye ait üçüncü bir faidesi",
+  "sayfa": 230,
+  "seviye": 2,
+  "yol": "Meyve Risalesi'nden > Sekizinci Mes'elenin Bir Hülâsası > Hayat-ı şahsiyeye ait üçüncü bir faidesi"
+ },
+ {
+  "baslik": "Dördüncü bir faidesi ki, insanın hayat-ı içtimaiyesine bakıyor",
+  "sayfa": 231,
+  "seviye": 2,
+  "yol": "Meyve Risalesi'nden > Sekizinci Mes'elenin Bir Hülâsası > Dördüncü bir faidesi ki, insanın hayat-ı içtimaiyesine bakıyor"
+ },
+ {
+  "baslik": "Elhüccetüzzehra'nın İkinci Makamı",
+  "sayfa": 236,
+  "seviye": 0,
+  "yol": "Elhüccetüzzehra'nın İkinci Makamı"
+ },
+ {
+  "baslik": "Yirmidokuzuncu Lem'adan İkinci Bâb@İkinci Bâb",
+  "sayfa": 243,
+  "seviye": 0,
+  "yol": "Yirmidokuzuncu Lem'adan İkinci Bâb@İkinci Bâb"
+ },
+ {
+  "baslik": "Birinci Nokta",
+  "sayfa": 243,
+  "seviye": 1,
+  "yol": "Yirmidokuzuncu Lem'adan İkinci Bâb@İkinci Bâb > Birinci Nokta"
+ },
+ {
+  "baslik": "İkinci Nokta",
+  "sayfa": 246,
+  "seviye": 1,
+  "yol": "Yirmidokuzuncu Lem'adan İkinci Bâb@İkinci Bâb > İkinci Nokta"
+ },
+ {
+  "baslik": "Üçüncü Nokta",
+  "sayfa": 247,
+  "seviye": 1,
+  "yol": "Yirmidokuzuncu Lem'adan İkinci Bâb@İkinci Bâb > Üçüncü Nokta"
+ },
+ {
+  "baslik": "Dördüncü Nokta",
+  "sayfa": 248,
+  "seviye": 1,
+  "yol": "Yirmidokuzuncu Lem'adan İkinci Bâb@İkinci Bâb > Dördüncü Nokta"
+ },
+ {
+  "baslik": "Beşinci Nokta",
+  "sayfa": 248,
+  "seviye": 1,
+  "yol": "Yirmidokuzuncu Lem'adan İkinci Bâb@İkinci Bâb > Beşinci Nokta"
+ },
+ {
+  "baslik": "Altıncı Nokta",
+  "sayfa": 249,
+  "seviye": 1,
+  "yol": "Yirmidokuzuncu Lem'adan İkinci Bâb@İkinci Bâb > Altıncı Nokta"
+ },
+ {
+  "baslik": "Yedinci Nokta",
+  "sayfa": 250,
+  "seviye": 1,
+  "yol": "Yirmidokuzuncu Lem'adan İkinci Bâb@İkinci Bâb > Yedinci Nokta"
+ },
+ {
+  "baslik": "Sekizinci Nokta",
+  "sayfa": 251,
+  "seviye": 1,
+  "yol": "Yirmidokuzuncu Lem'adan İkinci Bâb@İkinci Bâb > Sekizinci Nokta"
+ },
+ {
+  "baslik": "Dokuzuncu Nokta",
+  "sayfa": 252,
+  "seviye": 1,
+  "yol": "Yirmidokuzuncu Lem'adan İkinci Bâb@İkinci Bâb > Dokuzuncu Nokta"
+ },
+ {
+  "baslik": "Lemaat'tan",
+  "sayfa": 253,
+  "seviye": 0,
+  "yol": "Lemaat'tan"
+ }
+]

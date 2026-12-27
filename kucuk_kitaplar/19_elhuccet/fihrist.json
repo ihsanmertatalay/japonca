@@ -1,0 +1,374 @@
+[
+ {
+  "baslik": "ELHÜCCETÜZZEHRA",
+  "sayfa": 4,
+  "seviye": 0,
+  "yol": "ELHÜCCETÜZZEHRA"
+ },
+ {
+  "baslik": "İki Makamdır",
+  "sayfa": 5,
+  "seviye": 0,
+  "yol": "İki Makamdır"
+ },
+ {
+  "baslik": "Birinci Makam",
+  "sayfa": 6,
+  "seviye": 0,
+  "yol": "Birinci Makam"
+ },
+ {
+  "baslik": "Üç Kısımdır",
+  "sayfa": 6,
+  "seviye": 1,
+  "yol": "Birinci Makam > Üç Kısımdır"
+ },
+ {
+  "baslik": "Birinci Kelime",
+  "sayfa": 8,
+  "seviye": 2,
+  "yol": "Birinci Makam > Üç Kısımdır > Birinci Kelime"
+ },
+ {
+  "baslik": "İkinci Kelime",
+  "sayfa": 9,
+  "seviye": 2,
+  "yol": "Birinci Makam > Üç Kısımdır > İkinci Kelime"
+ },
+ {
+  "baslik": "Üçüncü Kelime",
+  "sayfa": 10,
+  "seviye": 2,
+  "yol": "Birinci Makam > Üç Kısımdır > Üçüncü Kelime"
+ },
+ {
+  "baslik": "Dördüncü Kelime",
+  "sayfa": 11,
+  "seviye": 2,
+  "yol": "Birinci Makam > Üç Kısımdır > Dördüncü Kelime"
+ },
+ {
+  "baslik": "Beşinci Kelime",
+  "sayfa": 12,
+  "seviye": 2,
+  "yol": "Birinci Makam > Üç Kısımdır > Beşinci Kelime"
+ },
+ {
+  "baslik": "Altıncı Kelime",
+  "sayfa": 13,
+  "seviye": 2,
+  "yol": "Birinci Makam > Üç Kısımdır > Altıncı Kelime"
+ },
+ {
+  "baslik": "Yedinci Kelime",
+  "sayfa": 14,
+  "seviye": 2,
+  "yol": "Birinci Makam > Üç Kısımdır > Yedinci Kelime"
+ },
+ {
+  "baslik": "Sekizinci Kelime",
+  "sayfa": 16,
+  "seviye": 2,
+  "yol": "Birinci Makam > Üç Kısımdır > Sekizinci Kelime"
+ },
+ {
+  "baslik": "Dokuzuncu Kelime",
+  "sayfa": 17,
+  "seviye": 2,
+  "yol": "Birinci Makam > Üç Kısımdır > Dokuzuncu Kelime"
+ },
+ {
+  "baslik": "Onuncu Kelime",
+  "sayfa": 20,
+  "seviye": 2,
+  "yol": "Birinci Makam > Üç Kısımdır > Onuncu Kelime"
+ },
+ {
+  "baslik": "Onbirinci Kelime",
+  "sayfa": 23,
+  "seviye": 2,
+  "yol": "Birinci Makam > Üç Kısımdır > Onbirinci Kelime"
+ },
+ {
+  "baslik": "Fatiha-i Şerife'nin Bir Muhtasar Hülâsası",
+  "sayfa": 27,
+  "seviye": 1,
+  "yol": "Birinci Makam > Fatiha-i Şerife'nin Bir Muhtasar Hülâsası"
+ },
+ {
+  "baslik": "Birinci Kelime",
+  "sayfa": 28,
+  "seviye": 2,
+  "yol": "Birinci Makam > Fatiha-i Şerife'nin Bir Muhtasar Hülâsası > Birinci Kelime"
+ },
+ {
+  "baslik": "İkinci Kelime",
+  "sayfa": 29,
+  "seviye": 2,
+  "yol": "Birinci Makam > Fatiha-i Şerife'nin Bir Muhtasar Hülâsası > İkinci Kelime"
+ },
+ {
+  "baslik": "Üçüncü Kelime",
+  "sayfa": 30,
+  "seviye": 2,
+  "yol": "Birinci Makam > Fatiha-i Şerife'nin Bir Muhtasar Hülâsası > Üçüncü Kelime"
+ },
+ {
+  "baslik": "Dördüncü Kelime",
+  "sayfa": 33,
+  "seviye": 2,
+  "yol": "Birinci Makam > Fatiha-i Şerife'nin Bir Muhtasar Hülâsası > Dördüncü Kelime"
+ },
+ {
+  "baslik": "Beşinci Kelime",
+  "sayfa": 35,
+  "seviye": 2,
+  "yol": "Birinci Makam > Fatiha-i Şerife'nin Bir Muhtasar Hülâsası > Beşinci Kelime"
+ },
+ {
+  "baslik": "Altıncı Kelime",
+  "sayfa": 42,
+  "seviye": 2,
+  "yol": "Birinci Makam > Fatiha-i Şerife'nin Bir Muhtasar Hülâsası > Altıncı Kelime"
+ },
+ {
+  "baslik": "Yedinci Kelime",
+  "sayfa": 44,
+  "seviye": 2,
+  "yol": "Birinci Makam > Fatiha-i Şerife'nin Bir Muhtasar Hülâsası > Yedinci Kelime"
+ },
+ {
+  "baslik": "Sekizinci Kelime",
+  "sayfa": 45,
+  "seviye": 2,
+  "yol": "Birinci Makam > Fatiha-i Şerife'nin Bir Muhtasar Hülâsası > Sekizinci Kelime"
+ },
+ {
+  "baslik": "Dokuzuncu Kelime",
+  "sayfa": 48,
+  "seviye": 2,
+  "yol": "Birinci Makam > Fatiha-i Şerife'nin Bir Muhtasar Hülâsası > Dokuzuncu Kelime"
+ },
+ {
+  "baslik": "Mukaddeme",
+  "sayfa": 50,
+  "seviye": 1,
+  "yol": "Birinci Makam > Mukaddeme"
+ },
+ {
+  "baslik": "Birinci İşaret",
+  "sayfa": 51,
+  "seviye": 2,
+  "yol": "Birinci Makam > Mukaddeme > Birinci İşaret"
+ },
+ {
+  "baslik": "İkinci İşaret",
+  "sayfa": 53,
+  "seviye": 2,
+  "yol": "Birinci Makam > Mukaddeme > İkinci İşaret"
+ },
+ {
+  "baslik": "Birincisi",
+  "sayfa": 54,
+  "seviye": 3,
+  "yol": "Birinci Makam > Mukaddeme > İkinci İşaret > Birincisi"
+ },
+ {
+  "baslik": "İkinci Şehadet",
+  "sayfa": 56,
+  "seviye": 3,
+  "yol": "Birinci Makam > Mukaddeme > İkinci İşaret > İkinci Şehadet"
+ },
+ {
+  "baslik": "Üçüncü Küllî Şehadet",
+  "sayfa": 57,
+  "seviye": 3,
+  "yol": "Birinci Makam > Mukaddeme > İkinci İşaret > Üçüncü Küllî Şehadet"
+ },
+ {
+  "baslik": "Dördüncü Şehadet",
+  "sayfa": 59,
+  "seviye": 3,
+  "yol": "Birinci Makam > Mukaddeme > İkinci İşaret > Dördüncü Şehadet"
+ },
+ {
+  "baslik": "Beşinci, Altıncı, Yedinci, Sekizinci Küllî Şehadetler",
+  "sayfa": 60,
+  "seviye": 3,
+  "yol": "Birinci Makam > Mukaddeme > İkinci İşaret > Beşinci, Altıncı, Yedinci, Sekizinci Küllî Şehadetler"
+ },
+ {
+  "baslik": "Dokuzuncu, Onuncu, Onbirinci, Onikinci Şehadetlere işaret eden",
+  "sayfa": 63,
+  "seviye": 3,
+  "yol": "Birinci Makam > Mukaddeme > İkinci İşaret > Dokuzuncu, Onuncu, Onbirinci, Onikinci Şehadetlere işaret eden"
+ },
+ {
+  "baslik": "Onüçüncü Şehadet",
+  "sayfa": 66,
+  "seviye": 3,
+  "yol": "Birinci Makam > Mukaddeme > İkinci İşaret > Onüçüncü Şehadet"
+ },
+ {
+  "baslik": "Ondördüncü Şehadet",
+  "sayfa": 69,
+  "seviye": 3,
+  "yol": "Birinci Makam > Mukaddeme > İkinci İşaret > Ondördüncü Şehadet"
+ },
+ {
+  "baslik": "Onbeşinci Şehadet",
+  "sayfa": 71,
+  "seviye": 3,
+  "yol": "Birinci Makam > Mukaddeme > İkinci İşaret > Onbeşinci Şehadet"
+ },
+ {
+  "baslik": "Elhüccetüzzehra'nın İkinci Makamı",
+  "sayfa": 77,
+  "seviye": 0,
+  "yol": "Elhüccetüzzehra'nın İkinci Makamı"
+ },
+ {
+  "baslik": "Sure-i Nur'da seyahât-ı hayaliye@Birinci âyet-i nur",
+  "sayfa": 77,
+  "seviye": 1,
+  "yol": "Elhüccetüzzehra'nın İkinci Makamı > Sure-i Nur'da seyahât-ı hayaliye@Birinci âyet-i nur"
+ },
+ {
+  "baslik": "İlim Bahsi@İşte o seyyahın",
+  "sayfa": 85,
+  "seviye": 1,
+  "yol": "Elhüccetüzzehra'nın İkinci Makamı > İlim Bahsi@İşte o seyyahın"
+ },
+ {
+  "baslik": "İlm-i muhiti gösteren arabî parçanın meali@Şimdi sabıkan",
+  "sayfa": 97,
+  "seviye": 2,
+  "yol": "Elhüccetüzzehra'nın İkinci Makamı > İlim Bahsi@İşte o seyyahın > İlm-i muhiti gösteren arabî parçanın meali@Şimdi sabıkan"
+ },
+ {
+  "baslik": "1.Delil@Onbeş Delilden",
+  "sayfa": 98,
+  "seviye": 2,
+  "yol": "Elhüccetüzzehra'nın İkinci Makamı > İlim Bahsi@İşte o seyyahın > 1.Delil@Onbeş Delilden"
+ },
+ {
+  "baslik": "2.Delil@İkinci Delil",
+  "sayfa": 98,
+  "seviye": 2,
+  "yol": "Elhüccetüzzehra'nın İkinci Makamı > İlim Bahsi@İşte o seyyahın > 2.Delil@İkinci Delil"
+ },
+ {
+  "baslik": "3.Delil@Üçüncü Delil",
+  "sayfa": 99,
+  "seviye": 2,
+  "yol": "Elhüccetüzzehra'nın İkinci Makamı > İlim Bahsi@İşte o seyyahın > 3.Delil@Üçüncü Delil"
+ },
+ {
+  "baslik": "4.Delil@Dördüncü Delil",
+  "sayfa": 100,
+  "seviye": 2,
+  "yol": "Elhüccetüzzehra'nın İkinci Makamı > İlim Bahsi@İşte o seyyahın > 4.Delil@Dördüncü Delil"
+ },
+ {
+  "baslik": "5. ve 6. Delil@Beşinci ve Altıncı",
+  "sayfa": 102,
+  "seviye": 2,
+  "yol": "Elhüccetüzzehra'nın İkinci Makamı > İlim Bahsi@İşte o seyyahın > 5. ve 6. Delil@Beşinci ve Altıncı"
+ },
+ {
+  "baslik": "7. ve 8. Delil@Yedinci, Sekizinci",
+  "sayfa": 103,
+  "seviye": 2,
+  "yol": "Elhüccetüzzehra'nın İkinci Makamı > İlim Bahsi@İşte o seyyahın > 7. ve 8. Delil@Yedinci, Sekizinci"
+ },
+ {
+  "baslik": "9. ve 10. Delil@Dokuzuncu, Onuncu",
+  "sayfa": 105,
+  "seviye": 2,
+  "yol": "Elhüccetüzzehra'nın İkinci Makamı > İlim Bahsi@İşte o seyyahın > 9. ve 10. Delil@Dokuzuncu, Onuncu"
+ },
+ {
+  "baslik": "11.Delil@Beş küllî",
+  "sayfa": 106,
+  "seviye": 2,
+  "yol": "Elhüccetüzzehra'nın İkinci Makamı > İlim Bahsi@İşte o seyyahın > 11.Delil@Beş küllî"
+ },
+ {
+  "baslik": "İrade Bahsi@Şimdi hülâsat",
+  "sayfa": 109,
+  "seviye": 1,
+  "yol": "Elhüccetüzzehra'nın İkinci Makamı > İrade Bahsi@Şimdi hülâsat"
+ },
+ {
+  "baslik": "Kudret Bahsi@Kudrete dair",
+  "sayfa": 113,
+  "seviye": 1,
+  "yol": "Elhüccetüzzehra'nın İkinci Makamı > Kudret Bahsi@Kudrete dair"
+ },
+ {
+  "baslik": "1.Basamak@İşte mezkûr",
+  "sayfa": 116,
+  "seviye": 2,
+  "yol": "Elhüccetüzzehra'nın İkinci Makamı > Kudret Bahsi@Kudrete dair > 1.Basamak@İşte mezkûr"
+ },
+ {
+  "baslik": "2.Basamak@İkinci Basamak",
+  "sayfa": 118,
+  "seviye": 2,
+  "yol": "Elhüccetüzzehra'nın İkinci Makamı > Kudret Bahsi@Kudrete dair > 2.Basamak@İkinci Basamak"
+ },
+ {
+  "baslik": "3.Basamak@Üçüncü Basamak",
+  "sayfa": 122,
+  "seviye": 2,
+  "yol": "Elhüccetüzzehra'nın İkinci Makamı > Kudret Bahsi@Kudrete dair > 3.Basamak@Üçüncü Basamak"
+ },
+ {
+  "baslik": "4. ve 5. Basamak@Dördüncü ve",
+  "sayfa": 127,
+  "seviye": 2,
+  "yol": "Elhüccetüzzehra'nın İkinci Makamı > Kudret Bahsi@Kudrete dair > 4. ve 5. Basamak@Dördüncü ve"
+ },
+ {
+  "baslik": "6.Basamak@Altıncı Basamak",
+  "sayfa": 128,
+  "seviye": 2,
+  "yol": "Elhüccetüzzehra'nın İkinci Makamı > Kudret Bahsi@Kudrete dair > 6.Basamak@Altıncı Basamak"
+ },
+ {
+  "baslik": "7.Basamak@Yedinci Basamak",
+  "sayfa": 129,
+  "seviye": 2,
+  "yol": "Elhüccetüzzehra'nın İkinci Makamı > Kudret Bahsi@Kudrete dair > 7.Basamak@Yedinci Basamak"
+ },
+ {
+  "baslik": "8.Basamak@Sekizinci Basamak",
+  "sayfa": 131,
+  "seviye": 2,
+  "yol": "Elhüccetüzzehra'nın İkinci Makamı > Kudret Bahsi@Kudrete dair > 8.Basamak@Sekizinci Basamak"
+ },
+ {
+  "baslik": "9.Basamak@Dokuzuncu Basamak",
+  "sayfa": 133,
+  "seviye": 2,
+  "yol": "Elhüccetüzzehra'nın İkinci Makamı > Kudret Bahsi@Kudrete dair > 9.Basamak@Dokuzuncu Basamak"
+ },
+ {
+  "baslik": "Risale-i Nur nedir ve hakikatlar müvacehesinde Risale-i Nur ve Tercümanı ne mahiyettedirler diye bir takriznamedir",
+  "sayfa": 137,
+  "seviye": 0,
+  "yol": "Risale-i Nur nedir ve hakikatlar müvacehesinde Risale-i Nur ve Tercümanı ne mahiyettedirler diye bir takriznamedir"
+ },
+ {
+  "baslik": "Risale-i Nur ve Tercümanına Gelince",
+  "sayfa": 139,
+  "seviye": 0,
+  "yol": "Risale-i Nur ve Tercümanına Gelince"
+ },
+ {
+  "baslik": "El-Hutbet-üş Şâmiye namındaki Arabî dersin tercümesinin mukaddimesidir.",
+  "sayfa": 146,
+  "seviye": 0,
+  "yol": "El-Hutbet-üş Şâmiye namındaki Arabî dersin tercümesinin mukaddimesidir."
+ }
+]

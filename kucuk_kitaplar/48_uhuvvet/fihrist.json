@@ -1,0 +1,86 @@
+[
+ {
+  "baslik": "UHUVVET RİSALESİ",
+  "sayfa": 4,
+  "seviye": 0,
+  "yol": "UHUVVET RİSALESİ"
+ },
+ {
+  "baslik": "Yirmiikinci Mektub",
+  "sayfa": 5,
+  "seviye": 0,
+  "yol": "Yirmiikinci Mektub"
+ },
+ {
+  "baslik": "Birinci Mebhas",
+  "sayfa": 5,
+  "seviye": 1,
+  "yol": "Yirmiikinci Mektub > Birinci Mebhas"
+ },
+ {
+  "baslik": "BİRİNCİ VECİH",
+  "sayfa": 6,
+  "seviye": 2,
+  "yol": "Yirmiikinci Mektub > Birinci Mebhas > BİRİNCİ VECİH"
+ },
+ {
+  "baslik": "İKİNCİ VECİH",
+  "sayfa": 7,
+  "seviye": 2,
+  "yol": "Yirmiikinci Mektub > Birinci Mebhas > İKİNCİ VECİH"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ VECİH",
+  "sayfa": 9,
+  "seviye": 2,
+  "yol": "Yirmiikinci Mektub > Birinci Mebhas > ÜÇÜNCÜ VECİH"
+ },
+ {
+  "baslik": "DÖRDÜNCÜ VECİH",
+  "sayfa": 10,
+  "seviye": 2,
+  "yol": "Yirmiikinci Mektub > Birinci Mebhas > DÖRDÜNCÜ VECİH"
+ },
+ {
+  "baslik": "BEŞİNCİ VECİH",
+  "sayfa": 16,
+  "seviye": 2,
+  "yol": "Yirmiikinci Mektub > Birinci Mebhas > BEŞİNCİ VECİH"
+ },
+ {
+  "baslik": "ALTINCI VECİH",
+  "sayfa": 22,
+  "seviye": 2,
+  "yol": "Yirmiikinci Mektub > Birinci Mebhas > ALTINCI VECİH"
+ },
+ {
+  "baslik": "İkinci Mebhas",
+  "sayfa": 24,
+  "seviye": 1,
+  "yol": "Yirmiikinci Mektub > İkinci Mebhas"
+ },
+ {
+  "baslik": "Gıybet hakkındadır",
+  "sayfa": 33,
+  "seviye": 1,
+  "yol": "Yirmiikinci Mektub > Gıybet hakkındadır"
+ },
+ {
+  "baslik": "Bu parça çok kıymetlidir",
+  "sayfa": 37,
+  "seviye": 0,
+  "yol": "Bu parça çok kıymetlidir"
+ },
+ {
+  "baslik": "Üçüncü Nokta",
+  "sayfa": 39,
+  "seviye": 0,
+  "yol": "Üçüncü Nokta"
+ },
+ {
+  "baslik": "DÖRDÜNCÜ KELİME",
+  "sayfa": 40,
+  "seviye": 0,
+  "yol": "DÖRDÜNCÜ KELİME"
+ }
+]

@@ -1,0 +1,374 @@
+[
+ {
+  "baslik": "MUHAKEMAT",
+  "sayfa": 4,
+  "seviye": 0,
+  "yol": "MUHAKEMAT"
+ },
+ {
+  "baslik": "Bedîüzzaman'ın Muhakematı",
+  "sayfa": 5,
+  "seviye": 0,
+  "yol": "Bedîüzzaman'ın Muhakematı"
+ },
+ {
+  "baslik": "Mukaddeme",
+  "sayfa": 12,
+  "seviye": 0,
+  "yol": "Mukaddeme"
+ },
+ {
+  "baslik": "Birinci Makale",
+  "sayfa": 12,
+  "seviye": 0,
+  "yol": "Birinci Makale"
+ },
+ {
+  "baslik": "Birinci Mukaddeme",
+  "sayfa": 12,
+  "seviye": 1,
+  "yol": "Birinci Makale > Birinci Mukaddeme"
+ },
+ {
+  "baslik": "Birincisi",
+  "sayfa": 13,
+  "seviye": 2,
+  "yol": "Birinci Makale > Birinci Mukaddeme > Birincisi"
+ },
+ {
+  "baslik": "İkincisi",
+  "sayfa": 13,
+  "seviye": 2,
+  "yol": "Birinci Makale > Birinci Mukaddeme > İkincisi"
+ },
+ {
+  "baslik": "Üçüncüsü",
+  "sayfa": 13,
+  "seviye": 2,
+  "yol": "Birinci Makale > Birinci Mukaddeme > Üçüncüsü"
+ },
+ {
+  "baslik": "Dördüncüsü",
+  "sayfa": 14,
+  "seviye": 2,
+  "yol": "Birinci Makale > Birinci Mukaddeme > Dördüncüsü"
+ },
+ {
+  "baslik": "İkinci Mukaddeme",
+  "sayfa": 16,
+  "seviye": 1,
+  "yol": "Birinci Makale > İkinci Mukaddeme"
+ },
+ {
+  "baslik": "Üçüncü Mukaddeme",
+  "sayfa": 18,
+  "seviye": 1,
+  "yol": "Birinci Makale > Üçüncü Mukaddeme"
+ },
+ {
+  "baslik": "Dördüncü Mukaddeme",
+  "sayfa": 23,
+  "seviye": 1,
+  "yol": "Birinci Makale > Dördüncü Mukaddeme"
+ },
+ {
+  "baslik": "Beşinci Mukaddeme",
+  "sayfa": 25,
+  "seviye": 1,
+  "yol": "Birinci Makale > Beşinci Mukaddeme"
+ },
+ {
+  "baslik": "Altıncı Mukaddeme",
+  "sayfa": 28,
+  "seviye": 1,
+  "yol": "Birinci Makale > Altıncı Mukaddeme"
+ },
+ {
+  "baslik": "Yedinci Mukaddeme",
+  "sayfa": 31,
+  "seviye": 1,
+  "yol": "Birinci Makale > Yedinci Mukaddeme"
+ },
+ {
+  "baslik": "Sekizinci Mukaddeme",
+  "sayfa": 35,
+  "seviye": 1,
+  "yol": "Birinci Makale > Sekizinci Mukaddeme"
+ },
+ {
+  "baslik": "Dokuzuncu Mukaddeme",
+  "sayfa": 40,
+  "seviye": 1,
+  "yol": "Birinci Makale > Dokuzuncu Mukaddeme"
+ },
+ {
+  "baslik": "Onuncu Mukaddeme",
+  "sayfa": 44,
+  "seviye": 1,
+  "yol": "Birinci Makale > Onuncu Mukaddeme"
+ },
+ {
+  "baslik": "Onbirinci Mukaddeme",
+  "sayfa": 47,
+  "seviye": 1,
+  "yol": "Birinci Makale > Onbirinci Mukaddeme"
+ },
+ {
+  "baslik": "Onikinci Mukaddeme",
+  "sayfa": 49,
+  "seviye": 1,
+  "yol": "Birinci Makale > Onikinci Mukaddeme"
+ },
+ {
+  "baslik": "Birinci Mes'ele",
+  "sayfa": 56,
+  "seviye": 1,
+  "yol": "Birinci Makale > Birinci Mes'ele"
+ },
+ {
+  "baslik": "İkinci Mes'ele",
+  "sayfa": 59,
+  "seviye": 1,
+  "yol": "Birinci Makale > İkinci Mes'ele"
+ },
+ {
+  "baslik": "Üçüncü Mes'ele",
+  "sayfa": 63,
+  "seviye": 1,
+  "yol": "Birinci Makale > Üçüncü Mes'ele"
+ },
+ {
+  "baslik": "Dördüncü Mes'ele",
+  "sayfa": 66,
+  "seviye": 1,
+  "yol": "Birinci Makale > Dördüncü Mes'ele"
+ },
+ {
+  "baslik": "Beşinci Mes'ele",
+  "sayfa": 70,
+  "seviye": 1,
+  "yol": "Birinci Makale > Beşinci Mes'ele"
+ },
+ {
+  "baslik": "Altıncı Mes'ele",
+  "sayfa": 72,
+  "seviye": 1,
+  "yol": "Birinci Makale > Altıncı Mes'ele"
+ },
+ {
+  "baslik": "Yedinci Mes'ele",
+  "sayfa": 74,
+  "seviye": 1,
+  "yol": "Birinci Makale > Yedinci Mes'ele"
+ },
+ {
+  "baslik": "Sekizinci Mes'ele",
+  "sayfa": 75,
+  "seviye": 1,
+  "yol": "Birinci Makale > Sekizinci Mes'ele"
+ },
+ {
+  "baslik": "İkinci Makale",
+  "sayfa": 86,
+  "seviye": 0,
+  "yol": "İkinci Makale"
+ },
+ {
+  "baslik": "Birinci Mes'ele",
+  "sayfa": 86,
+  "seviye": 1,
+  "yol": "İkinci Makale > Birinci Mes'ele"
+ },
+ {
+  "baslik": "İkinci Mes'ele",
+  "sayfa": 89,
+  "seviye": 1,
+  "yol": "İkinci Makale > İkinci Mes'ele"
+ },
+ {
+  "baslik": "Üçüncü Mes'ele",
+  "sayfa": 90,
+  "seviye": 1,
+  "yol": "İkinci Makale > Üçüncü Mes'ele"
+ },
+ {
+  "baslik": "Dördüncü Mes'ele",
+  "sayfa": 93,
+  "seviye": 1,
+  "yol": "İkinci Makale > Dördüncü Mes'ele"
+ },
+ {
+  "baslik": "Beşinci Mes'ele",
+  "sayfa": 94,
+  "seviye": 1,
+  "yol": "İkinci Makale > Beşinci Mes'ele"
+ },
+ {
+  "baslik": "Altıncı Mes'ele",
+  "sayfa": 97,
+  "seviye": 1,
+  "yol": "İkinci Makale > Altıncı Mes'ele"
+ },
+ {
+  "baslik": "Yedinci Mes'ele",
+  "sayfa": 102,
+  "seviye": 1,
+  "yol": "İkinci Makale > Yedinci Mes'ele"
+ },
+ {
+  "baslik": "Sekizinci Mes'ele",
+  "sayfa": 103,
+  "seviye": 1,
+  "yol": "İkinci Makale > Sekizinci Mes'ele"
+ },
+ {
+  "baslik": "Dokuzuncu Mes'ele",
+  "sayfa": 104,
+  "seviye": 1,
+  "yol": "İkinci Makale > Dokuzuncu Mes'ele"
+ },
+ {
+  "baslik": "Onuncu Mes'ele",
+  "sayfa": 107,
+  "seviye": 1,
+  "yol": "İkinci Makale > Onuncu Mes'ele"
+ },
+ {
+  "baslik": "Onbirinci Mes'ele",
+  "sayfa": 108,
+  "seviye": 1,
+  "yol": "İkinci Makale > Onbirinci Mes'ele"
+ },
+ {
+  "baslik": "Onikinci Mes'ele",
+  "sayfa": 109,
+  "seviye": 1,
+  "yol": "İkinci Makale > Onikinci Mes'ele"
+ },
+ {
+  "baslik": "Üçüncü Makale",
+  "sayfa": 115,
+  "seviye": 0,
+  "yol": "Üçüncü Makale"
+ },
+ {
+  "baslik": "İşaret",
+  "sayfa": 116,
+  "seviye": 1,
+  "yol": "Üçüncü Makale > İşaret"
+ },
+ {
+  "baslik": "Mukaddeme",
+  "sayfa": 117,
+  "seviye": 1,
+  "yol": "Üçüncü Makale > Mukaddeme"
+ },
+ {
+  "baslik": "Birinci Maksad",
+  "sayfa": 117,
+  "seviye": 1,
+  "yol": "Üçüncü Makale > Birinci Maksad"
+ },
+ {
+  "baslik": "İşaret",
+  "sayfa": 118,
+  "seviye": 2,
+  "yol": "Üçüncü Makale > Birinci Maksad > İşaret"
+ },
+ {
+  "baslik": "Tenbih",
+  "sayfa": 118,
+  "seviye": 2,
+  "yol": "Üçüncü Makale > Birinci Maksad > Tenbih"
+ },
+ {
+  "baslik": "Vehim ve tenbih",
+  "sayfa": 123,
+  "seviye": 2,
+  "yol": "Üçüncü Makale > Birinci Maksad > Vehim ve tenbih"
+ },
+ {
+  "baslik": "Vehim ve Tenbih",
+  "sayfa": 126,
+  "seviye": 2,
+  "yol": "Üçüncü Makale > Birinci Maksad > Vehim ve Tenbih"
+ },
+ {
+  "baslik": "Vehim ve Tenbih",
+  "sayfa": 127,
+  "seviye": 2,
+  "yol": "Üçüncü Makale > Birinci Maksad > Vehim ve Tenbih"
+ },
+ {
+  "baslik": "İkinci Maksad",
+  "sayfa": 135,
+  "seviye": 1,
+  "yol": "Üçüncü Makale > İkinci Maksad"
+ },
+ {
+  "baslik": "Mukaddeme",
+  "sayfa": 135,
+  "seviye": 2,
+  "yol": "Üçüncü Makale > İkinci Maksad > Mukaddeme"
+ },
+ {
+  "baslik": "İşaret",
+  "sayfa": 137,
+  "seviye": 2,
+  "yol": "Üçüncü Makale > İkinci Maksad > İşaret"
+ },
+ {
+  "baslik": "İşaret ve İrşad",
+  "sayfa": 143,
+  "seviye": 2,
+  "yol": "Üçüncü Makale > İkinci Maksad > İşaret ve İrşad"
+ },
+ {
+  "baslik": "Mukaddeme",
+  "sayfa": 144,
+  "seviye": 2,
+  "yol": "Üçüncü Makale > İkinci Maksad > Mukaddeme"
+ },
+ {
+  "baslik": "Birinci Meslek",
+  "sayfa": 145,
+  "seviye": 2,
+  "yol": "Üçüncü Makale > İkinci Maksad > Birinci Meslek"
+ },
+ {
+  "baslik": "İkinci Meslek",
+  "sayfa": 148,
+  "seviye": 2,
+  "yol": "Üçüncü Makale > İkinci Maksad > İkinci Meslek"
+ },
+ {
+  "baslik": "Üçüncü Meslek",
+  "sayfa": 150,
+  "seviye": 2,
+  "yol": "Üçüncü Makale > İkinci Maksad > Üçüncü Meslek"
+ },
+ {
+  "baslik": "Hâtime",
+  "sayfa": 158,
+  "seviye": 2,
+  "yol": "Üçüncü Makale > İkinci Maksad > Hâtime"
+ },
+ {
+  "baslik": "Beşinci Meslek",
+  "sayfa": 164,
+  "seviye": 2,
+  "yol": "Üçüncü Makale > İkinci Maksad > Beşinci Meslek"
+ },
+ {
+  "baslik": "Tenbih",
+  "sayfa": 165,
+  "seviye": 2,
+  "yol": "Üçüncü Makale > İkinci Maksad > Tenbih"
+ },
+ {
+  "baslik": "Üçüncü Maksad",
+  "sayfa": 167,
+  "seviye": 1,
+  "yol": "Üçüncü Makale > Üçüncü Maksad"
+ }
+]

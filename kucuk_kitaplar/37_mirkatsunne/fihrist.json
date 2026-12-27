@@ -1,0 +1,596 @@
+[
+ {
+  "baslik": "MİRKATÜSSÜNNET VE TİRYAK-U MARAZ-IL BİD'A RİSALESİ",
+  "sayfa": 4,
+  "seviye": 0,
+  "yol": "MİRKATÜSSÜNNET VE TİRYAK-U MARAZ-IL BİD'A RİSALESİ"
+ },
+ {
+  "baslik": "Birinci Lem'a",
+  "sayfa": 5,
+  "seviye": 0,
+  "yol": "Birinci Lem'a"
+ },
+ {
+  "baslik": "İkinci Lem'a",
+  "sayfa": 11,
+  "seviye": 0,
+  "yol": "İkinci Lem'a"
+ },
+ {
+  "baslik": "BİRİNCİ NÜKTE",
+  "sayfa": 12,
+  "seviye": 1,
+  "yol": "İkinci Lem'a > BİRİNCİ NÜKTE"
+ },
+ {
+  "baslik": "İKİNCİ NÜKTE",
+  "sayfa": 14,
+  "seviye": 1,
+  "yol": "İkinci Lem'a > İKİNCİ NÜKTE"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ NÜKTE",
+  "sayfa": 16,
+  "seviye": 1,
+  "yol": "İkinci Lem'a > ÜÇÜNCÜ NÜKTE"
+ },
+ {
+  "baslik": "DÖRDÜNCÜ NÜKTE",
+  "sayfa": 17,
+  "seviye": 1,
+  "yol": "İkinci Lem'a > DÖRDÜNCÜ NÜKTE"
+ },
+ {
+  "baslik": "BEŞİNCİ NÜKTE",
+  "sayfa": 20,
+  "seviye": 1,
+  "yol": "İkinci Lem'a > BEŞİNCİ NÜKTE"
+ },
+ {
+  "baslik": "Birinci Mes'ele",
+  "sayfa": 20,
+  "seviye": 2,
+  "yol": "İkinci Lem'a > BEŞİNCİ NÜKTE > Birinci Mes'ele"
+ },
+ {
+  "baslik": "İkinci Mes'ele",
+  "sayfa": 21,
+  "seviye": 2,
+  "yol": "İkinci Lem'a > BEŞİNCİ NÜKTE > İkinci Mes'ele"
+ },
+ {
+  "baslik": "Üçüncü Mes'ele",
+  "sayfa": 23,
+  "seviye": 2,
+  "yol": "İkinci Lem'a > BEŞİNCİ NÜKTE > Üçüncü Mes'ele"
+ },
+ {
+  "baslik": "Hâtime",
+  "sayfa": 23,
+  "seviye": 1,
+  "yol": "İkinci Lem'a > Hâtime"
+ },
+ {
+  "baslik": "Üçüncü Lem'a",
+  "sayfa": 25,
+  "seviye": 0,
+  "yol": "Üçüncü Lem'a"
+ },
+ {
+  "baslik": "BİRİNCİ NÜKTE",
+  "sayfa": 26,
+  "seviye": 1,
+  "yol": "Üçüncü Lem'a > BİRİNCİ NÜKTE"
+ },
+ {
+  "baslik": "İKİNCİ NÜKTE",
+  "sayfa": 28,
+  "seviye": 1,
+  "yol": "Üçüncü Lem'a > İKİNCİ NÜKTE"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ NÜKTE",
+  "sayfa": 30,
+  "seviye": 1,
+  "yol": "Üçüncü Lem'a > ÜÇÜNCÜ NÜKTE"
+ },
+ {
+  "baslik": "Elhasıl",
+  "sayfa": 34,
+  "seviye": 1,
+  "yol": "Üçüncü Lem'a > Elhasıl"
+ },
+ {
+  "baslik": "Dördüncü Lem'a",
+  "sayfa": 36,
+  "seviye": 0,
+  "yol": "Dördüncü Lem'a"
+ },
+ {
+  "baslik": "BİRİNCİ NÜKTE",
+  "sayfa": 37,
+  "seviye": 1,
+  "yol": "Dördüncü Lem'a > BİRİNCİ NÜKTE"
+ },
+ {
+  "baslik": "İKİNCİ NÜKTE",
+  "sayfa": 37,
+  "seviye": 1,
+  "yol": "Dördüncü Lem'a > İKİNCİ NÜKTE"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ NÜKTE",
+  "sayfa": 40,
+  "seviye": 1,
+  "yol": "Dördüncü Lem'a > ÜÇÜNCÜ NÜKTE"
+ },
+ {
+  "baslik": "DÖRDÜNCÜ NÜKTE",
+  "sayfa": 43,
+  "seviye": 1,
+  "yol": "Dördüncü Lem'a > DÖRDÜNCÜ NÜKTE"
+ },
+ {
+  "baslik": "Onyedinci Söz'ün İkinci Makamı'ndaki münacat",
+  "sayfa": 53,
+  "seviye": 0,
+  "yol": "Onyedinci Söz'ün İkinci Makamı'ndaki münacat"
+ },
+ {
+  "baslik": "Onbirinci Lem'a",
+  "sayfa": 71,
+  "seviye": 0,
+  "yol": "Onbirinci Lem'a"
+ },
+ {
+  "baslik": "BİRİNCİ NÜKTE",
+  "sayfa": 71,
+  "seviye": 1,
+  "yol": "Onbirinci Lem'a > BİRİNCİ NÜKTE"
+ },
+ {
+  "baslik": "İKİNCİ NÜKTE",
+  "sayfa": 73,
+  "seviye": 1,
+  "yol": "Onbirinci Lem'a > İKİNCİ NÜKTE"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ NÜKTE",
+  "sayfa": 73,
+  "seviye": 1,
+  "yol": "Onbirinci Lem'a > ÜÇÜNCÜ NÜKTE"
+ },
+ {
+  "baslik": "DÖRDÜNCÜ NÜKTE",
+  "sayfa": 74,
+  "seviye": 1,
+  "yol": "Onbirinci Lem'a > DÖRDÜNCÜ NÜKTE"
+ },
+ {
+  "baslik": "BEŞİNCİ NÜKTE",
+  "sayfa": 77,
+  "seviye": 1,
+  "yol": "Onbirinci Lem'a > BEŞİNCİ NÜKTE"
+ },
+ {
+  "baslik": "ALTINCI NÜKTE",
+  "sayfa": 79,
+  "seviye": 1,
+  "yol": "Onbirinci Lem'a > ALTINCI NÜKTE"
+ },
+ {
+  "baslik": "YEDİNCİ NÜKTE",
+  "sayfa": 81,
+  "seviye": 1,
+  "yol": "Onbirinci Lem'a > YEDİNCİ NÜKTE"
+ },
+ {
+  "baslik": "SEKİZİNCİ NÜKTE",
+  "sayfa": 83,
+  "seviye": 1,
+  "yol": "Onbirinci Lem'a > SEKİZİNCİ NÜKTE"
+ },
+ {
+  "baslik": "DOKUZUNCU NÜKTE",
+  "sayfa": 86,
+  "seviye": 1,
+  "yol": "Onbirinci Lem'a > DOKUZUNCU NÜKTE"
+ },
+ {
+  "baslik": "ONUNCU NÜKTE",
+  "sayfa": 87,
+  "seviye": 1,
+  "yol": "Onbirinci Lem'a > ONUNCU NÜKTE"
+ },
+ {
+  "baslik": "Birinci Nokta",
+  "sayfa": 88,
+  "seviye": 2,
+  "yol": "Onbirinci Lem'a > ONUNCU NÜKTE > Birinci Nokta"
+ },
+ {
+  "baslik": "İkinci Nokta",
+  "sayfa": 91,
+  "seviye": 2,
+  "yol": "Onbirinci Lem'a > ONUNCU NÜKTE > İkinci Nokta"
+ },
+ {
+  "baslik": "Üçüncü Nokta",
+  "sayfa": 92,
+  "seviye": 2,
+  "yol": "Onbirinci Lem'a > ONUNCU NÜKTE > Üçüncü Nokta"
+ },
+ {
+  "baslik": "ONBİRİNCİ NÜKTE",
+  "sayfa": 93,
+  "seviye": 1,
+  "yol": "Onbirinci Lem'a > ONBİRİNCİ NÜKTE"
+ },
+ {
+  "baslik": "Birinci Mes'ele",
+  "sayfa": 93,
+  "seviye": 2,
+  "yol": "Onbirinci Lem'a > ONBİRİNCİ NÜKTE > Birinci Mes'ele"
+ },
+ {
+  "baslik": "İkinci Mes'ele",
+  "sayfa": 94,
+  "seviye": 2,
+  "yol": "Onbirinci Lem'a > ONBİRİNCİ NÜKTE > İkinci Mes'ele"
+ },
+ {
+  "baslik": "Üçüncü Mes'ele",
+  "sayfa": 95,
+  "seviye": 2,
+  "yol": "Onbirinci Lem'a > ONBİRİNCİ NÜKTE > Üçüncü Mes'ele"
+ },
+ {
+  "baslik": "Zeyl",
+  "sayfa": 98,
+  "seviye": 1,
+  "yol": "Onbirinci Lem'a > Zeyl"
+ },
+ {
+  "baslik": "32. Sözden 3. MEVKIF@#105",
+  "sayfa": 105,
+  "seviye": 0,
+  "yol": "32. Sözden 3. MEVKIF@#105"
+ },
+ {
+  "baslik": "BİRİNCİ MEBHAS",
+  "sayfa": 105,
+  "seviye": 1,
+  "yol": "32. Sözden 3. MEVKIF@#105 > BİRİNCİ MEBHAS"
+ },
+ {
+  "baslik": "Mesnevî-i Nuriye'den",
+  "sayfa": 116,
+  "seviye": 0,
+  "yol": "Mesnevî-i Nuriye'den"
+ },
+ {
+  "baslik": "Ondokuzuncu Söz",
+  "sayfa": 124,
+  "seviye": 0,
+  "yol": "Ondokuzuncu Söz"
+ },
+ {
+  "baslik": "BİRİNCİ REŞHASI",
+  "sayfa": 124,
+  "seviye": 1,
+  "yol": "Ondokuzuncu Söz > BİRİNCİ REŞHASI"
+ },
+ {
+  "baslik": "İKİNCİ REŞHA",
+  "sayfa": 126,
+  "seviye": 1,
+  "yol": "Ondokuzuncu Söz > İKİNCİ REŞHA"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ REŞHA",
+  "sayfa": 126,
+  "seviye": 1,
+  "yol": "Ondokuzuncu Söz > ÜÇÜNCÜ REŞHA"
+ },
+ {
+  "baslik": "DÖRDÜNCÜ REŞHA",
+  "sayfa": 127,
+  "seviye": 1,
+  "yol": "Ondokuzuncu Söz > DÖRDÜNCÜ REŞHA"
+ },
+ {
+  "baslik": "BEŞİNCİ REŞHA",
+  "sayfa": 128,
+  "seviye": 1,
+  "yol": "Ondokuzuncu Söz > BEŞİNCİ REŞHA"
+ },
+ {
+  "baslik": "ALTINCI REŞHA",
+  "sayfa": 128,
+  "seviye": 1,
+  "yol": "Ondokuzuncu Söz > ALTINCI REŞHA"
+ },
+ {
+  "baslik": "YEDİNCİ REŞHA",
+  "sayfa": 129,
+  "seviye": 1,
+  "yol": "Ondokuzuncu Söz > YEDİNCİ REŞHA"
+ },
+ {
+  "baslik": "SEKİZİNCİ REŞHA",
+  "sayfa": 130,
+  "seviye": 1,
+  "yol": "Ondokuzuncu Söz > SEKİZİNCİ REŞHA"
+ },
+ {
+  "baslik": "DOKUZUNCU REŞHA",
+  "sayfa": 130,
+  "seviye": 1,
+  "yol": "Ondokuzuncu Söz > DOKUZUNCU REŞHA"
+ },
+ {
+  "baslik": "ONUNCU REŞHA",
+  "sayfa": 131,
+  "seviye": 1,
+  "yol": "Ondokuzuncu Söz > ONUNCU REŞHA"
+ },
+ {
+  "baslik": "ONBİRİNCİ REŞHA",
+  "sayfa": 132,
+  "seviye": 1,
+  "yol": "Ondokuzuncu Söz > ONBİRİNCİ REŞHA"
+ },
+ {
+  "baslik": "ONİKİNCİ REŞHA",
+  "sayfa": 133,
+  "seviye": 1,
+  "yol": "Ondokuzuncu Söz > ONİKİNCİ REŞHA"
+ },
+ {
+  "baslik": "ONÜÇÜNCÜ REŞHA",
+  "sayfa": 135,
+  "seviye": 1,
+  "yol": "Ondokuzuncu Söz > ONÜÇÜNCÜ REŞHA"
+ },
+ {
+  "baslik": "ONDÖRDÜNCÜ REŞHA",
+  "sayfa": 138,
+  "seviye": 1,
+  "yol": "Ondokuzuncu Söz > ONDÖRDÜNCÜ REŞHA"
+ },
+ {
+  "baslik": "Mu'cizat-ı Ahmediye (A.S.M.) Zeylinin Bir Parçasıdır",
+  "sayfa": 144,
+  "seviye": 0,
+  "yol": "Mu'cizat-ı Ahmediye (A.S.M.) Zeylinin Bir Parçasıdır"
+ },
+ {
+  "baslik": "ONDOKUZUNCU NÜKTELİ İŞARET",
+  "sayfa": 154,
+  "seviye": 0,
+  "yol": "ONDOKUZUNCU NÜKTELİ İŞARET"
+ },
+ {
+  "baslik": "Birinci Esas",
+  "sayfa": 155,
+  "seviye": 1,
+  "yol": "ONDOKUZUNCU NÜKTELİ İŞARET > Birinci Esas"
+ },
+ {
+  "baslik": "İkinci Esas",
+  "sayfa": 155,
+  "seviye": 1,
+  "yol": "ONDOKUZUNCU NÜKTELİ İŞARET > İkinci Esas"
+ },
+ {
+  "baslik": "Üçüncü Esas",
+  "sayfa": 156,
+  "seviye": 1,
+  "yol": "ONDOKUZUNCU NÜKTELİ İŞARET > Üçüncü Esas"
+ },
+ {
+  "baslik": "Dördüncü Esas",
+  "sayfa": 157,
+  "seviye": 1,
+  "yol": "ONDOKUZUNCU NÜKTELİ İŞARET > Dördüncü Esas"
+ },
+ {
+  "baslik": "Beşinci Esas",
+  "sayfa": 158,
+  "seviye": 1,
+  "yol": "ONDOKUZUNCU NÜKTELİ İŞARET > Beşinci Esas"
+ },
+ {
+  "baslik": "Altıncı Esas",
+  "sayfa": 158,
+  "seviye": 1,
+  "yol": "ONDOKUZUNCU NÜKTELİ İŞARET > Altıncı Esas"
+ },
+ {
+  "baslik": "Yedinci Esas",
+  "sayfa": 159,
+  "seviye": 1,
+  "yol": "ONDOKUZUNCU NÜKTELİ İŞARET > Yedinci Esas"
+ },
+ {
+  "baslik": "Sekizinci Esas",
+  "sayfa": 160,
+  "seviye": 1,
+  "yol": "ONDOKUZUNCU NÜKTELİ İŞARET > Sekizinci Esas"
+ },
+ {
+  "baslik": "Dokuzuncu Esas",
+  "sayfa": 160,
+  "seviye": 1,
+  "yol": "ONDOKUZUNCU NÜKTELİ İŞARET > Dokuzuncu Esas"
+ },
+ {
+  "baslik": "Onuncu Esas",
+  "sayfa": 161,
+  "seviye": 1,
+  "yol": "ONDOKUZUNCU NÜKTELİ İŞARET > Onuncu Esas"
+ },
+ {
+  "baslik": "Onbirinci Esas",
+  "sayfa": 161,
+  "seviye": 1,
+  "yol": "ONDOKUZUNCU NÜKTELİ İŞARET > Onbirinci Esas"
+ },
+ {
+  "baslik": "Onikinci Esas",
+  "sayfa": 161,
+  "seviye": 1,
+  "yol": "ONDOKUZUNCU NÜKTELİ İŞARET > Onikinci Esas"
+ },
+ {
+  "baslik": "Onüçüncü Esas",
+  "sayfa": 161,
+  "seviye": 1,
+  "yol": "ONDOKUZUNCU NÜKTELİ İŞARET > Onüçüncü Esas"
+ },
+ {
+  "baslik": "Ondördüncü Esas",
+  "sayfa": 161,
+  "seviye": 1,
+  "yol": "ONDOKUZUNCU NÜKTELİ İŞARET > Ondördüncü Esas"
+ },
+ {
+  "baslik": "Onbeşinci Esas",
+  "sayfa": 162,
+  "seviye": 1,
+  "yol": "ONDOKUZUNCU NÜKTELİ İŞARET > Onbeşinci Esas"
+ },
+ {
+  "baslik": "Âyet-ül Kübra Risalesinin Risalet-i Ahmediyeden bahseden Onaltıncı Mertebesi",
+  "sayfa": 163,
+  "seviye": 0,
+  "yol": "Âyet-ül Kübra Risalesinin Risalet-i Ahmediyeden bahseden Onaltıncı Mertebesi"
+ },
+ {
+  "baslik": "Birincisi",
+  "sayfa": 164,
+  "seviye": 1,
+  "yol": "Âyet-ül Kübra Risalesinin Risalet-i Ahmediyeden bahseden Onaltıncı Mertebesi > Birincisi"
+ },
+ {
+  "baslik": "İkincisi",
+  "sayfa": 165,
+  "seviye": 1,
+  "yol": "Âyet-ül Kübra Risalesinin Risalet-i Ahmediyeden bahseden Onaltıncı Mertebesi > İkincisi"
+ },
+ {
+  "baslik": "Üçüncüsü",
+  "sayfa": 165,
+  "seviye": 1,
+  "yol": "Âyet-ül Kübra Risalesinin Risalet-i Ahmediyeden bahseden Onaltıncı Mertebesi > Üçüncüsü"
+ },
+ {
+  "baslik": "Dördüncüsü",
+  "sayfa": 168,
+  "seviye": 1,
+  "yol": "Âyet-ül Kübra Risalesinin Risalet-i Ahmediyeden bahseden Onaltıncı Mertebesi > Dördüncüsü"
+ },
+ {
+  "baslik": "Beşincisi",
+  "sayfa": 169,
+  "seviye": 1,
+  "yol": "Âyet-ül Kübra Risalesinin Risalet-i Ahmediyeden bahseden Onaltıncı Mertebesi > Beşincisi"
+ },
+ {
+  "baslik": "Altıncısı",
+  "sayfa": 169,
+  "seviye": 1,
+  "yol": "Âyet-ül Kübra Risalesinin Risalet-i Ahmediyeden bahseden Onaltıncı Mertebesi > Altıncısı"
+ },
+ {
+  "baslik": "Yedincisi",
+  "sayfa": 170,
+  "seviye": 1,
+  "yol": "Âyet-ül Kübra Risalesinin Risalet-i Ahmediyeden bahseden Onaltıncı Mertebesi > Yedincisi"
+ },
+ {
+  "baslik": "Sekizincisi",
+  "sayfa": 170,
+  "seviye": 1,
+  "yol": "Âyet-ül Kübra Risalesinin Risalet-i Ahmediyeden bahseden Onaltıncı Mertebesi > Sekizincisi"
+ },
+ {
+  "baslik": "Dokuzuncusu",
+  "sayfa": 171,
+  "seviye": 1,
+  "yol": "Âyet-ül Kübra Risalesinin Risalet-i Ahmediyeden bahseden Onaltıncı Mertebesi > Dokuzuncusu"
+ },
+ {
+  "baslik": "Nübüvvet hakkında bir parçadır",
+  "sayfa": 176,
+  "seviye": 0,
+  "yol": "Nübüvvet hakkında bir parçadır"
+ },
+ {
+  "baslik": "Dördüncü Mes'ele",
+  "sayfa": 177,
+  "seviye": 1,
+  "yol": "Nübüvvet hakkında bir parçadır > Dördüncü Mes'ele"
+ },
+ {
+  "baslik": "Beşinci Mes'ele",
+  "sayfa": 179,
+  "seviye": 1,
+  "yol": "Nübüvvet hakkında bir parçadır > Beşinci Mes'ele"
+ },
+ {
+  "baslik": "Yirmidördüncü Mektub'un Birinci Zeyli",
+  "sayfa": 192,
+  "seviye": 0,
+  "yol": "Yirmidördüncü Mektub'un Birinci Zeyli"
+ },
+ {
+  "baslik": "BİRİNCİ NÜKTE",
+  "sayfa": 192,
+  "seviye": 1,
+  "yol": "Yirmidördüncü Mektub'un Birinci Zeyli > BİRİNCİ NÜKTE"
+ },
+ {
+  "baslik": "İKİNCİ NÜKTE",
+  "sayfa": 194,
+  "seviye": 1,
+  "yol": "Yirmidördüncü Mektub'un Birinci Zeyli > İKİNCİ NÜKTE"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ NÜKTE",
+  "sayfa": 197,
+  "seviye": 1,
+  "yol": "Yirmidördüncü Mektub'un Birinci Zeyli > ÜÇÜNCÜ NÜKTE"
+ },
+ {
+  "baslik": "DÖRDÜNCÜ NÜKTE",
+  "sayfa": 198,
+  "seviye": 1,
+  "yol": "Yirmidördüncü Mektub'un Birinci Zeyli > DÖRDÜNCÜ NÜKTE"
+ },
+ {
+  "baslik": "BEŞİNCİ NÜKTE",
+  "sayfa": 198,
+  "seviye": 1,
+  "yol": "Yirmidördüncü Mektub'un Birinci Zeyli > BEŞİNCİ NÜKTE"
+ },
+ {
+  "baslik": "Ondördüncü Lem'anın İkinci Makamı'ndan ALTINCI SIR@ALTINCI SIR",
+  "sayfa": 200,
+  "seviye": 0,
+  "yol": "Ondördüncü Lem'anın İkinci Makamı'ndan ALTINCI SIR@ALTINCI SIR"
+ },
+ {
+  "baslik": "Yirmiüçüncü Söz'den Beşinci Nokta@Beşinci Nokta",
+  "sayfa": 202,
+  "seviye": 0,
+  "yol": "Yirmiüçüncü Söz'den Beşinci Nokta@Beşinci Nokta"
+ },
+ {
+  "baslik": "Mesnevî-i Nuriye'den",
+  "sayfa": 219,
+  "seviye": 0,
+  "yol": "Mesnevî-i Nuriye'den"
+ }
+]

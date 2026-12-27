@@ -1,0 +1,104 @@
+[
+ {
+  "baslik": "TABİAT RİSALESİ",
+  "sayfa": 2,
+  "seviye": 0,
+  "yol": "TABİAT RİSALESİ"
+ },
+ {
+  "baslik": "AMMA BİRİNCİ YOL Kİ",
+  "sayfa": 8,
+  "seviye": 0,
+  "yol": "AMMA BİRİNCİ YOL Kİ"
+ },
+ {
+  "baslik": "BİRİNCİSİ",
+  "sayfa": 8,
+  "seviye": 1,
+  "yol": "AMMA BİRİNCİ YOL Kİ > BİRİNCİSİ"
+ },
+ {
+  "baslik": "İKİNCİ MUHAL",
+  "sayfa": 10,
+  "seviye": 1,
+  "yol": "AMMA BİRİNCİ YOL Kİ > İKİNCİ MUHAL"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ MUHAL",
+  "sayfa": 11,
+  "seviye": 1,
+  "yol": "AMMA BİRİNCİ YOL Kİ > ÜÇÜNCÜ MUHAL"
+ },
+ {
+  "baslik": "AMMA İKİNCİ MES'ELE",
+  "sayfa": 12,
+  "seviye": 0,
+  "yol": "AMMA İKİNCİ MES'ELE"
+ },
+ {
+  "baslik": "BİRİNCİSİ",
+  "sayfa": 13,
+  "seviye": 1,
+  "yol": "AMMA İKİNCİ MES'ELE > BİRİNCİSİ"
+ },
+ {
+  "baslik": "İKİNCİ MUHAL",
+  "sayfa": 14,
+  "seviye": 1,
+  "yol": "AMMA İKİNCİ MES'ELE > İKİNCİ MUHAL"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ MUHAL",
+  "sayfa": 15,
+  "seviye": 1,
+  "yol": "AMMA İKİNCİ MES'ELE > ÜÇÜNCÜ MUHAL"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ KELİME",
+  "sayfa": 17,
+  "seviye": 0,
+  "yol": "ÜÇÜNCÜ KELİME"
+ },
+ {
+  "baslik": "BİRİNCİSİ",
+  "sayfa": 17,
+  "seviye": 1,
+  "yol": "ÜÇÜNCÜ KELİME > BİRİNCİSİ"
+ },
+ {
+  "baslik": "İKİNCİ MUHAL",
+  "sayfa": 18,
+  "seviye": 1,
+  "yol": "ÜÇÜNCÜ KELİME > İKİNCİ MUHAL"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ MUHAL",
+  "sayfa": 23,
+  "seviye": 1,
+  "yol": "ÜÇÜNCÜ KELİME > ÜÇÜNCÜ MUHAL"
+ },
+ {
+  "baslik": "Hâtime",
+  "sayfa": 35,
+  "seviye": 0,
+  "yol": "Hâtime"
+ },
+ {
+  "baslik": "Birinci Sual",
+  "sayfa": 35,
+  "seviye": 1,
+  "yol": "Hâtime > Birinci Sual"
+ },
+ {
+  "baslik": "İkinci Sual",
+  "sayfa": 38,
+  "seviye": 1,
+  "yol": "Hâtime > İkinci Sual"
+ },
+ {
+  "baslik": "Üçüncü Sual",
+  "sayfa": 43,
+  "seviye": 1,
+  "yol": "Hâtime > Üçüncü Sual"
+ }
+]

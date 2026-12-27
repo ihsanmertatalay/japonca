@@ -1,0 +1,110 @@
+[
+ {
+  "baslik": "ENE VE ZERRE RİSALESİ",
+  "sayfa": 4,
+  "seviye": 0,
+  "yol": "ENE VE ZERRE RİSALESİ"
+ },
+ {
+  "baslik": "Birinci Maksad",
+  "sayfa": 5,
+  "seviye": 0,
+  "yol": "Birinci Maksad"
+ },
+ {
+  "baslik": "Meselâ",
+  "sayfa": 19,
+  "seviye": 1,
+  "yol": "Birinci Maksad > Meselâ"
+ },
+ {
+  "baslik": "İkinci Misal",
+  "sayfa": 19,
+  "seviye": 1,
+  "yol": "Birinci Maksad > İkinci Misal"
+ },
+ {
+  "baslik": "Üçüncü Misal",
+  "sayfa": 20,
+  "seviye": 1,
+  "yol": "Birinci Maksad > Üçüncü Misal"
+ },
+ {
+  "baslik": "Dördüncü Misal",
+  "sayfa": 21,
+  "seviye": 1,
+  "yol": "Birinci Maksad > Dördüncü Misal"
+ },
+ {
+  "baslik": "İkinci Maksad",
+  "sayfa": 30,
+  "seviye": 0,
+  "yol": "İkinci Maksad"
+ },
+ {
+  "baslik": "Mukaddime",
+  "sayfa": 30,
+  "seviye": 1,
+  "yol": "İkinci Maksad > Mukaddime"
+ },
+ {
+  "baslik": "BİRİNCİ NOKTA",
+  "sayfa": 34,
+  "seviye": 1,
+  "yol": "İkinci Maksad > BİRİNCİ NOKTA"
+ },
+ {
+  "baslik": "Birinci Mebhas",
+  "sayfa": 34,
+  "seviye": 2,
+  "yol": "İkinci Maksad > BİRİNCİ NOKTA > Birinci Mebhas"
+ },
+ {
+  "baslik": "İkinci Mebhas",
+  "sayfa": 38,
+  "seviye": 2,
+  "yol": "İkinci Maksad > BİRİNCİ NOKTA > İkinci Mebhas"
+ },
+ {
+  "baslik": "Birincisi",
+  "sayfa": 38,
+  "seviye": 3,
+  "yol": "İkinci Maksad > BİRİNCİ NOKTA > İkinci Mebhas > Birincisi"
+ },
+ {
+  "baslik": "İkincisi",
+  "sayfa": 39,
+  "seviye": 3,
+  "yol": "İkinci Maksad > BİRİNCİ NOKTA > İkinci Mebhas > İkincisi"
+ },
+ {
+  "baslik": "Üçüncüsü",
+  "sayfa": 39,
+  "seviye": 3,
+  "yol": "İkinci Maksad > BİRİNCİ NOKTA > İkinci Mebhas > Üçüncüsü"
+ },
+ {
+  "baslik": "Dördüncüsü",
+  "sayfa": 40,
+  "seviye": 3,
+  "yol": "İkinci Maksad > BİRİNCİ NOKTA > İkinci Mebhas > Dördüncüsü"
+ },
+ {
+  "baslik": "Beşincisi",
+  "sayfa": 41,
+  "seviye": 3,
+  "yol": "İkinci Maksad > BİRİNCİ NOKTA > İkinci Mebhas > Beşincisi"
+ },
+ {
+  "baslik": "İKİNCİ NOKTA",
+  "sayfa": 42,
+  "seviye": 1,
+  "yol": "İkinci Maksad > İKİNCİ NOKTA"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ NOKTA",
+  "sayfa": 45,
+  "seviye": 1,
+  "yol": "İkinci Maksad > ÜÇÜNCÜ NOKTA"
+ }
+]

@@ -1,0 +1,152 @@
+[
+ {
+  "baslik": "KÜÇÜK SÖZLER",
+  "sayfa": 4,
+  "seviye": 0,
+  "yol": "KÜÇÜK SÖZLER"
+ },
+ {
+  "baslik": "Birinci Söz",
+  "sayfa": 6,
+  "seviye": 0,
+  "yol": "Birinci Söz"
+ },
+ {
+  "baslik": "İkinci Söz",
+  "sayfa": 11,
+  "seviye": 0,
+  "yol": "İkinci Söz"
+ },
+ {
+  "baslik": "Üçüncü Söz",
+  "sayfa": 15,
+  "seviye": 0,
+  "yol": "Üçüncü Söz"
+ },
+ {
+  "baslik": "Dördüncü Söz",
+  "sayfa": 20,
+  "seviye": 0,
+  "yol": "Dördüncü Söz"
+ },
+ {
+  "baslik": "Beşinci Söz",
+  "sayfa": 24,
+  "seviye": 0,
+  "yol": "Beşinci Söz"
+ },
+ {
+  "baslik": "Altıncı Söz",
+  "sayfa": 29,
+  "seviye": 0,
+  "yol": "Altıncı Söz"
+ },
+ {
+  "baslik": "Yedinci Söz",
+  "sayfa": 38,
+  "seviye": 0,
+  "yol": "Yedinci Söz"
+ },
+ {
+  "baslik": "Sekizinci Söz",
+  "sayfa": 46,
+  "seviye": 0,
+  "yol": "Sekizinci Söz"
+ },
+ {
+  "baslik": "Dokuzuncu Söz",
+  "sayfa": 58,
+  "seviye": 0,
+  "yol": "Dokuzuncu Söz"
+ },
+ {
+  "baslik": "Birinci Nükte",
+  "sayfa": 59,
+  "seviye": 1,
+  "yol": "Dokuzuncu Söz > Birinci Nükte"
+ },
+ {
+  "baslik": "İkinci Nükte",
+  "sayfa": 59,
+  "seviye": 1,
+  "yol": "Dokuzuncu Söz > İkinci Nükte"
+ },
+ {
+  "baslik": "Üçüncü Nükte",
+  "sayfa": 60,
+  "seviye": 1,
+  "yol": "Dokuzuncu Söz > Üçüncü Nükte"
+ },
+ {
+  "baslik": "Dördüncü Nükte",
+  "sayfa": 61,
+  "seviye": 1,
+  "yol": "Dokuzuncu Söz > Dördüncü Nükte"
+ },
+ {
+  "baslik": "Beşinci Nükte",
+  "sayfa": 63,
+  "seviye": 1,
+  "yol": "Dokuzuncu Söz > Beşinci Nükte"
+ },
+ {
+  "baslik": "Yirmibirinci Söz",
+  "sayfa": 74,
+  "seviye": 0,
+  "yol": "Yirmibirinci Söz"
+ },
+ {
+  "baslik": "Birinci Makam",
+  "sayfa": 74,
+  "seviye": 1,
+  "yol": "Yirmibirinci Söz > Birinci Makam"
+ },
+ {
+  "baslik": "Birinci ikaz",
+  "sayfa": 75,
+  "seviye": 2,
+  "yol": "Yirmibirinci Söz > Birinci Makam > Birinci ikaz"
+ },
+ {
+  "baslik": "İkinci ikaz",
+  "sayfa": 75,
+  "seviye": 2,
+  "yol": "Yirmibirinci Söz > Birinci Makam > İkinci ikaz"
+ },
+ {
+  "baslik": "Üçüncü ikaz",
+  "sayfa": 76,
+  "seviye": 2,
+  "yol": "Yirmibirinci Söz > Birinci Makam > Üçüncü ikaz"
+ },
+ {
+  "baslik": "Dördüncü ikaz",
+  "sayfa": 78,
+  "seviye": 2,
+  "yol": "Yirmibirinci Söz > Birinci Makam > Dördüncü ikaz"
+ },
+ {
+  "baslik": "Beşinci ikaz",
+  "sayfa": 79,
+  "seviye": 2,
+  "yol": "Yirmibirinci Söz > Birinci Makam > Beşinci ikaz"
+ },
+ {
+  "baslik": "Hâtime",
+  "sayfa": 85,
+  "seviye": 0,
+  "yol": "Hâtime"
+ },
+ {
+  "baslik": "Mukaddime",
+  "sayfa": 90,
+  "seviye": 0,
+  "yol": "Mukaddime"
+ },
+ {
+  "baslik": "İbadetin şahsî kemalâta sebeb olduğunun izahı",
+  "sayfa": 94,
+  "seviye": 0,
+  "yol": "İbadetin şahsî kemalâta sebeb olduğunun izahı"
+ }
+]

@@ -1,0 +1,914 @@
+[
+ {
+  "baslik": "Tarihçe-i Hayat",
+  "sayfa": 4,
+  "seviye": 0,
+  "yol": "Tarihçe-i Hayat"
+ },
+ {
+  "baslik": "Önsöz",
+  "sayfa": 5,
+  "seviye": 0,
+  "yol": "Önsöz"
+ },
+ {
+  "baslik": "Feragatı",
+  "sayfa": 11,
+  "seviye": 1,
+  "yol": "Önsöz > Feragatı"
+ },
+ {
+  "baslik": "Şefkat ve Merhameti",
+  "sayfa": 12,
+  "seviye": 1,
+  "yol": "Önsöz > Şefkat ve Merhameti"
+ },
+ {
+  "baslik": "İstiğnası",
+  "sayfa": 13,
+  "seviye": 1,
+  "yol": "Önsöz > İstiğnası"
+ },
+ {
+  "baslik": "İktisadçılığı",
+  "sayfa": 14,
+  "seviye": 1,
+  "yol": "Önsöz > İktisadçılığı"
+ },
+ {
+  "baslik": "Tevazuu ve Mahviyetkârlığı",
+  "sayfa": 15,
+  "seviye": 1,
+  "yol": "Önsöz > Tevazuu ve Mahviyetkârlığı"
+ },
+ {
+  "baslik": "Üstad'ın ilmî cebhesi",
+  "sayfa": 16,
+  "seviye": 1,
+  "yol": "Önsöz > Üstad'ın ilmî cebhesi"
+ },
+ {
+  "baslik": "Üstadın Fikrî Cebhesi",
+  "sayfa": 17,
+  "seviye": 1,
+  "yol": "Önsöz > Üstadın Fikrî Cebhesi"
+ },
+ {
+  "baslik": "Tasavvuf Cebhesi",
+  "sayfa": 18,
+  "seviye": 1,
+  "yol": "Önsöz > Tasavvuf Cebhesi"
+ },
+ {
+  "baslik": "Edebî Cebhesi",
+  "sayfa": 19,
+  "seviye": 1,
+  "yol": "Önsöz > Edebî Cebhesi"
+ },
+ {
+  "baslik": "GİRİŞ",
+  "sayfa": 21,
+  "seviye": 0,
+  "yol": "GİRİŞ"
+ },
+ {
+  "baslik": "İlk Hayatı",
+  "sayfa": 30,
+  "seviye": 0,
+  "yol": "İlk Hayatı"
+ },
+ {
+  "baslik": "O Zamanki Hayatına Kısa Bir Bakış",
+  "sayfa": 34,
+  "seviye": 1,
+  "yol": "İlk Hayatı > O Zamanki Hayatına Kısa Bir Bakış"
+ },
+ {
+  "baslik": "Hürriyete Hitab",
+  "sayfa": 55,
+  "seviye": 1,
+  "yol": "İlk Hayatı > Hürriyete Hitab"
+ },
+ {
+  "baslik": "Yaşasın Şeriat-ı Ahmedî (A.S.M.)",
+  "sayfa": 58,
+  "seviye": 1,
+  "yol": "İlk Hayatı > Yaşasın Şeriat-ı Ahmedî (A.S.M.)"
+ },
+ {
+  "baslik": "Hakikat",
+  "sayfa": 59,
+  "seviye": 1,
+  "yol": "İlk Hayatı > Hakikat"
+ },
+ {
+  "baslik": "Biz Kalû Belâ'dan Cem'iyet-i Muhammedî'de dâhiliz.",
+  "sayfa": 59,
+  "seviye": 1,
+  "yol": "İlk Hayatı > Biz Kalû Belâ'dan Cem'iyet-i Muhammedî'de dâhiliz."
+ },
+ {
+  "baslik": "Divan-ı Harb-i Örfî ve Said Nursî adlı eserden parçalar",
+  "sayfa": 61,
+  "seviye": 1,
+  "yol": "İlk Hayatı > Divan-ı Harb-i Örfî ve Said Nursî adlı eserden parçalar"
+ },
+ {
+  "baslik": "MUKADDİME",
+  "sayfa": 61,
+  "seviye": 2,
+  "yol": "İlk Hayatı > Divan-ı Harb-i Örfî ve Said Nursî adlı eserden parçalar > MUKADDİME"
+ },
+ {
+  "baslik": "BİRİNCİ CİNAYET",
+  "sayfa": 63,
+  "seviye": 2,
+  "yol": "İlk Hayatı > Divan-ı Harb-i Örfî ve Said Nursî adlı eserden parçalar > BİRİNCİ CİNAYET"
+ },
+ {
+  "baslik": "İKİNCİ CİNAYET",
+  "sayfa": 63,
+  "seviye": 2,
+  "yol": "İlk Hayatı > Divan-ı Harb-i Örfî ve Said Nursî adlı eserden parçalar > İKİNCİ CİNAYET"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ CİNAYET",
+  "sayfa": 64,
+  "seviye": 2,
+  "yol": "İlk Hayatı > Divan-ı Harb-i Örfî ve Said Nursî adlı eserden parçalar > ÜÇÜNCÜ CİNAYET"
+ },
+ {
+  "baslik": "DÖRDÜNCÜ CİNAYET",
+  "sayfa": 64,
+  "seviye": 2,
+  "yol": "İlk Hayatı > Divan-ı Harb-i Örfî ve Said Nursî adlı eserden parçalar > DÖRDÜNCÜ CİNAYET"
+ },
+ {
+  "baslik": "BEŞİNCİ CİNAYET",
+  "sayfa": 65,
+  "seviye": 2,
+  "yol": "İlk Hayatı > Divan-ı Harb-i Örfî ve Said Nursî adlı eserden parçalar > BEŞİNCİ CİNAYET"
+ },
+ {
+  "baslik": "ALTINCI CİNAYET",
+  "sayfa": 65,
+  "seviye": 2,
+  "yol": "İlk Hayatı > Divan-ı Harb-i Örfî ve Said Nursî adlı eserden parçalar > ALTINCI CİNAYET"
+ },
+ {
+  "baslik": "YEDİNCİ CİNAYET",
+  "sayfa": 66,
+  "seviye": 2,
+  "yol": "İlk Hayatı > Divan-ı Harb-i Örfî ve Said Nursî adlı eserden parçalar > YEDİNCİ CİNAYET"
+ },
+ {
+  "baslik": "SEKİZİNCİ CİNAYET",
+  "sayfa": 67,
+  "seviye": 2,
+  "yol": "İlk Hayatı > Divan-ı Harb-i Örfî ve Said Nursî adlı eserden parçalar > SEKİZİNCİ CİNAYET"
+ },
+ {
+  "baslik": "DOKUZUNCU CİNAYET",
+  "sayfa": 68,
+  "seviye": 2,
+  "yol": "İlk Hayatı > Divan-ı Harb-i Örfî ve Said Nursî adlı eserden parçalar > DOKUZUNCU CİNAYET"
+ },
+ {
+  "baslik": "ONUNCU CİNAYET",
+  "sayfa": 69,
+  "seviye": 2,
+  "yol": "İlk Hayatı > Divan-ı Harb-i Örfî ve Said Nursî adlı eserden parçalar > ONUNCU CİNAYET"
+ },
+ {
+  "baslik": "ONBİRİNCİ CİNAYET",
+  "sayfa": 70,
+  "seviye": 2,
+  "yol": "İlk Hayatı > Divan-ı Harb-i Örfî ve Said Nursî adlı eserden parçalar > ONBİRİNCİ CİNAYET"
+ },
+ {
+  "baslik": "YARI CİNAYET",
+  "sayfa": 71,
+  "seviye": 2,
+  "yol": "İlk Hayatı > Divan-ı Harb-i Örfî ve Said Nursî adlı eserden parçalar > YARI CİNAYET"
+ },
+ {
+  "baslik": "Şarkdaki aşairle muhavere ve münazaraları",
+  "sayfa": 80,
+  "seviye": 1,
+  "yol": "İlk Hayatı > Şarkdaki aşairle muhavere ve münazaraları"
+ },
+ {
+  "baslik": "Otuz Bir Mart Hâdisesi Hakkında Bir Cevabı",
+  "sayfa": 83,
+  "seviye": 1,
+  "yol": "İlk Hayatı > Otuz Bir Mart Hâdisesi Hakkında Bir Cevabı"
+ },
+ {
+  "baslik": "Gönüllü Alay Kumandanı",
+  "sayfa": 107,
+  "seviye": 1,
+  "yol": "İlk Hayatı > Gönüllü Alay Kumandanı"
+ },
+ {
+  "baslik": "İfade-i Meram",
+  "sayfa": 108,
+  "seviye": 1,
+  "yol": "İlk Hayatı > İfade-i Meram"
+ },
+ {
+  "baslik": "Yirmi Altıncı Lem'anın Dokuzuncu Ricasından Bir Kısım",
+  "sayfa": 119,
+  "seviye": 1,
+  "yol": "İlk Hayatı > Yirmi Altıncı Lem'anın Dokuzuncu Ricasından Bir Kısım"
+ },
+ {
+  "baslik": "Esaretten avdetinden sonraki İstanbul hayatına dair kaleme aldığı bir parçadır",
+  "sayfa": 121,
+  "seviye": 1,
+  "yol": "İlk Hayatı > Esaretten avdetinden sonraki İstanbul hayatına dair kaleme aldığı bir parçadır"
+ },
+ {
+  "baslik": "Rü'yada Bir Hitabe",
+  "sayfa": 130,
+  "seviye": 1,
+  "yol": "İlk Hayatı > Rü'yada Bir Hitabe"
+ },
+ {
+  "baslik": "Barla Hayatı",
+  "sayfa": 150,
+  "seviye": 0,
+  "yol": "Barla Hayatı"
+ },
+ {
+  "baslik": "Risale-i Nur'un zuhuru",
+  "sayfa": 150,
+  "seviye": 1,
+  "yol": "Barla Hayatı > Risale-i Nur'un zuhuru"
+ },
+ {
+  "baslik": "Risale-i Nur'un Te'lifi ve Neşri",
+  "sayfa": 160,
+  "seviye": 1,
+  "yol": "Barla Hayatı > Risale-i Nur'un Te'lifi ve Neşri"
+ },
+ {
+  "baslik": "Altıncı Mektub",
+  "sayfa": 174,
+  "seviye": 1,
+  "yol": "Barla Hayatı > Altıncı Mektub"
+ },
+ {
+  "baslik": "Onüçüncü Mektub",
+  "sayfa": 177,
+  "seviye": 1,
+  "yol": "Barla Hayatı > Onüçüncü Mektub"
+ },
+ {
+  "baslik": "Yirmiikinci Lem'a",
+  "sayfa": 182,
+  "seviye": 1,
+  "yol": "Barla Hayatı > Yirmiikinci Lem'a"
+ },
+ {
+  "baslik": "BİRİNCİ İŞARET",
+  "sayfa": 182,
+  "seviye": 2,
+  "yol": "Barla Hayatı > Yirmiikinci Lem'a > BİRİNCİ İŞARET"
+ },
+ {
+  "baslik": "İKİNCİ İŞARET",
+  "sayfa": 184,
+  "seviye": 2,
+  "yol": "Barla Hayatı > Yirmiikinci Lem'a > İKİNCİ İŞARET"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ İŞARET",
+  "sayfa": 186,
+  "seviye": 2,
+  "yol": "Barla Hayatı > Yirmiikinci Lem'a > ÜÇÜNCÜ İŞARET"
+ },
+ {
+  "baslik": "Yirmialtıncı Lem'anın Altıncı Ricası",
+  "sayfa": 191,
+  "seviye": 1,
+  "yol": "Barla Hayatı > Yirmialtıncı Lem'anın Altıncı Ricası"
+ },
+ {
+  "baslik": "Yirmisekizinci Mektub'un Üçüncü Mes'elesinin tetimmesi",
+  "sayfa": 192,
+  "seviye": 1,
+  "yol": "Barla Hayatı > Yirmisekizinci Mektub'un Üçüncü Mes'elesinin tetimmesi"
+ },
+ {
+  "baslik": "Yirmisekizinci Mektubun Yedinci Mes'elesi",
+  "sayfa": 193,
+  "seviye": 1,
+  "yol": "Barla Hayatı > Yirmisekizinci Mektubun Yedinci Mes'elesi"
+ },
+ {
+  "baslik": "Birinci Sebeb",
+  "sayfa": 193,
+  "seviye": 2,
+  "yol": "Barla Hayatı > Yirmisekizinci Mektubun Yedinci Mes'elesi > Birinci Sebeb"
+ },
+ {
+  "baslik": "İkinci Sebeb",
+  "sayfa": 194,
+  "seviye": 2,
+  "yol": "Barla Hayatı > Yirmisekizinci Mektubun Yedinci Mes'elesi > İkinci Sebeb"
+ },
+ {
+  "baslik": "Üçüncü Sebeb",
+  "sayfa": 194,
+  "seviye": 2,
+  "yol": "Barla Hayatı > Yirmisekizinci Mektubun Yedinci Mes'elesi > Üçüncü Sebeb"
+ },
+ {
+  "baslik": "Dördüncü Sebeb",
+  "sayfa": 194,
+  "seviye": 2,
+  "yol": "Barla Hayatı > Yirmisekizinci Mektubun Yedinci Mes'elesi > Dördüncü Sebeb"
+ },
+ {
+  "baslik": "Beşinci Sebeb",
+  "sayfa": 195,
+  "seviye": 2,
+  "yol": "Barla Hayatı > Yirmisekizinci Mektubun Yedinci Mes'elesi > Beşinci Sebeb"
+ },
+ {
+  "baslik": "Altıncı Sebeb",
+  "sayfa": 196,
+  "seviye": 2,
+  "yol": "Barla Hayatı > Yirmisekizinci Mektubun Yedinci Mes'elesi > Altıncı Sebeb"
+ },
+ {
+  "baslik": "Yedinci Sebeb",
+  "sayfa": 196,
+  "seviye": 2,
+  "yol": "Barla Hayatı > Yirmisekizinci Mektubun Yedinci Mes'elesi > Yedinci Sebeb"
+ },
+ {
+  "baslik": "Birinci İşaret",
+  "sayfa": 196,
+  "seviye": 2,
+  "yol": "Barla Hayatı > Yirmisekizinci Mektubun Yedinci Mes'elesi > Birinci İşaret"
+ },
+ {
+  "baslik": "İkinci İşaret",
+  "sayfa": 197,
+  "seviye": 2,
+  "yol": "Barla Hayatı > Yirmisekizinci Mektubun Yedinci Mes'elesi > İkinci İşaret"
+ },
+ {
+  "baslik": "Üçüncü İşaret",
+  "sayfa": 198,
+  "seviye": 2,
+  "yol": "Barla Hayatı > Yirmisekizinci Mektubun Yedinci Mes'elesi > Üçüncü İşaret"
+ },
+ {
+  "baslik": "Dördüncü İşaret",
+  "sayfa": 199,
+  "seviye": 2,
+  "yol": "Barla Hayatı > Yirmisekizinci Mektubun Yedinci Mes'elesi > Dördüncü İşaret"
+ },
+ {
+  "baslik": "Beşinci İşaret",
+  "sayfa": 199,
+  "seviye": 2,
+  "yol": "Barla Hayatı > Yirmisekizinci Mektubun Yedinci Mes'elesi > Beşinci İşaret"
+ },
+ {
+  "baslik": "Altıncı İşaret",
+  "sayfa": 200,
+  "seviye": 2,
+  "yol": "Barla Hayatı > Yirmisekizinci Mektubun Yedinci Mes'elesi > Altıncı İşaret"
+ },
+ {
+  "baslik": "Yedinci İşaret",
+  "sayfa": 201,
+  "seviye": 2,
+  "yol": "Barla Hayatı > Yirmisekizinci Mektubun Yedinci Mes'elesi > Yedinci İşaret"
+ },
+ {
+  "baslik": "Mahrem bir suale cevabdır",
+  "sayfa": 203,
+  "seviye": 2,
+  "yol": "Barla Hayatı > Yirmisekizinci Mektubun Yedinci Mes'elesi > Mahrem bir suale cevabdır"
+ },
+ {
+  "baslik": "Yedinci Mes'elenin Hâtimesidir",
+  "sayfa": 204,
+  "seviye": 2,
+  "yol": "Barla Hayatı > Yirmisekizinci Mektubun Yedinci Mes'elesi > Yedinci Mes'elenin Hâtimesidir"
+ },
+ {
+  "baslik": "Eskişehir Hayatı",
+  "sayfa": 215,
+  "seviye": 0,
+  "yol": "Eskişehir Hayatı"
+ },
+ {
+  "baslik": "Eskişehir Mahkemesi Müdafaatından bir kısmı",
+  "sayfa": 218,
+  "seviye": 1,
+  "yol": "Eskişehir Hayatı > Eskişehir Mahkemesi Müdafaatından bir kısmı"
+ },
+ {
+  "baslik": "Birinci Madde",
+  "sayfa": 218,
+  "seviye": 2,
+  "yol": "Eskişehir Hayatı > Eskişehir Mahkemesi Müdafaatından bir kısmı > Birinci Madde"
+ },
+ {
+  "baslik": "Üçüncü Madde",
+  "sayfa": 222,
+  "seviye": 2,
+  "yol": "Eskişehir Hayatı > Eskişehir Mahkemesi Müdafaatından bir kısmı > Üçüncü Madde"
+ },
+ {
+  "baslik": "Dördüncü Madde",
+  "sayfa": 224,
+  "seviye": 2,
+  "yol": "Eskişehir Hayatı > Eskişehir Mahkemesi Müdafaatından bir kısmı > Dördüncü Madde"
+ },
+ {
+  "baslik": "müdafaatımın birinci tetimmesi",
+  "sayfa": 225,
+  "seviye": 1,
+  "yol": "Eskişehir Hayatı > müdafaatımın birinci tetimmesi"
+ },
+ {
+  "baslik": "Birinci Madde",
+  "sayfa": 226,
+  "seviye": 2,
+  "yol": "Eskişehir Hayatı > müdafaatımın birinci tetimmesi > Birinci Madde"
+ },
+ {
+  "baslik": "İkinci Madde",
+  "sayfa": 227,
+  "seviye": 2,
+  "yol": "Eskişehir Hayatı > müdafaatımın birinci tetimmesi > İkinci Madde"
+ },
+ {
+  "baslik": "Üçüncü Madde",
+  "sayfa": 228,
+  "seviye": 2,
+  "yol": "Eskişehir Hayatı > müdafaatımın birinci tetimmesi > Üçüncü Madde"
+ },
+ {
+  "baslik": "Müdafaatımın İkinci Tetimmesi",
+  "sayfa": 230,
+  "seviye": 1,
+  "yol": "Eskişehir Hayatı > Müdafaatımın İkinci Tetimmesi"
+ },
+ {
+  "baslik": "Ehemmiyetsiz fakat ehemmiyetli bir suç olarak bana sorulan bir mes'ele",
+  "sayfa": 235,
+  "seviye": 1,
+  "yol": "Eskişehir Hayatı > Ehemmiyetsiz fakat ehemmiyetli bir suç olarak bana sorulan bir mes'ele"
+ },
+ {
+  "baslik": "Mahkemenin Reis ve A'zâlarından ehemmiyetli bir hakkımı taleb ederim",
+  "sayfa": 237,
+  "seviye": 1,
+  "yol": "Eskişehir Hayatı > Mahkemenin Reis ve A'zâlarından ehemmiyetli bir hakkımı taleb ederim"
+ },
+ {
+  "baslik": "İddianameye karşı itiraznamem",
+  "sayfa": 245,
+  "seviye": 1,
+  "yol": "Eskişehir Hayatı > İddianameye karşı itiraznamem"
+ },
+ {
+  "baslik": "Ceza Hâkimine Son Müdafaa",
+  "sayfa": 250,
+  "seviye": 1,
+  "yol": "Eskişehir Hayatı > Ceza Hâkimine Son Müdafaa"
+ },
+ {
+  "baslik": "Onaltıncı Mektub",
+  "sayfa": 263,
+  "seviye": 1,
+  "yol": "Eskişehir Hayatı > Onaltıncı Mektub"
+ },
+ {
+  "baslik": "BİRİNCİ NOKTA",
+  "sayfa": 263,
+  "seviye": 2,
+  "yol": "Eskişehir Hayatı > Onaltıncı Mektub > BİRİNCİ NOKTA"
+ },
+ {
+  "baslik": "İKİNCİ NOKTA",
+  "sayfa": 264,
+  "seviye": 2,
+  "yol": "Eskişehir Hayatı > Onaltıncı Mektub > İKİNCİ NOKTA"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ NOKTA",
+  "sayfa": 266,
+  "seviye": 2,
+  "yol": "Eskişehir Hayatı > Onaltıncı Mektub > ÜÇÜNCÜ NOKTA"
+ },
+ {
+  "baslik": "DÖRDÜNCÜ NOKTA",
+  "sayfa": 268,
+  "seviye": 2,
+  "yol": "Eskişehir Hayatı > Onaltıncı Mektub > DÖRDÜNCÜ NOKTA"
+ },
+ {
+  "baslik": "BEŞİNCİ NOKTA",
+  "sayfa": 272,
+  "seviye": 2,
+  "yol": "Eskişehir Hayatı > Onaltıncı Mektub > BEŞİNCİ NOKTA"
+ },
+ {
+  "baslik": "Onaltıncı Mektub'un Zeyli",
+  "sayfa": 275,
+  "seviye": 2,
+  "yol": "Eskişehir Hayatı > Onaltıncı Mektub > Onaltıncı Mektub'un Zeyli"
+ },
+ {
+  "baslik": "Adem-i müracaatımın sebeblerinden sekizincisi",
+  "sayfa": 278,
+  "seviye": 1,
+  "yol": "Eskişehir Hayatı > Adem-i müracaatımın sebeblerinden sekizincisi"
+ },
+ {
+  "baslik": "Kastamonu Hayatı",
+  "sayfa": 281,
+  "seviye": 0,
+  "yol": "Kastamonu Hayatı"
+ },
+ {
+  "baslik": "Karadağ'ın Bir Meyvesi",
+  "sayfa": 316,
+  "seviye": 1,
+  "yol": "Kastamonu Hayatı > Karadağ'ın Bir Meyvesi"
+ },
+ {
+  "baslik": "Mehmed Feyzi ile kıymetdar bir Nur talebesi olan Emin'in bir mektubudur",
+  "sayfa": 325,
+  "seviye": 1,
+  "yol": "Kastamonu Hayatı > Mehmed Feyzi ile kıymetdar bir Nur talebesi olan Emin'in bir mektubudur"
+ },
+ {
+  "baslik": "Âyet-ül Kübra Hakkında Birkaç Söz",
+  "sayfa": 332,
+  "seviye": 1,
+  "yol": "Kastamonu Hayatı > Âyet-ül Kübra Hakkında Birkaç Söz"
+ },
+ {
+  "baslik": "Âyet-ül Kübra",
+  "sayfa": 333,
+  "seviye": 1,
+  "yol": "Kastamonu Hayatı > Âyet-ül Kübra"
+ },
+ {
+  "baslik": "Münacat",
+  "sayfa": 380,
+  "seviye": 1,
+  "yol": "Kastamonu Hayatı > Münacat"
+ },
+ {
+  "baslik": "Denizli Hayatı",
+  "sayfa": 399,
+  "seviye": 0,
+  "yol": "Denizli Hayatı"
+ },
+ {
+  "baslik": "Denizli Mahkemesinde yaptığı müdafaadan bazı kısımlar",
+  "sayfa": 400,
+  "seviye": 1,
+  "yol": "Denizli Hayatı > Denizli Mahkemesinde yaptığı müdafaadan bazı kısımlar"
+ },
+ {
+  "baslik": "Bu gelen kısım çok ehemmiyetlidir",
+  "sayfa": 415,
+  "seviye": 1,
+  "yol": "Denizli Hayatı > Bu gelen kısım çok ehemmiyetlidir"
+ },
+ {
+  "baslik": "Mühim Bir Suale Hakikatlı Bir Cevabdır.",
+  "sayfa": 418,
+  "seviye": 1,
+  "yol": "Denizli Hayatı > Mühim Bir Suale Hakikatlı Bir Cevabdır."
+ },
+ {
+  "baslik": "Bu defaki küçük müdafaatımda demiştim",
+  "sayfa": 426,
+  "seviye": 1,
+  "yol": "Denizli Hayatı > Bu defaki küçük müdafaatımda demiştim"
+ },
+ {
+  "baslik": "Meyve Risalesinden Altıncı Mes'ele",
+  "sayfa": 435,
+  "seviye": 1,
+  "yol": "Denizli Hayatı > Meyve Risalesinden Altıncı Mes'ele"
+ },
+ {
+  "baslik": "Meyve Risalesinden Yedinci Mes'ele",
+  "sayfa": 440,
+  "seviye": 1,
+  "yol": "Denizli Hayatı > Meyve Risalesinden Yedinci Mes'ele"
+ },
+ {
+  "baslik": "Emirdağ Hayatı",
+  "sayfa": 453,
+  "seviye": 0,
+  "yol": "Emirdağ Hayatı"
+ },
+ {
+  "baslik": "Mukaddeme",
+  "sayfa": 453,
+  "seviye": 1,
+  "yol": "Emirdağ Hayatı > Mukaddeme"
+ },
+ {
+  "baslik": "Said Nursî'nin Denizli Hapsinden tahliyesi ve Emirdağı'na nefyi",
+  "sayfa": 458,
+  "seviye": 1,
+  "yol": "Emirdağ Hayatı > Said Nursî'nin Denizli Hapsinden tahliyesi ve Emirdağı'na nefyi"
+ },
+ {
+  "baslik": "Üstad'ın Emirdağ'da Zehirlenmesi",
+  "sayfa": 461,
+  "seviye": 1,
+  "yol": "Emirdağ Hayatı > Üstad'ın Emirdağ'da Zehirlenmesi"
+ },
+ {
+  "baslik": "Üstad gelenlerle ne konuşurdu?",
+  "sayfa": 462,
+  "seviye": 1,
+  "yol": "Emirdağ Hayatı > Üstad gelenlerle ne konuşurdu?"
+ },
+ {
+  "baslik": "Üstadın Emirdağ'daki ikameti sırasında onun ve talebelerinin yazdığı mektublardan bir kısmı",
+  "sayfa": 467,
+  "seviye": 1,
+  "yol": "Emirdağ Hayatı > Üstadın Emirdağ'daki ikameti sırasında onun ve talebelerinin yazdığı mektublardan bir kısmı"
+ },
+ {
+  "baslik": "Kendi kendime bir hasbihaldir",
+  "sayfa": 468,
+  "seviye": 1,
+  "yol": "Emirdağ Hayatı > Kendi kendime bir hasbihaldir"
+ },
+ {
+  "baslik": "Adliye Vekiliyle ve Risale-i Nur'la alâkadar mahkemelerin hâkimleriyle bir hasbihaldir.",
+  "sayfa": 471,
+  "seviye": 1,
+  "yol": "Emirdağ Hayatı > Adliye Vekiliyle ve Risale-i Nur'la alâkadar mahkemelerin hâkimleriyle bir hasbihaldir."
+ },
+ {
+  "baslik": "Dâhiliye Vekili ile hasbihalden bir parçadır",
+  "sayfa": 504,
+  "seviye": 1,
+  "yol": "Emirdağ Hayatı > Dâhiliye Vekili ile hasbihalden bir parçadır"
+ },
+ {
+  "baslik": "Eski Dâhiliye Vekili, şimdi Parti Kâtib-i Umumîsi Hilmi Bey!",
+  "sayfa": 505,
+  "seviye": 1,
+  "yol": "Emirdağ Hayatı > Eski Dâhiliye Vekili, şimdi Parti Kâtib-i Umumîsi Hilmi Bey!"
+ },
+ {
+  "baslik": "Merhum Hasan Feyzi'nin Risale-i Nur Hakkındaki Manzumesi",
+  "sayfa": 533,
+  "seviye": 1,
+  "yol": "Emirdağ Hayatı > Merhum Hasan Feyzi'nin Risale-i Nur Hakkındaki Manzumesi"
+ },
+ {
+  "baslik": "Afyon Hayatı",
+  "sayfa": 541,
+  "seviye": 0,
+  "yol": "Afyon Hayatı"
+ },
+ {
+  "baslik": "Bedîüzzaman'ın Tevkifi",
+  "sayfa": 541,
+  "seviye": 1,
+  "yol": "Afyon Hayatı > Bedîüzzaman'ın Tevkifi"
+ },
+ {
+  "baslik": "Bedîüzzaman'ın Afyon Mahkemesi",
+  "sayfa": 542,
+  "seviye": 1,
+  "yol": "Afyon Hayatı > Bedîüzzaman'ın Afyon Mahkemesi"
+ },
+ {
+  "baslik": "ONBEŞİNCİ RİCA",
+  "sayfa": 548,
+  "seviye": 1,
+  "yol": "Afyon Hayatı > ONBEŞİNCİ RİCA"
+ },
+ {
+  "baslik": "Bedîüzzaman Said Nursî'nin Afyon Mahkemesi",
+  "sayfa": 556,
+  "seviye": 1,
+  "yol": "Afyon Hayatı > Bedîüzzaman Said Nursî'nin Afyon Mahkemesi"
+ },
+ {
+  "baslik": "Afyon hükûmet ve zabıtasına ve mahkemesine birkaç nokta maruzatım var",
+  "sayfa": 562,
+  "seviye": 1,
+  "yol": "Afyon Hayatı > Afyon hükûmet ve zabıtasına ve mahkemesine birkaç nokta maruzatım var"
+ },
+ {
+  "baslik": "Afyon Mahkemesine iddianameye karşı verilen itirazname tetimmesinin bir zeylidir",
+  "sayfa": 570,
+  "seviye": 1,
+  "yol": "Afyon Hayatı > Afyon Mahkemesine iddianameye karşı verilen itirazname tetimmesinin bir zeylidir"
+ },
+ {
+  "baslik": "Risale-i Nur nedir? Bedîüzzaman kimdir?",
+  "sayfa": 609,
+  "seviye": 1,
+  "yol": "Afyon Hayatı > Risale-i Nur nedir? Bedîüzzaman kimdir?"
+ },
+ {
+  "baslik": "Isparta Hayatı",
+  "sayfa": 612,
+  "seviye": 0,
+  "yol": "Isparta Hayatı"
+ },
+ {
+  "baslik": "İslâmiyet'in ikinci bir kanun-u esasîsi şu hadîs-i şeriftir",
+  "sayfa": 619,
+  "seviye": 1,
+  "yol": "Isparta Hayatı > İslâmiyet'in ikinci bir kanun-u esasîsi şu hadîs-i şeriftir"
+ },
+ {
+  "baslik": "Ankara'daki Nur Talebelerinin Bir Mektubu",
+  "sayfa": 623,
+  "seviye": 1,
+  "yol": "Isparta Hayatı > Ankara'daki Nur Talebelerinin Bir Mektubu"
+ },
+ {
+  "baslik": "Tahliller",
+  "sayfa": 629,
+  "seviye": 1,
+  "yol": "Isparta Hayatı > Tahliller"
+ },
+ {
+  "baslik": "Said Nur ve Talebeleri",
+  "sayfa": 631,
+  "seviye": 2,
+  "yol": "Isparta Hayatı > Tahliller > Said Nur ve Talebeleri"
+ },
+ {
+  "baslik": "Bedîüzzaman'ı zehirlediler",
+  "sayfa": 633,
+  "seviye": 2,
+  "yol": "Isparta Hayatı > Tahliller > Bedîüzzaman'ı zehirlediler"
+ },
+ {
+  "baslik": "Bedîüzzaman Said Nur",
+  "sayfa": 635,
+  "seviye": 2,
+  "yol": "Isparta Hayatı > Tahliller > Bedîüzzaman Said Nur"
+ },
+ {
+  "baslik": "Bedîüzzaman kimdir?",
+  "sayfa": 638,
+  "seviye": 2,
+  "yol": "Isparta Hayatı > Tahliller > Bedîüzzaman kimdir?"
+ },
+ {
+  "baslik": "Demokrat kardeşlere tavsiye",
+  "sayfa": 639,
+  "seviye": 2,
+  "yol": "Isparta Hayatı > Tahliller > Demokrat kardeşlere tavsiye"
+ },
+ {
+  "baslik": "Üstad'ın Emirdağ'a gidişi",
+  "sayfa": 646,
+  "seviye": 1,
+  "yol": "Isparta Hayatı > Üstad'ın Emirdağ'a gidişi"
+ },
+ {
+  "baslik": "İstanbul Mahkemesi",
+  "sayfa": 647,
+  "seviye": 1,
+  "yol": "Isparta Hayatı > İstanbul Mahkemesi"
+ },
+ {
+  "baslik": "Üstadın müdafaası",
+  "sayfa": 651,
+  "seviye": 2,
+  "yol": "Isparta Hayatı > İstanbul Mahkemesi > Üstadın müdafaası"
+ },
+ {
+  "baslik": "Beraet kararının tebliği",
+  "sayfa": 661,
+  "seviye": 2,
+  "yol": "Isparta Hayatı > İstanbul Mahkemesi > Beraet kararının tebliği"
+ },
+ {
+  "baslik": "Üstad'ın Emirdağ'a gidişi",
+  "sayfa": 664,
+  "seviye": 1,
+  "yol": "Isparta Hayatı > Üstad'ın Emirdağ'a gidişi"
+ },
+ {
+  "baslik": "Üstad Said Nursî'nin Isparta'da ikametleri",
+  "sayfa": 671,
+  "seviye": 1,
+  "yol": "Isparta Hayatı > Üstad Said Nursî'nin Isparta'da ikametleri"
+ },
+ {
+  "baslik": "Isparta'daki hayatından muhtelif safhalar",
+  "sayfa": 673,
+  "seviye": 1,
+  "yol": "Isparta Hayatı > Isparta'daki hayatından muhtelif safhalar"
+ },
+ {
+  "baslik": "Mahkeme safahatı",
+  "sayfa": 673,
+  "seviye": 1,
+  "yol": "Isparta Hayatı > Mahkeme safahatı"
+ },
+ {
+  "baslik": "Nurların Neşri",
+  "sayfa": 674,
+  "seviye": 1,
+  "yol": "Isparta Hayatı > Nurların Neşri"
+ },
+ {
+  "baslik": "Üstad'ın Barla'ya Gidişi",
+  "sayfa": 674,
+  "seviye": 1,
+  "yol": "Isparta Hayatı > Üstad'ın Barla'ya Gidişi"
+ },
+ {
+  "baslik": "Bedîüzzaman ve Risale-i Nur",
+  "sayfa": 680,
+  "seviye": 1,
+  "yol": "Isparta Hayatı > Bedîüzzaman ve Risale-i Nur"
+ },
+ {
+  "baslik": "Risale-i Nur Nedir ve Nasıl Bir Tefsirdir?",
+  "sayfa": 680,
+  "seviye": 1,
+  "yol": "Isparta Hayatı > Risale-i Nur Nedir ve Nasıl Bir Tefsirdir?"
+ },
+ {
+  "baslik": "Risale-i Nur, nasıl bir tefsirdir?",
+  "sayfa": 681,
+  "seviye": 1,
+  "yol": "Isparta Hayatı > Risale-i Nur, nasıl bir tefsirdir?"
+ },
+ {
+  "baslik": "Konuşan Yalnız Hakikattır",
+  "sayfa": 685,
+  "seviye": 1,
+  "yol": "Isparta Hayatı > Konuşan Yalnız Hakikattır"
+ },
+ {
+  "baslik": "Üstadın ziyaretçilere dair bir mektubu",
+  "sayfa": 703,
+  "seviye": 1,
+  "yol": "Isparta Hayatı > Üstadın ziyaretçilere dair bir mektubu"
+ },
+ {
+  "baslik": "Risale-i Nur ve hariç memleketler",
+  "sayfa": 710,
+  "seviye": 0,
+  "yol": "Risale-i Nur ve hariç memleketler"
+ },
+ {
+  "baslik": "Risale-i Nur'un hariç memleketlerdeki fütuhatına kısa bir bakış",
+  "sayfa": 710,
+  "seviye": 1,
+  "yol": "Risale-i Nur ve hariç memleketler > Risale-i Nur'un hariç memleketlerdeki fütuhatına kısa bir bakış"
+ },
+ {
+  "baslik": "Pakistan İslâm Talebe Cem'iyeti Reisinden Üstad Bedîüzzaman Hazretlerine gelen bir mektub",
+  "sayfa": 714,
+  "seviye": 1,
+  "yol": "Risale-i Nur ve hariç memleketler > Pakistan İslâm Talebe Cem'iyeti Reisinden Üstad Bedîüzzaman Hazretlerine gelen bir mektub"
+ },
+ {
+  "baslik": "Karaşi Nur Talebeleri adına yazılan bir mektub",
+  "sayfa": 717,
+  "seviye": 1,
+  "yol": "Risale-i Nur ve hariç memleketler > Karaşi Nur Talebeleri adına yazılan bir mektub"
+ },
+ {
+  "baslik": "Pakistan basınında Risale-i Nur ve Üstad Said Nursî Hazretleri hakkındaki neşriyattan örnekler",
+  "sayfa": 722,
+  "seviye": 1,
+  "yol": "Risale-i Nur ve hariç memleketler > Pakistan basınında Risale-i Nur ve Üstad Said Nursî Hazretleri hakkındaki neşriyattan örnekler"
+ },
+ {
+  "baslik": "Medine-i Münevvere'de bulunan ve Nur'un hakikatını tam anlayan ve İslâmiyete hizmet eden bir zâtın mektubudur",
+  "sayfa": 726,
+  "seviye": 1,
+  "yol": "Risale-i Nur ve hariç memleketler > Medine-i Münevvere'de bulunan ve Nur'un hakikatını tam anlayan ve İslâmiyete hizmet eden bir zâtın mektubudur"
+ },
+ {
+  "baslik": "İranlı bir Nur talebesinin Üstad Bedîüzzaman Hazretlerine bir mektubu",
+  "sayfa": 733,
+  "seviye": 1,
+  "yol": "Risale-i Nur ve hariç memleketler > İranlı bir Nur talebesinin Üstad Bedîüzzaman Hazretlerine bir mektubu"
+ }
+]

@@ -1,0 +1,338 @@
+[
+ {
+  "baslik": "ZÜHRETÜNNUR",
+  "sayfa": 4,
+  "seviye": 0,
+  "yol": "ZÜHRETÜNNUR"
+ },
+ {
+  "baslik": "Yirmibeşinci Lem'a",
+  "sayfa": 5,
+  "seviye": 0,
+  "yol": "Yirmibeşinci Lem'a"
+ },
+ {
+  "baslik": "BİRİNCİ DEVA",
+  "sayfa": 6,
+  "seviye": 1,
+  "yol": "Yirmibeşinci Lem'a > BİRİNCİ DEVA"
+ },
+ {
+  "baslik": "İKİNCİ DEVA",
+  "sayfa": 7,
+  "seviye": 1,
+  "yol": "Yirmibeşinci Lem'a > İKİNCİ DEVA"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ DEVA",
+  "sayfa": 7,
+  "seviye": 1,
+  "yol": "Yirmibeşinci Lem'a > ÜÇÜNCÜ DEVA"
+ },
+ {
+  "baslik": "DÖRDÜNCÜ DEVA",
+  "sayfa": 9,
+  "seviye": 1,
+  "yol": "Yirmibeşinci Lem'a > DÖRDÜNCÜ DEVA"
+ },
+ {
+  "baslik": "BEŞİNCİ DEVA",
+  "sayfa": 10,
+  "seviye": 1,
+  "yol": "Yirmibeşinci Lem'a > BEŞİNCİ DEVA"
+ },
+ {
+  "baslik": "ALTINCI DEVA",
+  "sayfa": 11,
+  "seviye": 1,
+  "yol": "Yirmibeşinci Lem'a > ALTINCI DEVA"
+ },
+ {
+  "baslik": "ALTINCI DEVA",
+  "sayfa": 12,
+  "seviye": 1,
+  "yol": "Yirmibeşinci Lem'a > ALTINCI DEVA"
+ },
+ {
+  "baslik": "YEDİNCİ DEVA",
+  "sayfa": 13,
+  "seviye": 1,
+  "yol": "Yirmibeşinci Lem'a > YEDİNCİ DEVA"
+ },
+ {
+  "baslik": "SEKİZİNCİ DEVA",
+  "sayfa": 14,
+  "seviye": 1,
+  "yol": "Yirmibeşinci Lem'a > SEKİZİNCİ DEVA"
+ },
+ {
+  "baslik": "DOKUZUNCU DEVA",
+  "sayfa": 16,
+  "seviye": 1,
+  "yol": "Yirmibeşinci Lem'a > DOKUZUNCU DEVA"
+ },
+ {
+  "baslik": "ONUNCU DEVA",
+  "sayfa": 17,
+  "seviye": 1,
+  "yol": "Yirmibeşinci Lem'a > ONUNCU DEVA"
+ },
+ {
+  "baslik": "ONBİRİNCİ DEVA",
+  "sayfa": 18,
+  "seviye": 1,
+  "yol": "Yirmibeşinci Lem'a > ONBİRİNCİ DEVA"
+ },
+ {
+  "baslik": "ONİKİNCİ DEVA",
+  "sayfa": 20,
+  "seviye": 1,
+  "yol": "Yirmibeşinci Lem'a > ONİKİNCİ DEVA"
+ },
+ {
+  "baslik": "ONÜÇÜNCÜ DEVA",
+  "sayfa": 21,
+  "seviye": 1,
+  "yol": "Yirmibeşinci Lem'a > ONÜÇÜNCÜ DEVA"
+ },
+ {
+  "baslik": "ONDÖRDÜNCÜ DEVA",
+  "sayfa": 22,
+  "seviye": 1,
+  "yol": "Yirmibeşinci Lem'a > ONDÖRDÜNCÜ DEVA"
+ },
+ {
+  "baslik": "ONBEŞİNCİ DEVA",
+  "sayfa": 24,
+  "seviye": 1,
+  "yol": "Yirmibeşinci Lem'a > ONBEŞİNCİ DEVA"
+ },
+ {
+  "baslik": "ONALTINCI DEVA",
+  "sayfa": 26,
+  "seviye": 1,
+  "yol": "Yirmibeşinci Lem'a > ONALTINCI DEVA"
+ },
+ {
+  "baslik": "ONYEDİNCİ DEVA",
+  "sayfa": 26,
+  "seviye": 1,
+  "yol": "Yirmibeşinci Lem'a > ONYEDİNCİ DEVA"
+ },
+ {
+  "baslik": "ONSEKİZİNCİ DEVA",
+  "sayfa": 29,
+  "seviye": 1,
+  "yol": "Yirmibeşinci Lem'a > ONSEKİZİNCİ DEVA"
+ },
+ {
+  "baslik": "ONDOKUZUNCU DEVA",
+  "sayfa": 31,
+  "seviye": 1,
+  "yol": "Yirmibeşinci Lem'a > ONDOKUZUNCU DEVA"
+ },
+ {
+  "baslik": "YİRMİNCİ DEVA",
+  "sayfa": 34,
+  "seviye": 1,
+  "yol": "Yirmibeşinci Lem'a > YİRMİNCİ DEVA"
+ },
+ {
+  "baslik": "YİRMİBİRİNCİ DEVA",
+  "sayfa": 35,
+  "seviye": 1,
+  "yol": "Yirmibeşinci Lem'a > YİRMİBİRİNCİ DEVA"
+ },
+ {
+  "baslik": "YİRMİİKİNCİ DEVA",
+  "sayfa": 36,
+  "seviye": 1,
+  "yol": "Yirmibeşinci Lem'a > YİRMİİKİNCİ DEVA"
+ },
+ {
+  "baslik": "YİRMİÜÇÜNCÜ DEVA",
+  "sayfa": 37,
+  "seviye": 1,
+  "yol": "Yirmibeşinci Lem'a > YİRMİÜÇÜNCÜ DEVA"
+ },
+ {
+  "baslik": "YİRMİDÖRDÜNCÜ DEVA",
+  "sayfa": 38,
+  "seviye": 1,
+  "yol": "Yirmibeşinci Lem'a > YİRMİDÖRDÜNCÜ DEVA"
+ },
+ {
+  "baslik": "YİRMİBEŞİNCİ DEVA",
+  "sayfa": 40,
+  "seviye": 1,
+  "yol": "Yirmibeşinci Lem'a > YİRMİBEŞİNCİ DEVA"
+ },
+ {
+  "baslik": "Münacat",
+  "sayfa": 43,
+  "seviye": 0,
+  "yol": "Münacat"
+ },
+ {
+  "baslik": "Yirmialtıncı Lem'a",
+  "sayfa": 77,
+  "seviye": 0,
+  "yol": "Yirmialtıncı Lem'a"
+ },
+ {
+  "baslik": "BİRİNCİ RİCA",
+  "sayfa": 78,
+  "seviye": 1,
+  "yol": "Yirmialtıncı Lem'a > BİRİNCİ RİCA"
+ },
+ {
+  "baslik": "İKİNCİ RİCA",
+  "sayfa": 79,
+  "seviye": 1,
+  "yol": "Yirmialtıncı Lem'a > İKİNCİ RİCA"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ RİCA",
+  "sayfa": 80,
+  "seviye": 1,
+  "yol": "Yirmialtıncı Lem'a > ÜÇÜNCÜ RİCA"
+ },
+ {
+  "baslik": "DÖRDÜNCÜ RİCA",
+  "sayfa": 83,
+  "seviye": 1,
+  "yol": "Yirmialtıncı Lem'a > DÖRDÜNCÜ RİCA"
+ },
+ {
+  "baslik": "BEŞİNCİ RİCA",
+  "sayfa": 85,
+  "seviye": 1,
+  "yol": "Yirmialtıncı Lem'a > BEŞİNCİ RİCA"
+ },
+ {
+  "baslik": "ALTINCI RİCA",
+  "sayfa": 89,
+  "seviye": 1,
+  "yol": "Yirmialtıncı Lem'a > ALTINCI RİCA"
+ },
+ {
+  "baslik": "YEDİNCİ RİCA",
+  "sayfa": 91,
+  "seviye": 1,
+  "yol": "Yirmialtıncı Lem'a > YEDİNCİ RİCA"
+ },
+ {
+  "baslik": "SEKİZİNCİ RİCA",
+  "sayfa": 97,
+  "seviye": 1,
+  "yol": "Yirmialtıncı Lem'a > SEKİZİNCİ RİCA"
+ },
+ {
+  "baslik": "DOKUZUNCU RİCA",
+  "sayfa": 105,
+  "seviye": 1,
+  "yol": "Yirmialtıncı Lem'a > DOKUZUNCU RİCA"
+ },
+ {
+  "baslik": "ONUNCU RİCA",
+  "sayfa": 110,
+  "seviye": 1,
+  "yol": "Yirmialtıncı Lem'a > ONUNCU RİCA"
+ },
+ {
+  "baslik": "ONBİRİNCİ RİCA",
+  "sayfa": 115,
+  "seviye": 1,
+  "yol": "Yirmialtıncı Lem'a > ONBİRİNCİ RİCA"
+ },
+ {
+  "baslik": "ONİKİNCİ RİCA",
+  "sayfa": 127,
+  "seviye": 1,
+  "yol": "Yirmialtıncı Lem'a > ONİKİNCİ RİCA"
+ },
+ {
+  "baslik": "ONÜÇÜNCÜ RİCA",
+  "sayfa": 136,
+  "seviye": 1,
+  "yol": "Yirmialtıncı Lem'a > ONÜÇÜNCÜ RİCA"
+ },
+ {
+  "baslik": "ONDÖRDÜNCÜ RİCA",
+  "sayfa": 150,
+  "seviye": 1,
+  "yol": "Yirmialtıncı Lem'a > ONDÖRDÜNCÜ RİCA"
+ },
+ {
+  "baslik": "ONBEŞİNCİ RİCA",
+  "sayfa": 161,
+  "seviye": 1,
+  "yol": "Yirmialtıncı Lem'a > ONBEŞİNCİ RİCA"
+ },
+ {
+  "baslik": "ONALTINCI RİCA",
+  "sayfa": 173,
+  "seviye": 1,
+  "yol": "Yirmialtıncı Lem'a > ONALTINCI RİCA"
+ },
+ {
+  "baslik": "Yirmibirinci Mektub",
+  "sayfa": 184,
+  "seviye": 0,
+  "yol": "Yirmibirinci Mektub"
+ },
+ {
+  "baslik": "Onyedinci Mektub",
+  "sayfa": 190,
+  "seviye": 0,
+  "yol": "Onyedinci Mektub"
+ },
+ {
+  "baslik": "Birinci Nokta",
+  "sayfa": 191,
+  "seviye": 1,
+  "yol": "Onyedinci Mektub > Birinci Nokta"
+ },
+ {
+  "baslik": "İkinci Nokta",
+  "sayfa": 192,
+  "seviye": 1,
+  "yol": "Onyedinci Mektub > İkinci Nokta"
+ },
+ {
+  "baslik": "Üçüncü Nokta",
+  "sayfa": 194,
+  "seviye": 1,
+  "yol": "Onyedinci Mektub > Üçüncü Nokta"
+ },
+ {
+  "baslik": "Dördüncü Nokta",
+  "sayfa": 194,
+  "seviye": 1,
+  "yol": "Onyedinci Mektub > Dördüncü Nokta"
+ },
+ {
+  "baslik": "Beşinci Nokta",
+  "sayfa": 195,
+  "seviye": 1,
+  "yol": "Onyedinci Mektub > Beşinci Nokta"
+ },
+ {
+  "baslik": "ONYEDİNCİ LEM'ANIN ONİKİNCİ NOTASI",
+  "sayfa": 197,
+  "seviye": 0,
+  "yol": "ONYEDİNCİ LEM'ANIN ONİKİNCİ NOTASI"
+ },
+ {
+  "baslik": "AĞIR CEZA MAHKEMESİ BAŞKANLIĞI'NA",
+  "sayfa": 201,
+  "seviye": 0,
+  "yol": "AĞIR CEZA MAHKEMESİ BAŞKANLIĞI'NA"
+ },
+ {
+  "baslik": "Fihrist",
+  "sayfa": 208,
+  "seviye": 0,
+  "yol": "Fihrist"
+ }
+]

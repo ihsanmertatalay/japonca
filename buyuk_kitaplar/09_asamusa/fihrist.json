@@ -1,0 +1,536 @@
+[
+ {
+  "baslik": "ASA-YI MUSA",
+  "sayfa": 3,
+  "seviye": 0,
+  "yol": "ASA-YI MUSA"
+ },
+ {
+  "baslik": "Birinci Kısım",
+  "sayfa": 9,
+  "seviye": 0,
+  "yol": "Birinci Kısım"
+ },
+ {
+  "baslik": "Denizli Hapsinin Bir Meyvesi",
+  "sayfa": 9,
+  "seviye": 1,
+  "yol": "Birinci Kısım > Denizli Hapsinin Bir Meyvesi"
+ },
+ {
+  "baslik": "Birincisi",
+  "sayfa": 11,
+  "seviye": 2,
+  "yol": "Birinci Kısım > Denizli Hapsinin Bir Meyvesi > Birincisi"
+ },
+ {
+  "baslik": "İkinci Mes'elenin Hülâsası",
+  "sayfa": 13,
+  "seviye": 2,
+  "yol": "Birinci Kısım > Denizli Hapsinin Bir Meyvesi > İkinci Mes'elenin Hülâsası"
+ },
+ {
+  "baslik": "Üçüncü Mes'ele",
+  "sayfa": 16,
+  "seviye": 2,
+  "yol": "Birinci Kısım > Denizli Hapsinin Bir Meyvesi > Üçüncü Mes'ele"
+ },
+ {
+  "baslik": "Dördüncü Mes'ele",
+  "sayfa": 20,
+  "seviye": 2,
+  "yol": "Birinci Kısım > Denizli Hapsinin Bir Meyvesi > Dördüncü Mes'ele"
+ },
+ {
+  "baslik": "Beşinci Mes'ele",
+  "sayfa": 22,
+  "seviye": 2,
+  "yol": "Birinci Kısım > Denizli Hapsinin Bir Meyvesi > Beşinci Mes'ele"
+ },
+ {
+  "baslik": "Altıncı Mes'ele",
+  "sayfa": 23,
+  "seviye": 2,
+  "yol": "Birinci Kısım > Denizli Hapsinin Bir Meyvesi > Altıncı Mes'ele"
+ },
+ {
+  "baslik": "Yedinci Mes'ele",
+  "sayfa": 27,
+  "seviye": 2,
+  "yol": "Birinci Kısım > Denizli Hapsinin Bir Meyvesi > Yedinci Mes'ele"
+ },
+ {
+  "baslik": "Sekizinci Mes'elenin Bir Hülâsası",
+  "sayfa": 40,
+  "seviye": 2,
+  "yol": "Birinci Kısım > Denizli Hapsinin Bir Meyvesi > Sekizinci Mes'elenin Bir Hülâsası"
+ },
+ {
+  "baslik": "Birincisi",
+  "sayfa": 40,
+  "seviye": 3,
+  "yol": "Birinci Kısım > Denizli Hapsinin Bir Meyvesi > Sekizinci Mes'elenin Bir Hülâsası > Birincisi"
+ },
+ {
+  "baslik": "İkinci meyvesi ve hayat-ı şahsiyeye bakan bir faidesi",
+  "sayfa": 41,
+  "seviye": 3,
+  "yol": "Birinci Kısım > Denizli Hapsinin Bir Meyvesi > Sekizinci Mes'elenin Bir Hülâsası > İkinci meyvesi ve hayat-ı şahsiyeye bakan bir faidesi"
+ },
+ {
+  "baslik": "Hayat-ı şahsiyeye ait üçüncü bir faidesi",
+  "sayfa": 41,
+  "seviye": 3,
+  "yol": "Birinci Kısım > Denizli Hapsinin Bir Meyvesi > Sekizinci Mes'elenin Bir Hülâsası > Hayat-ı şahsiyeye ait üçüncü bir faidesi"
+ },
+ {
+  "baslik": "Dördüncü bir faidesi ki, insanın hayat-ı içtimaiyesine bakıyor",
+  "sayfa": 42,
+  "seviye": 3,
+  "yol": "Birinci Kısım > Denizli Hapsinin Bir Meyvesi > Sekizinci Mes'elenin Bir Hülâsası > Dördüncü bir faidesi ki, insanın hayat-ı içtimaiyesine bakıyor"
+ },
+ {
+  "baslik": "Birinci Nükte",
+  "sayfa": 47,
+  "seviye": 3,
+  "yol": "Birinci Kısım > Denizli Hapsinin Bir Meyvesi > Sekizinci Mes'elenin Bir Hülâsası > Birinci Nükte"
+ },
+ {
+  "baslik": "İkinci Nükte",
+  "sayfa": 48,
+  "seviye": 3,
+  "yol": "Birinci Kısım > Denizli Hapsinin Bir Meyvesi > Sekizinci Mes'elenin Bir Hülâsası > İkinci Nükte"
+ },
+ {
+  "baslik": "Dokuzuncu Mes'ele",
+  "sayfa": 55,
+  "seviye": 2,
+  "yol": "Birinci Kısım > Denizli Hapsinin Bir Meyvesi > Dokuzuncu Mes'ele"
+ },
+ {
+  "baslik": "Birinci Nokta",
+  "sayfa": 56,
+  "seviye": 3,
+  "yol": "Birinci Kısım > Denizli Hapsinin Bir Meyvesi > Dokuzuncu Mes'ele > Birinci Nokta"
+ },
+ {
+  "baslik": "İkinci Nokta",
+  "sayfa": 59,
+  "seviye": 3,
+  "yol": "Birinci Kısım > Denizli Hapsinin Bir Meyvesi > Dokuzuncu Mes'ele > İkinci Nokta"
+ },
+ {
+  "baslik": "Üçüncü Nokta",
+  "sayfa": 60,
+  "seviye": 3,
+  "yol": "Birinci Kısım > Denizli Hapsinin Bir Meyvesi > Dokuzuncu Mes'ele > Üçüncü Nokta"
+ },
+ {
+  "baslik": "Onuncu Mes'ele",
+  "sayfa": 61,
+  "seviye": 2,
+  "yol": "Birinci Kısım > Denizli Hapsinin Bir Meyvesi > Onuncu Mes'ele"
+ },
+ {
+  "baslik": "Emirdağı Çiçeği",
+  "sayfa": 61,
+  "seviye": 3,
+  "yol": "Birinci Kısım > Denizli Hapsinin Bir Meyvesi > Onuncu Mes'ele > Emirdağı Çiçeği"
+ },
+ {
+  "baslik": "Ehemmiyetli Bir Sual",
+  "sayfa": 67,
+  "seviye": 3,
+  "yol": "Birinci Kısım > Denizli Hapsinin Bir Meyvesi > Onuncu Mes'ele > Ehemmiyetli Bir Sual"
+ },
+ {
+  "baslik": "İkinci Bir Sual",
+  "sayfa": 67,
+  "seviye": 3,
+  "yol": "Birinci Kısım > Denizli Hapsinin Bir Meyvesi > Onuncu Mes'ele > İkinci Bir Sual"
+ },
+ {
+  "baslik": "Bu Onuncu Mes'eleye bir hâtime olarak iki haşiyedir",
+  "sayfa": 71,
+  "seviye": 3,
+  "yol": "Birinci Kısım > Denizli Hapsinin Bir Meyvesi > Onuncu Mes'ele > Bu Onuncu Mes'eleye bir hâtime olarak iki haşiyedir"
+ },
+ {
+  "baslik": "Birincisi",
+  "sayfa": 71,
+  "seviye": 4,
+  "yol": "Birinci Kısım > Denizli Hapsinin Bir Meyvesi > Onuncu Mes'ele > Bu Onuncu Mes'eleye bir hâtime olarak iki haşiyedir > Birincisi"
+ },
+ {
+  "baslik": "İkinci Haşiye",
+  "sayfa": 71,
+  "seviye": 4,
+  "yol": "Birinci Kısım > Denizli Hapsinin Bir Meyvesi > Onuncu Mes'ele > Bu Onuncu Mes'eleye bir hâtime olarak iki haşiyedir > İkinci Haşiye"
+ },
+ {
+  "baslik": "Onbirinci Mes'ele",
+  "sayfa": 76,
+  "seviye": 2,
+  "yol": "Birinci Kısım > Denizli Hapsinin Bir Meyvesi > Onbirinci Mes'ele"
+ },
+ {
+  "baslik": "Hâtime",
+  "sayfa": 85,
+  "seviye": 3,
+  "yol": "Birinci Kısım > Denizli Hapsinin Bir Meyvesi > Onbirinci Mes'ele > Hâtime"
+ },
+ {
+  "baslik": "Bir İhtar",
+  "sayfa": 87,
+  "seviye": 3,
+  "yol": "Birinci Kısım > Denizli Hapsinin Bir Meyvesi > Onbirinci Mes'ele > Bir İhtar"
+ },
+ {
+  "baslik": "Hatıra gelebilen bir sualin cevabıdır",
+  "sayfa": 87,
+  "seviye": 4,
+  "yol": "Birinci Kısım > Denizli Hapsinin Bir Meyvesi > Onbirinci Mes'ele > Bir İhtar > Hatıra gelebilen bir sualin cevabıdır"
+ },
+ {
+  "baslik": "Bu Sureye Ait Bir Nükte-i İ'caziyenin Haşiyesidir",
+  "sayfa": 88,
+  "seviye": 4,
+  "yol": "Birinci Kısım > Denizli Hapsinin Bir Meyvesi > Onbirinci Mes'ele > Bir İhtar > Bu Sureye Ait Bir Nükte-i İ'caziyenin Haşiyesidir"
+ },
+ {
+  "baslik": "Onbirinci Mes'elenin Haşiyesinin Bir Lâhikasıdır.",
+  "sayfa": 89,
+  "seviye": 3,
+  "yol": "Birinci Kısım > Denizli Hapsinin Bir Meyvesi > Onbirinci Mes'ele > Onbirinci Mes'elenin Haşiyesinin Bir Lâhikasıdır."
+ },
+ {
+  "baslik": "İkinci Kısım",
+  "sayfa": 97,
+  "seviye": 0,
+  "yol": "İkinci Kısım"
+ },
+ {
+  "baslik": "Hüccetullah-il Bâliğa Risalesi",
+  "sayfa": 97,
+  "seviye": 1,
+  "yol": "İkinci Kısım > Hüccetullah-il Bâliğa Risalesi"
+ },
+ {
+  "baslik": "Birinci Hüccet-i İmaniye",
+  "sayfa": 99,
+  "seviye": 2,
+  "yol": "İkinci Kısım > Hüccetullah-il Bâliğa Risalesi > Birinci Hüccet-i İmaniye"
+ },
+ {
+  "baslik": "İkinci Hüccet-i İmaniye",
+  "sayfa": 143,
+  "seviye": 2,
+  "yol": "İkinci Kısım > Hüccetullah-il Bâliğa Risalesi > İkinci Hüccet-i İmaniye"
+ },
+ {
+  "baslik": "Üçüncü Hüccet-i İmaniye",
+  "sayfa": 156,
+  "seviye": 2,
+  "yol": "İkinci Kısım > Hüccetullah-il Bâliğa Risalesi > Üçüncü Hüccet-i İmaniye"
+ },
+ {
+  "baslik": "Mukaddime",
+  "sayfa": 157,
+  "seviye": 3,
+  "yol": "İkinci Kısım > Hüccetullah-il Bâliğa Risalesi > Üçüncü Hüccet-i İmaniye > Mukaddime"
+ },
+ {
+  "baslik": "BİRİNCİ YOL Kİ",
+  "sayfa": 158,
+  "seviye": 3,
+  "yol": "İkinci Kısım > Hüccetullah-il Bâliğa Risalesi > Üçüncü Hüccet-i İmaniye > BİRİNCİ YOL Kİ"
+ },
+ {
+  "baslik": "BİRİNCİSİ",
+  "sayfa": 158,
+  "seviye": 4,
+  "yol": "İkinci Kısım > Hüccetullah-il Bâliğa Risalesi > Üçüncü Hüccet-i İmaniye > BİRİNCİ YOL Kİ > BİRİNCİSİ"
+ },
+ {
+  "baslik": "İKİNCİ MUHAL",
+  "sayfa": 159,
+  "seviye": 4,
+  "yol": "İkinci Kısım > Hüccetullah-il Bâliğa Risalesi > Üçüncü Hüccet-i İmaniye > BİRİNCİ YOL Kİ > İKİNCİ MUHAL"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ MUHAL",
+  "sayfa": 160,
+  "seviye": 4,
+  "yol": "İkinci Kısım > Hüccetullah-il Bâliğa Risalesi > Üçüncü Hüccet-i İmaniye > BİRİNCİ YOL Kİ > ÜÇÜNCÜ MUHAL"
+ },
+ {
+  "baslik": "İKİNCİ MES'ELE",
+  "sayfa": 160,
+  "seviye": 3,
+  "yol": "İkinci Kısım > Hüccetullah-il Bâliğa Risalesi > Üçüncü Hüccet-i İmaniye > İKİNCİ MES'ELE"
+ },
+ {
+  "baslik": "BİRİNCİSİ",
+  "sayfa": 160,
+  "seviye": 4,
+  "yol": "İkinci Kısım > Hüccetullah-il Bâliğa Risalesi > Üçüncü Hüccet-i İmaniye > İKİNCİ MES'ELE > BİRİNCİSİ"
+ },
+ {
+  "baslik": "İKİNCİ MUHAL",
+  "sayfa": 161,
+  "seviye": 4,
+  "yol": "İkinci Kısım > Hüccetullah-il Bâliğa Risalesi > Üçüncü Hüccet-i İmaniye > İKİNCİ MES'ELE > İKİNCİ MUHAL"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ MUHAL",
+  "sayfa": 161,
+  "seviye": 4,
+  "yol": "İkinci Kısım > Hüccetullah-il Bâliğa Risalesi > Üçüncü Hüccet-i İmaniye > İKİNCİ MES'ELE > ÜÇÜNCÜ MUHAL"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ KELİME",
+  "sayfa": 162,
+  "seviye": 3,
+  "yol": "İkinci Kısım > Hüccetullah-il Bâliğa Risalesi > Üçüncü Hüccet-i İmaniye > ÜÇÜNCÜ KELİME"
+ },
+ {
+  "baslik": "BİRİNCİSİ",
+  "sayfa": 162,
+  "seviye": 4,
+  "yol": "İkinci Kısım > Hüccetullah-il Bâliğa Risalesi > Üçüncü Hüccet-i İmaniye > ÜÇÜNCÜ KELİME > BİRİNCİSİ"
+ },
+ {
+  "baslik": "İKİNCİ MUHAL",
+  "sayfa": 163,
+  "seviye": 4,
+  "yol": "İkinci Kısım > Hüccetullah-il Bâliğa Risalesi > Üçüncü Hüccet-i İmaniye > ÜÇÜNCÜ KELİME > İKİNCİ MUHAL"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ MUHAL",
+  "sayfa": 165,
+  "seviye": 4,
+  "yol": "İkinci Kısım > Hüccetullah-il Bâliğa Risalesi > Üçüncü Hüccet-i İmaniye > ÜÇÜNCÜ KELİME > ÜÇÜNCÜ MUHAL"
+ },
+ {
+  "baslik": "Hâtime",
+  "sayfa": 171,
+  "seviye": 3,
+  "yol": "İkinci Kısım > Hüccetullah-il Bâliğa Risalesi > Üçüncü Hüccet-i İmaniye > Hâtime"
+ },
+ {
+  "baslik": "Birinci Sual",
+  "sayfa": 171,
+  "seviye": 4,
+  "yol": "İkinci Kısım > Hüccetullah-il Bâliğa Risalesi > Üçüncü Hüccet-i İmaniye > Hâtime > Birinci Sual"
+ },
+ {
+  "baslik": "İkinci Sual",
+  "sayfa": 172,
+  "seviye": 4,
+  "yol": "İkinci Kısım > Hüccetullah-il Bâliğa Risalesi > Üçüncü Hüccet-i İmaniye > Hâtime > İkinci Sual"
+ },
+ {
+  "baslik": "Üçüncü Sual",
+  "sayfa": 175,
+  "seviye": 4,
+  "yol": "İkinci Kısım > Hüccetullah-il Bâliğa Risalesi > Üçüncü Hüccet-i İmaniye > Hâtime > Üçüncü Sual"
+ },
+ {
+  "baslik": "Dördüncü Hüccet-i İmaniye",
+  "sayfa": 177,
+  "seviye": 2,
+  "yol": "İkinci Kısım > Hüccetullah-il Bâliğa Risalesi > Dördüncü Hüccet-i İmaniye"
+ },
+ {
+  "baslik": "Beşinci Hüccet-i İmaniye",
+  "sayfa": 181,
+  "seviye": 2,
+  "yol": "İkinci Kısım > Hüccetullah-il Bâliğa Risalesi > Beşinci Hüccet-i İmaniye"
+ },
+ {
+  "baslik": "Birinci Nokta",
+  "sayfa": 181,
+  "seviye": 3,
+  "yol": "İkinci Kısım > Hüccetullah-il Bâliğa Risalesi > Beşinci Hüccet-i İmaniye > Birinci Nokta"
+ },
+ {
+  "baslik": "İkinci Nokta",
+  "sayfa": 182,
+  "seviye": 3,
+  "yol": "İkinci Kısım > Hüccetullah-il Bâliğa Risalesi > Beşinci Hüccet-i İmaniye > İkinci Nokta"
+ },
+ {
+  "baslik": "Birinci Mes'ele",
+  "sayfa": 182,
+  "seviye": 4,
+  "yol": "İkinci Kısım > Hüccetullah-il Bâliğa Risalesi > Beşinci Hüccet-i İmaniye > İkinci Nokta > Birinci Mes'ele"
+ },
+ {
+  "baslik": "İkinci Mes'ele",
+  "sayfa": 183,
+  "seviye": 4,
+  "yol": "İkinci Kısım > Hüccetullah-il Bâliğa Risalesi > Beşinci Hüccet-i İmaniye > İkinci Nokta > İkinci Mes'ele"
+ },
+ {
+  "baslik": "Üçüncü Nokta",
+  "sayfa": 184,
+  "seviye": 3,
+  "yol": "İkinci Kısım > Hüccetullah-il Bâliğa Risalesi > Beşinci Hüccet-i İmaniye > Üçüncü Nokta"
+ },
+ {
+  "baslik": "Dördüncü Nokta",
+  "sayfa": 186,
+  "seviye": 3,
+  "yol": "İkinci Kısım > Hüccetullah-il Bâliğa Risalesi > Beşinci Hüccet-i İmaniye > Dördüncü Nokta"
+ },
+ {
+  "baslik": "Beşinci Nokta",
+  "sayfa": 187,
+  "seviye": 3,
+  "yol": "İkinci Kısım > Hüccetullah-il Bâliğa Risalesi > Beşinci Hüccet-i İmaniye > Beşinci Nokta"
+ },
+ {
+  "baslik": "Birinci Mes'ele",
+  "sayfa": 187,
+  "seviye": 4,
+  "yol": "İkinci Kısım > Hüccetullah-il Bâliğa Risalesi > Beşinci Hüccet-i İmaniye > Beşinci Nokta > Birinci Mes'ele"
+ },
+ {
+  "baslik": "İkinci Mes'ele",
+  "sayfa": 187,
+  "seviye": 4,
+  "yol": "İkinci Kısım > Hüccetullah-il Bâliğa Risalesi > Beşinci Hüccet-i İmaniye > Beşinci Nokta > İkinci Mes'ele"
+ },
+ {
+  "baslik": "Altıncı Hüccet-i İmaniye",
+  "sayfa": 190,
+  "seviye": 2,
+  "yol": "İkinci Kısım > Hüccetullah-il Bâliğa Risalesi > Altıncı Hüccet-i İmaniye"
+ },
+ {
+  "baslik": "Yedinci Hüccet-i İmaniye",
+  "sayfa": 194,
+  "seviye": 2,
+  "yol": "İkinci Kısım > Hüccetullah-il Bâliğa Risalesi > Yedinci Hüccet-i İmaniye"
+ },
+ {
+  "baslik": "Sekizinci Hüccet-i İmaniye",
+  "sayfa": 196,
+  "seviye": 2,
+  "yol": "İkinci Kısım > Hüccetullah-il Bâliğa Risalesi > Sekizinci Hüccet-i İmaniye"
+ },
+ {
+  "baslik": "Dokuzuncu Hüccet-i İmaniye",
+  "sayfa": 213,
+  "seviye": 2,
+  "yol": "İkinci Kısım > Hüccetullah-il Bâliğa Risalesi > Dokuzuncu Hüccet-i İmaniye"
+ },
+ {
+  "baslik": "Mukaddeme",
+  "sayfa": 215,
+  "seviye": 3,
+  "yol": "İkinci Kısım > Hüccetullah-il Bâliğa Risalesi > Dokuzuncu Hüccet-i İmaniye > Mukaddeme"
+ },
+ {
+  "baslik": "BİRİNCİ NOKTA",
+  "sayfa": 215,
+  "seviye": 4,
+  "yol": "İkinci Kısım > Hüccetullah-il Bâliğa Risalesi > Dokuzuncu Hüccet-i İmaniye > Mukaddeme > BİRİNCİ NOKTA"
+ },
+ {
+  "baslik": "İKİNCİ NOKTA",
+  "sayfa": 217,
+  "seviye": 4,
+  "yol": "İkinci Kısım > Hüccetullah-il Bâliğa Risalesi > Dokuzuncu Hüccet-i İmaniye > Mukaddeme > İKİNCİ NOKTA"
+ },
+ {
+  "baslik": "Onuncu Hüccet-i İmaniye",
+  "sayfa": 225,
+  "seviye": 2,
+  "yol": "İkinci Kısım > Hüccetullah-il Bâliğa Risalesi > Onuncu Hüccet-i İmaniye"
+ },
+ {
+  "baslik": "Mukaddeme",
+  "sayfa": 225,
+  "seviye": 2,
+  "yol": "İkinci Kısım > Hüccetullah-il Bâliğa Risalesi > Mukaddeme"
+ },
+ {
+  "baslik": "Birinci Makam",
+  "sayfa": 226,
+  "seviye": 2,
+  "yol": "İkinci Kısım > Hüccetullah-il Bâliğa Risalesi > Birinci Makam"
+ },
+ {
+  "baslik": "BİRİNCİ KELİME",
+  "sayfa": 226,
+  "seviye": 3,
+  "yol": "İkinci Kısım > Hüccetullah-il Bâliğa Risalesi > Birinci Makam > BİRİNCİ KELİME"
+ },
+ {
+  "baslik": "İKİNCİ KELİME",
+  "sayfa": 226,
+  "seviye": 3,
+  "yol": "İkinci Kısım > Hüccetullah-il Bâliğa Risalesi > Birinci Makam > İKİNCİ KELİME"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ KELİME",
+  "sayfa": 227,
+  "seviye": 3,
+  "yol": "İkinci Kısım > Hüccetullah-il Bâliğa Risalesi > Birinci Makam > ÜÇÜNCÜ KELİME"
+ },
+ {
+  "baslik": "DÖRDÜNCÜ KELİME",
+  "sayfa": 227,
+  "seviye": 3,
+  "yol": "İkinci Kısım > Hüccetullah-il Bâliğa Risalesi > Birinci Makam > DÖRDÜNCÜ KELİME"
+ },
+ {
+  "baslik": "BEŞİNCİ KELİME",
+  "sayfa": 228,
+  "seviye": 3,
+  "yol": "İkinci Kısım > Hüccetullah-il Bâliğa Risalesi > Birinci Makam > BEŞİNCİ KELİME"
+ },
+ {
+  "baslik": "ALTINCI KELİME",
+  "sayfa": 228,
+  "seviye": 3,
+  "yol": "İkinci Kısım > Hüccetullah-il Bâliğa Risalesi > Birinci Makam > ALTINCI KELİME"
+ },
+ {
+  "baslik": "YEDİNCİ KELİME",
+  "sayfa": 229,
+  "seviye": 3,
+  "yol": "İkinci Kısım > Hüccetullah-il Bâliğa Risalesi > Birinci Makam > YEDİNCİ KELİME"
+ },
+ {
+  "baslik": "SEKİZİNCİ KELİME",
+  "sayfa": 229,
+  "seviye": 3,
+  "yol": "İkinci Kısım > Hüccetullah-il Bâliğa Risalesi > Birinci Makam > SEKİZİNCİ KELİME"
+ },
+ {
+  "baslik": "DOKUZUNCU KELİME",
+  "sayfa": 230,
+  "seviye": 3,
+  "yol": "İkinci Kısım > Hüccetullah-il Bâliğa Risalesi > Birinci Makam > DOKUZUNCU KELİME"
+ },
+ {
+  "baslik": "ONUNCU KELİME",
+  "sayfa": 230,
+  "seviye": 3,
+  "yol": "İkinci Kısım > Hüccetullah-il Bâliğa Risalesi > Birinci Makam > ONUNCU KELİME"
+ },
+ {
+  "baslik": "ONBİRİNCİ KELİME",
+  "sayfa": 231,
+  "seviye": 3,
+  "yol": "İkinci Kısım > Hüccetullah-il Bâliğa Risalesi > Birinci Makam > ONBİRİNCİ KELİME"
+ },
+ {
+  "baslik": "Onbirinci Hüccet-i İmaniye",
+  "sayfa": 233,
+  "seviye": 2,
+  "yol": "İkinci Kısım > Hüccetullah-il Bâliğa Risalesi > Onbirinci Hüccet-i İmaniye"
+ }
+]

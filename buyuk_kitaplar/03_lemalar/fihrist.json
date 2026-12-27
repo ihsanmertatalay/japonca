@@ -1,0 +1,2132 @@
+[
+ {
+  "baslik": "LEM'ALAR",
+  "sayfa": 4,
+  "seviye": 0,
+  "yol": "LEM'ALAR"
+ },
+ {
+  "baslik": "Birinci Lem'a",
+  "sayfa": 5,
+  "seviye": 0,
+  "yol": "Birinci Lem'a"
+ },
+ {
+  "baslik": "İkinci Lem'a",
+  "sayfa": 8,
+  "seviye": 0,
+  "yol": "İkinci Lem'a"
+ },
+ {
+  "baslik": "BİRİNCİ NÜKTE",
+  "sayfa": 8,
+  "seviye": 1,
+  "yol": "İkinci Lem'a > BİRİNCİ NÜKTE"
+ },
+ {
+  "baslik": "İKİNCİ NÜKTE",
+  "sayfa": 9,
+  "seviye": 1,
+  "yol": "İkinci Lem'a > İKİNCİ NÜKTE"
+ },
+ {
+  "baslik": "Birinci Vecih",
+  "sayfa": 9,
+  "seviye": 2,
+  "yol": "İkinci Lem'a > İKİNCİ NÜKTE > Birinci Vecih"
+ },
+ {
+  "baslik": "İkinci Vecih",
+  "sayfa": 9,
+  "seviye": 2,
+  "yol": "İkinci Lem'a > İKİNCİ NÜKTE > İkinci Vecih"
+ },
+ {
+  "baslik": "Üçüncü Vecih",
+  "sayfa": 10,
+  "seviye": 2,
+  "yol": "İkinci Lem'a > İKİNCİ NÜKTE > Üçüncü Vecih"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ NÜKTE",
+  "sayfa": 10,
+  "seviye": 1,
+  "yol": "İkinci Lem'a > ÜÇÜNCÜ NÜKTE"
+ },
+ {
+  "baslik": "DÖRDÜNCÜ NÜKTE",
+  "sayfa": 10,
+  "seviye": 1,
+  "yol": "İkinci Lem'a > DÖRDÜNCÜ NÜKTE"
+ },
+ {
+  "baslik": "BEŞİNCİ NÜKTE",
+  "sayfa": 11,
+  "seviye": 1,
+  "yol": "İkinci Lem'a > BEŞİNCİ NÜKTE"
+ },
+ {
+  "baslik": "Üçüncü Lem'a",
+  "sayfa": 14,
+  "seviye": 0,
+  "yol": "Üçüncü Lem'a"
+ },
+ {
+  "baslik": "BİRİNCİ NÜKTE",
+  "sayfa": 14,
+  "seviye": 1,
+  "yol": "Üçüncü Lem'a > BİRİNCİ NÜKTE"
+ },
+ {
+  "baslik": "İKİNCİ NÜKTE",
+  "sayfa": 15,
+  "seviye": 1,
+  "yol": "Üçüncü Lem'a > İKİNCİ NÜKTE"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ NÜKTE",
+  "sayfa": 16,
+  "seviye": 1,
+  "yol": "Üçüncü Lem'a > ÜÇÜNCÜ NÜKTE"
+ },
+ {
+  "baslik": "Dördüncü Lem'a",
+  "sayfa": 19,
+  "seviye": 0,
+  "yol": "Dördüncü Lem'a"
+ },
+ {
+  "baslik": "Birinci Makam",
+  "sayfa": 19,
+  "seviye": 1,
+  "yol": "Dördüncü Lem'a > Birinci Makam"
+ },
+ {
+  "baslik": "BİRİNCİ NÜKTE",
+  "sayfa": 19,
+  "seviye": 2,
+  "yol": "Dördüncü Lem'a > Birinci Makam > BİRİNCİ NÜKTE"
+ },
+ {
+  "baslik": "İKİNCİ NÜKTE",
+  "sayfa": 20,
+  "seviye": 2,
+  "yol": "Dördüncü Lem'a > Birinci Makam > İKİNCİ NÜKTE"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ NÜKTE",
+  "sayfa": 21,
+  "seviye": 2,
+  "yol": "Dördüncü Lem'a > Birinci Makam > ÜÇÜNCÜ NÜKTE"
+ },
+ {
+  "baslik": "DÖRDÜNCÜ NÜKTE",
+  "sayfa": 22,
+  "seviye": 2,
+  "yol": "Dördüncü Lem'a > Birinci Makam > DÖRDÜNCÜ NÜKTE"
+ },
+ {
+  "baslik": "İkinci Makam",
+  "sayfa": 26,
+  "seviye": 1,
+  "yol": "Dördüncü Lem'a > İkinci Makam"
+ },
+ {
+  "baslik": "Beşinci Lem'a",
+  "sayfa": 27,
+  "seviye": 0,
+  "yol": "Beşinci Lem'a"
+ },
+ {
+  "baslik": "Altıncı Lem'a",
+  "sayfa": 27,
+  "seviye": 0,
+  "yol": "Altıncı Lem'a"
+ },
+ {
+  "baslik": "Yedinci Lem'a",
+  "sayfa": 28,
+  "seviye": 0,
+  "yol": "Yedinci Lem'a"
+ },
+ {
+  "baslik": "BİRİNCİSİ",
+  "sayfa": 29,
+  "seviye": 1,
+  "yol": "Yedinci Lem'a > BİRİNCİSİ"
+ },
+ {
+  "baslik": "İKİNCİSİ",
+  "sayfa": 29,
+  "seviye": 1,
+  "yol": "Yedinci Lem'a > İKİNCİSİ"
+ },
+ {
+  "baslik": "ÜÇÜNCÜSÜ",
+  "sayfa": 29,
+  "seviye": 1,
+  "yol": "Yedinci Lem'a > ÜÇÜNCÜSÜ"
+ },
+ {
+  "baslik": "DÖRDÜNCÜSÜ",
+  "sayfa": 30,
+  "seviye": 1,
+  "yol": "Yedinci Lem'a > DÖRDÜNCÜSÜ"
+ },
+ {
+  "baslik": "BEŞİNCİSİ",
+  "sayfa": 30,
+  "seviye": 1,
+  "yol": "Yedinci Lem'a > BEŞİNCİSİ"
+ },
+ {
+  "baslik": "ALTINCISI",
+  "sayfa": 31,
+  "seviye": 1,
+  "yol": "Yedinci Lem'a > ALTINCISI"
+ },
+ {
+  "baslik": "Birincisi",
+  "sayfa": 31,
+  "seviye": 2,
+  "yol": "Yedinci Lem'a > ALTINCISI > Birincisi"
+ },
+ {
+  "baslik": "İkinci cihet ihbar-ı gaybî şudur ki",
+  "sayfa": 31,
+  "seviye": 2,
+  "yol": "Yedinci Lem'a > ALTINCISI > İkinci cihet ihbar-ı gaybî şudur ki"
+ },
+ {
+  "baslik": "YEDİNCİSİ",
+  "sayfa": 32,
+  "seviye": 1,
+  "yol": "Yedinci Lem'a > YEDİNCİSİ"
+ },
+ {
+  "baslik": "Birincisi",
+  "sayfa": 32,
+  "seviye": 2,
+  "yol": "Yedinci Lem'a > YEDİNCİSİ > Birincisi"
+ },
+ {
+  "baslik": "İkinci Vecih",
+  "sayfa": 32,
+  "seviye": 2,
+  "yol": "Yedinci Lem'a > YEDİNCİSİ > İkinci Vecih"
+ },
+ {
+  "baslik": "BİR TETİMME",
+  "sayfa": 33,
+  "seviye": 1,
+  "yol": "Yedinci Lem'a > BİR TETİMME"
+ },
+ {
+  "baslik": "BİRİNCİ NÜKTE",
+  "sayfa": 34,
+  "seviye": 2,
+  "yol": "Yedinci Lem'a > BİR TETİMME > BİRİNCİ NÜKTE"
+ },
+ {
+  "baslik": "İKİNCİ NÜKTE",
+  "sayfa": 34,
+  "seviye": 2,
+  "yol": "Yedinci Lem'a > BİR TETİMME > İKİNCİ NÜKTE"
+ },
+ {
+  "baslik": "Elhasıl",
+  "sayfa": 35,
+  "seviye": 2,
+  "yol": "Yedinci Lem'a > BİR TETİMME > Elhasıl"
+ },
+ {
+  "baslik": "BU TETİMMEYE İKİNCİ BİR İZAH",
+  "sayfa": 35,
+  "seviye": 2,
+  "yol": "Yedinci Lem'a > BİR TETİMME > BU TETİMMEYE İKİNCİ BİR İZAH"
+ },
+ {
+  "baslik": "Hâtime",
+  "sayfa": 38,
+  "seviye": 1,
+  "yol": "Yedinci Lem'a > Hâtime"
+ },
+ {
+  "baslik": "Sekizinci Lem'a",
+  "sayfa": 39,
+  "seviye": 0,
+  "yol": "Sekizinci Lem'a"
+ },
+ {
+  "baslik": "Dokuzuncu Lem'a",
+  "sayfa": 39,
+  "seviye": 0,
+  "yol": "Dokuzuncu Lem'a"
+ },
+ {
+  "baslik": "Onuncu Lem'a",
+  "sayfa": 40,
+  "seviye": 0,
+  "yol": "Onuncu Lem'a"
+ },
+ {
+  "baslik": "BİRİNCİSİ",
+  "sayfa": 41,
+  "seviye": 1,
+  "yol": "Onuncu Lem'a > BİRİNCİSİ"
+ },
+ {
+  "baslik": "İKİNCİSİ",
+  "sayfa": 41,
+  "seviye": 1,
+  "yol": "Onuncu Lem'a > İKİNCİSİ"
+ },
+ {
+  "baslik": "ÜÇÜNCÜSÜ",
+  "sayfa": 42,
+  "seviye": 1,
+  "yol": "Onuncu Lem'a > ÜÇÜNCÜSÜ"
+ },
+ {
+  "baslik": "DÖRDÜNCÜSÜ",
+  "sayfa": 42,
+  "seviye": 1,
+  "yol": "Onuncu Lem'a > DÖRDÜNCÜSÜ"
+ },
+ {
+  "baslik": "BEŞİNCİSİ",
+  "sayfa": 43,
+  "seviye": 1,
+  "yol": "Onuncu Lem'a > BEŞİNCİSİ"
+ },
+ {
+  "baslik": "ALTINCISI",
+  "sayfa": 43,
+  "seviye": 1,
+  "yol": "Onuncu Lem'a > ALTINCISI"
+ },
+ {
+  "baslik": "YEDİNCİSİ",
+  "sayfa": 43,
+  "seviye": 1,
+  "yol": "Onuncu Lem'a > YEDİNCİSİ"
+ },
+ {
+  "baslik": "SEKİZİNCİSİ",
+  "sayfa": 44,
+  "seviye": 1,
+  "yol": "Onuncu Lem'a > SEKİZİNCİSİ"
+ },
+ {
+  "baslik": "DOKUZUNCUSU",
+  "sayfa": 45,
+  "seviye": 1,
+  "yol": "Onuncu Lem'a > DOKUZUNCUSU"
+ },
+ {
+  "baslik": "ONUNCUSU",
+  "sayfa": 45,
+  "seviye": 1,
+  "yol": "Onuncu Lem'a > ONUNCUSU"
+ },
+ {
+  "baslik": "ONBİRİNCİSİ",
+  "sayfa": 45,
+  "seviye": 1,
+  "yol": "Onuncu Lem'a > ONBİRİNCİSİ"
+ },
+ {
+  "baslik": "ONİKİNCİSİ",
+  "sayfa": 45,
+  "seviye": 1,
+  "yol": "Onuncu Lem'a > ONİKİNCİSİ"
+ },
+ {
+  "baslik": "ONÜÇÜNCÜSÜ",
+  "sayfa": 46,
+  "seviye": 1,
+  "yol": "Onuncu Lem'a > ONÜÇÜNCÜSÜ"
+ },
+ {
+  "baslik": "ONDÖRDÜNCÜSÜ",
+  "sayfa": 46,
+  "seviye": 1,
+  "yol": "Onuncu Lem'a > ONDÖRDÜNCÜSÜ"
+ },
+ {
+  "baslik": "SUAL",
+  "sayfa": 47,
+  "seviye": 1,
+  "yol": "Onuncu Lem'a > SUAL"
+ },
+ {
+  "baslik": "Onbirinci Lem'a",
+  "sayfa": 49,
+  "seviye": 0,
+  "yol": "Onbirinci Lem'a"
+ },
+ {
+  "baslik": "BİRİNCİ NÜKTE",
+  "sayfa": 49,
+  "seviye": 1,
+  "yol": "Onbirinci Lem'a > BİRİNCİ NÜKTE"
+ },
+ {
+  "baslik": "İKİNCİ NÜKTE",
+  "sayfa": 50,
+  "seviye": 1,
+  "yol": "Onbirinci Lem'a > İKİNCİ NÜKTE"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ NÜKTE",
+  "sayfa": 50,
+  "seviye": 1,
+  "yol": "Onbirinci Lem'a > ÜÇÜNCÜ NÜKTE"
+ },
+ {
+  "baslik": "DÖRDÜNCÜ NÜKTE",
+  "sayfa": 51,
+  "seviye": 1,
+  "yol": "Onbirinci Lem'a > DÖRDÜNCÜ NÜKTE"
+ },
+ {
+  "baslik": "BEŞİNCİ NÜKTE",
+  "sayfa": 52,
+  "seviye": 1,
+  "yol": "Onbirinci Lem'a > BEŞİNCİ NÜKTE"
+ },
+ {
+  "baslik": "ALTINCI NÜKTE",
+  "sayfa": 53,
+  "seviye": 1,
+  "yol": "Onbirinci Lem'a > ALTINCI NÜKTE"
+ },
+ {
+  "baslik": "YEDİNCİ NÜKTE",
+  "sayfa": 54,
+  "seviye": 1,
+  "yol": "Onbirinci Lem'a > YEDİNCİ NÜKTE"
+ },
+ {
+  "baslik": "SEKİZİNCİ NÜKTE",
+  "sayfa": 55,
+  "seviye": 1,
+  "yol": "Onbirinci Lem'a > SEKİZİNCİ NÜKTE"
+ },
+ {
+  "baslik": "DOKUZUNCU NÜKTE",
+  "sayfa": 56,
+  "seviye": 1,
+  "yol": "Onbirinci Lem'a > DOKUZUNCU NÜKTE"
+ },
+ {
+  "baslik": "ONUNCU NÜKTE",
+  "sayfa": 57,
+  "seviye": 1,
+  "yol": "Onbirinci Lem'a > ONUNCU NÜKTE"
+ },
+ {
+  "baslik": "Birinci Nokta",
+  "sayfa": 57,
+  "seviye": 2,
+  "yol": "Onbirinci Lem'a > ONUNCU NÜKTE > Birinci Nokta"
+ },
+ {
+  "baslik": "İkinci Nokta",
+  "sayfa": 58,
+  "seviye": 2,
+  "yol": "Onbirinci Lem'a > ONUNCU NÜKTE > İkinci Nokta"
+ },
+ {
+  "baslik": "Üçüncü Nokta",
+  "sayfa": 59,
+  "seviye": 2,
+  "yol": "Onbirinci Lem'a > ONUNCU NÜKTE > Üçüncü Nokta"
+ },
+ {
+  "baslik": "ONBİRİNCİ NÜKTE",
+  "sayfa": 59,
+  "seviye": 1,
+  "yol": "Onbirinci Lem'a > ONBİRİNCİ NÜKTE"
+ },
+ {
+  "baslik": "Birinci Mes'ele",
+  "sayfa": 59,
+  "seviye": 2,
+  "yol": "Onbirinci Lem'a > ONBİRİNCİ NÜKTE > Birinci Mes'ele"
+ },
+ {
+  "baslik": "İkinci Mes'ele",
+  "sayfa": 59,
+  "seviye": 2,
+  "yol": "Onbirinci Lem'a > ONBİRİNCİ NÜKTE > İkinci Mes'ele"
+ },
+ {
+  "baslik": "Üçüncü Mes'ele",
+  "sayfa": 60,
+  "seviye": 2,
+  "yol": "Onbirinci Lem'a > ONBİRİNCİ NÜKTE > Üçüncü Mes'ele"
+ },
+ {
+  "baslik": "Onikinci Lem'a",
+  "sayfa": 62,
+  "seviye": 0,
+  "yol": "Onikinci Lem'a"
+ },
+ {
+  "baslik": "BİRİNCİ NÜKTE",
+  "sayfa": 62,
+  "seviye": 1,
+  "yol": "Onikinci Lem'a > BİRİNCİ NÜKTE"
+ },
+ {
+  "baslik": "Birinci Nokta",
+  "sayfa": 62,
+  "seviye": 2,
+  "yol": "Onikinci Lem'a > BİRİNCİ NÜKTE > Birinci Nokta"
+ },
+ {
+  "baslik": "İkinci Nokta",
+  "sayfa": 64,
+  "seviye": 2,
+  "yol": "Onikinci Lem'a > BİRİNCİ NÜKTE > İkinci Nokta"
+ },
+ {
+  "baslik": "Birinci Mes'ele-i Mühimme",
+  "sayfa": 64,
+  "seviye": 2,
+  "yol": "Onikinci Lem'a > BİRİNCİ NÜKTE > Birinci Mes'ele-i Mühimme"
+ },
+ {
+  "baslik": "Birincisi",
+  "sayfa": 64,
+  "seviye": 3,
+  "yol": "Onikinci Lem'a > BİRİNCİ NÜKTE > Birinci Mes'ele-i Mühimme > Birincisi"
+ },
+ {
+  "baslik": "İkincisi",
+  "sayfa": 65,
+  "seviye": 3,
+  "yol": "Onikinci Lem'a > BİRİNCİ NÜKTE > Birinci Mes'ele-i Mühimme > İkincisi"
+ },
+ {
+  "baslik": "Üçüncüsü",
+  "sayfa": 65,
+  "seviye": 3,
+  "yol": "Onikinci Lem'a > BİRİNCİ NÜKTE > Birinci Mes'ele-i Mühimme > Üçüncüsü"
+ },
+ {
+  "baslik": "Dördüncüsü",
+  "sayfa": 66,
+  "seviye": 3,
+  "yol": "Onikinci Lem'a > BİRİNCİ NÜKTE > Birinci Mes'ele-i Mühimme > Dördüncüsü"
+ },
+ {
+  "baslik": "İkinci Mes'ele-i Mühimme'dir",
+  "sayfa": 66,
+  "seviye": 2,
+  "yol": "Onikinci Lem'a > BİRİNCİ NÜKTE > İkinci Mes'ele-i Mühimme'dir"
+ },
+ {
+  "baslik": "Birinci Kaide",
+  "sayfa": 67,
+  "seviye": 3,
+  "yol": "Onikinci Lem'a > BİRİNCİ NÜKTE > İkinci Mes'ele-i Mühimme'dir > Birinci Kaide"
+ },
+ {
+  "baslik": "İkincisi",
+  "sayfa": 67,
+  "seviye": 3,
+  "yol": "Onikinci Lem'a > BİRİNCİ NÜKTE > İkinci Mes'ele-i Mühimme'dir > İkincisi"
+ },
+ {
+  "baslik": "Üçüncüsü",
+  "sayfa": 67,
+  "seviye": 3,
+  "yol": "Onikinci Lem'a > BİRİNCİ NÜKTE > İkinci Mes'ele-i Mühimme'dir > Üçüncüsü"
+ },
+ {
+  "baslik": "Dördüncüsü",
+  "sayfa": 67,
+  "seviye": 3,
+  "yol": "Onikinci Lem'a > BİRİNCİ NÜKTE > İkinci Mes'ele-i Mühimme'dir > Dördüncüsü"
+ },
+ {
+  "baslik": "Beşincisi",
+  "sayfa": 67,
+  "seviye": 3,
+  "yol": "Onikinci Lem'a > BİRİNCİ NÜKTE > İkinci Mes'ele-i Mühimme'dir > Beşincisi"
+ },
+ {
+  "baslik": "Altıncısı",
+  "sayfa": 68,
+  "seviye": 3,
+  "yol": "Onikinci Lem'a > BİRİNCİ NÜKTE > İkinci Mes'ele-i Mühimme'dir > Altıncısı"
+ },
+ {
+  "baslik": "Yedincisi",
+  "sayfa": 68,
+  "seviye": 3,
+  "yol": "Onikinci Lem'a > BİRİNCİ NÜKTE > İkinci Mes'ele-i Mühimme'dir > Yedincisi"
+ },
+ {
+  "baslik": "Onüçüncü Lem'a",
+  "sayfa": 70,
+  "seviye": 0,
+  "yol": "Onüçüncü Lem'a"
+ },
+ {
+  "baslik": "BİRİNCİ İŞARET Sual",
+  "sayfa": 70,
+  "seviye": 1,
+  "yol": "Onüçüncü Lem'a > BİRİNCİ İŞARET Sual"
+ },
+ {
+  "baslik": "İKİNCİ İŞARET Sual",
+  "sayfa": 71,
+  "seviye": 1,
+  "yol": "Onüçüncü Lem'a > İKİNCİ İŞARET Sual"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ İŞARET Sual",
+  "sayfa": 72,
+  "seviye": 1,
+  "yol": "Onüçüncü Lem'a > ÜÇÜNCÜ İŞARET Sual"
+ },
+ {
+  "baslik": "DÖRDÜNCÜ İŞARET",
+  "sayfa": 72,
+  "seviye": 1,
+  "yol": "Onüçüncü Lem'a > DÖRDÜNCÜ İŞARET"
+ },
+ {
+  "baslik": "BEŞİNCİ İŞARET",
+  "sayfa": 73,
+  "seviye": 1,
+  "yol": "Onüçüncü Lem'a > BEŞİNCİ İŞARET"
+ },
+ {
+  "baslik": "ALTINCI İŞARET",
+  "sayfa": 74,
+  "seviye": 1,
+  "yol": "Onüçüncü Lem'a > ALTINCI İŞARET"
+ },
+ {
+  "baslik": "YEDİNCİ İŞARET Sual",
+  "sayfa": 76,
+  "seviye": 1,
+  "yol": "Onüçüncü Lem'a > YEDİNCİ İŞARET Sual"
+ },
+ {
+  "baslik": "SEKİZİNCİ İŞARET Sual",
+  "sayfa": 78,
+  "seviye": 1,
+  "yol": "Onüçüncü Lem'a > SEKİZİNCİ İŞARET Sual"
+ },
+ {
+  "baslik": "DOKUZUNCU İŞARET Sual",
+  "sayfa": 80,
+  "seviye": 1,
+  "yol": "Onüçüncü Lem'a > DOKUZUNCU İŞARET Sual"
+ },
+ {
+  "baslik": "ONUNCU İŞARET",
+  "sayfa": 82,
+  "seviye": 1,
+  "yol": "Onüçüncü Lem'a > ONUNCU İŞARET"
+ },
+ {
+  "baslik": "ONBİRİNCİ İŞARET",
+  "sayfa": 83,
+  "seviye": 1,
+  "yol": "Onüçüncü Lem'a > ONBİRİNCİ İŞARET"
+ },
+ {
+  "baslik": "ONİKİNCİ İŞARET",
+  "sayfa": 84,
+  "seviye": 1,
+  "yol": "Onüçüncü Lem'a > ONİKİNCİ İŞARET"
+ },
+ {
+  "baslik": "Birinci Sual",
+  "sayfa": 84,
+  "seviye": 2,
+  "yol": "Onüçüncü Lem'a > ONİKİNCİ İŞARET > Birinci Sual"
+ },
+ {
+  "baslik": "İkinci Sual",
+  "sayfa": 84,
+  "seviye": 2,
+  "yol": "Onüçüncü Lem'a > ONİKİNCİ İŞARET > İkinci Sual"
+ },
+ {
+  "baslik": "Üçüncü Sual",
+  "sayfa": 85,
+  "seviye": 2,
+  "yol": "Onüçüncü Lem'a > ONİKİNCİ İŞARET > Üçüncü Sual"
+ },
+ {
+  "baslik": "Dördüncü Sual",
+  "sayfa": 85,
+  "seviye": 2,
+  "yol": "Onüçüncü Lem'a > ONİKİNCİ İŞARET > Dördüncü Sual"
+ },
+ {
+  "baslik": "ONÜÇÜNCÜ İŞARET",
+  "sayfa": 87,
+  "seviye": 1,
+  "yol": "Onüçüncü Lem'a > ONÜÇÜNCÜ İŞARET"
+ },
+ {
+  "baslik": "Birinci Nokta",
+  "sayfa": 87,
+  "seviye": 2,
+  "yol": "Onüçüncü Lem'a > ONÜÇÜNCÜ İŞARET > Birinci Nokta"
+ },
+ {
+  "baslik": "İkinci Nokta",
+  "sayfa": 87,
+  "seviye": 2,
+  "yol": "Onüçüncü Lem'a > ONÜÇÜNCÜ İŞARET > İkinci Nokta"
+ },
+ {
+  "baslik": "Üçüncü Nokta",
+  "sayfa": 88,
+  "seviye": 2,
+  "yol": "Onüçüncü Lem'a > ONÜÇÜNCÜ İŞARET > Üçüncü Nokta"
+ },
+ {
+  "baslik": "Ondördüncü Lem'a",
+  "sayfa": 90,
+  "seviye": 0,
+  "yol": "Ondördüncü Lem'a"
+ },
+ {
+  "baslik": "Birinci Makam",
+  "sayfa": 90,
+  "seviye": 1,
+  "yol": "Ondördüncü Lem'a > Birinci Makam"
+ },
+ {
+  "baslik": "Elcevab",
+  "sayfa": 90,
+  "seviye": 2,
+  "yol": "Ondördüncü Lem'a > Birinci Makam > Elcevab"
+ },
+ {
+  "baslik": "Birinci Esas",
+  "sayfa": 91,
+  "seviye": 2,
+  "yol": "Ondördüncü Lem'a > Birinci Makam > Birinci Esas"
+ },
+ {
+  "baslik": "İkinci Esas",
+  "sayfa": 91,
+  "seviye": 2,
+  "yol": "Ondördüncü Lem'a > Birinci Makam > İkinci Esas"
+ },
+ {
+  "baslik": "Üçüncü Esas",
+  "sayfa": 91,
+  "seviye": 2,
+  "yol": "Ondördüncü Lem'a > Birinci Makam > Üçüncü Esas"
+ },
+ {
+  "baslik": "Birincisi",
+  "sayfa": 92,
+  "seviye": 2,
+  "yol": "Ondördüncü Lem'a > Birinci Makam > Birincisi"
+ },
+ {
+  "baslik": "İkinci Vecih",
+  "sayfa": 92,
+  "seviye": 2,
+  "yol": "Ondördüncü Lem'a > Birinci Makam > İkinci Vecih"
+ },
+ {
+  "baslik": "Üçüncü Vecih",
+  "sayfa": 93,
+  "seviye": 2,
+  "yol": "Ondördüncü Lem'a > Birinci Makam > Üçüncü Vecih"
+ },
+ {
+  "baslik": "İKİNCİ SUAL",
+  "sayfa": 94,
+  "seviye": 2,
+  "yol": "Ondördüncü Lem'a > Birinci Makam > İKİNCİ SUAL"
+ },
+ {
+  "baslik": "İkinci Makam",
+  "sayfa": 96,
+  "seviye": 1,
+  "yol": "Ondördüncü Lem'a > İkinci Makam"
+ },
+ {
+  "baslik": "Birinci Sır",
+  "sayfa": 96,
+  "seviye": 2,
+  "yol": "Ondördüncü Lem'a > İkinci Makam > Birinci Sır"
+ },
+ {
+  "baslik": "İkinci Sır",
+  "sayfa": 97,
+  "seviye": 2,
+  "yol": "Ondördüncü Lem'a > İkinci Makam > İkinci Sır"
+ },
+ {
+  "baslik": "Üçüncü Sır",
+  "sayfa": 97,
+  "seviye": 2,
+  "yol": "Ondördüncü Lem'a > İkinci Makam > Üçüncü Sır"
+ },
+ {
+  "baslik": "Dördüncü Sır",
+  "sayfa": 99,
+  "seviye": 2,
+  "yol": "Ondördüncü Lem'a > İkinci Makam > Dördüncü Sır"
+ },
+ {
+  "baslik": "Beşinci Sır",
+  "sayfa": 100,
+  "seviye": 2,
+  "yol": "Ondördüncü Lem'a > İkinci Makam > Beşinci Sır"
+ },
+ {
+  "baslik": "Altıncı Sır",
+  "sayfa": 101,
+  "seviye": 2,
+  "yol": "Ondördüncü Lem'a > İkinci Makam > Altıncı Sır"
+ },
+ {
+  "baslik": "Onbeşinci Lem'a",
+  "sayfa": 103,
+  "seviye": 0,
+  "yol": "Onbeşinci Lem'a"
+ },
+ {
+  "baslik": "Onaltıncı Lem'a",
+  "sayfa": 103,
+  "seviye": 0,
+  "yol": "Onaltıncı Lem'a"
+ },
+ {
+  "baslik": "BİRİNCİSİ",
+  "sayfa": 103,
+  "seviye": 1,
+  "yol": "Onaltıncı Lem'a > BİRİNCİSİ"
+ },
+ {
+  "baslik": "İKİNCİ MERAKLI SUAL",
+  "sayfa": 104,
+  "seviye": 1,
+  "yol": "Onaltıncı Lem'a > İKİNCİ MERAKLI SUAL"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ MERAKLI SUAL",
+  "sayfa": 104,
+  "seviye": 1,
+  "yol": "Onaltıncı Lem'a > ÜÇÜNCÜ MERAKLI SUAL"
+ },
+ {
+  "baslik": "DÖRDÜNCÜ MERAKLI SUAL",
+  "sayfa": 105,
+  "seviye": 1,
+  "yol": "Onaltıncı Lem'a > DÖRDÜNCÜ MERAKLI SUAL"
+ },
+ {
+  "baslik": "Hâtime",
+  "sayfa": 106,
+  "seviye": 1,
+  "yol": "Onaltıncı Lem'a > Hâtime"
+ },
+ {
+  "baslik": "Birincisi",
+  "sayfa": 107,
+  "seviye": 1,
+  "yol": "Onaltıncı Lem'a > Birincisi"
+ },
+ {
+  "baslik": "İkinci Sualiniz",
+  "sayfa": 108,
+  "seviye": 1,
+  "yol": "Onaltıncı Lem'a > İkinci Sualiniz"
+ },
+ {
+  "baslik": "Üçüncü Sualiniz",
+  "sayfa": 110,
+  "seviye": 1,
+  "yol": "Onaltıncı Lem'a > Üçüncü Sualiniz"
+ },
+ {
+  "baslik": "Onyedinci Lem'a",
+  "sayfa": 113,
+  "seviye": 0,
+  "yol": "Onyedinci Lem'a"
+ },
+ {
+  "baslik": "BİRİNCİ NOTA",
+  "sayfa": 113,
+  "seviye": 1,
+  "yol": "Onyedinci Lem'a > BİRİNCİ NOTA"
+ },
+ {
+  "baslik": "İKİNCİ NOTA",
+  "sayfa": 114,
+  "seviye": 1,
+  "yol": "Onyedinci Lem'a > İKİNCİ NOTA"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ NOTA",
+  "sayfa": 114,
+  "seviye": 1,
+  "yol": "Onyedinci Lem'a > ÜÇÜNCÜ NOTA"
+ },
+ {
+  "baslik": "DÖRDÜNCÜ NOTA",
+  "sayfa": 115,
+  "seviye": 1,
+  "yol": "Onyedinci Lem'a > DÖRDÜNCÜ NOTA"
+ },
+ {
+  "baslik": "BEŞİNCİ NOTA",
+  "sayfa": 115,
+  "seviye": 1,
+  "yol": "Onyedinci Lem'a > BEŞİNCİ NOTA"
+ },
+ {
+  "baslik": "ALTINCI NOTA",
+  "sayfa": 120,
+  "seviye": 1,
+  "yol": "Onyedinci Lem'a > ALTINCI NOTA"
+ },
+ {
+  "baslik": "YEDİNCİ NOTA",
+  "sayfa": 122,
+  "seviye": 1,
+  "yol": "Onyedinci Lem'a > YEDİNCİ NOTA"
+ },
+ {
+  "baslik": "SEKİZİNCİ NOTA",
+  "sayfa": 123,
+  "seviye": 1,
+  "yol": "Onyedinci Lem'a > SEKİZİNCİ NOTA"
+ },
+ {
+  "baslik": "DOKUZUNCU NOTA",
+  "sayfa": 127,
+  "seviye": 1,
+  "yol": "Onyedinci Lem'a > DOKUZUNCU NOTA"
+ },
+ {
+  "baslik": "ONUNCU NOTA",
+  "sayfa": 128,
+  "seviye": 1,
+  "yol": "Onyedinci Lem'a > ONUNCU NOTA"
+ },
+ {
+  "baslik": "ONBİRİNCİ NOTA",
+  "sayfa": 128,
+  "seviye": 1,
+  "yol": "Onyedinci Lem'a > ONBİRİNCİ NOTA"
+ },
+ {
+  "baslik": "ONİKİNCİ NOTA",
+  "sayfa": 129,
+  "seviye": 1,
+  "yol": "Onyedinci Lem'a > ONİKİNCİ NOTA"
+ },
+ {
+  "baslik": "ONÜÇÜNCÜ NOTA",
+  "sayfa": 130,
+  "seviye": 1,
+  "yol": "Onyedinci Lem'a > ONÜÇÜNCÜ NOTA"
+ },
+ {
+  "baslik": "Birincisi",
+  "sayfa": 130,
+  "seviye": 2,
+  "yol": "Onyedinci Lem'a > ONÜÇÜNCÜ NOTA > Birincisi"
+ },
+ {
+  "baslik": "İkinci Mes'ele",
+  "sayfa": 131,
+  "seviye": 2,
+  "yol": "Onyedinci Lem'a > ONÜÇÜNCÜ NOTA > İkinci Mes'ele"
+ },
+ {
+  "baslik": "Üçüncü Mes'ele",
+  "sayfa": 132,
+  "seviye": 2,
+  "yol": "Onyedinci Lem'a > ONÜÇÜNCÜ NOTA > Üçüncü Mes'ele"
+ },
+ {
+  "baslik": "Dördüncü Mes'ele",
+  "sayfa": 133,
+  "seviye": 2,
+  "yol": "Onyedinci Lem'a > ONÜÇÜNCÜ NOTA > Dördüncü Mes'ele"
+ },
+ {
+  "baslik": "Beşinci Mes'ele",
+  "sayfa": 134,
+  "seviye": 2,
+  "yol": "Onyedinci Lem'a > ONÜÇÜNCÜ NOTA > Beşinci Mes'ele"
+ },
+ {
+  "baslik": "ONDÖRDÜNCÜ NOTA",
+  "sayfa": 135,
+  "seviye": 1,
+  "yol": "Onyedinci Lem'a > ONDÖRDÜNCÜ NOTA"
+ },
+ {
+  "baslik": "Birinci Remiz",
+  "sayfa": 135,
+  "seviye": 2,
+  "yol": "Onyedinci Lem'a > ONDÖRDÜNCÜ NOTA > Birinci Remiz"
+ },
+ {
+  "baslik": "İkinci Remiz",
+  "sayfa": 136,
+  "seviye": 2,
+  "yol": "Onyedinci Lem'a > ONDÖRDÜNCÜ NOTA > İkinci Remiz"
+ },
+ {
+  "baslik": "Üçüncü Remiz",
+  "sayfa": 136,
+  "seviye": 2,
+  "yol": "Onyedinci Lem'a > ONDÖRDÜNCÜ NOTA > Üçüncü Remiz"
+ },
+ {
+  "baslik": "Dördüncü Remiz",
+  "sayfa": 136,
+  "seviye": 2,
+  "yol": "Onyedinci Lem'a > ONDÖRDÜNCÜ NOTA > Dördüncü Remiz"
+ },
+ {
+  "baslik": "ONBEŞİNCİ NOTA",
+  "sayfa": 137,
+  "seviye": 1,
+  "yol": "Onyedinci Lem'a > ONBEŞİNCİ NOTA"
+ },
+ {
+  "baslik": "Birinci Mes'ele",
+  "sayfa": 137,
+  "seviye": 2,
+  "yol": "Onyedinci Lem'a > ONBEŞİNCİ NOTA > Birinci Mes'ele"
+ },
+ {
+  "baslik": "Onsekizinci Lem'a",
+  "sayfa": 138,
+  "seviye": 0,
+  "yol": "Onsekizinci Lem'a"
+ },
+ {
+  "baslik": "Ondokuzuncu Lem'a",
+  "sayfa": 139,
+  "seviye": 0,
+  "yol": "Ondokuzuncu Lem'a"
+ },
+ {
+  "baslik": "BİRİNCİ NÜKTE",
+  "sayfa": 139,
+  "seviye": 1,
+  "yol": "Ondokuzuncu Lem'a > BİRİNCİ NÜKTE"
+ },
+ {
+  "baslik": "İKİNCİ NÜKTE",
+  "sayfa": 139,
+  "seviye": 1,
+  "yol": "Ondokuzuncu Lem'a > İKİNCİ NÜKTE"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ NÜKTE",
+  "sayfa": 140,
+  "seviye": 1,
+  "yol": "Ondokuzuncu Lem'a > ÜÇÜNCÜ NÜKTE"
+ },
+ {
+  "baslik": "DÖRDÜNCÜ NÜKTE",
+  "sayfa": 141,
+  "seviye": 1,
+  "yol": "Ondokuzuncu Lem'a > DÖRDÜNCÜ NÜKTE"
+ },
+ {
+  "baslik": "BEŞİNCİ NÜKTE",
+  "sayfa": 143,
+  "seviye": 1,
+  "yol": "Ondokuzuncu Lem'a > BEŞİNCİ NÜKTE"
+ },
+ {
+  "baslik": "ALTINCI NÜKTE",
+  "sayfa": 143,
+  "seviye": 1,
+  "yol": "Ondokuzuncu Lem'a > ALTINCI NÜKTE"
+ },
+ {
+  "baslik": "YEDİNCİ NÜKTE",
+  "sayfa": 144,
+  "seviye": 1,
+  "yol": "Ondokuzuncu Lem'a > YEDİNCİ NÜKTE"
+ },
+ {
+  "baslik": "Birincisi",
+  "sayfa": 144,
+  "seviye": 2,
+  "yol": "Ondokuzuncu Lem'a > YEDİNCİ NÜKTE > Birincisi"
+ },
+ {
+  "baslik": "Hırsın ikinci neticesi",
+  "sayfa": 145,
+  "seviye": 2,
+  "yol": "Ondokuzuncu Lem'a > YEDİNCİ NÜKTE > Hırsın ikinci neticesi"
+ },
+ {
+  "baslik": "Üçüncü Netice",
+  "sayfa": 146,
+  "seviye": 2,
+  "yol": "Ondokuzuncu Lem'a > YEDİNCİ NÜKTE > Üçüncü Netice"
+ },
+ {
+  "baslik": "Yirminci Lem'a",
+  "sayfa": 148,
+  "seviye": 0,
+  "yol": "Yirminci Lem'a"
+ },
+ {
+  "baslik": "BİRİNCİ NOKTA",
+  "sayfa": 149,
+  "seviye": 1,
+  "yol": "Yirminci Lem'a > BİRİNCİ NOKTA"
+ },
+ {
+  "baslik": "BİRİNCİSİ",
+  "sayfa": 149,
+  "seviye": 2,
+  "yol": "Yirminci Lem'a > BİRİNCİ NOKTA > BİRİNCİSİ"
+ },
+ {
+  "baslik": "İKİNCİ SEBEB",
+  "sayfa": 150,
+  "seviye": 2,
+  "yol": "Yirminci Lem'a > BİRİNCİ NOKTA > İKİNCİ SEBEB"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ SEBEB",
+  "sayfa": 151,
+  "seviye": 2,
+  "yol": "Yirminci Lem'a > BİRİNCİ NOKTA > ÜÇÜNCÜ SEBEB"
+ },
+ {
+  "baslik": "DÖRDÜNCÜ SEBEB",
+  "sayfa": 153,
+  "seviye": 2,
+  "yol": "Yirminci Lem'a > BİRİNCİ NOKTA > DÖRDÜNCÜ SEBEB"
+ },
+ {
+  "baslik": "BEŞİNCİ SEBEB",
+  "sayfa": 153,
+  "seviye": 2,
+  "yol": "Yirminci Lem'a > BİRİNCİ NOKTA > BEŞİNCİ SEBEB"
+ },
+ {
+  "baslik": "ALTINCI SEBEB",
+  "sayfa": 155,
+  "seviye": 2,
+  "yol": "Yirminci Lem'a > BİRİNCİ NOKTA > ALTINCI SEBEB"
+ },
+ {
+  "baslik": "YEDİNCİ SEBEB",
+  "sayfa": 156,
+  "seviye": 2,
+  "yol": "Yirminci Lem'a > BİRİNCİ NOKTA > YEDİNCİ SEBEB"
+ },
+ {
+  "baslik": "Yirmibirinci Lem'a",
+  "sayfa": 159,
+  "seviye": 0,
+  "yol": "Yirmibirinci Lem'a"
+ },
+ {
+  "baslik": "BİRİNCİ DÜSTURUNUZ",
+  "sayfa": 160,
+  "seviye": 1,
+  "yol": "Yirmibirinci Lem'a > BİRİNCİ DÜSTURUNUZ"
+ },
+ {
+  "baslik": "İKİNCİ DÜSTURUNUZ",
+  "sayfa": 160,
+  "seviye": 1,
+  "yol": "Yirmibirinci Lem'a > İKİNCİ DÜSTURUNUZ"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ DÜSTURUNUZ",
+  "sayfa": 161,
+  "seviye": 1,
+  "yol": "Yirmibirinci Lem'a > ÜÇÜNCÜ DÜSTURUNUZ"
+ },
+ {
+  "baslik": "DÖRDÜNCÜ DÜSTURUNUZ",
+  "sayfa": 162,
+  "seviye": 1,
+  "yol": "Yirmibirinci Lem'a > DÖRDÜNCÜ DÜSTURUNUZ"
+ },
+ {
+  "baslik": "Birincisi",
+  "sayfa": 164,
+  "seviye": 2,
+  "yol": "Yirmibirinci Lem'a > DÖRDÜNCÜ DÜSTURUNUZ > Birincisi"
+ },
+ {
+  "baslik": "İhlası kıran ikinci mani",
+  "sayfa": 165,
+  "seviye": 2,
+  "yol": "Yirmibirinci Lem'a > DÖRDÜNCÜ DÜSTURUNUZ > İhlası kıran ikinci mani"
+ },
+ {
+  "baslik": "Üçüncü Mani",
+  "sayfa": 166,
+  "seviye": 2,
+  "yol": "Yirmibirinci Lem'a > DÖRDÜNCÜ DÜSTURUNUZ > Üçüncü Mani"
+ },
+ {
+  "baslik": "Bir kısım kardeşlerime hususî bir mektubdur",
+  "sayfa": 167,
+  "seviye": 1,
+  "yol": "Yirmibirinci Lem'a > Bir kısım kardeşlerime hususî bir mektubdur"
+ },
+ {
+  "baslik": "Yirmiikinci Lem'a",
+  "sayfa": 168,
+  "seviye": 0,
+  "yol": "Yirmiikinci Lem'a"
+ },
+ {
+  "baslik": "BİRİNCİ İŞARET",
+  "sayfa": 169,
+  "seviye": 1,
+  "yol": "Yirmiikinci Lem'a > BİRİNCİ İŞARET"
+ },
+ {
+  "baslik": "İKİNCİ İŞARET",
+  "sayfa": 170,
+  "seviye": 1,
+  "yol": "Yirmiikinci Lem'a > İKİNCİ İŞARET"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ İŞARET",
+  "sayfa": 172,
+  "seviye": 1,
+  "yol": "Yirmiikinci Lem'a > ÜÇÜNCÜ İŞARET"
+ },
+ {
+  "baslik": "Hâtime",
+  "sayfa": 174,
+  "seviye": 1,
+  "yol": "Yirmiikinci Lem'a > Hâtime"
+ },
+ {
+  "baslik": "Yirmiüçüncü Lem'a",
+  "sayfa": 176,
+  "seviye": 0,
+  "yol": "Yirmiüçüncü Lem'a"
+ },
+ {
+  "baslik": "Mukaddime",
+  "sayfa": 177,
+  "seviye": 1,
+  "yol": "Yirmiüçüncü Lem'a > Mukaddime"
+ },
+ {
+  "baslik": "AMMA BİRİNCİ YOL Kİ",
+  "sayfa": 178,
+  "seviye": 1,
+  "yol": "Yirmiüçüncü Lem'a > AMMA BİRİNCİ YOL Kİ"
+ },
+ {
+  "baslik": "BİRİNCİSİ",
+  "sayfa": 178,
+  "seviye": 2,
+  "yol": "Yirmiüçüncü Lem'a > AMMA BİRİNCİ YOL Kİ > BİRİNCİSİ"
+ },
+ {
+  "baslik": "İKİNCİ MUHAL",
+  "sayfa": 179,
+  "seviye": 2,
+  "yol": "Yirmiüçüncü Lem'a > AMMA BİRİNCİ YOL Kİ > İKİNCİ MUHAL"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ MUHAL",
+  "sayfa": 179,
+  "seviye": 2,
+  "yol": "Yirmiüçüncü Lem'a > AMMA BİRİNCİ YOL Kİ > ÜÇÜNCÜ MUHAL"
+ },
+ {
+  "baslik": "AMMA İKİNCİ MES'ELE",
+  "sayfa": 180,
+  "seviye": 1,
+  "yol": "Yirmiüçüncü Lem'a > AMMA İKİNCİ MES'ELE"
+ },
+ {
+  "baslik": "BİRİNCİSİ",
+  "sayfa": 180,
+  "seviye": 2,
+  "yol": "Yirmiüçüncü Lem'a > AMMA İKİNCİ MES'ELE > BİRİNCİSİ"
+ },
+ {
+  "baslik": "İKİNCİ MUHAL",
+  "sayfa": 180,
+  "seviye": 2,
+  "yol": "Yirmiüçüncü Lem'a > AMMA İKİNCİ MES'ELE > İKİNCİ MUHAL"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ MUHAL",
+  "sayfa": 181,
+  "seviye": 2,
+  "yol": "Yirmiüçüncü Lem'a > AMMA İKİNCİ MES'ELE > ÜÇÜNCÜ MUHAL"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ KELİME",
+  "sayfa": 182,
+  "seviye": 1,
+  "yol": "Yirmiüçüncü Lem'a > ÜÇÜNCÜ KELİME"
+ },
+ {
+  "baslik": "BİRİNCİSİ",
+  "sayfa": 182,
+  "seviye": 2,
+  "yol": "Yirmiüçüncü Lem'a > ÜÇÜNCÜ KELİME > BİRİNCİSİ"
+ },
+ {
+  "baslik": "İKİNCİ MUHAL",
+  "sayfa": 182,
+  "seviye": 2,
+  "yol": "Yirmiüçüncü Lem'a > ÜÇÜNCÜ KELİME > İKİNCİ MUHAL"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ MUHAL",
+  "sayfa": 184,
+  "seviye": 2,
+  "yol": "Yirmiüçüncü Lem'a > ÜÇÜNCÜ KELİME > ÜÇÜNCÜ MUHAL"
+ },
+ {
+  "baslik": "Birinci Misal",
+  "sayfa": 184,
+  "seviye": 3,
+  "yol": "Yirmiüçüncü Lem'a > ÜÇÜNCÜ KELİME > ÜÇÜNCÜ MUHAL > Birinci Misal"
+ },
+ {
+  "baslik": "İkinci Misal",
+  "sayfa": 185,
+  "seviye": 3,
+  "yol": "Yirmiüçüncü Lem'a > ÜÇÜNCÜ KELİME > ÜÇÜNCÜ MUHAL > İkinci Misal"
+ },
+ {
+  "baslik": "Hâtime",
+  "sayfa": 189,
+  "seviye": 1,
+  "yol": "Yirmiüçüncü Lem'a > Hâtime"
+ },
+ {
+  "baslik": "Birinci Sual",
+  "sayfa": 189,
+  "seviye": 2,
+  "yol": "Yirmiüçüncü Lem'a > Hâtime > Birinci Sual"
+ },
+ {
+  "baslik": "İkinci Sual",
+  "sayfa": 191,
+  "seviye": 2,
+  "yol": "Yirmiüçüncü Lem'a > Hâtime > İkinci Sual"
+ },
+ {
+  "baslik": "Üçüncü Sual",
+  "sayfa": 193,
+  "seviye": 2,
+  "yol": "Yirmiüçüncü Lem'a > Hâtime > Üçüncü Sual"
+ },
+ {
+  "baslik": "Yirmidördüncü Lem'a",
+  "sayfa": 195,
+  "seviye": 0,
+  "yol": "Yirmidördüncü Lem'a"
+ },
+ {
+  "baslik": "Birinci Hikmet",
+  "sayfa": 195,
+  "seviye": 1,
+  "yol": "Yirmidördüncü Lem'a > Birinci Hikmet"
+ },
+ {
+  "baslik": "İkinci Hikmet",
+  "sayfa": 196,
+  "seviye": 1,
+  "yol": "Yirmidördüncü Lem'a > İkinci Hikmet"
+ },
+ {
+  "baslik": "Üçüncü Hikmet",
+  "sayfa": 197,
+  "seviye": 1,
+  "yol": "Yirmidördüncü Lem'a > Üçüncü Hikmet"
+ },
+ {
+  "baslik": "Dördüncü Hikmet",
+  "sayfa": 198,
+  "seviye": 1,
+  "yol": "Yirmidördüncü Lem'a > Dördüncü Hikmet"
+ },
+ {
+  "baslik": "Ehl-i iman âhiret hemşirelerim olan kadınlar taifesi ile bir muhaveredir",
+  "sayfa": 199,
+  "seviye": 1,
+  "yol": "Yirmidördüncü Lem'a > Ehl-i iman âhiret hemşirelerim olan kadınlar taifesi ile bir muhaveredir"
+ },
+ {
+  "baslik": "BİRİNCİ NÜKTE",
+  "sayfa": 199,
+  "seviye": 2,
+  "yol": "Yirmidördüncü Lem'a > Ehl-i iman âhiret hemşirelerim olan kadınlar taifesi ile bir muhaveredir > BİRİNCİ NÜKTE"
+ },
+ {
+  "baslik": "İKİNCİ NÜKTE",
+  "sayfa": 201,
+  "seviye": 2,
+  "yol": "Yirmidördüncü Lem'a > Ehl-i iman âhiret hemşirelerim olan kadınlar taifesi ile bir muhaveredir > İKİNCİ NÜKTE"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ NÜKTE",
+  "sayfa": 203,
+  "seviye": 2,
+  "yol": "Yirmidördüncü Lem'a > Ehl-i iman âhiret hemşirelerim olan kadınlar taifesi ile bir muhaveredir > ÜÇÜNCÜ NÜKTE"
+ },
+ {
+  "baslik": "Yirmibeşinci Lem'a",
+  "sayfa": 205,
+  "seviye": 0,
+  "yol": "Yirmibeşinci Lem'a"
+ },
+ {
+  "baslik": "İhtar ve İtizar",
+  "sayfa": 205,
+  "seviye": 1,
+  "yol": "Yirmibeşinci Lem'a > İhtar ve İtizar"
+ },
+ {
+  "baslik": "BİRİNCİ DEVA",
+  "sayfa": 206,
+  "seviye": 1,
+  "yol": "Yirmibeşinci Lem'a > BİRİNCİ DEVA"
+ },
+ {
+  "baslik": "İKİNCİ DEVA",
+  "sayfa": 206,
+  "seviye": 1,
+  "yol": "Yirmibeşinci Lem'a > İKİNCİ DEVA"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ DEVA",
+  "sayfa": 206,
+  "seviye": 1,
+  "yol": "Yirmibeşinci Lem'a > ÜÇÜNCÜ DEVA"
+ },
+ {
+  "baslik": "DÖRDÜNCÜ DEVA",
+  "sayfa": 207,
+  "seviye": 1,
+  "yol": "Yirmibeşinci Lem'a > DÖRDÜNCÜ DEVA"
+ },
+ {
+  "baslik": "BEŞİNCİ DEVA",
+  "sayfa": 207,
+  "seviye": 1,
+  "yol": "Yirmibeşinci Lem'a > BEŞİNCİ DEVA"
+ },
+ {
+  "baslik": "ALTINCI DEVA",
+  "sayfa": 208,
+  "seviye": 1,
+  "yol": "Yirmibeşinci Lem'a > ALTINCI DEVA"
+ },
+ {
+  "baslik": "ALTINCI DEVA",
+  "sayfa": 208,
+  "seviye": 1,
+  "yol": "Yirmibeşinci Lem'a > ALTINCI DEVA"
+ },
+ {
+  "baslik": "YEDİNCİ DEVA",
+  "sayfa": 209,
+  "seviye": 1,
+  "yol": "Yirmibeşinci Lem'a > YEDİNCİ DEVA"
+ },
+ {
+  "baslik": "SEKİZİNCİ DEVA",
+  "sayfa": 209,
+  "seviye": 1,
+  "yol": "Yirmibeşinci Lem'a > SEKİZİNCİ DEVA"
+ },
+ {
+  "baslik": "DOKUZUNCU DEVA",
+  "sayfa": 210,
+  "seviye": 1,
+  "yol": "Yirmibeşinci Lem'a > DOKUZUNCU DEVA"
+ },
+ {
+  "baslik": "ONUNCU DEVA",
+  "sayfa": 210,
+  "seviye": 1,
+  "yol": "Yirmibeşinci Lem'a > ONUNCU DEVA"
+ },
+ {
+  "baslik": "ONBİRİNCİ DEVA",
+  "sayfa": 211,
+  "seviye": 1,
+  "yol": "Yirmibeşinci Lem'a > ONBİRİNCİ DEVA"
+ },
+ {
+  "baslik": "ONİKİNCİ DEVA",
+  "sayfa": 211,
+  "seviye": 1,
+  "yol": "Yirmibeşinci Lem'a > ONİKİNCİ DEVA"
+ },
+ {
+  "baslik": "ONÜÇÜNCÜ DEVA",
+  "sayfa": 212,
+  "seviye": 1,
+  "yol": "Yirmibeşinci Lem'a > ONÜÇÜNCÜ DEVA"
+ },
+ {
+  "baslik": "ONDÖRDÜNCÜ DEVA",
+  "sayfa": 212,
+  "seviye": 1,
+  "yol": "Yirmibeşinci Lem'a > ONDÖRDÜNCÜ DEVA"
+ },
+ {
+  "baslik": "ONBEŞİNCİ DEVA",
+  "sayfa": 213,
+  "seviye": 1,
+  "yol": "Yirmibeşinci Lem'a > ONBEŞİNCİ DEVA"
+ },
+ {
+  "baslik": "ONALTINCI DEVA",
+  "sayfa": 214,
+  "seviye": 1,
+  "yol": "Yirmibeşinci Lem'a > ONALTINCI DEVA"
+ },
+ {
+  "baslik": "ONYEDİNCİ DEVA",
+  "sayfa": 214,
+  "seviye": 1,
+  "yol": "Yirmibeşinci Lem'a > ONYEDİNCİ DEVA"
+ },
+ {
+  "baslik": "ONSEKİZİNCİ DEVA",
+  "sayfa": 215,
+  "seviye": 1,
+  "yol": "Yirmibeşinci Lem'a > ONSEKİZİNCİ DEVA"
+ },
+ {
+  "baslik": "ONDOKUZUNCU DEVA",
+  "sayfa": 216,
+  "seviye": 1,
+  "yol": "Yirmibeşinci Lem'a > ONDOKUZUNCU DEVA"
+ },
+ {
+  "baslik": "YİRMİNCİ DEVA",
+  "sayfa": 217,
+  "seviye": 1,
+  "yol": "Yirmibeşinci Lem'a > YİRMİNCİ DEVA"
+ },
+ {
+  "baslik": "YİRMİBİRİNCİ DEVA",
+  "sayfa": 218,
+  "seviye": 1,
+  "yol": "Yirmibeşinci Lem'a > YİRMİBİRİNCİ DEVA"
+ },
+ {
+  "baslik": "YİRMİİKİNCİ DEVA",
+  "sayfa": 218,
+  "seviye": 1,
+  "yol": "Yirmibeşinci Lem'a > YİRMİİKİNCİ DEVA"
+ },
+ {
+  "baslik": "YİRMİÜÇÜNCÜ DEVA",
+  "sayfa": 219,
+  "seviye": 1,
+  "yol": "Yirmibeşinci Lem'a > YİRMİÜÇÜNCÜ DEVA"
+ },
+ {
+  "baslik": "YİRMİDÖRDÜNCÜ DEVA",
+  "sayfa": 219,
+  "seviye": 1,
+  "yol": "Yirmibeşinci Lem'a > YİRMİDÖRDÜNCÜ DEVA"
+ },
+ {
+  "baslik": "YİRMİBEŞİNCİ DEVA",
+  "sayfa": 220,
+  "seviye": 1,
+  "yol": "Yirmibeşinci Lem'a > YİRMİBEŞİNCİ DEVA"
+ },
+ {
+  "baslik": "Yirmibeşinci Lem'anın Zeyli",
+  "sayfa": 221,
+  "seviye": 1,
+  "yol": "Yirmibeşinci Lem'a > Yirmibeşinci Lem'anın Zeyli"
+ },
+ {
+  "baslik": "Yirmialtıncı Lem'a",
+  "sayfa": 222,
+  "seviye": 0,
+  "yol": "Yirmialtıncı Lem'a"
+ },
+ {
+  "baslik": "BİRİNCİ RİCA",
+  "sayfa": 223,
+  "seviye": 1,
+  "yol": "Yirmialtıncı Lem'a > BİRİNCİ RİCA"
+ },
+ {
+  "baslik": "İKİNCİ RİCA",
+  "sayfa": 223,
+  "seviye": 1,
+  "yol": "Yirmialtıncı Lem'a > İKİNCİ RİCA"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ RİCA",
+  "sayfa": 224,
+  "seviye": 1,
+  "yol": "Yirmialtıncı Lem'a > ÜÇÜNCÜ RİCA"
+ },
+ {
+  "baslik": "DÖRDÜNCÜ RİCA",
+  "sayfa": 225,
+  "seviye": 1,
+  "yol": "Yirmialtıncı Lem'a > DÖRDÜNCÜ RİCA"
+ },
+ {
+  "baslik": "BEŞİNCİ RİCA",
+  "sayfa": 226,
+  "seviye": 1,
+  "yol": "Yirmialtıncı Lem'a > BEŞİNCİ RİCA"
+ },
+ {
+  "baslik": "ALTINCI RİCA",
+  "sayfa": 227,
+  "seviye": 1,
+  "yol": "Yirmialtıncı Lem'a > ALTINCI RİCA"
+ },
+ {
+  "baslik": "YEDİNCİ RİCA",
+  "sayfa": 228,
+  "seviye": 1,
+  "yol": "Yirmialtıncı Lem'a > YEDİNCİ RİCA"
+ },
+ {
+  "baslik": "SEKİZİNCİ RİCA",
+  "sayfa": 231,
+  "seviye": 1,
+  "yol": "Yirmialtıncı Lem'a > SEKİZİNCİ RİCA"
+ },
+ {
+  "baslik": "DOKUZUNCU RİCA",
+  "sayfa": 234,
+  "seviye": 1,
+  "yol": "Yirmialtıncı Lem'a > DOKUZUNCU RİCA"
+ },
+ {
+  "baslik": "ONUNCU RİCA",
+  "sayfa": 236,
+  "seviye": 1,
+  "yol": "Yirmialtıncı Lem'a > ONUNCU RİCA"
+ },
+ {
+  "baslik": "ONBİRİNCİ RİCA",
+  "sayfa": 238,
+  "seviye": 1,
+  "yol": "Yirmialtıncı Lem'a > ONBİRİNCİ RİCA"
+ },
+ {
+  "baslik": "ONİKİNCİ RİCA",
+  "sayfa": 243,
+  "seviye": 1,
+  "yol": "Yirmialtıncı Lem'a > ONİKİNCİ RİCA"
+ },
+ {
+  "baslik": "ONÜÇÜNCÜ RİCA",
+  "sayfa": 247,
+  "seviye": 1,
+  "yol": "Yirmialtıncı Lem'a > ONÜÇÜNCÜ RİCA"
+ },
+ {
+  "baslik": "ONDÖRDÜNCÜ RİCA",
+  "sayfa": 253,
+  "seviye": 1,
+  "yol": "Yirmialtıncı Lem'a > ONDÖRDÜNCÜ RİCA"
+ },
+ {
+  "baslik": "Birinci Mertebe-i Nuriye-i Hasbiye",
+  "sayfa": 253,
+  "seviye": 2,
+  "yol": "Yirmialtıncı Lem'a > ONDÖRDÜNCÜ RİCA > Birinci Mertebe-i Nuriye-i Hasbiye"
+ },
+ {
+  "baslik": "İkinci Mertebe-i Nuriye-i Hasbiye",
+  "sayfa": 254,
+  "seviye": 2,
+  "yol": "Yirmialtıncı Lem'a > ONDÖRDÜNCÜ RİCA > İkinci Mertebe-i Nuriye-i Hasbiye"
+ },
+ {
+  "baslik": "Üçüncü Mertebe-i Nuriye-i Hasbiye",
+  "sayfa": 254,
+  "seviye": 2,
+  "yol": "Yirmialtıncı Lem'a > ONDÖRDÜNCÜ RİCA > Üçüncü Mertebe-i Nuriye-i Hasbiye"
+ },
+ {
+  "baslik": "Dördüncü Mertebe-i Nuriye-i Hasbiye",
+  "sayfa": 256,
+  "seviye": 2,
+  "yol": "Yirmialtıncı Lem'a > ONDÖRDÜNCÜ RİCA > Dördüncü Mertebe-i Nuriye-i Hasbiye"
+ },
+ {
+  "baslik": "Beşinci Mertebe-i Nuriye-i Hasbiye",
+  "sayfa": 256,
+  "seviye": 2,
+  "yol": "Yirmialtıncı Lem'a > ONDÖRDÜNCÜ RİCA > Beşinci Mertebe-i Nuriye-i Hasbiye"
+ },
+ {
+  "baslik": "Altıncı Mertebe-i Nuriye-i Hasbiye",
+  "sayfa": 257,
+  "seviye": 2,
+  "yol": "Yirmialtıncı Lem'a > ONDÖRDÜNCÜ RİCA > Altıncı Mertebe-i Nuriye-i Hasbiye"
+ },
+ {
+  "baslik": "ONBEŞİNCİ RİCA",
+  "sayfa": 258,
+  "seviye": 1,
+  "yol": "Yirmialtıncı Lem'a > ONBEŞİNCİ RİCA"
+ },
+ {
+  "baslik": "Birinci hikmet ve faide",
+  "sayfa": 266,
+  "seviye": 2,
+  "yol": "Yirmialtıncı Lem'a > ONBEŞİNCİ RİCA > Birinci hikmet ve faide"
+ },
+ {
+  "baslik": "İkinci hikmet ve faide",
+  "sayfa": 266,
+  "seviye": 2,
+  "yol": "Yirmialtıncı Lem'a > ONBEŞİNCİ RİCA > İkinci hikmet ve faide"
+ },
+ {
+  "baslik": "Üçüncü hikmet ve faide",
+  "sayfa": 267,
+  "seviye": 2,
+  "yol": "Yirmialtıncı Lem'a > ONBEŞİNCİ RİCA > Üçüncü hikmet ve faide"
+ },
+ {
+  "baslik": "Yirmialtıncı Lem'anın Zeyli",
+  "sayfa": 267,
+  "seviye": 1,
+  "yol": "Yirmialtıncı Lem'a > Yirmialtıncı Lem'anın Zeyli"
+ },
+ {
+  "baslik": "Yirmiyedinci Lem'a",
+  "sayfa": 267,
+  "seviye": 0,
+  "yol": "Yirmiyedinci Lem'a"
+ },
+ {
+  "baslik": "Yirmisekizinci Lem'a",
+  "sayfa": 268,
+  "seviye": 0,
+  "yol": "Yirmisekizinci Lem'a"
+ },
+ {
+  "baslik": "Yirmidokuzuncu Lem'a",
+  "sayfa": 284,
+  "seviye": 0,
+  "yol": "Yirmidokuzuncu Lem'a"
+ },
+ {
+  "baslik": "İfade-i Meram",
+  "sayfa": 284,
+  "seviye": 1,
+  "yol": "Yirmidokuzuncu Lem'a > İfade-i Meram"
+ },
+ {
+  "baslik": "İtizar",
+  "sayfa": 303,
+  "seviye": 1,
+  "yol": "Yirmidokuzuncu Lem'a > İtizar"
+ },
+ {
+  "baslik": "Otuzuncu Lem'a",
+  "sayfa": 304,
+  "seviye": 0,
+  "yol": "Otuzuncu Lem'a"
+ },
+ {
+  "baslik": "Birinci Nükte",
+  "sayfa": 304,
+  "seviye": 1,
+  "yol": "Otuzuncu Lem'a > Birinci Nükte"
+ },
+ {
+  "baslik": "Otuzuncu Lem'anın İkinci Nüktesi",
+  "sayfa": 308,
+  "seviye": 1,
+  "yol": "Otuzuncu Lem'a > Otuzuncu Lem'anın İkinci Nüktesi"
+ },
+ {
+  "baslik": "Üçüncü Nükte",
+  "sayfa": 311,
+  "seviye": 1,
+  "yol": "Otuzuncu Lem'a > Üçüncü Nükte"
+ },
+ {
+  "baslik": "Üçüncü Nükte'nin Birinci Noktası",
+  "sayfa": 311,
+  "seviye": 2,
+  "yol": "Otuzuncu Lem'a > Üçüncü Nükte > Üçüncü Nükte'nin Birinci Noktası"
+ },
+ {
+  "baslik": "Üçüncü Nükte'nin İkinci Noktası",
+  "sayfa": 312,
+  "seviye": 2,
+  "yol": "Otuzuncu Lem'a > Üçüncü Nükte > Üçüncü Nükte'nin İkinci Noktası"
+ },
+ {
+  "baslik": "Birinci Mes'ele",
+  "sayfa": 312,
+  "seviye": 3,
+  "yol": "Otuzuncu Lem'a > Üçüncü Nükte > Üçüncü Nükte'nin İkinci Noktası > Birinci Mes'ele"
+ },
+ {
+  "baslik": "İkinci Noktanın İkinci Mes'elesi",
+  "sayfa": 312,
+  "seviye": 3,
+  "yol": "Otuzuncu Lem'a > Üçüncü Nükte > Üçüncü Nükte'nin İkinci Noktası > İkinci Noktanın İkinci Mes'elesi"
+ },
+ {
+  "baslik": "Üçüncü Nokta",
+  "sayfa": 313,
+  "seviye": 2,
+  "yol": "Otuzuncu Lem'a > Üçüncü Nükte > Üçüncü Nokta"
+ },
+ {
+  "baslik": "Dördüncü Nokta",
+  "sayfa": 315,
+  "seviye": 2,
+  "yol": "Otuzuncu Lem'a > Üçüncü Nükte > Dördüncü Nokta"
+ },
+ {
+  "baslik": "Beşinci Nokta",
+  "sayfa": 316,
+  "seviye": 2,
+  "yol": "Otuzuncu Lem'a > Üçüncü Nükte > Beşinci Nokta"
+ },
+ {
+  "baslik": "Birinci Mes'ele",
+  "sayfa": 316,
+  "seviye": 3,
+  "yol": "Otuzuncu Lem'a > Üçüncü Nükte > Beşinci Nokta > Birinci Mes'ele"
+ },
+ {
+  "baslik": "İkinci Mes'ele",
+  "sayfa": 316,
+  "seviye": 3,
+  "yol": "Otuzuncu Lem'a > Üçüncü Nükte > Beşinci Nokta > İkinci Mes'ele"
+ },
+ {
+  "baslik": "Elhasıl",
+  "sayfa": 317,
+  "seviye": 2,
+  "yol": "Otuzuncu Lem'a > Üçüncü Nükte > Elhasıl"
+ },
+ {
+  "baslik": "Otuzuncu Lem'anın Dördüncü Nüktesi",
+  "sayfa": 318,
+  "seviye": 1,
+  "yol": "Otuzuncu Lem'a > Otuzuncu Lem'anın Dördüncü Nüktesi"
+ },
+ {
+  "baslik": "Birinci İşaret",
+  "sayfa": 318,
+  "seviye": 2,
+  "yol": "Otuzuncu Lem'a > Otuzuncu Lem'anın Dördüncü Nüktesi > Birinci İşaret"
+ },
+ {
+  "baslik": "Birinci Sikke",
+  "sayfa": 318,
+  "seviye": 3,
+  "yol": "Otuzuncu Lem'a > Otuzuncu Lem'anın Dördüncü Nüktesi > Birinci İşaret > Birinci Sikke"
+ },
+ {
+  "baslik": "İkinci Sikke",
+  "sayfa": 318,
+  "seviye": 3,
+  "yol": "Otuzuncu Lem'a > Otuzuncu Lem'anın Dördüncü Nüktesi > Birinci İşaret > İkinci Sikke"
+ },
+ {
+  "baslik": "Üçüncü Sikke",
+  "sayfa": 319,
+  "seviye": 3,
+  "yol": "Otuzuncu Lem'a > Otuzuncu Lem'anın Dördüncü Nüktesi > Birinci İşaret > Üçüncü Sikke"
+ },
+ {
+  "baslik": "İkinci İşaret",
+  "sayfa": 319,
+  "seviye": 2,
+  "yol": "Otuzuncu Lem'a > Otuzuncu Lem'anın Dördüncü Nüktesi > İkinci İşaret"
+ },
+ {
+  "baslik": "Üçüncü İşaret",
+  "sayfa": 320,
+  "seviye": 2,
+  "yol": "Otuzuncu Lem'a > Otuzuncu Lem'anın Dördüncü Nüktesi > Üçüncü İşaret"
+ },
+ {
+  "baslik": "Dördüncü İşaret",
+  "sayfa": 320,
+  "seviye": 2,
+  "yol": "Otuzuncu Lem'a > Otuzuncu Lem'anın Dördüncü Nüktesi > Dördüncü İşaret"
+ },
+ {
+  "baslik": "Birincisi",
+  "sayfa": 320,
+  "seviye": 3,
+  "yol": "Otuzuncu Lem'a > Otuzuncu Lem'anın Dördüncü Nüktesi > Dördüncü İşaret > Birincisi"
+ },
+ {
+  "baslik": "İkinci Nokta",
+  "sayfa": 322,
+  "seviye": 3,
+  "yol": "Otuzuncu Lem'a > Otuzuncu Lem'anın Dördüncü Nüktesi > Dördüncü İşaret > İkinci Nokta"
+ },
+ {
+  "baslik": "Üçüncü Nokta",
+  "sayfa": 323,
+  "seviye": 3,
+  "yol": "Otuzuncu Lem'a > Otuzuncu Lem'anın Dördüncü Nüktesi > Dördüncü İşaret > Üçüncü Nokta"
+ },
+ {
+  "baslik": "Meselâ",
+  "sayfa": 323,
+  "seviye": 4,
+  "yol": "Otuzuncu Lem'a > Otuzuncu Lem'anın Dördüncü Nüktesi > Dördüncü İşaret > Üçüncü Nokta > Meselâ"
+ },
+ {
+  "baslik": "İkinci Temsil",
+  "sayfa": 323,
+  "seviye": 4,
+  "yol": "Otuzuncu Lem'a > Otuzuncu Lem'anın Dördüncü Nüktesi > Dördüncü İşaret > Üçüncü Nokta > İkinci Temsil"
+ },
+ {
+  "baslik": "Üçüncü Temsil",
+  "sayfa": 323,
+  "seviye": 4,
+  "yol": "Otuzuncu Lem'a > Otuzuncu Lem'anın Dördüncü Nüktesi > Dördüncü İşaret > Üçüncü Nokta > Üçüncü Temsil"
+ },
+ {
+  "baslik": "Beşinci İşaret",
+  "sayfa": 324,
+  "seviye": 2,
+  "yol": "Otuzuncu Lem'a > Otuzuncu Lem'anın Dördüncü Nüktesi > Beşinci İşaret"
+ },
+ {
+  "baslik": "Altıncı İşaret",
+  "sayfa": 326,
+  "seviye": 2,
+  "yol": "Otuzuncu Lem'a > Otuzuncu Lem'anın Dördüncü Nüktesi > Altıncı İşaret"
+ },
+ {
+  "baslik": "Yedinci İşaret",
+  "sayfa": 327,
+  "seviye": 2,
+  "yol": "Otuzuncu Lem'a > Otuzuncu Lem'anın Dördüncü Nüktesi > Yedinci İşaret"
+ },
+ {
+  "baslik": "Birincisi",
+  "sayfa": 327,
+  "seviye": 3,
+  "yol": "Otuzuncu Lem'a > Otuzuncu Lem'anın Dördüncü Nüktesi > Yedinci İşaret > Birincisi"
+ },
+ {
+  "baslik": "İkincisi",
+  "sayfa": 327,
+  "seviye": 3,
+  "yol": "Otuzuncu Lem'a > Otuzuncu Lem'anın Dördüncü Nüktesi > Yedinci İşaret > İkincisi"
+ },
+ {
+  "baslik": "Üçüncüsü",
+  "sayfa": 328,
+  "seviye": 3,
+  "yol": "Otuzuncu Lem'a > Otuzuncu Lem'anın Dördüncü Nüktesi > Yedinci İşaret > Üçüncüsü"
+ },
+ {
+  "baslik": "Otuzuncu Lem'anın Beşinci Nüktesi",
+  "sayfa": 329,
+  "seviye": 1,
+  "yol": "Otuzuncu Lem'a > Otuzuncu Lem'anın Beşinci Nüktesi"
+ },
+ {
+  "baslik": "Birinci Remiz",
+  "sayfa": 329,
+  "seviye": 2,
+  "yol": "Otuzuncu Lem'a > Otuzuncu Lem'anın Beşinci Nüktesi > Birinci Remiz"
+ },
+ {
+  "baslik": "İkinci Remiz",
+  "sayfa": 331,
+  "seviye": 2,
+  "yol": "Otuzuncu Lem'a > Otuzuncu Lem'anın Beşinci Nüktesi > İkinci Remiz"
+ },
+ {
+  "baslik": "Üçüncü Remiz",
+  "sayfa": 332,
+  "seviye": 2,
+  "yol": "Otuzuncu Lem'a > Otuzuncu Lem'anın Beşinci Nüktesi > Üçüncü Remiz"
+ },
+ {
+  "baslik": "Dördüncü Remiz",
+  "sayfa": 333,
+  "seviye": 2,
+  "yol": "Otuzuncu Lem'a > Otuzuncu Lem'anın Beşinci Nüktesi > Dördüncü Remiz"
+ },
+ {
+  "baslik": "Beşinci Remiz",
+  "sayfa": 337,
+  "seviye": 2,
+  "yol": "Otuzuncu Lem'a > Otuzuncu Lem'anın Beşinci Nüktesi > Beşinci Remiz"
+ },
+ {
+  "baslik": "Hâtime",
+  "sayfa": 339,
+  "seviye": 1,
+  "yol": "Otuzuncu Lem'a > Hâtime"
+ },
+ {
+  "baslik": "Otuzuncu Lem'anın Altıncı Nüktesi",
+  "sayfa": 340,
+  "seviye": 1,
+  "yol": "Otuzuncu Lem'a > Otuzuncu Lem'anın Altıncı Nüktesi"
+ },
+ {
+  "baslik": "Birinci Şua",
+  "sayfa": 341,
+  "seviye": 2,
+  "yol": "Otuzuncu Lem'a > Otuzuncu Lem'anın Altıncı Nüktesi > Birinci Şua"
+ },
+ {
+  "baslik": "Birincisi",
+  "sayfa": 343,
+  "seviye": 3,
+  "yol": "Otuzuncu Lem'a > Otuzuncu Lem'anın Altıncı Nüktesi > Birinci Şua > Birincisi"
+ },
+ {
+  "baslik": "İkinci cihet",
+  "sayfa": 343,
+  "seviye": 3,
+  "yol": "Otuzuncu Lem'a > Otuzuncu Lem'anın Altıncı Nüktesi > Birinci Şua > İkinci cihet"
+ },
+ {
+  "baslik": "İkinci Şua",
+  "sayfa": 344,
+  "seviye": 2,
+  "yol": "Otuzuncu Lem'a > Otuzuncu Lem'anın Altıncı Nüktesi > İkinci Şua"
+ },
+ {
+  "baslik": "Birinci Mes'ele",
+  "sayfa": 344,
+  "seviye": 3,
+  "yol": "Otuzuncu Lem'a > Otuzuncu Lem'anın Altıncı Nüktesi > İkinci Şua > Birinci Mes'ele"
+ },
+ {
+  "baslik": "İkinci Mes'ele",
+  "sayfa": 345,
+  "seviye": 3,
+  "yol": "Otuzuncu Lem'a > Otuzuncu Lem'anın Altıncı Nüktesi > İkinci Şua > İkinci Mes'ele"
+ },
+ {
+  "baslik": "Üçüncü Şua",
+  "sayfa": 347,
+  "seviye": 2,
+  "yol": "Otuzuncu Lem'a > Otuzuncu Lem'anın Altıncı Nüktesi > Üçüncü Şua"
+ },
+ {
+  "baslik": "Birincisi",
+  "sayfa": 347,
+  "seviye": 3,
+  "yol": "Otuzuncu Lem'a > Otuzuncu Lem'anın Altıncı Nüktesi > Üçüncü Şua > Birincisi"
+ },
+ {
+  "baslik": "Sırr-ı kayyumiyete bakan hadsiz faaliyet-i İlahiyedeki hikmetin ikinci şubesi",
+  "sayfa": 348,
+  "seviye": 3,
+  "yol": "Otuzuncu Lem'a > Otuzuncu Lem'anın Altıncı Nüktesi > Üçüncü Şua > Sırr-ı kayyumiyete bakan hadsiz faaliyet-i İlahiyedeki hikmetin ikinci şubesi"
+ },
+ {
+  "baslik": "Dördüncü Şua",
+  "sayfa": 348,
+  "seviye": 2,
+  "yol": "Otuzuncu Lem'a > Otuzuncu Lem'anın Altıncı Nüktesi > Dördüncü Şua"
+ },
+ {
+  "baslik": "Birinci Mes'elesi",
+  "sayfa": 351,
+  "seviye": 2,
+  "yol": "Otuzuncu Lem'a > Otuzuncu Lem'anın Altıncı Nüktesi > Birinci Mes'elesi"
+ },
+ {
+  "baslik": "Beşinci Şua'nın İkinci Mes'elesi",
+  "sayfa": 353,
+  "seviye": 2,
+  "yol": "Otuzuncu Lem'a > Otuzuncu Lem'anın Altıncı Nüktesi > Beşinci Şua'nın İkinci Mes'elesi"
+ },
+ {
+  "baslik": "Birincisi",
+  "sayfa": 353,
+  "seviye": 2,
+  "yol": "Otuzuncu Lem'a > Otuzuncu Lem'anın Altıncı Nüktesi > Birincisi"
+ },
+ {
+  "baslik": "İkinci Vazifesi",
+  "sayfa": 354,
+  "seviye": 2,
+  "yol": "Otuzuncu Lem'a > Otuzuncu Lem'anın Altıncı Nüktesi > İkinci Vazifesi"
+ },
+ {
+  "baslik": "Üçüncü Vazifesi",
+  "sayfa": 354,
+  "seviye": 2,
+  "yol": "Otuzuncu Lem'a > Otuzuncu Lem'anın Altıncı Nüktesi > Üçüncü Vazifesi"
+ },
+ {
+  "baslik": "Otuzbirinci Lem'a",
+  "sayfa": 357,
+  "seviye": 0,
+  "yol": "Otuzbirinci Lem'a"
+ },
+ {
+  "baslik": "Otuzikinci Lem'a",
+  "sayfa": 357,
+  "seviye": 0,
+  "yol": "Otuzikinci Lem'a"
+ },
+ {
+  "baslik": "Otuzüçüncü Lem'a",
+  "sayfa": 357,
+  "seviye": 0,
+  "yol": "Otuzüçüncü Lem'a"
+ },
+ {
+  "baslik": "Münacat",
+  "sayfa": 358,
+  "seviye": 0,
+  "yol": "Münacat"
+ },
+ {
+  "baslik": "Fihrist",
+  "sayfa": 375,
+  "seviye": 0,
+  "yol": "Fihrist"
+ }
+]

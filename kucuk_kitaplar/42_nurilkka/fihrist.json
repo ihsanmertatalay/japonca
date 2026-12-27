@@ -1,0 +1,416 @@
+[
+ {
+  "baslik": "NUR'UN İLK KAPISI",
+  "sayfa": 4,
+  "seviye": 0,
+  "yol": "NUR'UN İLK KAPISI"
+ },
+ {
+  "baslik": "Mukaddime",
+  "sayfa": 5,
+  "seviye": 0,
+  "yol": "Mukaddime"
+ },
+ {
+  "baslik": "Birinci Ders",
+  "sayfa": 8,
+  "seviye": 0,
+  "yol": "Birinci Ders"
+ },
+ {
+  "baslik": "İkinci Ders",
+  "sayfa": 14,
+  "seviye": 0,
+  "yol": "İkinci Ders"
+ },
+ {
+  "baslik": "Üçüncü Ders",
+  "sayfa": 23,
+  "seviye": 0,
+  "yol": "Üçüncü Ders"
+ },
+ {
+  "baslik": "Dördüncü Ders",
+  "sayfa": 34,
+  "seviye": 0,
+  "yol": "Dördüncü Ders"
+ },
+ {
+  "baslik": "Beşinci Ders",
+  "sayfa": 39,
+  "seviye": 0,
+  "yol": "Beşinci Ders"
+ },
+ {
+  "baslik": "Altıncı Ders",
+  "sayfa": 43,
+  "seviye": 0,
+  "yol": "Altıncı Ders"
+ },
+ {
+  "baslik": "Yedinci Ders",
+  "sayfa": 48,
+  "seviye": 0,
+  "yol": "Yedinci Ders"
+ },
+ {
+  "baslik": "Sekizinci Ders",
+  "sayfa": 52,
+  "seviye": 0,
+  "yol": "Sekizinci Ders"
+ },
+ {
+  "baslik": "Dokuzuncu Ders",
+  "sayfa": 55,
+  "seviye": 0,
+  "yol": "Dokuzuncu Ders"
+ },
+ {
+  "baslik": "Birinci Mukaddeme",
+  "sayfa": 55,
+  "seviye": 1,
+  "yol": "Dokuzuncu Ders > Birinci Mukaddeme"
+ },
+ {
+  "baslik": "İkinci Mukaddeme",
+  "sayfa": 56,
+  "seviye": 1,
+  "yol": "Dokuzuncu Ders > İkinci Mukaddeme"
+ },
+ {
+  "baslik": "Üçüncü Mukaddeme",
+  "sayfa": 57,
+  "seviye": 1,
+  "yol": "Dokuzuncu Ders > Üçüncü Mukaddeme"
+ },
+ {
+  "baslik": "Dördüncü Mukaddeme",
+  "sayfa": 58,
+  "seviye": 1,
+  "yol": "Dokuzuncu Ders > Dördüncü Mukaddeme"
+ },
+ {
+  "baslik": "Beşinci Mukaddeme",
+  "sayfa": 58,
+  "seviye": 1,
+  "yol": "Dokuzuncu Ders > Beşinci Mukaddeme"
+ },
+ {
+  "baslik": "Altıncı Mukaddeme",
+  "sayfa": 59,
+  "seviye": 1,
+  "yol": "Dokuzuncu Ders > Altıncı Mukaddeme"
+ },
+ {
+  "baslik": "Yedinci Mukaddeme",
+  "sayfa": 61,
+  "seviye": 1,
+  "yol": "Dokuzuncu Ders > Yedinci Mukaddeme"
+ },
+ {
+  "baslik": "Sekizinci Mukaddeme",
+  "sayfa": 62,
+  "seviye": 1,
+  "yol": "Dokuzuncu Ders > Sekizinci Mukaddeme"
+ },
+ {
+  "baslik": "Dokuzuncu Mukaddeme",
+  "sayfa": 65,
+  "seviye": 1,
+  "yol": "Dokuzuncu Ders > Dokuzuncu Mukaddeme"
+ },
+ {
+  "baslik": "Onuncu Ders",
+  "sayfa": 67,
+  "seviye": 0,
+  "yol": "Onuncu Ders"
+ },
+ {
+  "baslik": "Onbirinci Ders",
+  "sayfa": 84,
+  "seviye": 0,
+  "yol": "Onbirinci Ders"
+ },
+ {
+  "baslik": "Onikinci Ders",
+  "sayfa": 99,
+  "seviye": 0,
+  "yol": "Onikinci Ders"
+ },
+ {
+  "baslik": "Onüçüncü Ders",
+  "sayfa": 102,
+  "seviye": 0,
+  "yol": "Onüçüncü Ders"
+ },
+ {
+  "baslik": "Ondördüncü Ders",
+  "sayfa": 107,
+  "seviye": 0,
+  "yol": "Ondördüncü Ders"
+ },
+ {
+  "baslik": "BİRİNCİ LEM'A",
+  "sayfa": 107,
+  "seviye": 1,
+  "yol": "Ondördüncü Ders > BİRİNCİ LEM'A"
+ },
+ {
+  "baslik": "İKİNCİ LEM'A",
+  "sayfa": 108,
+  "seviye": 1,
+  "yol": "Ondördüncü Ders > İKİNCİ LEM'A"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ LEM'A",
+  "sayfa": 109,
+  "seviye": 1,
+  "yol": "Ondördüncü Ders > ÜÇÜNCÜ LEM'A"
+ },
+ {
+  "baslik": "DÖRDÜNCÜ LEM'A",
+  "sayfa": 110,
+  "seviye": 1,
+  "yol": "Ondördüncü Ders > DÖRDÜNCÜ LEM'A"
+ },
+ {
+  "baslik": "BEŞİNCİ LEM'A",
+  "sayfa": 111,
+  "seviye": 1,
+  "yol": "Ondördüncü Ders > BEŞİNCİ LEM'A"
+ },
+ {
+  "baslik": "ALTINCI LEM'A",
+  "sayfa": 112,
+  "seviye": 1,
+  "yol": "Ondördüncü Ders > ALTINCI LEM'A"
+ },
+ {
+  "baslik": "YEDİNCİ LEM'A",
+  "sayfa": 113,
+  "seviye": 1,
+  "yol": "Ondördüncü Ders > YEDİNCİ LEM'A"
+ },
+ {
+  "baslik": "SEKİZİNCİ LEM'A",
+  "sayfa": 114,
+  "seviye": 1,
+  "yol": "Ondördüncü Ders > SEKİZİNCİ LEM'A"
+ },
+ {
+  "baslik": "DOKUZUNCU LEM'A",
+  "sayfa": 115,
+  "seviye": 1,
+  "yol": "Ondördüncü Ders > DOKUZUNCU LEM'A"
+ },
+ {
+  "baslik": "ONUNCU LEM'A",
+  "sayfa": 117,
+  "seviye": 1,
+  "yol": "Ondördüncü Ders > ONUNCU LEM'A"
+ },
+ {
+  "baslik": "ONBİRİNCİ LEM'A",
+  "sayfa": 118,
+  "seviye": 1,
+  "yol": "Ondördüncü Ders > ONBİRİNCİ LEM'A"
+ },
+ {
+  "baslik": "ONİKİNCİ LEM'A",
+  "sayfa": 120,
+  "seviye": 1,
+  "yol": "Ondördüncü Ders > ONİKİNCİ LEM'A"
+ },
+ {
+  "baslik": "ONÜÇÜNCÜ LEM'A",
+  "sayfa": 121,
+  "seviye": 1,
+  "yol": "Ondördüncü Ders > ONÜÇÜNCÜ LEM'A"
+ },
+ {
+  "baslik": "ONDÖRDÜNCÜ LEM'A",
+  "sayfa": 122,
+  "seviye": 1,
+  "yol": "Ondördüncü Ders > ONDÖRDÜNCÜ LEM'A"
+ },
+ {
+  "baslik": "Birinci Reşha",
+  "sayfa": 122,
+  "seviye": 2,
+  "yol": "Ondördüncü Ders > ONDÖRDÜNCÜ LEM'A > Birinci Reşha"
+ },
+ {
+  "baslik": "İkinci Reşha",
+  "sayfa": 124,
+  "seviye": 2,
+  "yol": "Ondördüncü Ders > ONDÖRDÜNCÜ LEM'A > İkinci Reşha"
+ },
+ {
+  "baslik": "Üçüncü Reşha",
+  "sayfa": 124,
+  "seviye": 2,
+  "yol": "Ondördüncü Ders > ONDÖRDÜNCÜ LEM'A > Üçüncü Reşha"
+ },
+ {
+  "baslik": "Dördüncü Reşha",
+  "sayfa": 125,
+  "seviye": 2,
+  "yol": "Ondördüncü Ders > ONDÖRDÜNCÜ LEM'A > Dördüncü Reşha"
+ },
+ {
+  "baslik": "Beşinci Reşha",
+  "sayfa": 126,
+  "seviye": 2,
+  "yol": "Ondördüncü Ders > ONDÖRDÜNCÜ LEM'A > Beşinci Reşha"
+ },
+ {
+  "baslik": "Altıncı Reşha",
+  "sayfa": 127,
+  "seviye": 2,
+  "yol": "Ondördüncü Ders > ONDÖRDÜNCÜ LEM'A > Altıncı Reşha"
+ },
+ {
+  "baslik": "Yedinci Reşha",
+  "sayfa": 128,
+  "seviye": 2,
+  "yol": "Ondördüncü Ders > ONDÖRDÜNCÜ LEM'A > Yedinci Reşha"
+ },
+ {
+  "baslik": "Sekizinci Reşha",
+  "sayfa": 128,
+  "seviye": 2,
+  "yol": "Ondördüncü Ders > ONDÖRDÜNCÜ LEM'A > Sekizinci Reşha"
+ },
+ {
+  "baslik": "Dokuzuncu Reşha",
+  "sayfa": 129,
+  "seviye": 2,
+  "yol": "Ondördüncü Ders > ONDÖRDÜNCÜ LEM'A > Dokuzuncu Reşha"
+ },
+ {
+  "baslik": "Onuncu Reşha",
+  "sayfa": 131,
+  "seviye": 2,
+  "yol": "Ondördüncü Ders > ONDÖRDÜNCÜ LEM'A > Onuncu Reşha"
+ },
+ {
+  "baslik": "Onbirinci Reşha",
+  "sayfa": 131,
+  "seviye": 2,
+  "yol": "Ondördüncü Ders > ONDÖRDÜNCÜ LEM'A > Onbirinci Reşha"
+ },
+ {
+  "baslik": "Onikinci Reşha",
+  "sayfa": 133,
+  "seviye": 2,
+  "yol": "Ondördüncü Ders > ONDÖRDÜNCÜ LEM'A > Onikinci Reşha"
+ },
+ {
+  "baslik": "Onüçüncü Reşha",
+  "sayfa": 134,
+  "seviye": 2,
+  "yol": "Ondördüncü Ders > ONDÖRDÜNCÜ LEM'A > Onüçüncü Reşha"
+ },
+ {
+  "baslik": "Ondördüncü Reşha",
+  "sayfa": 136,
+  "seviye": 2,
+  "yol": "Ondördüncü Ders > ONDÖRDÜNCÜ LEM'A > Ondördüncü Reşha"
+ },
+ {
+  "baslik": "Ehl-i Dalaletin Sahife-i Zulmaniyesini Tasvir Eden Levhadır",
+  "sayfa": 149,
+  "seviye": 0,
+  "yol": "Ehl-i Dalaletin Sahife-i Zulmaniyesini Tasvir Eden Levhadır"
+ },
+ {
+  "baslik": "Ehl-i Hidayetin Sahife-i Nuraniyesini Tasvir Eden Levhadır",
+  "sayfa": 151,
+  "seviye": 0,
+  "yol": "Ehl-i Hidayetin Sahife-i Nuraniyesini Tasvir Eden Levhadır"
+ },
+ {
+  "baslik": "Maraz-ı vesveseye mübtela olanlara derstir",
+  "sayfa": 153,
+  "seviye": 0,
+  "yol": "Maraz-ı vesveseye mübtela olanlara derstir"
+ },
+ {
+  "baslik": "Birinci Vecih",
+  "sayfa": 153,
+  "seviye": 1,
+  "yol": "Maraz-ı vesveseye mübtela olanlara derstir > Birinci Vecih"
+ },
+ {
+  "baslik": "İkinci Vecih budur ki",
+  "sayfa": 154,
+  "seviye": 1,
+  "yol": "Maraz-ı vesveseye mübtela olanlara derstir > İkinci Vecih budur ki"
+ },
+ {
+  "baslik": "Üçüncü Vecih",
+  "sayfa": 155,
+  "seviye": 1,
+  "yol": "Maraz-ı vesveseye mübtela olanlara derstir > Üçüncü Vecih"
+ },
+ {
+  "baslik": "Dördüncü Vecih",
+  "sayfa": 156,
+  "seviye": 1,
+  "yol": "Maraz-ı vesveseye mübtela olanlara derstir > Dördüncü Vecih"
+ },
+ {
+  "baslik": "Beşinci Vecih",
+  "sayfa": 158,
+  "seviye": 1,
+  "yol": "Maraz-ı vesveseye mübtela olanlara derstir > Beşinci Vecih"
+ },
+ {
+  "baslik": "Onüçüncü Lem'anın Onikinci İşaretinden Dördüncü Sual",
+  "sayfa": 160,
+  "seviye": 0,
+  "yol": "Onüçüncü Lem'anın Onikinci İşaretinden Dördüncü Sual"
+ },
+ {
+  "baslik": "Onüçüncü Lem'anın Onüçüncü İşaretinin Üçüncü Noktasından",
+  "sayfa": 163,
+  "seviye": 0,
+  "yol": "Onüçüncü Lem'anın Onüçüncü İşaretinin Üçüncü Noktasından"
+ },
+ {
+  "baslik": "Nur'un bir kahramanı Mehmed Kaya'nın Risale-i Nur hakkında bir takrizidir",
+  "sayfa": 165,
+  "seviye": 0,
+  "yol": "Nur'un bir kahramanı Mehmed Kaya'nın Risale-i Nur hakkında bir takrizidir"
+ },
+ {
+  "baslik": "Ankara Üniversitesi'nde Okunan Bir Konferanstır",
+  "sayfa": 176,
+  "seviye": 0,
+  "yol": "Ankara Üniversitesi'nde Okunan Bir Konferanstır"
+ },
+ {
+  "baslik": "Ecnebi Feylesofların Kur'an'ı tasdiklerine dair şehadetleri",
+  "sayfa": 203,
+  "seviye": 0,
+  "yol": "Ecnebi Feylesofların Kur'an'ı tasdiklerine dair şehadetleri"
+ },
+ {
+  "baslik": "Prens Bismarck (Bismark)'ın Beyanatı",
+  "sayfa": 203,
+  "seviye": 0,
+  "yol": "Prens Bismarck (Bismark)'ın Beyanatı"
+ },
+ {
+  "baslik": "En temiz ve en doğru din Müslümanlıktır",
+  "sayfa": 205,
+  "seviye": 0,
+  "yol": "En temiz ve en doğru din Müslümanlıktır"
+ },
+ {
+  "baslik": "Zamanlar geçtikçe, Kur'anın ulvî sırları inkişaf ediyor",
+  "sayfa": 206,
+  "seviye": 0,
+  "yol": "Zamanlar geçtikçe, Kur'anın ulvî sırları inkişaf ediyor"
+ }
+]

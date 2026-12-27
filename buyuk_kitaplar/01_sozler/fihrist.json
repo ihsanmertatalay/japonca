@@ -1,0 +1,3158 @@
+[
+ {
+  "baslik": "SÖZLER",
+  "sayfa": 4,
+  "seviye": 0,
+  "yol": "SÖZLER"
+ },
+ {
+  "baslik": "Birinci Söz",
+  "sayfa": 5,
+  "seviye": 0,
+  "yol": "Birinci Söz"
+ },
+ {
+  "baslik": "Ondördüncü Lem'anın İkinci Makamı",
+  "sayfa": 8,
+  "seviye": 0,
+  "yol": "Ondördüncü Lem'anın İkinci Makamı"
+ },
+ {
+  "baslik": "İHTAR",
+  "sayfa": 8,
+  "seviye": 1,
+  "yol": "Ondördüncü Lem'anın İkinci Makamı > İHTAR"
+ },
+ {
+  "baslik": "BİRİNCİ SIR",
+  "sayfa": 8,
+  "seviye": 1,
+  "yol": "Ondördüncü Lem'anın İkinci Makamı > BİRİNCİ SIR"
+ },
+ {
+  "baslik": "İKİNCİ SIR",
+  "sayfa": 9,
+  "seviye": 1,
+  "yol": "Ondördüncü Lem'anın İkinci Makamı > İKİNCİ SIR"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ SIR",
+  "sayfa": 10,
+  "seviye": 1,
+  "yol": "Ondördüncü Lem'anın İkinci Makamı > ÜÇÜNCÜ SIR"
+ },
+ {
+  "baslik": "DÖRDÜNCÜ SIR",
+  "sayfa": 12,
+  "seviye": 1,
+  "yol": "Ondördüncü Lem'anın İkinci Makamı > DÖRDÜNCÜ SIR"
+ },
+ {
+  "baslik": "BEŞİNCİ SIR",
+  "sayfa": 13,
+  "seviye": 1,
+  "yol": "Ondördüncü Lem'anın İkinci Makamı > BEŞİNCİ SIR"
+ },
+ {
+  "baslik": "ALTINCI SIR",
+  "sayfa": 14,
+  "seviye": 1,
+  "yol": "Ondördüncü Lem'anın İkinci Makamı > ALTINCI SIR"
+ },
+ {
+  "baslik": "Elhasıl",
+  "sayfa": 15,
+  "seviye": 1,
+  "yol": "Ondördüncü Lem'anın İkinci Makamı > Elhasıl"
+ },
+ {
+  "baslik": "İkinci Söz",
+  "sayfa": 16,
+  "seviye": 0,
+  "yol": "İkinci Söz"
+ },
+ {
+  "baslik": "Üçüncü Söz",
+  "sayfa": 18,
+  "seviye": 0,
+  "yol": "Üçüncü Söz"
+ },
+ {
+  "baslik": "Dördüncü Söz",
+  "sayfa": 20,
+  "seviye": 0,
+  "yol": "Dördüncü Söz"
+ },
+ {
+  "baslik": "Beşinci Söz",
+  "sayfa": 22,
+  "seviye": 0,
+  "yol": "Beşinci Söz"
+ },
+ {
+  "baslik": "Altıncı Söz",
+  "sayfa": 25,
+  "seviye": 0,
+  "yol": "Altıncı Söz"
+ },
+ {
+  "baslik": "Yedinci Söz",
+  "sayfa": 30,
+  "seviye": 0,
+  "yol": "Yedinci Söz"
+ },
+ {
+  "baslik": "Sekizinci Söz",
+  "sayfa": 34,
+  "seviye": 0,
+  "yol": "Sekizinci Söz"
+ },
+ {
+  "baslik": "Dokuzuncu Söz",
+  "sayfa": 40,
+  "seviye": 0,
+  "yol": "Dokuzuncu Söz"
+ },
+ {
+  "baslik": "Birinci Nükte",
+  "sayfa": 40,
+  "seviye": 1,
+  "yol": "Dokuzuncu Söz > Birinci Nükte"
+ },
+ {
+  "baslik": "İkinci Nükte",
+  "sayfa": 41,
+  "seviye": 1,
+  "yol": "Dokuzuncu Söz > İkinci Nükte"
+ },
+ {
+  "baslik": "Üçüncü Nükte",
+  "sayfa": 41,
+  "seviye": 1,
+  "yol": "Dokuzuncu Söz > Üçüncü Nükte"
+ },
+ {
+  "baslik": "Dördüncü Nükte",
+  "sayfa": 41,
+  "seviye": 1,
+  "yol": "Dokuzuncu Söz > Dördüncü Nükte"
+ },
+ {
+  "baslik": "Beşinci Nükte",
+  "sayfa": 42,
+  "seviye": 1,
+  "yol": "Dokuzuncu Söz > Beşinci Nükte"
+ },
+ {
+  "baslik": "Onuncu Söz",
+  "sayfa": 48,
+  "seviye": 0,
+  "yol": "Onuncu Söz"
+ },
+ {
+  "baslik": "Birinci Suret",
+  "sayfa": 50,
+  "seviye": 1,
+  "yol": "Onuncu Söz > Birinci Suret"
+ },
+ {
+  "baslik": "İkinci Suret",
+  "sayfa": 50,
+  "seviye": 1,
+  "yol": "Onuncu Söz > İkinci Suret"
+ },
+ {
+  "baslik": "Üçüncü Suret",
+  "sayfa": 50,
+  "seviye": 1,
+  "yol": "Onuncu Söz > Üçüncü Suret"
+ },
+ {
+  "baslik": "Dördüncü Suret",
+  "sayfa": 51,
+  "seviye": 1,
+  "yol": "Onuncu Söz > Dördüncü Suret"
+ },
+ {
+  "baslik": "Beşinci Suret",
+  "sayfa": 51,
+  "seviye": 1,
+  "yol": "Onuncu Söz > Beşinci Suret"
+ },
+ {
+  "baslik": "Altıncı Suret",
+  "sayfa": 52,
+  "seviye": 1,
+  "yol": "Onuncu Söz > Altıncı Suret"
+ },
+ {
+  "baslik": "Yedinci Suret",
+  "sayfa": 53,
+  "seviye": 1,
+  "yol": "Onuncu Söz > Yedinci Suret"
+ },
+ {
+  "baslik": "Sekizinci Suret",
+  "sayfa": 54,
+  "seviye": 1,
+  "yol": "Onuncu Söz > Sekizinci Suret"
+ },
+ {
+  "baslik": "Dokuzuncu Suret",
+  "sayfa": 54,
+  "seviye": 1,
+  "yol": "Onuncu Söz > Dokuzuncu Suret"
+ },
+ {
+  "baslik": "Onuncu Suret",
+  "sayfa": 55,
+  "seviye": 1,
+  "yol": "Onuncu Söz > Onuncu Suret"
+ },
+ {
+  "baslik": "Onbirinci Suret",
+  "sayfa": 56,
+  "seviye": 1,
+  "yol": "Onuncu Söz > Onbirinci Suret"
+ },
+ {
+  "baslik": "Onikinci Suret",
+  "sayfa": 57,
+  "seviye": 1,
+  "yol": "Onuncu Söz > Onikinci Suret"
+ },
+ {
+  "baslik": "Mukaddime",
+  "sayfa": 59,
+  "seviye": 1,
+  "yol": "Onuncu Söz > Mukaddime"
+ },
+ {
+  "baslik": "BİRİNCİ İŞARET",
+  "sayfa": 59,
+  "seviye": 2,
+  "yol": "Onuncu Söz > Mukaddime > BİRİNCİ İŞARET"
+ },
+ {
+  "baslik": "İKİNCİ İŞARET",
+  "sayfa": 61,
+  "seviye": 2,
+  "yol": "Onuncu Söz > Mukaddime > İKİNCİ İŞARET"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ İŞARET",
+  "sayfa": 62,
+  "seviye": 2,
+  "yol": "Onuncu Söz > Mukaddime > ÜÇÜNCÜ İŞARET"
+ },
+ {
+  "baslik": "DÖRDÜNCÜ İŞARET",
+  "sayfa": 63,
+  "seviye": 2,
+  "yol": "Onuncu Söz > Mukaddime > DÖRDÜNCÜ İŞARET"
+ },
+ {
+  "baslik": "Birinci Hakikat",
+  "sayfa": 63,
+  "seviye": 1,
+  "yol": "Onuncu Söz > Birinci Hakikat"
+ },
+ {
+  "baslik": "İkinci Hakikat",
+  "sayfa": 63,
+  "seviye": 1,
+  "yol": "Onuncu Söz > İkinci Hakikat"
+ },
+ {
+  "baslik": "Üçüncü Hakikat",
+  "sayfa": 65,
+  "seviye": 1,
+  "yol": "Onuncu Söz > Üçüncü Hakikat"
+ },
+ {
+  "baslik": "Dördüncü Hakikat",
+  "sayfa": 67,
+  "seviye": 1,
+  "yol": "Onuncu Söz > Dördüncü Hakikat"
+ },
+ {
+  "baslik": "Beşinci Hakikat",
+  "sayfa": 69,
+  "seviye": 1,
+  "yol": "Onuncu Söz > Beşinci Hakikat"
+ },
+ {
+  "baslik": "Altıncı Hakikat",
+  "sayfa": 73,
+  "seviye": 1,
+  "yol": "Onuncu Söz > Altıncı Hakikat"
+ },
+ {
+  "baslik": "Birinci Esas",
+  "sayfa": 74,
+  "seviye": 2,
+  "yol": "Onuncu Söz > Altıncı Hakikat > Birinci Esas"
+ },
+ {
+  "baslik": "İkinci Esas",
+  "sayfa": 74,
+  "seviye": 2,
+  "yol": "Onuncu Söz > Altıncı Hakikat > İkinci Esas"
+ },
+ {
+  "baslik": "Üçüncü Esas",
+  "sayfa": 74,
+  "seviye": 2,
+  "yol": "Onuncu Söz > Altıncı Hakikat > Üçüncü Esas"
+ },
+ {
+  "baslik": "Dördüncü Esas",
+  "sayfa": 75,
+  "seviye": 2,
+  "yol": "Onuncu Söz > Altıncı Hakikat > Dördüncü Esas"
+ },
+ {
+  "baslik": "Beşinci Esas",
+  "sayfa": 76,
+  "seviye": 2,
+  "yol": "Onuncu Söz > Altıncı Hakikat > Beşinci Esas"
+ },
+ {
+  "baslik": "Altıncı Esas",
+  "sayfa": 76,
+  "seviye": 2,
+  "yol": "Onuncu Söz > Altıncı Hakikat > Altıncı Esas"
+ },
+ {
+  "baslik": "Yedinci Esas",
+  "sayfa": 76,
+  "seviye": 2,
+  "yol": "Onuncu Söz > Altıncı Hakikat > Yedinci Esas"
+ },
+ {
+  "baslik": "Sekizinci Esas",
+  "sayfa": 77,
+  "seviye": 2,
+  "yol": "Onuncu Söz > Altıncı Hakikat > Sekizinci Esas"
+ },
+ {
+  "baslik": "Dokuzuncu Esas",
+  "sayfa": 77,
+  "seviye": 2,
+  "yol": "Onuncu Söz > Altıncı Hakikat > Dokuzuncu Esas"
+ },
+ {
+  "baslik": "Yedinci Hakikat",
+  "sayfa": 77,
+  "seviye": 1,
+  "yol": "Onuncu Söz > Yedinci Hakikat"
+ },
+ {
+  "baslik": "Sekizinci Hakikat",
+  "sayfa": 79,
+  "seviye": 1,
+  "yol": "Onuncu Söz > Sekizinci Hakikat"
+ },
+ {
+  "baslik": "Dokuzuncu Hakikat",
+  "sayfa": 80,
+  "seviye": 1,
+  "yol": "Onuncu Söz > Dokuzuncu Hakikat"
+ },
+ {
+  "baslik": "Onuncu Hakikat",
+  "sayfa": 83,
+  "seviye": 1,
+  "yol": "Onuncu Söz > Onuncu Hakikat"
+ },
+ {
+  "baslik": "Onbirinci Hakikat",
+  "sayfa": 87,
+  "seviye": 1,
+  "yol": "Onuncu Söz > Onbirinci Hakikat"
+ },
+ {
+  "baslik": "Onikinci Hakikat",
+  "sayfa": 88,
+  "seviye": 1,
+  "yol": "Onuncu Söz > Onikinci Hakikat"
+ },
+ {
+  "baslik": "Hâtime",
+  "sayfa": 90,
+  "seviye": 1,
+  "yol": "Onuncu Söz > Hâtime"
+ },
+ {
+  "baslik": "ONUNCU SÖZ'ÜN MÜHİM BİR ZEYLİ VE LÂHİKASININ BİRİNCİ PARÇASI",
+  "sayfa": 94,
+  "seviye": 1,
+  "yol": "Onuncu Söz > ONUNCU SÖZ'ÜN MÜHİM BİR ZEYLİ VE LÂHİKASININ BİRİNCİ PARÇASI"
+ },
+ {
+  "baslik": "Mukaddime",
+  "sayfa": 96,
+  "seviye": 1,
+  "yol": "Onuncu Söz > Mukaddime"
+ },
+ {
+  "baslik": "BİRİNCİ NOKTA",
+  "sayfa": 96,
+  "seviye": 2,
+  "yol": "Onuncu Söz > Mukaddime > BİRİNCİ NOKTA"
+ },
+ {
+  "baslik": "Birincisi",
+  "sayfa": 96,
+  "seviye": 3,
+  "yol": "Onuncu Söz > Mukaddime > BİRİNCİ NOKTA > Birincisi"
+ },
+ {
+  "baslik": "İkinci delil",
+  "sayfa": 96,
+  "seviye": 3,
+  "yol": "Onuncu Söz > Mukaddime > BİRİNCİ NOKTA > İkinci delil"
+ },
+ {
+  "baslik": "Üçüncü delil",
+  "sayfa": 97,
+  "seviye": 3,
+  "yol": "Onuncu Söz > Mukaddime > BİRİNCİ NOKTA > Üçüncü delil"
+ },
+ {
+  "baslik": "Dördüncü delil",
+  "sayfa": 97,
+  "seviye": 3,
+  "yol": "Onuncu Söz > Mukaddime > BİRİNCİ NOKTA > Dördüncü delil"
+ },
+ {
+  "baslik": "İKİNCİ NOKTA",
+  "sayfa": 98,
+  "seviye": 2,
+  "yol": "Onuncu Söz > Mukaddime > İKİNCİ NOKTA"
+ },
+ {
+  "baslik": "Zeylin İkinci Parçası",
+  "sayfa": 106,
+  "seviye": 1,
+  "yol": "Onuncu Söz > Zeylin İkinci Parçası"
+ },
+ {
+  "baslik": "Zeylin Üçüncü Parçası",
+  "sayfa": 112,
+  "seviye": 1,
+  "yol": "Onuncu Söz > Zeylin Üçüncü Parçası"
+ },
+ {
+  "baslik": "Birinci mes'ele",
+  "sayfa": 112,
+  "seviye": 2,
+  "yol": "Onuncu Söz > Zeylin Üçüncü Parçası > Birinci mes'ele"
+ },
+ {
+  "baslik": "İkinci mes'ele",
+  "sayfa": 112,
+  "seviye": 2,
+  "yol": "Onuncu Söz > Zeylin Üçüncü Parçası > İkinci mes'ele"
+ },
+ {
+  "baslik": "Üçüncü mes'ele ki,",
+  "sayfa": 113,
+  "seviye": 2,
+  "yol": "Onuncu Söz > Zeylin Üçüncü Parçası > Üçüncü mes'ele ki,"
+ },
+ {
+  "baslik": "Dördüncü mes'ele",
+  "sayfa": 113,
+  "seviye": 2,
+  "yol": "Onuncu Söz > Zeylin Üçüncü Parçası > Dördüncü mes'ele"
+ },
+ {
+  "baslik": "Zeylin Dördüncü Parçası",
+  "sayfa": 114,
+  "seviye": 1,
+  "yol": "Onuncu Söz > Zeylin Dördüncü Parçası"
+ },
+ {
+  "baslik": "Zeylin Beşinci Parçası",
+  "sayfa": 118,
+  "seviye": 1,
+  "yol": "Onuncu Söz > Zeylin Beşinci Parçası"
+ },
+ {
+  "baslik": "Onbirinci Söz",
+  "sayfa": 120,
+  "seviye": 0,
+  "yol": "Onbirinci Söz"
+ },
+ {
+  "baslik": "Onikinci Söz",
+  "sayfa": 130,
+  "seviye": 0,
+  "yol": "Onikinci Söz"
+ },
+ {
+  "baslik": "BİRİNCİ ESAS",
+  "sayfa": 130,
+  "seviye": 1,
+  "yol": "Onikinci Söz > BİRİNCİ ESAS"
+ },
+ {
+  "baslik": "İKİNCİ ESAS",
+  "sayfa": 132,
+  "seviye": 1,
+  "yol": "Onikinci Söz > İKİNCİ ESAS"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ ESAS",
+  "sayfa": 132,
+  "seviye": 1,
+  "yol": "Onikinci Söz > ÜÇÜNCÜ ESAS"
+ },
+ {
+  "baslik": "DÖRDÜNCÜ ESAS",
+  "sayfa": 133,
+  "seviye": 1,
+  "yol": "Onikinci Söz > DÖRDÜNCÜ ESAS"
+ },
+ {
+  "baslik": "Onüçüncü Söz",
+  "sayfa": 137,
+  "seviye": 0,
+  "yol": "Onüçüncü Söz"
+ },
+ {
+  "baslik": "Onüçüncü Sözün İkinci Makamı",
+  "sayfa": 142,
+  "seviye": 1,
+  "yol": "Onüçüncü Söz > Onüçüncü Sözün İkinci Makamı"
+ },
+ {
+  "baslik": "Meyve Risalesi'nden Altıncı Mes'ele",
+  "sayfa": 156,
+  "seviye": 1,
+  "yol": "Onüçüncü Söz > Meyve Risalesi'nden Altıncı Mes'ele"
+ },
+ {
+  "baslik": "Hüve Nüktesi",
+  "sayfa": 160,
+  "seviye": 1,
+  "yol": "Onüçüncü Söz > Hüve Nüktesi"
+ },
+ {
+  "baslik": "Ondördüncü Söz",
+  "sayfa": 163,
+  "seviye": 0,
+  "yol": "Ondördüncü Söz"
+ },
+ {
+  "baslik": "Birincisi",
+  "sayfa": 163,
+  "seviye": 1,
+  "yol": "Ondördüncü Söz > Birincisi"
+ },
+ {
+  "baslik": "İkincisi",
+  "sayfa": 163,
+  "seviye": 1,
+  "yol": "Ondördüncü Söz > İkincisi"
+ },
+ {
+  "baslik": "Üçüncüsü",
+  "sayfa": 164,
+  "seviye": 1,
+  "yol": "Ondördüncü Söz > Üçüncüsü"
+ },
+ {
+  "baslik": "Dördüncüsü",
+  "sayfa": 165,
+  "seviye": 1,
+  "yol": "Ondördüncü Söz > Dördüncüsü"
+ },
+ {
+  "baslik": "Beşincisi",
+  "sayfa": 166,
+  "seviye": 1,
+  "yol": "Ondördüncü Söz > Beşincisi"
+ },
+ {
+  "baslik": "Hâtime",
+  "sayfa": 169,
+  "seviye": 1,
+  "yol": "Ondördüncü Söz > Hâtime"
+ },
+ {
+  "baslik": "Ondördüncü Söz'ün Zeyli",
+  "sayfa": 171,
+  "seviye": 1,
+  "yol": "Ondördüncü Söz > Ondördüncü Söz'ün Zeyli"
+ },
+ {
+  "baslik": "Onbeşinci Söz",
+  "sayfa": 176,
+  "seviye": 0,
+  "yol": "Onbeşinci Söz"
+ },
+ {
+  "baslik": "Birinci Basamak",
+  "sayfa": 176,
+  "seviye": 1,
+  "yol": "Onbeşinci Söz > Birinci Basamak"
+ },
+ {
+  "baslik": "İkinci Basamak",
+  "sayfa": 177,
+  "seviye": 1,
+  "yol": "Onbeşinci Söz > İkinci Basamak"
+ },
+ {
+  "baslik": "Üçüncü Basamak",
+  "sayfa": 177,
+  "seviye": 1,
+  "yol": "Onbeşinci Söz > Üçüncü Basamak"
+ },
+ {
+  "baslik": "Dördüncü Basamak",
+  "sayfa": 179,
+  "seviye": 1,
+  "yol": "Onbeşinci Söz > Dördüncü Basamak"
+ },
+ {
+  "baslik": "Beşinci Basamak",
+  "sayfa": 179,
+  "seviye": 1,
+  "yol": "Onbeşinci Söz > Beşinci Basamak"
+ },
+ {
+  "baslik": "Altıncı Basamak",
+  "sayfa": 180,
+  "seviye": 1,
+  "yol": "Onbeşinci Söz > Altıncı Basamak"
+ },
+ {
+  "baslik": "Yedinci Basamak",
+  "sayfa": 181,
+  "seviye": 1,
+  "yol": "Onbeşinci Söz > Yedinci Basamak"
+ },
+ {
+  "baslik": "Onbeşinci Söz'ün Zeyli",
+  "sayfa": 183,
+  "seviye": 1,
+  "yol": "Onbeşinci Söz > Onbeşinci Söz'ün Zeyli"
+ },
+ {
+  "baslik": "ŞEYTANIN İKİNCİ KÜÇÜK BİR İTİRAZI",
+  "sayfa": 191,
+  "seviye": 1,
+  "yol": "Onbeşinci Söz > ŞEYTANIN İKİNCİ KÜÇÜK BİR İTİRAZI"
+ },
+ {
+  "baslik": "Onaltıncı Söz",
+  "sayfa": 193,
+  "seviye": 0,
+  "yol": "Onaltıncı Söz"
+ },
+ {
+  "baslik": "BİRİNCİ ŞUA",
+  "sayfa": 193,
+  "seviye": 1,
+  "yol": "Onaltıncı Söz > BİRİNCİ ŞUA"
+ },
+ {
+  "baslik": "İKİNCİ ŞUA",
+  "sayfa": 195,
+  "seviye": 1,
+  "yol": "Onaltıncı Söz > İKİNCİ ŞUA"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ ŞUA",
+  "sayfa": 197,
+  "seviye": 1,
+  "yol": "Onaltıncı Söz > ÜÇÜNCÜ ŞUA"
+ },
+ {
+  "baslik": "DÖRDÜNCÜ ŞUA",
+  "sayfa": 199,
+  "seviye": 1,
+  "yol": "Onaltıncı Söz > DÖRDÜNCÜ ŞUA"
+ },
+ {
+  "baslik": "Küçük bir zeyl",
+  "sayfa": 201,
+  "seviye": 1,
+  "yol": "Onaltıncı Söz > Küçük bir zeyl"
+ },
+ {
+  "baslik": "Onyedinci Söz",
+  "sayfa": 202,
+  "seviye": 0,
+  "yol": "Onyedinci Söz"
+ },
+ {
+  "baslik": "Onyedinci Söz'ün İkinci Makamı",
+  "sayfa": 205,
+  "seviye": 1,
+  "yol": "Onyedinci Söz > Onyedinci Söz'ün İkinci Makamı"
+ },
+ {
+  "baslik": "Siyah Dutun Bir Meyvesi",
+  "sayfa": 206,
+  "seviye": 2,
+  "yol": "Onyedinci Söz > Onyedinci Söz'ün İkinci Makamı > Siyah Dutun Bir Meyvesi"
+ },
+ {
+  "baslik": "Kalbe Farisî olarak tahattur eden bir münacat",
+  "sayfa": 208,
+  "seviye": 2,
+  "yol": "Onyedinci Söz > Onyedinci Söz'ün İkinci Makamı > Kalbe Farisî olarak tahattur eden bir münacat"
+ },
+ {
+  "baslik": "Birinci Levha",
+  "sayfa": 219,
+  "seviye": 2,
+  "yol": "Onyedinci Söz > Onyedinci Söz'ün İkinci Makamı > Birinci Levha"
+ },
+ {
+  "baslik": "İkinci Levha",
+  "sayfa": 220,
+  "seviye": 2,
+  "yol": "Onyedinci Söz > Onyedinci Söz'ün İkinci Makamı > İkinci Levha"
+ },
+ {
+  "baslik": "BARLA YAYLASI; ÇAM, KATRAN, ARDIÇ, KARAKAVAĞIN BİR MEYVESİDİR",
+  "sayfa": 222,
+  "seviye": 2,
+  "yol": "Onyedinci Söz > Onyedinci Söz'ün İkinci Makamı > BARLA YAYLASI; ÇAM, KATRAN, ARDIÇ, KARAKAVAĞIN BİR MEYVESİDİR"
+ },
+ {
+  "baslik": "Yıldızları konuşturan bir Yıldızname",
+  "sayfa": 228,
+  "seviye": 2,
+  "yol": "Onyedinci Söz > Onyedinci Söz'ün İkinci Makamı > Yıldızları konuşturan bir Yıldızname"
+ },
+ {
+  "baslik": "Onsekizinci Söz",
+  "sayfa": 230,
+  "seviye": 0,
+  "yol": "Onsekizinci Söz"
+ },
+ {
+  "baslik": "BİRİNCİ NOKTA",
+  "sayfa": 230,
+  "seviye": 1,
+  "yol": "Onsekizinci Söz > BİRİNCİ NOKTA"
+ },
+ {
+  "baslik": "İKİNCİ NOKTA",
+  "sayfa": 231,
+  "seviye": 1,
+  "yol": "Onsekizinci Söz > İKİNCİ NOKTA"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ NOKTA",
+  "sayfa": 232,
+  "seviye": 1,
+  "yol": "Onsekizinci Söz > ÜÇÜNCÜ NOKTA"
+ },
+ {
+  "baslik": "Ondokuzuncu Söz",
+  "sayfa": 235,
+  "seviye": 0,
+  "yol": "Ondokuzuncu Söz"
+ },
+ {
+  "baslik": "BİRİNCİ REŞHASI",
+  "sayfa": 235,
+  "seviye": 1,
+  "yol": "Ondokuzuncu Söz > BİRİNCİ REŞHASI"
+ },
+ {
+  "baslik": "İKİNCİ REŞHA",
+  "sayfa": 236,
+  "seviye": 1,
+  "yol": "Ondokuzuncu Söz > İKİNCİ REŞHA"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ REŞHA",
+  "sayfa": 236,
+  "seviye": 1,
+  "yol": "Ondokuzuncu Söz > ÜÇÜNCÜ REŞHA"
+ },
+ {
+  "baslik": "DÖRDÜNCÜ REŞHA",
+  "sayfa": 236,
+  "seviye": 1,
+  "yol": "Ondokuzuncu Söz > DÖRDÜNCÜ REŞHA"
+ },
+ {
+  "baslik": "BEŞİNCİ REŞHA",
+  "sayfa": 237,
+  "seviye": 1,
+  "yol": "Ondokuzuncu Söz > BEŞİNCİ REŞHA"
+ },
+ {
+  "baslik": "ALTINCI REŞHA",
+  "sayfa": 237,
+  "seviye": 1,
+  "yol": "Ondokuzuncu Söz > ALTINCI REŞHA"
+ },
+ {
+  "baslik": "YEDİNCİ REŞHA",
+  "sayfa": 237,
+  "seviye": 1,
+  "yol": "Ondokuzuncu Söz > YEDİNCİ REŞHA"
+ },
+ {
+  "baslik": "SEKİZİNCİ REŞHA",
+  "sayfa": 237,
+  "seviye": 1,
+  "yol": "Ondokuzuncu Söz > SEKİZİNCİ REŞHA"
+ },
+ {
+  "baslik": "DOKUZUNCU REŞHA",
+  "sayfa": 238,
+  "seviye": 1,
+  "yol": "Ondokuzuncu Söz > DOKUZUNCU REŞHA"
+ },
+ {
+  "baslik": "ONUNCU REŞHA",
+  "sayfa": 238,
+  "seviye": 1,
+  "yol": "Ondokuzuncu Söz > ONUNCU REŞHA"
+ },
+ {
+  "baslik": "ONBİRİNCİ REŞHA",
+  "sayfa": 239,
+  "seviye": 1,
+  "yol": "Ondokuzuncu Söz > ONBİRİNCİ REŞHA"
+ },
+ {
+  "baslik": "ONİKİNCİ REŞHA",
+  "sayfa": 239,
+  "seviye": 1,
+  "yol": "Ondokuzuncu Söz > ONİKİNCİ REŞHA"
+ },
+ {
+  "baslik": "ONÜÇÜNCÜ REŞHA",
+  "sayfa": 240,
+  "seviye": 1,
+  "yol": "Ondokuzuncu Söz > ONÜÇÜNCÜ REŞHA"
+ },
+ {
+  "baslik": "ONDÖRDÜNCÜ REŞHA",
+  "sayfa": 242,
+  "seviye": 1,
+  "yol": "Ondokuzuncu Söz > ONDÖRDÜNCÜ REŞHA"
+ },
+ {
+  "baslik": "İHTAR",
+  "sayfa": 244,
+  "seviye": 1,
+  "yol": "Ondokuzuncu Söz > İHTAR"
+ },
+ {
+  "baslik": "Yirminci Söz",
+  "sayfa": 245,
+  "seviye": 0,
+  "yol": "Yirminci Söz"
+ },
+ {
+  "baslik": "Birinci Makam",
+  "sayfa": 245,
+  "seviye": 1,
+  "yol": "Yirminci Söz > Birinci Makam"
+ },
+ {
+  "baslik": "Birinci Nükte",
+  "sayfa": 246,
+  "seviye": 2,
+  "yol": "Yirminci Söz > Birinci Makam > Birinci Nükte"
+ },
+ {
+  "baslik": "İkinci Nükte",
+  "sayfa": 246,
+  "seviye": 2,
+  "yol": "Yirminci Söz > Birinci Makam > İkinci Nükte"
+ },
+ {
+  "baslik": "Üçüncü Nükte",
+  "sayfa": 247,
+  "seviye": 2,
+  "yol": "Yirminci Söz > Birinci Makam > Üçüncü Nükte"
+ },
+ {
+  "baslik": "Yirminci Söz'ün İkinci Makamı",
+  "sayfa": 252,
+  "seviye": 1,
+  "yol": "Yirminci Söz > Yirminci Söz'ün İkinci Makamı"
+ },
+ {
+  "baslik": "Mukaddeme",
+  "sayfa": 254,
+  "seviye": 2,
+  "yol": "Yirminci Söz > Yirminci Söz'ün İkinci Makamı > Mukaddeme"
+ },
+ {
+  "baslik": "Bir nükte-i mühimme ve bir sırr-ı ehemm",
+  "sayfa": 262,
+  "seviye": 2,
+  "yol": "Yirminci Söz > Yirminci Söz'ün İkinci Makamı > Bir nükte-i mühimme ve bir sırr-ı ehemm"
+ },
+ {
+  "baslik": "İki mühim suale karşı iki mühim cevab",
+  "sayfa": 265,
+  "seviye": 2,
+  "yol": "Yirminci Söz > Yirminci Söz'ün İkinci Makamı > İki mühim suale karşı iki mühim cevab"
+ },
+ {
+  "baslik": "Birincisi",
+  "sayfa": 265,
+  "seviye": 3,
+  "yol": "Yirminci Söz > Yirminci Söz'ün İkinci Makamı > İki mühim suale karşı iki mühim cevab > Birincisi"
+ },
+ {
+  "baslik": "İkinci suale cevab",
+  "sayfa": 266,
+  "seviye": 3,
+  "yol": "Yirminci Söz > Yirminci Söz'ün İkinci Makamı > İki mühim suale karşı iki mühim cevab > İkinci suale cevab"
+ },
+ {
+  "baslik": "Yirmibirinci Söz",
+  "sayfa": 269,
+  "seviye": 0,
+  "yol": "Yirmibirinci Söz"
+ },
+ {
+  "baslik": "Birinci Makam",
+  "sayfa": 269,
+  "seviye": 1,
+  "yol": "Yirmibirinci Söz > Birinci Makam"
+ },
+ {
+  "baslik": "Birinci ikaz",
+  "sayfa": 269,
+  "seviye": 2,
+  "yol": "Yirmibirinci Söz > Birinci Makam > Birinci ikaz"
+ },
+ {
+  "baslik": "İkinci ikaz",
+  "sayfa": 270,
+  "seviye": 2,
+  "yol": "Yirmibirinci Söz > Birinci Makam > İkinci ikaz"
+ },
+ {
+  "baslik": "Üçüncü ikaz",
+  "sayfa": 270,
+  "seviye": 2,
+  "yol": "Yirmibirinci Söz > Birinci Makam > Üçüncü ikaz"
+ },
+ {
+  "baslik": "Dördüncü ikaz",
+  "sayfa": 271,
+  "seviye": 2,
+  "yol": "Yirmibirinci Söz > Birinci Makam > Dördüncü ikaz"
+ },
+ {
+  "baslik": "Beşinci ikaz",
+  "sayfa": 271,
+  "seviye": 2,
+  "yol": "Yirmibirinci Söz > Birinci Makam > Beşinci ikaz"
+ },
+ {
+  "baslik": "Yirmibirinci Söz'ün İkinci Makamı",
+  "sayfa": 274,
+  "seviye": 1,
+  "yol": "Yirmibirinci Söz > Yirmibirinci Söz'ün İkinci Makamı"
+ },
+ {
+  "baslik": "Birinci Vecih - Birinci Yara",
+  "sayfa": 274,
+  "seviye": 2,
+  "yol": "Yirmibirinci Söz > Yirmibirinci Söz'ün İkinci Makamı > Birinci Vecih - Birinci Yara"
+ },
+ {
+  "baslik": "İkinci Vecih budur ki",
+  "sayfa": 275,
+  "seviye": 2,
+  "yol": "Yirmibirinci Söz > Yirmibirinci Söz'ün İkinci Makamı > İkinci Vecih budur ki"
+ },
+ {
+  "baslik": "Üçüncü Vecih budur ki",
+  "sayfa": 275,
+  "seviye": 2,
+  "yol": "Yirmibirinci Söz > Yirmibirinci Söz'ün İkinci Makamı > Üçüncü Vecih budur ki"
+ },
+ {
+  "baslik": "Dördüncü Vecih",
+  "sayfa": 276,
+  "seviye": 2,
+  "yol": "Yirmibirinci Söz > Yirmibirinci Söz'ün İkinci Makamı > Dördüncü Vecih"
+ },
+ {
+  "baslik": "Birinci merhem",
+  "sayfa": 276,
+  "seviye": 3,
+  "yol": "Yirmibirinci Söz > Yirmibirinci Söz'ün İkinci Makamı > Dördüncü Vecih > Birinci merhem"
+ },
+ {
+  "baslik": "İkinci merhem",
+  "sayfa": 277,
+  "seviye": 3,
+  "yol": "Yirmibirinci Söz > Yirmibirinci Söz'ün İkinci Makamı > Dördüncü Vecih > İkinci merhem"
+ },
+ {
+  "baslik": "BEŞİNCİ VECİH",
+  "sayfa": 277,
+  "seviye": 2,
+  "yol": "Yirmibirinci Söz > Yirmibirinci Söz'ün İkinci Makamı > BEŞİNCİ VECİH"
+ },
+ {
+  "baslik": "Yirmiikinci Söz",
+  "sayfa": 279,
+  "seviye": 0,
+  "yol": "Yirmiikinci Söz"
+ },
+ {
+  "baslik": "Birinci Makam",
+  "sayfa": 279,
+  "seviye": 1,
+  "yol": "Yirmiikinci Söz > Birinci Makam"
+ },
+ {
+  "baslik": "Birinci Bürhan",
+  "sayfa": 280,
+  "seviye": 2,
+  "yol": "Yirmiikinci Söz > Birinci Makam > Birinci Bürhan"
+ },
+ {
+  "baslik": "İkinci Bürhan",
+  "sayfa": 281,
+  "seviye": 2,
+  "yol": "Yirmiikinci Söz > Birinci Makam > İkinci Bürhan"
+ },
+ {
+  "baslik": "Üçüncü Bürhan",
+  "sayfa": 281,
+  "seviye": 2,
+  "yol": "Yirmiikinci Söz > Birinci Makam > Üçüncü Bürhan"
+ },
+ {
+  "baslik": "Dördüncü Bürhan",
+  "sayfa": 282,
+  "seviye": 2,
+  "yol": "Yirmiikinci Söz > Birinci Makam > Dördüncü Bürhan"
+ },
+ {
+  "baslik": "Beşinci Bürhan",
+  "sayfa": 282,
+  "seviye": 2,
+  "yol": "Yirmiikinci Söz > Birinci Makam > Beşinci Bürhan"
+ },
+ {
+  "baslik": "Altıncı Bürhan",
+  "sayfa": 283,
+  "seviye": 2,
+  "yol": "Yirmiikinci Söz > Birinci Makam > Altıncı Bürhan"
+ },
+ {
+  "baslik": "Yedinci Bürhan",
+  "sayfa": 284,
+  "seviye": 2,
+  "yol": "Yirmiikinci Söz > Birinci Makam > Yedinci Bürhan"
+ },
+ {
+  "baslik": "Sekizinci Bürhan",
+  "sayfa": 285,
+  "seviye": 2,
+  "yol": "Yirmiikinci Söz > Birinci Makam > Sekizinci Bürhan"
+ },
+ {
+  "baslik": "Dokuzuncu Bürhan",
+  "sayfa": 286,
+  "seviye": 2,
+  "yol": "Yirmiikinci Söz > Birinci Makam > Dokuzuncu Bürhan"
+ },
+ {
+  "baslik": "Onuncu Bürhan",
+  "sayfa": 287,
+  "seviye": 2,
+  "yol": "Yirmiikinci Söz > Birinci Makam > Onuncu Bürhan"
+ },
+ {
+  "baslik": "Onbirinci Bürhan",
+  "sayfa": 288,
+  "seviye": 2,
+  "yol": "Yirmiikinci Söz > Birinci Makam > Onbirinci Bürhan"
+ },
+ {
+  "baslik": "Onikinci Bürhan",
+  "sayfa": 290,
+  "seviye": 2,
+  "yol": "Yirmiikinci Söz > Birinci Makam > Onikinci Bürhan"
+ },
+ {
+  "baslik": "Yirmiikinci Söz'ün İkinci Makamı",
+  "sayfa": 292,
+  "seviye": 1,
+  "yol": "Yirmiikinci Söz > Yirmiikinci Söz'ün İkinci Makamı"
+ },
+ {
+  "baslik": "Birinci Lem'a",
+  "sayfa": 292,
+  "seviye": 2,
+  "yol": "Yirmiikinci Söz > Yirmiikinci Söz'ün İkinci Makamı > Birinci Lem'a"
+ },
+ {
+  "baslik": "İkinci Lem'a",
+  "sayfa": 294,
+  "seviye": 2,
+  "yol": "Yirmiikinci Söz > Yirmiikinci Söz'ün İkinci Makamı > İkinci Lem'a"
+ },
+ {
+  "baslik": "Üçüncü Lem'a",
+  "sayfa": 295,
+  "seviye": 2,
+  "yol": "Yirmiikinci Söz > Yirmiikinci Söz'ün İkinci Makamı > Üçüncü Lem'a"
+ },
+ {
+  "baslik": "Dördüncü Lem'a",
+  "sayfa": 295,
+  "seviye": 2,
+  "yol": "Yirmiikinci Söz > Yirmiikinci Söz'ün İkinci Makamı > Dördüncü Lem'a"
+ },
+ {
+  "baslik": "Birinci Pencere",
+  "sayfa": 297,
+  "seviye": 3,
+  "yol": "Yirmiikinci Söz > Yirmiikinci Söz'ün İkinci Makamı > Dördüncü Lem'a > Birinci Pencere"
+ },
+ {
+  "baslik": "İkinci Pencere",
+  "sayfa": 297,
+  "seviye": 3,
+  "yol": "Yirmiikinci Söz > Yirmiikinci Söz'ün İkinci Makamı > Dördüncü Lem'a > İkinci Pencere"
+ },
+ {
+  "baslik": "Üçüncü Pencere",
+  "sayfa": 297,
+  "seviye": 3,
+  "yol": "Yirmiikinci Söz > Yirmiikinci Söz'ün İkinci Makamı > Dördüncü Lem'a > Üçüncü Pencere"
+ },
+ {
+  "baslik": "Beşinci Lem'a",
+  "sayfa": 299,
+  "seviye": 2,
+  "yol": "Yirmiikinci Söz > Yirmiikinci Söz'ün İkinci Makamı > Beşinci Lem'a"
+ },
+ {
+  "baslik": "Altıncı Lem'a",
+  "sayfa": 300,
+  "seviye": 2,
+  "yol": "Yirmiikinci Söz > Yirmiikinci Söz'ün İkinci Makamı > Altıncı Lem'a"
+ },
+ {
+  "baslik": "Yedinci Lem'a",
+  "sayfa": 302,
+  "seviye": 2,
+  "yol": "Yirmiikinci Söz > Yirmiikinci Söz'ün İkinci Makamı > Yedinci Lem'a"
+ },
+ {
+  "baslik": "Sekizinci Lem'a",
+  "sayfa": 304,
+  "seviye": 2,
+  "yol": "Yirmiikinci Söz > Yirmiikinci Söz'ün İkinci Makamı > Sekizinci Lem'a"
+ },
+ {
+  "baslik": "Dokuzuncu Lem'a",
+  "sayfa": 304,
+  "seviye": 2,
+  "yol": "Yirmiikinci Söz > Yirmiikinci Söz'ün İkinci Makamı > Dokuzuncu Lem'a"
+ },
+ {
+  "baslik": "Onuncu Lem'a",
+  "sayfa": 305,
+  "seviye": 2,
+  "yol": "Yirmiikinci Söz > Yirmiikinci Söz'ün İkinci Makamı > Onuncu Lem'a"
+ },
+ {
+  "baslik": "Güneşler kuvvetinde Onbirinci Lem'a",
+  "sayfa": 307,
+  "seviye": 2,
+  "yol": "Yirmiikinci Söz > Yirmiikinci Söz'ün İkinci Makamı > Güneşler kuvvetinde Onbirinci Lem'a"
+ },
+ {
+  "baslik": "Güneşler kuvvetinde Onikinci Lem'a",
+  "sayfa": 308,
+  "seviye": 2,
+  "yol": "Yirmiikinci Söz > Yirmiikinci Söz'ün İkinci Makamı > Güneşler kuvvetinde Onikinci Lem'a"
+ },
+ {
+  "baslik": "Hâtime",
+  "sayfa": 310,
+  "seviye": 1,
+  "yol": "Yirmiikinci Söz > Hâtime"
+ },
+ {
+  "baslik": "Yirmiüçüncü Söz",
+  "sayfa": 311,
+  "seviye": 0,
+  "yol": "Yirmiüçüncü Söz"
+ },
+ {
+  "baslik": "Birinci Mebhas",
+  "sayfa": 311,
+  "seviye": 1,
+  "yol": "Yirmiüçüncü Söz > Birinci Mebhas"
+ },
+ {
+  "baslik": "Birinci Nokta",
+  "sayfa": 311,
+  "seviye": 2,
+  "yol": "Yirmiüçüncü Söz > Birinci Mebhas > Birinci Nokta"
+ },
+ {
+  "baslik": "İkinci Nokta",
+  "sayfa": 312,
+  "seviye": 2,
+  "yol": "Yirmiüçüncü Söz > Birinci Mebhas > İkinci Nokta"
+ },
+ {
+  "baslik": "Üçüncü Nokta",
+  "sayfa": 314,
+  "seviye": 2,
+  "yol": "Yirmiüçüncü Söz > Birinci Mebhas > Üçüncü Nokta"
+ },
+ {
+  "baslik": "Dördüncü Nokta",
+  "sayfa": 315,
+  "seviye": 2,
+  "yol": "Yirmiüçüncü Söz > Birinci Mebhas > Dördüncü Nokta"
+ },
+ {
+  "baslik": "Beşinci Nokta",
+  "sayfa": 317,
+  "seviye": 2,
+  "yol": "Yirmiüçüncü Söz > Birinci Mebhas > Beşinci Nokta"
+ },
+ {
+  "baslik": "İkinci Mebhas",
+  "sayfa": 319,
+  "seviye": 1,
+  "yol": "Yirmiüçüncü Söz > İkinci Mebhas"
+ },
+ {
+  "baslik": "Birinci Nükte",
+  "sayfa": 319,
+  "seviye": 2,
+  "yol": "Yirmiüçüncü Söz > İkinci Mebhas > Birinci Nükte"
+ },
+ {
+  "baslik": "İkinci Nükte",
+  "sayfa": 321,
+  "seviye": 2,
+  "yol": "Yirmiüçüncü Söz > İkinci Mebhas > İkinci Nükte"
+ },
+ {
+  "baslik": "Üçüncü Nükte",
+  "sayfa": 323,
+  "seviye": 2,
+  "yol": "Yirmiüçüncü Söz > İkinci Mebhas > Üçüncü Nükte"
+ },
+ {
+  "baslik": "Dördüncü Nükte",
+  "sayfa": 327,
+  "seviye": 2,
+  "yol": "Yirmiüçüncü Söz > İkinci Mebhas > Dördüncü Nükte"
+ },
+ {
+  "baslik": "Beşinci Nükte",
+  "sayfa": 329,
+  "seviye": 2,
+  "yol": "Yirmiüçüncü Söz > İkinci Mebhas > Beşinci Nükte"
+ },
+ {
+  "baslik": "Yirmidördüncü Söz",
+  "sayfa": 332,
+  "seviye": 0,
+  "yol": "Yirmidördüncü Söz"
+ },
+ {
+  "baslik": "BİRİNCİ DAL",
+  "sayfa": 332,
+  "seviye": 1,
+  "yol": "Yirmidördüncü Söz > BİRİNCİ DAL"
+ },
+ {
+  "baslik": "İKİNCİ DAL",
+  "sayfa": 335,
+  "seviye": 1,
+  "yol": "Yirmidördüncü Söz > İKİNCİ DAL"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ DAL",
+  "sayfa": 341,
+  "seviye": 1,
+  "yol": "Yirmidördüncü Söz > ÜÇÜNCÜ DAL"
+ },
+ {
+  "baslik": "Birinci Asıl",
+  "sayfa": 341,
+  "seviye": 2,
+  "yol": "Yirmidördüncü Söz > ÜÇÜNCÜ DAL > Birinci Asıl"
+ },
+ {
+  "baslik": "İkinci Asıl",
+  "sayfa": 341,
+  "seviye": 2,
+  "yol": "Yirmidördüncü Söz > ÜÇÜNCÜ DAL > İkinci Asıl"
+ },
+ {
+  "baslik": "Üçüncü Asıl",
+  "sayfa": 341,
+  "seviye": 2,
+  "yol": "Yirmidördüncü Söz > ÜÇÜNCÜ DAL > Üçüncü Asıl"
+ },
+ {
+  "baslik": "Dördüncü Asıl",
+  "sayfa": 342,
+  "seviye": 2,
+  "yol": "Yirmidördüncü Söz > ÜÇÜNCÜ DAL > Dördüncü Asıl"
+ },
+ {
+  "baslik": "Beşinci Asıl",
+  "sayfa": 342,
+  "seviye": 2,
+  "yol": "Yirmidördüncü Söz > ÜÇÜNCÜ DAL > Beşinci Asıl"
+ },
+ {
+  "baslik": "Altıncı Asıl",
+  "sayfa": 342,
+  "seviye": 2,
+  "yol": "Yirmidördüncü Söz > ÜÇÜNCÜ DAL > Altıncı Asıl"
+ },
+ {
+  "baslik": "Yedinci Asıl",
+  "sayfa": 342,
+  "seviye": 2,
+  "yol": "Yirmidördüncü Söz > ÜÇÜNCÜ DAL > Yedinci Asıl"
+ },
+ {
+  "baslik": "Sekizinci Asıl",
+  "sayfa": 342,
+  "seviye": 2,
+  "yol": "Yirmidördüncü Söz > ÜÇÜNCÜ DAL > Sekizinci Asıl"
+ },
+ {
+  "baslik": "Dokuzuncu Asıl",
+  "sayfa": 345,
+  "seviye": 2,
+  "yol": "Yirmidördüncü Söz > ÜÇÜNCÜ DAL > Dokuzuncu Asıl"
+ },
+ {
+  "baslik": "Onuncu Asıl",
+  "sayfa": 347,
+  "seviye": 2,
+  "yol": "Yirmidördüncü Söz > ÜÇÜNCÜ DAL > Onuncu Asıl"
+ },
+ {
+  "baslik": "Onbirinci Asıl",
+  "sayfa": 349,
+  "seviye": 2,
+  "yol": "Yirmidördüncü Söz > ÜÇÜNCÜ DAL > Onbirinci Asıl"
+ },
+ {
+  "baslik": "Onikinci Asıl",
+  "sayfa": 350,
+  "seviye": 2,
+  "yol": "Yirmidördüncü Söz > ÜÇÜNCÜ DAL > Onikinci Asıl"
+ },
+ {
+  "baslik": "DÖRDÜNCÜ DAL",
+  "sayfa": 351,
+  "seviye": 1,
+  "yol": "Yirmidördüncü Söz > DÖRDÜNCÜ DAL"
+ },
+ {
+  "baslik": "BEŞİNCİ DAL",
+  "sayfa": 357,
+  "seviye": 1,
+  "yol": "Yirmidördüncü Söz > BEŞİNCİ DAL"
+ },
+ {
+  "baslik": "Birinci Meyve",
+  "sayfa": 357,
+  "seviye": 2,
+  "yol": "Yirmidördüncü Söz > BEŞİNCİ DAL > Birinci Meyve"
+ },
+ {
+  "baslik": "İkinci Meyve",
+  "sayfa": 360,
+  "seviye": 2,
+  "yol": "Yirmidördüncü Söz > BEŞİNCİ DAL > İkinci Meyve"
+ },
+ {
+  "baslik": "Üçüncü Meyve",
+  "sayfa": 362,
+  "seviye": 2,
+  "yol": "Yirmidördüncü Söz > BEŞİNCİ DAL > Üçüncü Meyve"
+ },
+ {
+  "baslik": "Dördüncü Meyve",
+  "sayfa": 362,
+  "seviye": 2,
+  "yol": "Yirmidördüncü Söz > BEŞİNCİ DAL > Dördüncü Meyve"
+ },
+ {
+  "baslik": "Beşinci Meyve",
+  "sayfa": 363,
+  "seviye": 2,
+  "yol": "Yirmidördüncü Söz > BEŞİNCİ DAL > Beşinci Meyve"
+ },
+ {
+  "baslik": "Yirmibeşinci Söz",
+  "sayfa": 365,
+  "seviye": 0,
+  "yol": "Yirmibeşinci Söz"
+ },
+ {
+  "baslik": "Mu'cizat-ı Kur'aniye Risalesi",
+  "sayfa": 366,
+  "seviye": 1,
+  "yol": "Yirmibeşinci Söz > Mu'cizat-ı Kur'aniye Risalesi"
+ },
+ {
+  "baslik": "Birinci cüz'",
+  "sayfa": 366,
+  "seviye": 2,
+  "yol": "Yirmibeşinci Söz > Mu'cizat-ı Kur'aniye Risalesi > Birinci cüz'"
+ },
+ {
+  "baslik": "İkinci cüz' ve tetimme-i tarif",
+  "sayfa": 367,
+  "seviye": 2,
+  "yol": "Yirmibeşinci Söz > Mu'cizat-ı Kur'aniye Risalesi > İkinci cüz' ve tetimme-i tarif"
+ },
+ {
+  "baslik": "Üçüncü Cüz'",
+  "sayfa": 367,
+  "seviye": 2,
+  "yol": "Yirmibeşinci Söz > Mu'cizat-ı Kur'aniye Risalesi > Üçüncü Cüz'"
+ },
+ {
+  "baslik": "BİRİNCİ ŞU'LE",
+  "sayfa": 368,
+  "seviye": 1,
+  "yol": "Yirmibeşinci Söz > BİRİNCİ ŞU'LE"
+ },
+ {
+  "baslik": "BİRİNCİ ŞUA",
+  "sayfa": 368,
+  "seviye": 2,
+  "yol": "Yirmibeşinci Söz > BİRİNCİ ŞU'LE > BİRİNCİ ŞUA"
+ },
+ {
+  "baslik": "Birinci Suret",
+  "sayfa": 368,
+  "seviye": 3,
+  "yol": "Yirmibeşinci Söz > BİRİNCİ ŞU'LE > BİRİNCİ ŞUA > Birinci Suret"
+ },
+ {
+  "baslik": "İkinci Suret",
+  "sayfa": 370,
+  "seviye": 3,
+  "yol": "Yirmibeşinci Söz > BİRİNCİ ŞU'LE > BİRİNCİ ŞUA > İkinci Suret"
+ },
+ {
+  "baslik": "Birinci Nokta",
+  "sayfa": 370,
+  "seviye": 4,
+  "yol": "Yirmibeşinci Söz > BİRİNCİ ŞU'LE > BİRİNCİ ŞUA > İkinci Suret > Birinci Nokta"
+ },
+ {
+  "baslik": "İkinci Nokta",
+  "sayfa": 372,
+  "seviye": 4,
+  "yol": "Yirmibeşinci Söz > BİRİNCİ ŞU'LE > BİRİNCİ ŞUA > İkinci Suret > İkinci Nokta"
+ },
+ {
+  "baslik": "Üçüncü Nokta",
+  "sayfa": 374,
+  "seviye": 4,
+  "yol": "Yirmibeşinci Söz > BİRİNCİ ŞU'LE > BİRİNCİ ŞUA > İkinci Suret > Üçüncü Nokta"
+ },
+ {
+  "baslik": "Dördüncü Nokta",
+  "sayfa": 378,
+  "seviye": 4,
+  "yol": "Yirmibeşinci Söz > BİRİNCİ ŞU'LE > BİRİNCİ ŞUA > İkinci Suret > Dördüncü Nokta"
+ },
+ {
+  "baslik": "Beşinci Nokta",
+  "sayfa": 380,
+  "seviye": 4,
+  "yol": "Yirmibeşinci Söz > BİRİNCİ ŞU'LE > BİRİNCİ ŞUA > İkinci Suret > Beşinci Nokta"
+ },
+ {
+  "baslik": "İKİNCİ ŞUA",
+  "sayfa": 391,
+  "seviye": 2,
+  "yol": "Yirmibeşinci Söz > BİRİNCİ ŞU'LE > İKİNCİ ŞUA"
+ },
+ {
+  "baslik": "Birinci Lem'a",
+  "sayfa": 391,
+  "seviye": 3,
+  "yol": "Yirmibeşinci Söz > BİRİNCİ ŞU'LE > İKİNCİ ŞUA > Birinci Lem'a"
+ },
+ {
+  "baslik": "İkinci Lem'a",
+  "sayfa": 396,
+  "seviye": 3,
+  "yol": "Yirmibeşinci Söz > BİRİNCİ ŞU'LE > İKİNCİ ŞUA > İkinci Lem'a"
+ },
+ {
+  "baslik": "Üçüncü Lem'a",
+  "sayfa": 396,
+  "seviye": 3,
+  "yol": "Yirmibeşinci Söz > BİRİNCİ ŞU'LE > İKİNCİ ŞUA > Üçüncü Lem'a"
+ },
+ {
+  "baslik": "Dördüncü Lem'a",
+  "sayfa": 396,
+  "seviye": 3,
+  "yol": "Yirmibeşinci Söz > BİRİNCİ ŞU'LE > İKİNCİ ŞUA > Dördüncü Lem'a"
+ },
+ {
+  "baslik": "Beşinci Lem'a",
+  "sayfa": 398,
+  "seviye": 3,
+  "yol": "Yirmibeşinci Söz > BİRİNCİ ŞU'LE > İKİNCİ ŞUA > Beşinci Lem'a"
+ },
+ {
+  "baslik": "Birinci Işık",
+  "sayfa": 398,
+  "seviye": 4,
+  "yol": "Yirmibeşinci Söz > BİRİNCİ ŞU'LE > İKİNCİ ŞUA > Beşinci Lem'a > Birinci Işık"
+ },
+ {
+  "baslik": "İkinci Işık",
+  "sayfa": 398,
+  "seviye": 4,
+  "yol": "Yirmibeşinci Söz > BİRİNCİ ŞU'LE > İKİNCİ ŞUA > Beşinci Lem'a > İkinci Işık"
+ },
+ {
+  "baslik": "Üçüncü Işık",
+  "sayfa": 398,
+  "seviye": 4,
+  "yol": "Yirmibeşinci Söz > BİRİNCİ ŞU'LE > İKİNCİ ŞUA > Beşinci Lem'a > Üçüncü Işık"
+ },
+ {
+  "baslik": "Dördüncü Işık",
+  "sayfa": 401,
+  "seviye": 4,
+  "yol": "Yirmibeşinci Söz > BİRİNCİ ŞU'LE > İKİNCİ ŞUA > Beşinci Lem'a > Dördüncü Işık"
+ },
+ {
+  "baslik": "Beşinci Işık",
+  "sayfa": 403,
+  "seviye": 4,
+  "yol": "Yirmibeşinci Söz > BİRİNCİ ŞU'LE > İKİNCİ ŞUA > Beşinci Lem'a > Beşinci Işık"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ ŞUA",
+  "sayfa": 404,
+  "seviye": 2,
+  "yol": "Yirmibeşinci Söz > BİRİNCİ ŞU'LE > ÜÇÜNCÜ ŞUA"
+ },
+ {
+  "baslik": "Birinci Cilve",
+  "sayfa": 404,
+  "seviye": 3,
+  "yol": "Yirmibeşinci Söz > BİRİNCİ ŞU'LE > ÜÇÜNCÜ ŞUA > Birinci Cilve"
+ },
+ {
+  "baslik": "Birinci Şavk",
+  "sayfa": 404,
+  "seviye": 4,
+  "yol": "Yirmibeşinci Söz > BİRİNCİ ŞU'LE > ÜÇÜNCÜ ŞUA > Birinci Cilve > Birinci Şavk"
+ },
+ {
+  "baslik": "İkinci Şavk",
+  "sayfa": 405,
+  "seviye": 4,
+  "yol": "Yirmibeşinci Söz > BİRİNCİ ŞU'LE > ÜÇÜNCÜ ŞUA > Birinci Cilve > İkinci Şavk"
+ },
+ {
+  "baslik": "Üçüncü Şavk",
+  "sayfa": 406,
+  "seviye": 4,
+  "yol": "Yirmibeşinci Söz > BİRİNCİ ŞU'LE > ÜÇÜNCÜ ŞUA > Birinci Cilve > Üçüncü Şavk"
+ },
+ {
+  "baslik": "İkinci Cilve",
+  "sayfa": 407,
+  "seviye": 3,
+  "yol": "Yirmibeşinci Söz > BİRİNCİ ŞU'LE > ÜÇÜNCÜ ŞUA > İkinci Cilve"
+ },
+ {
+  "baslik": "Üçüncü Cilve",
+  "sayfa": 412,
+  "seviye": 3,
+  "yol": "Yirmibeşinci Söz > BİRİNCİ ŞU'LE > ÜÇÜNCÜ ŞUA > Üçüncü Cilve"
+ },
+ {
+  "baslik": "İKİNCİ ŞU'LE",
+  "sayfa": 413,
+  "seviye": 1,
+  "yol": "Yirmibeşinci Söz > İKİNCİ ŞU'LE"
+ },
+ {
+  "baslik": "Birinci Nur",
+  "sayfa": 413,
+  "seviye": 2,
+  "yol": "Yirmibeşinci Söz > İKİNCİ ŞU'LE > Birinci Nur"
+ },
+ {
+  "baslik": "İkinci Nuru",
+  "sayfa": 415,
+  "seviye": 2,
+  "yol": "Yirmibeşinci Söz > İKİNCİ ŞU'LE > İkinci Nuru"
+ },
+ {
+  "baslik": "Birinci Meziyet-i Cezalet",
+  "sayfa": 415,
+  "seviye": 3,
+  "yol": "Yirmibeşinci Söz > İKİNCİ ŞU'LE > İkinci Nuru > Birinci Meziyet-i Cezalet"
+ },
+ {
+  "baslik": "İkinci Nükte-i Belâgat",
+  "sayfa": 416,
+  "seviye": 3,
+  "yol": "Yirmibeşinci Söz > İKİNCİ ŞU'LE > İkinci Nuru > İkinci Nükte-i Belâgat"
+ },
+ {
+  "baslik": "İkincinin misallerinden",
+  "sayfa": 417,
+  "seviye": 3,
+  "yol": "Yirmibeşinci Söz > İKİNCİ ŞU'LE > İkinci Nuru > İkincinin misallerinden"
+ },
+ {
+  "baslik": "Üçüncü Meziyet-i Cezalet",
+  "sayfa": 418,
+  "seviye": 3,
+  "yol": "Yirmibeşinci Söz > İKİNCİ ŞU'LE > İkinci Nuru > Üçüncü Meziyet-i Cezalet"
+ },
+ {
+  "baslik": "Dördüncü Nükte-i Belâgat",
+  "sayfa": 419,
+  "seviye": 3,
+  "yol": "Yirmibeşinci Söz > İKİNCİ ŞU'LE > İkinci Nuru > Dördüncü Nükte-i Belâgat"
+ },
+ {
+  "baslik": "Beşinci Meziyet-i Cezalet",
+  "sayfa": 420,
+  "seviye": 3,
+  "yol": "Yirmibeşinci Söz > İKİNCİ ŞU'LE > İkinci Nuru > Beşinci Meziyet-i Cezalet"
+ },
+ {
+  "baslik": "Altıncı Nükte-i Belâgat",
+  "sayfa": 421,
+  "seviye": 3,
+  "yol": "Yirmibeşinci Söz > İKİNCİ ŞU'LE > İkinci Nuru > Altıncı Nükte-i Belâgat"
+ },
+ {
+  "baslik": "Yedinci Sırr-ı Belâgat",
+  "sayfa": 422,
+  "seviye": 3,
+  "yol": "Yirmibeşinci Söz > İKİNCİ ŞU'LE > İkinci Nuru > Yedinci Sırr-ı Belâgat"
+ },
+ {
+  "baslik": "Sekizinci Meziyet-i Cezalet",
+  "sayfa": 424,
+  "seviye": 3,
+  "yol": "Yirmibeşinci Söz > İKİNCİ ŞU'LE > İkinci Nuru > Sekizinci Meziyet-i Cezalet"
+ },
+ {
+  "baslik": "Dokuzuncu Nükte-i Belâgat",
+  "sayfa": 427,
+  "seviye": 3,
+  "yol": "Yirmibeşinci Söz > İKİNCİ ŞU'LE > İkinci Nuru > Dokuzuncu Nükte-i Belâgat"
+ },
+ {
+  "baslik": "Onuncu Nükte-i Belâgat",
+  "sayfa": 429,
+  "seviye": 3,
+  "yol": "Yirmibeşinci Söz > İKİNCİ ŞU'LE > İkinci Nuru > Onuncu Nükte-i Belâgat"
+ },
+ {
+  "baslik": "İkinci Şu'lenin Üçüncü Nuru şudur ki",
+  "sayfa": 430,
+  "seviye": 2,
+  "yol": "Yirmibeşinci Söz > İKİNCİ ŞU'LE > İkinci Şu'lenin Üçüncü Nuru şudur ki"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ ŞU'LE",
+  "sayfa": 434,
+  "seviye": 1,
+  "yol": "Yirmibeşinci Söz > ÜÇÜNCÜ ŞU'LE"
+ },
+ {
+  "baslik": "BİRİNCİ ZİYA",
+  "sayfa": 434,
+  "seviye": 2,
+  "yol": "Yirmibeşinci Söz > ÜÇÜNCÜ ŞU'LE > BİRİNCİ ZİYA"
+ },
+ {
+  "baslik": "İKİNCİ ZİYA",
+  "sayfa": 436,
+  "seviye": 2,
+  "yol": "Yirmibeşinci Söz > ÜÇÜNCÜ ŞU'LE > İKİNCİ ZİYA"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ ZİYA",
+  "sayfa": 438,
+  "seviye": 2,
+  "yol": "Yirmibeşinci Söz > ÜÇÜNCÜ ŞU'LE > ÜÇÜNCÜ ZİYA"
+ },
+ {
+  "baslik": "Hâtime",
+  "sayfa": 443,
+  "seviye": 2,
+  "yol": "Yirmibeşinci Söz > ÜÇÜNCÜ ŞU'LE > Hâtime"
+ },
+ {
+  "baslik": "BİRİNCİ ZEYL",
+  "sayfa": 445,
+  "seviye": 1,
+  "yol": "Yirmibeşinci Söz > BİRİNCİ ZEYL"
+ },
+ {
+  "baslik": "Birinci Nokta",
+  "sayfa": 445,
+  "seviye": 2,
+  "yol": "Yirmibeşinci Söz > BİRİNCİ ZEYL > Birinci Nokta"
+ },
+ {
+  "baslik": "İkinci Nokta",
+  "sayfa": 445,
+  "seviye": 2,
+  "yol": "Yirmibeşinci Söz > BİRİNCİ ZEYL > İkinci Nokta"
+ },
+ {
+  "baslik": "Üçüncü Nokta",
+  "sayfa": 446,
+  "seviye": 2,
+  "yol": "Yirmibeşinci Söz > BİRİNCİ ZEYL > Üçüncü Nokta"
+ },
+ {
+  "baslik": "Dördüncü Nokta",
+  "sayfa": 447,
+  "seviye": 2,
+  "yol": "Yirmibeşinci Söz > BİRİNCİ ZEYL > Dördüncü Nokta"
+ },
+ {
+  "baslik": "Beşinci Nokta",
+  "sayfa": 447,
+  "seviye": 2,
+  "yol": "Yirmibeşinci Söz > BİRİNCİ ZEYL > Beşinci Nokta"
+ },
+ {
+  "baslik": "Altıncı Nokta",
+  "sayfa": 448,
+  "seviye": 2,
+  "yol": "Yirmibeşinci Söz > BİRİNCİ ZEYL > Altıncı Nokta"
+ },
+ {
+  "baslik": "Emirdağı Çiçeği",
+  "sayfa": 451,
+  "seviye": 1,
+  "yol": "Yirmibeşinci Söz > Emirdağı Çiçeği"
+ },
+ {
+  "baslik": "Bu Onuncu Mes'eleye bir hâtime olarak iki haşiyedir",
+  "sayfa": 461,
+  "seviye": 2,
+  "yol": "Yirmibeşinci Söz > Emirdağı Çiçeği > Bu Onuncu Mes'eleye bir hâtime olarak iki haşiyedir"
+ },
+ {
+  "baslik": "Birincisi",
+  "sayfa": 461,
+  "seviye": 3,
+  "yol": "Yirmibeşinci Söz > Emirdağı Çiçeği > Bu Onuncu Mes'eleye bir hâtime olarak iki haşiyedir > Birincisi"
+ },
+ {
+  "baslik": "İkinci Haşiye",
+  "sayfa": 461,
+  "seviye": 3,
+  "yol": "Yirmibeşinci Söz > Emirdağı Çiçeği > Bu Onuncu Mes'eleye bir hâtime olarak iki haşiyedir > İkinci Haşiye"
+ },
+ {
+  "baslik": "Yirmialtıncı Söz",
+  "sayfa": 463,
+  "seviye": 0,
+  "yol": "Yirmialtıncı Söz"
+ },
+ {
+  "baslik": "Kader Risalesi",
+  "sayfa": 463,
+  "seviye": 1,
+  "yol": "Yirmialtıncı Söz > Kader Risalesi"
+ },
+ {
+  "baslik": "BİRİNCİ MEBHAS",
+  "sayfa": 463,
+  "seviye": 2,
+  "yol": "Yirmialtıncı Söz > Kader Risalesi > BİRİNCİ MEBHAS"
+ },
+ {
+  "baslik": "İKİNCİ MEBHAS",
+  "sayfa": 466,
+  "seviye": 2,
+  "yol": "Yirmialtıncı Söz > Kader Risalesi > İKİNCİ MEBHAS"
+ },
+ {
+  "baslik": "Birincisi",
+  "sayfa": 466,
+  "seviye": 3,
+  "yol": "Yirmialtıncı Söz > Kader Risalesi > İKİNCİ MEBHAS > Birincisi"
+ },
+ {
+  "baslik": "İkincisi",
+  "sayfa": 466,
+  "seviye": 3,
+  "yol": "Yirmialtıncı Söz > Kader Risalesi > İKİNCİ MEBHAS > İkincisi"
+ },
+ {
+  "baslik": "Üçüncüsü",
+  "sayfa": 466,
+  "seviye": 3,
+  "yol": "Yirmialtıncı Söz > Kader Risalesi > İKİNCİ MEBHAS > Üçüncüsü"
+ },
+ {
+  "baslik": "Dördüncüsü",
+  "sayfa": 466,
+  "seviye": 3,
+  "yol": "Yirmialtıncı Söz > Kader Risalesi > İKİNCİ MEBHAS > Dördüncüsü"
+ },
+ {
+  "baslik": "Beşincisi",
+  "sayfa": 467,
+  "seviye": 3,
+  "yol": "Yirmialtıncı Söz > Kader Risalesi > İKİNCİ MEBHAS > Beşincisi"
+ },
+ {
+  "baslik": "Altıncısı",
+  "sayfa": 467,
+  "seviye": 3,
+  "yol": "Yirmialtıncı Söz > Kader Risalesi > İKİNCİ MEBHAS > Altıncısı"
+ },
+ {
+  "baslik": "Yedincisi",
+  "sayfa": 468,
+  "seviye": 3,
+  "yol": "Yirmialtıncı Söz > Kader Risalesi > İKİNCİ MEBHAS > Yedincisi"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ MEBHAS",
+  "sayfa": 468,
+  "seviye": 2,
+  "yol": "Yirmialtıncı Söz > Kader Risalesi > ÜÇÜNCÜ MEBHAS"
+ },
+ {
+  "baslik": "Mukaddeme",
+  "sayfa": 469,
+  "seviye": 3,
+  "yol": "Yirmialtıncı Söz > Kader Risalesi > ÜÇÜNCÜ MEBHAS > Mukaddeme"
+ },
+ {
+  "baslik": "Netice-i meram",
+  "sayfa": 470,
+  "seviye": 3,
+  "yol": "Yirmialtıncı Söz > Kader Risalesi > ÜÇÜNCÜ MEBHAS > Netice-i meram"
+ },
+ {
+  "baslik": "DÖRDÜNCÜ MEBHAS",
+  "sayfa": 472,
+  "seviye": 2,
+  "yol": "Yirmialtıncı Söz > Kader Risalesi > DÖRDÜNCÜ MEBHAS"
+ },
+ {
+  "baslik": "Hâtime",
+  "sayfa": 473,
+  "seviye": 2,
+  "yol": "Yirmialtıncı Söz > Kader Risalesi > Hâtime"
+ },
+ {
+  "baslik": "Zeyl",
+  "sayfa": 476,
+  "seviye": 1,
+  "yol": "Yirmialtıncı Söz > Zeyl"
+ },
+ {
+  "baslik": "Birinci Hatvede",
+  "sayfa": 477,
+  "seviye": 2,
+  "yol": "Yirmialtıncı Söz > Zeyl > Birinci Hatvede"
+ },
+ {
+  "baslik": "İkinci Hatvede",
+  "sayfa": 477,
+  "seviye": 2,
+  "yol": "Yirmialtıncı Söz > Zeyl > İkinci Hatvede"
+ },
+ {
+  "baslik": "Üçüncü Hatvede",
+  "sayfa": 477,
+  "seviye": 2,
+  "yol": "Yirmialtıncı Söz > Zeyl > Üçüncü Hatvede"
+ },
+ {
+  "baslik": "Dördüncü Hatvede",
+  "sayfa": 478,
+  "seviye": 2,
+  "yol": "Yirmialtıncı Söz > Zeyl > Dördüncü Hatvede"
+ },
+ {
+  "baslik": "Hâtime",
+  "sayfa": 479,
+  "seviye": 1,
+  "yol": "Yirmialtıncı Söz > Hâtime"
+ },
+ {
+  "baslik": "Yirmiyedinci Söz",
+  "sayfa": 480,
+  "seviye": 0,
+  "yol": "Yirmiyedinci Söz"
+ },
+ {
+  "baslik": "Birincisi",
+  "sayfa": 480,
+  "seviye": 1,
+  "yol": "Yirmiyedinci Söz > Birincisi"
+ },
+ {
+  "baslik": "İkincisi",
+  "sayfa": 480,
+  "seviye": 1,
+  "yol": "Yirmiyedinci Söz > İkincisi"
+ },
+ {
+  "baslik": "Üçüncüsü",
+  "sayfa": 481,
+  "seviye": 1,
+  "yol": "Yirmiyedinci Söz > Üçüncüsü"
+ },
+ {
+  "baslik": "Dördüncüsü",
+  "sayfa": 482,
+  "seviye": 1,
+  "yol": "Yirmiyedinci Söz > Dördüncüsü"
+ },
+ {
+  "baslik": "Beşincisi",
+  "sayfa": 482,
+  "seviye": 1,
+  "yol": "Yirmiyedinci Söz > Beşincisi"
+ },
+ {
+  "baslik": "Altıncısı",
+  "sayfa": 484,
+  "seviye": 1,
+  "yol": "Yirmiyedinci Söz > Altıncısı"
+ },
+ {
+  "baslik": "Hâtime",
+  "sayfa": 485,
+  "seviye": 1,
+  "yol": "Yirmiyedinci Söz > Hâtime"
+ },
+ {
+  "baslik": "Yirmiyedinci Söz'ün Zeyli",
+  "sayfa": 488,
+  "seviye": 1,
+  "yol": "Yirmiyedinci Söz > Yirmiyedinci Söz'ün Zeyli"
+ },
+ {
+  "baslik": "Birinci Hikmet",
+  "sayfa": 489,
+  "seviye": 2,
+  "yol": "Yirmiyedinci Söz > Yirmiyedinci Söz'ün Zeyli > Birinci Hikmet"
+ },
+ {
+  "baslik": "İkinci Sebeb",
+  "sayfa": 489,
+  "seviye": 2,
+  "yol": "Yirmiyedinci Söz > Yirmiyedinci Söz'ün Zeyli > İkinci Sebeb"
+ },
+ {
+  "baslik": "Üçüncü Sebeb",
+  "sayfa": 491,
+  "seviye": 2,
+  "yol": "Yirmiyedinci Söz > Yirmiyedinci Söz'ün Zeyli > Üçüncü Sebeb"
+ },
+ {
+  "baslik": "Birinci Vecih",
+  "sayfa": 491,
+  "seviye": 3,
+  "yol": "Yirmiyedinci Söz > Yirmiyedinci Söz'ün Zeyli > Üçüncü Sebeb > Birinci Vecih"
+ },
+ {
+  "baslik": "İkinci Vecih",
+  "sayfa": 492,
+  "seviye": 3,
+  "yol": "Yirmiyedinci Söz > Yirmiyedinci Söz'ün Zeyli > Üçüncü Sebeb > İkinci Vecih"
+ },
+ {
+  "baslik": "Üçüncü Vecih",
+  "sayfa": 493,
+  "seviye": 3,
+  "yol": "Yirmiyedinci Söz > Yirmiyedinci Söz'ün Zeyli > Üçüncü Sebeb > Üçüncü Vecih"
+ },
+ {
+  "baslik": "Sual",
+  "sayfa": 494,
+  "seviye": 4,
+  "yol": "Yirmiyedinci Söz > Yirmiyedinci Söz'ün Zeyli > Üçüncü Sebeb > Üçüncü Vecih > Sual"
+ },
+ {
+  "baslik": "İkinci Sual",
+  "sayfa": 494,
+  "seviye": 4,
+  "yol": "Yirmiyedinci Söz > Yirmiyedinci Söz'ün Zeyli > Üçüncü Sebeb > Üçüncü Vecih > İkinci Sual"
+ },
+ {
+  "baslik": "Üçüncü Sual",
+  "sayfa": 495,
+  "seviye": 4,
+  "yol": "Yirmiyedinci Söz > Yirmiyedinci Söz'ün Zeyli > Üçüncü Sebeb > Üçüncü Vecih > Üçüncü Sual"
+ },
+ {
+  "baslik": "Dördüncü Sual",
+  "sayfa": 495,
+  "seviye": 4,
+  "yol": "Yirmiyedinci Söz > Yirmiyedinci Söz'ün Zeyli > Üçüncü Sebeb > Üçüncü Vecih > Dördüncü Sual"
+ },
+ {
+  "baslik": "Yirmisekizinci Söz",
+  "sayfa": 497,
+  "seviye": 0,
+  "yol": "Yirmisekizinci Söz"
+ },
+ {
+  "baslik": "Sual",
+  "sayfa": 498,
+  "seviye": 1,
+  "yol": "Yirmisekizinci Söz > Sual"
+ },
+ {
+  "baslik": "Sual",
+  "sayfa": 498,
+  "seviye": 1,
+  "yol": "Yirmisekizinci Söz > Sual"
+ },
+ {
+  "baslik": "Sual",
+  "sayfa": 499,
+  "seviye": 1,
+  "yol": "Yirmisekizinci Söz > Sual"
+ },
+ {
+  "baslik": "Sual",
+  "sayfa": 500,
+  "seviye": 1,
+  "yol": "Yirmisekizinci Söz > Sual"
+ },
+ {
+  "baslik": "Sual",
+  "sayfa": 501,
+  "seviye": 1,
+  "yol": "Yirmisekizinci Söz > Sual"
+ },
+ {
+  "baslik": "Sual",
+  "sayfa": 502,
+  "seviye": 1,
+  "yol": "Yirmisekizinci Söz > Sual"
+ },
+ {
+  "baslik": "Cennet Sözüne Küçük Bir Zeyl",
+  "sayfa": 503,
+  "seviye": 1,
+  "yol": "Yirmisekizinci Söz > Cennet Sözüne Küçük Bir Zeyl"
+ },
+ {
+  "baslik": "Yirmidokuzuncu Söz",
+  "sayfa": 504,
+  "seviye": 0,
+  "yol": "Yirmidokuzuncu Söz"
+ },
+ {
+  "baslik": "Mukaddime",
+  "sayfa": 504,
+  "seviye": 1,
+  "yol": "Yirmidokuzuncu Söz > Mukaddime"
+ },
+ {
+  "baslik": "Birinci Maksad",
+  "sayfa": 506,
+  "seviye": 1,
+  "yol": "Yirmidokuzuncu Söz > Birinci Maksad"
+ },
+ {
+  "baslik": "Birinci Esas",
+  "sayfa": 506,
+  "seviye": 2,
+  "yol": "Yirmidokuzuncu Söz > Birinci Maksad > Birinci Esas"
+ },
+ {
+  "baslik": "İkinci Esas",
+  "sayfa": 509,
+  "seviye": 2,
+  "yol": "Yirmidokuzuncu Söz > Birinci Maksad > İkinci Esas"
+ },
+ {
+  "baslik": "Üçüncü Esas",
+  "sayfa": 511,
+  "seviye": 2,
+  "yol": "Yirmidokuzuncu Söz > Birinci Maksad > Üçüncü Esas"
+ },
+ {
+  "baslik": "Dördüncü Esas",
+  "sayfa": 512,
+  "seviye": 2,
+  "yol": "Yirmidokuzuncu Söz > Birinci Maksad > Dördüncü Esas"
+ },
+ {
+  "baslik": "İkinci Maksad",
+  "sayfa": 515,
+  "seviye": 1,
+  "yol": "Yirmidokuzuncu Söz > İkinci Maksad"
+ },
+ {
+  "baslik": "Mukaddime",
+  "sayfa": 515,
+  "seviye": 2,
+  "yol": "Yirmidokuzuncu Söz > İkinci Maksad > Mukaddime"
+ },
+ {
+  "baslik": "Birinci Esas",
+  "sayfa": 515,
+  "seviye": 2,
+  "yol": "Yirmidokuzuncu Söz > İkinci Maksad > Birinci Esas"
+ },
+ {
+  "baslik": "Mukaddime",
+  "sayfa": 516,
+  "seviye": 3,
+  "yol": "Yirmidokuzuncu Söz > İkinci Maksad > Birinci Esas > Mukaddime"
+ },
+ {
+  "baslik": "BİRİNCİ MENBA'",
+  "sayfa": 516,
+  "seviye": 3,
+  "yol": "Yirmidokuzuncu Söz > İkinci Maksad > Birinci Esas > BİRİNCİ MENBA'"
+ },
+ {
+  "baslik": "İKİNCİ MENBA'",
+  "sayfa": 517,
+  "seviye": 3,
+  "yol": "Yirmidokuzuncu Söz > İkinci Maksad > Birinci Esas > İKİNCİ MENBA'"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ MENBA'",
+  "sayfa": 517,
+  "seviye": 3,
+  "yol": "Yirmidokuzuncu Söz > İkinci Maksad > Birinci Esas > ÜÇÜNCÜ MENBA'"
+ },
+ {
+  "baslik": "DÖRDÜNCÜ MENBA'",
+  "sayfa": 518,
+  "seviye": 3,
+  "yol": "Yirmidokuzuncu Söz > İkinci Maksad > Birinci Esas > DÖRDÜNCÜ MENBA'"
+ },
+ {
+  "baslik": "İkinci Esas",
+  "sayfa": 518,
+  "seviye": 2,
+  "yol": "Yirmidokuzuncu Söz > İkinci Maksad > İkinci Esas"
+ },
+ {
+  "baslik": "BİRİNCİ MEDAR",
+  "sayfa": 519,
+  "seviye": 3,
+  "yol": "Yirmidokuzuncu Söz > İkinci Maksad > İkinci Esas > BİRİNCİ MEDAR"
+ },
+ {
+  "baslik": "İKİNCİ MEDAR",
+  "sayfa": 519,
+  "seviye": 3,
+  "yol": "Yirmidokuzuncu Söz > İkinci Maksad > İkinci Esas > İKİNCİ MEDAR"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ MEDAR",
+  "sayfa": 519,
+  "seviye": 3,
+  "yol": "Yirmidokuzuncu Söz > İkinci Maksad > İkinci Esas > ÜÇÜNCÜ MEDAR"
+ },
+ {
+  "baslik": "DÖRDÜNCÜ MEDAR",
+  "sayfa": 520,
+  "seviye": 3,
+  "yol": "Yirmidokuzuncu Söz > İkinci Maksad > İkinci Esas > DÖRDÜNCÜ MEDAR"
+ },
+ {
+  "baslik": "BEŞİNCİ MEDAR",
+  "sayfa": 521,
+  "seviye": 3,
+  "yol": "Yirmidokuzuncu Söz > İkinci Maksad > İkinci Esas > BEŞİNCİ MEDAR"
+ },
+ {
+  "baslik": "ALTINCI MEDAR",
+  "sayfa": 521,
+  "seviye": 3,
+  "yol": "Yirmidokuzuncu Söz > İkinci Maksad > İkinci Esas > ALTINCI MEDAR"
+ },
+ {
+  "baslik": "YEDİNCİ MEDAR",
+  "sayfa": 521,
+  "seviye": 3,
+  "yol": "Yirmidokuzuncu Söz > İkinci Maksad > İkinci Esas > YEDİNCİ MEDAR"
+ },
+ {
+  "baslik": "SEKİZİNCİ MEDAR",
+  "sayfa": 522,
+  "seviye": 3,
+  "yol": "Yirmidokuzuncu Söz > İkinci Maksad > İkinci Esas > SEKİZİNCİ MEDAR"
+ },
+ {
+  "baslik": "DOKUZUNCU MEDAR",
+  "sayfa": 522,
+  "seviye": 3,
+  "yol": "Yirmidokuzuncu Söz > İkinci Maksad > İkinci Esas > DOKUZUNCU MEDAR"
+ },
+ {
+  "baslik": "ONUNCU MEDAR",
+  "sayfa": 522,
+  "seviye": 3,
+  "yol": "Yirmidokuzuncu Söz > İkinci Maksad > İkinci Esas > ONUNCU MEDAR"
+ },
+ {
+  "baslik": "Üçüncü Esas",
+  "sayfa": 525,
+  "seviye": 2,
+  "yol": "Yirmidokuzuncu Söz > İkinci Maksad > Üçüncü Esas"
+ },
+ {
+  "baslik": "Birinci Mes'ele",
+  "sayfa": 526,
+  "seviye": 3,
+  "yol": "Yirmidokuzuncu Söz > İkinci Maksad > Üçüncü Esas > Birinci Mes'ele"
+ },
+ {
+  "baslik": "İkinci Mes'ele ki;",
+  "sayfa": 527,
+  "seviye": 3,
+  "yol": "Yirmidokuzuncu Söz > İkinci Maksad > Üçüncü Esas > İkinci Mes'ele ki;"
+ },
+ {
+  "baslik": "Üçüncü Mes'ele ki;",
+  "sayfa": 527,
+  "seviye": 3,
+  "yol": "Yirmidokuzuncu Söz > İkinci Maksad > Üçüncü Esas > Üçüncü Mes'ele ki;"
+ },
+ {
+  "baslik": "Birinci Temsil",
+  "sayfa": 527,
+  "seviye": 4,
+  "yol": "Yirmidokuzuncu Söz > İkinci Maksad > Üçüncü Esas > Üçüncü Mes'ele ki; > Birinci Temsil"
+ },
+ {
+  "baslik": "İkinci Temsil",
+  "sayfa": 527,
+  "seviye": 4,
+  "yol": "Yirmidokuzuncu Söz > İkinci Maksad > Üçüncü Esas > Üçüncü Mes'ele ki; > İkinci Temsil"
+ },
+ {
+  "baslik": "Üçüncü Temsil",
+  "sayfa": 528,
+  "seviye": 4,
+  "yol": "Yirmidokuzuncu Söz > İkinci Maksad > Üçüncü Esas > Üçüncü Mes'ele ki; > Üçüncü Temsil"
+ },
+ {
+  "baslik": "Dördüncü Temsil",
+  "sayfa": 528,
+  "seviye": 4,
+  "yol": "Yirmidokuzuncu Söz > İkinci Maksad > Üçüncü Esas > Üçüncü Mes'ele ki; > Dördüncü Temsil"
+ },
+ {
+  "baslik": "Beşinci Temsil",
+  "sayfa": 528,
+  "seviye": 4,
+  "yol": "Yirmidokuzuncu Söz > İkinci Maksad > Üçüncü Esas > Üçüncü Mes'ele ki; > Beşinci Temsil"
+ },
+ {
+  "baslik": "Altıncı Temsil",
+  "sayfa": 528,
+  "seviye": 4,
+  "yol": "Yirmidokuzuncu Söz > İkinci Maksad > Üçüncü Esas > Üçüncü Mes'ele ki; > Altıncı Temsil"
+ },
+ {
+  "baslik": "Dördüncü Esas",
+  "sayfa": 529,
+  "seviye": 2,
+  "yol": "Yirmidokuzuncu Söz > İkinci Maksad > Dördüncü Esas"
+ },
+ {
+  "baslik": "Birinci Mes'ele",
+  "sayfa": 529,
+  "seviye": 3,
+  "yol": "Yirmidokuzuncu Söz > İkinci Maksad > Dördüncü Esas > Birinci Mes'ele"
+ },
+ {
+  "baslik": "İkinci Mes'ele",
+  "sayfa": 531,
+  "seviye": 3,
+  "yol": "Yirmidokuzuncu Söz > İkinci Maksad > Dördüncü Esas > İkinci Mes'ele"
+ },
+ {
+  "baslik": "Üçüncü Mes'ele",
+  "sayfa": 531,
+  "seviye": 3,
+  "yol": "Yirmidokuzuncu Söz > İkinci Maksad > Dördüncü Esas > Üçüncü Mes'ele"
+ },
+ {
+  "baslik": "Dördüncü Mes'ele",
+  "sayfa": 533,
+  "seviye": 3,
+  "yol": "Yirmidokuzuncu Söz > İkinci Maksad > Dördüncü Esas > Dördüncü Mes'ele"
+ },
+ {
+  "baslik": "Otuzuncu Söz",
+  "sayfa": 535,
+  "seviye": 0,
+  "yol": "Otuzuncu Söz"
+ },
+ {
+  "baslik": "Birinci Maksad",
+  "sayfa": 535,
+  "seviye": 1,
+  "yol": "Otuzuncu Söz > Birinci Maksad"
+ },
+ {
+  "baslik": "İkinci Maksad",
+  "sayfa": 547,
+  "seviye": 1,
+  "yol": "Otuzuncu Söz > İkinci Maksad"
+ },
+ {
+  "baslik": "Mukaddime",
+  "sayfa": 547,
+  "seviye": 2,
+  "yol": "Otuzuncu Söz > İkinci Maksad > Mukaddime"
+ },
+ {
+  "baslik": "BİRİNCİ NOKTA",
+  "sayfa": 549,
+  "seviye": 2,
+  "yol": "Otuzuncu Söz > İkinci Maksad > BİRİNCİ NOKTA"
+ },
+ {
+  "baslik": "Birinci Mebhas",
+  "sayfa": 549,
+  "seviye": 3,
+  "yol": "Otuzuncu Söz > İkinci Maksad > BİRİNCİ NOKTA > Birinci Mebhas"
+ },
+ {
+  "baslik": "İkinci Mebhas",
+  "sayfa": 550,
+  "seviye": 3,
+  "yol": "Otuzuncu Söz > İkinci Maksad > BİRİNCİ NOKTA > İkinci Mebhas"
+ },
+ {
+  "baslik": "Birincisi",
+  "sayfa": 551,
+  "seviye": 4,
+  "yol": "Otuzuncu Söz > İkinci Maksad > BİRİNCİ NOKTA > İkinci Mebhas > Birincisi"
+ },
+ {
+  "baslik": "İkincisi",
+  "sayfa": 551,
+  "seviye": 4,
+  "yol": "Otuzuncu Söz > İkinci Maksad > BİRİNCİ NOKTA > İkinci Mebhas > İkincisi"
+ },
+ {
+  "baslik": "Üçüncüsü",
+  "sayfa": 551,
+  "seviye": 4,
+  "yol": "Otuzuncu Söz > İkinci Maksad > BİRİNCİ NOKTA > İkinci Mebhas > Üçüncüsü"
+ },
+ {
+  "baslik": "Dördüncüsü",
+  "sayfa": 552,
+  "seviye": 4,
+  "yol": "Otuzuncu Söz > İkinci Maksad > BİRİNCİ NOKTA > İkinci Mebhas > Dördüncüsü"
+ },
+ {
+  "baslik": "Beşincisi",
+  "sayfa": 552,
+  "seviye": 4,
+  "yol": "Otuzuncu Söz > İkinci Maksad > BİRİNCİ NOKTA > İkinci Mebhas > Beşincisi"
+ },
+ {
+  "baslik": "İKİNCİ NOKTA",
+  "sayfa": 553,
+  "seviye": 2,
+  "yol": "Otuzuncu Söz > İkinci Maksad > İKİNCİ NOKTA"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ NOKTA",
+  "sayfa": 554,
+  "seviye": 2,
+  "yol": "Otuzuncu Söz > İkinci Maksad > ÜÇÜNCÜ NOKTA"
+ },
+ {
+  "baslik": "Otuzbirinci Söz",
+  "sayfa": 559,
+  "seviye": 0,
+  "yol": "Otuzbirinci Söz"
+ },
+ {
+  "baslik": "BİRİNCİ ESAS",
+  "sayfa": 561,
+  "seviye": 1,
+  "yol": "Otuzbirinci Söz > BİRİNCİ ESAS"
+ },
+ {
+  "baslik": "Birinci Temsil",
+  "sayfa": 561,
+  "seviye": 2,
+  "yol": "Otuzbirinci Söz > BİRİNCİ ESAS > Birinci Temsil"
+ },
+ {
+  "baslik": "İkinci Temsil",
+  "sayfa": 561,
+  "seviye": 2,
+  "yol": "Otuzbirinci Söz > BİRİNCİ ESAS > İkinci Temsil"
+ },
+ {
+  "baslik": "İKİNCİ ESAS",
+  "sayfa": 563,
+  "seviye": 1,
+  "yol": "Otuzbirinci Söz > İKİNCİ ESAS"
+ },
+ {
+  "baslik": "Birincisi",
+  "sayfa": 563,
+  "seviye": 2,
+  "yol": "Otuzbirinci Söz > İKİNCİ ESAS > Birincisi"
+ },
+ {
+  "baslik": "İkinci Temsil",
+  "sayfa": 565,
+  "seviye": 2,
+  "yol": "Otuzbirinci Söz > İKİNCİ ESAS > İkinci Temsil"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ ESAS",
+  "sayfa": 572,
+  "seviye": 1,
+  "yol": "Otuzbirinci Söz > ÜÇÜNCÜ ESAS"
+ },
+ {
+  "baslik": "Birinci temsil",
+  "sayfa": 573,
+  "seviye": 2,
+  "yol": "Otuzbirinci Söz > ÜÇÜNCÜ ESAS > Birinci temsil"
+ },
+ {
+  "baslik": "İkinci Temsil",
+  "sayfa": 574,
+  "seviye": 2,
+  "yol": "Otuzbirinci Söz > ÜÇÜNCÜ ESAS > İkinci Temsil"
+ },
+ {
+  "baslik": "Birinci müşkiliniz",
+  "sayfa": 576,
+  "seviye": 2,
+  "yol": "Otuzbirinci Söz > ÜÇÜNCÜ ESAS > Birinci müşkiliniz"
+ },
+ {
+  "baslik": "İkinci Müşkil",
+  "sayfa": 579,
+  "seviye": 2,
+  "yol": "Otuzbirinci Söz > ÜÇÜNCÜ ESAS > İkinci Müşkil"
+ },
+ {
+  "baslik": "Üçüncü Müşkilin",
+  "sayfa": 580,
+  "seviye": 2,
+  "yol": "Otuzbirinci Söz > ÜÇÜNCÜ ESAS > Üçüncü Müşkilin"
+ },
+ {
+  "baslik": "DÖRDÜNCÜ ESAS",
+  "sayfa": 581,
+  "seviye": 1,
+  "yol": "Otuzbirinci Söz > DÖRDÜNCÜ ESAS"
+ },
+ {
+  "baslik": "Birinci Meyve",
+  "sayfa": 581,
+  "seviye": 2,
+  "yol": "Otuzbirinci Söz > DÖRDÜNCÜ ESAS > Birinci Meyve"
+ },
+ {
+  "baslik": "İkinci Meyve",
+  "sayfa": 581,
+  "seviye": 2,
+  "yol": "Otuzbirinci Söz > DÖRDÜNCÜ ESAS > İkinci Meyve"
+ },
+ {
+  "baslik": "Üçüncü Meyve",
+  "sayfa": 582,
+  "seviye": 2,
+  "yol": "Otuzbirinci Söz > DÖRDÜNCÜ ESAS > Üçüncü Meyve"
+ },
+ {
+  "baslik": "Dördüncü Meyve",
+  "sayfa": 583,
+  "seviye": 2,
+  "yol": "Otuzbirinci Söz > DÖRDÜNCÜ ESAS > Dördüncü Meyve"
+ },
+ {
+  "baslik": "Beşinci Meyve",
+  "sayfa": 583,
+  "seviye": 2,
+  "yol": "Otuzbirinci Söz > DÖRDÜNCÜ ESAS > Beşinci Meyve"
+ },
+ {
+  "baslik": "ONDOKUZUNCU VE OTUZBİRİNCİ SÖZLER'İN ZEYLİ",
+  "sayfa": 586,
+  "seviye": 1,
+  "yol": "Otuzbirinci Söz > ONDOKUZUNCU VE OTUZBİRİNCİ SÖZLER'İN ZEYLİ"
+ },
+ {
+  "baslik": "BİRİNCİ NOKTA",
+  "sayfa": 586,
+  "seviye": 2,
+  "yol": "Otuzbirinci Söz > ONDOKUZUNCU VE OTUZBİRİNCİ SÖZLER'İN ZEYLİ > BİRİNCİ NOKTA"
+ },
+ {
+  "baslik": "İKİNCİ NOKTA",
+  "sayfa": 587,
+  "seviye": 2,
+  "yol": "Otuzbirinci Söz > ONDOKUZUNCU VE OTUZBİRİNCİ SÖZLER'İN ZEYLİ > İKİNCİ NOKTA"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ NOKTA",
+  "sayfa": 587,
+  "seviye": 2,
+  "yol": "Otuzbirinci Söz > ONDOKUZUNCU VE OTUZBİRİNCİ SÖZLER'İN ZEYLİ > ÜÇÜNCÜ NOKTA"
+ },
+ {
+  "baslik": "DÖRDÜNCÜ NOKTA",
+  "sayfa": 588,
+  "seviye": 2,
+  "yol": "Otuzbirinci Söz > ONDOKUZUNCU VE OTUZBİRİNCİ SÖZLER'İN ZEYLİ > DÖRDÜNCÜ NOKTA"
+ },
+ {
+  "baslik": "BEŞİNCİ NOKTA",
+  "sayfa": 588,
+  "seviye": 2,
+  "yol": "Otuzbirinci Söz > ONDOKUZUNCU VE OTUZBİRİNCİ SÖZLER'İN ZEYLİ > BEŞİNCİ NOKTA"
+ },
+ {
+  "baslik": "Otuzikinci Söz",
+  "sayfa": 590,
+  "seviye": 0,
+  "yol": "Otuzikinci Söz"
+ },
+ {
+  "baslik": "Birinci Mevkıf",
+  "sayfa": 590,
+  "seviye": 1,
+  "yol": "Otuzikinci Söz > Birinci Mevkıf"
+ },
+ {
+  "baslik": "Arabî fıkranın tercümesi",
+  "sayfa": 600,
+  "seviye": 2,
+  "yol": "Otuzikinci Söz > Birinci Mevkıf > Arabî fıkranın tercümesi"
+ },
+ {
+  "baslik": "BİRİNCİ MEVKIF'IN KÜÇÜK BİR ZEYLİ",
+  "sayfa": 601,
+  "seviye": 2,
+  "yol": "Otuzikinci Söz > Birinci Mevkıf > BİRİNCİ MEVKIF'IN KÜÇÜK BİR ZEYLİ"
+ },
+ {
+  "baslik": "İKİNCİ MEVKIF",
+  "sayfa": 605,
+  "seviye": 1,
+  "yol": "Otuzikinci Söz > İKİNCİ MEVKIF"
+ },
+ {
+  "baslik": "BİRİNCİ MAKSAD",
+  "sayfa": 605,
+  "seviye": 2,
+  "yol": "Otuzikinci Söz > İKİNCİ MEVKIF > BİRİNCİ MAKSAD"
+ },
+ {
+  "baslik": "İKİNCİ MAKSAD",
+  "sayfa": 609,
+  "seviye": 2,
+  "yol": "Otuzikinci Söz > İKİNCİ MEVKIF > İKİNCİ MAKSAD"
+ },
+ {
+  "baslik": "Birinci Temsil",
+  "sayfa": 609,
+  "seviye": 3,
+  "yol": "Otuzikinci Söz > İKİNCİ MEVKIF > İKİNCİ MAKSAD > Birinci Temsil"
+ },
+ {
+  "baslik": "İkinci Temsil",
+  "sayfa": 610,
+  "seviye": 3,
+  "yol": "Otuzikinci Söz > İKİNCİ MEVKIF > İKİNCİ MAKSAD > İkinci Temsil"
+ },
+ {
+  "baslik": "İKİNCİ MAKSAD'IN HÂTİMESİ",
+  "sayfa": 612,
+  "seviye": 3,
+  "yol": "Otuzikinci Söz > İKİNCİ MEVKIF > İKİNCİ MAKSAD > İKİNCİ MAKSAD'IN HÂTİMESİ"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ MAKSAD",
+  "sayfa": 616,
+  "seviye": 2,
+  "yol": "Otuzikinci Söz > İKİNCİ MEVKIF > ÜÇÜNCÜ MAKSAD"
+ },
+ {
+  "baslik": "Elcevab",
+  "sayfa": 617,
+  "seviye": 3,
+  "yol": "Otuzikinci Söz > İKİNCİ MEVKIF > ÜÇÜNCÜ MAKSAD > Elcevab"
+ },
+ {
+  "baslik": "BİRİNCİ İŞARET",
+  "sayfa": 617,
+  "seviye": 3,
+  "yol": "Otuzikinci Söz > İKİNCİ MEVKIF > ÜÇÜNCÜ MAKSAD > BİRİNCİ İŞARET"
+ },
+ {
+  "baslik": "İKİNCİ İŞARET",
+  "sayfa": 617,
+  "seviye": 3,
+  "yol": "Otuzikinci Söz > İKİNCİ MEVKIF > ÜÇÜNCÜ MAKSAD > İKİNCİ İŞARET"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ İŞARET",
+  "sayfa": 617,
+  "seviye": 3,
+  "yol": "Otuzikinci Söz > İKİNCİ MEVKIF > ÜÇÜNCÜ MAKSAD > ÜÇÜNCÜ İŞARET"
+ },
+ {
+  "baslik": "DÖRDÜNCÜ İŞARET",
+  "sayfa": 618,
+  "seviye": 3,
+  "yol": "Otuzikinci Söz > İKİNCİ MEVKIF > ÜÇÜNCÜ MAKSAD > DÖRDÜNCÜ İŞARET"
+ },
+ {
+  "baslik": "BEŞİNCİ İŞARET",
+  "sayfa": 618,
+  "seviye": 3,
+  "yol": "Otuzikinci Söz > İKİNCİ MEVKIF > ÜÇÜNCÜ MAKSAD > BEŞİNCİ İŞARET"
+ },
+ {
+  "baslik": "BİRİNCİ REMİZ",
+  "sayfa": 619,
+  "seviye": 3,
+  "yol": "Otuzikinci Söz > İKİNCİ MEVKIF > ÜÇÜNCÜ MAKSAD > BİRİNCİ REMİZ"
+ },
+ {
+  "baslik": "İKİNCİ REMİZ",
+  "sayfa": 619,
+  "seviye": 3,
+  "yol": "Otuzikinci Söz > İKİNCİ MEVKIF > ÜÇÜNCÜ MAKSAD > İKİNCİ REMİZ"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ REMİZ",
+  "sayfa": 620,
+  "seviye": 3,
+  "yol": "Otuzikinci Söz > İKİNCİ MEVKIF > ÜÇÜNCÜ MAKSAD > ÜÇÜNCÜ REMİZ"
+ },
+ {
+  "baslik": "Birinci Hüccet",
+  "sayfa": 620,
+  "seviye": 4,
+  "yol": "Otuzikinci Söz > İKİNCİ MEVKIF > ÜÇÜNCÜ MAKSAD > ÜÇÜNCÜ REMİZ > Birinci Hüccet"
+ },
+ {
+  "baslik": "İkinci Hüccet",
+  "sayfa": 621,
+  "seviye": 4,
+  "yol": "Otuzikinci Söz > İKİNCİ MEVKIF > ÜÇÜNCÜ MAKSAD > ÜÇÜNCÜ REMİZ > İkinci Hüccet"
+ },
+ {
+  "baslik": "Üçüncü Hüccet",
+  "sayfa": 621,
+  "seviye": 4,
+  "yol": "Otuzikinci Söz > İKİNCİ MEVKIF > ÜÇÜNCÜ MAKSAD > ÜÇÜNCÜ REMİZ > Üçüncü Hüccet"
+ },
+ {
+  "baslik": "Dördüncü Hüccet",
+  "sayfa": 621,
+  "seviye": 4,
+  "yol": "Otuzikinci Söz > İKİNCİ MEVKIF > ÜÇÜNCÜ MAKSAD > ÜÇÜNCÜ REMİZ > Dördüncü Hüccet"
+ },
+ {
+  "baslik": "Beşinci Hüccet",
+  "sayfa": 622,
+  "seviye": 4,
+  "yol": "Otuzikinci Söz > İKİNCİ MEVKIF > ÜÇÜNCÜ MAKSAD > ÜÇÜNCÜ REMİZ > Beşinci Hüccet"
+ },
+ {
+  "baslik": "DÖRDÜNCÜ REMİZ",
+  "sayfa": 622,
+  "seviye": 3,
+  "yol": "Otuzikinci Söz > İKİNCİ MEVKIF > ÜÇÜNCÜ MAKSAD > DÖRDÜNCÜ REMİZ"
+ },
+ {
+  "baslik": "BEŞİNCİ REMİZ",
+  "sayfa": 625,
+  "seviye": 3,
+  "yol": "Otuzikinci Söz > İKİNCİ MEVKIF > ÜÇÜNCÜ MAKSAD > BEŞİNCİ REMİZ"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ MEVKIF",
+  "sayfa": 627,
+  "seviye": 1,
+  "yol": "Otuzikinci Söz > ÜÇÜNCÜ MEVKIF"
+ },
+ {
+  "baslik": "BİRİNCİ MEBHAS",
+  "sayfa": 627,
+  "seviye": 2,
+  "yol": "Otuzikinci Söz > ÜÇÜNCÜ MEVKIF > BİRİNCİ MEBHAS"
+ },
+ {
+  "baslik": "İKİNCİ NOKTANIN İKİNCİ MEBHASI",
+  "sayfa": 632,
+  "seviye": 2,
+  "yol": "Otuzikinci Söz > ÜÇÜNCÜ MEVKIF > İKİNCİ NOKTANIN İKİNCİ MEBHASI"
+ },
+ {
+  "baslik": "MÜHİM BİR SUAL",
+  "sayfa": 638,
+  "seviye": 3,
+  "yol": "Otuzikinci Söz > ÜÇÜNCÜ MEVKIF > İKİNCİ NOKTANIN İKİNCİ MEBHASI > MÜHİM BİR SUAL"
+ },
+ {
+  "baslik": "BİRİNCİ NÜKTE",
+  "sayfa": 638,
+  "seviye": 4,
+  "yol": "Otuzikinci Söz > ÜÇÜNCÜ MEVKIF > İKİNCİ NOKTANIN İKİNCİ MEBHASI > MÜHİM BİR SUAL > BİRİNCİ NÜKTE"
+ },
+ {
+  "baslik": "İKİNCİ NÜKTE",
+  "sayfa": 638,
+  "seviye": 4,
+  "yol": "Otuzikinci Söz > ÜÇÜNCÜ MEVKIF > İKİNCİ NOKTANIN İKİNCİ MEBHASI > MÜHİM BİR SUAL > İKİNCİ NÜKTE"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ NÜKTE",
+  "sayfa": 641,
+  "seviye": 4,
+  "yol": "Otuzikinci Söz > ÜÇÜNCÜ MEVKIF > İKİNCİ NOKTANIN İKİNCİ MEBHASI > MÜHİM BİR SUAL > ÜÇÜNCÜ NÜKTE"
+ },
+ {
+  "baslik": "DÖRDÜNCÜ NÜKTE",
+  "sayfa": 643,
+  "seviye": 4,
+  "yol": "Otuzikinci Söz > ÜÇÜNCÜ MEVKIF > İKİNCİ NOKTANIN İKİNCİ MEBHASI > MÜHİM BİR SUAL > DÖRDÜNCÜ NÜKTE"
+ },
+ {
+  "baslik": "MUKADDEME",
+  "sayfa": 646,
+  "seviye": 3,
+  "yol": "Otuzikinci Söz > ÜÇÜNCÜ MEVKIF > İKİNCİ NOKTANIN İKİNCİ MEBHASI > MUKADDEME"
+ },
+ {
+  "baslik": "BİRİNCİ İŞARET",
+  "sayfa": 647,
+  "seviye": 3,
+  "yol": "Otuzikinci Söz > ÜÇÜNCÜ MEVKIF > İKİNCİ NOKTANIN İKİNCİ MEBHASI > BİRİNCİ İŞARET"
+ },
+ {
+  "baslik": "İKİNCİ İŞARET",
+  "sayfa": 647,
+  "seviye": 3,
+  "yol": "Otuzikinci Söz > ÜÇÜNCÜ MEVKIF > İKİNCİ NOKTANIN İKİNCİ MEBHASI > İKİNCİ İŞARET"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ İŞARET",
+  "sayfa": 648,
+  "seviye": 3,
+  "yol": "Otuzikinci Söz > ÜÇÜNCÜ MEVKIF > İKİNCİ NOKTANIN İKİNCİ MEBHASI > ÜÇÜNCÜ İŞARET"
+ },
+ {
+  "baslik": "DÖRDÜNCÜ İŞARET",
+  "sayfa": 648,
+  "seviye": 3,
+  "yol": "Otuzikinci Söz > ÜÇÜNCÜ MEVKIF > İKİNCİ NOKTANIN İKİNCİ MEBHASI > DÖRDÜNCÜ İŞARET"
+ },
+ {
+  "baslik": "BEŞİNCİ İŞARET",
+  "sayfa": 648,
+  "seviye": 3,
+  "yol": "Otuzikinci Söz > ÜÇÜNCÜ MEVKIF > İKİNCİ NOKTANIN İKİNCİ MEBHASI > BEŞİNCİ İŞARET"
+ },
+ {
+  "baslik": "ALTINCI İŞARET",
+  "sayfa": 649,
+  "seviye": 3,
+  "yol": "Otuzikinci Söz > ÜÇÜNCÜ MEVKIF > İKİNCİ NOKTANIN İKİNCİ MEBHASI > ALTINCI İŞARET"
+ },
+ {
+  "baslik": "YEDİNCİ İŞARET",
+  "sayfa": 649,
+  "seviye": 3,
+  "yol": "Otuzikinci Söz > ÜÇÜNCÜ MEVKIF > İKİNCİ NOKTANIN İKİNCİ MEBHASI > YEDİNCİ İŞARET"
+ },
+ {
+  "baslik": "SEKİZİNCİ İŞARET",
+  "sayfa": 649,
+  "seviye": 3,
+  "yol": "Otuzikinci Söz > ÜÇÜNCÜ MEVKIF > İKİNCİ NOKTANIN İKİNCİ MEBHASI > SEKİZİNCİ İŞARET"
+ },
+ {
+  "baslik": "DOKUZUNCU İŞARET",
+  "sayfa": 650,
+  "seviye": 3,
+  "yol": "Otuzikinci Söz > ÜÇÜNCÜ MEVKIF > İKİNCİ NOKTANIN İKİNCİ MEBHASI > DOKUZUNCU İŞARET"
+ },
+ {
+  "baslik": "TENBİH",
+  "sayfa": 651,
+  "seviye": 3,
+  "yol": "Otuzikinci Söz > ÜÇÜNCÜ MEVKIF > İKİNCİ NOKTANIN İKİNCİ MEBHASI > TENBİH"
+ },
+ {
+  "baslik": "MÜNACAT",
+  "sayfa": 652,
+  "seviye": 1,
+  "yol": "Otuzikinci Söz > MÜNACAT"
+ },
+ {
+  "baslik": "Otuzüçüncü Söz",
+  "sayfa": 653,
+  "seviye": 0,
+  "yol": "Otuzüçüncü Söz"
+ },
+ {
+  "baslik": "Birinci Pencere",
+  "sayfa": 654,
+  "seviye": 1,
+  "yol": "Otuzüçüncü Söz > Birinci Pencere"
+ },
+ {
+  "baslik": "İkinci Pencere",
+  "sayfa": 655,
+  "seviye": 1,
+  "yol": "Otuzüçüncü Söz > İkinci Pencere"
+ },
+ {
+  "baslik": "Üçüncü Pencere",
+  "sayfa": 655,
+  "seviye": 1,
+  "yol": "Otuzüçüncü Söz > Üçüncü Pencere"
+ },
+ {
+  "baslik": "Dördüncü Pencere",
+  "sayfa": 656,
+  "seviye": 1,
+  "yol": "Otuzüçüncü Söz > Dördüncü Pencere"
+ },
+ {
+  "baslik": "Beşinci Pencere",
+  "sayfa": 656,
+  "seviye": 1,
+  "yol": "Otuzüçüncü Söz > Beşinci Pencere"
+ },
+ {
+  "baslik": "Altıncı Pencere",
+  "sayfa": 657,
+  "seviye": 1,
+  "yol": "Otuzüçüncü Söz > Altıncı Pencere"
+ },
+ {
+  "baslik": "Yedinci Pencere",
+  "sayfa": 659,
+  "seviye": 1,
+  "yol": "Otuzüçüncü Söz > Yedinci Pencere"
+ },
+ {
+  "baslik": "Sekizinci Pencere",
+  "sayfa": 660,
+  "seviye": 1,
+  "yol": "Otuzüçüncü Söz > Sekizinci Pencere"
+ },
+ {
+  "baslik": "Dokuzuncu Pencere",
+  "sayfa": 660,
+  "seviye": 1,
+  "yol": "Otuzüçüncü Söz > Dokuzuncu Pencere"
+ },
+ {
+  "baslik": "Onuncu Pencere",
+  "sayfa": 661,
+  "seviye": 1,
+  "yol": "Otuzüçüncü Söz > Onuncu Pencere"
+ },
+ {
+  "baslik": "Onbirinci Pencere",
+  "sayfa": 661,
+  "seviye": 1,
+  "yol": "Otuzüçüncü Söz > Onbirinci Pencere"
+ },
+ {
+  "baslik": "Onikinci Pencere",
+  "sayfa": 662,
+  "seviye": 1,
+  "yol": "Otuzüçüncü Söz > Onikinci Pencere"
+ },
+ {
+  "baslik": "Onüçüncü Pencere",
+  "sayfa": 663,
+  "seviye": 1,
+  "yol": "Otuzüçüncü Söz > Onüçüncü Pencere"
+ },
+ {
+  "baslik": "Ondördüncü Pencere",
+  "sayfa": 663,
+  "seviye": 1,
+  "yol": "Otuzüçüncü Söz > Ondördüncü Pencere"
+ },
+ {
+  "baslik": "Onbeşinci Pencere",
+  "sayfa": 664,
+  "seviye": 1,
+  "yol": "Otuzüçüncü Söz > Onbeşinci Pencere"
+ },
+ {
+  "baslik": "Onaltıncı Pencere",
+  "sayfa": 664,
+  "seviye": 1,
+  "yol": "Otuzüçüncü Söz > Onaltıncı Pencere"
+ },
+ {
+  "baslik": "Onyedinci Pencere",
+  "sayfa": 665,
+  "seviye": 1,
+  "yol": "Otuzüçüncü Söz > Onyedinci Pencere"
+ },
+ {
+  "baslik": "Onsekizinci Pencere",
+  "sayfa": 667,
+  "seviye": 1,
+  "yol": "Otuzüçüncü Söz > Onsekizinci Pencere"
+ },
+ {
+  "baslik": "Ondokuzuncu Pencere",
+  "sayfa": 668,
+  "seviye": 1,
+  "yol": "Otuzüçüncü Söz > Ondokuzuncu Pencere"
+ },
+ {
+  "baslik": "Yirminci Pencere",
+  "sayfa": 670,
+  "seviye": 1,
+  "yol": "Otuzüçüncü Söz > Yirminci Pencere"
+ },
+ {
+  "baslik": "Yirmibirinci Pencere",
+  "sayfa": 672,
+  "seviye": 1,
+  "yol": "Otuzüçüncü Söz > Yirmibirinci Pencere"
+ },
+ {
+  "baslik": "Yirmiikinci Pencere",
+  "sayfa": 673,
+  "seviye": 1,
+  "yol": "Otuzüçüncü Söz > Yirmiikinci Pencere"
+ },
+ {
+  "baslik": "Yirmiüçüncü Pencere",
+  "sayfa": 675,
+  "seviye": 1,
+  "yol": "Otuzüçüncü Söz > Yirmiüçüncü Pencere"
+ },
+ {
+  "baslik": "Yirmidördüncü Pencere",
+  "sayfa": 676,
+  "seviye": 1,
+  "yol": "Otuzüçüncü Söz > Yirmidördüncü Pencere"
+ },
+ {
+  "baslik": "Yirmibeşinci Pencere",
+  "sayfa": 678,
+  "seviye": 1,
+  "yol": "Otuzüçüncü Söz > Yirmibeşinci Pencere"
+ },
+ {
+  "baslik": "Yirmialtıncı Pencere",
+  "sayfa": 678,
+  "seviye": 1,
+  "yol": "Otuzüçüncü Söz > Yirmialtıncı Pencere"
+ },
+ {
+  "baslik": "Yirmiyedinci Pencere",
+  "sayfa": 679,
+  "seviye": 1,
+  "yol": "Otuzüçüncü Söz > Yirmiyedinci Pencere"
+ },
+ {
+  "baslik": "Yirmisekizinci Pencere",
+  "sayfa": 681,
+  "seviye": 1,
+  "yol": "Otuzüçüncü Söz > Yirmisekizinci Pencere"
+ },
+ {
+  "baslik": "Yirmidokuzuncu Pencere",
+  "sayfa": 682,
+  "seviye": 1,
+  "yol": "Otuzüçüncü Söz > Yirmidokuzuncu Pencere"
+ },
+ {
+  "baslik": "Otuzuncu Pencere",
+  "sayfa": 683,
+  "seviye": 1,
+  "yol": "Otuzüçüncü Söz > Otuzuncu Pencere"
+ },
+ {
+  "baslik": "Otuzbirinci Pencere",
+  "sayfa": 686,
+  "seviye": 1,
+  "yol": "Otuzüçüncü Söz > Otuzbirinci Pencere"
+ },
+ {
+  "baslik": "BİRİNCİ NOKTA",
+  "sayfa": 686,
+  "seviye": 2,
+  "yol": "Otuzüçüncü Söz > Otuzbirinci Pencere > BİRİNCİ NOKTA"
+ },
+ {
+  "baslik": "İKİNCİ NOKTA",
+  "sayfa": 687,
+  "seviye": 2,
+  "yol": "Otuzüçüncü Söz > Otuzbirinci Pencere > İKİNCİ NOKTA"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ NOKTA",
+  "sayfa": 688,
+  "seviye": 2,
+  "yol": "Otuzüçüncü Söz > Otuzbirinci Pencere > ÜÇÜNCÜ NOKTA"
+ },
+ {
+  "baslik": "Otuzikinci Pencere",
+  "sayfa": 688,
+  "seviye": 1,
+  "yol": "Otuzüçüncü Söz > Otuzikinci Pencere"
+ },
+ {
+  "baslik": "Otuzüçüncü Pencere",
+  "sayfa": 689,
+  "seviye": 1,
+  "yol": "Otuzüçüncü Söz > Otuzüçüncü Pencere"
+ },
+ {
+  "baslik": "İHTAR",
+  "sayfa": 690,
+  "seviye": 1,
+  "yol": "Otuzüçüncü Söz > İHTAR"
+ },
+ {
+  "baslik": "Lemaat",
+  "sayfa": 691,
+  "seviye": 0,
+  "yol": "Lemaat"
+ },
+ {
+  "baslik": "Çekirdekler Çiçekleri",
+  "sayfa": 691,
+  "seviye": 1,
+  "yol": "Lemaat > Çekirdekler Çiçekleri"
+ },
+ {
+  "baslik": "EDDÂÎ",
+  "sayfa": 694,
+  "seviye": 1,
+  "yol": "Lemaat > EDDÂÎ"
+ },
+ {
+  "baslik": "KONFERANS",
+  "sayfa": 747,
+  "seviye": 0,
+  "yol": "KONFERANS"
+ },
+ {
+  "baslik": "Birincisi",
+  "sayfa": 750,
+  "seviye": 1,
+  "yol": "KONFERANS > Birincisi"
+ },
+ {
+  "baslik": "İkincisi",
+  "sayfa": 750,
+  "seviye": 1,
+  "yol": "KONFERANS > İkincisi"
+ },
+ {
+  "baslik": "Üçüncüsü",
+  "sayfa": 750,
+  "seviye": 1,
+  "yol": "KONFERANS > Üçüncüsü"
+ },
+ {
+  "baslik": "Dördüncüsü",
+  "sayfa": 750,
+  "seviye": 1,
+  "yol": "KONFERANS > Dördüncüsü"
+ },
+ {
+  "baslik": "Beşincisi",
+  "sayfa": 751,
+  "seviye": 1,
+  "yol": "KONFERANS > Beşincisi"
+ },
+ {
+  "baslik": "Altıncısı",
+  "sayfa": 751,
+  "seviye": 1,
+  "yol": "KONFERANS > Altıncısı"
+ },
+ {
+  "baslik": "Yedincisi",
+  "sayfa": 751,
+  "seviye": 1,
+  "yol": "KONFERANS > Yedincisi"
+ },
+ {
+  "baslik": "Sekizincisi",
+  "sayfa": 751,
+  "seviye": 1,
+  "yol": "KONFERANS > Sekizincisi"
+ },
+ {
+  "baslik": "Dokuzuncusu",
+  "sayfa": 751,
+  "seviye": 1,
+  "yol": "KONFERANS > Dokuzuncusu"
+ },
+ {
+  "baslik": "Fihrist",
+  "sayfa": 775,
+  "seviye": 0,
+  "yol": "Fihrist"
+ }
+]

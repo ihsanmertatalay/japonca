@@ -1,0 +1,692 @@
+[
+ {
+  "baslik": "MESNEVİ-İ NURİYE",
+  "sayfa": 4,
+  "seviye": 0,
+  "yol": "MESNEVİ-İ NURİYE"
+ },
+ {
+  "baslik": "İtizar",
+  "sayfa": 5,
+  "seviye": 0,
+  "yol": "İtizar"
+ },
+ {
+  "baslik": "mukaddemesi",
+  "sayfa": 7,
+  "seviye": 0,
+  "yol": "mukaddemesi"
+ },
+ {
+  "baslik": "Birinci Nokta",
+  "sayfa": 7,
+  "seviye": 1,
+  "yol": "mukaddemesi > Birinci Nokta"
+ },
+ {
+  "baslik": "İkinci Nokta",
+  "sayfa": 7,
+  "seviye": 1,
+  "yol": "mukaddemesi > İkinci Nokta"
+ },
+ {
+  "baslik": "Üçüncü Nokta",
+  "sayfa": 8,
+  "seviye": 1,
+  "yol": "mukaddemesi > Üçüncü Nokta"
+ },
+ {
+  "baslik": "Dördüncü Nokta",
+  "sayfa": 8,
+  "seviye": 1,
+  "yol": "mukaddemesi > Dördüncü Nokta"
+ },
+ {
+  "baslik": "Beşinci Nokta",
+  "sayfa": 9,
+  "seviye": 1,
+  "yol": "mukaddemesi > Beşinci Nokta"
+ },
+ {
+  "baslik": "Lem'alar",
+  "sayfa": 10,
+  "seviye": 0,
+  "yol": "Lem'alar"
+ },
+ {
+  "baslik": "TENBİH",
+  "sayfa": 11,
+  "seviye": 1,
+  "yol": "Lem'alar > TENBİH"
+ },
+ {
+  "baslik": "BİRİNCİ LEM'A",
+  "sayfa": 12,
+  "seviye": 1,
+  "yol": "Lem'alar > BİRİNCİ LEM'A"
+ },
+ {
+  "baslik": "İKİNCİ LEM'A",
+  "sayfa": 12,
+  "seviye": 1,
+  "yol": "Lem'alar > İKİNCİ LEM'A"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ LEM'A",
+  "sayfa": 13,
+  "seviye": 1,
+  "yol": "Lem'alar > ÜÇÜNCÜ LEM'A"
+ },
+ {
+  "baslik": "DÖRDÜNCÜ LEM'A",
+  "sayfa": 14,
+  "seviye": 1,
+  "yol": "Lem'alar > DÖRDÜNCÜ LEM'A"
+ },
+ {
+  "baslik": "BEŞİNCİ LEM'A",
+  "sayfa": 14,
+  "seviye": 1,
+  "yol": "Lem'alar > BEŞİNCİ LEM'A"
+ },
+ {
+  "baslik": "ALTINCI LEM'A",
+  "sayfa": 15,
+  "seviye": 1,
+  "yol": "Lem'alar > ALTINCI LEM'A"
+ },
+ {
+  "baslik": "YEDİNCİ LEM'A",
+  "sayfa": 16,
+  "seviye": 1,
+  "yol": "Lem'alar > YEDİNCİ LEM'A"
+ },
+ {
+  "baslik": "SEKİZİNCİ LEM'A",
+  "sayfa": 17,
+  "seviye": 1,
+  "yol": "Lem'alar > SEKİZİNCİ LEM'A"
+ },
+ {
+  "baslik": "DOKUZUNCU LEM'A",
+  "sayfa": 17,
+  "seviye": 1,
+  "yol": "Lem'alar > DOKUZUNCU LEM'A"
+ },
+ {
+  "baslik": "ONUNCU LEM'A",
+  "sayfa": 17,
+  "seviye": 1,
+  "yol": "Lem'alar > ONUNCU LEM'A"
+ },
+ {
+  "baslik": "ONBİRİNCİ LEM'A",
+  "sayfa": 18,
+  "seviye": 1,
+  "yol": "Lem'alar > ONBİRİNCİ LEM'A"
+ },
+ {
+  "baslik": "ONİKİNCİ LEM'A",
+  "sayfa": 19,
+  "seviye": 1,
+  "yol": "Lem'alar > ONİKİNCİ LEM'A"
+ },
+ {
+  "baslik": "ONÜÇÜNCÜ LEM'A",
+  "sayfa": 19,
+  "seviye": 1,
+  "yol": "Lem'alar > ONÜÇÜNCÜ LEM'A"
+ },
+ {
+  "baslik": "ONDÖRDÜNCÜ LEM'A",
+  "sayfa": 20,
+  "seviye": 1,
+  "yol": "Lem'alar > ONDÖRDÜNCÜ LEM'A"
+ },
+ {
+  "baslik": "Reşhalar",
+  "sayfa": 21,
+  "seviye": 0,
+  "yol": "Reşhalar"
+ },
+ {
+  "baslik": "BİRİNCİ REŞHA",
+  "sayfa": 21,
+  "seviye": 1,
+  "yol": "Reşhalar > BİRİNCİ REŞHA"
+ },
+ {
+  "baslik": "İKİNCİ REŞHA",
+  "sayfa": 22,
+  "seviye": 1,
+  "yol": "Reşhalar > İKİNCİ REŞHA"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ REŞHA",
+  "sayfa": 23,
+  "seviye": 1,
+  "yol": "Reşhalar > ÜÇÜNCÜ REŞHA"
+ },
+ {
+  "baslik": "DÖRDÜNCÜ REŞHA",
+  "sayfa": 23,
+  "seviye": 1,
+  "yol": "Reşhalar > DÖRDÜNCÜ REŞHA"
+ },
+ {
+  "baslik": "BEŞİNCİ REŞHA",
+  "sayfa": 24,
+  "seviye": 1,
+  "yol": "Reşhalar > BEŞİNCİ REŞHA"
+ },
+ {
+  "baslik": "ALTINCI REŞHA",
+  "sayfa": 25,
+  "seviye": 1,
+  "yol": "Reşhalar > ALTINCI REŞHA"
+ },
+ {
+  "baslik": "YEDİNCİ REŞHA",
+  "sayfa": 25,
+  "seviye": 1,
+  "yol": "Reşhalar > YEDİNCİ REŞHA"
+ },
+ {
+  "baslik": "SEKİZİNCİ REŞHA",
+  "sayfa": 26,
+  "seviye": 1,
+  "yol": "Reşhalar > SEKİZİNCİ REŞHA"
+ },
+ {
+  "baslik": "DOKUZUNCU REŞHA",
+  "sayfa": 26,
+  "seviye": 1,
+  "yol": "Reşhalar > DOKUZUNCU REŞHA"
+ },
+ {
+  "baslik": "ONUNCU REŞHA",
+  "sayfa": 27,
+  "seviye": 1,
+  "yol": "Reşhalar > ONUNCU REŞHA"
+ },
+ {
+  "baslik": "ONBİRİNCİ REŞHA",
+  "sayfa": 28,
+  "seviye": 1,
+  "yol": "Reşhalar > ONBİRİNCİ REŞHA"
+ },
+ {
+  "baslik": "ONİKİNCİ REŞHA",
+  "sayfa": 29,
+  "seviye": 1,
+  "yol": "Reşhalar > ONİKİNCİ REŞHA"
+ },
+ {
+  "baslik": "Lâsiyyemalar",
+  "sayfa": 33,
+  "seviye": 0,
+  "yol": "Lâsiyyemalar"
+ },
+ {
+  "baslik": "Katre",
+  "sayfa": 50,
+  "seviye": 0,
+  "yol": "Katre"
+ },
+ {
+  "baslik": "İFADE-İ MERAM",
+  "sayfa": 50,
+  "seviye": 1,
+  "yol": "Katre > İFADE-İ MERAM"
+ },
+ {
+  "baslik": "Mukaddeme",
+  "sayfa": 51,
+  "seviye": 1,
+  "yol": "Katre > Mukaddeme"
+ },
+ {
+  "baslik": "Birinci Kelâm",
+  "sayfa": 52,
+  "seviye": 2,
+  "yol": "Katre > Mukaddeme > Birinci Kelâm"
+ },
+ {
+  "baslik": "İkinci Kelâm",
+  "sayfa": 52,
+  "seviye": 2,
+  "yol": "Katre > Mukaddeme > İkinci Kelâm"
+ },
+ {
+  "baslik": "Üçüncü Kelâm",
+  "sayfa": 52,
+  "seviye": 2,
+  "yol": "Katre > Mukaddeme > Üçüncü Kelâm"
+ },
+ {
+  "baslik": "Dördüncü Kelâm",
+  "sayfa": 52,
+  "seviye": 2,
+  "yol": "Katre > Mukaddeme > Dördüncü Kelâm"
+ },
+ {
+  "baslik": "Birinci Bâb",
+  "sayfa": 53,
+  "seviye": 1,
+  "yol": "Katre > Birinci Bâb"
+ },
+ {
+  "baslik": "TAKRİZ",
+  "sayfa": 64,
+  "seviye": 1,
+  "yol": "Katre > TAKRİZ"
+ },
+ {
+  "baslik": "Hâtime",
+  "sayfa": 65,
+  "seviye": 1,
+  "yol": "Katre > Hâtime"
+ },
+ {
+  "baslik": "Birinci Hastalık",
+  "sayfa": 65,
+  "seviye": 2,
+  "yol": "Katre > Hâtime > Birinci Hastalık"
+ },
+ {
+  "baslik": "İkinci Hastalık",
+  "sayfa": 65,
+  "seviye": 2,
+  "yol": "Katre > Hâtime > İkinci Hastalık"
+ },
+ {
+  "baslik": "Üçüncü Hastalık",
+  "sayfa": 66,
+  "seviye": 2,
+  "yol": "Katre > Hâtime > Üçüncü Hastalık"
+ },
+ {
+  "baslik": "Dördüncü Hastalık",
+  "sayfa": 66,
+  "seviye": 2,
+  "yol": "Katre > Hâtime > Dördüncü Hastalık"
+ },
+ {
+  "baslik": "Birinci Hakikat",
+  "sayfa": 67,
+  "seviye": 2,
+  "yol": "Katre > Hâtime > Birinci Hakikat"
+ },
+ {
+  "baslik": "İkinci Hakikat",
+  "sayfa": 67,
+  "seviye": 2,
+  "yol": "Katre > Hâtime > İkinci Hakikat"
+ },
+ {
+  "baslik": "Üçüncü Hakikat",
+  "sayfa": 68,
+  "seviye": 2,
+  "yol": "Katre > Hâtime > Üçüncü Hakikat"
+ },
+ {
+  "baslik": "Dördüncü Hakikat",
+  "sayfa": 68,
+  "seviye": 2,
+  "yol": "Katre > Hâtime > Dördüncü Hakikat"
+ },
+ {
+  "baslik": "Katre'nin Zeyli",
+  "sayfa": 76,
+  "seviye": 0,
+  "yol": "Katre'nin Zeyli"
+ },
+ {
+  "baslik": "Hubab",
+  "sayfa": 84,
+  "seviye": 0,
+  "yol": "Hubab"
+ },
+ {
+  "baslik": "Zeyl-ül Hubab",
+  "sayfa": 107,
+  "seviye": 0,
+  "yol": "Zeyl-ül Hubab"
+ },
+ {
+  "baslik": "Habbe",
+  "sayfa": 116,
+  "seviye": 0,
+  "yol": "Habbe"
+ },
+ {
+  "baslik": "Zeyl-ül Habbe",
+  "sayfa": 134,
+  "seviye": 0,
+  "yol": "Zeyl-ül Habbe"
+ },
+ {
+  "baslik": "Zeyl-üz Zeyl",
+  "sayfa": 143,
+  "seviye": 0,
+  "yol": "Zeyl-üz Zeyl"
+ },
+ {
+  "baslik": "Zühre",
+  "sayfa": 149,
+  "seviye": 0,
+  "yol": "Zühre"
+ },
+ {
+  "baslik": "Mukaddeme",
+  "sayfa": 149,
+  "seviye": 1,
+  "yol": "Zühre > Mukaddeme"
+ },
+ {
+  "baslik": "BİRİNCİ NOTA",
+  "sayfa": 150,
+  "seviye": 1,
+  "yol": "Zühre > BİRİNCİ NOTA"
+ },
+ {
+  "baslik": "İKİNCİ NOTA",
+  "sayfa": 150,
+  "seviye": 1,
+  "yol": "Zühre > İKİNCİ NOTA"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ NOTA",
+  "sayfa": 150,
+  "seviye": 1,
+  "yol": "Zühre > ÜÇÜNCÜ NOTA"
+ },
+ {
+  "baslik": "DÖRDÜNCÜ NOTA",
+  "sayfa": 151,
+  "seviye": 1,
+  "yol": "Zühre > DÖRDÜNCÜ NOTA"
+ },
+ {
+  "baslik": "BEŞİNCİ NOTA",
+  "sayfa": 151,
+  "seviye": 1,
+  "yol": "Zühre > BEŞİNCİ NOTA"
+ },
+ {
+  "baslik": "ALTINCI NOTA",
+  "sayfa": 158,
+  "seviye": 1,
+  "yol": "Zühre > ALTINCI NOTA"
+ },
+ {
+  "baslik": "YEDİNCİ NOTA",
+  "sayfa": 159,
+  "seviye": 1,
+  "yol": "Zühre > YEDİNCİ NOTA"
+ },
+ {
+  "baslik": "SEKİZİNCİ NOTA",
+  "sayfa": 161,
+  "seviye": 1,
+  "yol": "Zühre > SEKİZİNCİ NOTA"
+ },
+ {
+  "baslik": "DOKUZUNCU NOTA",
+  "sayfa": 165,
+  "seviye": 1,
+  "yol": "Zühre > DOKUZUNCU NOTA"
+ },
+ {
+  "baslik": "ONUNCU NOTA",
+  "sayfa": 166,
+  "seviye": 1,
+  "yol": "Zühre > ONUNCU NOTA"
+ },
+ {
+  "baslik": "ONBİRİNCİ NOTA",
+  "sayfa": 167,
+  "seviye": 1,
+  "yol": "Zühre > ONBİRİNCİ NOTA"
+ },
+ {
+  "baslik": "ONİKİNCİ NOTA",
+  "sayfa": 168,
+  "seviye": 1,
+  "yol": "Zühre > ONİKİNCİ NOTA"
+ },
+ {
+  "baslik": "ONÜÇÜNCÜ NOTA",
+  "sayfa": 170,
+  "seviye": 1,
+  "yol": "Zühre > ONÜÇÜNCÜ NOTA"
+ },
+ {
+  "baslik": "Birincisi",
+  "sayfa": 170,
+  "seviye": 2,
+  "yol": "Zühre > ONÜÇÜNCÜ NOTA > Birincisi"
+ },
+ {
+  "baslik": "İkinci Mes'ele",
+  "sayfa": 171,
+  "seviye": 2,
+  "yol": "Zühre > ONÜÇÜNCÜ NOTA > İkinci Mes'ele"
+ },
+ {
+  "baslik": "Üçüncü Mes'ele",
+  "sayfa": 172,
+  "seviye": 2,
+  "yol": "Zühre > ONÜÇÜNCÜ NOTA > Üçüncü Mes'ele"
+ },
+ {
+  "baslik": "Dördüncü Mes'ele",
+  "sayfa": 173,
+  "seviye": 2,
+  "yol": "Zühre > ONÜÇÜNCÜ NOTA > Dördüncü Mes'ele"
+ },
+ {
+  "baslik": "Beşinci Mes'ele",
+  "sayfa": 175,
+  "seviye": 2,
+  "yol": "Zühre > ONÜÇÜNCÜ NOTA > Beşinci Mes'ele"
+ },
+ {
+  "baslik": "ONDÖRDÜNCÜ NOTA",
+  "sayfa": 175,
+  "seviye": 1,
+  "yol": "Zühre > ONDÖRDÜNCÜ NOTA"
+ },
+ {
+  "baslik": "Birinci Remiz",
+  "sayfa": 175,
+  "seviye": 2,
+  "yol": "Zühre > ONDÖRDÜNCÜ NOTA > Birinci Remiz"
+ },
+ {
+  "baslik": "İkinci Remiz",
+  "sayfa": 176,
+  "seviye": 2,
+  "yol": "Zühre > ONDÖRDÜNCÜ NOTA > İkinci Remiz"
+ },
+ {
+  "baslik": "Üçüncü Remiz",
+  "sayfa": 177,
+  "seviye": 2,
+  "yol": "Zühre > ONDÖRDÜNCÜ NOTA > Üçüncü Remiz"
+ },
+ {
+  "baslik": "Dördüncü Remiz",
+  "sayfa": 177,
+  "seviye": 2,
+  "yol": "Zühre > ONDÖRDÜNCÜ NOTA > Dördüncü Remiz"
+ },
+ {
+  "baslik": "ONBEŞİNCİ NOTA",
+  "sayfa": 178,
+  "seviye": 1,
+  "yol": "Zühre > ONBEŞİNCİ NOTA"
+ },
+ {
+  "baslik": "Birinci Mes'ele",
+  "sayfa": 178,
+  "seviye": 2,
+  "yol": "Zühre > ONBEŞİNCİ NOTA > Birinci Mes'ele"
+ },
+ {
+  "baslik": "Zerre",
+  "sayfa": 180,
+  "seviye": 0,
+  "yol": "Zerre"
+ },
+ {
+  "baslik": "Şemme",
+  "sayfa": 192,
+  "seviye": 0,
+  "yol": "Şemme"
+ },
+ {
+  "baslik": "Onuncu Risale",
+  "sayfa": 204,
+  "seviye": 0,
+  "yol": "Onuncu Risale"
+ },
+ {
+  "baslik": "ONDÖRDÜNCÜ REŞHA",
+  "sayfa": 230,
+  "seviye": 0,
+  "yol": "ONDÖRDÜNCÜ REŞHA"
+ },
+ {
+  "baslik": "BİRİNCİ KATRE",
+  "sayfa": 230,
+  "seviye": 1,
+  "yol": "ONDÖRDÜNCÜ REŞHA > BİRİNCİ KATRE"
+ },
+ {
+  "baslik": "İKİNCİ KATRE",
+  "sayfa": 230,
+  "seviye": 1,
+  "yol": "ONDÖRDÜNCÜ REŞHA > İKİNCİ KATRE"
+ },
+ {
+  "baslik": "ÜÇÜNCÜ KATRE",
+  "sayfa": 230,
+  "seviye": 1,
+  "yol": "ONDÖRDÜNCÜ REŞHA > ÜÇÜNCÜ KATRE"
+ },
+ {
+  "baslik": "Birinci Nokta",
+  "sayfa": 230,
+  "seviye": 2,
+  "yol": "ONDÖRDÜNCÜ REŞHA > ÜÇÜNCÜ KATRE > Birinci Nokta"
+ },
+ {
+  "baslik": "İkinci Nokta",
+  "sayfa": 231,
+  "seviye": 2,
+  "yol": "ONDÖRDÜNCÜ REŞHA > ÜÇÜNCÜ KATRE > İkinci Nokta"
+ },
+ {
+  "baslik": "Üçüncü Nokta",
+  "sayfa": 231,
+  "seviye": 2,
+  "yol": "ONDÖRDÜNCÜ REŞHA > ÜÇÜNCÜ KATRE > Üçüncü Nokta"
+ },
+ {
+  "baslik": "Dördüncü Nokta",
+  "sayfa": 231,
+  "seviye": 2,
+  "yol": "ONDÖRDÜNCÜ REŞHA > ÜÇÜNCÜ KATRE > Dördüncü Nokta"
+ },
+ {
+  "baslik": "Beşinci Nokta",
+  "sayfa": 232,
+  "seviye": 2,
+  "yol": "ONDÖRDÜNCÜ REŞHA > ÜÇÜNCÜ KATRE > Beşinci Nokta"
+ },
+ {
+  "baslik": "Altıncı Nokta",
+  "sayfa": 232,
+  "seviye": 2,
+  "yol": "ONDÖRDÜNCÜ REŞHA > ÜÇÜNCÜ KATRE > Altıncı Nokta"
+ },
+ {
+  "baslik": "DÖRDÜNCÜ KATRE",
+  "sayfa": 232,
+  "seviye": 1,
+  "yol": "ONDÖRDÜNCÜ REŞHA > DÖRDÜNCÜ KATRE"
+ },
+ {
+  "baslik": "ALTINCI KATRE",
+  "sayfa": 234,
+  "seviye": 1,
+  "yol": "ONDÖRDÜNCÜ REŞHA > ALTINCI KATRE"
+ },
+ {
+  "baslik": "Şu'le",
+  "sayfa": 236,
+  "seviye": 0,
+  "yol": "Şu'le"
+ },
+ {
+  "baslik": "Şu'le'nin Zeyli",
+  "sayfa": 243,
+  "seviye": 0,
+  "yol": "Şu'le'nin Zeyli"
+ },
+ {
+  "baslik": "Nokta",
+  "sayfa": 245,
+  "seviye": 0,
+  "yol": "Nokta"
+ },
+ {
+  "baslik": "İFADE-İ MERAM",
+  "sayfa": 245,
+  "seviye": 1,
+  "yol": "Nokta > İFADE-İ MERAM"
+ },
+ {
+  "baslik": "Birinci Bürhan",
+  "sayfa": 246,
+  "seviye": 1,
+  "yol": "Nokta > Birinci Bürhan"
+ },
+ {
+  "baslik": "İkinci Bürhan",
+  "sayfa": 246,
+  "seviye": 1,
+  "yol": "Nokta > İkinci Bürhan"
+ },
+ {
+  "baslik": "Üçüncü Bürhan",
+  "sayfa": 246,
+  "seviye": 1,
+  "yol": "Nokta > Üçüncü Bürhan"
+ },
+ {
+  "baslik": "Dördüncü Bürhan",
+  "sayfa": 246,
+  "seviye": 1,
+  "yol": "Nokta > Dördüncü Bürhan"
+ },
+ {
+  "baslik": "TENVİR",
+  "sayfa": 257,
+  "seviye": 0,
+  "yol": "TENVİR"
+ },
+ {
+  "baslik": "MÜNDERECAT HAKKINDA",
+  "sayfa": 259,
+  "seviye": 0,
+  "yol": "MÜNDERECAT HAKKINDA"
+ },
+ {
+  "baslik": "Fihrist",
+  "sayfa": 260,
+  "seviye": 0,
+  "yol": "Fihrist"
+ }
+]
