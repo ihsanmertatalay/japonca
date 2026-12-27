@@ -15,11 +15,13 @@ lutuf → 恩恵
 sefkat → 慈愛
 merhamet → 憐れみ
 riza yi ilahi → アッラーのご満悦
+ars → 玉座（アルシュ）
 kur an i mu ciz → 奇跡の語りなるクルアーン  ※Kur'an-ı Mu'ciz-ül Beyan
 i caz → 奇跡性（イウジャーズ）  ※i'caz 模倣を許さぬ奇跡性; îcaz (kısalık) ise 簡潔さ
 mucize i kubra → 最大の奇跡
 mucize → 奇跡  ※mu'cizat 諸奇跡
 ayat → 御言葉・徴
+sure → 章  ※sure adı §7
 tefsir → 解釈（タフスィール）  ※eser için 注釈書
 resul i ekrem → 最も高貴なる使徒
 peygamber → 預言者
@@ -29,11 +31,14 @@ ummet → 共同体（ウンマ）
 farz → 義務（ファルド）  ※farz-ı kifaye 連帯義務, farz-ı ayn 個人義務
 namaz → 礼拝
 dua → 祈願  ※du'a
+tevekkul → 委託（タワックル）
+tovbe → 悔悟（タウバ）
 sena → 賛辞
 zikir → 唱念（ズィクル）  ※"söz etme" manasında 言及
 fikir → 思索・考え
 sukur → 感謝
 ubudiyet → しもべとしての務め（ウブーディーヤ）
+ibadet → 崇拝行為（イバーダ）
 iman → 信仰（イーマーン）  ※parantez yalnız ilk geçişte
 hakaik i imaniye → 信仰の諸真理
 hakaik i kuraniye → クルアーンの諸真理
@@ -177,6 +182,30 @@ vesselam → 平安あれ（ワッサラーム）
 mazhar → 顕れの場
 ziya → 光輝  ※nur'dan ayrı
 meslek → 道筋  ※velayet mesleği
+mucahede → 奮闘（ムジャーハダ）
+ismet → 無謬性（イスマ）
+idam i ebedi → 永遠の処刑
+sadaka → 施し（サダカ）
+fazilet → 徳
+komite → 秘密組織  ※gizli
+haps i ebedi → 永遠の牢獄
+insa → 築き上げること（インシャー）
+intisab → つながり
+istigna → 自足の驕り  ※menfî manada
+gavs i geylani → 救援者（ガウス）ジーラーニー
+allam → ことごとく知り給う御方（アッラーム）
+feyyaz → 恩恵を溢れさせ給う御方（ファイヤード）
+mertebe → 位階  ※Lem'a-i Arabiye
+istirak → 主権の分かち合い  ※hâkimiyette
+vekil → 委ねられる御方（ワキール）  ※ni'mel vekil
+feyz → 霊的な恵み（ファイズ）
+kadiy ul hacat → 諸々の必要を満たし給う御方
+mudur → 行政長  ※nahiye müdürü
+aziz → 威力並びなき御方（アズィーズ）  ※esmâ
+mevzu → 捏造（マウドゥーウ）  ※hadis
+mevcud → 存在し給う御方（マウジュード）  ※isim
+kelime → 句（第一の句…第十一の句）  ※Yirminci Mektub'un onbir kelimesi
+musahedat → 霊的な目睹（ムシャーハダ）  ※velayet
 
 ## Önceki bağlam (çevrilmeyecek)
 Sayın Hâkimler!
@@ -188,7 +217,11 @@ Sayın Hâkimler!
 @@ 3313
 İman ve İslâmiyeti en yüksek bir sevgi ve iştiyakla öğreten ve rıza-i İlahîden başka bir hedef ve maksad tanımayan ve bu asırda Kur'anın bir mu'cize-i kübrası ve tefsir-i nuranîsi olduğu kat'î tahakkuk eden Risale-i Nur'u okumak ve yazmak ve onun hakaik-i imaniyeyi ders veren risalelerini mü'min kardeşlerine vermek bir suç ise; ve dinin evamir-i kudsiyesinden olan rabıta-i diniye ve uhuvvet-i İslâmiye ve Allah sevgisi uğrunda iman ve Kur'an yolunda birleşmek gibi mukaddes ve İlahî ve uhrevî kardeşlik bir cem'iyet ise; böyle mübarek bir cem'iyete mensub olmak benim için büyük bir saadettir. Ve her türlü taltif ve nişanların üstünde bir bahtiyarlıktır. Böyle bir saadet ve bahtiyarlığı kazandıran Risale-i Nur'un talebesi olmak gibi büyük bir lütfu, benim gibi bir bîçareye nasîb eden Allah'a hadsiz şükürler olsun. Son sözüm:
 
-== 3314 (sonra çevrilecek, ATLA) حَسْبُنَا اللّٰهُ وَنِعْمَ الْوَك۪يلُ ٭ حَسْبِىَ اللّٰهُ لَٓا اِلٰهَ اِلَّا هُوَ عَلَيْهِ تَوَكَّلْتُ وَهُوَ رَبُّ الْعَرْشِ الْعَظ۪يمِ  dir.…
+@@ 3314
+⟦A1: حَسْبُنَا اللّٰهُ وَنِعْمَ الْوَك۪يلُ ٭ حَسْبِىَ اللّٰهُ لَٓا اِلٰهَ اِلَّا هُوَ عَلَيْهِ تَوَكَّلْتُ وَهُوَ رَبُّ الْعَرْشِ الْعَظ۪يمِ⟧ [Meali: "Allah bize yeter; O ne güzel vekildir." Âl-i İmrân Sûresi, 3:173 "Allah bana yeter. Ondan başka ibâdete lâyık hiçbir ilâh yoktur. Ben Ona tevekkül ettim. Yüce Arşın Rabbi de Odur." Tevbe Sûresi, 9:129.] dir.
+~~ BENZER mektubat:00172
+~~ KAYNAK: Birden nur-u iman, feyz-i Kur'an, lütf-u Rahman imdadıma yetiştiler. O beş karanlıklı gurbetleri, beş nuranî ünsiyet dairelerine çevirdiler. Lisanım حَسْبُنَا اللّٰهُ وَنِعْمَ الْوَك۪يلُ  söyledi. Kalbim فَاِنْ تَوَلَّوْا فَقُلْ حَسْبِىَ اللّٰهُ لَٓا اِلٰهَ اِلَّا هُوَ عَلَيْهِ تَوَكَّلْتُ وَهُوَ رَبُّ الْعَرْشِ الْعَظ۪يمِ  âyetini okudu. Aklım dahi ızdırabından ve dehşetinden feryad eden nefsime hitaben dedi:
+~~ ÇEVİRİSİ: 突如として、信仰の光と、クルアーンの溢れる恵みと、慈悲あまねく御方（ラフマーン）の恩恵とが、私の救援に駆けつけた。それらは、あの五つの暗き異郷の孤独を、五つの光に満ちた親しみの輪へと変えた。わが舌は、حَسْبُنَا اللّٰهُ وَنِعْمَ الْوَك۪يلُ［「われらにはアッラーで十分である。何と善き委ね先であられることか」（イムラーン家章3:173）］と唱えた。わが心は、فَاِنْ تَوَلَّوْا فَقُلْ حَسْبِىَ اللّٰهُ لَٓا اِلٰهَ اِلَّا هُوَ عَلَيْهِ تَوَكَّلْتُ وَهُوَ رَبُّ الْعَرْشِ الْعَظ۪يمِ［「それでも彼らが背を向けるなら、言え、『私にはアッラーで十分である。かれのほかに神はない。私はかれに身を委ねた。かれこそは、大いなる玉座（アルシュ）の主であられる』と」（悔悟章9:129）］という御言葉（アーヤ）を誦んだ。わが理性もまた、苦悶と恐怖のあまり叫びを上げているナフス（自我）に向かって、こう言った。
 
 @@ 3315
 Muallim

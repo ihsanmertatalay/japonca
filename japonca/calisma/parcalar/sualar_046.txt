@@ -99,6 +99,29 @@ kufv → 比類
 vesselam → 平安あれ（ワッサラーム）
 mazhar → 顕れの場
 ziya → 光輝  ※nur'dan ayrı
+masadak → （意味の）当てはまるもの
+mutesabihat → 多義的なる御言葉（ムタシャービハート）
+mucahede → 奮闘（ムジャーハダ）
+lillahilhamd → リッラーヒル・ハムド（称讃はアッラーにこそ属す）
+futur → 倦怠
+hizbullah → アッラーの党  ※Kur'anî manada
+elif → アリフ
+zindika → 隠れたる背教（ザンダカ）
+tiryak → 霊薬
+hassa → 特質  ※hayatın hâssaları
+mertebe → 位階  ※Lem'a-i Arabiye
+urvet ul vuska → 最も堅き取っ手
+kull → 全体（クッル）
+kulli → 普遍なるもの（クッリー）
+istirak → 主権の分かち合い  ※hâkimiyette
+inziva → 隠遁
+sema → 旋舞（サマーウ）  ※Mevlevî
+isarat i kuraniye → 『クルアーンの示唆』  ※Birinci Şua
+muhakkik → 究明の学者／究明を極めた
+mevzu → 捏造（マウドゥーウ）  ※hadis
+lafzullah → 「アッラー」という御名の語
+kelime → 句（第一の句…第十一の句）  ※Yirminci Mektub'un onbir kelimesi
+meal i icmali → 概括的な意味
 
 ## Önceki bağlam (çevrilmeyecek)
 … bu kadar kıymetli beşaret-i Furkaniyeye ve aktabların iltifatına mazhariyetin sırrı ve hikmeti, musibetin azameti ve dehşetidir ki, hiçbir eserin mazhar olmadığı bir kudsî takdir ve tahsin almış. Demek ehemmiyet onun fevkalâde büyüklüğünden değil, belki musibetin fevkalâde dehşetine ve tahribatına karşı mücahedesi cüz'î ve az olduğu halde gayet büyük öyle bir ehemmiyet kesbetmiş ki bu âyette işaret ve beşaret-i Kur'aniyede ifade eder ki, Risale-i Nur dairesi içine girenler tehlikede olan imanlarını kurtarıyorlar ve imanla kabre giriyorlar ve Cennet'e gidecekler diye müjde veriyorlar. Evet bazı vakit olur ki, bir nefer gördüğü hizmet için bir müşirin fevkine çıkar, binler derece kıymet alır.
@@ -165,6 +188,7 @@ Birisi şudur ki:
 Risale-i Nur'un müstesna bir hâssası, İsm-i Hakem ve Hakîm'in mazharı olup bütün safahatında, mebahisinde nizam ve intizam-ı kâinatın âyinesinde İsm-i Hakem ve Hakîm'in cilveleri olan hikmet-i kudsiyeyi ve hikemiyat-ı Kur'aniyeyi ders veriyor. Mevzuu ve neticesi, hikmet-i Kur'aniyedir.
 
 == 4080 (tekrar; ÇEVRİLMEYECEK) İkinci Emare:
+   → 第二のしるし。
 
 @@ 4081
 Birinci Âyet bin üçyüz yirmiiki (1322) ederek makam-ı ebcedî ile Risale-in Nur müellifinin doğrudan doğruya ulûm-u âliyeden ⟦P701⟧ ⟦A1: اٰلِيَه⟧ [Meali: Ona.] başını kaldırıp hikmet-i Kur'aniyeye müteveccih olarak hâdim-ül Kur'an vaziyetini aldığı tarihtir ki, bir sene sonra İstanbul'a gitmiş manevî mücahedesine başlamış.
@@ -181,7 +205,11 @@ Onüçüncü Âyet:
 @@ 4085
 Sure-i Âl-i İmran'da
 
-== 4086 (sonra çevrilecek, ATLA) وَمَا يَعْلَمُ تَاْو۪يلَهُٓ اِلَّا اللّٰهُ وَالرَّاسِخُونَ فِى الْعِلْمِ …
+@@ 4086
+⟦A1: وَمَا يَعْلَمُ تَاْو۪يلَهُٓ اِلَّا اللّٰهُ وَالرَّاسِخُونَ فِى الْعِلْمِ⟧ [Meali: "Halbuki o âyetlerin tefsirini Allahtan ve Allahın kendilerine ilimde derinlik ve istikamet ihsan ettiği kimselerden başkası bilemez." Âl-i İmrân Sûresi, 3:7.]
+~~ BENZER mektubat:02845
+~~ KAYNAK: هُوَ الَّذ۪ى اَنْزَلَ عَلَيْكَ الْكِتَابَ مِنْهُ اٰيَاتٌ مُحْكَمَاتٌ هُنَّ اُمُّ الْكِتَابِ وَاُخَرُ مُتَشَابِهَاتٌ فَاَمَّا الَّذ۪ينَ ف۪ى قُلُوبِهِمْ زَيْغٌ فَيَتَّبِعُونَ مَا تَشَابَهَ مِنْهُ ابْتِغَٓاءَ الْفِتْنَةِ وَابْتِغَٓاءَ تَاْو۪يلِهِ وَمَا يَعْلَمُ تَاْو۪يلَهُ اِلَّا اللّٰهُ وَالرَّاسِخُونَ فُِى الْعِلْمِ يَقُولُونَ اٰمَنَّا بِهِ كُلّ ٌ مِنْ عِنْدِ رَبّنِاَ وَمَا يَذَّكَّرُ اِلَّا ٓ اُولُوا الْاَلْبَابِ 
+~~ ÇEVİRİSİ: هُوَ الَّذ۪ى اَنْزَلَ عَلَيْكَ الْكِتَابَ مِنْهُ اٰيَاتٌ مُحْكَمَاتٌ هُنَّ اُمُّ الْكِتَابِ وَاُخَرُ مُتَشَابِهَاتٌ فَاَمَّا الَّذ۪ينَ ف۪ى قُلُوبِهِمْ زَيْغٌ فَيَتَّبِعُونَ مَا تَشَابَهَ مِنْهُ ابْتِغَٓاءَ الْفِتْنَةِ وَابْتِغَٓاءَ تَاْو۪يلِهِ وَمَا يَعْلَمُ تَاْو۪يلَهُ اِلَّا اللّٰهُ وَالرَّاسِخُونَ فُِى الْعِلْمِ يَقُولُونَ اٰمَنَّا بِهِ كُلّ ٌ مِنْ عِنْدِ رَبّنِاَ وَمَا يَذَّكَّرُ اِلَّا ٓ اُولُوا الْاَلْبَابِ⏎［「かれこそは、汝にこの啓典を下し給うた御方。その中には、意味の明確なる御言葉（ムフカマート）があり、それらは啓典の根幹である。また、ほかに多義的なる御言葉（ムタシャービハート）がある。心に歪みのある者たちは、惑乱を求め、またその解釈を求めて、その中の多義的なるものを追い求める。しかし、その解釈を知り給うは、ただアッラーのみである。そして、知識に深く根を下ろした者たちは、『私たちはこれを信じた。すべては、私たちの主の御許からのものである』と言う。だが、理性を備えた者たちのほかは、心に留めることがない」（イムラーン家章3:7）］
 
 @@ 4087 [başlık]
 Ondördüncü Âyet:

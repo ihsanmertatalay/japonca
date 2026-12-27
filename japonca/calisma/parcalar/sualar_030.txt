@@ -11,21 +11,26 @@ inayet i rabbaniye → 主の御恩顧
 inayet → 恩顧
 ihsan → 恵与  ※tasavvuf bağlamında 善美（イフサーン）
 rahmet → 慈悲
+sefkat → 慈愛
 merhamet → 憐れみ
 kader i ilahi → アッラーの定命
 kader → 定命（カダル）
+kaza → 定めの執行（カダー）  ※"kaza ve kader" 定めの執行と定命; yargı/kazâ-i maaş gibi başka manaya dikkat
 sikke → 刻印
+kur an i mu ciz → 奇跡の語りなるクルアーン  ※Kur'an-ı Mu'ciz-ül Beyan
 mucize i kubra → 最大の奇跡
 mucize → 奇跡  ※mu'cizat 諸奇跡
 sure → 章  ※sure adı §7
 peygamber → 預言者
 sahs i manevi → 精神的共同人格  ※bir şahıs hakkında 霊的人格
+farz → 義務（ファルド）  ※farz-ı kifaye 連帯義務, farz-ı ayn 個人義務
 namaz → 礼拝
 hac → 巡礼（ハッジ）
 dua → 祈願  ※du'a
 istigfar → 赦しを請うこと（イスティグファール）
 tevekkul → 委託（タワックル）
 teslim → 帰順  ※silah/evrak teslimi vb. ise bağlama göre
+tovbe → 悔悟（タウバ）
 hamd → 称讃
 fikir → 思索・考え
 sukur → 感謝
@@ -34,12 +39,16 @@ iman i tahkiki → 究明に基づく信仰
 iman → 信仰（イーマーン）  ※parantez yalnız ilk geçişte
 hakikat i kuraniye → クルアーンの真理
 hakikat → 真理  ※bir şeyin iç yüzü manasında 真実相・実相
+munafik → 偽信者
 dalalet → 迷誤
 ehl i dalalet → 迷誤の徒
+gaflet → 無自覚（ガフラ）  ※アッラーを忘れた状態
 sefahet → 放蕩
 zindik → 隠れたる背教者（ズィンディーク）
+dinsiz → 無宗教の  ※dinsizlik 無宗教
 kabir → 墓
 ahiret → 来世
+hayat i bakiye → 永続する生
 hayat i dunyeviye → 現世の生
 hayat i ictimaiye → 社会生活
 ecel → 定められた寿命（アジャル）
@@ -47,16 +56,22 @@ gayb → 不可視（ガイブ）  ※gaybî 不可視界よりの
 dunya → 現世  ※yerküre/âlem manasında 世界
 fani → はかない・滅びゆく
 baki → 永続する
+zeval → 衰滅
 ebedi → 永遠の
 mevcudat → 存在物
 kainat → 万有  ※bağlama göre 宇宙
 alem → 世界
 tesaduf → 偶然
+aynelyakin → 目睹による確信（アイン・アルヤキーン）
 kalb → 心  ※organ ise 心臓
 ruh → 魂  ※霊魂; "Ruh-ul Kudüs" 聖なる霊
+vicdan → 良心
 zaaf → 弱さ
 ihlas → 至誠（イフラース）
 siddik → 誠実なる  ※(R.A.) lakabı: スィッディーク
+uhuvvet → 同胞愛
+muhabbet → 愛
+adavet → 敵意
 husn u zan → 好意的な見方
 musibet → 災厄
 bela → 試練・災い
@@ -64,7 +79,9 @@ sabir → 忍耐
 kanaat → 足るを知ること  ※kanaat-ı kat'iye ise 確信
 rizk → 糧（リズク）
 sevab → 報奨
+gunah → 罪
 veli → 聖者（ワリー）  ※evliya 聖者たち
+kutub → 極（クトゥブ）  ※kutb-u a'zam 最大の極
 tevafuk → 符合（タワーフク）
 ehl i iman → 信仰の徒
 ehl i dunya → 現世の徒
@@ -108,9 +125,12 @@ mekke → マッカ
 medine i munevvere → 光輝のマディーナ
 medine → マディーナ
 ravza i mutahhara → 清浄なる園（ラウダ）
+turk → トルコ人
 diyanet riyaseti → 宗務庁
+beraet → 無罪判決
 mudafaa → 弁明  ※müdafaat 諸弁明（法廷弁論）
 tecrid i mutlak → 完全な隔離
+zihayat → 生命あるもの
 hakim → 英明なる御方（ハキーム）  ※Hakîm (hikmet sahibi); Hâkim (hükmeden) ise 統治者・裁定者; mahkeme hâkimi 裁判官; felsefeci "hakîm/hükema" 哲人
 alim → 全知なる御方  ※Alîm; âlim/ülema (şahıs): 学者
 latif → 精妙なる御方  ※Allah'ın ismi Latîf; sıfat ise 麗しい・精妙な
@@ -120,11 +140,51 @@ adem i → 〜の無・〜しないこと  ※adem-i kabul 受け入れないこ
 vucud → 存在  ※beden manasında 身体
 pencere → 窓（第二十一の窓）  ※Yirmibirinci Pencere
 bereket → 祝福（バラカ）
+zevk → 内なる味わい（ザウク）  ※manevî
 vesselam → 平安あれ（ワッサラーム）
 mazhar → 顕れの場
 ziya → 光輝  ※nur'dan ayrı
 barekallah → バーラカッラー（アッラーの祝福あれ）
 kesret → 多
+fitne → 騒乱（フィトナ）  ※sahabe devri
+mucahede → 奮闘（ムジャーハダ）
+himmet → 霊的な助力（ヒンマ）  ※Gavs'ın himmeti
+idam i ebedi → 永遠の処刑
+futuhat → 勝利の開け
+sadaka → 施し（サダカ）
+elif → アリフ
+zindika → 隠れたる背教（ザンダカ）
+isar → イーサール（他者を己に優先させること）
+haps i ebedi → 永遠の牢獄
+manevi kazanc → 精神的な稔り
+acluni kesful hafa → アジュルーニー『カシュフル・ハファー』
+kulunc → クルンチュ（肩や背の激しい痛み）
+el acluni kesful hafa → アジュルーニー『カシュフル・ハファー』
+teksir makinesi → 謄写機
+cilehane → 籠りの間
+terhis tezkeresi → 任を解く証書
+sadik → サードゥク  ※şahıs
+kull → 全体（クッル）
+kulli → 普遍なるもの（クッリー）
+cuzi → 個別なるもの（ジュズイー）
+istirak → 主権の分かち合い  ※hâkimiyette
+fikra → 小節（第六の小節）  ※Yirminci Mektub, İkinci Makam
+muftu → ムフティー
+batman → バトマン
+inziva → 隠遁
+dirhem → ディルハム
+vekil → 委ねられる御方（ワキール）  ※ni'mel vekil
+feyz → 霊的な恵み（ファイズ）
+maslahat → 福利
+suhuf → 書巻（スフフ）
+isarat i kuraniye → 『クルアーンの示唆』  ※Birinci Şua
+sikk → シック  ※kâhin
+mudur → 行政長  ※nahiye müdürü
+aziz → 威力並びなき御方（アズィーズ）  ※esmâ
+yeni huruf → 新しい文字［訳注：ラテン文字］
+mevcud → 存在し給う御方（マウジュード）  ※isim
+uzlet → 隠棲
+sahsiyet → 人格
 
 ## Önceki bağlam (çevrilmeyecek)
 …ara iltifat etmeye ve takdir etmeye başladı. Hem malûmdur ki: Zindanda yüz cinayeti bulunan bir adam, nezarete memur zabit olsun, nefer olsun, her zaman onlarla görüşebilir. Halbuki bir ⟦P476⟧ senedir, hem âmir, hem nezarete memur hükûmet-i milliyece iki mühim zât kaç defa odamın yanından geçtikleri halde, kat'â ve aslâ ne benim ile görüştüler ve ne de halimi sordular. Ben evvel zannettim ki, adavetlerinden yanaşmıyorlar. Sonra tahakkuk etti ki, evhamlarından.. güya ben onları yutacağım gibi kaçıyorlar. İşte şu adamlar gibi eczası ve memurları bulunan bir hükûmeti, hükûmet diyerek merci' tanıyıp müracaat etmek, kâr-ı akıl değil, beyhude bir zillettir. Eski Said olsaydı Antere gibi diyecekti:
@@ -137,76 +197,139 @@ Eski Said yok. Yeni Said ise, ehl-i dünya ile konuşmayı manasız görüyor. D
 Adem-i müracaatımın sebeblerinden sekizincisi:
 
 == 2576 (tekrar; ÇEVRİLMEYECEK) "Gayr-ı meşru' bir muhabbetin neticesi, merhametsiz bir adavet olduğu" kaidesince, âdil olan kader-i İlahî, lâyık olmadıkları halde meylettiğim şu ehl-i dünyanı…
+   → 「正当ならざる愛の結末は、憐れみなき敵意である」という原則に従い、公正なるアッラーの定命は、それに値しない者たちであるにもかかわらず私が心を傾けた、この現世の徒の不義の手によって、私を苦しめている。私もまた、「私はこの苦しみに値する」と言っ…
 
 == 2577 (tekrar; ÇEVRİLMEYECEK) Hem istemediğim halde, birisi bana iyi dese, bana nezaret eden memur kıskanarak kızıyor; nüfuzunu kırayım diye vicdansızcasına tedbirler yapıyor; âmirlerinden i…
+   → また、私が望んでもいないのに、誰かが私のことを良く言えば、私を監視する役人は妬んで腹を立てる。「彼の影響力を挫いてやろう」と、良心のかけらもない手立てを⟦P76⟧講じる。上官たちに目をかけてもらおうとして、私を悩ませる。
 
 == 2578 (tekrar; ÇEVRİLMEYECEK) İşte böyle vaziyette bir adam, Cenab-ı Hak'tan başka kime müracaat eder? Hâkim kendi müddeî olsa, elbette ona şekva edilmez. Gel sen söyle bu hale ne diyeceğiz?…
+   → まさにこのような境遇にある者が、至高なるアッラーのほか、誰に願い出ることができようか。裁く者が自ら訴える側であるなら、当然、その者に訴え出ることはできない。さあ、あなたが言ってみよ、このありさまに何と言えばよいのか。あなたが何と言おうと………
 
 == 2579 (tekrar; ÇEVRİLMEYECEK) Hey bedbahtlar! Ben size ne yaptım ve ne yapıyorum? İmanınızın kurtulmasına ve saadet-i ebediyenize hizmet ediyorum! Demek hizmetim hâlis, lillah için olmamış k…
+   → ああ、不幸なる者たちよ！　私がおまえたちに何をしたというのか、何をしているというのか。おまえたちの信仰が救われるよう、おまえたちの永遠の幸福のために、奉仕しているのだ！　してみれば、私の奉仕は純粋な、アッラーの御ためのものではなかったのであ…
 
 == 2580 (tekrar; ÇEVRİLMEYECEK) حَسْبُنَا اللّٰهُ وَنِعْمَ الْوَك۪يلُ نِعْمَ الْمَوْلٰى وَنِعْمَ النَّص۪يرُ  derim.
+   → حَسْبُنَا اللّٰهُ وَنِعْمَ الْوَك۪يلُ ٭ نِعْمَ الْمَوْلٰى وَنِعْمَ النَّص۪يرُ［「われらにはアッラーがあれば足りる。何と善き、事を委ねるべき御方であられることか」（…
 
 == 2581 (tekrar; ÇEVRİLMEYECEK) اَلْبَاقِى هُوَ الْبَاقِى 
+   → اَلْبَاق۪ى هُوَ الْبَاق۪ى［永続なる御方、ただかれのみが永続し給う］
 
 == 2582 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
 
 == 2584 (tekrar; ÇEVRİLMEYECEK) Aziz, sıddık kardeşlerim!
+   → 親愛なる、誠実なる兄弟たちよ！
 
 @@ 2585
 Hapis musibetine düşenlere merhametkârane, sadakatla, hariçten gelen erzaklarına nezaret ve yardım edenlere kuvvetli bir teselliyi Üç Nokta'da beyan edeceğim:
 
 == 2586 (tekrar; ÇEVRİLMEYECEK) Birinci Nokta:
+   → 第一の論点
 
-== 2587 (sonra çevrilecek, ATLA) Hapiste geçen ömür günleri, herbir gün on gün kadar bir ibadet kazandırabilir ve fâni saatleri, meyveleri cihetiyle manen bâki saatlere çevirebilir ve beş-on sene ceza, milyonlar sene haps-i ebedîden …
+@@ 2587
+Hapiste geçen ömür günleri, herbir gün on gün kadar bir ibadet kazandırabilir ve fâni saatleri, meyveleri cihetiyle manen bâki saatlere çevirebilir ve beş-on sene ceza, milyonlar sene haps-i ebedîden kurtulmağa vesile olabilir. İşte ehl-i iman için bu pek büyük ve çok kıymetdar kazancın şartı, farz namazını kılmak ve hapse sebebiyet veren günahlardan tövbe etmek ve sabır içinde şükretmektir. Zâten hapis çok günahlara manidir, meydan vermiyor.
+~~ BENZER sozler:00811
+~~ KAYNAK: Hapiste geçen ömür günleri, herbir gün on gün kadar bir ibadet kazandırabilir ve fâni saatleri, meyveleri cihetiyle manen bâki saatlere çevirebilir ve beş-on sene ceza ile, milyonlar sene haps-i ebedîden kurtulmağa vesile olabilir. İşte ehl-i iman için bu pek büyük ve çok kıymetdar kazanç şartı, farz namazını kılmak ve hapse sebebiyet veren günahlardan tövbe etmek ve sabır içinde şükretmektir. Zâten hapis çok günahlara manidir, meydan vermiyor.
+~~ ÇEVİRİSİ: 獄中で過ぎる生の日々は、一日一日が十日にも相当する崇拝行為を得させ得る。また、そのはかない時間を、その果実の面から、意義の上で永続する時間へと変え得る。そして、五年、十年の刑によって、幾百万年もの永遠の牢獄を免れる手立てとなり得る。信仰の徒にとって、このきわめて大きく、まことに価値ある利得の条件とは、義務の礼拝を行うこと、獄の原因となった罪を悔悟すること、そして忍耐のうちに感謝することである。もとより、獄は多くの罪の妨げとなり、その余地を与えない。
 
 == 2588 (tekrar; ÇEVRİLMEYECEK) İkinci Nokta:
+   → 第二の論点
 
-== 2589 (sonra çevrilecek, ATLA) Zeval-i lezzet elem olduğu gibi, zeval-i elem dahi lezzettir. Evet herkes geçmiş lezzetli, safalı günlerini düşünse; teessüf ve tahassür elem-i manevîsini hissedip "Eyvah!" der. Ve geçmiş musibetli, e…
+@@ 2589
+Zeval-i lezzet elem olduğu gibi, zeval-i elem dahi lezzettir. Evet herkes geçmiş lezzetli, safalı günlerini düşünse; teessüf ve tahassür elem-i manevîsini hissedip "Eyvah!" der. Ve geçmiş musibetli, elemli günlerini tahattur etse; zevalinden bir manevî lezzet hisseder ki, "Elhamdülillah şükür, o bela sevabını bıraktı gitti" der. Ferah ile teneffüs eder. Demek bir saat muvakkat elem, zevaliyle ruhta bir manevî lezzet bırakır ve lezzetli saat, bilakis elem bırakır. Madem hakikat budur ve madem geçmiş musibet saatleri, elemleri ile beraber madum ve yok olmuş ve gelecek bela günleri şimdi madum ve yoktur ve yoktan elem yok ve madumdan elem gelmez. Meselâ, birkaç gün evvel aç ve susuz olmasından, bir-iki gün sonra aç ve susuz olmak ihtimalinden, bugün onlar niyetiyle mütemadiyen ekmek yese ve su içse, ne derece divaneliktir. Aynen öyle de, geçmiş ve gelecek elemli saatleri -ki hiç ve madum ve yok olmuşlar- şimdi onları düşünüp sabırsızlık göstermek ve kusurlu nefsini bırakıp, Allah'tan şekva etmek gibi "Oof! Of!" demek divaneliktir. Eğer sağa-sola yani geçmiş ve geleceğe karşı sabır kuvvetini dağıtmazsa ve hazır saate ve o güne karşı tutsa, tam kâfi gelir. Sıkıntı ondan bire iner. Hattâ şekva olmasın, ben bu üçüncü Medrese-i Yusufiyede, birkaç gün zarfında, hiç ömrümde görmediğim maddî ve manevî sıkıntılı, hastalıklı musibetimde, hususan Nur'un hizmetinden mahrumiyetimden gelen me'yusiyet ve kalbî ve ruhî sıkıntılar beni ezdiği sırada, inayet-i İlahiye bu mezkûr hakikatı gösterdi. Ben de sıkıntılı hastalığımdan, hapsimden ⟦P479⟧ razı oldum. Çünki benim gibi kabir kapısında bir bîçareye, gafletle geçebilir bir saati, on saat ibadet saatleri yapmak büyük bir kârdır diye şükreyledim.
+~~ BENZER sozler:00813
+~~ KAYNAK: Zeval-i lezzet elem olduğu gibi, zeval-i elem dahi lezzettir. Evet herkes geçmiş lezzetli, safalı günlerini düşünse; teessüf ve tahassür elem-i manevîsini hissedip "Eyvah" der ve geçmiş musibetli, elemli günlerini tahattur etse; zevalinden bir manevî lezzet hisseder ki: "Elhamdülillah şükür, o bela sevabını bıraktı gitti" der. Ferah ile teneffüs eder. Demek bir saat muvakkat elem, ruhta bir manevî lezzet bırakır ve lezzetli saat, bilakis elem bırakır. Madem hakikat budur ve ⟦P151⟧ madem geçmiş musibet saatleri, elemleri ile beraber madum ve yok olmuş ve gelecek bela günleri, şimdi madum ve yoktur ve yoktan elem yok ve madumdan elem gelmez. Meselâ, birkaç gün sonra aç ve susuz olmak ihtimalinden, bugün o niyetle mütemadiyen ekmek yese ve su içse, ne derece divaneliktir. Aynen öyle de, geçmiş ve gelecek elemli saatleri -ki hiç ve madum ve yok olmuşlar- şimdi düşünüp sabırsızlık göstermek ve kusurlu nefsini bırakıp, Allah'tan şekva etmek gibi "Of, of" etmek divaneliktir. Eğer sağa-sola yani geçmiş ve geleceklere sabır kuvvetini dağıtmazsa ve hazır saate ve güne karşı tutsa, tam kâfi gelir. Sıkıntı ondan bire iner. Hattâ şekva olmasın, ben bu üçüncü Medrese-i Yusufiyede, birkaç gün zarfında, hiç ömrümde görmediğim maddî ve manevî sıkıntılı, hastalıklı musibetimde, hususan Nur'un hizmetinden mahrumiyetimden gelen me'yusiyet ve kalbî ve ruhî sıkıntılar beni ezdiği sırada, inayet-i İlahiye bu mezkûr hakikatı gösterdi. Ben de sıkıntılı hastalığımdan ve hapsimden razı oldum. Çünki benim gibi kabir kapısında bir bîçareye, gafletle geçebilir bir saatini, on aded ibadet saatleri yapmak büyük kârdır diye şükreyledim.
+~~ ÇEVİRİSİ: 快さの衰滅が苦しみであるように、苦しみの衰滅もまた快さである。まことに、誰でも、過ぎ去った快く楽しい日々を思えば、惜しみと慕わしさとの精神的な苦しみを感じて「ああ」と言い、また、過ぎ去った災厄と苦しみの日々を思い起こせば、それが過ぎ去ったことから一種の精神的な快さを感じて、「アルハムドゥリッラー（称讃はアッラーに属す）、感謝すべきかな。あの災いは、報奨を残して去っていった」と言い、安堵の息をつく。すなわち、一時間の束の間の苦しみは、魂に一種の精神的な快さを残し、快い一時間は、反対に苦しみを残すのである。真理はこのとおりであり、⟦P151⟧しかも、過ぎ去った災厄の時間は、その苦しみもろともに無に帰して失せており、来るべき災いの日々は、いまはまだ無であって存在しない。そして、存在しないものからは苦しみはなく、無なるものからは苦しみは来ない。そうである以上、たとえば、幾日か後に飢え渇くかもしれないからといって、今日、そのつもりで絶えずパンを食べ、水を飲むとしたら、どれほどの狂気の沙汰であろうか。まさにそれと同じく、過ぎ去った、またこれから来る苦しみの時間――それらは何ものでもなく、無であり、存在しないのである――を、いま思って忍耐のなさを示し、欠点だらけの己のナフス（自我）をさしおいて、アッラーへの不満を訴えるかのように「ああ、ああ」と言うことは、狂気の沙汰である。もし、忍耐の力を右へ左へと、すなわち過去と未来とへ散らすことなく、目の前の時間と日とに向けて保つならば、それは十全に足りる。苦悩は十から一へと減る。現に、不満を訴えるつもりはないが、私は、この第三のユースフの学び舎（獄）において、数日のうちに、生涯で一度も見たことのない、物心両面の苦悩と病とに満ちた災厄のなかで、とりわけ『ヌール』への奉仕を奪われたことから来る絶望と、心と魂の苦悩とに押しつぶされていたとき、アッラーの御恩顧が、この先に述べた真理を示し給うた。そこで私も、苦悩に満ちた己の病と獄とに満足した。なぜなら、私のように墓の扉口に立つ哀れな者にとって、無自覚のうちに過ぎてしまいかねない一時間を、十の崇拝の時間とすることは、大きな利得だからである。そう言って、私は感謝を捧げた。
 
 == 2590 (tekrar; ÇEVRİLMEYECEK) Üçüncü Nokta:
+   → 第三の論点：
 
-== 2591 (sonra çevrilecek, ATLA) Şefkatkârane hizmetiyle yardım etmek ve muhtaç oldukları rızıklarını ellerine vermek ve manevî yaralarına tesellilerle merhem sürmek, az bir amel ile büyük bir kazanç var. Ve dışarıdan gelen yemekleri…
+@@ 2591
+Şefkatkârane hizmetiyle yardım etmek ve muhtaç oldukları rızıklarını ellerine vermek ve manevî yaralarına tesellilerle merhem sürmek, az bir amel ile büyük bir kazanç var. Ve dışarıdan gelen yemeklerini onlara vermek, aynı yemek kadar o gardiyan ve gardiyan ile beraber dâhilde ve hariçte bîçare mahpuslara çalışanlara bir sadaka hükmünde defter-i hasenatına yazılır. Hususan musibetzede, ihtiyar veya hasta veya fakir veya garib olsa, o sadaka-i maneviyenin sevabını çok ziyadeleştirir. İşte bu kıymetli kazancın şartı, farz namazını kılmaktır. Tâ ki o hizmeti, lillah için olsun. Hem bir şartı da sadakat ve şefkat ve sevinçle ve minnet etmemek tarzda yardımlarına koşmaktır.
+~~ BENZER sozler:00815
+~~ KAYNAK: Mahpuslara şefkatkârane hizmetle yardım etmek ve muhtaç oldukları rızıklarını ellerine vermek ve manevî yaralarına tesellilerle merhem sürmekte az bir amel ile büyük bir kazanç var ve dışarıdan gelen yemeklerini onlara vermek, aynı o yemek kadar o gardiyan ve gardiyan ile beraber dâhilde ve hariçte çalışanların -bir sadaka hükmünde- defter-i hasenatına yazılır. Hususan musibetzede, ihtiyar veya hasta veya fakir veya garib olsa, o sadaka-i maneviyenin sevabı çok ziyadeleşir.
+~~ ÇEVİRİSİ: 囚人たちに慈愛をもって仕えて助け、必要とする糧（リズク）をその手に渡し、その精神的な傷に慰めの膏薬を塗ることには、わずかな行いによる大きな利得がある。また、外から届く食べ物を彼らに渡すことは、ちょうどその食べ物と同じだけの施し（サダカ）にひとしいものとして、その看守と、看守とともに内と外とで働く人々の善行の帳簿に記される。とりわけ、災厄に遭った者が、老人、あるいは病人、あるいは貧者、あるいは身寄りのない他郷の者であるならば、その精神的な施しの報奨は、はなはだしく増し加わる。
+~~ BENZER sozler:00816
+~~ KAYNAK: İşte bu kıymetli kazancın şartı, farz namazını kılmaktır. Tâ ki o hizmeti, Lillah için olsun. Hem bir şartı da, sadakat ve şefkat ve sevinç ile ve minnet etmemek tarzda yardımlarına koşmaktır.
+~~ ÇEVİRİSİ: さて、この価値ある利得の条件は、義務の礼拝を行うことである。その奉仕が、アッラーのためのもの（リッラー）となるようにである。さらにもう一つの条件は、誠実さと慈愛と喜びとをもって、恩に着せることのない仕方で、彼らの助けに馳せ参じることである。
 
 @@ 2593 [başlık]
 Gençlik Rehberi'nin küçük bir haşiyesi
 
 == 2594 (tekrar; ÇEVRİLMEYECEK) بِاسْمِه۪ سُبْحَانَهُ 
+   → بِاسْمِهِ سُبْحَانَهُ［あらゆる欠如から超絶し給うアッラーの御名によって］
 
 == 2595 (tekrar; ÇEVRİLMEYECEK) Risale-i Nur'daki hakikî teselliye mahpuslar çok muhtaçtırlar. Hususan gençlik darbesini yeyip, taze ve şirin ömrünü hapiste geçirenlerin, Nurlara ekmek kadar i…
+   → 囚人たちは、『リサーレイ・ヌール』にある真の慰めを、大いに必要としている。とりわけ、若さの一撃を受け、みずみずしく甘美なその生涯を獄中で過ごしている者たちは、『ヌール』の諸書を、パンと同じほどに必要としている。まことに、若さの血気は、理性よ…
 
-== 2596 (sonra çevrilecek, ATLA) İşte bu asırda İslâm ve Türk gençleri kahramanane davranıp iki cihetten hücum eden bu tehlikeye karşı, Risale-i Nur'un Meyve ve Gençlik Rehberi gibi keskin kılınçlarıyla mukabele etmeleri elzemdir. Yo…
+@@ 2596
+İşte bu asırda İslâm ve Türk gençleri kahramanane davranıp iki cihetten hücum eden bu tehlikeye karşı, Risale-i Nur'un Meyve ve Gençlik Rehberi gibi keskin kılınçlarıyla mukabele etmeleri elzemdir. Yoksa o bîçare genç, hem dünya istikbalini ve mes'ud hayatını, hem âhiretteki saadetini ve hayat-ı bâkiyesini azablara, elemlere çevirip mahveder ve sû'-i istimal ve sefahetle hastahanelere ve hissiyat taşkınlıklarıyla hapishanelere düşer. Eyvahlar, esefler ile ihtiyarlığında çok ağlayacak. Eğer terbiye-i Kur'aniye ve Nur'un hakikatlarıyla kendini muhafaza eylese, tam bir kahraman genç ve mükemmel bir insan ve mes'ud bir Müslüman ve sair zîhayatlara, hayvanlara bir nevi sultan olur.
+~~ BENZER sozler:00798
+~~ KAYNAK: İşte bu asırda İslâm ve Türk gençleri kahramanane davranıp iki cihetten hücum eden bu tehlikeye karşı, Risale-i Nur'un Meyve ve Gençlik Rehberi gibi keskin kılınçlarıyla mukabele etmeleri elzemdir. Yoksa o bîçare genç, hem dünya istikbalini, hem mes'ud hayatını, hem âhiretteki saadetini ve hayat-ı bâkiyesini azablara, elemlere çevirip mahveder ve sû'-i istimal ve sefahetle hastahanelere ve hissiyatın taşkınlıklarıyla hapishanelere düşer. Eyvahlar, esefler ile ihtiyarlığında çok ağlayacak. Eğer terbiye-i Kur'aniye ve Nur'un hakikatlarıyla kendini muhafaza eylese, tam bir kahraman genç ve mükemmel bir insan ve mes'ud bir müslüman ve sair zîhayatlara, hayvanlara bir nevi sultan olur.
+~~ ÇEVİRİSİ: されば、この世紀において、イスラームの若者たち、トルコ人の若者たちは、英雄のごとく振る舞い、二つの方面から襲いかかるこの危険に対して、『リサーレイ・ヌール』の『果実の論考』や『青年の導き』のような鋭い剣をもって立ち向かうことが、何よりも必要である。さもなければ、その哀れな若者は、現世における将来をも、幸福な生をも、来世における幸福と永続する生をも、責め苦と苦しみとに変えて滅ぼし、誤用と放蕩とによって病院に、感情の無軌道によって監獄に落ちる。そして老いてから、嘆きと悔恨とともに、大いに泣くことになる。もし、クルアーンの薫陶と『ヌール』の諸真理とによって己を守り抜くならば、全き英雄たる若者、完成された人間、幸福なムスリムとなり、ほかの生命あるものと動物たちに対して、一種の王となるのである。
 
-== 2597 (sonra çevrilecek, ATLA) Evet bir genç, hapiste yirmidört saat her günkü ömründen tek bir saatini beş farz namazına sarfetse ve ekser günahlardan hapis mâni olduğu gibi o musibete sebebiyet veren hatadan dahi tövbe edip sair …
+@@ 2597
+Evet bir genç, hapiste yirmidört saat her günkü ömründen tek bir saatini beş farz namazına sarfetse ve ekser günahlardan hapis mâni olduğu gibi o musibete sebebiyet veren hatadan dahi tövbe edip sair zararlı, elemli günahlardan çekilse hem hayatına, hem istikbaline, hem vatanına, hem milletine, hem akrabasına büyük faidesi olması gibi; o on-onbeş senelik fâni gençlikle ebedî, parlak, bâki bir gençliği kazanacağını, başta Kur'an-ı Mu'ciz-ül Beyan, bütün Kütüb ve Suhuf-u Semaviye kat'î haber verip müjde ediyor. Evet o şirin, güzel gençlik nimetine istikametle, taatle şükretse hem ziyadeleşir, hem bâkileşir, hem lezzetlenir. Yoksa hem belalı olur, hem elemli, gamlı, kâbuslu olur, gider. Hem akrabasına, hem vatanına, hem milletine muzır bir serseri hükmüne geçirmeğe sebebiyet verir.
+~~ BENZER sozler:00799
+~~ KAYNAK: Evet bir genç, hapiste yirmidört saat her günkü ömründen tek bir saatini beş farz namazına sarfetse ve ekser günahlardan hapis mani olduğu gibi o musibete sebebiyet veren hatadan dahi tövbe edip sair zararlı, elemli günahlardan çekilse; hem hayatına, hem istikbaline, hem vatanına, hem milletine, hem akrabasına büyük bir faydası olması gibi o on-onbeş senelik fâni gençlikle ebedî parlak bir gençliği kazanacağını, başta Kur'an-ı Mu'ciz-ül Beyan, bütün Kütüb ve Suhuf-u Semaviye kat'î haber verip müjde ediyorlar.
+~~ ÇEVİRİSİ: まことに、一人の若者が、獄中で、日々の生の二十四時間のうち、ただ一時間を五度の義務の礼拝に費やし、また、獄が罪の大半を妨げているのに加えて、その災厄の原因となった過ちをも悔悟（タウバ）し、ほかの、害があり苦しみをもたらす罪からも身を引くならば、それは彼の生にも、将来にも、祖国にも、民族にも、親族にも、大いなる益となる。それと同じく、彼がその十年、十五年のはかない若さをもって、永遠の輝かしい若さを得るであろうことを、奇跡の語りなるクルアーンを筆頭に、天啓のすべての啓典と諸書とが、確かに告げ知らせ、吉報を与えている。
+~~ BENZER sozler:00800
+~~ KAYNAK: Evet o şirin, güzel gençlik nimetine istikametle, taatle şükretse; hem ziyadeleşir, hem bâkileşir, hem lezzetlenir. Yoksa hem belalı olur, hem elemli, gamlı, kâbuslu olur, gider. Hem akrabasına, hem vatanına, hem milletine muzır bir serseri hükmüne geçirmeğe sebebiyet verir.
+~~ ÇEVİRİSİ: まことに、その甘美にして美しい若さという恩恵に対し、正しい道に立つことと服従とをもって感謝するならば、その若さは、増し加わり、永続するものとなり、快いものとなる。さもなければ、それは災いに満ち、苦しみと憂いと悪夢とに満ちたものとなって、去ってゆく。そして、その若者を、親族にも、祖国にも、民族にも害をなす無頼の者にひとしいものと化す原因となる。
 
-== 2598 (sonra çevrilecek, ATLA) Eğer mahpus, zulmen mahkûm olmuş ise, farz namazını kılmak şartıyla, herbir saati, bir gün ibadet hükmünde olduğu gibi, o hapis onun hakkında bir çilehane-i uzlet olup eski zamanda mağaralara girerek …
+@@ 2598
+Eğer mahpus, zulmen mahkûm olmuş ise, farz namazını kılmak şartıyla, herbir saati, bir gün ibadet hükmünde olduğu gibi, o hapis onun hakkında bir çilehane-i uzlet olup eski zamanda mağaralara girerek ibadet eden münzevi sâlihlerden sayılabilirler.
+~~ BENZER sozler:00801
+~~ KAYNAK: Eğer mahpus, zulmen mahkûm olmuş ise, farz namazını kılmak şartıyla, herbir saati, bir gün ibadet olduğu gibi, o hapis onun hakkında bir çilehane-i uzlet olup eski zamanda mağaralara girerek ibadet eden münzevi sâlihlerden sayılabilirler.
+~~ ÇEVİRİSİ: もし囚人が、不当に有罪とされた者であるならば、義務の礼拝を行うという条件のもとに、その一時間一時間は、一日の崇拝行為（イバーダ）に相当する。それとともに、その獄は、彼にとって、隠棲のうちに己を鍛える庵となり、彼は、いにしえに洞窟に入って崇拝行為に励んだ、世を離れた正しき人々の一人に数えられ得るのである。
 
-== 2599 (sonra çevrilecek, ATLA) Eğer fakir veya ihtiyar veya hasta ve iman hakikatlarına müştak ise; farzını yapmak ve tövbe etmek şartıyla herbir saatleri dahi yirmişer saat ibadet olup hapis ona bir istirahathane ve merhametkârane…
+@@ 2599
+Eğer fakir veya ihtiyar veya hasta ve iman hakikatlarına müştak ise; farzını yapmak ve tövbe etmek şartıyla herbir saatleri dahi yirmişer saat ibadet olup hapis ona bir istirahathane ve merhametkârane ona bakan dostlar için bir muhabbethane, bir terbiyehane, bir dershane hükmüne geçer. O hapiste durmakla haricindeki müşevveş, her tarafta günahların hücumlarına maruz serbestiyetten daha ziyade hoşlanabilir. Hapisten tam terbiye alır. Çıktığı zaman bir katil, bir müntakim olarak değil, belki tövbekâr, tecrübeli, terbiyeli, millete menfaatli bir adam çıkar. Hattâ Denizli hapsindeki zâtların az bir zamanda Nurlardan fevkalâde hüsn-ü ahlâk dersini alanlarını gören bazı alâkadar zâtlar demişler ki: "Terbiye için onbeş sene hapse ⟦P481⟧ atmaktansa, onbeş hafta Risale-i Nur dersini alsalar, daha ziyade onları ıslah eder."
+~~ BENZER sozler:00802
+~~ KAYNAK: Eğer fakir ve ihtiyar ve hasta ve iman hakikatlarına müştak ise; farzını yapmak ve tövbe etmek şartıyla herbir saatleri yirmişer saat ibadet olup hapis ona bir istirahathane ve merhametkârane ona bakan dostlar için bir muhabbethane, bir terbiyehane, bir dershane hükmüne geçer. O hapiste durmakla hariçteki müşevveş, her taraftaki günahların hücumuna maruz serbestiyetten daha ziyade hoşlanabilir. Hapisten tam terbiye alır. Çıktığı zaman bir katil, bir müntakim olarak değil, belki tövbekâr, tecrübeli, terbiyeli, millete menfaatli bir adam çıkar. Hattâ Denizli hapsindeki zâtların az zamanda Nurlardan fevkalâde hüsn-ü ahlâk dersini alanlarını gören bazı alâkadar zâtlar demişler ki: "Terbiye için onbeş sene hapse atmaktan ise, onbeş hafta Risale-i Nur dersini alsalar, daha ziyade onları ıslah eder."
+~~ ÇEVİRİSİ: もし貧しく、老い、病んでおり、しかも信仰の諸真理を慕い求める者であるならば、その義務を果たし、悔悟するという条件のもとに、その一時間一時間は、それぞれ二十時間の崇拝行為となる。獄は彼にとって一つの休息の家となり、また、憐れみをもって彼の世話をする友たちにとって、愛の家、薫陶の家、学びの家にひとしいものとなる。彼は、その獄にとどまることを、外の、混乱した、四方からの罪の襲来にさらされた自由よりも、いっそう好ましく感じ得るのである。彼は獄から全き薫陶を受ける。出る時には、人殺しとして、復讐者としてではなく、むしろ、悔悟した、経験を積んだ、薫陶を受けた、民族に益をなす人間として出る。現に、デニズリの獄にいた人々のうち、短い期間に『ヌール』の諸書から並外れて美しい徳性の教えを受けた者たちを見て、この件に関わりのある一部の人々は、こう言ったほどである。「更生のために十五年、獄に入れておくよりも、十五週間、『リサーレイ・ヌール』の教えを受けさせるほうが、彼らをいっそうよく正すであろう」
 
 @@ 2600
 Madem ölüm ölmüyor ve ecel gizlidir, her vakit gelebilir ve madem kabir kapanmıyor, kafile kafile arkasından gelenler oraya girip kayboluyorlar ve madem bu hayat-ı dünyeviye gayet sür'atle gidiyor ve madem ölüm, ehl-i iman hakkında i'dam-ı ebedîden terhis tezkeresine çevrildiğini, hakikat-ı Kur'aniye ile Risale-i Nur güneş gibi göstermiş ve ehl-i dalalet ve sefahet hakkında göz ile göründüğü gibi bir i'dam-ı ebedîdir, bütün mahbubatından ve mevcudattan bir firak-ı lâyezalîdir. Elbette ve elbette hiçbir şübhe kalmaz ki, en bahtiyar odur ki; sabır içinde şükredip hapis müddetinden tam istifade ederek, Nurlar dersini alarak, istikamet dairesinde imanına ve Kur'ana hizmete çalışır.
+~~ BENZER sozler:00803
+~~ KAYNAK: Madem ölüm ölmüyor ve ecel gizlidir, her vakit gelebilir ve madem kabir kapanmıyor, kafile kafile arkasında gelenler oraya girip kayboluyorlar ve madem ölüm, ehl-i iman hakkında i'dam-ı ebedîden terhis tezkeresine çevrildiği, hakikat-ı Kur'aniye ile gösterilmiş ve ehl-i dalalet ve sefahet hakkında göz ile göründüğü gibi bir i'dam-ı ebedîdir; bütün mahbubatından ve mevcudattan bir firak-ı lâyezalîdir. Elbette ve elbette hiç şübhe kalmaz ki, en bahtiyar odur ki; sabır içinde şükretmek ve hapis müddetinden tam istifade ederek Nurların dersini alarak istikamet dairesinde, imanına ve Kur'ana hizmete çalışmaktır.
+~~ ÇEVİRİSİ: 死は死に絶えることがなく、定められた寿命は隠されていて、いつでも来得る以上、また、墓は閉ざされることがなく、後から後から来る者たちが、隊をなしてそこへ入っては姿を消してゆく以上、また、死は、信仰の徒にとっては、永遠の処刑から除隊の許可証へと変えられていることが、クルアーンの真理によって示されており、迷誤と放蕩の徒にとっては、目に見えるとおり永遠の処刑であり、愛するすべてのもの、存在物のすべてからの、終わりなき別離である以上、断じて断じて、いささかの疑いも残らない。最も幸いなる者とは、忍耐のうちに感謝し、獄の期間を十全に生かして『ヌール』の諸書の教えを受け、正しい道の範囲の中で、己の信仰とクルアーンとへの奉仕に努める者である。
 
-== 2601 (sonra çevrilecek, ATLA) Ey zevk ve lezzete mübtela insan! Ben yetmiş yaşımda binler tecrübelerle ve hüccetlerle ve hâdiselerle aynelyakîn bildim ki: Hakikî zevk ve elemsiz lezzet ve kedersiz sevinç ve hayattaki saadet yalnız…
+@@ 2601
+Ey zevk ve lezzete mübtela insan! Ben yetmiş yaşımda binler tecrübelerle ve hüccetlerle ve hâdiselerle aynelyakîn bildim ki: Hakikî zevk ve elemsiz lezzet ve kedersiz sevinç ve hayattaki saadet yalnız imandadır ve iman hakikatleri dairesinde bulunur. Yoksa dünyevî bir lezzette çok elemler var. Bir üzüm tanesi yedirir on tokat vurur, hayatın lezzetini kaçırır.
+~~ BENZER sozler:00804
+~~ KAYNAK: Ey zevk ve lezzete mübtela insan! Ben yetmişbeş yaşımda binler tecrübelerle ve hüccetlerle ve hâdiselerle aynelyakîn bildim ki: Hakikî zevk ve elemsiz lezzet ve kedersiz sevinç ve hayattaki saadet yalnız imandadır ve iman hakikatleri dairesinde bulunur. Yoksa dünyevî bir lezzette çok elemler var. Bir üzüm tanesini yedirir, on tokat vurur gibi hayatın lezzetini kaçırır.
+~~ ÇEVİRİSİ: 楽しみと快楽とに囚われた人間よ！　私は齢七十五にして、幾千もの経験と、明証と、出来事とをもって、目睹による確信をもって知った。真の楽しみ、苦しみなき快さ、憂いなき喜び、そして生における幸福は、ただ信仰のうちにのみあり、信仰の諸真理の範囲の中に見いだされる。さもなければ、現世の一つの快楽のうちには、多くの苦しみがある。葡萄の一粒を食べさせては、平手打ちを十も食らわせるかのように、生の快さを奪い去るのである。
 
-== 2602 (sonra çevrilecek, ATLA) Ey hapis musibetine düşen bîçareler! Madem dünyanız ağlıyor ve tatlı hayatınız acılaştı; çalışınız, âhiretiniz dahi ağlamasın ve hayat-ı bâkiyeniz gülsün, tatlılaşsın, hapisten istifade ediniz. Nasıl …
+@@ 2602
+Ey hapis musibetine düşen bîçareler! Madem dünyanız ağlıyor ve tatlı hayatınız acılaştı; çalışınız, âhiretiniz dahi ağlamasın ve hayat-ı bâkiyeniz gülsün, tatlılaşsın, hapisten istifade ediniz. Nasıl bazan ağır şerait altında düşman karşısında bir saat nöbet, bir sene ibadet hükmüne geçebilir. Öyle de, sizin ağır şerait altında herbir saat ibadet zahmeti; çok saatler olup, o zahmetleri rahmetlere çevirir.
+~~ BENZER sozler:00805
+~~ KAYNAK: Ey hapis musibetine düşen bîçareler!. Madem dünyanız ağlıyor ve hayatınız acılaştı; çalışınız, âhiretiniz dahi ağlamasın ve hayat-ı bâkiyeniz gülsün, tatlılaşsın, hapisten istifade ediniz. Nasıl bazan ağır şerait altında düşman karşısında bir saat nöbet, bir sene ibadet hükmüne geçebilir. Öyle de, sizin bu ağır şerait altında herbir saat ibadet zahmeti; çok saatler olup, o zahmetleri rahmetlere çevirir.
+~~ ÇEVİRİSİ: 獄という災厄に陥った哀れなる者たちよ！　あなたがたの現世が泣いており、あなたがたの生が苦いものとなった以上、努めよ。あなたがたの来世までもが泣くことのないように、あなたがたの永続する生がほほえみ、甘くなるように、獄を生かして用いよ。ときに、過酷な条件のもと、敵を前にした一時間の歩哨が、一年の崇拝行為に相当し得る。それと同じく、あなたがたのこの過酷な条件のもとでは、一時間一時間の崇拝行為の労苦は、多くの時間に相当するものとなり、その労苦を慈悲へと変えるのである。
 
 == 2604 (tekrar; ÇEVRİLMEYECEK) Aziz, sıddık kardeşlerim!
+   → 親愛なる、誠実なる兄弟たちよ！
 
 @@ 2605
 Sizi ta'ziye değil, belki tebrik ediyorum. Madem kader-i İlahî bizi bu üçüncü Medrese-i Yusufiye'ye bir hikmet için sevketti ve bir kısım rızkımızı bize burada yedirecek ve rızkımız bizi buraya çağırdı ve madem şimdiye kadar kat'î tecrübelerle ⟦A1: عَسٰٓى اَنْ تَكْرَهُوا شَيْئًا وَهُوَ خَيْرٌ لَكُمْ⟧ [Meali: "Belki sevmediğiniz şey hakkınızda hayırlıdır." Bakara Sûresi, 2:216.] sırrına inayet-i İlahiye bizi mazhar etmiş ve madem Medrese-i Yusufiye'deki yeni kardeşlerimiz ⟦P482⟧ herkesten ziyade Nurlardaki teselliye muhtaçtırlar ve adliyeciler, memurlardan ziyade Nur kaidelerine ve sair kudsî kanunlarına ihtiyaçları var ve madem Nur nüshaları pek kesretle hariçteki vazifenizi görüyorlar ve fütuhatları tevakkuf etmiyor ve madem burada herbir fâni saat, bâki ibadet saatleri hükmüne geçer, elbette biz bu hâdiseden -mezkûr noktalar için- kemal-i sabır ve metanet içinde mesrurane şükretmemiz lâzımdır. Denizli hapsinde teselli için yazdığımız bütün o küçük mektubları size de aynen tekrar ederim. İnşâallah o hakikatlı fıkralar sizi de müteselli ederler.
 
 == 2607 (tekrar; ÇEVRİLMEYECEK) Aziz, sıddık kardeşlerim!
+   → 親愛なる、誠実なる兄弟たちよ！
 
 == 2608 (tekrar; ÇEVRİLMEYECEK) Evvelâ:
+   → 第一に、
 
 @@ 2609
 Hadsiz şükür ederim ki: Risale-i Nur'un hakikî sahibleri olan müftüler, vaizler, imamlar, hocalardan manevî kahramanlar meydana çıktılar. Şimdiye kadar Nur'un fedakârları; gençler, mektebliler, muallimler idi. Bin bârekâllah Edhem İbrahimler, Ali Osmanlar ehl-i medresenin yüzlerini ak ettiler, çekingenliklerini cesarete çevirdiler.
 
 == 2610 (tekrar; ÇEVRİLMEYECEK) Sâniyen:
+   → 第二に、
 
 @@ 2611
 Hâlisane faaliyetlerinden ve heyecanlarından neş'et eden bu hâdiseden teessüf etmesinler. Çünki Denizli hapsi netice itibariyle, ihtiyatsız hareket edenleri tebrik ettirdi. Zahmet pek az, faide-i maneviye pek çok oldu. İnşâallah bu üçüncü Medrese-i Yusufiye, ikinciden geri kalmayacak.
 
 == 2612 (tekrar; ÇEVRİLMEYECEK) Sâlisen:
+   → 第三に、
 
 @@ 2613
 Meşakkat derecesinde sevabın ziyadeleşmesi cihetinde, bu şiddetli hale şükretmeliyiz. Vazifemiz olan hizmet-i imaniyeyi ihlasla yapmağa çalışmalı; vazife-i İlahiye olan muvaffakıyet ve hayırlı neticeleri vermek cihetine karışmamalıyız.
@@ -224,30 +347,37 @@ Yirmiiki sene tecrid-i mutlak içinde geçen hayatım ve yetmişbeş yaşında v
 Hem büyük bir ricam var, beni hastahaneye sevketmeyiniz. Bütün hayatımda, hususan bu yirmiiki sene tecrid-i mutlak ömrümde tahammül edemediğim bir vaziyete, yani tanımadığım hastabakıcıların hükmü altına mecbur etmeyiniz. Gerçi bu sıralarda kabre girmeyi hoş görmeğe başlamıştım. Fakat insaniyetlerini gördüğüm bu hapsin heyet-i idaresinin hatırları ve mahpusların tesellileri için şimdilik hapsi kabre tercih ettim.
 
 == 2620 (tekrar; ÇEVRİLMEYECEK) Aziz, sıddık kardeşlerim!
+   → 親愛なる、誠実なる兄弟たちよ！
 
 == 2621 (tekrar; ÇEVRİLMEYECEK) Evvelâ:
+   → 第一に、
 
 @@ 2622
 Benim şahsıma edilen eziyet ve ihanetlerden müteessir olmayınız. Çünki Risale-i Nur'da bir kusur bulamıyorlar, onun bedeline benim ehemmiyetsiz ve çok kusurlu şahsımla uğraşıyorlar. Ben bundan memnunum. Risale-i Nur'un selâmetine ve şerefine binler şahsî elemler, belalar, tahkirler görsem; yine müftehirane şükretmek, Nur'dan aldığım dersin muktezasıdır ve onun için bana bu cihette acımayınız.
 
 == 2623 (tekrar; ÇEVRİLMEYECEK) Sâniyen:
+   → 第二に、
 
 @@ 2624
 Pek geniş ve şiddetli ve merhametsiz bu taarruz ve hücum, şimdilik yirmiden bire indi. Binler haslar yerinde birkaç zât ve yüzbinler alâkadarlar bedeline mahdud birkaç yeni kardeşleri topladılar. Demek inayet-i İlahiye ile pek hafif bir surete çevrilmiş.
 
 == 2625 (tekrar; ÇEVRİLMEYECEK) Sâlisen:
+   → 第三に、
 
 @@ 2626
 İnayet-i Rabbaniye ile iki sene aleyhimizde plân çeviren sâbık vali def'oldu ve aleyhimizde pek ziyade evhamlandırılan Dâhiliye Vekili'nin hemşehriliği ve nesilce cedleri ziyade dindarlık cihetiyle bu dehşetli hücumu pek çok hafifleştirdiğine kuvvetli bir ihtimal var. Onun için me'yus olmayınız ve telaş etmeyiniz.
 
 == 2627 (tekrar; ÇEVRİLMEYECEK) Râbian:
+   → 第四に、
 
 @@ 2628
 Pek çok tecrübelerle ve hâdiselerle kat'î kanaat verecek bir tarzda, Risale-i Nur'un ağlamasıyla ya zemin titrer veya hava ağlar. Gözümüzle çok gördüğümüz ve kısmen mahkemede dahi isbat ettiğimiz gibi; tahminimce, bu kış emsalsiz bir tarzda yaz gibi -bidayette- gülmesi, Risale-i Nur'un perde altında teksir makinesiyle gülmesine ve intişarına tevafuku ve her tarafta taharri ve müsadere endişesiyle tevakkufla ağlamasına, birdenbire kış dehşetli hiddeti ve ağlamasıyla tetabuku, kuvvetli bir emaredir ki, hakikat-ı Kur'aniyenin bu asırda parlak bir mu'cize-i kübrasıdır, zemin ve kâinat onun ile alâkadar...
 
 == 2629 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
 
 == 2631 (tekrar; ÇEVRİLMEYECEK) Aziz, sıddık kardeşlerim!
+   → 親愛なる、誠実なる兄弟たちよ！
 
 @@ 2632
 Bugün birden hatıra geldi ki; mes'ele-i Nuriye münasebetiyle bu medreseye kader-i İlahî ve kısmetin sevkiyle gelenleri ta'ziye yerine tebrik eyle. Çünki ekseriyetin herbiri yirmi, otuz, belki yüz, belki bin masum kardeşlerimize bedel gelip onları bir derece zahmetten kurtarıyor. Hem Nur'la imana hizmetiniz devam etmekle beraber, herbiri az zamanda çok hizmet etmiş, bazıları on senede yüz senelik iş görmüş gibidir. Hem bu yeni Medrese-i Yusufiye'nin imtihanında bulunup onun geniş ve küllî ve kıymetdar neticelerine bilfiil hissedar olmak için bu zahmetli mücahedeye giriyorlar. Ve kolayca, görmelerine müştak oldukları hâlis, sadık kardeşlerini görüp tatlı bir ders alıp veriyorlar. Hem madem dünyanın istirahat zamanları devam etmiyor, boşu boşuna gidiyor; elbette böyle az zahmetle çok kâr kazananlar tebrike lâyıktırlar.
@@ -256,25 +386,31 @@ Bugün birden hatıra geldi ki; mes'ele-i Nuriye münasebetiyle bu medreseye kad
 Kardeşlerim, bu geniş hücum, Risale-i Nur'un fütuhatına karşıdır. Fakat anladılar ki; Nurlara iliştikçe daha ziyade parlar, ders dairesi genişlenip ehemmiyet kesbeder ve mağlub olmaz. Yalnız "sırran tenevverat" perdesi altına girer. Onun için plânı değiştirdiler, zahiren Nurlara ilişmiyorlar. Biz madem inayet altındayız, elbette kemal-i sabır içinde şükretmeliyiz.
 
 == 2635 (tekrar; ÇEVRİLMEYECEK) بِاسْمِه۪ سُبْحَانَهُ 
+   → بِاسْمِهِ سُبْحَانَهُ［あらゆる欠如から超絶し給うアッラーの御名によって］
 
 == 2636 (tekrar; ÇEVRİLMEYECEK) Aziz, sıddık kardeşlerim!
+   → 親愛なる、誠実なる兄弟たちよ！
 
 @@ 2637
 Garib ve latif iki halimi beyan etmek lâzım geldi:
 
 == 2638 (tekrar; ÇEVRİLMEYECEK) Birincisi:
+   → 第一は、
 
 @@ 2639
 Benim tecrid-i mutlakta sizin gibi canımdan ziyade sevdiğim kardeşlerimle serbest görüşemediğimde bir inayet-i İlahiye ve bir maslahat bulunduğu kalbime ihtar edildi. Çünki elli lirayı yolda sarfedip görüşmek için Emirdağı'na gelerek elli dakika, bazı on dakika, bazı hiç görüşmeden giden çok âhiret kardeşlerimiz, birer bahane ile kendilerini bu Medrese-i Yusufiye'ye atacaklardı. Benim dar vaktim ve inzivadan gelen halet-i ruhiyem bıraksa, o fedakâr dostlar ile tam sohbet etmeğe hizmet-i Nuriye müsaade etmezdi.
 
 == 2640 (tekrar; ÇEVRİLMEYECEK) İkincisi:
+   → 第二は、
 
 @@ 2641
 Bir zaman meşhur bir allâmeyi, harbin müteaddid cephesinde cihada gidenler görmüşler, ona demişler. O da demiş: "Bana sevab kazandırmak ve derslerimden ehl-i imana istifade ettirmek için benim şeklimde bazı evliyalar benim yerimde işler görmüşler." Aynen bunun gibi, Denizli'de câmilerde beni gördükleri hattâ resmen ihbar edilmiş ve müdür ve gardiyana aksetmiş. Bazıları telaş ederek, "Kim ona hapishane kapısını açıyor?" demişler. Hem burada dahi aynen öyle oluyor. Halbuki benim çok kusurlu, ehemmiyetsiz şahsiyetime pek cüz'î bir hârika isnadına bedel, Risale-i Nur'un hârikalarını isbat edip gösteren Sikke-i Gaybî Mecmuası yüz derece, belki bin derece ziyade Nurlara itimad kazandırır ve makbuliyetine imza basar. Hususan Nur'un kahraman talebeleri, hakikaten hârika halleri ve kalemleriyle imza basıyorlar.
 
 == 2642 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
 
 == 2644 (tekrar; ÇEVRİLMEYECEK) Aziz, sıddık kardeşlerim!
+   → 親愛なる、誠実なる兄弟たちよ！
 
 @@ 2645
 Beni merak etmeyiniz, ben sizinle beraber bir binada bulunduğumdan bahtiyarım, memnun ve mesrurum.
@@ -286,23 +422,43 @@ Beni merak etmeyiniz, ben sizinle beraber bir binada bulunduğumdan bahtiyarım,
 ⟦A1: اِنَّ مَعَ الْعُسْرِ يُسْرًا⟧ [Meali: "Gerçekten zorlukla beraber bir kolaylık vardır." İnşirah Sûresi, 94:6.] sırrıyla, inayet-i İlahiye inşâallah çabuk imdadımıza yetişir.
 
 == 2649 (tekrar; ÇEVRİLMEYECEK) Aziz, sıddık kardeşlerim!
+   → 親愛なる、誠実なる兄弟たちよ！
 
 @@ 2650
 Risale-i Nur benim bedelime sizlerle görüşür, derse müştak yeni kardeşlerimize güzelce ders verir. Nurlarla ya okumak veya okutmak veya yazmak suretindeki meşguliyet; tecrübelerle kalbe ferah, ruha rahat, rızka bereket, vücuda sıhhat veriyor. Şimdi Hüsrev gibi Nur kahramanı size ihsan edildi. İnşâallah bu medrese-i Yusufiye dahi, Medreset-üz Zehra'nın bir mübarek dershanesi olacak. Ben şimdiye kadar Hüsrev'i ehl-i dünyaya göstermiyordum, gizlerdim. Fakat neşredilen mecmualar, onu ehl-i siyasete tamamıyla gösterdi, gizli birşey kalmadı. Onun için ben onun iki-üç hizmetini has kardeşlerime izhar ettim. Hem ben, hem o, daha gizlemek değil, lüzum ise aynı hakikat beyan edilecek. Fakat şimdilik karşımızda hakikatı dinleyecekler içinde dehşetli ve tezahür etmiş iki muannid; hem zındıka, hem komünist hesabına -biri Emirdağı'nda malûm olmuş, ⟦P487⟧ biri de burada- gayet dessasane, aleyhimizde iftiralarla memurları ürkütmeğe çalışıyorlar. Onun için biz şimdilik çok ihtiyat edip telaş etmemek ve inayet-i İlahiyenin imdadımıza gelmesini tevekkül ile beklemek lâzımdır.
 
 == 2652 (tekrar; ÇEVRİLMEYECEK) Ey hapis arkadaşlarım ve din kardeşlerim!
+   → わが獄の仲間たちよ、わが信仰の兄弟たちよ！
 
 == 2653 (tekrar; ÇEVRİLMEYECEK) Size hem dünya azabından, hem âhiret azabından kurtaracak bir hakikatı beyan etmek, kalbime ihtar edildi. O da şudur:
+   → あなたがたを、現世の責め苦からも、来世の責め苦からも救う一つの真理を説き明かすようにと、私の心に注意が与えられた。それはこうである。
 
-== 2654 (sonra çevrilecek, ATLA) Meselâ, birisi birisinin kardeşini veya akrabasını öldürmüş. Bir dakika o hiddet yüzünden milyonlar dakika hem kalbî sıkıntı, hem hapis azabını çeker. Ve maktulün akrabası dahi intikam endişesiyle ve …
+@@ 2654
+Meselâ, birisi birisinin kardeşini veya akrabasını öldürmüş. Bir dakika o hiddet yüzünden milyonlar dakika hem kalbî sıkıntı, hem hapis azabını çeker. Ve maktulün akrabası dahi intikam endişesiyle ve karşısında düşmanını düşünmesiyle, hayatının lezzetini ve ömrünün zevkini kaçırır. Hem korku, hem hiddet azabını çekiyor. Bunun tek bir çaresi var: O da, Kur'anın emrettiği ve hak ve hakikat ve maslahat ve insaniyet ve İslâmiyet iktiza ve teşvik ettikleri olan barışmak ve musalaha etmektir. Evet, hakikat ve maslahat sulhtur. Çünki ecel birdir, değişmez. O maktul, herhalde ecel geldiğinden daha dünyada kalmayacaktı. O katil ise, o kaza-i İlahiyeye vasıta olmuş. Eğer barışmak olmazsa, iki taraf da daima korku ve intikam azabını çekerler. Onun içindir ki, "Üç günden fazla bir mü'min diğer bir mü'mine küsmemek" İslâmiyet emrediyor.
+~~ BENZER sozler:00822
+~~ KAYNAK: Meselâ: Birisi birinin kardeşini veya bir akrabasını öldürmüş. Bir dakika intikam lezzetiyle bir katl, milyonlar dakika hem kalbî sıkıntı, hem hapis azabını çektirir ve maktulün akrabası dahi intikam endişesiyle ve karşısında düşmanını düşünmesiyle, hayatının lezzetini ve ömrünün zevkini kaçırır. Hem korku, hem hiddet azabını çekiyor. Bunun tek bir çaresi var. O da Kur'anın emrettiği ve hak ve hakikat ve maslahat ve insaniyet ve İslâmiyet iktiza ve teşvik ettikleri olan, barışmak ve musalaha etmektir.
+~~ ÇEVİRİSİ: たとえば、ある者が、別の者の兄弟、あるいは親族の一人を殺したとする。一分間の復讐の快楽による一つの殺人は、幾百万分にもわたって、心の苦悩と獄の責め苦との双方を味わわせる。殺された者の親族もまた、復讐への焦慮と、目の前に敵を思い描くこととによって、その生の快さと、生涯の楽しみとを失う。恐れの責め苦と怒りの責め苦とを、ともに受けるのである。これには、ただ一つの手立てしかない。それは、クルアーンが命じ、また、正義と真理と福利と人間性とイスラームとが求め、かつ勧めている、和解し、和睦することである。
+~~ BENZER sozler:00823
+~~ KAYNAK: Evet, hakikat ve maslahat sulhtur. Çünki ecel birdir, değişmez. O maktul, herhalde ecel geldiğinden daha ziyade kalmayacaktı. O katil ise, o kaza-i İlahiyeye vasıta olmuş. Eğer barışmak olmazsa, iki taraf da daima korku ve intikam azabını çekerler. Onun içindir ki; "Üç günden fazla bir mü'min diğer bir mü'mine küsmemek" İslâmiyet emrediyor. Eğer o katl, bir adavetten ve bir kinli garazdan gelmemişse ve bir münafık o fitneye vesile olmuş ise; çabuk barışmak elzemdir. Yoksa o cüz'î musibet büyük olur, devam eder. Eğer barışsalar ve öldüren tövbe etse ve maktule her vakit dua etse, o halde her iki taraf çok kazanırlar ve kardeş gibi olurlar. Bir gitmiş kardeşe bedel, birkaç dindar kardeşleri kazanır. Kaza ve kader-i İlahîye teslim olup düşmanını afveder ve bilhâssa madem Risale-i Nur dersini dinlemişler, elbette mabeynlerinde bulunan bütün küsmekleri ⟦P153⟧ bırakmağa hem maslahat ve istirahat-ı şahsiye ve umumiye, hem Nur dairesindeki uhuvvet iktiza ediyor.
+~~ ÇEVİRİSİ: まことに、真理と福利とは、和睦にある。なぜなら、定められた寿命は一つであり、変わることがないからである。殺された者は、いずれにせよ、その寿命が来た以上、それより長くとどまることはなかったのである。殺した者はといえば、アッラーのその定めの執行（カダー）の媒介となったのである。もし和解がなければ、双方とも、絶えず恐れと復讐との責め苦を受けつづける。それゆえにこそ、イスラームは「信者は、ほかの信者に対して、三日を超えて仲違いしてはならない」と命じているのである。もし、その殺人が、敵意から、また恨みを含んだ悪意から出たものではなく、一人の偽信者がその争乱の媒介となったのであれば、速やかに和解することが何よりも必要である。さもなければ、その小さな災厄は大きくなり、続いてゆく。もし彼らが和解し、殺した者が悔悟し、殺された者のためにいつも祈願するならば、その場合、双方とも多くのものを得、兄弟のようになる。一人の去った兄弟に代えて、幾人もの信心深い兄弟を得るのである。アッラーの定めの執行と定命（カダル）とに帰順して、己の敵を赦すのである。しかも、とりわけ、彼らは『リサーレイ・ヌール』の教えを聴いたのであるから、互いの間にあるすべての仲違いを⟦P153⟧捨てることを、個人と全体との福利と安らぎも、また『ヌール』の輪の中にある同胞愛も、必ずや求めているのである。
 
-== 2655 (sonra çevrilecek, ATLA) Eğer o katl, bir adavetten ve bir kinli garazdan gelmemişse ve bir münafık o fitneye vesile olmuş ise; çabuk barışmak elzemdir. Yoksa o cüz'î musibet büyük olur, devam eder. Eğer barışsalar ve öldüren…
+@@ 2655
+Eğer o katl, bir adavetten ve bir kinli garazdan gelmemişse ve bir münafık o fitneye vesile olmuş ise; çabuk barışmak elzemdir. Yoksa o cüz'î musibet büyük olur, devam eder. Eğer barışsalar ve öldüren tövbe etse ve maktule her vakit dua etse, o halde her iki taraf çok kazanırlar ve kardeş gibi olurlar. Bir gitmiş kardeşe bedel, birkaç dindar kardeşleri kazanır. Kaza ve kader-i İlahîye teslim olup düşmanını afveder ve bilhâssa madem Risale-i Nur dersini dinlemişler, elbette mabeynlerinde bulunan bütün küsmekleri bırakmağa hem maslahat ve istirahat-ı şahsiye ve umumiye iktiza ediyorlar.
+~~ BENZER sozler:00823
+~~ KAYNAK: Evet, hakikat ve maslahat sulhtur. Çünki ecel birdir, değişmez. O maktul, herhalde ecel geldiğinden daha ziyade kalmayacaktı. O katil ise, o kaza-i İlahiyeye vasıta olmuş. Eğer barışmak olmazsa, iki taraf da daima korku ve intikam azabını çekerler. Onun içindir ki; "Üç günden fazla bir mü'min diğer bir mü'mine küsmemek" İslâmiyet emrediyor. Eğer o katl, bir adavetten ve bir kinli garazdan gelmemişse ve bir münafık o fitneye vesile olmuş ise; çabuk barışmak elzemdir. Yoksa o cüz'î musibet büyük olur, devam eder. Eğer barışsalar ve öldüren tövbe etse ve maktule her vakit dua etse, o halde her iki taraf çok kazanırlar ve kardeş gibi olurlar. Bir gitmiş kardeşe bedel, birkaç dindar kardeşleri kazanır. Kaza ve kader-i İlahîye teslim olup düşmanını afveder ve bilhâssa madem Risale-i Nur dersini dinlemişler, elbette mabeynlerinde bulunan bütün küsmekleri ⟦P153⟧ bırakmağa hem maslahat ve istirahat-ı şahsiye ve umumiye, hem Nur dairesindeki uhuvvet iktiza ediyor.
+~~ ÇEVİRİSİ: まことに、真理と福利とは、和睦にある。なぜなら、定められた寿命は一つであり、変わることがないからである。殺された者は、いずれにせよ、その寿命が来た以上、それより長くとどまることはなかったのである。殺した者はといえば、アッラーのその定めの執行（カダー）の媒介となったのである。もし和解がなければ、双方とも、絶えず恐れと復讐との責め苦を受けつづける。それゆえにこそ、イスラームは「信者は、ほかの信者に対して、三日を超えて仲違いしてはならない」と命じているのである。もし、その殺人が、敵意から、また恨みを含んだ悪意から出たものではなく、一人の偽信者がその争乱の媒介となったのであれば、速やかに和解することが何よりも必要である。さもなければ、その小さな災厄は大きくなり、続いてゆく。もし彼らが和解し、殺した者が悔悟し、殺された者のためにいつも祈願するならば、その場合、双方とも多くのものを得、兄弟のようになる。一人の去った兄弟に代えて、幾人もの信心深い兄弟を得るのである。アッラーの定めの執行と定命（カダル）とに帰順して、己の敵を赦すのである。しかも、とりわけ、彼らは『リサーレイ・ヌール』の教えを聴いたのであるから、互いの間にあるすべての仲違いを⟦P153⟧捨てることを、個人と全体との福利と安らぎも、また『ヌール』の輪の中にある同胞愛も、必ずや求めているのである。
 
-== 2656 (sonra çevrilecek, ATLA) Nasılki Denizli hapsinde birbirine düşman bütün mahpuslar, Nurlar dersiyle birbirine kardeş oldular ve bizim beraetimize bir sebeb olup (hattâ dinsizlere, serserilere de) o mahpuslar hakkında "Mâşâall…
+@@ 2656
+Nasılki Denizli hapsinde birbirine düşman bütün mahpuslar, Nurlar dersiyle birbirine kardeş oldular ve bizim beraetimize bir sebeb olup (hattâ dinsizlere, serserilere de) o mahpuslar hakkında "Mâşâallah, bârekâllah" dedirttiler, o mahpuslar tam teneffüs ettiler. Ben burada gördüm ki, bir tek adamın yüzünden yüz adam sıkıntı çekip beraber teneffüse çıkmıyorlar. Onlara zulüm olur. Merd ve vicdanlı bir mü'min, ⟦P488⟧ küçük ve cüz'î bir hata veya menfaatle yüzer zararı ehl-i imana vermez. Eğer hata etse verse, çabuk tövbe etmek lâzımdır.
+~~ BENZER sozler:00824
+~~ KAYNAK: Nasılki Denizli hapsinde birbirine düşman bütün mahpuslar, Nurlar dersiyle birbirlerine kardeş oldular ve bizim beraetimize bir sebeb olup, hattâ dinsizlere, serserilere de o mahpuslar hakkında "Mâşâallah, bârekâllah" dedirttiler ve o mahpuslar tam teneffüs ettiler. Ben burada gördüm ki: Bir tek adamın yüzünden yüz adam sıkıntı çekip beraber teneffüse çıkmıyorlar. Onlara zulüm olur. Mert ve vicdanlı bir mü'min, küçük ve cüz'î bir hata veya menfaatle yüzer zararı ehl-i imana vermez. Eğer hata etse verse, çabuk tövbe etmek lâzımdır.
+~~ ÇEVİRİSİ: 現に、デニズリの獄では、互いに敵同士であったすべての囚人が、『ヌール』の諸書の教えによって、互いに兄弟となった。そして、われらの無罪判決の一つの原因となり、無宗教の者たちや無頼の者たちにさえ、その囚人たちについて「マーシャーアッラー（アッラーの望み給うたままに）、バーラカッラー（アッラーの祝福あれ）」と言わしめ、その囚人たちは、心からの安堵の息をついたのである。私はここで、次のことを見た。ただ一人の者のために、百人が苦悩を受け、ともに休憩の時間に外へ出ることをしないでいる。それは彼らに対する不正となる。雄々しく、良心ある信者は、小さな些細な過ちや利益のために、信仰の徒に幾百もの害を与えはしない。もし過ちを犯して害を与えたならば、速やかに悔悟しなければならない。
 
 == 2658 (tekrar; ÇEVRİLMEYECEK) بِاسْمِه۪ سُبْحَانَهُ 
+   → بِاسْمِهِ سُبْحَانَهُ［あらゆる欠如から超絶し給うアッラーの御名によって］
 
 == 2659 (tekrar; ÇEVRİLMEYECEK) Aziz, sıddık kardeşlerim!
+   → 親愛なる、誠実なる兄弟たちよ！
 
 @@ 2660
 Ben hem Risale-i Nur'u, hem sizleri, hem kendimi, Hüsrev ve Hıfzı ve Bartın'lı Seyyid'in kıymetdar müjdeleriyle hem tebrik, hem tebşir ediyorum. Evet bu sene hacca gidenler, Mekke-i Mükerreme'de Nur'un kuvvetli mecmualarını büyük âlimlerin hem Arabça, hem Hindçe tercüme ve neşre çalışmaları gibi; Medine-i Münevvere'de dahi o derece makbul olmuş ki, Ravza-i Mutahhara'da makber-i saadet üstünde konulmuş. Hacı Seyyid, kendi gözüyle Asâ-yı Musa mecmuasını kabr-i Peygamberî (A.M.) üzerinde görmüş. Demek makbul-ü Nebevî olmuş ve rıza-yı Muhammedî Aleyhissalâtü Vesselâm dairesine girmiş. Hem niyet ettiğimiz ve buradan giden hacılara dediğimiz gibi, Nurlar bizim bedelimize o mübarek makamları ziyaret etmişler. Hadsiz şükür olsun, Nur'un kahramanları bu mecmuaları tashihli olarak neşretmeleriyle pekçok faidelerinden birisi de; beni tashih vazifesinden ve merakından kurtardığı gibi, kalemle yazılan sair nüshalara tam bir me'haz olmak cihetinde yüzer tashihçi hükmüne geçtiler. Cenab-ı Erhamürrâhimîn o mecmuaların herbir harfine mukabil onların defter-i hasenatlarına bin hasene yazdırsın. Âmîn, âmîn, âmîn.
@@ -314,25 +470,31 @@ Müjdeli ve tabiri çıkmış latif bir rü'ya
 Bana hizmet eden Ali geldi, dedi: "Ben rü'yada gördüm ki, sen Hüsrev'le beraber Peygamber Aleyhissalâtü Vesselâm'ın elini öptün." Birden bir mektub aldım ki, Hüsrev'in hattıyla yazılan Asâ-yı Musa mecmuasını kabr-i Muhammedî Aleyhissalâtü Vesselâm üzerinde hacılar görmüşler. Demek benim bedelime Peygamber Aleyhissalâtü Vesselâm'ın manevî elini, Hüsrev kaleminin vasıtasıyla öpmüş ve rıza-yı Nebeviyeye mazhar olmuş.
 
 == 2665 (tekrar; ÇEVRİLMEYECEK) بِاسْمِه۪ سُبْحَانَهُ 
+   → بِاسْمِهِ سُبْحَانَهُ［あらゆる欠如から超絶し給うアッラーの御名によって］
 
 @@ 2666
 Aziz, sıddık kardeşlerim ve hapis arkadaşlarım!
 
 == 2667 (tekrar; ÇEVRİLMEYECEK) Evvelâ:
+   → 第一に、
 
 @@ 2668
 Sureten görüşmediğimizden merak etmeyiniz. Bizler manen her zaman görüşüyoruz. Benim ehemmiyetsiz şahsıma bedel, Nurdan elinize geçen hangi risaleyi okusanız veya dinleseniz, benim âdi şahsım yerine Kur'anın bir hâdimi haysiyetiyle beni o risale içerisinde görüp sohbet edersiniz. Zâten ben de sizinle bütün dualarımda ve yazılarınızda ve alâkanızda hayalimde görüşüyorum ve bir dairede beraber bulunmamızdan her vakit görüşüyoruz gibidir.
 
 == 2669 (tekrar; ÇEVRİLMEYECEK) Sâniyen:
+   → 第二に、
 
 @@ 2670
 Bu yeni Medrese-i Yusufiye'deki Risale-i Nur'un yeni talebelerine deriz: Kuvvetli hüccetlerle hattâ ehl-i vukufu da teslime mecbur eden işarat-ı Kur'aniye ile Nur'un sadık şakirdleri iman ile kabre girecekler. Hem şirket-i maneviye-i Nuriyenin feyziyle herbir şakird derecesine göre umum kardeşlerinin manevî kazançlarına ve dualarına hissedar olur. Güya âdeta binler dil ile istiğfar eder, ibadet eder. Bu iki faide ve netice, bu acib zamanda bütün zahmetleri, sıkıntıları hiçe indirir; pek çok ucuz olarak o iki kıymetdar kârları sadık müşterilerine verir.
 
 == 2671 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
 
 == 2673 (tekrar; ÇEVRİLMEYECEK) بِاسْمِه۪ سُبْحَانَهُ 
+   → بِاسْمِهِ سُبْحَانَهُ［あらゆる欠如から超絶し給うアッラーの御名によって］
 
 == 2674 (tekrar; ÇEVRİLMEYECEK) Aziz, sıddık kardeşlerim!
+   → 親愛なる、誠実なる兄弟たちよ！
 
 @@ 2675
 Afyon müdafaanamesinin hem bize, hem bu Nurlara, hem bu memlekete, hem âlem-i İslâm'a alâkadar ehemmiyetli hakikatları var.
@@ -341,28 +503,40 @@ Afyon müdafaanamesinin hem bize, hem bu Nurlara, hem bu memlekete, hem âlem-i 
 Herhalde bunu yeni hurufla beş-on nüsha çıkarmak lâzımdır, tâ Ankara makamatına gönderilsin. Bizi tahliye ve tecziye etseler de hiç ehemmiyeti yok. Şimdi vazifemiz; o müdafaattaki hakikatları hem hükûmete, hem adliyelere, hem millete bildirmektir. Belki de kader-i İlahî bizi bu dershaneye sevketmesinin bir hikmeti de budur. Mümkün olduğu kadar çabuk makine ile çıksın. Bizi bugün ⟦P490⟧ tahliye etseler, biz yine onu bu makamata vermeğe mecburuz. Sizi aldatıp te'hir edilmesin. Artık yeter! Aynı mes'ele için onbeş senede üç defa bu eşedd-i zulüm ve bahaneler ve emsalsiz işkencelere karşı son müdafaamız olsun. Madem kanunen kendimizi müdafaa etmek için sâbık mahkemelerde makineyi bize vermişler, burada o hakkımızı bizden hiçbir kanunla men'edemezler. Eğer resmen çare bulmadınız ise, hariçten bizim avukat herşeyden evvel bunun -makine ile- beş nüshasını çıkarsın, hem sıhhatına çok dikkat edilsin.
 
 == 2677 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
 
 == 2679 (tekrar; ÇEVRİLMEYECEK) Aziz yeni kardeşlerim ve eski mahpuslar!
+   → 親愛なる新しい兄弟たちと、古くからの囚人たちよ！
 
-== 2680 (sonra çevrilecek, ATLA) Benim kat'î kanaatım gelmiş ki; buraya girmemizin inayet-i İlahiye cihetinde bir ehemmiyetli sebebi sizsiniz. Yani sizi, Nurlar tesellileriyle ve imanın hakikatlarıyla sizi bu hapis musibetinin sıkınt…
+@@ 2680
+Benim kat'î kanaatım gelmiş ki; buraya girmemizin inayet-i İlahiye cihetinde bir ehemmiyetli sebebi sizsiniz. Yani sizi, Nurlar tesellileriyle ve imanın hakikatlarıyla sizi bu hapis musibetinin sıkıntılarından ve dünyevî çok zararlarından ve boşu boşuna gam ve hüzün ile giden hayatınızı faidesizlikten, bâd-i heva zayi' olmasından ve dünyanızın ağlaması gibi âhiretinizi ağlamaktan kurtarıp tam bir teselli size vermektir. Madem hakikat budur. Elbette siz dahi, Denizli mahpusları ve Nur talebeleri gibi birbirinize karşı kardeş olmanız lâzımdır. Görüyorsunuz ki; bir bıçak içinize girmemek ve birbirinize tecavüz etmemek için dışarıdan gelen bütün eşyanız ve yemek ve ekmeğinizi ve çorbanızı karıştırıyorlar. Size sadakatla hizmet eden gardiyanlar çok zahmet çekiyorlar. Hem siz beraber teneffüse çıkmıyorsunuz, güya canavar ve vahşi gibi birbirinize saldıracaksınız. İşte şimdi sizin gibi fıtrî kahramanlık damarını taşıyan yeni arkadaşlar, bu zamanda manevî büyük bir kahramanlık ile heyet-i idareye deyiniz ki: "Değil elimize bıçak, belki mavzer ve rovelver verilse, hem emir de verilse, biz bu bîçare ve bizim gibi musibetzede arkadaşlarımıza dokunmayacağız. Eskide yüz düşmanlık ve adavetimiz dahi olsa da, onları helâl edip hatırlarını kırmamağa çalışacağımıza, Kur'anın ve imanın ve uhuvvet-i İslâmiyenin ve maslahatımızın emriyle ve irşadıyla karar verdik." diyerek, bu hapsi bir mübarek dershaneye çeviriniz.
+~~ BENZER sozler:00828
+~~ KAYNAK: Benim kat'î kanaatım gelmiş ki; buraya girmemizin inayet-i İlahiye cihetinde bir ehemmiyetli sebebi sizsiniz. Yani, Nurlar tesellileriyle ve imanın hakikatlarıyla sizi bu hapis musibetinin sıkıntılarından ve dünyevî çok zararlarından ve boşu boşuna gam ve hüzün ile giden hayatınızı faydasızlıktan, bâd-i heva zayi' olmasından ve dünyanızın ağlaması gibi âhiretinizi ağlamaktan kurtarıp tam bir teselli size vermektir. Madem hakikat budur. Elbette siz dahi, Denizli mahpusları ve Nur talebeleri gibi birbirinize kardeş olmanız lâzımdır. Görüyorsunuz ki: Bir bıçak içinize girmemek ve birbirinize tecavüz etmemek için dışarıdan gelen bütün eşyanız ve yemek ve ekmeğinizi ve çorbanızı karıştırıyorlar. Size sadakatla hizmet eden gardiyanlar çok zahmet çekiyorlar. Hem siz, beraber teneffüse çıkmıyorsunuz. Güya canavar ve vahşi gibi birbirinize saldıracaksınız. İşte şimdi sizin gibi fıtrî kahramanlık damarını taşıyan yeni arkadaşlar, bu zamanda manevî büyük bir kahramanlık ile heyete deyiniz ki: "Değil elimize bıçak, belki mavzer ve rovelver de verilse, hem emir de verilse, biz bu bîçare ve bizim gibi musibetzede arkadaşlarımıza dokunmayacağız. Eskiden yüz düşmanlık ve adavetimiz dahi olsa da, onları helâl edip hatırlarını kırmamağa çalışacağımıza, Kur'anın ve imanın ve uhuvvet-i İslâmiyenin ve maslahatımızın emriyle ve irşadıyla karar verdik." diyerek, bu hapsi bir mübarek dershaneye çeviriniz.
+~~ ÇEVİRİSİ: 私は、次のような確信に至った。われらがここに入ったことの、アッラーの御恩顧の面における一つの重要な原因は、あなたがたである。すなわち、それは、『ヌール』の諸書が、その慰めと、信仰の諸真理とをもって、あなたがたを、この獄の災厄の苦悩から、また現世の多くの害から救い、空しく憂いと悲しみのうちに過ぎてゆくあなたがたの生を、無益さから、いたずらに失われることから救い、さらに、あなたがたの現世が泣いているように来世をも泣かせることから救い出して、あなたがたに全き慰めを与えるためである。真理がこのとおりである以上、あなたがたもまた、デニズリの囚人たちやヌールの学徒たちのように、必ずや互いに兄弟とならなければならない。あなたがたも見ているとおり、一本の刃物もあなたがたの中に入り込まぬように、あなたがたが互いに危害を加えることのないようにと、外から届くあなたがたのすべての品が、食べ物も、パンも、スープまでもが、かき回して調べられている。誠実にあなたがたに仕える看守たちは、大変な苦労をしている。また、あなたがたは、ともに休憩に出ることもない。まるで猛獣や野獣のように、互いに襲いかかるとでもいうかのようである。さて、いま、あなたがたのように生来の英雄の血を宿す新しい仲間たちよ、この時代において、精神的な大いなる英雄のふるまいをもって、当局の面々に向かってこう言え。「われらの手に、刃物どころか、モーゼル銃や回転式拳銃が渡されようと、さらには命令が下されようと、われらは、この哀れな、われらと同じく災厄に遭った仲間たちに、手を触れはしない。かつて百もの敵対と敵意とがあったとしても、それらを赦し、彼らの心を傷つけぬよう努めることを、クルアーンと信仰とイスラームの同胞愛とわれらの福利との、命令と導きとによって、われらは決めたのである」と。そう言って、この獄を、祝福された一つの学び舎へと変えよ。
 
 == 2682 (tekrar; ÇEVRİLMEYECEK) Aziz, sıddık kardeşlerim!
+   → 親愛なる、誠実なる兄弟たちよ！
 
 @@ 2683
 Ehl-i dünya bir siyasette ve bir san'atta ve bir vazifede, ya bir hayat-ı içtimaiyeye ait bir hizmette ve hususî bir nevi ticarette bulunan herbir taifenin bir nevi kongrede toplanması ve müzakeresi gibi; iman-ı tahkikî hizmet-i kudsiyesinde bulunan Nur talebeleri dahi kader-i İlahînin emriyle ve inayet-i Rabbaniyenin tensibi ve sevkiyle bu Medrese-i Yusufiye kongresine gelmesinde inşâallah pek çok kıymetdar manevî faide ve ehemmiyetli neticeler ihsan edilecek ve Nur'un erkânları herbiri bir elif gibi tek başına bir yerde bir kıymeti varsa, bir elif üç elifle omuz omuza gelip halen görüşse binyüzonbir olması gibi, bu içtimada kıymeti ve inşâallah kudsî hizmeti ve sevabı bin olur.. o elif elfün olur.
 
 == 2685 (tekrar; ÇEVRİLMEYECEK) بِاسْمِه۪ سُبْحَانَهُ 
+   → بِاسْمِهِ سُبْحَانَهُ［あらゆる欠如から超絶し給うアッラーの御名によって］
 
 == 2686 (tekrar; ÇEVRİLMEYECEK) Aziz, sıddık kardeşlerim!
+   → 親愛なる、誠実なる兄弟たちよ！
 
 @@ 2687
 Bugün benim pencerelerimi mıhlamalarının sebebi, mahpuslarla muarefe ve selâmlaşmamaktır. Zahirde başka bahane gösterdiler. Hiç merak etmeyiniz. Bilakis benim ehemmiyetsiz şahsım ile meşgul olup Nurlara ve talebelerine çok sıkıntı vermediklerinden, beni cidden ve kalben onların şahsî ihanetler ve işkencelerle tazib etmeleri, Nurların ve sizlerin bedeline olduğu ve bir derece Nurlara ilişmemeleri cihetinde memnunum ve sabır içinde şükrederim, merak etmiyorum. Siz dahi hiç müteessir olmayınız. Gizli düşmanlarımız memurların nazar-ı dikkatini şahsıma çevirmesinden, Nurların ve talebelerinin selâmet ve maslahatları noktasında bir inayet ve bir hayır var diye kanaatım var. Bazı kardeşlerimiz hiddet edip dokunaklı konuşmasınlar, hem ihtiyatla hareket etsinler ve telaş etmesinler, hem herkese bu mes'eleden bahis açmasınlar. Çünki safdil kardeşlerimiz ve ihtiyata daha alışmayan yeni kardeşlerimizin sözlerinden mana çıkaran casuslar bulunur. Habbeyi kubbe yapar, ihbar edebilir. Şimdi vaziyetimiz şaka kaldırmıyor. Bununla beraber hiç endişe etmeyiniz. Biz inayet-i İlahiye altındayız ve bütün meşakkatlere karşı kemal-i sabırla belki şükür ile mukabele etmeğe azmetmişiz. Bir dirhem zahmet, bir batman rahmet ve sevabı netice verdiğinden, şükretmeğe mükellefiz.
 
 == 2688 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
 
 == 2690 (tekrar; ÇEVRİLMEYECEK) بِاسْمِه۪ سُبْحَانَهُ 
+   → بِاسْمِهِ سُبْحَانَهُ［あらゆる欠如から超絶し給うアッラーの御名によって］
 
 == 2691 (tekrar; ÇEVRİLMEYECEK) Aziz, sıddık kardeşlerim!
+   → 親愛なる、誠実なる兄弟たちよ！
 
 @@ 2692
 İki ehemmiyetli sebeb ve bir kuvvetli ihtara binaen ben bütün vazife-i müdafaatı buraya gelen ve gelecek Nur erkânlarına bırakmağa kalben mecbur oldum. Hususan (H,R,T,F,S)
@@ -371,6 +545,7 @@ Bugün benim pencerelerimi mıhlamalarının sebebi, mahpuslarla muarefe ve sel�
 {(*): Hüsrev, Re'fet, Tahir, Feyzi, Sabri.}
 
 == 2694 (tekrar; ÇEVRİLMEYECEK) Birinci Sebeb:
+   → 第一の理由：
 
 @@ 2695
 Ben hem sorgu dairesinde, hem çok emarelerden kat'î bildim ki, bana karşı ellerinden geldiği kadar müşkilât yapmağa ve fikren onlara galebe etmemden kaçmağa çalışıyorlar ve resmen de onlara iş'ar var. Güya ben konuşsam, mahkemeleri ilzam edecek derecede ve diplomatları susturacak bir iktidar-ı ilmî ve siyasî göstereceğim diye benim konuşmama bahanelerle mani oluyorlar. Hattâ sorguda bir suale karşı dedim: "Tahattur edemiyorum." O hâkim taaccüb ve hayretle dedi: "Senin gibi fevkalâde acib zekâvet ve ilim sahibi nasıl unutur?" Onlar Risale-i Nur'un hârika yüksekliklerini ve ilmî tahkikatını benim fikrimden zannedip dehşet almışlar. Beni konuşturmak istemiyorlar. Hem güya benim ile kim görüşse birden Nur'un fedakâr bir talebesi olur. Onun için beni görüştürmüyorlar. Hattâ Diyanet Reisi dahi demiş: "Kim onunla görüşse, ona kapılır.. cazibesi kuvvetlidir."
@@ -379,33 +554,40 @@ Ben hem sorgu dairesinde, hem çok emarelerden kat'î bildim ki, bana karşı el
 Demek şimdi işimi de sizlere bırakmağa maslahatımız iktiza ediyor. Ve yanınızdaki yeni ve eski müdafaatlarım benim bedelime sizin meşveretinize iştirak eder, o kâfidir.
 
 == 2697 (tekrar; ÇEVRİLMEYECEK) İkinci Sebeb:
+   → 第二の原因
 
 @@ 2698
 Başka vakte bırakıldı. Amma ihtar-ı manevînin kısa bir işareti şudur: Bana yirmibeş sene siyaseti ve gazeteleri ve sair çok fâni şeyleri terkettiren ve onlarla meşguliyeti men'eden gayet kuvvetli bir vazife-i uhreviye ve tesirli bir halet-i ruhiye benim bu mes'elenin teferruatıyla iştigal etmeme kat'iyyen mani oluyorlar. Sizler, bazan arasıra iki dava vekilinizle meşveretle benim vazifemi dahi görürsünüz.
 
 == 2700 (tekrar; ÇEVRİLMEYECEK) Aziz, sıddık kardeşlerim!
+   → 親愛なる、誠実なる兄弟たちよ！
 
 @@ 2701
 Şimdi namazda bir hâtıra kalbe geldi ki: Kardeşlerin ziyade hüsn-ü zanlarına binaen, senden maddî ve manevî ders ve yardım ve himmet ⟦P493⟧ bekliyorlar. Sen nasıl dünya işlerinde hasları tevkil ettin, erkânların meşveretlerine bıraktın ve isabet ettin. Aynen öyle de; uhrevî ve Kur'anî ve imanî ve ilmî işlerinde dahi Risale-i Nur'u ve şakirdlerinin şahs-ı manevîlerini tevkil eyle. O hâlis, muhlis hasların şahs-ı manevîleri senden çok mükemmel o vazifeni kendi vazifeleriyle beraber yaparlar. Hem daima da şimdiye kadar yapıyorlar. Meselâ, seninle görüşen muvakkat bir dirhem ders ve nasihat alsa, Risale-i Nur'dan bir cüz'ünden yüz dirhem ders alabilir. Hem senin yerinde ondan nasihat alır, sohbet eder. Hem Nur şakirdlerinin hasları, bu vazifeni her vakit yapıyorlar. Ve inşâallah pek yüksek bir makamda bulunan ve duası makbul olan onların şahs-ı manevîleri, daimî beraberlerinde bir üstad ve yardımcıdır diye ruhuma hem teselli, hem müjde, hem istirahat verdi.
 
 == 2703 (tekrar; ÇEVRİLMEYECEK) Aziz, sıddık kardeşlerim!
+   → 親愛なる、誠実なる兄弟たちよ！
 
 @@ 2704
 Bu iki gün zarfında iki küçük patlak, zahirî hiçbir sebeb yokken acib, manidar bir tarzda olması tesadüfe benzemiyor.
 
 == 2705 (tekrar; ÇEVRİLMEYECEK) Birincisi:
+   → 第一は、
 
 @@ 2706
 Koğuşumda muhkem demirden olan soba birden kuvvetli tabanca gibi ses verip aşağısındaki kalın ve metin demiri bomba gibi patladı, iki parça oldu. Terzi Hamdi korktu, bizi hayret içinde bıraktı. Halbuki çok defa kışta taş kömürü ile kızgın kırmızılaştığı halde tahammül ediyordu.
 
 == 2707 (tekrar; ÇEVRİLMEYECEK) İkincisi:
+   → 第二は、
 
 @@ 2708
 İkinci gün Feyzilerin koğuşunda hiçbir sebeb yokken birden su destisi üstünde duran bardak acib surette parça parça oldu. Hatıra geliyor ki: İnşâallah bize zarar dokunmadan, aleyhimizdeki dehşetli bombaları Ankara'nın altı makamatına gönderilen müdafaat nüshaları patlattırdılar; bize zarar vermeden, aleyhimize ateşlenen ve kızışan hiddet sobası iki parça oldu. Hem ihtimal var ki; mübarek soba, benim teessüratımı ve tazarruatımı dinleyen tek ve menfaatli arkadaşım bana haber veriyor ki: "Bu zindan ve hapishaneden gideceksin, bana ihtiyaç kalmadı."
 
 == 2710 (tekrar; ÇEVRİLMEYECEK) بِاسْمِه۪ سُبْحَانَهُ 
+   → بِاسْمِهِ سُبْحَانَهُ［あらゆる欠如から超絶し給うアッラーの御名によって］
 
 == 2711 (tekrar; ÇEVRİLMEYECEK) Aziz, sıddık kardeşlerim!
+   → 親愛なる、誠実なる兄弟たちよ！
 
 ## Sonraki bağlam (çevrilmeyecek)
 Bugün manevî bir ihtar ile sizin hesabınıza bir telaş, bir hüzün ⟦P494⟧ bana geldi. Çabuk çıkmak isteyen ve derd-i maişet için endişe eden kardeşlerimizin hakikaten beni müteellim ve mahzun ettiği aynı dakikada bir mübarek hatıra ile bir hakikat ve bir müjde kalbe geldi ki: Beş günden sonra çok müba

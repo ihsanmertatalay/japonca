@@ -3,14 +3,18 @@
 ## Terimler (bu parçada geçenler; bağlayıcı)
 cenab i hak → 至高なるアッラー  ※Cenab-ı Hak(k)
 kerim → 寛大なる御方  ※Kur'an-ı Kerim'de 尊き
+mahbub → 愛される者  ※Mahbub-u Hakikî: 真に愛さるべき御方
+kahhar → 制圧し給う御方（カッハール）
 ferd → 無二なる御方（ファルド）  ※İsm-i Ferd
 tecelli → 顕現
 kemal → 完全性  ※kemal-i intizam: 完全なる秩序; kemalât: 諸々の完成・完全性
 kudret → 御力  ※insan/mahluk için 力
+rahmet i ilahiye → アッラーの慈悲
 hikmet → 叡智  ※felsefe/tabiî ilim manasında 哲学・学問; "hikmet-i beşeriye" 人間の哲学
 inayet i rabbaniye → 主の御恩顧
 inayet → 恩顧
 ikram → 厚遇・恩賜  ※ikram-ı İlahî アッラーの恩賜
+rahmet → 慈悲
 merhamet → 憐れみ
 emr i ilahi → アッラーの御命令
 sikke → 刻印
@@ -66,9 +70,13 @@ irtidad → 背教  ※mürted 背教者
 kabir → 墓
 ahiret → 来世
 hayat i ictimaiye → 社会生活
+cennet → 楽園  ※cennet-i a'lâ 至高の楽園, Firdevs フィルダウス
 cehennem → 火獄
+esfel i safilin → 低きものの最も低き所
+kevser → カウサル
 gayb → 不可視（ガイブ）  ※gaybî 不可視界よりの
 dunya → 現世  ※yerküre/âlem manasında 世界
+fani → はかない・滅びゆく
 ebedi → 永遠の
 alem → 世界
 tesaduf → 偶然
@@ -149,9 +157,11 @@ imam i azam → 最大のイマーム（アブー・ハニーファ）
 imam i safii → イマーム・シャーフィイー
 buhari → ブハーリー
 tirmizi → ティルミズィー
+kadi iyaz → カーディー・イヤード
 hasan → ハサン
 davud → ダーウード
 isa → イーサー
+nemrud → ナムルード
 kastamonu → カスタモヌ
 emirdag → エミルダー
 eskisehir → エスキシェヒル
@@ -176,6 +186,7 @@ iddianame → 起訴状
 mudafaa → 弁明  ※müdafaat 諸弁明（法廷弁論）
 tecrid i mutlak → 完全な隔離
 milliyet → 民族性  ※milliyetçilik/menfî milliyet: 否定的民族主義, müsbet milliyet: 肯定的民族意識
+ruy i zemin → 地表
 hakim → 英明なる御方（ハキーム）  ※Hakîm (hikmet sahibi); Hâkim (hükmeden) ise 統治者・裁定者; mahkeme hâkimi 裁判官; felsefeci "hakîm/hükema" 哲人
 alim → 全知なる御方  ※Alîm; âlim/ülema (şahıs): 学者
 kadir → 全能なる御方  ※Kadîr; Leyle-i Kadir ayrıdır
@@ -190,6 +201,45 @@ mazhar → 顕れの場
 ziya → 光輝  ※nur'dan ayrı
 mesreb → 流儀
 inikas → 反映
+muhaddis → ハディース学者
+mucahede → 奮闘（ムジャーハダ）
+mana yi sarih → 明示的意味
+ummi → 読み書きを学ばれなかった（ウンミー）
+safi → 癒し給う御方（シャーフィー）  ※ism-i İlahî
+huzur → 御前にあるという自覚（フズール）  ※gafletin zıddı
+sadaka → 施し（サダカ）
+hisset → 吝嗇
+dustur → 規範
+hodfurusluk → 自己の売り込み
+isar → イーサール（他者を己に優先させること）
+komite → 秘密組織  ※gizli
+tesettur → ヒジャーブ（身を覆うこと）
+mahrem → 婚姻の禁じられた近親者（マフラム）  ※akraba
+rica → 希望  ※İhtiyarlar Risalesi bölümü
+dellal → 触れ役  ※Kur'an dellâlı
+emniyeti ihlal → 治安の攪乱
+mulk → 外的王国（ムルク）  ※melekût mukabili
+mertebe → 位階  ※Lem'a-i Arabiye
+kull → 全体（クッル）
+kulli → 普遍なるもの（クッリー）
+cuzi → 個別なるもの（ジュズイー）
+fikra → 小節（第六の小節）  ※Yirminci Mektub, İkinci Makam
+inziva → 隠遁
+darimi → ダーリミー
+feyz → 霊的な恵み（ファイズ）
+maslahat → 福利
+isarat i kuraniye → 『クルアーンの示唆』  ※Birinci Şua
+veraset i nubuvvet → 預言者性の継承
+tecerrud → （物質からの）超脱  ※maddeden
+sikk → シック  ※kâhin
+muhakkik → 究明の学者／究明を極めた
+yeni huruf → 新しい文字［訳注：ラテン文字］
+mevzu → 捏造（マウドゥーウ）  ※hadis
+ibn i cevzi → イブン・アル＝ジャウズィー
+euzu billahi minesseytani vessiyase → アウーズ・ビッラーヒ・ミナッシャイターニ・ワッスィヤーサ
+kelime → 句（第一の句…第十一の句）  ※Yirminci Mektub'un onbir kelimesi
+garazkarane → 私怨に駆られた
+sahsiyet → 人格
 
 ## Önceki bağlam (çevrilmeyecek)
 60, 61, 62, 63. İstinad ettiği hadîsler zaîf ve hattâ mevzu olmakla beraber, tevilleri yanlış ve aslı yoktur.
@@ -328,6 +378,7 @@ C: Kur'anda ⟦A1: تَكَادُ تَمَيَّزُ مِنَ الْغَيْظِ
 Evvelen: Ben Âl-i Beyt'ten sayılabilirim demekten maksadım, ⟦A1: وَ عَلٰٓى اٰلِه۪⟧ [Meali: "Onun ehl-i beytine de salât ve selâm olsun."] duasında dâhil olmak için bir ricadır.
 
 == 2245 (tekrar; ÇEVRİLMEYECEK) Sâniyen:
+   → 第二に、
 
 @@ 2246
 Nefs-i emmaremi tebrie etmem. Her fenalığa meyli olabilir. Fakat o nefsin kırk sene belasını çeken ve otuzbeş seneden beri onun şerlerinden ve heveslerinden çekilmeğe çalışan ve a'malde bütün kuvvetini ihlasta gören ve o halini yakın dostları müşahede eden ve Nur'un eczaları ve onun müstenkifane ve müstağniyane halkın hürmetinden ve medihlerinden çekilmesi, onun mahviyetkârane meşrebine şehadet eden bir adamı bu ittiham ile mes'ul etmek, pek insafsızca bir hatadır.
@@ -387,8 +438,10 @@ Temyiz Mahkemesine temyiz layihası olarak iddianameye karşı büyük itiraznam
 Afyon Cezaevinde onbir ay tecrid-i mutlakta azab çeken
 
 == 2266 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
 
 == 2268 (tekrar; ÇEVRİLMEYECEK) بِاسْمِه۪ سُبْحَانَهُ 
+   → بِاسْمِهِ سُبْحَانَهُ［あらゆる欠如から超絶し給うアッラーの御名によって］
 
 @@ 2269
 (Aşağıda yazılan fıkraların mukaddimesidir.)
@@ -397,6 +450,7 @@ Afyon Cezaevinde onbir ay tecrid-i mutlakta azab çeken
 Mahkeme-i Temyiz'in lehimizde olarak aleyhimizdeki Afyon kararnamesini haklı ve hakikatlı deliller ile bozmasına bir cüz'î yardım etmek fikriyle, kararnamede olan sehivlerden bir kısmına kısa işaretler için, aşağıda onların mahrem risalelerden suç mevzuu diye zikrettikleri fıkraları aynen kaydedip yanlışlarını göstererek bizi mahkûm edenleri mes'ul ederiz.
 
 == 2271 (tekrar; ÇEVRİLMEYECEK) Ezcümle:
+   → たとえば、
 
 @@ 2272
 Beni şiddetli ceza ile mahkûm etmek için bütün suçlarımın fihristesi olarak kararın âhirinde yazmışlar ki: "Said Nursî'nin reddettiği maddeler biri: "Saltanat ve hilafetin ilgası." Hem hata, hem sehivdir. Çünki İhtiyar Lem'asında "Hilafet saltanatının vefatı beni mahzun eyledi." diye yazdığımı onbeş sene evvel Eskişehir Mahkemesine cevab verdim, sustular. Mürur-u zamana uğramış, af kanunu ve beraet görmüş ehemmiyetsiz bir hatırayı suç sayan, kendisi suçlu olur.
@@ -404,7 +458,11 @@ Beni şiddetli ceza ile mahkûm etmek için bütün suçlarımın fihristesi ola
 @@ 2273
 Hem bu mevhum suça bir sened diye, benim bir Lem'ada ve Mu'cizat-ı Ahmediye'de (A.S.M.) bir hadîs-i şerifte:
 
-== 2274 (sonra çevrilecek, ATLA) اِنَّ الْخِلَافَةَ بَعْد۪ى ثَلَاثُونَ سَنَةً ثُمَّ تَكُونُ مُلْكًا عَضُوضًا وَفَسَادًا وَجَبَرُوتًا …
+@@ 2274
+⟦A1: اِنَّ الْخِلَافَةَ بَعْد۪ى ثَلَاثُونَ سَنَةً ثُمَّ تَكُونُ مُلْكًا عَضُوضًا وَفَسَادًا وَجَبَرُوتًا⟧ [Meali: "Benden sonra hilâfet otuz sene sürecek, ondan sonra da ısırıcı saltanat şeklini alacak; sonra ceberût ve fesâd-ı ümmet meydan alacak." Müsned, 5:220, 221, 4:273; Kadı Iyâz, eş-Şifâ, 1:340.]
+~~ BENZER mektubat:00777
+~~ KAYNAK: اِنَّ الْخِلَافَةَ بَعْد۪ى ثَلَاثُونَ سَنَةً ثُمَّ تَكُونُ مُلْكًا عَضُوضًا وَاِنَّ هٰذَا الْاَمْرَ بَدَاَ نُبُوَّةً وَرَحْمَةً ثُمَّ يَكُونُ رَحْمَةً وَخِلَافَةً ثُمَّ يَكُونُ مُلْكًا عَضُوضًا ثُمَّ يَكُونُ عُتُوًّا وَ جَبَرُوتًا  deyip, Hazret-i Hasan'ın altı ay hilafetiyle; Cihar-ı Yâr-ı Güzin'in
+~~ ÇEVİRİSİ: اِنَّ الْخِلَافَةَ بَعْد۪ى ثَلَاثُونَ سَنَةً ثُمَّ تَكُونُ مُلْكًا عَضُوضًا وَاِنَّ هٰذَا الْاَمْرَ بَدَاَ نُبُوَّةً وَرَحْمَةً ثُمَّ يَكُونُ رَحْمَةً وَخِلَافَةً ثُمَّ يَكُونُ مُلْكًا عَضُوضًا ثُمَّ يَكُونُ عُتُوًّا وَ جَبَرُوتًا［「私の後、カリフ制は三十年である。その後は、噛みつくごとき王権となるであろう」（『ムスナド』5:220、221）、「このことは預言者性と慈悲とをもって始まった。次いで慈悲とカリフ制となり、次いで噛みつくごとき王権となり、次いで横暴と暴虐となるであろう」（カーディー・イヤード『シファー』1:340；『ムスナド』4:273）］。こう仰せになって、ハサンの六か月のカリフ在位と合わせて、選ばれし四人の友
 
 @@ 2275
 Yani, Hulefa-i Raşidîn'den sonra bir fesad olacak. İşte bu hadîs üç mu'cize-i gaybiyeyi gösterdiğini bir eski risalemde yazmıştım. Kararname benim bir suçum olarak, Said bir risalede demiş: "Hilafetten sonra ceberut ve fesad olacak." Ey sathî heyet! Bir işaret-i gaybiyede bu zamanımızda maddî ve manevî en büyük bir fesad-ı beşerîyi ve zemini zîr ü zeber eden bir hâdiseyi haber veren bir hadîsin i'cazını beyan etmeği suç sayan, maddeten ve manen suçludur.
@@ -416,11 +474,16 @@ Hem suçlarından diye: "Tekye ve zaviyelerin ve medreselerin kapatılması ve l
 Ey insafsız heyet! Eğer her asırda üçyüzelli milyonun kudsî ve semavî rehberi ve bütün saadetlerinin proğramı ve dünyevî ve uhrevî hayatın mukaddes hazinesi olan Kur'an-ı Mu'ciz-ül Beyan'ın tesettür ve irsiyet ve taaddüd-ü zevcat ve zikrullah ve ilm-i dinin dersi ve neşri ve şeair-i diniyenin muhafazası haklarında gelen ve tevil kaldırmaz sarih çok âyât-ı Kur'aniyeyi inkâr etmek ve bütün İslâm müçtehidlerini ve umum şeyhülislâmları suçlu yapmak mümkün ise ve mürur-u zamanı ve müteaddid mahkemelerin beraetlerini ve af kanunları ve mahremiyet ve mahrem vechini ve hürriyet-i vicdan ve hürriyet-i fikri ve fikren ve ilmen muhalefeti memleketten ve hükûmetlerden kaldırabilirseniz, beni bu şeylerle suçlu yapınız. Yoksa siz hakikat ve hak ve adalet mahkemesinde dehşetli suçlu olursunuz.
 
 == 2278 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
 
 @@ 2280
 [Mahkemenin hayretle -aleyhlerinde iken- aleyhimizde yazdığı bir fıkradır.]
 
-== 2281 (sonra çevrilecek, ATLA) Ben de adliyenin mahkemesine derim ki: Bin üçyüzelli senede ve her asırda üçyüzelli milyon müslümanların hayat-ı içtimaiyesinde en kudsî ve hakikatlı bir düstur-u İlahîyi üçyüzelli bin tefsirin tasdik…
+@@ 2281
+Ben de adliyenin mahkemesine derim ki: Bin üçyüzelli senede ve her asırda üçyüzelli milyon müslümanların hayat-ı içtimaiyesinde en kudsî ve hakikatlı bir düstur-u İlahîyi üçyüzelli bin tefsirin tasdiklerine ve ittifaklarına istinaden ve binüçyüzelli senede geçmiş ecdadımızın itikadlarına iktidaen tefsir eden bir adamı mahkûm eden haksız bir kararı, elbette rûy-i zeminde adalet varsa, o kararı red ve bu hükmü nakzedecektir.
+~~ BENZER sozler:02568
+~~ KAYNAK: {(Haşiye-1): Mahkemeye karşı ve mahkemeyi susturan layiha-i Temyiz'in müdafaatından bir parçadır. Bu makama haşiye olmuş. "Ben de adliyenin mahkemesine derim ki: Bin üçyüz elli senede ve her asırda üç yüz elli milyon insanların hayat-ı içtimaiyesinde en kudsî ve hakikatlı bir düstur-u İlahîyi, üçyüzelli bin tefsirin tasdiklerine ve ittifaklarına istinaden ve bin üçyüzelli sene zarfında geçmiş ecdadımızın itikadlarına iktidaen tefsir eden bir adamı mahkûm eden haksız bir kararı, elbette rûy-i zeminde adalet varsa, o kararı red ve bu hükmü nakzedecektir."}
+~~ ÇEVİRİSİ: 〔原注1：これは、法廷に対して述べられ、法廷を沈黙させた、破毀院への上告趣意書にある弁明の一節である。この箇所の注となった。「私もまた、司法の法廷に向かって言う。千三百五十年のあいだ、そしていずれの世紀においても、三億五千万の人々の社会生活における、最も聖にして真理に満ちた、アッラーの定め給うた一つの原則を、三十五万の注釈書の確証と一致とに依拠し、また、千三百五十年のあいだに過ぎ去ったわれらの父祖たちの信条に従って解釈した一人の人間を、有罪とする不当な判決がある。もし地上に正義があるならば、必ずやその判決を退け、この裁定を破棄するであろう。」〕
 
 @@ 2283
 [Mahkemenin taaccüb ve takdir ile kararnamede yazdığı bir fıkra olup, güya aleyhimizdedir. Halbuki onları mahkûm eder.]
@@ -430,21 +493,45 @@ Yirmialtıncı Mektub'da Said Nursî kendisinden bahisle: "Bu bîçare kardeşin
 
 @@ 2285
 Birincisi: Kur'an-ı Hakîm'in hazine-i âliyesinin dellâllığı cihetindeki muvakkat ve sırf Kur'ana ait bir şahsiyetim var. Onda dellâllığın iktiza ettiği pek yüksek ahlâk var ki, o benim değil, ben sahibi değilim. O makamın ve vazifenin iktiza ettiği bir seciyedir. Bende bu neviden ne görseniz benim değil, onunla bana bakmayınız; o makamındır.
+~~ BENZER mektubat:02570
+~~ KAYNAK: Kur'an-ı Hakîm'in hazine-i âlîsinin dellâlı cihetindeki muvakkat, sırf Kur'ana ait bir şahsiyetim var. O dellâllığın iktiza ettiği pek yüksek ahlâk var ki, o ahlâk benim değil, ben sahib değilim. Belki o makamın ve o vazifenin iktiza ettiği seciyelerdir. Bende bu neviden ne görseniz benim değil, onunla bana bakmayınız, o makamındır.
+~~ ÇEVİRİSİ: 英知に満ちたクルアーンの崇高なる宝庫を告げ知らせる者という側面において、私には、一時的な、ひとえにクルアーンのみに属する一つの人格がある。告げ知らせるというその務めの求める、きわめて高い品性があるが、その品性は私のものではなく、私はその持ち主ではない。それはむしろ、その座とその務めとが求める性質なのである。私のうちにこの種のものを何か見たとしても、それは私のものではない。それをもって私を見てはならない。それは、その座のものである。
 
 @@ 2286
 İkincisi: Ubudiyet vaktinde dergâh-ı İlahîye müteveccih olduğum vakit, Cenab-ı Hakk'ın ihsanıyla muvakkat bir şahsiyet görünüyor ki, o şahsiyetin bazı âsârı var. O âsâr; mana-yı ubudiyetin esası olan kusurunu bilmek, fakr u aczini anlamak, tezellül ile dergâh-ı İlahîye iltica etmek noktalarından ileri geliyor ki; o şahsiyet ile kendimi herkesten ziyade bedbaht, bîçare, âciz, fakir ve kusurlu görüyorum. O vakit bütün dünya beni medh ü sena etse, beni inandıramaz ki, ben iyiyim ve sahib-i kemalim.
+~~ BENZER mektubat:02572
+~~ KAYNAK: Ubudiyet vaktinde dergâh-ı İlahiyeye müteveccih olduğum vakit, Cenab-ı Hakk'ın ihsanıyla bir şahsiyet veriliyor ki, o şahsiyet bazı âsârı gösteriyor. O âsâr, mana-yı ubudiyetin esası olan: "Kusurunu bilmek, fakr ve aczini anlamak, tezellül ile dergâh-ı İlahiyeye iltica etmek" noktalarından geliyor ki; o şahsiyetle, kendimi herkesten ziyade bedbaht, âciz, fakir ve kusurlu görüyorum. Bütün dünya beni medh ü sena etse, beni inandıramaz ki ben iyiyim ve sahib-i kemalim.
+~~ ÇEVİRİSİ: しもべとしての務め（ウブーディーヤ）の時に、アッラーの御許へと心を向けるとき、至高なるアッラーの恩恵によって、一つの人格が授けられる。その人格は、ある種の現れを示す。その現れは、しもべとしての務めの意味の根本である、「己の欠点を知り、己の貧しさ（欠乏）と無力とを悟り、へりくだりをもってアッラーの御許に庇護を求めること」という諸点から来るものである。その人格によって、私は自分を、誰よりも不幸で、無力で、貧しく、欠点多き者と見る。全世界が私を褒めたたえ、賛辞を捧げたとしても、私が善き者であり、完全性を備えた者であると、私に信じさせることはできない。
 
 @@ 2287
 Üçüncüsü: Hakikî şahsiyetim yani Eski Said'in bozması bir şahsiyetim var. Onda Eski Said'den irsiyet kalma bazı damarlar var ki, bazan riya ve hubb-u câha bir arzu bulunuyor. Hem asil bir hanedandan olmadığımdan, hısset derecesinde iktisada düşkün ve pest ahlâklar görünüyor. Sizi bütün bütün kaçırmamak için bu şahsiyetimin gizli çok fenalıklarını ve sû'-i hallerini söylemeyeceğim. Cenab-ı Hak merhametkârane inayetini benim hakkımda böyle göstermiş ki, en edna bir nefer gibi bu şahsımı en âlî ve has bir mürşid hükmünde olan esrar-ı Kur'aniyede istihdam ediyor. Yüzbin şükür olsun. Nefis cümleden edna Vazife cümleden a'lâ"
+~~ BENZER mektubat:02574
+~~ KAYNAK: Hakikî şahsiyetim, yani Eski Said'in bozması bir şahsiyetim var ki; o da Eski Said'den irsiyet kalma bazı damarlardır. Bazan riyaya, hubb-u câha bir arzu bulunuyor. Hem asil bir hanedandan olmadığımdan, hısset derecesinde bir iktisad ile, düşkün ve pest ahlâklar görünüyor.
+~~ ÇEVİRİSİ: 私の真の人格、すなわち、旧サイードの崩れた名残ともいうべき一つの人格がある。それは、旧サイードから受け継がれて残った、ある種の気質である。時として、見せかけ（リヤー）や名誉欲への願望が見られる。また、私が高貴な家柄の出ではないために、吝嗇と言えるほどの倹約とともに、低劣で卑しい品性が現れる。
 
-== 2288 (sonra çevrilecek, ATLA) اَلْحَمْدُ لِلّٰهِ هٰذَا مِنْ فَضْلِ رَبّ۪ى …
+@@ 2288
+⟦A1: اَلْحَمْدُ لِلّٰهِ هٰذَا مِنْ فَضْلِ رَبّ۪ى⟧ [Meali: Elhamdü lillah, bu Rabbimin bir ihsânıdır.]
+~~ BENZER mektubat:00874
+~~ KAYNAK: اَلْحَمْدُ لِلّٰهِ هٰذَا مِنْ فَضْلِ رَبّ۪ى 
+~~ ÇEVİRİSİ: اَلْحَمْدُ لِلّٰهِ هٰذَا مِنْ فَضْلِ رَبّ۪ى［称讃はアッラーに属す。「これはわが主の恩恵によるものである」（蟻章27:40）］
 
 @@ 2290
 [Mahkeme dehşetli korkarak kararnamede aleyhimizde kaydettiği bir cümledir. Halbuki, onbeş sene evvel yazılan o şiddetli cümle, sonradan bu gelen cümle ile ta'dil edilmiş: "Kardeşlerim!. Masumların ve ihtiyarların hatırları için beni zulmen öldürenlerden intikamımı almayınız. Azab-ı kabir ve sakar onlara yeter." fıkrası, onları insafa getirmek lâzımdı.]
 
-== 2291 (sonra çevrilecek, ATLA) "Madem sizlerle -itikadınızca ve bana edilen muameleye nazaran- küllî bir muhalefetimiz var. Siz, dininizi ve âhiretinizi dünyanız uğrunda feda ediyorsunuz. Elbette mabeynimizde -tahmininizce- bulunan…
+@@ 2291
+"Madem sizlerle -itikadınızca ve bana edilen muameleye nazaran- küllî bir muhalefetimiz var. Siz, dininizi ve âhiretinizi dünyanız uğrunda feda ediyorsunuz. Elbette mabeynimizde -tahmininizce- bulunan muhalefet sırrıyla, biz dahi hilafınıza olarak dünyamızı dinimiz uğrunda ve âhiretimize her vakit feda etmeğe hazırız. Sizin zalimane ve vahşiyane hükmünüz altında bir-iki sene zelilane geçecek hayatımızı kudsî bir şehadeti kazanmak için feda etmek bize âb-ı kevser hükmüne geçer. Fakat Kur'an-ı Hakîm'in feyzine ve işaretine istinaden, sizi titretmek için size kat'î haber veriyorum ki: Beni öldürdükten sonra yaşayamayacaksınız. Kahhar bir el ile bu fâni cennetinizden ve mahbubunuz olan dünyadan tardedilip ebedî zulümata çabuk atılacaksınız. Arkamdan pek çabuk sizin nemrudlaşmış reisleriniz gebertilecek ve yanıma gönderilecek. Ben de huzur-u İlahîde yakalarını tutup adalet-i İlahiye onları esfel-i safilîne atmakla intikamımı alacağım.
+~~ BENZER mektubat:03430
+~~ KAYNAK: Madem sizlerle, itikadınızca ve bana edilen muameleye nazaran, küllî bir muhalefetimiz var. Siz dininizi ve âhiretinizi, dünyanız uğrunda feda ediyorsunuz. Elbette mabeynimizde -tahmininizce- bulunan muhalefet sırrıyla, biz dahi hilafınıza olarak; dünyamızı, dinimiz uğrunda ve âhiretimize her vakit feda etmeye hazırız. Sizin zalimane ve vahşiyane hükmünüz altında bir-iki sene zelilane geçecek hayatımızı, kudsî bir şehadeti kazanmak için feda etmek; bize âb-ı kevser hükmüne geçer. Fakat Kur'an-ı Hakîm'in feyzine ve işaratına istinaden, sizi titretmek için, size kat'î haber veriyorum ki:
+~~ ÇEVİRİSİ: あなた方の信条からしても、私に加えられた扱いから見ても、われらとあなた方との間には、全面的な対立がある。あなた方は、自らの宗教と来世とを、自らの現世のために犠牲にしている。そうである以上、当然、われらの間に――あなた方の見るところでは――存在する対立の秘義によって、われらもまた、あなた方とは逆に、自らの現世を、自らの宗教のために、また来世のために、いつなりとも犠牲にする用意がある。あなた方の不義にして野蛮な支配のもとで、一、二年の間、卑しめられて過ごすことになるわれらの生を、聖なる殉教を得るために捧げることは、われらにとって、カウサルの水に等しいものとなる。しかし、英知に満ちたクルアーンの恩沢と示唆とに拠って、あなた方を震え上がらせるために、私はあなた方に、確かなこととして次のことを告げる。
+~~ BENZER mektubat:03431
+~~ KAYNAK: Beni öldürdükten sonra yaşayamıyacaksınız! Kahhar bir el ile, cennetiniz ve mahbubunuz olan dünyadan tardedilip ebedî zulümata çabuk atılacaksınız! Arkamdan, pek çabuk sizin Nemrudlaşmış reisleriniz gebertilecek, yanıma gönderilecek. Ben de huzur-u İlahîde yakalarını tutacağım. Adalet-i İlahiye, onları esfel-i safilîne atmakla intikamımı alacağım!
+~~ ÇEVİRİSİ: 私を殺した後、あなた方は生き永らえることはできない！　制圧し給う御方（カッハール）の御手によって、あなた方の楽園であり、あなた方に愛される者である現世から追放され、永遠の闇へと速やかに投げ込まれるであろう！　私の後を追って、ナムルードと化したあなた方の首魁たちは、ごく速やかにくたばらせられ、私のもとへ送られるであろう。私はアッラーの御前で、彼らの襟首をつかむであろう。アッラーの正義が彼らを低きものの最も低き所へと投げ入れることによって、私は自らの復讐を遂げるのである！
 
-== 2292 (sonra çevrilecek, ATLA) Ey din ve âhiretini dünyaya satan bedbahtlar! Yaşamanızı isterseniz bana ilişmeyiniz. İlişseniz, intikamım muzaaf bir surette sizden alınacağını biliniz, titreyiniz! Ben rahmet-i İlahiyeden ümid ederi…
+@@ 2292
+Ey din ve âhiretini dünyaya satan bedbahtlar! Yaşamanızı isterseniz bana ilişmeyiniz. İlişseniz, intikamım muzaaf bir surette sizden alınacağını biliniz, titreyiniz! Ben rahmet-i İlahiyeden ümid ederim ki, mevtim hayatımdan ziyade dine hizmet edecek ve ölümüm başınızda bomba gibi patlayıp, başınızı dağıtacak. Cesaretiniz varsa ilişiniz. Yapacağınız varsa göreceğiniz de var." deniliyor ve bir âyetle bitiriliyor.
+~~ BENZER mektubat:03432
+~~ KAYNAK: Ey din ve âhiretini dünyaya satan bedbahtlar! Yaşamanızı isterseniz, bana ilişmeyiniz! İlişseniz, intikamım muzaaf bir surette sizden alınacağını biliniz, titreyiniz! Ben rahmet-i İlahiyeden ümid ederim ki: Mevtim, hayatımdan ziyade dine hizmet edecek ve ölümüm başınızda bomba gibi patlayıp başınızı dağıtacak! Cesaretiniz varsa ilişiniz! Yapacağınız varsa, göreceğiniz de var! Ben bütün tehdidatınıza karşı, bütün kuvvetimle bu âyeti okuyorum:
+~~ ÇEVİRİSİ: 宗教と来世とを現世に売り渡した不幸な者どもよ！　生きていたいと思うならば、私に手を出すな！　もし手を出すならば、私の復讐が幾重にも倍加された形であなた方に下されることを知り、震え上がるがよい！　私は、アッラーの慈悲に望みをかけている。私の死は、私の生にもまして宗教に奉仕し、私の最期は、あなた方の頭上で爆弾のように炸裂して、その頭を打ち砕くであろう！　度胸があるならば、手を出してみよ！　何かをなすつもりならば、その報いを目にすることにもなろう！　私は、あなた方のあらゆる脅しに対して、全力を込めて、この御言葉（アーヤ）を読み上げる。
 
 @@ 2294
 [Mahkeme aleyhimde yazmış. Halbuki onları ifratla ittiham eden bir fıkradır.]

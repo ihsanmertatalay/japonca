@@ -1,0 +1,512 @@
+# PARÇA mesnevi_017 — Mesnevî-i Nuriye (sayfa 257–269)
+
+## Terimler (bu parçada geçenler; bağlayıcı)
+cenab i hak → 至高なるアッラー  ※Cenab-ı Hak(k)
+sani i alem → 世界の造り主
+sani → 造り主  ※Sâni' (masnu' = 御作品, san'at = 匠の技・御業)
+halik i zulcelal → 威厳あふれる創造主
+halik → 創造主
+kadir i ezeli → 無始なる全能の御方
+kerim → 寛大なる御方  ※Kur'an-ı Kerim'de 尊き
+vahdet → 一性  ※çokluğun mukabili; bağlama göre 統一・唯一性
+ferd → 無二なる御方（ファルド）  ※İsm-i Ferd
+esma i ilahiye → アッラーの御名
+tecelli → 顕現
+kemal → 完全性  ※kemal-i intizam: 完全なる秩序; kemalât: 諸々の完成・完全性
+uluhiyet → 神性（ウルーヒーヤ）
+rahmet i ilahiye → アッラーの慈悲
+hikmet → 叡智  ※felsefe/tabiî ilim manasında 哲学・学問; "hikmet-i beşeriye" 人間の哲学
+rahmet → 慈悲
+kuran i hakim → 英知に満ちたクルアーン
+kur an i mu ciz → 奇跡の語りなるクルアーン  ※Kur'an-ı Mu'ciz-ül Beyan
+furkan → 識別の書（フルカーン）
+icaz i kuran → クルアーンの奇跡性（イウジャーズ）
+i caz → 奇跡性（イウジャーズ）  ※i'caz 模倣を許さぬ奇跡性; îcaz (kısalık) ise 簡潔さ
+mucizat i ahmediye → アフマド（彼に祝福と平安あれ）の奇跡  ※(A.S.M.) kaynakta yoksa dua ibaresini ekleme
+ayet i kerime → 尊き御言葉（アーヤ）
+ayet → 御言葉（アーヤ）  ※Kur'an âyeti; kevnî delil manasında 徴; sayı verirken 節
+ayat → 御言葉・徴
+sure → 章  ※sure adı §7
+tefsir → 解釈（タフスィール）  ※eser için 注釈書
+belagat → 修辞の妙（バラーガ）  ※ilm-i belâgat 修辞学
+nazim → 構成（ナズム）  ※Kur'an nazmı; şiir ise 韻文
+muhammed i arabi → アラビアの人ムハンマド
+peygamber → 預言者
+nebi → 預言者
+nubuvvet → 預言者性
+risalet → 使徒性
+hakikat i muhammediye → ムハンマドの真実相  ※Ahmediye: アフマドの真実相
+nur u muhammedi → ムハンマドの光
+salavat → 預言者への祝福祈願（サラワート）
+ictihad → 独自の法解釈の努力（イジュティハード）
+namaz → 礼拝
+hac → 巡礼（ハッジ）
+dua → 祈願  ※du'a
+munacat → 密やかな祈願（ムナージャート）
+istigfar → 赦しを請うこと（イスティグファール）
+tahmid → 称讃（タフミード）
+zikir → 唱念（ズィクル）  ※"söz etme" manasında 言及
+fikir → 思索・考え
+tefekkur → 省察（タファックル）
+ubudiyet → しもべとしての務め（ウブーディーヤ）
+ibadet → 崇拝行為（イバーダ）
+iman i billah → アッラーへの信仰
+iman → 信仰（イーマーン）  ※parantez yalnız ilk geçişte
+erkan i imaniye → 信仰の柱
+hakikat → 真理  ※bir şeyin iç yüzü manasında 真実相・実相
+hakaik → 諸真理
+tevhid → 唯一性の信仰（タウヒード）
+kafir → 不信仰者
+fasik → 背徳者
+zindik → 隠れたる背教者（ズィンディーク）
+ilhad → 背信  ※ehl-i ilhad 背信の徒, mülhid 背信者
+hasir → 復活（ハシュル）  ※haşr-i cismanî 肉体の復活, haşr-i a'zam 最大の復活
+hesab → 清算  ※âhiret hesabı
+mizan → 秤（ミーザーン）  ※düzen/ölçü manasında 均衡・尺度
+melaike → 天使
+cin → ジン
+seytan → シャイターン
+beka → 永続
+ezeli → 無始の
+mahlukat → 被造物
+kainat → 万有  ※bağlama göre 宇宙
+alem → 世界
+intizam → 整然たる秩序
+tabiat → 自然
+felsefe → 哲学
+temsil → 譬え
+mana yi harfi → 他を指し示す意味（文字的意味）
+mana yi ismi → 自らを示す意味（名詞的意味）
+ilmelyakin → 知識による確信（イルム・アルヤキーン）
+aynelyakin → 目睹による確信（アイン・アルヤキーン）
+hakkalyakin → 体得による確信（ハック・アルヤキーン）
+yakin → 確信  ※mekân/zaman yakınlığına dikkat
+vahdet ul vucud → 存在一性論（ワフダトゥル・ウジュード）
+vahdet us suhud → 目睹一性論
+nefis → ナフス（自我）  ※bölümde ilk geçişten sonra ナフス; "nefsinde/nefs-i emirde" gibi deyimlere dikkat
+ene → 「我」（アナー）
+ruh → 魂  ※霊魂; "Ruh-ul Kudüs" 聖なる霊
+akil → 理性
+letaif → 精妙なる諸機能（ラターイフ）  ※latife 精妙な機能; "latife" şaka manasında 戯言
+mahiyet → 本質
+acz → 無力  ※âciz 無力なる
+riya → 見せかけ（リヤー）
+ucb → 自惚れ
+su i zan → 悪意ある邪推
+keramet → 聖者の奇瑞（カラーマ）
+sekir → 霊的陶酔
+ehl i iman → 信仰の徒
+avam → 一般の人々
+havas → 選ばれた人々
+risale i nur → 『リサーレイ・ヌール』  ※kitap külliyatı; 『』ile
+nurlar → 『ヌール』の諸書  ※Risale-i Nur kasdediliyorsa; değilse 光
+nur talebe → ヌールの学徒
+risale → 論考
+risaleler → 諸論考
+kulliyat → 全集
+eski said → 旧サイード
+yeni said → 新サイード
+said → サイード
+ustad → 師  ※hitapta わが師よ／師; Üstadımız われらの師
+sozler → 『言葉集』  ※tek söz: 第〜の言葉
+soz → 言葉  ※Yirminci Söz: 第二十の言葉
+lem alar → 『閃光集』
+lem a → 閃光  ※Otuzuncu Lem'a: 第三十の閃光
+sua → 光線  ※Yedinci Şua: 第七の光線
+mesnevi i nuriye → 『光のマスナヴィー』
+isarat ul i caz → 『奇跡性の示唆』
+asa yi musa → 『ムーサーの杖』  ※kitap adı; mucize ise ムーサーの杖
+lahika → 補遺書簡（ラーヒカ）
+ayet ul kubra → 『最大の徴』  ※âyet-i kübra 最大の徴; Âyet-ül Kürsî: 玉座の節
+zerre → 微粒子
+kucuk sozler → 『小さな言葉』
+nur un ilk kapisi → 『光の最初の扉』
+sunuhat → 『閃き』
+hutuvat i sitte → 『六つの歩み』
+lemaat → 『閃耀（レメアート）』
+semme → 『香り（シェンメ）』
+katre → 『雫（カトラ）』
+habbe → 『種粒（ハッバ）』
+zuhre → 『花（ズフラ）』
+zeyl → 補遺
+tabiat risalesi → 『自然の論考』
+mucizat i kuraniye → 『クルアーンの奇跡』  ※Yirmibeşinci Söz
+tilsim → 謎・封印された秘密（ティルスム）
+tahiri → ターヒリ
+hakki → ハック
+seyh → シェイフ  ※Arap/klasik: シャイフ
+efendi → エフェンディ
+imam i ali → アリー  ※İmam-ı Ali: イマーム・アリー
+mevlana → マウラーナー  ※Rumî
+ibn i sina → イブン・スィーナー
+musa → ムーサー
+barla → バルラ
+nurs → ヌルス
+ankara → アンカラ
+kabe → カアバ
+yunan → ギリシア
+medeniyet → 文明
+unsur → 元素・要素  ※kavmî bağlamda 民族
+kure i arz → 地球
+semavat → 諸天
+zihayat → 生命あるもの
+hakim → 英明なる御方（ハキーム）  ※Hakîm (hikmet sahibi); Hâkim (hükmeden) ise 統治者・裁定者; mahkeme hâkimi 裁判官; felsefeci "hakîm/hükema" 哲人
+kadir → 全能なる御方  ※Kadîr; Leyle-i Kadir ayrıdır
+mudebbir → 差配し給う御方
+murebbi → 養い育て給う御方
+taklid → 模倣
+vesvese → 囁き（ワスワサ）・疑念
+hilkat → 創造
+hak → 真理・権利・正当  ※bağlama göre; ihkak-ı hak 権利の実現
+batil → 虚偽・偽り
+vucud → 存在  ※beden manasında 身体
+sima → 相貌  ※kâinat/arz/insan sîması
+vesselam → 平安あれ（ワッサラーム）
+resha → 露（ラシュハ）  ※temsilde
+mazhar → 顕れの場
+feyiz → 恩沢
+ziya → 光輝  ※nur'dan ayrı
+timsal → 写し像  ※güneşin
+mesreb → 流儀
+marifetullah → アッラーを知ること（マアリファトゥッラー）
+kesret → 多
+kabiliyet → 受容力
+ifrit → イフリート
+desise → 策略  ※şeytanın desisesi
+bast i zaman → 時の伸長（バストゥ・ザマーン）
+safi → 癒し給う御方（シャーフィー）  ※ism-i İlahî
+hisset → 吝嗇
+nota → 覚え書き  ※Onyedinci Lem'a
+sule → 『炎（シュウラ）』  ※risale
+malik → 所有し給う御方（マーリク）  ※ism-i İlahî
+fazilet → 徳
+zindika → 隠れたる背教（ザンダカ）
+insa → 築き上げること（インシャー）
+medeniyet i sefihe → 放蕩の文明
+intisab → つながり
+rica → 希望  ※İhtiyarlar Risalesi bölümü
+dellal → 触れ役  ※Kur'an dellâlı
+vahid i kiyasi → 比較の単位
+mulk → 外的王国（ムルク）  ※melekût mukabili
+mertebe → 位階  ※Lem'a-i Arabiye
+kull → 全体（クッル）
+kulli → 普遍なるもの（クッリー）
+cuzi → 個別なるもの（ジュズイー）
+hubab → 『泡沫（フバーブ）』  ※eser adı
+muhtar → 村長
+takriz → 推賛の辞（タクリーズ）
+ehl i medeniyet → 文明の徒
+sema → 旋舞（サマーウ）  ※Mevlevî
+tilsim i kainat → 万有の封印された秘密（ティルスム）
+feyz → 霊的な恵み（ファイズ）
+maslahat → 福利
+hatve → 歩み
+aziz → 威力並びなき御方（アズィーズ）  ※esmâ
+mevzu → 捏造（マウドゥーウ）  ※hadis
+cebbar → 比類なき権勢の御方（ジャッバール）
+mevcud → 存在し給う御方（マウジュード）  ※isim
+zaman i cahiliyet → ジャーヒリーヤ（イスラーム以前の無知の時代）
+lafzullah → 「アッラー」という御名の語
+kelime → 句（第一の句…第十一の句）  ※Yirminci Mektub'un onbir kelimesi
+tesahhus → 個体としての姿
+
+## Önceki bağlam (çevrilmeyecek)
+Beşincisi:
+Birinciler, Hüdaperesttirler. İkinciler, hodperesttirler.
+اَيْنَ الثَّرَا مِنَ الثُّرَيَّا وَ اَيْنَ الضِّيَاءُ السَّاطِعُ مِنَ الظُّلْمَةِ الطَّامِسَةِ [Meali: Serâ nerede, Süreyyâ nerede? Herşeyi gösteren ışık nerede, herşeyi örtüp saklayan zulmet nerede?]
+
+## BİRİMLER
+
+@@ 1964 [başlık]
+TENVİR
+
+@@ 1965
+Meselâ: Küre-i Arz rengârenk muhtelif ve küçük küçük cam parçalarından farzolunursa, her biri başka hâsiyetle levnine ve cirmine ve şekline nisbet ile şemsden bir feyiz alacaktır. Şu hayalî feyiz ise, ne güneşin zâtı ve ne de ayn-ı ziyasıdır. Hem de ziyanın temasili ve elvan-ı seb'asının tesaviri ve güneşin tecellisi olan şu gûna-gûn ve rengârenk çiçeklerin elvanı farazâ lisana gelseler, herbiri "Güneş benim gibidir" veyahut "Güneş benim" diyeceklerdir.
+
+== 1966 (tekrar; ÇEVRİLMEYECEK) آنْ خَيَالَاتِى كِه دَامِ اَوْلِيَاسْتْ ٭ عَكْسِ مَهْرُويَانِ بُوسْتَانِ خُدَاسْتْ 
+   → آنْ خَيَالَاتِى كِه دَامِ اَوْلِيَاسْتْ ٭ عَكْسِ مَهْرُويَانِ بُوسْتَانِ خُدَاسْتْ［「聖者たちを捕らえる罠なる、かの幻影は、アッラーの花園の、月の面輪もつ麗し…
+
+@@ 1967
+Fakat ehl-i vahdet-üş şühudun meşrebi, fark ve sahvdır. Ehl-i vahdet-ül vücudun meşrebi mahv ve sekirdir. Safi meşreb ise, meşreb-i ehl-i fark ve sahvdır.
+
+@@ 1968
+⟦A1: تَفَكَّرُوا ف۪ٓى اٰلَٓاءِ اللّٰهِ وَ لَا تَفَكَّرُوا ف۪ى ذَاتِه۪ فَاِنَّكُمْ لَنْ تَقْدِرُوا ٭ حَق۪يقَةُ الْمَرْءِ لَيْسَ الْمَرْءُ يُدْرِكُهَا فَكَيْفَ كَيْفِيَّةُ الْجَبَّارِ ذِى الْقِدَمِ ٭ هُوَ الَّذ۪ٓى⟧ ⟦P258⟧ ⟦A2: اَبْدَعَ الْاَشْيَاءَ وَ اَنْشَاَهَا فَكَيْفَ يُدْرِكُهُ مُسْتَحْدَثُ النَّسَمِ⟧ [Meali: "İnsan, kendi hakikatini dahi idrak etmekten âciz iken, herşeyden önce var olan ve herşeyi ceberutiyet-i mutlaka ile hükmü altında tutan Zâtı nasıl idrak edebilir? O Cebbâr-ı Zîkıdem ki, herşeyi ilk olarak yoktan yaratmış ve inşa etmiştir; sonradan var olup can bulanlar Onu nasıl idrak etsin?" İmam-ı Aliye (r.a.) ait olduğu rivayet edilmektedir. bk. Dîvân u İmamı Ali, Beyrut.]
+
+@@ 1969
+"NOKTA"nın ikinci kısmı, haşir ve melaike ve beka-yı ruha ait olduğundan ve bu hakikatları kerametli "Yirmidokuzuncu Söz" ve "Onuncu Söz" gayet parlak bir surette izah ettiğinden onlara havale edilerek buraya dercedilmedi. Üçüncü kısım ise, Ondört Ders'ten ibaret "Nur'un İlk Kapısı" namıyla ayrıca neşredildi.
+
+== 1970 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+@@ 1971 [başlık]
+MÜNDERECAT HAKKINDA
+
+@@ 1972
+Bu mühim mecmuanın cümle-i mukaddematından olan bir "İ'lem"de:
+
+@@ 1973
+"Bu Risale, bazı âyât-ı Kur'aniyenin şuhudî bir nevi tefsiridir. Ve ondaki mes'eleler Kur'an-ı Hakîm'in bahçesinden koparılmış çiçeklerdir. Bu risalenin ibaresindeki icmal ve îcaz ve fehmindeki zahirî müşkilât, sana tevahhuş vermesin. Tekrar tekrar mütalaa et, tâ ki ⟦A1: لَهُ مُلْكُ السَّمٰوَاتِ وَ الْاَرْضِ⟧ [Meali: "Göklerin ve yerin mülkiyeti Onundur." Furkan Sûresi, 25:2.] ve emsali tekrarat-ı Kur'aniyenin sırrı sana açılsın.
+
+@@ 1974
+Ey kari! Bu mecmuadaki tevhidin bürhanları ve mazharları, birbirine ihtiyaç bırakmıyor zannetme. Çünki ben her bir bürhana her bir makam-ı mahsusta ihtiyaç hissettim. Harekât-ı cihadiyem beni öyle bir mevkie ilca ediyordu ki, o mevkide, o anda bir kapı açmaya mecbur kalıyordum. Çünki o dehşetli anda diğer açık kapılara dönmek müyesser olmuyordu. Hem o seyahat-ı acibede rastgeldiğim nurlara delalet etmek için değil, belki hatırlamak için işaretler koydum. Bazan büyük bir nura bir işaret koyuyordum... ilââhir" diye ne kadar güzel bir mukaddemeyi ve bir hülâsayı -bu mecmua- âdeta şifre gibi bir anahtarı karilerine takdim ediyor.
+
+@@ 1976
+Bu Mesnevî-i Nuriye'deki risalelerin isimleri "Reşhalar, Katre, Hubab, Habbe" şeklinde gidiyor. Eğer Katre Risalesi'nin âhirinde merhum Şeyh Safvet Efendi'nin yazdığı gibi, her bir risaleye bir takriz yazılsa idi, o merhumun "Bu bir katre değil, bir bahrdır" dediği gibi biz de derdik:
+
+@@ 1977
+"O bir lem'a değil, bir şemstir. O bir reşha değil, bir bahrdır. O bir zühre değil, bir cinandır. O bir hubab değil, bir ummandır."
+
+== 1978 (tekrar; ÇEVRİLMEYECEK) Fihrist
+
+== 1979 (tekrar; ÇEVRİLMEYECEK) MUKADDEME
+   → 序論
+
+@@ 1980
+1- LEM'ALAR
+
+@@ 1981
+Tevhide dair olup Risale-i Nur'daki Yirmiikinci Söz'ün esası ve bir cihette Arabçasıdır. Ondört Lem'a ile tevhidin en ince hakikatlarını, en mufassal bir surette ⟦A1: وَ ف۪ى كُلِّ شَيْءٍ لَهُ اٰيَةٌ تَدُلُّ عَلٰى اَنَّهُ وَاحِدٌ⟧ [Meali: "Her bir şeyde, Onun bir olduğuna delâlet eden bir âyet vardır." İbnü-Mutezin bir şiirinden alınmıştır. İbn-i Kesîr, Tefsîrül-Kuranil-Azîm, 1:24.] hakikatına mazhar edecek bir silsile-i delail ve şehadeti ibraz eden çok kıymetdar ve hava, su, ekmek gibi herkesin muhtaç olduğu bir risaledir.
+
+@@ 1982
+Nur'un Mesnevîsinin başında derc edilen "Lâsiyyemalar", "Lem'alar", "Reşhalar" isimlerindeki üç risale, âhirdeki risaleler gibi müteferrik mes'elelerden bahis değildir. Aynı mevzu üzerinde gidiyorlar.
+
+@@ 1983
+2- REŞHALAR
+
+@@ 1984
+Bu Reşhalar risalesi, imanın en mühim üç erkânından nübüvvetin hakikatını ve nübüvvet-i Ahmediye'yi (A.S.M.) gayet kat'î ve parlak bürhanlarla isbat ediyor. Şems nasıl ziya vermemesi mümkün değildir. Aynen öyle de: Uluhiyet de risaletsiz mümkün olmadığını isbat ediyor. Ve nübüvvetin hakikatını güneş gibi gösteriyor. Kâinatı mücessem bir Kur'an-ı kebir olarak temsil edip, Muhammed-i Arabî Aleyhissalâtü Vesselâm onun âyet-ül kübrası olduğunu, gözünde perde ve kalbinde pas olmayanlara irae ediyor.
+
+@@ 1985
+Bu hârika risale "Onbir Reşha"dır. Onbirinci Reşha'da, yirmibir mu'cizat-ı Ahmediyeye (A.S.M.) işaret eden bir salavat-ı şerifeyi o Nebiyy-i Zîşan Aleyhissalâtü Vesselâm Efendimize getiriyor.
+
+@@ 1986
+Onbirinci Reşha'dan sonra uzun bir İ'lem'de, nübüvvet-i Ahmediyeye (A.S.M.) -başka bir tarzda- görülmemiş delilleri gösteriyor.
+
+@@ 1987
+Bu risalenin Türkçesi, Risale-i Nur'daki Ondokuzuncu Söz'dedir.
+
+@@ 1988
+Mesnevî'nin başındaki bu üç risale "Eski Said"in eserlerinden olmayıp, Üstadımızın tabiriyle, "Yeni Said"in eserleridir. Üstadımızın eski eserlerinden Risale-i Nur'a girenler olduğu gibi; Risale-i Nur'u te'lifi zamanında yazdığı Arabça eserleri de, bu suretle Mesnevî-i Arabiyeye idhal olunmuştur.
+
+@@ 1989
+3- LÂSİYYEMALAR
+
+@@ 1990
+İman-ı Haşre dair olan bu risale Risale-i Nur'daki Onuncu Söz'ün esası olup Barla'da, Üstadımızın -bir bahar gününde- rahmet-i İlahiyenin âsârını bağ ve bahçelerde müşahedesinden ve ihtiyarsız olarak ⟦A1: فَانْظُرْ اِلٰى اٰثَارِ رَحْمَتِ اللّٰهِ كَيْفَ يُحْيِى الْاَرْضَ بَعْدَ مَوْتِهَا اِنَّ ذٰلِكَ لَمُحْيِى الْمَوْتٰى وَهُوَ عَلٰى كُلِّ شَيْءٍ قَد۪يرٌ⟧ [Meali: "Şimdi bak Allahın rahmet eserlerine: Yeryüzünü ölümünün ardından nasıl diriltiyor. Bunu yapan, elbette ölüleri de öylece diriltecektir; O herşeye hakkıyla kadirdir." Rum Sûresi, 30:50.] âyet-i kerimesini kırk defaya yakın okumasından sonra tulû' etmiş gayet kıymetdar ve bu zamanda çok lüzumlu ve inkâr-ı haşir mefkûresini köküyle kesip İbn-i Sina gibi acib bir dâhînin "Haşir bir mes'ele-i nakliyedir, akıl bu yolda gidemez" dediği haşri en basit fehme de kabul ettiren; ve haşrin binler nümunelerini arz yüzünde gösteren; ve haşri iktiza eden pek çok esma-i İlahiyeden tut, tâ mahiyet-i insaniyede dahi haşri isbat eden bir risaledir.
+~~ BENZER sozler:00248
+~~ KAYNAK: فَانْظُرْ اِلٰٓى اٰثَارِ رَحْمَتِ اللّٰهِ كَيْفَ يُحْيِى الْاَرْضَ بَعْدَ مَوْتِهَا اِنَّ ذٰلِكَ لَمُحْيِى الْمَوْتٰى وَهُوَ عَلٰى كُلِّ شَيْءٍ قَد۪يرٌ 
+~~ ÇEVİRİSİ: فَانْظُرْ اِلٰٓى اٰثَارِ رَحْمَتِ اللّٰهِ كَيْفَ يُحْيِى الْاَرْضَ بَعْدَ مَوْتِهَا اِنَّ ذٰلِكَ لَمُحْيِى الْمَوْتٰى وَهُوَ عَلٰى كُلِّ شَيْءٍ قَد۪يرٌ［「さあ、アッラーの慈悲の跡を見よ。かれが大地を、その死の後にいかに生き返らせ給うかを。まことにその御方こそ、死者たちを生き返らせ給う御方であり、かれはあらゆることに全能であられる」（ローマ人章30:50）］
+
+@@ 1991
+Bir kaide-i hasenenin tezahürü olarak, her risalenin başında olduğu gibi bu risalenin başında da Cenab-ı Hakk'a tahmidat ve Nebiyy-i Zîşan'a salât ü selâm vardır. İman-ı Billah, iman-ı bi'n-nebi, iman-ı bil'haşir ve şuhud-u kâinat mabeyninde bir irtibat-ı tâmme ve telazum-u kat'iyye olduğundan, bu risale kısaca olarak "Tevhid ve Risalet" hakikatlarından bahsederek esas mes'ele olan mes'ele-i haşriyeye "Lâsiyyema"larla geçmiştir. Risale-i Nur'un Yirmisekizinci Söz'ünün İkinci Makamı olan bu risale, yirmi senedir Üstadımızın eline yeni geçmiştir.
+
+@@ 1992
+4- KATRE
+
+@@ 1993
+Bu Katre risalesi, bir mukaddeme, bir hâtime ve dört bâbdan ibarettir. Mukaddemede Üstadımız, kırk sene ömründe, te'lif eylediği seneye nisbetle otuz senelik ilim seyrinde, dört kelime ile dört kelâm tahsil ettiğini ve bu dört kelimenin biri "Mana-yı Harfî", ikincisi "Mana-yı İsmî", üçüncüsü "Niyet", dördüncüsü "Nazar" olduğunu.. dört kelâm ise, biri "Ben kendi kendime mâlik değilim", ikincisi "El-mevtü hakkun", üçüncüsü "Rabbî vâhidün", dördüncüsü "Ene'nin bir nokta-i sevda ve bir vâhid-i kıyasî" olduğunu söylüyor. Bu Risale ⟦A1: اَشْهَدُ اَنْ لَٓا اِلٰهَ اِلَّا اللّٰهُ⟧ [Meali: Allahtan başka ibadete lâyık hiçbir ilâh bulunmadığını şehadet ederim.] ⟦P262⟧ hakikatını, Birinci Bâb olarak, kâinat erkânından her bir rükn ellibeş küllî ve gayet zahir lisanla isbat ediyor.
+
+== 1994 (tekrar; ÇEVRİLMEYECEK) TAKRİZ
+
+@@ 1995
+KATRE'NİN HATİMESİ
+
+@@ 1996
+Müteferrik ve kısa, fakat çok lüzumlu ve mühim hakikatlardan bahseder. Başında "yeis, ucb, gurur, sû'-i zan" gibi nefsin dört hastalığını; sonra dört hakikatı ve daha sonra da "Katre"de zikredilen Birinci Bâb'daki "Lâ ilahe illallah" hakikatını ve devamı olarak Bâb-ı Sâni'de "Sübhanallah"; Bâb-ı Sâlis'te "Elhamdülillah"; Bâb-ı Râbi'de "Allahü Ekber" mertebelerini beyan ettikten sonra, NOKTA ve NÜKTE başlıklarıyla mevzu itibariyle birbirinden farklı İ'lemlere geçer.
+
+== 1997 (tekrar; ÇEVRİLMEYECEK) KATRE'NİN ZEYLİ
+
+@@ 1998
+"Remz"ler ve "İ'lem"ler ünvanı altında, her birisi bir risaleye mevzu olacak kıymette hakikatlardan ibarettir. Başında salât ü selâmdan sonra birinci "İ'lem" namazda evvel vakte riayet etmenin ve hayalen Kâ'be'ye müteveccih olmanın faziletini ve evham ve vesvese-i şeytaniyeyi nasıl müzmahil ettiğini ve musallînin bütün letaif ve havâssının nasıl feyizlendiğini beyan eder.
+
+@@ 1999
+Bu geçen risaleler aynı zamanda erkân-ı imaniyeden bahsetmekle hem iman, hem ilim, hem marifetullah, hem zikir olduğundan; okuması dahi bir nevi ibadettir.
+
+@@ 2000
+5- HUBAB
+
+@@ 2001
+Biri Türkçe diğeri Arabça iki zeyli olan bu çok mühim risale, Üstadımızın "Hutuvat-ı Sitte"yi neşri münasebetiyle taltif için Ankara'ya çağrıldığında, Ankara'da İslâm ordusunun Yunan'a galebesinden neş'e alan ehl-i imanın kuvvetli efkârı içine gayet müdhiş bir zındıka fikri girmek ve bozmak ve zehirlendirmek için dessasane çalıştığını gördüğü hengâmda te'lif ettiği iki eserden birisidir.
+
+@@ 2002
+Bu risalenin başında bulunan salât ü selâm çok ehemmiyetlidir. Bu Mesnevî-i Nuriyenin fevkalâde olan ve hiçbir eserde rastlanmayan bir hususiyeti de bir parmağın hareketiyle birkaç makineyi birden çalıştırmak gibi gayet belâgatlı bir beyan tarzına sahib oluşudur. Sâbıkan zikredildiği gibi, bu muazzam mecmuada hem zikir, hem iman, hem tefekkür, hem ilmi bir arada bulmak daima mümkündür. Meselâ: Salât ü selâmı yalnız zikir olarak dercetmiyor. Aynı zamanda onda bir iman inkişafı, aynı zamanda bir ilim, aynı zamanda mü'min-i musalliyi evham ve şübehattan kurtaran hakikatları serd ederek lâakal üç mana mertebesini beyan ediyor.
+
+@@ 2003
+Bu hârika risale mühim bir "İ'lem"inde, medenî mü'min ile medenî kâfirin suret ve sîret ve zahir ve bâtın farklarını gayet belig bir tarzda beyan ediyor. Ve neticede bu farkı körlere de göstermek için diyor ki: "Eğer istersen hayalinle Nurşin karyesindeki Seyda'nın meclisine git bak: Orada fukara kıyafetinde melikler, padişahlar ve insan elbisesinde melaikeleri bir sohbet-i kudsiyede göreceksin. Sonra Paris'e git ve en büyük localarına gir, göreceksin ki, akrepler insan libası giymişler ve ifritler adam suretini almışlar ilâ âhir" diyerek daha başka cihetteki farklarını "Lemaat" ve "Sünuhat"a havale eder.
+
+@@ 2004
+Başka bir "İ'lem"de, Risale-i Nur'da Yirmiyedinci Söz namını alan İçtihad Risalesi'ni dört sahifede hülâsa ediyor.
+
+@@ 2005
+HUBAB'IN BİRİNCİ ZEYLİ
+
+@@ 2006
+Farisî bir münacatla başlar. Bu münacatın Türkçesi Yedinci Rica'da ve Onyedinci Söz'ün zeylinde vardır.
+
+@@ 2007
+Üstadımız hiç Farisî tahsil etmediği halde o kadar mükemmel Farisî bir lisan ile te'lif edilmiştir ki, o zamanki Afgan Sefiri bu eseri takdir hisleri içerisinde Afganistan'a göndermiştir. Bu Farisî münacatın akabinde: "Ey Mücahidîn-i İslâm" başlığı altında Türkçe olarak meb'usana on maddelik bir hitab vardır. Bu hitabın tesiriyle Meclis-i Meb'usan'da küçük bir oda olan mescid, büyük bir salona tebdil edilmiştir.
+
+== 2008 (tekrar; ÇEVRİLMEYECEK) ZEYL-ÜL HUBAB
+
+@@ 2009
+Hubab'ın İkinci Zeyli de çok mühim hakikatları ihtiva etmektedir.
+
+@@ 2010
+6- HABBE
+
+@@ 2011
+İki zeyli vardır. Bu risalenin birinci "İ'lem"i, hakikat-ı Muhammediye (A.M.) âlemin hem sebeb-i hilkati, hem çekirdeği, hem meyvesi, hem netice-i hilkat-i âlem olduğunu gayet edibane bir üslûb ile beyan ediyor. Diyor ki: Eğer âlemi bir kitab-ı kebir olarak görsen, kâtibinin kaleminin mürekkebi Nur-u Muhammed Aleyhissalâtü Vesselâmdır. Eğer âlemi bir şecere suretinde görsen, evvelâ çekirdeği, sonra meyvesi yine Nur-u Muhammed Aleyhissalâtü Vesselâm'dır. Eğer âlemi bir zîhayat libasını giymiş görsen, Onun ruhu Nur-u Muhammedî Aleyhissalâtü Vesselâm'dır. Eğer âlemi bir gül bahçesi olarak görsen onun andelib-i zîşanı yine Nur-u Muhammedî Aleyhissalâtü Vesselâm'dır."
+
+@@ 2012
+Risalenin sonunda gayet güzel bir tazarru' ve niyaz ve istiğfar vardır.
+
+== 2013 (tekrar; ÇEVRİLMEYECEK) ZEYL-ÜL HABBE
+
+@@ 2014
+Habbenin Birinci Zeyli'nin âhirlerinde, ⟦A1: حَسْبُنَا اللّٰهُ وَنِعْمَ الْوَك۪يلُ ٭ لَا حَوْلَ وَلَا قُوَّةَ اِلَّا بِاللّٰهِ الْعَلِىِّ الْعَظ۪يمِ⟧ mertebelerinin Yirmidokuzuncu Lem'a-i Arabiye'ye nisbeten kısa ve gayet güzel beyanları mündericdir.
+
+== 2015 (tekrar; ÇEVRİLMEYECEK) ZEYL-ÜZ ZEYL
+
+@@ 2016
+Habbe'nin ikinci zeylinde, gayet mühim bir risale olan hem Arabca, hem Türkçe olarak kesretle intişar eden Asâ-yı Musa mecmuasında Yirmiüçüncü Lem'a namındaki "Tabiat Risalesi"nin muhtasar kısa Arabçası da vardır.
+
+@@ 2017
+Bu risale, Ankara'da te'lif edildiği zaman bir matbaada tab'edilmiştir. İnsanların ağzından çıkan dehşetli üç kelimenin butlanını isbat ederek tabiat bataklığında boğulanları kurtarıyor.
+
+@@ 2018
+7- ZÜHRE
+
+@@ 2019
+Uzun bir hakikatın yalnız ucunu göstermek ve parlak bir nurun yalnız bir şuaını irae etmek maksadıyla yazılan bu çok mühim risale, gayet ehemmiyetli hakikatları ihtiva ettiğinden en mümtaz Nur şakirdlerinin musırrane talebleri üzerine -ekserîsi Arabça bilmeyen o şakirdlerin istifadelerine medar olmak için- kısmen izahlı, kısmen kısa bir meali Üstadımız tarafından Türkçeye çevrilmiş ve Onyedinci Lem'a namıyla Onbeş Nota olarak Risale-i Nur Külliyatının Lem'alar kısmına ilhak edilmiştir.
+
+@@ 2020
+Zühre şöyle bir hakikatla başlar: Dünyadaki her zîhayat, mâlikinin ismiyle, namıyla hesabıyla çalışan muvazzaf bir asker gibidir. Kim kendini kendine mâlik zannetse o kimse hêliktir.
+
+@@ 2021
+Sonra uzun ve muhit bir salât ü selâmı müteakib her biri bir risalenin güya hülâsası ve çekirdeği mahiyetindeki şümullü "İ'lem"lere geçer. "İ'lem"lerin birisinde, Kur'an tilmizi ile felsefe tilmizini içtimaî ve şahsî cihetlerden mukayese ederek felsefenin sakîm ve muzır kısmının bâtıl hükümlerini çürütür. Son "İ'lem"i de, gayet güzel ve hazîn bir münacat ihtiva etmektedir. daha fazla malûmatı Türkçe olan Notalar Risalesi'ne havale ederiz.
+
+@@ 2022
+Bu Mesnevî-i Nuriye'nin fihristesinde, o kıymetdar hârika risalelerdeki yüzer hakikatlerden yalnız bir ikisini nâkıs fehmimizle ve kasır ifademizle göstermeğe çalıştık. Yoksa gösterdiğimiz misaller, o hârika-i ilm ü irfanın ne en canlı noktaları olabilir ve ne de en kıymetli cevherleri olabilir. Belki o şemsin cüz'î bir şuaı ve o bahrın küçük bir katresidir.
+
+@@ 2023
+8- ZERRE
+
+@@ 2024
+Şeytanın ve ehl-i ilhadın bazı vesveselerini tard eden müteferrik mes'elelerden bahseden hârika ve fevkalâde bir risale olup iki kısımdan ibarettir.
+
+@@ 2025
+İman ve ahlâkiyatı ve vesveselerin izalesini ve insandaki teşahhusat-ı vechiyenin hikmetini beyan eden İ'lem'ler, bu risalenin münderecatındandır. Bir İ'leminde ⟦A1: وَمِنْ اٰيَاتِه۪ خَلْقُ السَّمٰوَاتِ وَالْاَرْضِ وَاخْتِلَافُ اَلْسِنَتِكُمْ وَ اَلْوَانِكُمْ⟧ [Meali: "Göklerin ve yerin yaratılışı ile dillerinizin ve renklerinizin, seslerinizin ve simalarınızın farklılığı da yine Onun âyetlerindendir." Rum Sûresi, 30:22.] âyetinde zikredilen semavat ve arzın hilkati ve beşerin lisan ve renklerinin ihtilafı Cenab-ı Hâlık-ı Zülcelal'in âyetlerinden olduğunun hakikatını gayet güzel bir tarzda beyan ediyor. Diyor ki:
+
+@@ 2026
+"Bütün beşerin esasat-ı a'zâda ittifakı, Sâni'in vahdetine; teşahhusat-ı vechiyede temayüzü, Sâni'in muhtar ve hakîm olduğuna gayet bahir ve zahir delildir" der ve isbat eder. Beşerin birbirinden teşahhusça farklarının hikmetini ve diğer mahlukatta bu temayüzün ferden ferda olmayıp nevi nevi oluşu hikmetin öyle iktiza ettiğini izah ediyor.
+
+@@ 2027
+Başka bir İ'lemde, şeytan-ı insî ve cinnînin, bakaranın bâtınen gayet mükemmel, zahiren miskin oluşu hakkındaki bir vesvesesini tardeder ve der ki: "Ey şeytan-ı cinnîye üstad olan şeytan-ı insî! Eğer her şey, her şeyi maslahat miktarıyla ve lâyık-ı vechile yapan Kadîr-i Ezelî'nin san'atı olmasa idi, senin eşeğinin kulağı senden ve senin üstadlarından daha akıllı ve daha hâzık olması lâzım gelirdi." diye insî ve cinnî şeytanların vesveseleri yüzlerine çarpılarak; bakaranın yani ineğin dâhilinin mutlak olduğunun ve haricinin mukayyed oluşunun hikmetini aklen ve ilmen gayet mukni bir surette beyan eder.
+
+@@ 2028
+Ahlâka dair bir İ'lem'inde der ki: "Ey fâsık! Bil ki medeniyet-i sefihe öyle müdhiş bir riyayı ibraz etmiş ve meydana çıkarmış ki, ehl-i medeniyetin ondan kurtulması mümkün değildir. Çünki ehl-i medeniyet o riyaya şan ü şeref namını vermiş. İnsanı şahıslara karşı riyakârlığa bedel, unsurlara ve milletlere ve devletlere karşı riyakârlığa teşvik etmiş ve tarihi onlara müşevvik ve alkışçı ve cerideleri de, yani gazeteleri de dellâl yapmış. Ölümü unutturup (güya) unsurları içinde bir hayatları var diye, zaman-ı cahiliyetteki gaddar zalimlerin desiseleri nev'inden bir desise ile, beşeri tasannu ve riyakârlığa sevk etmiştir." Ne kadar okunsa okunmağa lâyık olan bu risale dahi, bir istiğfar ve Hazret-i Mevlâna'nın bir beytiyle nihayet bulmuştur.
+
+@@ 2029
+9- ŞEMME
+
+@@ 2030
+Kâinatın mecmuundan tâ zerreye kadar mütenâzilen her bir mevcudun, pek çok esma-i İlahiyeden Allah, Rab, Mâlik, Müdebbir, Mürebbi, Mutasarrıf ve Nâzım isimlerine şehadet ettiklerini isbat eder. Başka bir İ'lem'inde, hiçbir kimsenin Sâni'-i Âlem'den şikayet hakkı olmadığını gösterir. Diğer bir İ'lem'inde Kur'an-ı Hakîm'in ilk ve ekser muhatabı olan cumhur-u avamın fehimlerini nasıl okşadığını ve onların idraklerine nasıl müraat ettiğini uzun bir hakikatle beyan eder. Hem tayy-ı mekân ve bast-ı zaman ve ene'nin mahiyeti ve iki vechi gibi pek çok ince hakaikı beyan eden müteferrik mevzulardan müteşekkil bir kıymetdar risaledir.
+
+@@ 2031
+Bu risale:
+
+@@ 2032
+Meded ey kafile-salar-ı rusül huz biyedî,
+
+@@ 2033
+Sensin ey nur-u kerem cümlemizin mu'temedi
+
+@@ 2034
+İntisabım sanadır işte dilimde senedi:
+
+@@ 2035
+Lâ ilahe illallah Muhammedün Resulullah. diye bir manzum kıt'adan sonra uzun ve muhit bir istiğfar ve duaya geçerek hitama erer.
+
+== 2036 (tekrar; ÇEVRİLMEYECEK) ONUNCU RİSALE:
+
+@@ 2037
+Diğerlerine nisbetle büyük olan bu risalede, Sözler'den bazılarının hülâsalarıyla, müteferrik ve muhtelif mevzulardan ibaret İ'lemler vardır.
+
+@@ 2038
+Birinci İ'lem'inde ⟦A1: وَجَعَلْنَاهَا رُجُومًا لِلشَّيَاط۪ينِ⟧ [Meali: "Şeytanlar için o yıldızları birer mermi yaptık." Mülk Sûresi, 67:5.] âyet-i kerimesinin tefsirini, semavata çıkmak isteyen şeytanların recmedilmelerini Yedi Basamak ile beyan eder.
+
+@@ 2039
+Birinci basamağında: Semadaki sükûnet ve sükûta ve intizama işaretle der ki: "Sema ehli, arz ehli gibi hayırların ve şerlerin karışmasından ve zıdların içtimaından meydana gelen münakaşa ve ihtilafat ve tezebzüb içinde değillerdir. Belki onlar, kendilerine Hâlıkları tarafından emredilen şeyleri kemal-i itaatla yapan muti'lerdir."
+
+@@ 2040
+Şeytanların recmedilmelerini beyan ve isbattan sonra başka bir İ'lemde (Üstadımız) Kur'andan istifade ettiği dört tarîkı dört hatve ile gayet veciz bir tarzda izah eder. Risale-i Nur'un Sözler kısmında mufassal izahı bulunan bu İ'lem çok mühimdir.
+
+@@ 2041
+Diğer bir İ'leminde, ubudiyetin mukaddeme-i mükâfat-ı lâhika değil, netice-i nimet-i sâbıka olduğunu beyandan sonra çok hakikatlı ve geniş manadaki İ'lemlere geçerek Nur'un İlk Kapısı'nda ve Küçük Sözler'de bir derece mealleri bulunan hakikatların izahıyla bu kıymetdar ve mühim risale hitama erer. Bu kıymetdar ⟦P267⟧ risalenin münderecatından şems gibi nurlu kamer gibi parlak bir misali şudur: Kur'an-ı Hakîm kâinattaki insana raci' ve menfaatli olan eşyayı ihtar için zikrediyor. Yoksa Kur'an-ı Hakîm'in o beyanatı yalnız o faidesine inhisar etmiyor. Çünki insan kendisiyle alâkası olan ve faidesi dokunan bir zerreye, kendisi ile alâkası olmayan bir şems'den ziyade ehemmiyet verir. Meselâ:
+
+== 2042 (sonra çevrilecek, ATLA) وَالْقَمَرَ قَدَّرْنَاهُ مَنَازِلَ ٭ لِتَعْلَمُوا عَدَدَ السِّن۪ينَ وَالْحِسَابَ …
+
+@@ 2043
+Yani, kamerin küre-i arz etrafında devrinin Cenab-ı Hak tarafından takdir edilmesinin pek çok hikmetlerinden bir hikmeti de beşerin günlerini, aylarını, senelerini hesab etmesi, bilmesidir. Yoksa kamerin takdiri, bizce çok lüzumlu bulunan bu faidesine inhisar etmez. Hâlık-ı Zülcelal'in esmasına âyinedarlık eden binler hikmetleri daha var.
+
+@@ 2044
+Bu kıymetdar risalenin âhirinde, altı katrede İ'caz-ı Kur'anı hülâsa eden küçük fakat o nisbette şümullü bir risale vardır.
+
+== 2045 (tekrar; ÇEVRİLMEYECEK) MU'CİZE-İ KÜBRADAN BİRKAÇ KATREYİ TAZAMMUN EDEN ONDÖRDÜNCÜ REŞHA
+
+@@ 2046
+Peygamber Aleyhissalâtü Vesselâm'ın risaletinin hakkaniyetine bir delil de Kur'an-ı Mu'ciz-ül Beyan'dır... Kur'an-ı Hakîm'in kırka yakın vech-i i'cazı, Lemaat ve İşarat-ül İ'caz tefsirinde beyan edildiğinden onlara havale ederek Birinci Katre nihayet bulur.
+
+@@ 2047
+İkinci Katre'de: Yirmibeşinci Söz'de zikredilen "Kur'an Nedir?" diye olan tarifin kısa bir Arabcası vardır.
+
+@@ 2048
+Üçüncü Katre: Altı Noktadır. Üçüncü Noktasında: Nasılki insan muhtelif hacat-ı cismaniyeye muhtelif vakitlerde muhtaçtır... Meselâ: Havaya her an, hararete, suya her vakit, gıdaya her gün, ziyaya her hafta muhtaçtır. Öyle de hacat-ı maneviye-i insaniye de muhteliftir. Bir kısmına her an muhtaçtır. Lafzullah gibi. Bir kısmına her vakit muhtaçtır. Bismillah gibi. Bir kısmına her saat muhtaçtır. "Lâ İlahe İllallah" gibi. Ve hâkeza kıyas et.
+
+@@ 2049
+Dördüncü Katre: Altı Nüktedir. Beşinci Nüktesinde çok âyet-i kerime bulunmasından; ve orası da izah makamı olmadığından Mu'cizat-ı Kur'aniyeye havale edilerek o nükte tayyedilmiştir. Bazan bir harf-i Kur'anîde, Kur'an'ın i'cazını isbat eden bu risale ve arkadaşları olan "İşarat-ül İ'caz" ve "Mu'cizat-ı Kur'aniye" risaleleri Kur'an-ı Hakîm'in birer elmas kılıncıdırlar.
+
+@@ 2050
+Altıncı Katre: Belâgat-ı Kur'aniyenin bir sırrını keşfederek; ediblerin "Unzur ilâ men kâle" yani "Kim söylemiş" demelerine mukabil "Unzur ilâ men kâle ve limen kâle ve limâ kâle ve fimâ kâle" ⟦P268⟧ diyerek i'caz-ı Kur'aniyeyi parlattırıyor. Bu Altıncı Katre, belâgat-ı Kur'aniye için mühim bir anahtardır.
+
+@@ 2051
+10- ŞU'LE
+
+@@ 2052
+İki sahifelik bir zeyli olan küçük hacimde bir risaledir.
+
+@@ 2053
+11- NOKTA
+
+@@ 2054
+Çok muhtasar olduğu için özetlenmedi.
+
+@@ 2055
+⟦A1: اَللّٰهُمَّ اخْتِمْ لَنَا بِالسَّعَادَةِ وَالشَّهَادَةِ وَالْكَرَامَةِ وَالْبُشْرٰى اٰم۪ينَ اٰم۪ينَ اٰم۪ينَ⟧
+
+== 2056 (tekrar; ÇEVRİLMEYECEK) İtizar
+   → お詫び
+
+@@ 2057
+Fihristi hitama eren Mesnevî-i Nuriye, hayatın hayatı ve gayesi ve en yüksek hakikat olan imanı taklidden tahkike, tahkikten ilmelyakîn mertebesine, ilmelyakîn mertebesinden aynelyakîn derecesine ve daha sonra da hakkalyakîne ulaştıran muazzam ve muhteşem ve pek çok risaleleri tazammun eden muhit ve hârika bir eserdir.
+
+@@ 2058
+Bu eserin hakikî kıymetini tebarüz ettirecek en hakikî fihristi, yine onun aziz ve muhterem müellifi üstadımız yapabilirdi. Bizim çok kısa anlayışımız ve zayıf idrakimiz ve kasır fehmimiz ve Arabcaya olan vukufsuzluğumuz, ülema-i mütebahhirînin katresine bahr dedikleri bu emsalsiz eserin fihristini karilere pek noksan olarak takdim etmemizin âmilleri olmuştur.
+
+@@ 2059
+Muhterem kari! Bu fihriste bakıp da tılsım-ı kâinatın keşşafı, hakaik-i eşyanın miftahı, hikmet-i hilkatin dellâlı olan bu manevî hazine hükmündeki mecmuayı da o mizan ile tartma. Çünki bizdeki acz ve noksanlık o mecmuanın kıymetiyle mebsuten değil, makusen mütenasibdir. Güneşin bir zerre cam parçasındaki timsaline bakıp da "Güneş de bu kadardır" deme. Çünki o zerre, kabiliyeti kadar o güneşten feyz alır. Sen ise âyinenin büyüklüğü nisbetinde o manevî şemsten feyz alacaksın.
+
+@@ 2060
+Hem bu mecmuada bulunan yüzlerce İ'lemlerden yalnız pek az bir kısmının pek cüz'î bir manası yalnız işaret için zikredilmiş. Yoksa her bir risale, hattâ her bir İ'lem için bu Mesnevî fihristinin mecmuu kadar bir fihrist yapmak lâzım gelirdi. Buna da ne bizim iktidar-ı ilmimiz ve ne de makam ve ne de zaman müsaid değildir.
+
+== 2061 (tekrar; ÇEVRİLMEYECEK) سُبْحَانَكَ لَا عِلْمَ لَنَا اِلَّا مَا عَلَّمْتَنَا اِنَّكَ اَنْتَ الْعَلِيمُ الْحَكِيمُ 
+   → سُبْحَانَكَ لَا عِلْمَ لَنَٓا اِلَّا مَا عَلَّمْتَنَٓا اِنَّكَ اَنْتَ الْعَل۪يمُ الْحَك۪يمُ［「あなたに讃えあれ。あなたがわれらに教え給うたもののほか…
+
+@@ 2062
+⟦A1: رَبَّنَا لَا تُؤَاخِذْنَا اِنْ نَس۪ينَا اَوْ اَخْطَاْنَا رَبَّنَا تَقَبَّلْ مِنَّا بِاَحْسَنِ قَبُولٍ هٰذِهِ الْفِهْرِسْتَةَ النَّاقِصَةَ بِحُرْمَةِ سَيِّدِ الْمُرْسَل۪ينَ وَ اٰلِه۪ وَ صَحْبِه۪ٓ اَجْمَع۪ينَ اٰم۪ينَ وَالْحَمْدُ لِلّٰهِ رَبِّ الْعَالَم۪ينَ⟧
+
+@@ 2063
+Mustafa Gül ve Tahirî Mutlu
+
+## Sonraki bağlam (çevrilmeyecek)
+

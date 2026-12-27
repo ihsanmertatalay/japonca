@@ -84,6 +84,14 @@ bereket → 祝福（バラカ）
 zevk → 内なる味わい（ザウク）  ※manevî
 vesselam → 平安あれ（ワッサラーム）
 mazhar → 顕れの場
+kaside → 頌詩（カスィーダ）
+sedd i zulkarneyn → ズルカルナインの障壁
+insa → 築き上げること（インシャー）
+ayet i hasbiye → ハスビーヤの御言葉
+tesehhud → 礼拝の信仰告白の座（タシャッフド）
+takriz → 推賛の辞（タクリーズ）
+mevcud → 存在し給う御方（マウジュード）  ※isim
+musahedat → 霊的な目睹（ムシャーハダ）  ※velayet
 
 ## Önceki bağlam (çevrilmeyecek)
 Altıncı Nokta:
@@ -135,6 +143,7 @@ Dokuzuncu Nokta:
 ⟦A1: اَلْحَمْدُ مِنَ اللّٰهِ بِاللّٰهِ عَلَى اللّٰهِ لِلّٰهِ⟧
 
 == 4425 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
 
 == 4426 (tekrar; ÇEVRİLMEYECEK) اَلدَّاع۪ى
 
@@ -175,6 +184,7 @@ Verir emni eman ile enâma...
 == 4444 (tekrar; ÇEVRİLMEYECEK) Umum Nur Şakirdleri namına
 
 == 4445 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
 
 @@ 4446 [başlık]
 İÇİNDEKİLER
@@ -244,7 +254,11 @@ SEKİZİNCİ MES'ELE 222-236
 @@ 4468
 DOKUZUNCU MES'ELE 237-242
 
-== 4469 (sonra çevrilecek, ATLA) ONUNCU MES'ELE (Kur'anda olan tekrarata gelen itirazlara karşı gayet kuvvetli bir cevabdır.) 243-256…
+@@ 4469
+ONUNCU MES'ELE (Kur'anda olan tekrarata gelen itirazlara karşı gayet kuvvetli bir cevabdır.) 243-256
+~~ BENZER sozler:02784
+~~ KAYNAK: Kur'anda olan tekrarata gelen itirazlara karşı gayet kuvvetli bir cevabdır.
+~~ ÇEVİRİSİ: クルアーンにある繰り返しに対してなされる異論への、きわめて力強い答えである。
 
 @@ 4470
 ONBİRİNCİ MES'ELE 257-277

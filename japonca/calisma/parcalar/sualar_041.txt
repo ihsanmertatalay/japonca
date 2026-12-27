@@ -66,6 +66,7 @@ ezan → 礼拝の呼びかけ（アザーン）
 cevsen ul kebir → 『ジャウシャン・アルカビール』（大いなる鎧）  ※kısa: 『ジャウシャン』
 dua → 祈願  ※du'a
 teslim → 帰順  ※silah/evrak teslimi vb. ise bağlama göre
+hamd → 称讃
 fikir → 思索・考え
 tefekkur → 省察（タファックル）
 ubudiyet → しもべとしての務め（ウブーディーヤ）
@@ -162,6 +163,42 @@ musned → 『ムスナド』
 mazhar → 顕れの場
 ziya → 光輝  ※nur'dan ayrı
 barekallah → バーラカッラー（アッラーの祝福あれ）
+kozmografya → 天文学
+sevr → サウル（牛）  ※melek/burç/öküz
+huzur → 御前にあるという自覚（フズール）  ※gafletin zıddı
+hisset → 吝嗇
+dustur → 規範
+insa → 築き上げること（インシャー）
+rikkat i cinsiye → 同じ人間としての思いやり
+dellal → 触れ役  ※Kur'an dellâlı
+sadik → サードゥク  ※şahıs
+mulk → 外的王国（ムルク）  ※melekût mukabili
+allam → ことごとく知り給う御方（アッラーム）
+tanzim → 秩序づけ  ※fiil-i tanzim
+mertebe → 位階  ※Lem'a-i Arabiye
+kull → 全体（クッル）
+kulli → 普遍なるもの（クッリー）
+sahsiyet i maneviye i muhammediye → ムハンマドの霊的人格
+zat i muhammediye → ムハンマドの御方
+burc → 宮（ブルジュ）  ※ism-i İlahînin burcu
+tesehhud → 礼拝の信仰告白の座（タシャッフド）
+fikra → 小節（第六の小節）  ※Yirminci Mektub, İkinci Makam
+darimi → ダーリミー
+muvazene → 均衡
+sema → 旋舞（サマーウ）  ※Mevlevî
+sahsiyet i maneviye → 霊的人格  ※Hz. Peygamber
+sevr ve hut → サウル（牛）とフート（魚）
+dunya seyyahi → 世界の旅人
+muhakkik → 究明の学者／究明を極めた
+mudur → 行政長  ※nahiye müdürü
+mevcud → 存在し給う御方（マウジュード）  ※isim
+muvatta → 『ムワッタア』
+kelime → 句（第一の句…第十一の句）  ※Yirminci Mektub'un onbir kelimesi
+musahedat → 霊的な目睹（ムシャーハダ）  ※velayet
+miraciye → 昇天讃歌（ミウラージーヤ）
+sahsiyet → 人格
+meal i icmali → 概括的な意味
+nun u nabudu → 「ナアブドゥ」の「ヌーン」
 
 ## Önceki bağlam (çevrilmeyecek)
 Bu fıkranın kısaca bir meali burada beyan edilecek ve izahatı ve senedleri Zülfikar'ın Mu'cizat-ı Ahmediye kısmının âhirinde mükemmel var.
@@ -181,6 +218,9 @@ Kâinatın kuvvetli şehadetine işaret eden bu Arabî fıkra:
 
 @@ 3762
 Âyet-ül Kübra, bu Arabî fıkranın mealine dair demiş: Bu kâinat, nasılki kendini icad ve idare ve tertib eden ve tasvir ve takdir ve tedbir ile bir saray, bir kitab gibi, bir sergi, bir temaşagâh gibi tasarruf eden sâni'ine ve kâtibine ve nakkaşına delalet eder; öyle de: Kâinatın hilkatindeki makasıd-ı İlahiyeyi bilecek, bildirecek ve tahavvülâtındaki Rabbanî hikmetlerini talim edecek ve vazifedarane harekâtındaki neticeleri ders verecek ve mahiyetindeki kıymetini ve içindeki mevcudatın kemalâtını ilân edecek ve "Nereden geliyorlar? Ve nereye gidecekler? Ve ne için buraya geliyorlar? Ve çok durmuyorlar, gidiyorlar?" diye dehşetli suallere cevab verecek ve o kitab-ı kebirin manalarını ve âyât-ı tekviniyesinin hikmetlerini tefsir edecek bir yüksek dellâl, bir doğru keşşaf, bir muhakkik üstad, bir sadık muallim istediği ve iktiza ettiği ve herhalde bulunmasına delalet ettiği cihetle; elbette bu vazifeleri herkesten ziyade yapan Muhammed Aleyhissalâtü Vesselâm'ın hakkaniyetine ve bu kâinat hâlıkının en yüksek ve sadık bir memuru olduğuna kuvvetli ve küllî şehadet edip "Eşhedü enne Muhammederresulullah" der.
+~~ BENZER mektubat:01835
+~~ KAYNAK: Bu kâinat nasılki kendini icad ve idare ve tertib eden ve tasvir ve takdir ve tedbir ile bir saray gibi, bir kitab gibi, bir sergi gibi, bir temaşagâh gibi tasarruf eden Sâni'ine ve kâtibine ve nakkaşına delalet eder. Öyle de; kâinatın hilkatindeki makasıd-ı İlahiyeyi bilecek ve bildirecek ve tahavvülâtındaki Rabbanî hikmetleri talim edecek ve vazifedarane harekâtındaki neticeleri ders verecek ve mahiyetindeki kıymetini ve içindeki mevcudatın kemalâtını ilân edecek ve o kitab-ı kebirin manalarını ifade edecek bir yüksek dellâl, bir doğru keşşaf, bir muhakkik üstad ve bir sadık muallim istediği ve iktiza ettiği ve her halde bulunmasına delalet ettiği cihetle, elbette bu vazifeleri herkesten ziyade yapan bu zâtın hakkaniyetine ve bu kâinat Hâlıkının en yüksek ve sadık bir memuru olduğuna şehadet ettiğini bildi.
+~~ ÇEVİRİSİ: この万有は、己を存在せしめ、治め、秩序立て、そして描き、定め、取り計らいつつ、一つの宮殿のように、一冊の書物のように、一つの展覧会のように、一つの観覧の場のように司り給う、その造り主と書き手と彩りの匠とを指し示している。それと同じように、万有は、その創造のうちにあるアッラーの諸目的を知り、知らしめ、その変転のうちにある主の諸々の叡智を教え、その務めを帯びた動きのうちにある諸々の結果を教授し、その本質のうちにある価値と、そのうちにある存在物の諸々の完全性とを宣言し、かの大いなる書物の意味を言い表すべき、一人の高き布告者、一人の正しき解き明かし手、一人の究明を極めた師、一人の誠実なる教師を求め、必要とし、必ずやその人の存在することを指し示している。そうである以上、万有は必ずや、これらの務めを誰よりもよく果たされるこの御方の正しさと、この御方が、この万有の創造主の、最も高く、誠実なる任の担い手であることとを証言しているのだ――旅人はそう知った。
 
 @@ 3763
 Evet Muhammed'in (A.S.M.) getirdiği nur ile kâinatın mahiyeti, kıymeti, kemalâtı ve içindeki mevcudatın vazifeleri ve neticeleri ve memuriyetleri ve kıymetleri bilinir, tahakkuk eder. Ve kâinat baştan başa gayet manidar mektubat-ı İlahiye ve mücessem bir Kur'an-ı Rabbanî ve muhteşem bir meşher-i âsâr-ı Sübhaniye olur. Yoksa adem ve hiçlik ve zeval ve fena karanlıklarında yuvarlanan ⟦P631⟧ karmakarışık vahşetli bir virane ve dehşetli bir matemhane mahiyetine düşer. Bu hakikata binaen, kâinatın kemalâtı ve hikmetli tahavvülâtı ve sermedî manaları, kuvvetli bir tarzda "Neşhedü Enne Muhammederresulullah" der.
@@ -218,7 +258,11 @@ Yâ Erhamerrâhimîn! Bu Resul-i Ekrem'in (A.S.M.) hürmetine, bizi onun şefaat
 @@ 3774
 ⟦A1: اَللّٰهُمَّ صَلِّ وَ سَلِّمْ عَلَيْهِ وَ عَلٰٓى اٰلِهِ وَ صَحْبِهِ بِعَدَدِ حُرُوفِ الْقُرْاٰنِ الْمَقْرُوئَةِ وَ الْمَكْتُوبَةِ اٰم۪ينَ⟧ [Meali: Allahım, ona ve âl ve ashabına, okunan ve yazılan bütün Kur’ân harfleri adedince salât ve selâm et.]
 
-== 3775 (sonra çevrilecek, ATLA) سُبْحَانَكَ لَا عِلْمَ لَنَٓا اِلَّا مَا عَلَّمْتَنَٓا اِنَّكَ اَنْتَ الْعَل۪يمُ الْحَك۪يمُ …
+@@ 3775
+⟦A1: سُبْحَانَكَ لَا عِلْمَ لَنَٓا اِلَّا مَا عَلَّمْتَنَٓا اِنَّكَ اَنْتَ الْعَل۪يمُ الْحَك۪يمُ⟧ [Meali: "Seni her türlü noksandan tenzih ederiz. Senin bize öğrettiğinden başka bilgimiz yoktur. Muhakkak ki Sen, ilmi ve hikmeti herşeyi kuşatan Alîm-i Hakîmsin." Bakara Sûresi, 2:32.]
+~~ BENZER sozler:00068
+~~ KAYNAK: سُبْحَانَكَ لَا عِلْمَ لَنَٓا اِلَّا مَا عَلَّمْتَنَٓا اِنَّكَ اَنْتَ الْعَل۪يمُ الْحَك۪يمُ 
+~~ ÇEVİRİSİ: سُبْحَانَكَ لَا عِلْمَ لَنَٓا اِلَّا مَا عَلَّمْتَنَٓا اِنَّكَ اَنْتَ الْعَل۪يمُ الْحَك۪يمُ［「あなたに讃えあれ。あなたがわれらに教え給うたもののほか、われらに知識はない。まことにあなたこそは、全知なる御方、英明なる御方であられる」（雌牛章2:32）］
 
 @@ 3777 [başlık]
 Elhüccetüzzehra'nın İkinci Makamı
@@ -227,6 +271,9 @@ Elhüccetüzzehra'nın İkinci Makamı
 
 @@ 3779
 [Fatiha'nın âhirinde, ehl-i hidayet ve istikamet ve ehl-i dalalet ve tuğyanın müvazenesine işaret eden ve Risale-i Nur'un bütün müvazenelerinin menbaı olan âyetin bir hakikatını Sure-i Nur'dan ⟦A1: اَللّٰهُ نُورُ السَّمٰوَاتِ وَالْاَرْضِ مَثَلُ نُورِه۪ كَمِشْكَاةٍ ف۪يهَا مِصْبَاحٌ اَلْمِصْبَاحُ ف۪ى زُجَاجَةٍ اَلزُّجَاجَةُ كَاَنَّهَا كَوْكَبٌ دُرِّىٌّ يُوقَدُ مِنْ شَجَرَةٍ مُبَارَكَةٍ⟧ [Meali: "Allah göklerin ve yerin nûrudur. Onun nûrunun misâli, bir lâmba yuvası gibidir ki, onda bir kandil vardır. Kandil de cam fânus içindedir. Cam fânus ise, inci gibi parlayan bir yıldıza benzer ki, mübârek bir ağacın (yakıtından) tutuşturulmuştur." Nur Sûresi, 24:35. اَوْ كَظُلُمَاتٍ فِى بَحْرٍ لُجِّىٍّ يَغْشَيهُ مَوْجٌ مِنْ فَوْقِهِ مَوْجٌ] ilâ âhir âyeti ve arkasında ⟦A2: اَوْ كَظُلُمَاتٍ ف۪ى بَحْرٍ لُجِّىٍّ يَغْشٰيهُ مَوْجٌ مِنْ فَوْقِه۪ مَوْجٌ⟧ [Meali: “Yahut onların amelleri, derin bir denizin karanlıklarına benzer ki, o denizi üst üste dalgalar kapla¬mıştır.” Nur Sûresi, 24:40.] ilâ âhir âyetiyle beraber pek acib bir tarzda o müvazeneyi mu'cizane ifade ederler.]
+~~ BENZER sozler:01644
+~~ KAYNAK: اَللّٰهُ نُورُ السَّمٰوَاتِ وَالْاَرْضِ مَثَلُ نُورِه۪ كَمِشْكَاةٍ ف۪يهَا مِصْبَاحٌ اَلْمِصْبَاحُ ف۪ى زُجَاجَةٍ اَلزُّجَاجَةُ كَاَنَّهَا كَوْكَبٌ دُرِّىٌّ يُوقَدُ مِنْ شَجَرَةٍ مُبَارَكَةٍ زَيْتُونَةٍ 
+~~ ÇEVİRİSİ: اَللّٰهُ نُورُ السَّمٰوَاتِ وَالْاَرْضِ مَثَلُ نُورِه۪ كَمِشْكَاةٍ ف۪يهَا مِصْبَاحٌ اَلْمِصْبَاحُ ف۪ى زُجَاجَةٍ اَلزُّجَاجَةُ كَاَنَّهَا كَوْكَبٌ دُرِّىٌّ يُوقَدُ مِنْ شَجَرَةٍ مُبَارَكَةٍ زَيْتُونَةٍ［「アッラーは、諸天と大地の光であられる。その光の譬えは、灯火を納めた壁龕のようである。その灯火は玻璃のなかにあり、その玻璃は、あたかも真珠のように煌めく星のようである。それは、祝福された樹、オリーブの樹によって灯される」（御光章24:35）］
 
 @@ 3780
 Birinci âyet-i nur -Birinci Şua'da isbat edilmiş ki- on işaretle Risale-i Nur'a bakıyor, mu'cizane Kur'anın o tefsirinden gaybî haber veriyor. Ve Risale-i Nur'a Nur namı verilmesine en birinci sebeb olmasından, Yirmidokuzuncu Mektub'un bir kısmında bir seyahat-ı hayaliye temsilinde, bu acib âyetin "Nur" kelimesinde "Nun-u Na'büdü" mu'cizesi gibi bir manevî mu'cizesinin beyanına binaen, Âyet-ül Kübra Risalesinde dünya seyyahı, Hâlıkını aramak, bulmak, tanımak için bütün kâinattan ve enva'-ı mevcudatından sorduğu ve otuzüç yol ⟦P636⟧ ile ve kat'î bürhanlarla hâlıkını ilmelyakîn ve aynelyakîn bildiği gibi; o aynı seyyah asırlarda ve arz ve semavat tabakalarında aklıyla, kalbiyle, hayaliyle gezen yorulmaz, tok olmaz, bütün dünyayı bir şehir gibi görüp, teftiş ederek, kâh Kur'an hikmetine, kâh felsefe hikmetine aklını bindirip geniş hayal dûrbîniyle en uzak tabakalara bakarak, hakikatları vaki'de olduğu gibi görmüş, bizlere Âyet-ül Kübra'da kısmen haber vermiş.
@@ -270,7 +317,11 @@ O seyyah, hangi tarafa baktı ise; dehşet ve vahşet ve hayret ve korkmak aldı
 @@ 3793
 İşte Arabî Hizb-i Nurî'nin hülâsat-ül hülâsasından daimî, tefekkürî bir virdim ve Allahü Ekber cümlesinin otuzüç mertebesinden üç mertebeyi beyan eden bu gelen Arabî fıkranın bir nevi tercümesi içinde kısa işaretlerle ülema-i ilm-i kelâmı ve akide ülemasını pek çok meşgul eden ilim ve irade ve kudret-i İlahiyenin kâinattaki cilveleriyle, onları aynelyakîn iman ile tasdik ve onlarla Vâcib-ül Vücud'un bedahetle mevcudiyetine ve vahdaniyetine ilmelyakîn tasdik ile tam iman etmeye yol açan bu Arabî fıkradır:
 
-== 3794 (sonra çevrilecek, ATLA) بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ وَ قُلِ الْحَمْدُ لِلّٰهِ الَّذ۪ى لَمْ يَتَّخِذْ وَلَدًا وَ لَمْ يَكُنْ لَهُ شَر۪يكٌ فِى الْمُلْكِ وَ لَمْ يَكُنْ لَهُ وَلِىٌّ مِنَ الذُّلِّ وَ كَبِّرْهُ تَكْب۪ير…
+@@ 3794
+⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ وَ قُلِ الْحَمْدُ لِلّٰهِ الَّذ۪ى لَمْ يَتَّخِذْ وَلَدًا وَ لَمْ يَكُنْ لَهُ شَر۪يكٌ فِى الْمُلْكِ وَ لَمْ يَكُنْ لَهُ وَلِىٌّ مِنَ الذُّلِّ وَ كَبِّرْهُ تَكْب۪يرًا⟧ [Meali: "De ki: Hamd olsun o Allaha ki evlât edinmekten münezzehtir, mülkünde ortağı bulunmaz ve hiçbir şeyden de âciz değildir ki yardımcıya ihtiyacı olsun. Ve hürmet ve tâzim ile Onun yüceliğini an." İsrâ Sûresi, 17:111.]
+~~ BENZER lemalar:01845
+~~ KAYNAK: اَلْمَرْتَبَةُ اْلاُولٰى: وَ قُلِ الْحَمْدُ لِلّٰهِ الَّذ۪ى لَمْ يَتَّخِذْ وَلَدًا وَ لَمْ يَكُنْ لَهُ شَر۪يكٌ فِى الْمُلْكِ وَ لَمْ يَكُنْ لَهُ وَلِىٌّ مِنَ الذُّلِّ وَ كَبِّرْهُ تَكْب۪يرًا
+~~ ÇEVİRİSİ: اَلْمَرْتَبَةُ اْلاُولٰى: وَ قُلِ الْحَمْدُ لِلّٰهِ الَّذ۪ى لَمْ يَتَّخِذْ وَلَدًا وَ لَمْ يَكُنْ لَهُ شَر۪يكٌ فِى الْمُلْكِ وَ لَمْ يَكُنْ لَهُ وَلِىٌّ مِنَ الذُّلِّ وَ كَبِّرْهُ تَكْب۪يرًا［第一の位階。「そして言え、『称讃はアッラーに属す。かれは子をもうけ給わず、その王権において同位者を有し給わず、また、弱さゆえの守り手を要し給うこともない』と。そして、かれの偉大さを限りなく称えよ」（夜の旅章17:111）］
 
 @@ 3795
 ⟦A1: اَللّٰهُ اَكْبَرُ مِنْ كُلِّ شَيْءٍ قُدْرَةً وَ عِلْمًَا اِذْ هُوَ الْعَل۪يمُ بِكُلِّ شَيْءٍ بِعِلْمٍ مُح۪يطٍ لَازِمٍ ذَاتِىٍّ⟧
@@ -282,6 +333,9 @@ O seyyah, hangi tarafa baktı ise; dehşet ve vahşet ve hayret ve korkmak aldı
 
 @@ 3798
 ⟦A1: للِذَّاتِ يَلْزُمُ الْاَشْيَٓاءَ لَا يُمْكِنُ اَنْ يَنْفَكَّ عَنْهُ شَيْءٌ بِسِرِّ الْحُضُورِ وَ الشُّهُودِ وَ اْلاِحَاطَةِ النُّورَانِيَّةِ وَ بِسِرِّ اِسْتِلْزَامِ الْوُجُودِ لِلْعُمُومِيَّةِ وَ اِحَاطَةِ نُورِ الْعِلْمِ بِعَالَمِ الْوُجُودِ ٭ نَعَمْ فَاْلاِنْتِظَامَاتُ الْمَوْزُونَةُ وَ اْلاِتِّزَانَاتُ الْمَنْظُومَةُ وَ الْحِكَمُ الْقَصْدِيَّةُ الْعَامَّةُ وَ الْعِنَايَاتُ الْمَخْصُوصَةُ الشَّامِلَةُ وَ الْاَقْضِيَّةُ الْمُنْتَظَمَةُ وَ الْاَقْدَارُ الْمُثْمِرَةُ وَ اْلاٰجَالُ الْمُعَيَّنَةُ وَ الْاَرْزَاقُ الْمُقَنَّنَةُ وَ اْلاِتِّقَانَاتُ الْمُفَنَّنَةُ وَ اْلاِهْتِمَامَاتُ الْمُزَيَّنَةُ وَ غَايَةُ كَمَالِ اْلاِنْتِظَامِ اْلاِنْسِجَامِ اْلاِتِّسَاقِ اْلاِتِّقَانِ اْلاِتِّزَانِ اْلاِمْتِيَازِ الْمُطْلَقَاتِ فِى كَمَالِ السُّهُولَةِ⟧ ⟦P641⟧ ⟦A2: الْمُطْلَقَةِ دَٓالَّا تٌ عَلٰى اِحَاطَةِ عِلْمِ عَلَّا مِ الْغُيُوبِ بِكُلِّ شَيْءٍ ٭ اَلَا يَعْلَمُ مَنْ خَلَقَ وَ هُوَ اللَّط۪يفُ الْخَب۪يرُ ٭ فَنِسْبَةُ دَلَالَةِ حُسْنِ صَنْعَةِ اْلاِنْسَانِ عَلٰى شُعُورِ اْلاِنْسَانِ اِلٰى نِسْبَةِ دَلَالَةِ حُسْنِ خِلْقَةِ اْلاِنْسَانِ عَلٰى عِلْمِ خَالِقِ اْلاِنْسَانِ كَنِسْبَةِ لُمَيْعَةِ زُجَيْجَةِ الذُّبَيْبَةِ فِى اللَّيْلَةِ الدَّهْمَٓاءِ اِلٰى شَعْشَعَةِ الشَّمْسِ ف۪ى رَابِعَةِ النَّهَارِ⟧ [Meali: Allah, ilim ve kudretiyle herşeyden büyüktür. Zira O, zâtının lâzımı olan muhit ilmiyle herşeyi her şe’niyle bilir. Öyle bir ilmin herşeye taallûku lâzımdır ve hiçbir şeyin ondan gizlenmesi mümkün de¬ğildir. Çünkü huzur ve şuhud ve nuranî ihata vardır; vücut malumiyeti istilzam eder ve nur-u ilmin bütün âlem-i vücuda ihatası vardır. Evet, mevcudatta müşahede edilen mizanlı intizamlar ve ni¬zamlı ittizanlar, kasdî hikmet-i âmme ve mahsus inâyât-ı şâmile, muntazam kazâlar ve müsmir ka¬derler, muayyen eceller ve mukannen erzaklar, düsturlarının sağlamlığıyla kâinattaki fenleri netice veren itkanat ve herşeyi süslendiren ihtimamat ile suhulet-i mutlaka içindeki kemâl-i intizam ve in¬sicam ve ittisak ve ittikan ve ittizan ve imtiyaz-ı mutlaka, herşeyi bilen bir Allâmü’l-Guyûbun ihata-i ilmiyesine delâlet eder. “Yaratan bilmez olur mu? Onun ilmi herşeyin inceliklerine nüfuz eder ve O herşeyden hakkıyla haberdardır” (Mülk Sûresi, 67:14) İnsanın hüsn-ü san’atının onun şuuruna de¬lâletiyle, hilkat-i insanın ilm-i Hâlıka delâleti arasındaki nisbet, karanlık gecedeki yıldız böceğinin ışıkçığının, günün ortasında yeryüzünde parlayan güneşin şâşaasına nisbeti gibidir.]
+~~ BENZER lemalar:01877
+~~ KAYNAK: فَذٰلِكَ الْخَلَّا قُ الْقَدِيرُ عَلِيمٌ بِكُلِّ شَيْءٍ وَ مُرِيدٌ بِاِرَادَةٍ شَامِلَةٍ مَاشَاءَ كَانَ وَ مَا لَمْ يَشَاْ لَمْ يَكُنْ وَ هُوَ قَدِيرٌ عَلٰى كُلِّ شَيْءٍ بِقُدْرَةٍ مُطْلَقَةٍ مُحِيطَةٍ ذَاتِيَّةٍ وَ كَمَا لَا يُمْكِنُ وَ لَا يُتَصَوَّرُ وُجُودُ هٰذِهِ الشَّمْسِ فِى هٰذَا الْيَوْمِ بِلَا ضِيَاءٍ وَ لَا حَرَارَةٍ كَذٰلِكَ لَا يُمْكِنُ وَ لَا يُتَصَوَّرُ وُجُودُ اِلٰهٍ خَالِقٍ للِسَّمٰوَاتِ بِلَا عِلْمٍ مُحِيطٍ وَ بِلَا قُدْرَةٍ مُطْلَقَةٍ فَهُوَ بِالضَّرُورَةِ عَلِيمٌ بِكُلِّ شَيْءٍ بِعِلْمٍ مُحِيطٍ لَازِمٍ ذَاتِىٍّ للِذَّاتِ يَلْزَمُ تَعَلُّقُ ذٰلِكَ الْعِلْمِ بِكُلِّ الْاَشْيَاءِ لَا يُمْكِنُ اَنْ يَنْفَكَّ عَنْهُ شَيْءٌ بِسِرِّ الْحُضُورِ ⟦P297⟧ وَ الشُّهُودِ وَ النُّفُوذِ وَ اْلاِحَاطَةِ النُّورَانِيَّةِ فَمَا يُشَاهَدُ فِى جَمِيعِ الْمَوْجُودَاتِ مِنَ اْلاِنْتِظَامَاتِ الْمَوْزُونَةِ وَ اْلاِتِّزَانَاتِ الْمَنْظُومَةِِ وَ الْحِكَمِ الْعَامَّةِ وَ الْعِنَايَاتِ التَّامَّةِ وَ الْاَقْدَارِ الْمُنْتَظَمَةِ وَ الْاَقْضِيَةِ الْمُثْمِرَةِ وَ اْلاٰجَالِ الْمُعَيَّنَةِ وَ الْاَرْزَاقِ الْمُقَنَّنَةِ وَ اْلاِتِّقَانَاتِ الْمُفَنَّنَةِ وَ اْلاِهْتِمَامَاتِ الْمُزَيَّنَةِ وَغَايَةِ كَمَالِ اْلاِمْتِيَازِ وَ اْلاِتِّزَانِ وَ اْلاِنْتِظَامِ وَ اْلاِتِّقَانِ وَ السُّهُولَةِ الْمُطْلَقَةِ شَاهِدَاتٌ عَلٰى اِحَاطَةِ عِلْمِ عَلَّا مِ الْغُيُوبِ بِكُلِّ شَيْءٍ وَ اَنَّ اٰيَةَ ﴿اَلَا يَعْلَمُ مَنْ خَلَقَ وَ هُوَ اللَّطِيفُ الْخَبِيرُ﴾ تَدُلُّ عَلٰى اَنَّ الْوُجُودَ فِى الشَّيْءِ يَسْتَلْزِمُ الْعِلْمَ بِهِ وَ نُورَ الْوُجُودِ فِى الْاَشْيَاءِ يَسْتَلْزِمُ نُورَ الْعِلْمِ فِيهَا فَنِسْبَةُ دَلَالَةِ حُسْنِ صَنْعَةِ اْلاِنْسَانِ عَلٰى شُعُورِهِ اِلٰى نِسْبَةِ دَلَالَةِ خِلْقَةِ اْلاِنْسَانِ عَلٰى عِلْمِ خَالِقِهِ كَنِسْبَةِ لُمَيْعَةِ نُجَيْمَةِ الذُّبَيْبَةِ فِى اللَّيْلَةِ الدَّهْمَاءِ اِلٰى شَعْشَعَةِ الشَّمْسِ فِى نِصْفِ النَّهَارِ عَلٰى وَجْهِ الْغَبْرَاءِ
+~~ ÇEVİRİSİ: فَذٰلِكَ الْخَلَّا قُ الْقَدِيرُ عَلِيمٌ بِكُلِّ شَيْءٍ وَ مُرِيدٌ بِاِرَادَةٍ شَامِلَةٍ مَاشَاءَ كَانَ وَ مَا لَمْ يَشَاْ لَمْ يَكُنْ وَ هُوَ قَدِيرٌ عَلٰى كُلِّ شَيْءٍ بِقُدْرَةٍ مُطْلَقَةٍ مُحِيطَةٍ ذَاتِيَّةٍ وَ كَمَا لَا يُمْكِنُ وَ لَا يُتَصَوَّرُ وُجُودُ هٰذِهِ الشَّمْسِ فِى هٰذَا الْيَوْمِ بِلَا ضِيَاءٍ وَ لَا حَرَارَةٍ كَذٰلِكَ لَا يُمْكِنُ وَ لَا يُتَصَوَّرُ وُجُودُ اِلٰهٍ خَالِقٍ للِسَّمٰوَاتِ بِلَا عِلْمٍ مُحِيطٍ وَ بِلَا قُدْرَةٍ مُطْلَقَةٍ فَهُوَ بِالضَّرُورَةِ عَلِيمٌ بِكُلِّ شَيْءٍ بِعِلْمٍ مُحِيطٍ لَازِمٍ ذَاتِىٍّ للِذَّاتِ يَلْزَمُ تَعَلُّقُ ذٰلِكَ الْعِلْمِ بِكُلِّ الْاَشْيَاءِ لَا يُمْكِنُ اَنْ يَنْفَكَّ عَنْهُ شَيْءٌ بِسِرِّ الْحُضُورِ［それゆえ、かの創造してやまぬ全能なる御方は、万物を知り給い、すべてを包む御意志をもって意志し給う。かれの望み給うたものは在り、望み給わなかったものは無い。かれは、すべてを包む、御方そのものに属する絶対的な御力をもって、万物に対して全能であられる。この太陽が、この日に、光輝もなく熱もなしに存在することは、あり得ず、考えられもしない。それと同じように、諸天の創造主にして崇拝される御方が、すべてを包む御知識もなく、絶対的な御力もなしに存在し給うことは、あり得ず、考えられもしない。かくして、かれは、必然的に、すべてを包む御知識をもって万物を知り給う。その御知識は、御方そのものに不可分に伴う、本質的なものであって、万物に関わることが必然であり、いかなるものもそれから離れることはあり得ない。］⏎⟦P297⟧ وَ الشُّهُودِ وَ النُّفُوذِ وَ اْلاِحَاطَةِ النُّورَانِيَّةِ فَمَا يُشَاهَدُ فِى جَمِيعِ الْمَوْجُودَاتِ مِنَ اْلاِنْتِظَامَاتِ الْمَوْزُونَةِ وَ اْلاِتِّزَانَاتِ الْمَنْظُومَةِِ وَ الْحِكَمِ الْعَامَّةِ وَ الْعِنَايَاتِ التَّامَّةِ وَ الْاَقْدَارِ الْمُنْتَظَمَةِ وَ الْاَقْضِيَةِ الْمُثْمِرَةِ وَ اْلاٰجَالِ الْمُعَيَّنَةِ وَ الْاَرْزَاقِ الْمُقَنَّنَةِ وَ اْلاِتِّقَانَاتِ الْمُفَنَّنَةِ وَ اْلاِهْتِمَامَاتِ الْمُزَيَّنَةِ وَغَايَةِ كَمَالِ اْلاِمْتِيَازِ وَ اْلاِتِّزَانِ وَ اْلاِنْتِظَامِ وَ اْلاِتِّقَانِ وَ السُّهُولَةِ الْمُطْلَقَةِ شَاهِدَاتٌ عَلٰى اِحَاطَةِ عِلْمِ عَلَّا مِ الْغُيُوبِ بِكُلِّ شَيْءٍ وَ اَنَّ اٰيَةَ ﴿اَلَا يَعْلَمُ مَنْ خَلَقَ وَ هُوَ اللَّطِيفُ الْخَبِيرُ﴾ تَدُلُّ عَلٰى اَنَّ الْوُجُودَ فِى الشَّيْءِ يَسْتَلْزِمُ الْعِلْمَ بِهِ وَ نُورَ الْوُجُودِ فِى الْاَشْيَاءِ يَسْتَلْزِمُ نُورَ الْعِلْمِ فِيهَا فَنِسْبَةُ دَلَالَةِ حُسْنِ صَنْعَةِ اْلاِنْسَانِ عَلٰى شُعُورِهِ اِلٰى نِسْبَةِ دَلَالَةِ خِلْقَةِ اْلاِنْسَانِ عَلٰى عِلْمِ خَالِقِهِ كَنِسْبَةِ لُمَيْعَةِ نُجَيْمَةِ الذُّبَيْبَةِ فِى اللَّيْلَةِ الدَّهْمَاءِ اِلٰى شَعْشَعَةِ الشَّمْسِ فِى نِصْفِ النَّهَارِ عَلٰى وَجْهِ الْغَبْرَاءِ［それは、現前と、照覧と、貫き通すことと、光に満ちた包括との秘義によるのである。それゆえ、すべての存在物のうちに目の当たりに見られる、均衡ある秩序、秩序ある均衡、全般にわたる叡智、完全なる恩顧、整然たる定命、実り豊かな定めの執行、定められた寿命、規則正しく配された糧、多彩な技を尽くした入念さ、装いを凝らした心遣いの数々、そして、識別と、均衡と、秩序と、入念さと、絶対的な容易さとの、このうえない完全さは、不可視なるものをことごとく知り給う御方の御知識が、万物を包んでいることの証人である。また、「創造し給うた御方が、知り給わぬことがあろうか。かれは精妙なる御方、知悉し給う御方であられるのに」（大権章67:14）という御言葉は、あるもののうちなる存在が、それについての知識を必然的に伴い、事物のうちなる存在の光が、事物のうちなる知識の光を必然的に伴うことを指し示している。それゆえ、人間の匠の技の美しさがその人間の意識を指し示すことと、人間の創造がその創造主の御知識を指し示すこととを比べるならば、それは、漆黒の夜における蛍という小さな星のかすかな瞬きを、真昼に大地の面を照らす太陽の燦然たる輝きに比べるようなものである。］
 
 @@ 3799
 Gayet kısa bir nevi tercümesi içinde ilm-i İlahîye, bu pek ehemmiyetli hakikat-ı imaniyeye kısacık işaretler edip tafsilâtını Risale-i Nur'a havale ile deriz:
@@ -296,6 +350,7 @@ Evet nasılki rahmet, rızk-ı acaibiyle güneş gibi kendini gösterip perde-i 
 Şimdi ilm-i İlahînin delillerini beyan etmeden evvel, o kudsî sıfatın kâinatın enva'ındaki tecellileriyle Zât-ı Akdes'i pek zahir bir tarzda göstermesine delalet ve şehadet eden Mi'rac-ı Muhammedî (A.S.M.) gecesinde huzur ve hitab-ı İlahîye mazhar olduğu zaman, birden ⟦A1: اَلتَّحِيَّاتُ اَلْمُبَارَكَاتُ اَلصَّلَوَاتُ اَلطَّيِّبَاتُ لِلّٰهِ⟧ [Meali: "Bütün tahiyyeler, bütün mübarek şeyler, bütün salâvat ve duâlar ve bütün kelimat-ı tayyibe Allaha mahsustur." Buhari, Ezân: 148, 150, el-Amel Fis-Salât: 4; Müslim, Salât: 56, 60, 62; Ebû Dâvud, Salât: 178; Tirmizî, Salât: 100, Nikâh: 17; Muvatta, Nidâ: 53, 55; Müsned, 1:292, 376, 382-4:409.] diyerek, ⟦P642⟧ bütün zîhayat ve enva'-ı mahlukat namına bir meb'us ve elçi olmasından, bütün onların sıfat-ı ilmin cilveleriyle Rablerini bildirdikleri tarzda, selâm yerinde umum zîşuur bedeline, hâlıkına umum zîhayatın hediyelerini takdim eder. Yani ⟦A2: اَلتَّحِيَّاتُ اَلْمُبَارَكَاتُ اَلصَّلَوَاتُ اَلطَّيِّبَاتُ⟧ [Meali: “Bütün tahiyyeler, bütün mübarekler, bütün salâvat ve duâlar ve bütün kelimat-ı tayyibe Allah’a mahsustur.” Buhari, Ezân: 148, 150, el-Amel Fi’s-Salât: 4, İsti’zân: 3, 28, Da’avât: 16, Tevhîd: 5; Müslim, Salât: 56, 60, 62; Ebû Dâvud, Salât: 178; Tirmizî, Salât: 100, Nikâh: 17; Nesâî, Tatbîk: 23, Sehv: 41, 43-45, 56, 100-104; İbn-i Mâce, İkâme: 24; Nikâh: 19; Dârimî, Salât: 84, 92; Muvatta’, Nidâ’: 53, 55; Müsned, 1:292, 376, 382... 4:409.] dört kelimeler ile umum zîhayatın dört taifesinin ezelî, ebedî ilmin cilveleriyle Allâm-ül Guyub'a karşı tahiyyelerini, tebriklerini, ubudiyetlerini, güzel marifetlerini gösterdiğinden, bu kudsî mükâleme-i mi'raciyeyi geniş manasıyla okumak, teşehhüdde umum İslâmın farz bir vazifesi olmuş. O kudsî mükâlemenin izahatını Risale-i Nur'a havale edip, gayet kısa dört işaretle bir manasını beyan edeceğiz:
 
 == 3803 (tekrar; ÇEVRİLMEYECEK) Birincisi:
+   → 第一は、
 
 @@ 3804
 ⟦A1: اَلتَّحِيَّاتُ لِلّٰهِ⟧ dır. Kısacık meali şudur: Nasıl bir usta, pek hârika bir makineyi derin ilmi ve mu'cizekâr zekâsıyla yapsa, o acib makineyi gören herkes, o ustayı takdirkârane tebrik edip alkışlar ve tahsinkârane medihlerle ve ihsanlarla ona maddî, manevî hediyeler, tahiyyeler verir; o makine dahi, o ustanın istediği tarzda tam tamına, gayet mükemmel olarak arzularını ve hârika ince san'atını ve meharet-i ilmiyesini göstermesiyle, kendi ustasını lisan-ı hal ile alkışlar, tebrik eder, manevî tahiyyeler, hediyeler verir.

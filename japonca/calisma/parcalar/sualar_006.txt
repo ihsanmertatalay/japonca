@@ -176,6 +176,42 @@ barekallah → バーラカッラー（アッラーの祝福あれ）
 kesret → 多
 muslim birr → ムスリム、孝行の書
 meslek → 道筋  ※velayet mesleği
+tevatur → 多数一致伝承（タワートゥル）
+idam i ebedi → 永遠の処刑
+huzur → 御前にあるという自覚（フズール）  ※gafletin zıddı
+hisset → 吝嗇
+deha → 天才的知性  ※kör, bir gözlü dehâ
+iktiran → 随伴（イクティラーン）
+dustur → 規範
+tesanud → 連帯
+zuhd → 禁欲（ズフド）
+isar → イーサール（他者を己に優先させること）
+sofestai → ソフィスト（詭弁論者）
+insa → 築き上げること（インシャー）
+acluni kesful hafa → アジュルーニー『カシュフル・ハファー』
+gurbet → 異郷の孤独
+kamil i mutlak → 絶対的に完全なる御方
+cemil → 美しき御方（ジャミール）  ※ism-i
+sadik → サードゥク  ※şahıs
+tanzim → 秩序づけ  ※fiil-i tanzim
+mertebe → 位階  ※Lem'a-i Arabiye
+cuzi → 個別なるもの（ジュズイー）
+infirad → 独一
+istirak → 主権の分かち合い  ※hâkimiyette
+cafer i sadik → ジャアファル・サーディク
+tesehhud → 礼拝の信仰告白の座（タシャッフド）
+fikra → 小節（第六の小節）  ※Yirminci Mektub, İkinci Makam
+ukde → 節（ウクダ）  ※Cevşen
+latifeler → 精妙なる諸機能（ラターイフ）  ※insandaki
+muvazene → 均衡
+icma → 合意（イジュマー）
+melaike i mukarrebin → アッラーの御許に近き天使たち
+secere i hilkat → 創造の樹
+muaraza → 対抗
+mevcud → 存在し給う御方（マウジュード）  ※isim
+muvatta → 『ムワッタア』
+kelime → 句（第一の句…第十一の句）  ※Yirminci Mektub'un onbir kelimesi
+musahedat → 霊的な目睹（ムシャーハダ）  ※velayet
 
 ## Önceki bağlam (çevrilmeyecek)
 وَ كَذَا حَسْبِى مِنْ كُلِّ شَيْءٍ لِاَنْوَاعِ حَاجَاتِىَ الْمَطْلُوبَةِ بِاَنْوَاعِ اَلْسِنَةِ جِهَازَاتِىَ الْمُخْتَلِفَةِ اِلٰهِى وَ رَبِّى وَ خَالِقِى وَ مُصَوِّرِىَ الَّذِى لَهُ الْاَسْمَاءُ الْحُسْنَى الَّذِى هُوَ يُطْعِمُنِى وَ يَسْقِينِى وَ يُرَبِّينِى وَ يُدَبِّرُنِى وَ يُكَلِّمُنِى جَلَّ جَلَالُهُ وَ عَمَّ نَوَالُهُ
@@ -236,11 +272,13 @@ Yalnız iki nüktedir.
 [Namazdaki teşehhüdde bulunan ⟦A1: اَلتَّحِيَّاتُ اَلْمُبَارَكَاتُ اَلصَّلَوَاتُ اَلطَّيِّبَاتُ لِلّٰهِ⟧ [Meali: "Bütün tahiyyeler, bütün mübarek şeyler, bütün salâvat ve duâlar ve bütün kelimat-ı tayyibe Allaha mahsustur." Buhari, Ezân: 148, 150, el-Amel Fis-Salât: 4; Müslim, Salât: 56, 60, 62; Ebû Dâvud, Salât: 178; Tirmizî, Salât: 100, Nikâh: 17; Muvatta, Nidâ: 53, 55; Müsned, 1:292, 376, 382-4:409.] ilâ âhirenin iki noktasına gelen iki suale iki cevabdır. Teşehhüdün sair hakikatlarının beyanı başka vakte talik edilerek bu "Altıncı Şua"da yüzer nüktesinden yalnız iki nüktesi muhtasar bir surette beyan edilecek.]
 
 == 398 (tekrar; ÇEVRİLMEYECEK) Birinci Sual:
+   → 第一の問：
 
 @@ 399
 Teşehhüdün mübarek kelimatı, Mi'rac gecesinde Cenab-ı Hak ile Resulünün bir mükâlemeleri olduğu halde, namazda okunmasının hikmeti nedir?
 
 == 400 (tekrar; ÇEVRİLMEYECEK) Elcevab:
+   → 答：
 
 @@ 401
 Her mü'minin namazı, onun bir nevi Mi'racı hükmündedir. Ve o huzura lâyık olan kelimeler ise, Mi'rac-ı Ekber-i Muhammed (Aleyhissalâtü Vesselâm)da söylenen sözlerdir. Onları zikretmekle, o kudsî sohbet tahattur edilir. O tahatturla o mübarek kelimelerin manaları cüz'iyetten külliyete çıkar ve o kudsî ve ihatalı manalar tasavvur edilir veya edilebilir. Ve o tasavvur ile kıymeti ve nuru teâli edip genişlenir.
@@ -264,6 +302,7 @@ Bir zaman karanlıklı bir gurbette, karanlık bir gecede, zulmetli bir gaflet i
 Sonra ⟦A1: اَلسَّلَامُ عَلَيْكَ يَٓا اَيُّهَا النَّبِىُّ⟧ [Meali: Selâm olsun sana ey Peygamber!] dediğim vakit, o hududsuz ve hâlî zaman; birden Resul-i Ekrem Aleyhissalâtü Vesselâm'ın riyaseti altında, zîhayat ruhlar ile vahşetzar suretinden, ünsiyetli bir seyrangâh suretine inkılab etti.
 
 == 408 (tekrar; ÇEVRİLMEYECEK) İkinci Sual:
+   → 第二の問：
 
 @@ 409
 Teşehhüd âhirinde ⟦A1: اَللّٰهُمَّ صَلِّ عَلٰى مُحَمَّدٍ وَعَلٰٓى اٰلِ مُحَمَّدٍ كَمَا صَلَّيْتَ عَلٰٓى اِبْرَاه۪يمَ وَعَلٰٓى اٰلِ اِبْرَاه۪يمَ⟧ [Meali: "Allahım, İbrahime (a.s.) ve İbrahimin (a.s.) nesline rahmet ettiğin gibi, Muhammede (a.s.m.) ve Muhammedin (a.s.m.) nesline de rahmet et." Buhari, Enbiyâ: 10.] deki teşbih, teşbihlerin kaidesine uygun gelmiyor. Çünki Muhammed Aleyhissalâtü Vesselâm, İbrahim Aleyhisselâm'dan daha ziyade rahmete mazhardır ve daha büyüktür. Bunun sırrı nedir? Hem bu tarzdaki salavatın teşehhüdde tahsisinin hikmeti nedir? Aynı dua, eski zamandan beri bütün ümmet her namazda tekrar etmeleri... Halbuki bir dua bir defa kabule mazhar olsa yeter. Milyonlarca duaları makbul olan zâtlar musırrane dua etmesi ve bilhâssa o şey va'd-i İlahîye iktiran etmiş ise... Meselâ:
@@ -275,11 +314,13 @@ Teşehhüd âhirinde ⟦A1: اَللّٰهُمَّ صَلِّ عَلٰى مُح�
 Cenab-ı Hak va'dettiği halde, her ezan ve kametten sonra edilen mervî duada ⟦A1: وَابَْعَثْهُ مَقَامًا مَحْمُودًاالَّذ۪ى وَعَدْتَهُ⟧ [Meali: "Muhammedi (a.s.m.) ona vadettiğin övülmüş bir makam olan şefaat makamına kavuştur." Buhari, Ezân: 8, 17. Sûrenin tefsiri: 11; Tirmizî, Mevâkît: 43; Salât: 42; Ebû Dâvud, Salât: 37; Nesâî, Ezân: 38; İbn-i Mâce, Ezân: 4; İkâme: 25; Müsned, 3:354.] deniliyor; bütün ümmet o va'di îfa etmek için dua ederler. Bunun sırr-ı hikmeti nedir?
 
 == 412 (tekrar; ÇEVRİLMEYECEK) Elcevab:
+   → 答：
 
 @@ 413
 Bu sualde üç cihet ve üç sual var.
 
 == 414 (tekrar; ÇEVRİLMEYECEK) Birinci Cihet:
+   → 第一の側面：
 
 @@ 415
 Hazret-i İbrahim Aleyhisselâm, gerçi Hazret-i Muhammed Aleyhissalâtü Vesselâm'a yetişmiyor. Fakat onun âli, enbiyadırlar. Muhammed Aleyhissalâtü Vesselâm'ın âli, evliyadırlar. Evliya ise, enbiyaya yetişemezler. Âl hakkında olan bu duanın parlak bir surette kabul olduğuna delil şudur ki:
@@ -288,6 +329,7 @@ Hazret-i İbrahim Aleyhisselâm, gerçi Hazret-i Muhammed Aleyhissalâtü Vessel
 Üçyüzelli milyon içinde Âl-i Muhammed Aleyhissalâtü Vesselâm'dan yalnız iki zâtın; yani Hasan (R.A.) ve Hüseyin'in (R.A.) neslinden gelen evliya, -ekser-i mutlak- hakikat mesleklerinin ve tarîkatlarının pîrleri ve mürşidleri onlar olmaları, ⟦A1: عُلَمَٓاءُ اُمَّت۪ى كَاَنْبِيَٓاءِ بَن۪ٓى اِسْرَٓائ۪يلَ⟧ [Meali: "Ümmetimin alimleri İsrâiloğullarının peygamberleri gibidir." Bu hadîs, kaynaklarda haber-i meşhur olarak geçmektedir. bk. Aclûnî, Keşfül-Hafâ: 2:64; Tecrîd-i Sarîh Tercemesi: 1:107 (Diyanet İşleri Yayınları)] hadîsinin mazharları olduklarıdır. Başta Cafer-i Sadık (R.A.) ve Gavs-ı A'zam (R.A.) ve Şah-ı Nakşibend (R.A.) olarak herbiri, ümmetin bir kısm-ı a'zamını tarîk-ı ⟦P96⟧ hakikata ve hakikat-ı İslâmiyete irşad edenler, bu âl hakkındaki duanın makbuliyetinin meyveleridirler.
 
 == 417 (tekrar; ÇEVRİLMEYECEK) İkinci Cihet:
+   → 第二の側面：
 
 @@ 418
 Bu tarzdaki salavatın namaza tahsisi hikmeti ise; meşahir-i insaniyenin en nurani, en mükemmeli, en müstakimi olan enbiya ve evliyanın kafile-i kübrasının gittikleri ve açtıkları yolda, kendisi dahi o yüzer icma' ve yüzer tevatür kuvvetinde bulunan ve şaşırmaları mümkün olmayan o cemaat-ı uzmaya, o sırat-ı müstakimde iltihak ve refakat ettiğini tahattur etmektir. Ve o tahattur ile, şübehat-ı şeytaniyeden ve evham-ı seyyieden kurtulmaktır. Ve bu kafile, bu kâinat sahibinin dostları ve makbul masnuları ve onların muarızları, onun düşmanları ve merdud mahlukları olduğuna delil ise: Zaman-ı Âdem'den beri o kafileye daima muavenet-i gaybiye gelmesi ve muarızlarına her vakit musibet-i semaviye inmesidir.
@@ -302,6 +344,7 @@ Evet Kavm-i Nuh ve Semud ve Âd ve Firavun ve Nemrud gibi bütün muarızlar gaz
 Bu kadar tekrar ile kat'î verilecek olan bir şeyin vermesini istemesinin sırr-ı hikmeti şudur: İstenilen şey meselâ Makam-ı Mahmud bir uçtur. Pek büyük ve binler Makam-ı Mahmud gibi mühim hakikatları ihtiva eden bir hakikat-ı a'zamın bir dalıdır. Ve hilkat-i kâinatın en büyük neticesinin bir meyvesidir. Ve ucu ve dalı ve o meyveyi dua ile istemek ise; dolayısıyla ⟦P97⟧ o hakikat-ı umumiye-i uzmanın tahakkukunu ve vücud bulmasını ve o şecere-i hilkatin en büyük dalı olan âlem-i bâkinin gelmesini ve tahakkukunu ve kâinatın en büyük neticesi olan haşir ve kıyametin tahakkukunu ve dâr-ı saadetin açılmasını istemektir. Ve o istemekle, dâr-ı saadetin ve Cennet'in en mühim bir sebeb-i vücudu olan ubudiyet-i beşeriyeye ve daavat-ı insaniyeye kendisi dahi iştirak etmektir. Ve bu kadar hadsiz derecede azîm bir maksad için, bu hadsiz dualar dahi azdır. Hem Hazret-i Muhammed Aleyhissalâtü Vesselâm'a Makam-ı Mahmud verilmesi, umum ümmete şefaat-ı kübrasına işarettir. Hem o, bütün ümmetinin saadetiyle alâkadardır. Onun için hadsiz salavat ve rahmet dualarını bütün ümmetten istemesi ayn-ı hikmettir.
 
 == 422 (tekrar; ÇEVRİLMEYECEK) سُبْحَانَكَ لَا عِلْمَ لَنَٓا اِلَّا مَا عَلَّمْتَنَٓا اِنَّكَ اَنْتَ الْعَل۪يمُ الْحَك۪يمُ 
+   → سُبْحَانَكَ لَا عِلْمَ لَنَٓا اِلَّا مَا عَلَّمْتَنَٓا اِنَّكَ اَنْتَ الْعَل۪يمُ الْحَك۪يمُ［「あなたに讃えあれ。あなたがわれらに教え給うたもののほか…
 
 @@ 423 [başlık]
 Yedinci Şua
@@ -319,26 +362,31 @@ Bu ehemmiyetli risalenin, herkes herbir mes'elesini anlamaz. Fakat hissesiz de k
 Bu risalenin fehmini işkal eden beş sebeb var:
 
 == 428 (tekrar; ÇEVRİLMEYECEK) Birincisi:
+   → 第一は、
 
 @@ 429
 Ben kendi müşahedatımı kendi fehmime göre ve kendim için yazdım. Sair kitablar gibi başkalarının fehmine ve telakkisine göre yazmadım.
 
 == 430 (tekrar; ÇEVRİLMEYECEK) İkincisi:
+   → 第二は、
 
 @@ 431
 İsm-i A'zam cilvesiyle tevhid-i hakikî a'zamî bir surette yazıldığından, mes'eleleri hem gayet geniş, hem gayet derin ve bazan çok uzun olduğundan, herkes birden ihata edemez.
 
 == 432 (tekrar; ÇEVRİLMEYECEK) Üçüncüsü:
+   → 第三は、
 
 @@ 433
 Herbir mes'ele büyük ve uzun bir hakikat olması sebebiyle, hakikatı parçalamamak için bazan bir sahife veya bir yaprak bir tek cümle olur. Bir tek delil hükmünde çok mukaddemat bulunur.
 
 == 434 (tekrar; ÇEVRİLMEYECEK) Dördüncüsü:
+   → 第四は、
 
 @@ 435
 Ekser mes'elelerinin her birisinin pek çok delilleri ve hüccetleri bulunduğundan; bazan on, bazan yirmi delili bir tek bürhan yapmak cihetiyle mes'ele uzunlaşır; kısa fehimler kavramaz.
 
 == 436 (tekrar; ÇEVRİLMEYECEK) Beşincisi:
+   → 第五は、
 
 @@ 437
 Ben Ramazanın feyziyle bu risalenin nurlarına mazhar olmaklığımla beraber, birkaç cihette halim perişan ve birkaç hastalıkla vücudum sarsıldığı bir zamanda acele yazılıp, birinci müsvedde ile iktifa edildi. Hem yazdığım vakit, irade ve ihtiyarım ile olmadığını hissettiğimden, kendi fikrimle tanzim veya ıslah etmeği muvafık görmediğim için bir parça fehmi işkal edecek bir vaziyet aldı. Hem Arabî fıkralar içine çok girdi. Hattâ Birinci Makam baştan başa Arabî olduğundan içinden çıkarıldı, müstakil yazıldı.
@@ -359,8 +407,10 @@ Bu "Yedinci Şua" bir mukaddime ve iki makamdır. Mukaddimesi dört mes'ele-i m�
 Bu gelen mukaddime lüzumundan fazla izah edilmekle beraber, bir derece uzun olması ihtiyarsız olmuştur. Demek ihtiyaç var ki, öyle yazdırıldı. Belki de bir kısım insanlar bu uzunu kısa görürler.
 
 == 443 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
 
 == 445 (tekrar; ÇEVRİLMEYECEK) Mukaddime
+   → 序論
 
 == 446 (tekrar; ÇEVRİLMEYECEK) بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ 
    → بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ［「慈悲あまねく慈愛深きアッラーの御名によって」］
@@ -380,8 +430,10 @@ Risale-i Nur'da bu hakikat kuvvetli bürhanlarla isbat edildiğinden, bu hakikat
 Birinci vartadan çare-i necat:
 
 == 452 (tekrar; ÇEVRİLMEYECEK) İki mes'eledir.
+   → 二つの問題からなる。
 
 == 453 (tekrar; ÇEVRİLMEYECEK) Birinci Mes'ele:
+   → 第一の問題
 
 @@ 454
 Otuzbirinci Mektub'un Onüçüncü Lem'asında tafsilen isbat edildiği gibi, umumî mes'elelerde isbata karşı nefyin kıymeti yoktur ve kuvveti pek azdır. Meselâ: Ramazan-ı Şerif'in başında hilâli görmek hususunda, iki âmi şahid hilâli isbat etseler ve binlerle eşraf ve âlimler "görmedik" deyip nefyetseler, ⟦P101⟧ onların nefiyleri kıymetsiz ve kuvvetsizdir. Çünki isbatta birbirine kuvvet verir, birbirine tesanüd ve icma' var. Nefiyde ise bir olsa bin olsa farkları yoktur; herkes kendi başına kalır, infiradî olur. Çünki isbat eden harice bakar ve nefs-ül emre göre hükmeder. Meselâ: Misalimizde olduğu gibi, biri dese: "Gökte ay vardır." Diğer arkadaşı parmağını oraya basar, ikisi birleşip kuvvetleşirler.
@@ -393,6 +445,7 @@ Nefy ve inkârda ise, nefs-ül emre bakmaz ve bakamaz. Çünki, "Hususî olmayan
 Madem nefy ve inkâr edenler nefs-ül emre bakmazlar; belki kendi nefislerine ve akıllarına ve gözlerine bakıp hükmediyorlar. Elbette birbirine kuvvet veremezler ve zahîr olmazlar. Çünki görmeye ve bilmeye mani olan perdeler, sebebler ayrı ayrıdırlar. Herkes "Ben görmüyorum, benim yanımda ve itikadımda yoktur." diyebilir. Yoksa "Vaki'de yoktur" diyemez. Eğer dese, hususan umum kâinata bakan iman mes'elelerinde dünya kadar büyük bir yalan olur ki, doğru diyemez ve doğrultulmaz.
 
 == 457 (tekrar; ÇEVRİLMEYECEK) Elhasıl:
+   → 要するに
 
 @@ 458
 İsbatta netice birdir, vâhiddir, tesanüd olur. Nefiyde ise, bir değildir, müteaddiddir. Ya "yanımda ve nazarımda" veya "itikadımda" gibi kayıdların herkese göre taaddüdü ile neticeler dahi taaddüd eder, daha tesanüd olmaz.
@@ -401,6 +454,7 @@ Madem nefy ve inkâr edenler nefs-ül emre bakmazlar; belki kendi nefislerine ve
 İşte bu hakikat noktasında imana karşı gelen kâfirlerin ve münkirlerin kesretinin ve zahiren çokluğunun kıymeti yoktur. Ve mü'minin yakînine ve imanına hiç tereddüd vermemek lâzım iken; bu asırda Avrupa feylesoflarının nefy ve inkârları, bir kısım bedbaht meftunlarına tereddüd verip yakînlerini izale ve saadet-i ebediyelerini mahvetmiş. Ve insandan her günde otuz bin adama isabet eden ölümü, mevt ve eceli bir terhis manasından çıkarıp i'dam-ı ebedî suretine çevirmiş. Kapısı kapanmayan kabir, daima i'damını o münkire ihtar etmekle, lezzetli hayatını elîm elemlerle zehirliyor. İşte, iman ne kadar büyük bir nimet ve hayatın hayatı olduğunu anla!..
 
 == 460 (tekrar; ÇEVRİLMEYECEK) İkinci Mes'ele:
+   → 第二の問題
 
 @@ 461
 Bir fennin veya bir san'atın medar-ı münakaşa olmuş bir mes'elesinde, o fennin ve o san'atın haricindeki adamlar ne kadar büyük ve âlim ve san'atkâr da olsalar, sözleri onda geçmez, hükümleri hüccet olmaz; o fennin icma-ı ülemasına dâhil sayılmazlar. Meselâ; büyük bir mühendisin, bir hastalığın keşfinde ve tedavisinde bir küçük tabib kadar hükmü geçmez. Ve bilhâssa maddiyatta çok tevaggul eden ve gittikçe maneviyattan tebaüd eden ve nura karşı gabileşen ve kabalaşan ve aklı gözüne inen en büyük bir feylesofun münkirane sözü, maneviyatta nazara alınmaz ve kıymetsizdir.
@@ -415,21 +469,25 @@ Hakaik-i İslâmiyeye zıddiyet gösterip mübareze eden küfrün mahiyeti bir i
 Elhasıl, itikad-ı küfriye iki kısımdır:
 
 == 465 (tekrar; ÇEVRİLMEYECEK) Birisi:
+   → 第一は、
 
 @@ 466
 Hakaik-i İslâmiyeye bakmıyor. Kendine mahsus yanlış bir tasdik ve bâtıl bir itikad ve hata bir kabuldür ve zalim bir hükümdür. Bu kısım bahsimizden hariçtir. O bize karışmaz, biz de ona karışmayız.
 
 == 467 (tekrar; ÇEVRİLMEYECEK) İkincisi:
+   → 第二は、
 
 @@ 468
 Hakaik-i imaniyeye karşı çıkar, muaraza eder. Bu dahi iki kısımdır:
 
 == 469 (tekrar; ÇEVRİLMEYECEK) Birisi:
+   → 第一は、
 
 @@ 470
 Adem-i kabuldür. Yalnız isbatı tasdik etmemektir. Bu ise bir cehildir, bir hükümsüzlüktür ve kolaydır. Bu da bahsimizden hariçtir.
 
 == 471 (tekrar; ÇEVRİLMEYECEK) İkincisi:
+   → 第二は、
 
 @@ 472
 Kabul-ü ademdir. Kalben, ademini tasdik etmektir. Bu kısım ise bir hükümdür, bir itikaddır, bir iltizamdır. Hem iltizamı için nefyini isbat etmeğe mecburdur.
@@ -438,11 +496,13 @@ Kabul-ü ademdir. Kalben, ademini tasdik etmektir. Bu kısım ise bir hükümdü
 Nefiy dahi iki kısımdır:
 
 == 474 (tekrar; ÇEVRİLMEYECEK) Birisi:
+   → 第一は、
 
 @@ 475
 "Has bir mevkide ve hususî bir cihette yoktur" der. Bu kısım ise isbat edilebilir. Bu kısım da bahsimizden hariçtir.
 
 == 476 (tekrar; ÇEVRİLMEYECEK) İkinci kısım ise:
+   → 第二の部類は、次のとおりである。
 
 @@ 477
 Dünyaya ve kâinata ve âhirete ve asırlara bakan imanî ve kudsî ve âmm ve muhit olan mes'eleleri nefy ve inkâr etmektir. Bu nefiy ise -birinci mes'elede beyan ettiğimiz gibi- hiçbir cihetle isbat edilmez. Belki kâinatı ihata edecek ve âhireti görecek ve hadsiz zamanın her tarafını temaşa edecek bir nazar lâzımdır, tâ o gibi nefiyler isbat edilebilsin.
@@ -454,6 +514,7 @@ Dünyaya ve kâinata ve âhirete ve asırlara bakan imanî ve kudsî ve âmm ve 
 Bu dahi iki mes'eledir:
 
 == 480 (tekrar; ÇEVRİLMEYECEK) Birincisi:
+   → 第一は、
 
 @@ 481
 Azamet ve kibriya ve nihayetsizlik noktasında, ya gaflete veya masiyete veya maddiyata dalmak sebebiyle darlaşan akıllar, azametli mes'eleleri ihata edemediklerinden, bir gurur-u ilmî ile inkâra saparlar ve nefyederler. Evet o manen sıkışmış ve kurumuş akıllarına ve bozulmuş ve maneviyatta ölmüş olan kalblerine, çok geniş ve derin ve ihatalı olan imanî mes'eleleri sığıştıramadıklarından, kendilerini küfre ve dalalete atarlar, boğulurlar.

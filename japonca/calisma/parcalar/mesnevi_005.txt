@@ -1,0 +1,513 @@
+# PARÇA mesnevi_005 — Mesnevî-i Nuriye (sayfa 61–75)
+
+## Terimler (bu parçada geçenler; bağlayıcı)
+cenab i hak → 至高なるアッラー  ※Cenab-ı Hak(k)
+allahu teala → いと高きアッラー
+vacib ul vucud → 必然的に在る御方
+vucub u vucud → （御存在の）必然性  ※vücub-u vücud ve vahdet: 御存在の必然性と唯一性
+sani i hakim → 英明なる造り主
+sani i alem → 世界の造り主
+sani → 造り主  ※Sâni' (masnu' = 御作品, san'at = 匠の技・御業)
+halik → 創造主
+mun im i hakiki → 真の恵み主
+munim → 恵み主
+vahdet → 一性  ※çokluğun mukabili; bağlama göre 統一・唯一性
+malik i hakiki → 真の所有者
+ferd → 無二なる御方（ファルド）  ※İsm-i Ferd
+sifat → 属性  ※Allah için 御属性
+tecelli → 顕現
+cilve → 顕れ
+tecelliyat → 諸々の顕現
+kemal → 完全性  ※kemal-i intizam: 完全なる秩序; kemalât: 諸々の完成・完全性
+uluhiyet → 神性（ウルーヒーヤ）
+rububiyet → 主性（ルブービーヤ）  ※養い育て統べる主としての働き
+hakimiyet → 統治・主権
+kudret i ezeliye → 無始の御力
+kudret → 御力  ※insan/mahluk için 力
+mesiet → 御意
+hikmet → 叡智  ※felsefe/tabiî ilim manasında 哲学・学問; "hikmet-i beşeriye" 人間の哲学
+ihsan → 恵与  ※tasavvuf bağlamında 善美（イフサーン）
+rahmet → 慈悲
+sefkat → 慈愛
+merhamet → 憐れみ
+kader → 定命（カダル）
+kaza → 定めの執行（カダー）  ※"kaza ve kader" 定めの執行と定命; yargı/kazâ-i maaş gibi başka manaya dikkat
+kesb → 獲得（カスブ）
+ars → 玉座（アルシュ）
+kuran i azimussan → いと偉大なるクルアーン
+furkan i hakim → 英知に満ちた識別の書（フルカーン）
+furkan → 識別の書（フルカーン）
+i caz → 奇跡性（イウジャーズ）  ※i'caz 模倣を許さぬ奇跡性; îcaz (kısalık) ise 簡潔さ
+mucize → 奇跡  ※mu'cizat 諸奇跡
+ayet i kerime → 尊き御言葉（アーヤ）
+ayet → 御言葉（アーヤ）  ※Kur'an âyeti; kevnî delil manasında 徴; sayı verirken 節
+sure → 章  ※sure adı §7
+ilham → 霊感（イルハーム）
+tefsir → 解釈（タフスィール）  ※eser için 注釈書
+fesahat → 明晰な麗しさ
+peygamber → 預言者
+nubuvvet → 預言者性
+mirac → 昇天（ミウラージュ）
+seriat → シャリーア（聖法）
+vacib → 必須（ワージブ）  ※kelâm/felsefede 必然（的存在）
+namaz → 礼拝
+evrad → 日課の唱念（ウィルド）
+dua → 祈願  ※du'a
+teslim → 帰順  ※silah/evrak teslimi vb. ise bağlama göre
+hamd → 称讃
+zikir → 唱念（ズィクル）  ※"söz etme" manasında 言及
+fikir → 思索・考え
+sukur → 感謝
+ibadet → 崇拝行為（イバーダ）
+iman → 信仰（イーマーン）  ※parantez yalnız ilk geçişte
+hakikat → 真理  ※bir şeyin iç yüzü manasında 真実相・実相
+tevhid → 唯一性の信仰（タウヒード）
+kufur → 不信仰
+kafir → 不信仰者
+dalalet → 迷誤
+gaflet → 無自覚（ガフラ）  ※アッラーを忘れた状態
+sefahet → 放蕩
+kiyamet → 終末（キヤーマ）  ※kıyamet günü 復活の日
+mizan → 秤（ミーザーン）  ※düzen/ölçü manasında 均衡・尺度
+berzah → 中間界（バルザフ）
+kabir → 墓
+ahiret → 来世
+saadet i ebediye → 永遠の幸福
+cennet → 楽園  ※cennet-i a'lâ 至高の楽園, Firdevs フィルダウス
+cehennem → 火獄
+seytan → シャイターン
+ecnebi → 外国の
+dunya → 現世  ※yerküre/âlem manasında 世界
+baki → 永続する
+zeval → 衰滅
+ezeli → 無始の
+ebedi → 永遠の
+sermedi → 常久の
+imkan → 可能性（イムカーン）  ※kelâm; mümkinat 可能的存在
+mumkinat → 可能的存在
+mahlukat → 被造物
+masnuat → 御作品  ※masnu' 御作品
+kainat → 万有  ※bağlama göre 宇宙
+alem → 世界
+nizam → 秩序
+esbab → 諸原因  ※sebeb 原因
+felsefe → 哲学
+temsil → 譬え
+mana yi ismi → 自らを示す意味（名詞的意味）
+nefs i emmare → 悪を命ずるナフス（ナフス・アンマーラ）
+nefis → ナフス（自我）  ※bölümde ilk geçişten sonra ナフス; "nefsinde/nefs-i emirde" gibi deyimlere dikkat
+ene → 「我」（アナー）
+enaniyet → 我執
+kalb → 心  ※organ ise 心臓
+ruh → 魂  ※霊魂; "Ruh-ul Kudüs" 聖なる霊
+akil → 理性
+mahiyet → 本質
+istidad → 素質
+fitrat → 天性（フィトラ）  ※yaratılış manasında 創造
+zaaf → 弱さ
+ihlas → 至誠（イフラース）
+ucb → 自惚れ
+uhuvvet → 同胞愛
+muhabbet → 愛
+adavet → 敵意
+husn u zan → 好意的な見方
+su i zan → 悪意ある邪推
+musibet → 災厄
+rizk → 糧（リズク）
+gunah → 罪
+velayet → 聖者性（ワラーヤ）
+veli → 聖者（ワリー）  ※evliya 聖者たち
+kesf → 霊的開示（カシュフ）  ※fennî keşif: 発見
+mursid → 導師（ムルシド）
+havas → 選ばれた人々
+nurlar → 『ヌール』の諸書  ※Risale-i Nur kasdediliyorsa; değilse 光
+risale → 論考
+risaleler → 諸論考
+bediuzzaman → ベディウッザマン  ※(時代の比類なき人)
+said nursi → サイード・ヌルスィー
+said → サイード
+mesnevi i nuriye → 『光のマスナヴィー』
+zerre → 微粒子
+katre → 『雫（カトラ）』
+virdi azam → 日課の唱念（ウィルド）
+ceylan → ジェイラン  ※Türkçe kelime olarak ガゼル
+abdulmecid → アブドゥルメジド
+hakki → ハック
+seyh → シェイフ  ※Arap/klasik: シャイフ
+efendi → エフェンディ
+adem → アーダム  ※aleyhisselâm; "adem" (yokluk) ise 無
+firavun → フィルアウン
+hurriyet → 自由  ※Hürriyetin ilanı/devri: 立憲自由（1908年）
+mudafaa → 弁明  ※müdafaat 諸弁明（法廷弁論）
+unsur → 元素・要素  ※kavmî bağlamda 民族
+zisuur → 意識あるもの
+hakim → 英明なる御方（ハキーム）  ※Hakîm (hikmet sahibi); Hâkim (hükmeden) ise 統治者・裁定者; mahkeme hâkimi 裁判官; felsefeci "hakîm/hükema" 哲人
+rahim → 慈愛深き御方（ラヒーム）
+semi → よく聴き給う御方
+basir → よく見給う御方
+latif → 精妙なる御方  ※Allah'ın ismi Latîf; sıfat ise 麗しい・精妙な
+musavvir → 形づくり給う御方
+lisan i hal → あり様の言葉（無言の言葉）
+vehim → 妄想・思い過ごし
+hilkat → 創造
+icad → 存在を与えること
+hak → 真理・権利・正当  ※bağlama göre; ihkak-ı hak 権利の実現
+batil → 虚偽・偽り
+vucud → 存在  ※beden manasında 身体
+kufv → 比類
+pencere → 窓（第二十一の窓）  ※Yirmibirinci Pencere
+lebbeyk → ラッバイク（はい、御前に）
+mazhar → 顕れの場
+ziya → 光輝  ※nur'dan ayrı
+kesret → 多
+su i ihtiyar → 誤った選択
+masiva → アッラー以外のもの（マースィワー）
+sadaka → 施し（サダカ）
+hirs → 貪欲
+malik → 所有し給う御方（マーリク）  ※ism-i İlahî
+illet → 原因  ※hikmet mukabili
+masdar → 源泉  ※müessir kaynak
+dustur → 規範
+tesanud → 連帯
+insa → 築き上げること（インシャー）
+seriat i fitriye → 創造におけるシャリーア（聖法）
+ayasofya → アヤソフィア
+minare → 尖塔（ミナレット）
+kamil i mutlak → 絶対的に完全なる御方
+sadik → サードゥク  ※şahıs
+vahid i kiyasi → 比較の単位
+mulk → 外的王国（ムルク）  ※melekût mukabili
+esbab i zahiriye → 外面の諸原因
+allam → ことごとく知り給う御方（アッラーム）
+mertebe → 位階  ※Lem'a-i Arabiye
+kull → 全体（クッル）
+cuzi → 個別なるもの（ジュズイー）
+istirak → 主権の分かち合い  ※hâkimiyette
+camiiyet → 包括性
+takriz → 推賛の辞（タクリーズ）
+muvazene → 均衡
+faal → 思いのままに為し給う御方（ファッアール）
+kuvve i hayaliye → 想像力
+muaraza → 対抗
+aziz → 威力並びなき御方（アズィーズ）  ※esmâ
+kelime → 句（第一の句…第十一の句）  ※Yirminci Mektub'un onbir kelimesi
+tesahhus → 個体としての姿
+saika → 駆り立てる感覚（サーイカ）
+
+## Önceki bağlam (çevrilmeyecek)
+Ve keza kâinat bütün eczasıyla beraber gayr-ı mütenahî eşkâl ve vaziyetlere kabiliyeti, ihtimali, imkânı varken bu şekl-i hazıra girmesi, elbette bir Hâlık-ı Vâcib-ül Vücud'un ihtiyar, irade ve tercihiyle olmuştur.
+Ve keza büyük bir fakr u ihtiyaçta bulunan kâinatın enva' ve eczasına lâzım olan işlerini, hacetlerini evkat-ı münasibde مِنْ حَيْثُ لَا يَحْتَسِبُ [Meali: "Umulmadık yerlerden." Talâk Sûresi, 65:3.] îfa ve is'af etmek, bir Rezzak-ı Kerim'in vücub-u vücuduna delalet eder.
+Ve keza kâinat, umumî ve hususî, maddî ve manevî pek büyük ihtiyaçlar içindedir. Gerek vücuduna ve gerek bekasına lâzım şeyleri, işleri görmekten âcizdir. Bu gibi matlublarının şuuru olmaksızın yerine getirilmesi, elbette Rahman-ı Rahîm ve Vâcib-ül Vücud bir Sâni'-i Hakîm tarafındandır.
+
+## BİRİMLER
+
+@@ 373
+Ve keza kevn ü vücudda, imkân, kesret, infial mertebeleri vardır. İmkân mertebesi, vücub mertebesine bakar ve onu istilzam eder. Kesret mertebesi, vahdet mertebesine nâzırdır, onu iktiza eder. İnfial mertebesi, fâiliyet mertebesine mütevakkıftır. Bu mertebeler arasındaki ⟦P62⟧ istilzam, bizzarure vâcib, vâhid, fa'al bir Hâlık'ı iktiza ve istilzam eder.
+
+@@ 374
+Ve keza bakıyoruz ki, kâinatta herhangi bir şey, hadd-i kemale vâsıl olmayınca hareket etmekten durmuyor. Kemaline vâsıl olduğu zaman hareketi terk edip sükûnda oturur. Bundan anlaşılıyor ki, vücud kemali ister, kemal de sübutu iktiza eder. Öyle ise, vücudun vücudu kemal iledir. Kemalin kemali de devam ile olur. Öyle ise, bir Vâcib-i Sermedî, Kâmil-i Mutlak var ki, mümkinatın bütün kemalâtı, onun nur-u kemalinin cilvelerine birer gölgedir. Öyle ise Cenab-ı Hak zâtında, sıfâtında, ef'alinde kâmil-i mutlaktır.
+
+@@ 375
+Ve keza her şeyin bâtını zahirinden daha latif, daha şeffaftır. Bu ise, Sâni'in o şeyden hariç ve baîd olmamasına delalet eder. O şeyin sair eşya ile nizam ve müvazenesinin Sâni'i tarafından temin edildiği cihetle de, Sâni'in o şeyde dâhil olmamasını iktiza eder. Öyle ise, bir masnuun zâtına bakılırsa, Sâni'in ilim ve hikmeti görünür. Gayrısıyla birlikte bakılırsa, Sâni'in fevk-al küll bir sem' ve basara mâlik olduğu görünür. Bu hakikatten anlaşıldı ki: Sâni'-i Âlem, âlemde dâhil olmadığı gibi âlemden hariç de değildir. İlmi ve kudreti ile herşeyin içinde olduğu gibi, her şeyin fevkindedir. Bir şeyi gördüğü gibi, bütün eşyayı da beraber görür.
+
+@@ 376
+Bu hakikatler, kavs-i kuzah renkleri gibi macun, bir takım nuranî âyetlerdir. Kâinat bütün evsaf-ı kemaliye ile muttasıf bir Hâlık'ın vücub-u vücud ve vahdetine delalet eder. Evet kâinat o Hâlık'ın nurunun gölgesi, esmasının tecelliyatı, ef'alinin âsârıdır.
+
+@@ 377
+Arkadaş! Kâinatın şu geçen hakikatların lisanıyla söylediği ⟦A1: اَللّٰهُ لَٓا اِلٰهَ اِلَّا هُوَ⟧ [Meali: "Allah Teâlâ ki, Ondan başka hiçbir ilâh yoktur." Bakara Sûresi, 2:255.] delailiyle ⟦A2: لَا حَوْلَ وَلَا قُوَّةَ اِلَّا بِاللّٰهِ⟧ [Meali: Allahın kudret ve gücünden başka kudret ve güç yoktur.] ı isbat eder. Ve keza ⟦A3: فَاعْلَمْ اَنَّهُ لَٓا اِلٰهَ اِلَّا اللّٰهُ⟧ [Meali: "Bil ki Allahtan başka ilâh yoktur." Muhammed Sûresi, 47:19.] hakikatı ⟦A4: مُحَمَّدٌ رَسُولُ اللّٰهِ⟧ [Meali: "Hz. Muhammed (a.s.m.) Allahın resulüdür." Fetih Sûresi, 48:29.] ı istilzam ediyor.
+
+@@ 378
+⟦A1: مُحَمَّدٌ رَسُولُ اللّٰهِ⟧ [Meali: "Hz. Muhammed (a.s.m.) Allahın resulüdür." Fetih Sûresi, 48:29.] da, imanın beş rüknünü tazammun ettiği gibi, sıfat-ı rububiyete de mazhar ve mir'attır. Bu sırra binaendir ki, ⟦A2: مُحَمَّدٌ رَسُولُ اللّٰهِ⟧ [Meali: "Hz. Muhammed (a.s.m.) Allahın resulüdür." Fetih Sûresi, 48:29.] imanın mizan ve terazisinde ⟦A3: لَٓا اِلٰهَ اِلَّا اللّٰهُ⟧ [Meali: Allahtan başka ilâh yoktur.] ile karin ve ⟦P63⟧ müvazi olmuştur. Nübüvvet, sıfat-ı rububiyete nâzır ve mazhar olduğundan, umumî bir câmiiyete mâliktir. Velayet ise, hususî ve cüz'îdir. Aralarındaki nisbet ⟦A4: رَبُّ الْعَالَم۪ينَ⟧ [Meali: Âlemlerin Rabbi.] ile ⟦A5: رَبّ۪ى⟧ arasındaki nisbet gibidir ki, birisinde izafe umumîdir, ötekisinde hususîdir. Veya arzdan arşa olan mi'racla secdedeki mi'rac arasında veya arş ile kalb arasındaki nisbet gibidir.
+
+@@ 379
+Arkadaş! Şu yüksek olan matluba zikrettiğimiz bürhanlar, matlubu ihata eden bir dairedir. Matlub olan vücub-u vücud ve vahdet o dairenin merkezindedir. Daireyi teşkil eden bürhanların her birisi, parmağını uzatıp, matlubun hak ve sadık olduğuna imza atıyorlar. O bürhanlardan zayıf olanların aralarında tesanüd vardır. Yani, birbirini teyid ve takviye etmekle, zayıf bürhanların za'fiyeti zâil olur. Zâil olmasa bile itibardan düşmez. İtibardan düşse bile, dairenin bozulmasına sebeb olmaz. Ancak daire küçülür.
+
+@@ 380
+Maahâza bürhanların heyet-i mecmuasına terettüb eden matlubun kuvvet ve vuzuhunu her ferdden istemek ve her ferdde aramak, aklın hastalığına, zihnin cüz'iyetine işaret olup, matlubu red ve inkâr için bir zemin teşkil ediyor. Binaenaleyh bir bürhana bakıldığı zaman za'fiyetten dolayı vehimler başgösterirse, öteki bürhanlardan süzülen kuvvet ile ortada za'fiyet kalmaz, vehimler de dağılır.
+
+@@ 381
+Maahâza bazı bürhanlar suya benziyor, bir kısmı da havaya benziyor, bir kısmı da ziya gibidir. Binaenaleyh bu gibi bürhanları gayet latif ve dikkatli ince bir fikir ile arayıp tutmalıdır ki; dökülmesin, sönmesin, uçmasın!..
+
+@@ 382 [başlık]
+TAKRİZ
+
+@@ 383
+(Fâzıl-ı muhterem Meclis-i Mesahif ve Tedkik-i Müellefat-ı Şer'iye Reis-i Âlîsi Şeyh Safvet Efendi Hazretlerinin takrizidir.)
+
+@@ 384
+Cenab-ı Hakk'a hamd ve kendisine Kur'an nâzil olan Peygamberimize ve dinin binasını tahkim ve temhid eden âl ü ashabına salât ü selâm olsun!
+
+@@ 385
+"Tevhid Denizinden Bir Katre" namındaki risale gözüme tecelli etti. O denizle bu katre arasında bir fark göremedim. Çünki o katre, hakikatte o denizden geliyor ve o denize dökülüyor. Tevhid denizinden avuçla su içmekte ve İslâmiyet memesinden süt emmekte kardeşimiz olan allâme Bedîüzzaman Said Nursî'nin sa'yinden dolayı Cenab-ı Hakk'a hadsiz şükürler olsun!
+
+@@ 386
+El-fakir, türab-u akdam-il ülema
+
+@@ 387
+SAFVET
+
+== 388 (tekrar; ÇEVRİLMEYECEK) (Rahmetullahi Aleyh)
+   → （彼にアッラーの慈悲あれ）
+
+== 389 (tekrar; ÇEVRİLMEYECEK) Hâtime
+   → 結び
+
+@@ 390
+(Şu hâtime, dört çeşit hastalıkları beyan eder ve tedavi çarelerini gösterir.)
+
+@@ 391 [başlık]
+Birinci Hastalık:
+
+@@ 392
+"Ye's"tir.
+
+@@ 393
+Arkadaş! Amele ve taate muvaffak olamayan azabdan korkar, yeise düşer. Böyle bir me'yusun gözüne, dinî mes'elelere münafî edna ve zayıf bir emare, kocaman bir bürhan görünür. Böyle birkaç emareyi elde eder etmez, diğer emarelerin saikasıyla ilân-ı isyan ederek İslâm dairesinden çıkar, şeytanın ordusuna iltihak eder. Binaenaleyh a'male muvaffak olamayanlar, yeise düşmemek için şu âyete müracaat etsin:
+
+@@ 394
+⟦A1: قُلْ يَا عِبَادِىَ الَّذ۪ينَ اَسْرَفُوا عَلٰٓى اَنْفُسِهِمْ لَا تَقْنَطُوا مِنْ رَحْمَةِ اللّٰهِ اِنَّ اللّٰهَ يَغْفِرُ الذُّنُوبَ جَم۪يعًا اِنَّهُ هُوَ الْغَفُورُ الرَّح۪يمُ⟧ [Meali: "De ki: Ey günahta aşırı giderek nefislerine zulmetmiş olan kullarım! Allahın rahmetinden ümidinizi kesmeyin. Muhakkak ki Allah bütün günahları bağışlar. Şüphesiz ki O çok bağışlayıcı, çok merhamet edicidir." Zümer Sûresi, 39:53.]
+
+@@ 395 [başlık]
+İkinci Hastalık:
+
+@@ 396
+"Ucb"dur.
+
+@@ 397
+Arkadaş! Ye'se düşen adam, azabdan kurtulmak için, istinad edecek bir noktayı aramaya başlar. Bakar ki, bir miktar hasenat ve kemalâtı var, hemen o kemalâtına bel bağlar. Güvenerek der ki: "Bu kemalât beni kurtarır, yeter" diye bir derece rahat eder. Halbuki a'male güvenmek ucbdur. İnsanı dalalete atar. Çünki insanın yaptığı kemalât ve iyiliklerde hakkı yoktur; mülkü değildir, onlara güvenemez.
+
+@@ 398
+Hem insanın vücudu ve cesedi bile onun değildir. Çünki kendisinin eser-i san'atı değildir. O vücudu yolda bulmuş, lakîta olarak temellük de etmiş değildir. Kıymeti olmayan şeylerden olduğu için yere atılmış da insan almış değildir. Ancak o vücud hâvi olduğu ⟦P66⟧ garib san'at, acib nakışların şehadetiyle, bir Sâni'-i Hakîm'in dest-i kudretinden çıkmış kıymetdar bir hane olup, insan o hanede emaneten oturur. O vücudda yapılan binlerce tasarrufattan ancak bir tane insana aittir.
+
+@@ 399
+Ve keza esbab içerisinde en eşref, en kuvvetli bir ihtiyar sahibi insan iken, ef'al-i ihtiyariye namıyla kendisine mal zannettiği ef'alin ekl, şürb gibi en âdi bir fiilin husulünde, yüz cüz'ünden ancak bir cüz'ü insana aittir.
+
+@@ 400
+Ve keza insanın elindeki ihtiyar pek dardır. Havâssının en genişi hayal olduğu halde, o hayal akıl ve aklın semerelerini ihata edemez. Bunları, bu kadar büyük iken, nasıl daire-i ihtiyarına idhal edip, onlarla iftihar ediyorsun?
+
+@@ 401
+Ve keza şuurî olmaksızın, senin lehine ve aleyhine çok fiiller cereyan etmektedir. O fiiller şuurî oldukları halde, şuurun taalluk etmediğinden sabit olur ki, o fiillerin fâili bir Sâni'-i Zîşuur'dur. Ne sen fâilsin ve ne senin esbabın... Binaenaleyh mâlikiyet davasından vazgeç. Kendini mehasin ve kemalâta masdar olduğunu zannetme. Ve kat'iyyen bil ki, senden sana yalnız noksan ve kusur vardır. Çünki sû'-i ihtiyarınla, sana verilen kemalâtı bile tağyir ediyorsun. Senin hanen hükmünde bulunan cesedin bile emanettir. Mehasinin hep mevhubedir; seyyiatın meksûbedir. Binaenaleyh ⟦A1: لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَلَا حَوْلَ وَلَا قُوَّةَ اِلَّا بِاللّٰهِ⟧ [Meali: Mülk Onundur; hamd de Onadır; havl ve kuvvet ise ancak Ondandır.] de.
+
+@@ 402 [başlık]
+Üçüncü Hastalık:
+
+@@ 403
+"Gurur"dur.
+
+@@ 404
+Evet gurur ile insan maddî ve manevî kemalât ve mehasinden mahrum kalır. Eğer gurur saikasıyla başkaların kemalâtına tenezzül etmeyip, kendi kemalâtını kâfi ve yüksek görürse, o insan nâkıstır. Böyle insanlar, malûmat ve keşfiyatlarını daha yüksek görmekle, eslaf-ı izamın irşadat ve keşfiyatlarından mahrum kalırlar. Ve evhama maruz kalarak bütün bütün çizgiden çıkarlar. Halbuki eslaf-ı izamın kırk günde yaptıkları bir keşfiyatı, bunlar kırk senede bulamazlar.
+
+@@ 405 [başlık]
+Dördüncü Hastalık:
+
+@@ 406
+"Sû'-i zan"dır.
+
+@@ 407
+Evet insan hüsn-ü zanna memurdur. İnsan, herkesi kendisinden üstün bilmelidir. Kendisinde bulunan sû'-i ahlâkı, sû'-i zan saikasıyla ⟦P67⟧ başkalara teşmil etmesin. Ve başkaların bazı harekâtını, hikmetini bilmediğinden, takbih etmesin. Binaenaleyh eslaf-ı izamın hikmetini bilmediğimiz bazı hallerini beğenmemek, sû'-i zandır. Sû'-i zan ise, maddî ve manevî içtimaiyatı zedeler.
+
+@@ 408
+Arkadaş! Taht-el arz yaptığım hayalî bir seyahatta gördüğüm bazı hakikatları zikredeceğim:
+
+== 409 (tekrar; ÇEVRİLMEYECEK) Birinci Hakikat:
+   → 第一の真理
+
+@@ 410
+Arkadaş! Mâlik-i Hakikî'den gaflet, nefsin firavunluğuna sebeb olur. Evet taht-ı tasarrufunda bulunan bütün eşyanın Mâlik-i Hakikîsini unutan, kendisini kendisine mâlik zannederek hâkimiyet tevehhümünde bulunur. Ve başkaları da, bilhâssa esbabı kendisine kıyas ile, hâkim ve mâlik defterine kaydeder. Ve bu vesile ile, Allah'ın mülkünü, malını kendilerine taksim ederek ahkâm-ı İlahiyeye karşı muaraza ve mübarezeye başlar.
+
+@@ 411
+Halbuki Cenab-ı Hak tarafından insanlara verilen benlik ve hürriyet, uluhiyet sıfatlarını fehmetmek üzere bir vâhid-i kıyasî vazifesini görüyor. Maalesef sû'-i ihtiyar ile hâkimiyet ve istiklaliyete âlet ederek tam bir firavun olur.
+
+@@ 412
+Arkadaş! Bu ince hakikat, tam vuzuh ve zuhuruyla şöyle bana göründü ki: Gaflet suyu ile tenebbüt eden benlik, Hâlık'ın sıfatlarını fehmetmek için bir vâhid-i kıyastır. Çünki insanlar görmedikleri şeyleri kıyas ve temsiller ile bilirler. Meselâ: Bir adam Cenab-ı Hakk'ın kudretini anlamak için bir taksimat yapar: "Buradan buraya benim kudretimdedir, bundan o yanı da Onun kudretindedir" diye vehmî bir çizgi çizmekle mes'eleyi anlar. Sonra mevhum hattı bozar, hepsini de ona teslim eder. Çünki nefis, nefsine mâlik olmadığı gibi cismine de mâlik değildir. Cismi, ancak acib bir makine-i İlahiyedir. Kaza ve kader kalemiyle kudret-i ezeliye (bir cilveciği) o makinede çalışıyor. Binaenaleyh insan o firavunluk davasından vazgeçmekle, mülkü mâlikine teslim etsin, emanete hıyanet etmesin! Eğer hıyanetle bir zerreyi nefsine isnad ederse, Allah'ın mülkünü esbab-ı camideye taksim etmiş olacaktır.
+
+== 413 (tekrar; ÇEVRİLMEYECEK) İkinci Hakikat:
+   → 第二の真理
+
+@@ 414
+Ey nefs-i emmare, kat'iyyen bil ki, senin hususî ama pek geniş bir dünyan vardır ki; âmâl, ümid, taallukat, ihtiyacat üzerine bina edilmiştir. En büyük temel taşı ve tek direği, senin vücudun ve senin hayatındır. Halbuki o direk kurtludur. O temel ⟦P68⟧ taşı da çürüktür. Hülâsa, esastan fasid ve zayıftır. Daima harab olmağa hazırdır.
+
+@@ 415
+Evet bu cisim ebedî değil, demirden değil, taştan değil.. ancak et ve kemikten ibaret bir şeydir. Âni olarak senin başına yıkılıyor, altında kalıyorsun. Bak zaman-ı mazi senin gibi geçmiş olanlara geniş bir kabir olduğu gibi, istikbal zamanı da geniş bir mezaristan olacaktır. Bugün sen iki kabrin arasındasın; artık sen bilirsin!...
+
+@@ 416
+Arkadaş! Bildiğimiz, gördüğümüz dünya bir iken, insanlar adedince dünyaları hâvidir. Çünki her insanın tam manasıyla hayalî bir dünyası vardır. Fakat, öldüğü zaman dünyası yıkılır, kıyameti kopar.
+
+== 417 (tekrar; ÇEVRİLMEYECEK) Üçüncü Hakikat:
+   → 第三の真理
+
+@@ 418
+Şu gördüğün dünyayı, bütün lezaiziyle, sefahetleriyle, safalarıyla pek ağır ve büyük bir yük gördüm. Ruhu fasid, kalbi hasta olanlardan başka kimse o ağır yükün altına giremez. Çünki bütün kâinatla alâkadar olmaktansa ve her şeyin minnetine girmektense ve bütün esbab ve vesaite el açıp arz-ı ihtiyaç etmektense, bir Rabb-ı Vâhid, Semi' ve Basîr'e iltica etmek daha rahat ve daha kârlı değil midir?
+
+== 419 (tekrar; ÇEVRİLMEYECEK) Dördüncü Hakikat:
+   → 第四の真理
+
+@@ 420
+Ey nefis
+
+@@ 421
+{(*):(Müellif-i muhterem, kendi nefsine tasrihen, başkalara da ta'rizen söylüyor.)}
+
+@@ 422
+Kâinatın uzak çöllerine gidip Sâni'in isbatına deliller toplamaya ihtiyaç yoktur. Bir kulübecik hükmünde bulunan içerisinde oturduğun cisim kafesine bak! Senin o kulübenin duvarlarına asılan icad silsilelerinden, hilkatin mu'cizelerinden ve hârika san'atlarından, kulübeden harice uzatılan ihtiyaç ellerinden ve pencerelerinden yükselen "Ah!, Oh!" ve enînler lisan-ı haliyle istenilen yardımlarından anlaşılır ki, o kulübeyi müştemilâtıyla beraber yaratan Hâlık'ın o âh u enînleri işitir, şefkat ve merhamete gelir, hacat ve âmâlin ne varsa taht-ı taahhüde alır. Zira sineğin kafasındaki o küçük küçük hüceyratın nidalarına "Lebbeyk" söyleyen o Sâni'-i Semi' ve Basîr'in, senin dualarını işitmemesi ve o dualara müsbet cevablar vermemesi imkân ve ihtimali var mıdır?
+
+@@ 423
+Binaenaleyh ey bu küçük hüceyrelerden mürekkeb ve "ene" ile tabir edilen hüceyre-i kübra! O kulübeciğin küçüklüğüyle beraber, dolu olduğu hârika icadlarını gör, imana gel! Ve: Yâ İlahî! Yâ Rabbî! Yâ Hâlıkî! Yâ Musavvirî! Yâ Mâlikî ve yâ men lehülmülkü ⟦P69⟧ velhamd! Senin mülkün ve emanetin ve vedîan olan şu kulübecikte misafirim mâlik değilim." de; o bâtıl temellük davasından vazgeç! Çünki o temellük davası, insanı pek elîm elemlere maruz bırakır.
+
+@@ 424
+{(**): (Mütercimin bir itizarı) Mesnevî-i Nuriye'nin Arabî asıl nüshasında bulunan ve yeri burası olan Sübhanallah, Elhamdülillah ve Allahü Ekber'e dair çok kıymetli ve ehemmiyetli bir kısmı, üslûbunu ve fesahatını muhafaza edememek ve evrad makamında okunabilen o hakikatları Türkçeye çevirmekle, kıymet-i asliyesini haleldar etmek endişesiyle tercüme etmedim. Karilerden özür diler, rahmet ve hayır dualarını beklerim. Mütercim ABDÜLMECİD }
+
+@@ 425
+Nükte
+
+@@ 426
+Arkadaş! İman bütün eşya arasında hakikî bir uhuvveti, irtibatı, ittisali ve ittihad rabıtalarını tesis eder.
+
+@@ 427
+Küfür ise, bürudet gibi bütün eşyayı birbirinden ayrı gösterir ve birbirine ecnebi nazarıyla baktırır. Bunun içindir ki, mü'minin ruhunda adavet, kin, vahşet yoktur. En büyük bir düşmanıyla bir nevi kardeşliği vardır. Kâfirin ruhunda hırs, adavet olduğu gibi nefsini iltizam ve nefsine itimadı vardır. Bu sırra binaendir ki, dünya hayatında bazan galebe kâfirlerde olur. Ve keza kâfir, dünyada hasenatının mükâfatını (filcümle) görür. Mü'min ise, seyyiatının cezasını görür.
+
+@@ 428
+Bunun için dünya kâfire cennet (yani âhirete nisbeten), mü'mine cehennemdir (yani saadet-i ebediyesine nisbeten). Yoksa dünyada dahi mü'min yüz derece ziyade mes'uddur, denilmiştir.
+
+@@ 429
+Ve keza iman, insanı ebediyete, Cennet'e lâyık bir cevhere kalbeder. Küfür ise ruhu, kalbi söndürür, zulmetler içinde bırakır. Çünki iman, kabuğunun içerisindeki lübbü gösterir. Küfür ise, lüb ile kabuğu tefrik etmez. Kabuğu aynen lübb bilir ve insanı cevherlik derecesinden kömür derecesine indirir.
+
+@@ 430
+Nokta
+
+@@ 431
+Arkadaş! Kalb ile ruhun hastalığı nisbetinde felsefe ilimlerine meyil ve muhabbet ziyade olur. O hastalık marazı da, ulûm-u akliyeye tevaggul etmek nisbetindedir. Demek manevî olan hastalıklar, ⟦P70⟧ insanları aklî ilimlere teşvik ve sevk eder. Ve akliyat ile iştigal eden, emraz-ı kalbiyeye mübtela olur.
+
+@@ 432
+Ve keza dünyanın iki yüzünü gördüm:
+
+@@ 433
+Bir yüzü:
+
+@@ 434
+Az çok zahirî bir ünsiyet, bir güzelliği varsa da, bâtını ve içi daimî bir vahşet ile doludur.
+
+== 435 (tekrar; ÇEVRİLMEYECEK) İkinci yüzü:
+
+@@ 436
+Filcümle zahiren vahşetli ise de, bâtınen daimî bir ünsiyetle doludur. Kur'an-ı Azîmüşşan, nazarları âhiret ile muttasıl olan ikinci veche tevcih eder. Birinci vecih ise âhiretin zıddı olup ademle muttasıldır.
+
+@@ 437
+Ve keza mümkinatın da iki vechi vardır:
+
+@@ 438
+Birisi: Enaniyet ile vücuddur. Bu ise, ademe gider ve ademe kalbolur.
+
+@@ 439
+İkincisi: Enaniyetin terkiyle ademdir. Bu ise Vâcib-ül Vücud'a bakar bir vücud kazanır. Binaenaleyh vücud istersen, mün'adim ol ki vücudu bulasın!..
+
+== 440 (tekrar; ÇEVRİLMEYECEK) Nükte
+
+@@ 441
+(Mukaddemede zikredilen dört kelimeden, niyet hakkındadır.)
+
+@@ 442
+Arkadaş! Bu niyet mes'elesi, benim kırk senelik ömrümün bir mahsulüdür. Evet niyet öyle bir hâsiyete mâliktir ki, âdetleri, hareketleri ibadete çeviren pek acib bir iksir ve bir mâyedir.
+
+@@ 443
+Ve keza niyet, ölü ve meyyit olan haletleri ihya eden ve canlı, hayatlı ibadetlere çeviren bir ruhtur.
+
+@@ 444
+Ve keza niyette öyle bir hâsiyet vardır ki; seyyiatı hasenata ve hasenatı seyyiata tahvil eder. Demek niyet, bir ruhtur. O ruhun ruhu da ihlastır. Öyle ise necat, halas ancak ihlas iledir. İşte bu hâsiyete binaendir ki; az bir zamanda çok ameller husule gelir. Buna binaendir ki; az bir ömürde, Cennet bütün lezaiz ve mehasiniyle kazanılır. Ve niyet ile insan, daimî bir şâkir olur, şükür sevabını kazanır.
+
+@@ 445
+Ve keza dünyadaki lezzet ve nimetlere iki cihetle bakılır:
+
+@@ 446
+Bir cihette, o nimetlerin bir mün'im tarafından verildiği düşünülür. Ve nazar, o lezzetten in'am edene döner; onu düşünür. Mün'imi ⟦P71⟧ düşünmek lezzeti, nimeti düşünmekten daha lezizdir.
+
+@@ 447
+İkinci cihet, nimeti görür görmez nazarını ona hasrederek, o nimeti ganîmet telakki ederek minnetsiz yer. Halbuki birinci cihette lezzet, zeval ile zâil olsa bile ruhu bâkidir. Çünki Mün'im'i düşünür. Mün'im ise merhametlidir, daima bu nimetleri bana verir diye ümidvar olur. İkinci cihette, nimetin zevali ölüm değildir ki, ruhu kalsın. Ruhu da söner, ancak dumanı kalır. Musibetlerin ise; zevalinden sonra dumanları söner, nurları kalır. Lezzetlerin zevalinden sonra kalan dumanları, günahlarıdır.
+
+@@ 448
+Arkadaş! Dünya ve âhiretteki lezzet ve nimetlere, iman ile bakılırsa, bunlarda bir hareket-i devriye görülür ki; emsaller birbirini takib eder. Biri gider, yerine onun misli gelir. Bu sayede o nimetlerin mahiyeti sönmez. Ancak teşahhusat-ı cüz'iyede firak ve iftirakları vardır. Bunun içindir ki; lezaiz-i imaniye, firak ve iftirak ile müteessir ve mükedder olmuyor. Fakat ikinci cihette, her bir lezzetin zevali var. Ve o zeval hadd-i zâtında elem olduğu gibi, düşünmesi de elemdir. Çünki bu ikinci cihette, hareket devriye değildir, müstakimdir. Lezzet, ebedî bir ölüm ile mahkûm olur...
+
+== 449 (tekrar; ÇEVRİLMEYECEK) Nokta
+
+@@ 450
+Arkadaş! Esbab ve vesaiti insan kucağına alıp yapışırsa, zillet ve hakarete sebeb olur. Meselâ: Kelb, bütün hayvanlar içerisinde birkaç sıfat-ı hasene ile muttasıftır ve o sıfatlar ile iştihar etmiştir. Hattâ sadakat ve vefadarlığı darb-ı mesel olmuştur. Bu güzel ahlâkına binaen, insanlar arasında kendisine mübarek bir hayvan nazarıyla bakılmağa lâyık iken, maalesef insanlar arasında mübarekiyet değil necis-ül ayn addedilmiştir.
+
+@@ 451
+Tavuk, inek, kedi gibi sair hayvanlarda, insanların onlara yaptıkları ihsanlara karşı şükran hissi olmadığı halde, insanlarca aziz ve mübarek addedilmektedirler. Bunun esbabı ise, kelbde hırs marazı fazla olduğundan esbab-ı zahiriyeye öyle bir derece ihtimam ile yapışır ki, Mün'im-i Hakikî'den bütün bütün gafletine sebeb olur. Binaenaleyh vasıtayı müessir bilerek Müessir-i Hakikî'den yaptığı gaflete ceza olarak necis hükmünü almıştır ki tahir olsun. Çünki hükümler, hadler günahları afveder. Ve beyn-en nâs tahkir darbesini, gaflete keffaret olarak yemiştir.
+
+@@ 452
+Öteki hayvanlar ise, vesaiti bilmiyorlar ve esbaba o kadar kıymet vermiyorlar. Meselâ: Kedi seni sever, tazarru' eder, senden ihsanı alıncaya kadar. İhsanı aldıktan sonra öyle bir tavır alır ki, sanki aranızda muarefe yokmuş ve kendilerinde sana karşı şükran hissi de yoktur. Ancak Mün'im-i Hakikî'ye şükran hisleri vardır. Çünki fıtratları Sâni'i bilir ve lisan-ı halleriyle ibadetini yaparlar. Şuur olsun olmasın...
+
+@@ 453
+Evet kedinin "mır-mır"ları "Yâ Rahîm! Yâ Rahîm! Yâ Rahîm"dir.
+
+== 454 (tekrar; ÇEVRİLMEYECEK) Nükte
+
+@@ 455
+Yine gördüm ki: Eğer her şey Cenab-ı Hakk'a isnad edilmezse, bir ân-ı vâhidde, gayr-ı mütenahî ilahların isbatı lâzım gelir. Ve bütün zerrat-ı kâinattan daha çok olan şu ilahların her birisi, bütün ilahlara hem zıd, hem misil olması lâzım geliyor. Ve aynı zamanda, her birisi, bütün kâinata elini uzatmış tasarrufatta bulunuyor gibi bir vaziyet alması lâzım gelir. Meselâ: Bal arısının bir ferdini yaratan bir kudretin hükmü, bütün kâinata cari ve nafiz olması lâzımdır. Zira, o bal arısı kâinatın unsurlarına nümunedir, eczasını kâinattan alıyor. Halbuki vücud sahasında mahal ve makam, yalnız ve yalnız Vâcib-ül Ehad'a mahsustur. Eğer eşya kendi nefislerine isnad edilirse, her bir zerreye bir uluhiyet lâzımdır. Meselâ: Ayasofya'nın bânisi inkâr edildiği takdirde, her bir taşı bir Mimar Sinan olması lâzım geliyor. Öyle ise kâinatın Sâni'a olan delaleti, kendi nefsine olan delaletinden daha vâzıh, daha zahir, daha evlâdır.
+
+@@ 456
+Öyle ise, kâinatın inkârı mümkün olsa bile, Sâni'in inkârı mümkün değildir...
+
+== 457 (tekrar; ÇEVRİLMEYECEK) Nokta
+
+@@ 458
+Gafletten neş'et eden dalalet, pek garib ve acibdir. Mukareneti illiyete kalbeder. İki şey arasında bir mukarenet olursa, yani daima beraber vücuda gelirlerse, birisinin ötekisine illet gösterilmesi o dalaletin şe'nindendir. Halbuki devamlı mukarenet, illiyete delil olamaz.
+
+== 459 (tekrar; ÇEVRİLMEYECEK) Nükte
+
+@@ 460
+Arkadaş!
+
+@@ 461
+⟦A1: نَعْبُدُ⟧ [Meali: "İbadet ederiz." Fatiha Sûresi, 1:5.] deki "nun"un ifade ettiği cem' ve cemaat, fikri ve ⟦P73⟧ kalbi ayık olan musallînin nazarında sath-ı arzı bir mescid şekline getirir. Ve bütün mü'minlerden teşekkül etmiş, şarktan garba kadar dizilmiş safları hâvi o cemaat-ı kübra içinde namaz kıldığını ihtar ettirir.
+
+@@ 462
+Ve keza ⟦A1: لَٓا اِلٰهَ اِلَّا اللّٰهُ⟧ [Meali: Allahtan başka ilâh yoktur.] olan kelime-i zikriyeyi bir insan vird-i zeban ettiği zaman, zamanı bir halka-i zikir tahayyül etmekle o halkanın sağ tarafı olan mazi cihetinde enbiyanın, sol tarafı olan istikbal cihetinde de evliyanın oturup cemaatle zikrettiklerini ve kendisi de o cemaat-ı uzma içinde bulunarak şu kubbe-i minayı dolduran yüksek İlahî ve tatlı sadâlarına iştirak ettiğini tahayyül etsin. Kuvve-i hayaliyesi daha keskin olanlar da kâinat mescidinde bütün masnuatın teşkil ettikleri halka-i zikirlerine girsin, şu fezayı velvelelendiren o sadâları dinlesin.
+
+== 463 (tekrar; ÇEVRİLMEYECEK) Nokta
+
+@@ 464
+Cenab-ı Hakk'ın masivasına yapılan muhabbet iki çeşit olur. Birisi, yukarıdan aşağıya nâzil olur. Diğeri, aşağıdan yukarıya çıkar. Şöyle ki:
+
+@@ 465
+Bir insan en evvel muhabbetini Allah'a verirse, onun muhabbeti dolayısıyla Allah'ın sevdiği herşeyi sever ve mahlukata taksim ettiği muhabbeti, Allah'a olan muhabbetini tenkis değil, tezyid eder.
+
+@@ 466
+İkinci kısım ise, en evvel esbabı sever ve bu muhabbetini Allah'ı sevmeğe vesile yapar. Bu kısım muhabbet, topluluğunu muhafaza edemez, dağılır. Ve bazan da kavî bir esbaba rast gelir. Onun muhabbetini mana-yı ismiyle tamamen cezbeder, helâkete sebeb olur. Şayet Allah'a vâsıl olsa da, vusulü nâkıs olur...
+
+@@ 467
+Nükte ⟦A1: وَمَا مِنْ دَٓابَّةٍ فِى الْاَرْضِ اِلَّا عَلَى اللّٰهِ رِزْقُهَا⟧ [Meali: "Yeryüzünde hareket eden hiçbir canlı yoktur ki, onun rızkını vermek Allaha ait olmasın." Hûd Sûresi, 11:6.] âyet-i kerimesiyle, rızk taahhüd altına alınmıştır. Fakat, rızk dediğimiz iki kısımdır: Hakikî rızk, mecazî rızk. Yani zarurî var, gayr-ı zarurî var.
+
+@@ 468
+Âyetle taahhüd altına alınan, zarurî kısmıdır. Evet hayatı koruyacak derecede gıda veriliyor. Cisim ve bedenin semizliği ve za'fiyeti, ⟦P74⟧ rızkın çok ve az olduğuna bakmaz. Denizin balıklarıyla karanın patlıcanları şahiddir. Mecazî olan rızk ise, âyetin taahhüdü altında değildir. Ancak sa'y ve kesbe bağlıdır.
+
+== 469 (tekrar; ÇEVRİLMEYECEK) Nokta
+
+@@ 470
+Arkadaş! Masum bir insana veya hayvanlara gelen felâketlerde, musibetlerde, beşer fehminin anlayamadığı bazı esbab ve hikmetler vardır. Yalnız meşiet-i İlahiyenin düsturlarını hâvi şeriat-ı fıtriye ahkâmı, aklın vücuduna tâbi değildir ki, aklı olmayan bir şeye tatbik edilmesin. O şeriatın hikmetleri kalb, his, istidada bakar. Bunlardan husule gelen fiillere, o şeriatın hükümleri tatbik ile tecziye edilir. Meselâ: Bir çocuk, eline aldığı bir kuş veya bir sineği öldürse, şeriat-ı fıtriyenin ahkâmından olan hiss-i şefkate muhalefet etmiş olur. İşte bu muhalefetten dolayı, düşüp başı kırılırsa müstehak olur. Çünki bu musibet, o muhalefete cezadır. Veya dişi bir kaplan, öz evlâdlarına olan şiddet-i şefkat ve himayeyi nazara almayarak, zavallı ceylanın yavrucuğunu parçalayarak yavrularına rızık yapar. Sonra bir avcı tarafından öldürülür. İşte hiss-i şefkat ve himayeye muhalefet ettiğinden, ceylana yaptığı aynı musibete maruz kalır.
+
+== 471 (tekrar; ÇEVRİLMEYECEK) İhtar:
+   → 注意
+
+@@ 472
+Kaplan gibi hayvanların helâl rızıkları, ölü hayvanlardır. Sağ hayvanları öldürüp rızık yapmak, şeriat-ı fıtriyece haramdır.
+
+== 473 (tekrar; ÇEVRİLMEYECEK) İTİZAR
+   → お詫び
+
+@@ 474
+Arkadaş! Bu risale, Kur'anın bazı âyâtını şuhudî bir tarzda beyan eden bir nevi tefsirdir. Ve hâvi olduğu mesail, Furkan-ı Hakîm'in cennetlerinden koparılmış bir takım gül ve çiçekleridir. Fakat ibaresindeki işkal ve îcazdan tevahhuş edip, mütalaasından vazgeçme... Mütalaasına tekrar ile devam edilirse, me'luf ve me'nus bir şekil alır. Kezalik nefsin temerrüdünden de korkma. Çünki benim nefs-i emmarem bu risalenin satvetine dayanamıyarak inkıyada mecbur olduğu gibi, şeytanım da ⟦A1: اَيْنَ الْمَفَرُّ⟧ diye bağırdı. Sizin nefis ve şeytanlarınız benim nefis ve şeytanımdan daha âsi, daha tâgi, daha şakî değiller.
+
+@@ 475
+Kezalik Birinci Bâb'da tevhidin beyanı için zikredilen delillerde vaki' olan tekrarları, faidesiz zannetme. Hususî makamlarda, ihtiyaca binaen zikredilmişlerdir. Evet hatt-ı harbde siperde oturup müdafaa eden bir nefer, etrafında bulunan boş siperlere gitmeyip, bulunduğu siper içinde diğer bir pencereyi açması elbette bir ihtiyaca binaendir.
+
+@@ 476
+Kezalik bu risalelerin ibarelerindeki işkal ve iğlakın, keyf için ihtiyarımdan çıkmış olduğunu zannetme. Çünki bu risale, dehşetli bir zamanda, nefsimin hücumuna karşı yapılan âni ve irticalî bir münakaşadır. Kelimeleri, o müdhiş mücadele esnasında zihnimin eline geçen dikenli kelimelerdir. O ateşle nurun karıştıkları bir hengâmda, başım dönmeğe başlıyordu. Kâh yerde, kâh gökte, kâh minarenin dibinde, kâh minarenin şerefesinde kendimi görüyordum. Çünki takib ettiğim yol, akıl ile kalb arasında yeni açılan berzahî bir yoldur. Akıldan kalbe, kalbden akıla inip çıkmaktan bîzar olmuştum. Bunun için, bir nur bulduğum zaman, hemen üstüne bir kelime bırakıyordum. Fakat o nurların üstüne bıraktığım kelime taşları, delalet için değildi. Ancak kaybolmamak için birer nişan ve birer alâmet olarak bırakırdım. Sonra baktım ki, o zulmetler içinde bana yardım eden o nurlar, Kur'an güneşinden ilham edilen misbah ve kandillerdi.
+
+@@ 477
+⟦A1: اَللّٰهُمَّ اجْعَلِ الْقُرْاٰنَ نُورًا لِعُقُولِنَا وَ قُلُوبِنَا وَ اَرْوَاحِنَا وَ مُرْشِدًا لِاَنْفُسِنَا اٰم۪ينَ اٰم۪ينَ اٰم۪ينَ⟧ [Meali: Allahım, Kurânı akıllarımıza, kalblerimize, ruhlarımıza nur ve nefislerimize de mürşid eyle. Âmin, âmin, âmin.]
+
+## Sonraki bağlam (çevrilmeyecek)
+Katre'nin Zeyli
+بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]

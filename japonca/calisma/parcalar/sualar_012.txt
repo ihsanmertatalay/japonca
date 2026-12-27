@@ -2,20 +2,33 @@
 
 ## Terimler (bu parçada geçenler; bağlayıcı)
 vucub u vucud → （御存在の）必然性  ※vücub-u vücud ve vahdet: 御存在の必然性と唯一性
+hayy → 永生なる御方（ハイイ）
 sani → 造り主  ※Sâni' (masnu' = 御作品, san'at = 匠の技・御業)
+halik i rahim → 慈愛深き創造主
 halik → 創造主
+kadir i hakim → 全能にして英明なる御方
 rahman i rahim → 慈悲あまねく慈愛深き御方
 rahman → 慈悲あまねく御方（ラフマーン）
 rahmaniyet → あまねき慈悲（ラフマーニーヤ）
 rahimiyet → 慈愛深さ（ラヒーミーヤ）
 rezzak → 糧を授け給う御方（ラッザーク）
+kerim → 寛大なる御方  ※Kur'an-ı Kerim'de 尊き
 vahid i ehad → 唯一にして独一なる御方
 samediyet → サマド性  ※万物が求め自らは何も要されぬこと
+ehadiyet → 独一性（アハディーヤ）  ※her bir şeyde görünen birlik
 vahdaniyet → 唯一性
 vahdet → 一性  ※çokluğun mukabili; bağlama göre 統一・唯一性
+kahhar → 制圧し給う御方（カッハール）
+suunat → 御働きの本然（シュウーナート）  ※şuunat-ı İlahiye
+sifat → 属性  ※Allah için 御属性
 cilve → 顕れ
+celal → 威厳（ジャラール）  ※cemal ile karşıt kullanımda
 cemal → 美（ジャマール）
+uluhiyet → 神性（ウルーヒーヤ）
+rububiyet → 主性（ルブービーヤ）  ※養い育て統べる主としての働き
+kibriya → 至大さ
 azamet → 偉大さ
+kudret → 御力  ※insan/mahluk için 力
 hikmet → 叡智  ※felsefe/tabiî ilim manasında 哲学・学問; "hikmet-i beşeriye" 人間の哲学
 ihsan → 恵与  ※tasavvuf bağlamında 善美（イフサーン）
 ikram → 厚遇・恩賜  ※ikram-ı İlahî アッラーの恩賜
@@ -30,6 +43,7 @@ mucize → 奇跡  ※mu'cizat 諸奇跡
 ayet → 御言葉（アーヤ）  ※Kur'an âyeti; kevnî delil manasında 徴; sayı verirken 節
 ayat → 御言葉・徴
 sure → 章  ※sure adı §7
+tefsir → 解釈（タフスィール）  ※eser için 注釈書
 peygamber → 預言者
 risalet → 使徒性
 sahs i manevi → 精神的共同人格  ※bir şahıs hakkında 霊的人格
@@ -39,12 +53,18 @@ farz → 義務（ファルド）  ※farz-ı kifaye 連帯義務, farz-ı ayn �
 namaz → 礼拝
 evrad → 日課の唱念（ウィルド）
 dua → 祈願  ※du'a
+teslim → 帰順  ※silah/evrak teslimi vb. ise bağlama göre
 tovbe → 悔悟（タウバ）
+takdis → 聖化・聖なりと称えること
+hamd → 称讃
+sukur → 感謝
 ibadet → 崇拝行為（イバーダ）
 iman i tahkiki → 究明に基づく信仰
+iman i billah → アッラーへの信仰
 iman → 信仰（イーマーン）  ※parantez yalnız ilk geçişte
 erkan i imaniye → 信仰の柱
 hakikat → 真理  ※bir şeyin iç yüzü manasında 真実相・実相
+hakaik → 諸真理
 tevhid → 唯一性の信仰（タウヒード）
 kufr u mutlak → 絶対的不信仰
 kufur → 不信仰
@@ -54,15 +74,20 @@ ehl i dalalet → 迷誤の徒
 sefahet → 放蕩
 zindik → 隠れたる背教者（ズィンディーク）
 dinsiz → 無宗教の  ※dinsizlik 無宗教
+hasir → 復活（ハシュル）  ※haşr-i cismanî 肉体の復活, haşr-i a'zam 最大の復活
+kiyamet → 終末（キヤーマ）  ※kıyamet günü 復活の日
 hesab → 清算  ※âhiret hesabı
 sirat → スィラートの橋
 sirat i mustakim → 真っすぐな道
 berzah → 中間界（バルザフ）
 kabir → 墓
 ahiret → 来世
+hayat i bakiye → 永続する生
 hayat i dunyeviye → 現世の生
 hayat i uhreviye → 来世の生
+hayat i ictimaiye → 社会生活
 saadet i ebediye → 永遠の幸福
+dar i saadet → 幸福の館
 cennet → 楽園  ※cennet-i a'lâ 至高の楽園, Firdevs フィルダウス
 cehennem → 火獄
 seytan → シャイターン
@@ -74,22 +99,26 @@ baki → 永続する
 beka → 永続
 zeval → 衰滅
 ebedi → 永遠の
+sermedi → 常久の
 imkan → 可能性（イムカーン）  ※kelâm; mümkinat 可能的存在
 kainat → 万有  ※bağlama göre 宇宙
 alem → 世界
 intizam → 整然たる秩序
 feylesof → 哲学者
+muhal → 不可能  ※farz-ı muhal: 不可能を仮定するならば
 temsil → 譬え
 ilmelyakin → 知識による確信（イルム・アルヤキーン）
 aynelyakin → 目睹による確信（アイン・アルヤキーン）
 hakkalyakin → 体得による確信（ハック・アルヤキーン）
 yakin → 確信  ※mekân/zaman yakınlığına dikkat
+nefis → ナフス（自我）  ※bölümde ilk geçişten sonra ナフス; "nefsinde/nefs-i emirde" gibi deyimlere dikkat
 kalb → 心  ※organ ise 心臓
 ruh → 魂  ※霊魂; "Ruh-ul Kudüs" 聖なる霊
 akil → 理性
 vicdan → 良心
 fitrat → 天性（フィトラ）  ※yaratılış manasında 創造
 siddik → 誠実なる  ※(R.A.) lakabı: スィッディーク
+izzet → 尊厳
 musibet → 災厄
 rizk → 糧（リズク）
 nev i beser → 人類
@@ -101,6 +130,7 @@ cifir → ジフル（文字の数秘学）
 tevafuk → 符合（タワーフク）
 ehl i iman → 信仰の徒
 ehl i hakikat → 真理の徒
+ehl i kufur → 不信仰の徒
 avam → 一般の人々
 risale i nur → 『リサーレイ・ヌール』  ※kitap külliyatı; 『』ile
 risalet un nur → 『リサーレトゥン・ヌール』
@@ -119,13 +149,16 @@ zerre → 微粒子
 genclik rehberi → 『青年の導き』
 meyve risalesi → 『果実の論考』
 zeyl → 補遺
+hizmet → 奉仕
 medrese i yusufiye → ユースフの学び舎（獄）
 medrese → メドレセ（イスラーム学院）
 bayram → バイラム  ※dinî bayram: 祭り（イード）
+galib → ガーリプ
 hakki → ハック
 seyh → シェイフ  ※Arap/klasik: シャイフ
 efendi → エフェンディ
 imam i ali → アリー  ※İmam-ı Ali: イマーム・アリー
+adem → アーダム  ※aleyhisselâm; "adem" (yokluk) ise 無
 yusuf → ユースフ  ※Türk şahıs: ユスフ
 eskisehir → エスキシェヒル
 denizli → デニズリ
@@ -137,20 +170,59 @@ hayvanat → 動物
 zihayat → 生命あるもの
 hakim → 英明なる御方（ハキーム）  ※Hakîm (hikmet sahibi); Hâkim (hükmeden) ise 統治者・裁定者; mahkeme hâkimi 裁判官; felsefeci "hakîm/hükema" 哲人
 rahim → 慈愛深き御方（ラヒーム）
+kadir → 全能なる御方  ※Kadîr; Leyle-i Kadir ayrıdır
 latif → 精妙なる御方  ※Allah'ın ismi Latîf; sıfat ise 麗しい・精妙な
 halim → 寛容なる御方
 mudebbir → 差配し給う御方
 ism i → 御名  ※İsm-i Rahman: 「慈悲あまねく御方」の御名
 taklid → 模倣
 hak → 真理・権利・正当  ※bağlama göre; ihkak-ı hak 権利の実現
+batil → 虚偽・偽り
 vucud → 存在  ※beden manasında 身体
 pencere → 窓（第二十一の窓）  ※Yirmibirinci Pencere
 bismillahirrahmanirrahim → ビスミッラーヒッラフマーニッラヒーム（慈悲あまねく慈愛深きアッラーの御名によって）
 zevk → 内なる味わい（ザウク）  ※manevî
+vesselam → 平安あれ（ワッサラーム）
 mazhar → 顕れの場
 ziya → 光輝  ※nur'dan ayrı
 asfiya → 清められし人々（アスフィヤー）
+kabiliyet → 受容力
 hannan → 情け深き御方（ハンナーン）
+mucahede → 奮闘（ムジャーハダ）
+idam i ebedi → 永遠の処刑
+sadaka → 施し（サダカ）
+elif → アリフ
+malik → 所有し給う御方（マーリク）  ※ism-i İlahî
+mennan → 限りなく恵み給う御方（マンナーン）
+zindika → 隠れたる背教（ザンダカ）
+tevfik → 御助け（タウフィーク）
+insa → 築き上げること（インシャー）
+tiryak → 霊薬
+dellal → 触れ役  ※Kur'an dellâlı
+terhis tezkeresi → 任を解く証書
+sadik → サードゥク  ※şahıs
+fettah → 開き給う御方（ファッターフ）
+mertebe → 位階  ※Lem'a-i Arabiye
+kull → 全体（クッル）
+kulli → 普遍なるもの（クッリー）
+cuzi → 個別なるもの（ジュズイー）
+istirak → 主権の分かち合い  ※hâkimiyette
+hannan i mennan → 情け深く（ハンナーン）、恵み豊かなる御方（マンナーン）
+dellal i saltanat → 王権を告げ知らせる布告者
+tahsidat → 力の結集
+asire → 極微の瞬間（アーシラ）
+husn u hatime → よき結び
+icma → 合意（イジュマー）
+sultan i sermedi → 常久なる王者
+maslahat → 福利
+kahhar i zulcelal → 威厳あふれる制圧し給う御方
+sikk → シック  ※kâhin
+muhakkik → 究明の学者／究明を極めた
+vesika → 許可証  ※sürgün için
+mudur → 行政長  ※nahiye müdürü
+mevcud → 存在し給う御方（マウジュード）  ※isim
+muhr u vahdet → 一性の印章
+radiyallahu anh → ラディヤッラーフ・アンフ（アッラーのご満悦が彼にあれ）  ※terkip olarak
 
 ## Önceki bağlam (çevrilmeyecek)
 …ılki mide bir rızık ister; öyle de, kalb ve ruh ve akıl ve göz ve kulak ve ağız gibi insanın latifeleri ve duyguları dahi Rezzak-ı Rahîm'den rızıklarını isterler ve müteşekkirane alırlar. Her birisine ayrı ayrı ve onlara lâyık ve onları memnun ve mütelezziz eden rızıkları, hazine-i rahmetten ihsan edilir. Belki Rezzak-ı Rahîm, onlara daha geniş rızık vermek için göz ve kulak, kalb ve hayal ve akıl gibi o latifelerin her birisini, hazine-i rahmetinin birer anahtarı hükmünde yaratmış. Meselâ: Göz, kâinat yüzündeki hüsün ve cemal gibi kıymetdar cevher hazinelerinin bir anahtarı olduğu misillü, ötekiler dahi (herbiri) birer âlemin anahtarı olur; iman ile istifade eder. Yine sadedimize dönüyoruz.
@@ -169,8 +241,10 @@ Demek herbir meyve öyle bir mühr-ü vahdettir ki; onun ağacı olan arzın ve 
 İşte bizim seyyah diyor ki: Elhamdülillah her yerde aradığım ve her şeyden sorduğum hâlıkımın ve mâlikimin vücub-u vücuduna ve vahdetine şehadet eden otuzüç hakikatı gördüm ve dinledim. Herbir hakikat, güneş gibi parlak, karanlık bırakmaz; dağ gibi kuvvetli ve sarsılmaz. Ve herbiri tahakkukuyla vücuduna gayet kat'î şehadet eder ve ihatasıyla vahdetine gayet zahir delalet eder. Ve sair erkân-ı imaniyeyi dahi içinde kuvvetli isbat etmekle beraber mecmu' hakikatların icma'ı ve ittifakı, imanımızı taklidden tahkike ve tahkikten ilmelyakîne ve ilmelyakînden aynelyakîne ve aynelyakînden hakkalyakîne iblağ ediyor.
 
 == 815 (tekrar; ÇEVRİLMEYECEK) اَلْحَمْدُ لِلّٰهِ هٰذَا مِنْ فَضْلِ رَبّ۪ى 
+   → اَلْحَمْدُ لِلّٰهِ هٰذَا مِنْ فَضْلِ رَبّ۪ى［称讃はアッラーに属す。「これはわが主の恩恵によるものである」（蟻章27:40）］
 
 == 816 (tekrar; ÇEVRİLMEYECEK) اَلْحَمْدُ لِلّٰهِ الَّذ۪ى هَدٰينَا لِهٰذَا وَمَا كُنَّا لِنَهْتَدِىَ لَوْلَا اَنْ هَدٰينَا اللّٰهُ لَقَدْ جَٓاءَتْ رُسُلُ رَبِّنَا بِالْحَقِّ 
+   → اَلْحَمْدُ لِلّٰهِ الَّذ۪ى هَدٰينَا لِهٰذَا وَمَا كُنَّا لِنَهْتَدِىَ لَوْلَٓا اَنْ هَدٰينَا اللّٰهُ لَقَدْ جَٓاءَتْ رُس…
 
 @@ 817
 İşte bu pür-merak seyyahın, bu üçüncü menzilde müşahede ettiği dört muazzam hakikatlardan aldığı envâr-ı imaniyeye gayet kısa bir işaret olarak Birinci Makam'ın ikinci bâbında üçüncü menzilin hakikatlarına dair şöyle denilmiş:
@@ -179,11 +253,13 @@ Demek herbir meyve öyle bir mühr-ü vahdettir ki; onun ağacı olan arzın ve 
 ⟦A1: لَٓا اِلٰهَ اِلَّا اللّٰهُ الْوَاحِدُ الْاَحَدُ الَّذ۪ى دَلَّ عَلٰى وَحْدَتِهِ ف۪ى وُجُوبِ وُجُودِهِ مُشَاهَدَةُ عَظَمَةِ اِحَاطَةِ حَق۪يقَةِ الْفَتَّاحِيَّةِ بِفَتْحِ الصُّوَرِ لِاَرْبَعِ مِاَةِ اَلْفِ نَوْعٍ مِنْ ذَوِى الْحَيَاةِ الْمُكَمَّلَةِ بِلَا قُصُورٍ بِشَهَادَةِ فَنِّ النَّبَاتِ وَ الْحَيَوَانِ .. وَ كَذَا مُشَاهَدَةُ عَظَمَةِ اِحَاطَةِ حَق۪يقَةِ الرَّحْمَانِيَّةِ الْوَاسِعَةِ الْمُنْتَظَمَةِ بِلَا نُقْصَانٍ بِالْمُشَاهَدَةِ وَ الْعَيَانِ .. وَ كَذَا مُشَاهَدَةُ عَظَمَةِ حَق۪يقَةِ اْلاِدَارَةِ الْمُح۪يطَةِ لِجَم۪يعِ ذَوِى الْحَيَاةِ وَ الْمُنْتَظَمَةِ بِلَا خَطَاءٍ وَ لَا نُقْصَانٍ .. وَ كَذَا مُشَاهَدَةُ عَظَمَةِ اِحَاطَةِ حَق۪يقَةِ الرَّح۪يمِيَّةِ وَ اْلاِعَاشَةِ الشَّامِلَةِ لِكُلِّ الْمُرْتَزِق۪ينَ الْمُقَنَّنَةِ ف۪ى كُلِّ وَقْتِ الْحَاجَةِ بِلَا سَهْوٍ وَ لَا نِسْيَانٍ ٭ جَلَّ جَلَالُ رَزَّاقَهَا الرَّحْمٰنِ الرَّح۪يمِ الْحَنَّانِ الْمَنَّانِ وَ عَمَّ نَوَالُهُ وَ شَمِلَ اِحْسَانُهُ وَ لَٓا اِلٰهَ اِلَّا هُوَ⟧ [Meali: Allah’tan başka ilâh yoktur. O Vâhid-i Ehad ki, fenn-i nebatat ve hayvanatın şehadetiyle, dört yüz bin nevi zîhayatın suretlerinin mükemmel ve kusursuz şekilde açılmasında görünen fettahiyet haki¬katinin azamet-i ihatasının müşahedesi, kezâ bilmüşahede ve açıkça görünen vüs’atli ve intizamlı Rahmâniyet hakikatinin azamet-i ihatasının müşahedesi, kezâ bütün zîhayatlara şâmil, hatasız ve noksansız, muntazam idare-i muhîta hakikatinin azametinin müşahedesi, kezâ rızık isteyen herke¬sin birden her hâcet vaktinde sehivsiz ve nisyansız, şümullü bir şekilde rızıklandırılmasında görü¬nen rahîmiyet ve iaşe-i şâmile hakikatinin azamet-i ihatasının müşahedesi, Onun vücub-u vücud içindeki vahdetine delâlet eder. Onun şânı herşeyden yücedir. Bütün onları rızıklandıran, o Rah-mân-ı Rahîm, o Hannân-ı Mennândır. Onun in’âmı herşeyi muhît, ihsanı herşeye şâmildir. Ve On¬dan başka hiçbir ilâh yoktur.]
 
 == 819 (tekrar; ÇEVRİLMEYECEK) سُبْحَانَكَ لَا عِلْمَ لَنَٓا اِلَّا مَا عَلَّمْتَنَٓا اِنَّكَ اَنْتَ الْعَل۪يمُ الْحَك۪يمُ 
+   → سُبْحَانَكَ لَا عِلْمَ لَنَٓا اِلَّا مَا عَلَّمْتَنَٓا اِنَّكَ اَنْتَ الْعَل۪يمُ الْحَك۪يمُ［「あなたに讃えあれ。あなたがわれらに教え給うたもののほか…
 
 @@ 820
 ⟦A1: يَا رَبِّ بِحَقِّ بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ يَا اَللّٰهُ يَا رَحْمٰنُ يَا رَح۪يمُ صَلِّ وَسَلِّمْ عَلٰى سَيِّدِنَا مُحَمَّدٍ وَعَلٰى اٰلِهِ وَاَصْحَابِهِ اَجْمَع۪ينَ بِعَدَدِ جَمِيعِ حُرُوفِ رَسَائِلِ النُّورِ الْمَضْرُوبِ تِلْكَ الْحُرُوفُ ف۪ى عَاشِرَاتِ دَقَائِقِ جَم۪يعِ عُمْرِنَا فِى الدُّنْيَا وَاْلاٰخِرَةِ مَعَ ضَرْبِ مَجْمُوعِهَا ف۪ى ذَرَّاتِ وُجُود۪ى فِى مُدَّةِ حَيَات۪ى وَاغْفِرْل۪ى وَلِمَنْ يُع۪ينُن۪ى ف۪ى نَشْرِ رَسَائِلِ النُّورِ وَكِتَابَتِهَا بِصَدَاقَةٍ بِكُلِّ صَلَاةٍ مِنْهَا وَ ِلاٰبَائِنَا وَلِسَادَاتِنَا وَشُيُوخِنَا وَ لِاَخَوَاتِنَا وَاِخْوَانِنَا وَلِطَلَبَةِ رِسَالَةِ النُّورِ الصَّادِق۪ينَ وَبِالْخَاصَّةِ لِمَنْ يَكْتُبُ وَيَسْتَنْسِخُ هٰذِهِ الرِّسَالَةَ بِرَحْمَتِكَ يَا اَرْحَمَ الرَّاحِم۪ينَ اٰم۪ينَ⟧ [Meali: Yâ Rabbi! Bismillâhirrahmânirrahîm hakkı için, yâ Allah, yâ Rahmân, yâ Rahîm! Efendimiz Mu¬hammed’e ve onun bütün âline ve ashabına, bütün Risale-i Nur hurufatının adedince, bu adedin dünya ve âhiretteki bütün ömrümüzün dakikalarının âşireleriyle darbı adedince, bütün bu adetlerin de benim ömrüm müddetince zerrât-ı vücudumun sayısıyla darbı adedince salât ve selâm et. Beni, Risale-i Nur’un neşrinde bana yardım edenleri, bu risalenin kâtibini, atalarımızı, üstadlarımızı, şeyhlerimizi, kız ve erkek kardeşlerimizi, Risale-i Nur’un sadık talebelerini ve bilhassa bu risaleyi yazan ve istinsah edenleri, bu salâvatlardan herbiri için bir sadaka ile mağfiret et, rahmetinle ey Er¬hamürrâhimîn! Âmin.]
 
 == 821 (tekrar; ÇEVRİLMEYECEK) وَ اٰخِرُ دَعْوٰيهُمْ اَنِ الْحَمْدُ لِلّٰهِ رَبِّ الْعَالَم۪ينَ 
+   → وَ اٰخِرُ دَعْوٰيهُمْ اَنِ الْحَمْدُ لِلّٰهِ رَبِّ الْعَالَم۪ينَ［「そして彼らの祈りの結びは、『称讃は、万有の主アッラーに属す』である」（ユーヌス章10:10）］
 
 == 822 (tekrar; ÇEVRİLMEYECEK) İhtar
    → 注意
@@ -195,6 +271,7 @@ Bu risalenin mahall-i zuhuru olan şu memleket muhitinde Risalet-ün Nur'un sair
 Bu müsveddenin birinci tebyizi bir mübarek zât tarafından oldu. O zâtın tevafuktan haberi yokken yazdığı nüshada, kayda lâyık şöyle latif ve manidar bir tevafuk gördük ki: O nüshanın satırları başında "Elif"ler altıyüz altmışaltı olarak yazılmıştır. Bu hal ise, Hazret-i İmam-ı Ali (Radıyallahü Anh) tarafından bu hususî risaleye verilen Âyet-ül Kübra namının cifrî ve ebcedî makamı olan altıyüz altmışaltı adedine tam tamına muvafakatı ve mutabakatı ile, bu risalenin bu nâma liyakatını gösterir. Hem âyât-ı Kur'aniyenin adedi olan altıbin altıyüz altmışaltının dört mertebesinden üç mertebesine tevafuku dahi, bu risalenin, âyâtın bir lem'ası olduğuna bir işarettir diye telakki ettik.
 
 == 825 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
 
 @@ 826
 Bugünlerde, manevî bir muhaverede bir sual ve cevabı dinledim. Size, bir hülâsasını beyan edeyim:
@@ -206,6 +283,7 @@ Biri dedi: Risale-i Nur'un iman ve tevhid için büyük tahşidatları ve küll�
 Ona cevaben dediler: "Risale-i Nur, yalnız bir cüz'î tahribatı ve bir küçük haneyi tamir etmiyor. Belki küllî bir tahribatı ve İslâmiyeti içine alan ve dağlar büyüklüğünde taşları bulunan bir muhit kal'ayı tamir ediyor. Ve yalnız hususî bir kalbi ve has bir vicdanı ıslaha çalışmıyor, belki bin seneden beri tedarik ve teraküm edilen müfsid âletler ile dehşetli rahnelenen kalb-i umumîyi ve efkâr-ı âmmeyi ve umumun ve bahusus avam-ı mü'minînin istinadgâhları olan İslâmî esasların ve cereyanların ve şeairlerin kırılması ile bozulmağa yüz tutan vicdan-ı umumîyi, Kur'an'ın i'cazıyla ve geniş yaralarını Kur'anın ve imanın ilâçları ile tedavi etmeğe çalışıyor. Elbette böyle küllî ve dehşetli tahribata ve rahnelere ve yaralara, hakkalyakîn derecesinde, dağlar kuvvetinde hüccetler, cihazlar ve bin tiryak hâsiyetinde mücerreb ilâçlar ve hadsiz edviyeler bulunmak gerektir ki; bu zamanda Kur'an-ı Mu'ciz-ül Beyan'ın i'caz-ı manevîsinden çıkan Risale-i Nur o vazifeyi görmekle beraber, imanın hadsiz mertebelerinde terakkiyat ve inkişafata medardır." diye uzun bir mükâleme cereyan etti. Ben de tamamen işittim, hadsiz şükrettim. Kısa kesiyorum.
 
 == 829 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
 
 @@ 831 [başlık]
 Dokuzuncu Şua
@@ -217,86 +295,163 @@ Dokuzuncu Şua
    → بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ［「慈悲あまねく慈愛深きアッラーの御名によって」］
 
 == 834 (tekrar; ÇEVRİLMEYECEK) فَسُبْحَانَ اللّٰهِ ح۪ينَ تُمْسُونَ وَح۪ينَ تُصْبِحُونَ ٭ وَلَهُ الْحَمْدُ فِى السَّمٰوَاتِ وَالْاَرْضِ وَعَشِيًّا وَح۪ينَ تُظْهِرُونَ ٭ يُخْرِجُ الْحَىَّ مِنَ …
+   → فَسُبْحَانَ اللّٰهِ ح۪ينَ تُمْسُونَ وَح۪ينَ تُصْبِحُونَ ٭ وَلَهُ الْحَمْدُ فِى السَّمٰوَاتِ وَالْاَرْضِ وَعَشِيًّا وَح۪ي…
 
 == 835 (tekrar; ÇEVRİLMEYECEK) İmanın bir kutbunu gösteren bu semavî âyât-ı kübranın ve haşri isbat eden şu kudsî berahin-i uzmânın bir nükte-i ekberi ve bir hüccet-i a'zamı; bu "Dokuzuncu Şu…
+   → 信仰の一つの中軸を示す、天より下されたこれら最大の御言葉と、復活を立証する、これら聖なる至大の論証とについて、その最も大いなる一つの機微と、最も力ある一つの明証とを、この「第九の光線」において説き明かそう。
 
 == 836 (tekrar; ÇEVRİLMEYECEK) Latif bir inayet-i Rabbaniyedir ki: Bundan otuz sene evvel Eski Said, yazdığı tefsir mukaddemesi "Muhakemat" namındaki eserin âhirinde; "İkinci Maksad: Kur'anda…
+   → 主の麗しき御恩顧の一つに、次のことがある。今から三十年前、旧サイードは、自ら著した解釈（タフスィール）の序論である『考究』という名の著作の末尾に、「第二の主旨：クルアーンにおいて復活を示唆する二つの御言葉が、解釈され、説き明かされるであろう…
 
-== 837 (sonra çevrilecek, ATLA) نَخُو بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ  deyip durmuş. Daha yazamamış. Hâlık-ı Rahîm'ime delail ve emarat-ı haşriye adedince şükür ve hamd olsun ki, otuz sene sonra tevfik ihsan eyledi. Evet bunda…
+@@ 837
+⟦A1: نَخُو بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ⟧ [Meali: İşte. Rahmân ve Rahîm olan Allahın adıyla.] deyip durmuş. Daha yazamamış. Hâlık-ı Rahîm'ime delail ve emarat-ı haşriye adedince şükür ve hamd olsun ki, otuz sene sonra tevfik ihsan eyledi. Evet bundan dokuz-on sene evvel, o iki âyetten birinci âyet olan ⟦A2: فَانْظُرْ اِلٰٓى اٰثَارِ رَحْمَتِ اللّٰهِ كَيْفَ يُحْيِى الْاَرْضَ بَعْدَ مَوْتِهَا اِنَّ ذٰلِكَ لَمُحْيِى الْمَوْتٰى وَهُوَ عَلٰى كُلِّ شَيْءٍ قَد۪يرٌ⟧ [Meali: "Şimdi bak Allahın rahmet eserlerine: Yeryüzünü ölümünün ardından nasıl diriltiyor. Bunu yapan, elbette ölüleri de öylece diriltecektir; O herşeye hakkıyla kadirdir." Rum Sûresi, 30:50.] ferman-ı İlahînin iki parlak ve çok kuvvetli hüccetleri ve tefsirleri bulunan Onuncu Söz ile Yirmidokuzuncu Söz'ü in'am etti, münkirleri susturdu. Hem iman-ı haşrînin hücum edilmez o iki metin kal'asından, dokuz ve on sene sonra ikinci âyet olan başta mezkûr âyât-ı ekberin tefsirini bu risale ile ikram etti. İşte bu Dokuzuncu Şua, mezkûr âyâtıyla işaret edilen dokuz âlî makam ve bir ehemmiyetli mukaddemeden ibarettir.
+~~ BENZER sozler:00525
+~~ KAYNAK: فَانْظُرْ اِلٰٓى اٰثَارِ رَحْمَتِ اللّٰهِ كَيْفَ يُحْيِى الْاَرْضَ بَعْدَ مَوْتِهَا اِنَّ ذٰلِكَ لَمُحْيِى الْمَوْتٰى وَهُوَ عَلٰى كُلِّ شَيْءٍ قَد۪يرٌ  ferman-ı İlahî'nin iki parlak ve çok kuvvetli hüccetleri ve tefsirleri bulunan Onuncu Söz ile Yirmidokuzuncu Söz'ü in'am etti. Münkirleri susturdu. Hem iman-ı haşrînin hücum edilmez o iki metin kal'asından dokuz ve on sene sonra ikinci âyet olan başta mezkûr âyât-ı ekberin tefsirini bu risale ile ikram etti. İşte bu Dokuzuncu Şua; mezkûr âyâtıyla işaret edilen dokuz âlî makam ve bir ehemmiyetli mukaddimeden ibarettir.
+~~ ÇEVİRİSİ: فَانْظُرْ اِلٰٓى اٰثَارِ رَحْمَتِ اللّٰهِ كَيْفَ يُحْيِى الْاَرْضَ بَعْدَ مَوْتِهَا اِنَّ ذٰلِكَ لَمُحْيِى الْمَوْتٰى وَهُوَ عَلٰى كُلِّ شَيْءٍ قَد۪يرٌ［「されば見よ、アッラーの慈悲の跡を。いかにして大地をその死の後に甦らせ給うかを。まことに、その御方こそは死者を甦らせ給う御方。かれは万事に全能であられる」（ローマ人章30:50）］というアッラーの勅命の、二つの輝かしく、きわめて力強い明証にして解釈である「第十の言葉」と「第二十九の言葉」とを授け給い、否認する者たちを沈黙せしめ給うた。そして、復活への信仰の、攻め寄せることもかなわぬその二つの堅固な砦から九年、十年の後に、第二の御言葉である、冒頭に掲げた最大の御言葉の解釈を、この論考をもって恵み与え給うた。かくしてこの「第九の光線」は、上に掲げた御言葉によって示唆される九つの高遠なる部と、一つの重要なる序論とから成るのである。
+~~ BENZER sozler:00524
+~~ KAYNAK: " deyip durmuş. Daha yazamamış. Hâlık-ı Rahîm'ime delail ve emarat-ı haşriye adedince şükür ve hamd olsun ki, otuz sene sonra tevfik ihsan eyledi. Evet bundan dokuz-on sene evvel, o iki âyetten birinci âyet olan:
+~~ ÇEVİRİSİ: 」と記したところで、筆を止めてしまった。その先を書くことは、ついにできなかったのである。わが慈愛深き創造主に、復活の証拠と兆しとの数ほどの感謝と称讃とがあらんことを。かれは三十年の後に、それを成し遂げる御助け（タウフィーク）を恵み給うた。まことに、今から九年ないし十年前のこと、かれは、その二つの御言葉のうちの第一の御言葉、すなわち
+~~ BENZER sozler:00248
+~~ KAYNAK: فَانْظُرْ اِلٰٓى اٰثَارِ رَحْمَتِ اللّٰهِ كَيْفَ يُحْيِى الْاَرْضَ بَعْدَ مَوْتِهَا اِنَّ ذٰلِكَ لَمُحْيِى الْمَوْتٰى وَهُوَ عَلٰى كُلِّ شَيْءٍ قَد۪يرٌ 
+~~ ÇEVİRİSİ: فَانْظُرْ اِلٰٓى اٰثَارِ رَحْمَتِ اللّٰهِ كَيْفَ يُحْيِى الْاَرْضَ بَعْدَ مَوْتِهَا اِنَّ ذٰلِكَ لَمُحْيِى الْمَوْتٰى وَهُوَ عَلٰى كُلِّ شَيْءٍ قَد۪يرٌ［「さあ、アッラーの慈悲の跡を見よ。かれが大地を、その死の後にいかに生き返らせ給うかを。まことにその御方こそ、死者たちを生き返らせ給う御方であり、かれはあらゆることに全能であられる」（ローマ人章30:50）］
 
 == 839 (tekrar; ÇEVRİLMEYECEK) Mukaddeme
+   → 序論
 
 == 840 (tekrar; ÇEVRİLMEYECEK) Haşir akidesinin, pek çok ruhî faidelerinden ve hayatî neticelerinden bir tek netice-i câmiayı ihtisar ile beyan ve hayat-ı insaniyeye hususan hayat-ı içtimaiye…
+   → （この序論は、「二つの論点」から成る。すなわち、復活の信条が魂にもたらすきわめて多くの益と、生に関わるきわめて多くの帰結とのうちから、ただ一つの包括的な帰結を簡潔に説き明かし、この信条が人間の生に、とりわけその社会生活に、どれほど必要であり…
 
 == 841 (tekrar; ÇEVRİLMEYECEK) Birinci Nokta:
+   → 第一の論点
 
 == 842 (tekrar; ÇEVRİLMEYECEK) Âhiret akidesi, hayat-ı içtimaiye ve şahsiye-i insaniyenin üss-ül esası ve saadetinin ve kemalâtının esasatı olduğuna yüzer delillerinden bir mikyas olarak yaln…
+   → 来世の信条が、人間の社会生活と個人の生活との根本の土台であり、その幸福と完成との基礎であることについて、幾百もの証拠のうちから、一つの物差しとして、ただ四つだけを指し示すことにしよう。
 
 == 843 (tekrar; ÇEVRİLMEYECEK) Birincisi:
+   → 第一は、
 
 == 844 (tekrar; ÇEVRİLMEYECEK) Nev'-i beşerin hemen yarısını teşkil eden çocuklar, yalnız Cennet fikriyle, onlara dehşetli ve ağlatıcı görünen ölümlere ve vefatlara karşı dayanabilirler ve ga…
+   → 人類のほぼ半分をなす子どもたちは、ただ楽園という思いによってのみ、自分たちには恐ろしく、涙を誘うものと見える死と死別とに耐えることができ、きわめて弱く繊細なその身体のうちに精神力を見いだすことができ、何につけてもすぐに泣き出す、抗う力のまる…
 
 == 845 (tekrar; ÇEVRİLMEYECEK) İkinci delil:
+   → 第二の証拠
 
-== 846 (sonra çevrilecek, ATLA) Nev'-i insanın nısfı olan ihtiyarlar, yalnız hayat-ı uhreviye ile yakınlarında bulunan kabre karşı tahammül edebilirler. Ve çok alâkadar oldukları hayatlarının yakında sönmesine ve güzel dünyalarının …
+@@ 846
+Nev'-i insanın nısfı olan ihtiyarlar, yalnız hayat-ı uhreviye ile yakınlarında bulunan kabre karşı tahammül edebilirler. Ve çok alâkadar oldukları hayatlarının yakında sönmesine ve güzel dünyalarının kapanmasına mukabil bir teselli bulabilirler ve çocuk hükmüne geçen seri-üt teessür ruhlarında ve mizaçlarında, mevt ve zevalden çıkan elîm ve dehşetli me'yusiyete karşı, ancak hayat-ı bâkiye ümidiyle mukabele edebilirler. Yoksa o şefkate lâyık muhteremler ⟦P183⟧ ve sükûnete ve istirahat-ı kalbiyeye çok muhtaç o endişeli babalar ve analar, öyle bir vaveylâ-i ruhî ve bir dağdağa-i kalbî hissedeceklerdi ki; bu dünya onlara zulmetli bir zindan ve hayat dahi kasavetli bir azab olurdu.
+~~ BENZER sozler:00534
+~~ KAYNAK: Nev'-i insanın -bir cihette- nısfı olan ihtiyarlar, yalnız hayat-ı uhreviye ile yakınlarında bulunan kabre karşı tahammül edebilirler. Ve çok alâkadar oldukları hayatlarının yakında sönmesine ve güzel dünyalarının kapanmasına mukabil bir teselli bulabilirler ve çocuk hükmüne geçen seri-üt teessür ruhlarında ve mizaçlarında, mevt ve zevalden çıkan elîm ve dehşetli me'yusiyete karşı, ancak hayat-ı bâkiye ümidiyle mukabele edebilirler. Yoksa o şefkate lâyık muhteremler ⟦P97⟧ ve sükûnete ve istirahat-i kalbiyeye çok muhtaç o endişeli babalar ve analar, öyle bir vaveylâ-i ruhî ve bir dağdağa-i kalbî hissedeceklerdi ki; bu dünya onlara zulmetli bir zindan ve hayat dahi kasavetli bir azab olurdu.
+~~ ÇEVİRİSİ: 人類の――ある面では――半分である老人たちは、ただ来世の生によってのみ、間近にある墓に堪えることができる。また、深く結びついているおのれの生がまもなく消え、その美しい現世が閉ざされることに対して、一つの慰めを見いだすことができる。そして、子どもも同然となった、感じやすいその魂と気質とのうちで、死と衰滅とから生ずる痛ましく恐るべき絶望に、ただ永続する生への希望によってのみ立ち向かうことができるのである。さもなければ、慈愛を受けるにふさわしいかの尊い人々、⟦P97⟧安らぎと心の休息とをこの上なく必要とする、不安を抱えたかの父たち母たちは、魂のはげしい悲鳴と、心のはげしい惑乱とを覚えて、この現世は彼らにとって暗黒の牢獄となり、生さえもが重苦しい責め苦となったことであろう。
 
 == 847 (tekrar; ÇEVRİLMEYECEK) Üçüncü delil:
+   → 第三の証拠
 
-== 848 (sonra çevrilecek, ATLA) İnsanların hayat-ı içtimaiyesinin en kuvvetli medarı olan gençler, delikanlılar, şiddet-i galeyanda olan hissiyatlarını ve ifratkâr bulunan nefis ve hevalarını tecavüzattan ve zulümlerden ve tahribatt…
+@@ 848
+İnsanların hayat-ı içtimaiyesinin en kuvvetli medarı olan gençler, delikanlılar, şiddet-i galeyanda olan hissiyatlarını ve ifratkâr bulunan nefis ve hevalarını tecavüzattan ve zulümlerden ve tahribattan durduran ve hayat-ı içtimaiyenin hüsn-ü cereyanını temin eden; yalnız Cehennem fikridir. Yoksa Cehennem endişesi olmazsa, "El-hükmü lil-galib" kaidesiyle o sarhoş delikanlılar, hevesatları peşinde bîçare zaîflere, âcizlere, dünyayı Cehennem'e çevireceklerdi ve yüksek insaniyeti gayet süflî bir hayvaniyete döndüreceklerdi.
+~~ BENZER sozler:00536
+~~ KAYNAK: İnsanların hayat-ı içtimaiyesinin medarı olan gençler, delikanlılar, şiddet-i galeyanda olan hissiyatlarını ve ifratkâr bulunan nefis ve hevalarını tecavüzattan ve zulümlerden ve tahribattan durduran ve hayat-ı içtimaiyenin hüsn-ü cereyanını temin eden; yalnız Cehennem fikridir. Yoksa Cehennem endişesi olmazsa "El-hükmü lil-galib" kaidesiyle o sarhoş delikanlılar, hevesatları peşinde bîçare zaîflere, âcizlere, dünyayı Cehenneme çevireceklerdi ve yüksek insaniyeti gayet süflî bir hayvaniyete döndüreceklerdi.
+~~ ÇEVİRİSİ: 人々の社会生活の要である若者たち、青年たちについて言えば、激しく沸き立つその感情と、度を越しがちなそのナフス（自我）と欲望とを、侵害と不義と破壊とから押しとどめ、社会生活の円滑な営みを保証するものは、ただ火獄という思いだけである。さもなければ、すなわち火獄への恐れがなければ、「支配は勝者に属す」という原則によって、それらの酔いしれた青年たちは、おのれの気まぐれな欲のあとを追い、哀れな弱き者たち、無力なる者たちにとって、この現世を火獄に変えてしまい、高貴なる人間性を、きわめて卑しい獣性へと転じてしまったことであろう。
 
 == 849 (tekrar; ÇEVRİLMEYECEK) Dördüncü delil:
+   → 第四の証拠
 
 == 850 (tekrar; ÇEVRİLMEYECEK) Nev'-i beşerin hayat-ı dünyeviyesinde en cem'iyetli merkez ve en esaslı zenberek ve dünyevî saadet için bir Cennet, bir melce, bir tahassüngâh ise; aile hayatıd…
+   → 人類の現世の生において、最も包括的な中心であり、最も根本的な発条（ばね）であり、現世の幸福のための一つの楽園、一つの避難所、一つの砦であるものは、家庭生活である。誰にとっても、その家は、おのれの小さな世界である。そして、その家と家庭生活との…
 
 == 851 (tekrar; ÇEVRİLMEYECEK) Meselâ der: "Bu haremim, ebedî bir âlemde, ebedî bir hayatta, daimî bir refika-i hayatımdır. Şimdilik ihtiyar ve çirkin olmuş ise de zararı yok. Çünki ebedî bir…
+   → たとえば、夫はこう言う。「このわが妻は、永遠の世界における、永遠の生における、絶えることのないわが生涯の伴侶である。今は老いて醜くなっているとしても、差し支えはない。なぜなら、彼女には永遠の美しさがあり、それはやがて訪れるのだから。そして、…
 
 == 852 (tekrar; ÇEVRİLMEYECEK) İşte iman-ı haşrînin yüzer neticesinden birisi; hayat-ı içtimaiye-i insaniyeye taalluk eder. Ve bu tek neticenin de yüzer cihetinden ⟦P184⟧ ve faydalarından mez…
+   → さて、復活（ハシュル）への信仰（イーマーン）の幾百もの帰結のうちの一つが、人間の社会生活に関わるものである。そして、このただ一つの帰結にもまたある幾百もの側面と益とのうち、上に述べた四つの証拠に照らしてその他を推し量るならば、次のことが理解…
 
 == 853 (tekrar; ÇEVRİLMEYECEK) İkinci Nokta:
+   → 第二の論点
 
 == 854 (tekrar; ÇEVRİLMEYECEK) Hakikat-ı haşriyenin hadsiz bürhanlarından sair erkân-ı imaniyeden gelen şehadetlerin hülâsasından çıkan bir bürhanı, gayet muhtasar bir surette beyan eder. Şöy…
+   → 復活の真理の数限りない論証のうち、信仰の他の柱から来る証言の精髄より現れ出る一つの論証を、きわめて簡潔なかたちで説き明かす。すなわち、次のとおりである。
 
 == 855 (tekrar; ÇEVRİLMEYECEK) Hazret-i Muhammed Aleyhissalâtü Vesselâm'ın risaletine delalet eden bütün mu'cizeleri ve bütün delail-i nübüvveti ve hakkaniyetinin bütün bürhanları, birden hak…
+   → ムハンマド（彼に祝福と平安あれ）の使徒性を示すすべての奇跡と、その預言者性のすべての証拠と、その真正さのすべての論証とは、いっせいに、復活の真理の実現を証言し、立証する。なぜなら、この御方の全生涯におけるすべての主張は、アッラーの唯一性に次…
 
 == 857 (tekrar; ÇEVRİLMEYECEK) اِذَا الشَّمْسُ كُوِّرَتْ ٭ يَٓا اَيُّهَا النَّاسُ اتَّقُوا رَبَّكُمْ اِنَّ زَلْزَلَةَ السَّاعَةِ شَيْءٌ عَظ۪يمٌ ٭ اِذَا زُلْزِلَتِ الْاَرْضُ زِلْزَالَهَا ٭ اِذ…
+   → اِذَا الشَّمْسُ كُوِّرَتْ ٭ يَٓا اَيُّهَا النَّاسُ اتَّقُوا رَبَّكُمْ اِنَّ زَلْزَلَةَ السَّاعَةِ شَيْءٌ عَظ۪يمٌ ٭ اِذَا…
 
-== 858 (sonra çevrilecek, ATLA) Acaba bir tek âyetin bir tek işareti, gözümüz önünde ulûm-u İslâmiyede müteaddid ilmî ve kevnî hakikatları meyve veren bir kitabın binler böyle şehadetleri ve davaları ile, Güneş gibi zuhur eden iman-…
+@@ 858
+Acaba bir tek âyetin bir tek işareti, gözümüz önünde ulûm-u İslâmiyede müteaddid ilmî ve kevnî hakikatları meyve veren bir kitabın binler böyle şehadetleri ve davaları ile, Güneş gibi zuhur eden iman-ı haşrî; hakikatsız olması güneşin inkârı belki kâinatın ademi gibi hiçbir cihet-i imkânı var mı ve yüz derece muhal ve bâtıl olmaz mı? Acaba bir sultanın bir tek işareti yalan olmamak için bazan bir ordu hareket edip çarpıştığı halde, o pek ciddî ve izzetli sultanın binler sözleri ve va'dleri ve tehdidlerini yalan çıkarmak hiçbir cihette kabil midir ve hakikatsız olmak mümkün müdür?
+~~ BENZER sozler:00546
+~~ KAYNAK: Acaba bir tek âyetin bir tek işareti, gözümüz önünde ulûm-u İslâmiyede müteaddid ilmî, kevnî hakikatları meyve veren bir kitabın böyle şehadetleriyle ve davaları ile, Güneş gibi zuhur eden iman-ı haşrî; hakikatsız olması Güneşin inkârı belki kâinatın ademi gibi hiçbir cihet-i imkânı var mı ve yüz derece muhal ve bâtıl olmaz mı? Acaba bir sultanın bir tek işareti yalan olmamak için bazan bir ordu hareket edip çarpıştığı halde, o pek ciddî ve izzetli sultanın binler sözleri ve va'dleri ve tehdidlerini yalan çıkarmak hiçbir cihette kabil midir ve hakikatsız olmak mümkün müdür?
+~~ ÇEVİRİSİ: いったい、ただ一つの御言葉のただ一つの示唆が、われらの目の前で、イスラームの諸学において、学問に関わる、また万有に関わる数多くの真理を実らせている、そのような書物の、かくのごとき証言と主張とによって、太陽のごとく現れ出た復活への信仰が、真実ならざるものであることなど、太陽を否定することにも似て、いや万有が存在しないとすることにも似て、いかなる面においても、ありうることであろうか。それは、百重にも不可能であり、虚偽ではないか。いったい、ある帝王のただ一つの示唆が偽りとならぬために、ときとして一軍が動き、戦うというのに、かのきわめて真摯で尊厳ある帝王の、幾千もの言葉と約束と警告とを偽りとなすことが、いかなる面においてであれ、できるであろうか。それらが真実ならざるものであることなど、ありえようか。
 
 == 859 (tekrar; ÇEVRİLMEYECEK) Acaba onüç asırda fâsılasız olarak hadsiz ruhlara, akıllara, kalblere, nefislere hak ve hakikat dairesinde hükmeden, terbiye eden, idare eden bu manevî Sultan-ı…
+   → いったい、十三世紀のあいだ絶え間なく、数限りない魂、理性、心、ナフスを、正しさと真理との圏内において統べ、養い育て、治めてきた、この霊的なる、誉れ高き帝王の、ただ一つの示唆だけでも、このような真理を立証するに足る。それなのに、幾千もの明示を…
 
 == 860 (tekrar; ÇEVRİLMEYECEK) Hem birer zamana ve birer devre hükmeden bütün semavî suhuflar ve mukaddes kitablar dahi, bütün istikbale ve umum zamanlara hükümran olan Kur'anın tafsilatla, i…
+   → また、それぞれが一つの時代、一つの時期を統べた、天より下されたすべての書巻と聖なる啓典もまた、全未来とあらゆる時代とを支配するクルアーンが、詳細に、解き明かしをもって、繰り返し説き明かし立証している復活の真理を、それぞれの世紀と時代とに応じ…
 
 == 861 (tekrar; ÇEVRİLMEYECEK) Bu bahsin münasebetiyle Risale-i Münacat'ın âhirinde, "iman-ün bilyevm-il âhir" rüknüne sair rükünlerin hususan "RUSÜL" ve "KÜTÜB"ün şehadeti, münacat suretinde…
+   → この論題にちなんで、『密やかな祈願（ムナージャート）の論考』の末尾において、「最後の日への信仰」という柱に対する、他の柱の、とりわけ「使徒たち」と「啓典」との証言が、密やかな祈願のかたちで述べられている、きわめて力強く、精髄を集めた、あらゆ…
 
 == 862 (tekrar; ÇEVRİLMEYECEK) Ey Rabb-i Rahîm'im! Resul-i Ekrem'inin talimiyle ve Kur'an-ı Hakîm'inin dersiyle anladım ki: Başta Kur'an ve Resul-i Ekrem'in olarak bütün mukaddes kitablar ve …
+   → わが慈愛深き主よ！　あなたの最も高貴なる使徒の教えにより、また英知に満ちたクルアーンの授けにより、私は次のことを悟った。すなわち、クルアーンとあなたの最も高貴なる使徒とをはじめとして、すべての聖なる啓典と預言者たちは、合意と一致とをもって、…
 
-== 864 (sonra çevrilecek, ATLA) Ey Kadîr-i Hakîm! Ey Rahman-ı Rahîm! Ey Sadık-ul Va'd-il Kerim! Ey izzet ve azamet ve celal sahibi Kahhar-ı Zülcelal!.. Bu kadar sadık dostlarını ve bu kadar va'dlerini ve bu kadar sıfât ve şuunatını …
+@@ 864
+Ey Kadîr-i Hakîm! Ey Rahman-ı Rahîm! Ey Sadık-ul Va'd-il Kerim! Ey izzet ve azamet ve celal sahibi Kahhar-ı Zülcelal!.. Bu kadar sadık dostlarını ve bu kadar va'dlerini ve bu kadar sıfât ve şuunatını yalancı çıkarmak, tekzib etmek ve saltanat-ı rububiyetinin kat'î mukteziyatını tekzib edip yapmamak ve senin sevdiğin ve onlar dahi seni tasdik ve itaat etmekle kendilerini sana sevdiren hadsiz makbul ibadının âhirete bakan hadsiz dualarını ve davalarını reddetmek, dinlememek ve küfür ve isyan ile ve seni va'dinde tekzib etmekle, senin azamet ve kibriyana dokunan ve izzet-i celaline dokunduran ve uluhiyetinin haysiyetine ilişen ve şefkat-i rububiyetini müteessir eden ehl-i dalaleti ve ehl-i küfrü haşrin inkârında, onları tasdik etmekten yüzbinler derece mukaddessin ve hadsiz derece münezzeh ve âlîsin. Böyle nihayetsiz bir zulümden ve nihayetsiz ⟦P187⟧ bir çirkinlikten, senin o nihayetsiz adaletini ve nihayetsiz cemalini ve hadsiz rahmetini, hadsiz derece takdis ediyoruz. Ve bütün kuvvetimizle iman ederiz ki: O yüzbinler sadık elçilerin ve o hadsiz doğru dellâl-ı saltanatın olan enbiya, asfiya, evliyaların hakkalyakîn, aynelyakîn, ilmelyakîn suretinde senin uhrevî rahmet hazinelerine, âlem-i bekadaki ihsanatının definelerine ve dâr-ı saadette tamamıyla zuhur eden güzel isimlerinin hârika güzel cilvelerine şehadetleri hak ve hakikattır ve işaretleri doğru ve mutabıktır ve beşaretleri sadık ve vaki'dir. Ve onlar bütün hakikatların mercii ve güneşi ve hamisi olan "Hak" isminin en büyük bir şuaı; bu hakikat-ı ekber-i haşriye olduğunu iman ederek, senin emrin ile senin ibadına hak dairesinde ders veriyorlar ve ayn-ı hakikat olarak talim ediyorlar. Ya Rab! Bunların ders ve talimlerinin hakkı ve hürmeti için, bize ve Risale-i Nur talebelerine iman-ı ekmel ve hüsn-ü hâtime ver ve bizleri onların şefaatlerine mazhar eyle, âmîn!..
+~~ BENZER sozler:00551
+~~ KAYNAK: Ey Kadîr-i Hakîm! Ey Rahman-ı Rahîm! Ey Sadık-ul Va'd-il Kerim! Ey izzet ve azamet ve celal sahibi Kahhar-ı Zülcelal!.. Bu kadar sadık dostlarını, bu kadar va'dlerini ve bu kadar sıfât ve şuunatını yalancı çıkarmak, tekzib etmek ve saltanat-ı rububiyetinin kat'î mukteziyatını tekzib edip yapmamak ve senin sevdiğin ve onlar dahi seni tasdik ve itaat etmekle kendilerini sana sevdiren hadsiz makbul ibadının âhirete bakan hadsiz dualarını ve davalarını reddetmek, dinlememek ve küfür ve isyan ile ve seni va'dinde tekzib etmekle, senin azamet-i kibriyana dokunan ve izzet-i celaline dokunduran ve uluhiyetinin haysiyetine ilişen ve şefkat-i rububiyetini müteessir eden ehl-i dalaleti ve ehl-i küfrü haşrin inkârında, onları tasdik etmekten yüzbinler derece mukaddessin ve hadsiz derece münezzeh ve âlîsin. Böyle nihayetsiz bir zulümden ve nihayetsiz bir çirkinlikten, senin o nihayetsiz adaletini ve nihayetsiz cemalini ve hadsiz rahmetini, hadsiz derece takdis ediyoruz. Ve bütün kuvvetimizle iman ederiz ki: O yüzbinler sadık elçilerin ve o hadsiz doğru dellâl-ı saltanatın olan enbiya, asfiya, evliyalar, hakkalyakîn, aynelyakîn, ilmelyakîn suretinde senin uhrevî rahmet hazinelerine, âlem-i bekadaki ihsanatının definelerine ve dâr-ı saadette tamamıyla zuhur eden güzel isimlerinin hârika güzel cilvelerine şehadetleri hak ve hakikattır ve işaretleri doğru ve mutabıktır ve beşaretleri sadık ve vaki'dir. Ve onlar bütün hakikatların mercii ve güneşi ve hamisi olan "Hak" isminin en büyük bir şuaı; bu hakikat-ı ekber-i haşriye olduğunu iman ederek, senin emrin ile senin ibadına hak dairesinde ders veriyorlar ve ayn-ı hakikat olarak talim ediyorlar. Ya Rab! Bunların ders ve talimlerinin hakkı ve hürmeti için, bize ve Risale-i Nur talebelerine iman-ı ekmel ve hüsn-ü hâtime ver. Ve bizleri onların şefaatlerine mazhar eyle, âmîn...
+~~ ÇEVİRİSİ: 全能にして英明なる御方よ！　慈悲あまねく慈愛深き御方よ！　約束に忠実なる、寛大なる御方よ！　尊厳と偉大さと威厳とを具え給う、威厳に満ちた、制圧し給う御方（カッハール）よ！……　これほどまでに多くの、あなたの誠実なる友たちと、これほどまでに多くのあなたの御約束と、これほどまでに多くのあなたの御属性と御働きの本然とを、虚言となし、偽りとなすこと。あなたの主性の王権が確かに必然とするところを、偽りとなして、行い給わぬこと。あなたが愛し給い、彼らもまた、あなたを真と認めて従うことによって、自らをあなたに愛される者となした、あなたの数限りない、嘉納されたしもべたちの、来世に向かう数限りない祈願と主張とを退け、聞き入れ給わぬこと。そして、不信仰と反逆とによって、また御約束についてあなたを偽りとすることによって、あなたの至大さの偉大さに障り、あなたの威厳の尊厳を冒さんとし、あなたの神性（ウルーヒーヤ）の威信に手をかけ、あなたの主性の慈愛を損なわんとする、迷誤の徒と不信仰の徒とを、その復活の否認において、真と認め給うこと――あなたは、そのようなことから、幾十万の度合いにおいて聖にして、限りなく超越し、高くあられる。このような果てしない不義から、このような果てしない醜さから、あなたのかの果てしない公正と、果てしない美と、限りない慈悲とを、われらは限りなく聖なるものと称え奉る。⏎そしてわれらは、全力をもって信ずる。かの幾十万もの、誠実なるあなたの使者たち、あなたの王権の、かの数限りない正しき告知者である預言者たち、清められし人々（アスフィヤー）、聖者たちが、体得による確信（ハック・アルヤキーン）、目睹による確信、知識による確信をもって、来世におけるあなたの慈悲の宝庫について、永続の世界におけるあなたの恵与の秘宝について、そして、幸福の館において余すところなく現れ出る、あなたの麗しき御名の、驚くべき美しき顕れについてなす証言は、真理であり、真実である。その指し示すところは正しく、事実に合致し、その吉報は誠実にして、必ず成就する。そして彼らは、あらゆる真理の帰すべきところであり、太陽であり、守護者である「真理なる御方（ハック）」という御名の最も大いなる光線が、この復活という最大の真理であると信じて、あなたの御命令により、あなたのしもべたちに、真理の圏内において教えを授け、まさに真実そのものとして教え導いているのである。⏎主よ！　これらの人々の授ける教えと導きとの、その正しさと尊さとに免じて、われらと『リサーレイ・ヌール』の学徒たちとに、最も全き信仰と、よき終わりとを授け給え。そして、われらを、彼らの執り成しに与る者となし給え。アーミーン……
 
 == 865 (tekrar; ÇEVRİLMEYECEK) Hem nasılki Kur'anın belki bütün semavî kitabların hakkaniyetini isbat eden umum deliller ve hüccetler ve Habibullah'ın belki bütün enbiyanın nübüvvetlerini isb…
+   → また、クルアーンの、いや、天より下されたすべての啓典の真正さを立証するあらゆる証拠と明証、そして、アッラーに愛されし御方（ハビーブッラー）の、いや、すべての預言者たちの預言者性を立証するあらゆる奇跡と論証は、ひいては、彼らの最大の主張である…
 
 == 866 (tekrar; ÇEVRİLMEYECEK) Hem madem göz ile görünen bu hadsiz in'amlar, ihsanlar, lütuflar, keremler, inayetler, rahmetler; perde-i gayb arkasında bir Zât-ı ⟦P188⟧ Rahman-ı Rahîm'in bulu…
+   → また、目に見えるこの数限りない賜物、恵与、恩恵、寛大なる施し、恩顧、慈悲が、不可視（ガイブ）の帳の彼方に、慈悲あまねく慈愛深き御方のおわすことを、いまだ消えざる理性、いまだ死せざる心に示している以上、賜物を嘲弄から、恵与を欺瞞から、恩顧を敵…
 
 == 867 (tekrar; ÇEVRİLMEYECEK) Hem madem bahar faslında zeminin dar sahifesinde hatasız yüzbin kitabı birbiri içinde yazan bir kalem-i kudret gözümüz önünde yorulmadan işliyor. Ve o kalem sah…
+   → また、春の季節に、大地の狭い頁の上に、誤りなく、十万の書物を互いに重ね合わせて書き記す御力の筆が、われらの目の前で、疲れることなく働いており、しかも、その筆の持ち主が、「この狭い場所に、入り混じり、互いに重ね合わせて書かれる春の書物よりもた…
 
 == 869 (tekrar; ÇEVRİLMEYECEK) Ve madem bu mahiyetteki nev'-i benî-Âdem, mizaç ve hilkat itibariyle gayet zaîf ve ⟦P189⟧ âciz ve gayet acz ve fakrıyla beraber hadsiz ihtiyacatı ve teellümatı …
+   → また、このような本質をもつアーダムの子らという種族は、気質と創造とにおいて、きわめて弱く、無力であり、そのはなはだしい無力と貧しさとともに、数限りない必要と苦痛とを抱えているというのに、まったくその力と意志とを超えたところで、この巨大なる地…
 
 == 870 (tekrar; ÇEVRİLMEYECEK) Ve madem bu hakikatteki bir Rab; hem insanı sever, hem kendini insana sevdirir; hem bâkidir, hem bâki âlemleri var, hem adaletle her işi görür ve hikmetle herşe…
+   → また、このような真実相を具え給う主は、人間を愛し、自らを人間に愛さしめ給い、自ら永続し給い、永続する諸世界を有し給い、公正をもってあらゆる事を行い、叡智をもって万物をなし給う。しかも、この短い現世の生に、このごく短い人間の寿命に、このかりそ…
 
-== 871 (sonra çevrilecek, ATLA) Ve madem nasılki kâinatın sahibi, kâinattan zemini ve zeminden nev'-i insanı intihab edip gayet büyük bir makam, bir ehemmiyet vermiş. Öyle de, nev'-i insandan dahi makasıd-ı rububiyetine tevafuk eden…
+@@ 871
+Ve madem nasılki kâinatın sahibi, kâinattan zemini ve zeminden nev'-i insanı intihab edip gayet büyük bir makam, bir ehemmiyet vermiş. Öyle de, nev'-i insandan dahi makasıd-ı rububiyetine tevafuk eden ve kendilerini iman ve teslim ile ona sevdiren hakikî insanlar olan enbiya ve evliya ve asfiyayı intihab edip kendine dost ve muhatab ederek, onları mu'cizeler ve tevfikler ile ikram ve düşmanlarını semavî tokatlar ile tazib ediyor. Ve bu kıymetli, sevimli dostlarından dahi, onların imamı ve mefhari olan Muhammed Aleyhissalâtü Vesselâm'ı intihab ederek, ehemmiyetli Küre-i Arz'ın yarısını ve ehemmiyetli nev'-i insanın beşten birisini uzun asırlarda onun nuruyla tenvir ediyor. Âdeta bu kâinat onun için yaratılmış gibi; bütün gayeleri onun ile ve onun dini ile ve Kur'anı ile tezahür ediyor. Ve o pek çok kıymetdar ve milyonlar sene yaşayacak kadar hadsiz hizmetlerinin ücretlerini hadsiz bir zamanda almaya müstehak ve lâyık iken, gayet meşakkatler ve mücahedeler içinde altmışüç sene gibi kısacık bir ömür verilmiş. Acaba hiçbir cihetle ⟦P190⟧ hiçbir imkânı, hiçbir ihtimali, hiçbir kabiliyeti var mı ki; o zât, bütün emsali ve dostlarıyla beraber dirilmesin ve şimdi de ruhen diri ve hayy olmasın? İ'dam-ı ebedî ile mahvolsunlar? Hâşâ, yüzbin defa hâşâ ve kellâ!.. Evet bütün kâinat ve hakikat-ı âlem, onun dirilmesini dava eder ve hayatını Sahib-i Kâinat'tan taleb ediyor.
+~~ BENZER sozler:00559
+~~ KAYNAK: Ve bu kıymetli, sevimli dostlarından dahi, onların imamı ve mefhari olan Muhammed Aleyhissalâtü Vesselâm'ı intihab ederek, ehemmiyetli Küre-i Arzın yarısını ve ehemmiyetli nev'-i insanın beşten birisini uzun asırlarda onun nuruyla tenvir ediyor. Âdeta bu kâinat onun için yaratılmış gibi; bütün gayeleri onun ile ve onun dini ile ve Kur'anı ile tezahür ediyor. Ve o pek çok kıymetdar ve milyonlar sene yaşayacak kadar hadsiz hizmetlerinin ücretlerini hadsiz bir zamanda almaya müstehak ve lâyık iken, gayet meşakkatler ve mücahedeler içinde altmışüç sene gibi kısacık bir ömür verilmiş. Acaba hiçbir cihetle hiçbir imkânı, hiçbir ihtimali, hiçbir kabiliyeti var mı ki; o zât, bütün emsali ve dostlarıyla beraber dirilmesin ve şimdi de ruhen diri ve hayy olmasın? İ'dam-ı ebedî ile mahvolsunlar? Hâşâ, yüz bin defa hâşâ ve kellâ!.. Evet bütün kâinat ve hakikat-ı âlem, dirilmesini dava eder ve hayatını Sahib-i Kâinat'tan taleb ediyor.
+~~ ÇEVİRİSİ: そして、これらの貴く、愛すべき友たちのうちからもまた、その導師（イマーム）であり誉れであるムハンマド（彼に祝福と平安あれ）を選び給い、重要なる地球の半分と、重要なる人類の五分の一とを、長い幾世紀にもわたって、その光をもって照らしておられる。あたかもこの万有は彼のために創造されたかのように、その目的のすべては、彼によって、その教えによって、そのクルアーンによって現れ出ている。そしてこの御方は、幾百万年も生きるに値するほどの、きわめて貴い、限りない奉仕の報酬を、限りない時のなかで受けるに価し、それにふさわしい方でありながら、きわめて大きな苦難と奮闘とのうちに、六十三年という、ごく短い生涯を与えられたのである。いったい、その御方が、すべての同類と友たちとともに甦らされず、今もまた、霊において生き、命ある方ではないなどということに、いかなる面においてであれ、いささかの可能性、いささかの公算、いささかの見込みがあろうか。永遠の処刑によって、その方々が滅び去るなどということが？　断じて否、十万度も断じて否、決してそのようなことはない！……　まことに、万有のすべてと世界の真実相とは、彼の甦りを主張し、その生を、万有の所有者に願い求めているのである。
+~~ BENZER sozler:00558
+~~ KAYNAK: Ve madem nasılki kâinatın sahibi, kâinattan zemini ve zeminden nev'-i insanı intihab edip gayet büyük bir makam, bir ehemmiyet vermiş. Öyle de, nev'-i insandan dahi makasıd-ı rububiyetine tevafuk eden ve kendilerini iman ve teslim ile ona sevdiren hakikî insanlar olan enbiya ve evliya ve asfiyayı intihab edip kendine dost ve muhatab ederek, onları mu'cizeler ve tevfikler ile ikram ve düşmanlarını semavî tokatlar ile tazib ediyor.
+~~ ÇEVİRİSİ: また、万有の所有者は、万有のうちから大地を、大地のうちから人類を選び出して、きわめて大いなる地位と重要性とを授け給うた。それと同じように、人類のうちからもまた、主性の目的にかない、信仰と帰順とによって自らをかれに愛される者となした、まことの人間である預言者たち、聖者たち、清められし人々を選び出し、御自らの友となし、語りかける相手となして、奇跡と御助け（タウフィーク）とをもって彼らを厚遇し、その敵たちを、天よりの平手打ちをもって罰しておられる。そうである以上――
 
-== 872 (sonra çevrilecek, ATLA) Ve madem Yedinci Şua olan "Âyet-ül Kübra"da herbiri bir dağ kuvvetinde otuzüç aded icma-ı azîm isbat etmişler ki: Bu kâinat bir elden çıkmış ve bir tek zâtın mülküdür. Ve kemalât-ı İlahiyenin medarı o…
+@@ 872
+Ve madem Yedinci Şua olan "Âyet-ül Kübra"da herbiri bir dağ kuvvetinde otuzüç aded icma-ı azîm isbat etmişler ki: Bu kâinat bir elden çıkmış ve bir tek zâtın mülküdür. Ve kemalât-ı İlahiyenin medarı olan vahdetini ve ehadiyetini bedahetle göstermişler ve vahdet ve ehadiyet ile bütün kâinat, o Zât-ı Vâhid'in emirber neferleri ve müsahhar memurları hükmüne geçiyor ve âhiretin gelmesiyle, kemalâtı sukuttan ve adalet-i mutlakası müstehziyane gadr-ı mutlaktan ve hikmet-i âmmesi sefahetkârane abesiyetten ve rahmet-i vasiası lâhiyane tazibden ve izzet-i kudreti zelilane acizden kurtulurlar, takaddüs ederler.
+~~ BENZER sozler:00560
+~~ KAYNAK: Ve madem Yedinci Şua olan "Âyet-ül Kübra"da herbiri bir dağ kuvvetinde otuzüç aded icma-ı azîm isbat etmişler ki: Bu kâinat bir elden çıkmış ve bir tek zâtın mülküdür. Ve kemalât-ı İlahiyenin medarı olan vahdetini ve ehadiyetini bedahetle göstermişler ve vahdet ve ehadiyet ile bütün kâinat, o Zât-ı Vâhid'in emirber neferleri ve müsahhar memurları hükmüne geçiyor ve âhiretin gelmesiyle, kemalâtı sukuttan ve adalet-i mutlakası müstehziyane gadr-ı mutlaktan ve hikmet-i âmmesi sefahetkârane abesiyetten ve rahmet-i vasiası lâhiyane tazibden ve izzet-i kudreti zelilane acizden kurtulurlar, takaddüs ederler. Elbette ve elbette ve herhalde iman-ı billahın yüzer nüktesinden bu sekiz mademlerdeki hakikatların muktezasıyla; kıyamet kopacak, haşir ve neşir olacak, dâr-ı mücazat ve mükâfat açılacak. Tâ ki Arzın mezkûr ehemmiyeti ve merkeziyeti ve insanın ehemmiyeti ve kıymeti tahakkuk edebilsin ve Arz ve insanın Hâlıkı ve Rabbi olan Mutasarrıf-ı Hakîm'in mezkûr adaleti, hikmeti, rahmeti, saltanatı takarrur edebilsin ve o Bâki Rabb'in mezkûr hakikî dostları ve müştakları i'dam-ı ebedîden kurtulsun ve o dostların en büyüğü ve en kıymetdarı, bütün kâinatı memnun ve minnetdar eden kudsî hizmetlerinin mükâfatını görsün ve Sultan-ı Sermedî'nin kemalâtı ⟦P104⟧ naks u kusurdan ve kudreti acizden ve hikmeti sefahetten ve adaleti zulümden tenezzüh ve takaddüs ve teberri etsin.
+~~ ÇEVİRİSİ: また、第七の光線である『最大の徴』において、一つひとつが山のごとき力をもつ三十三の大いなる合意が、この万有は一つの御手から出たものであり、ただお一方の御方の領有であることを立証し、アッラーの完全性の拠りどころである、かれの一性と独一性（アハディーヤ）とを、自明に示した。そして、一性と独一性とによって、万有のすべては、その唯一なる御方の、御命令を待つ兵卒、服従せしめられた役人も同然となる。また、来世の到来によって、その完全性は失墜から、その絶対の公正は嘲弄めいた絶対の不当から、その普遍の叡智は放蕩めいた無意味さから、その広大なる慈悲は戯れめいた責め苦から、その御力の尊厳は卑しき無力から免れて、聖なるものとしてある。そうである以上、必ずや、必ずや、そして疑いなく、アッラーへの信仰の幾百もの機微のうちの、これら八つの「……である以上」に含まれる諸々の真理の要請するところによって、終末（キヤーマ）は起こり、復活と蘇りは行われ、懲罰と報奨との館は開かれるであろう。それは、上に述べた大地の重要性と中心性、また人間の重要性と価値とが実現しうるためであり、大地と人間との創造主にして主である、叡智をもって万物を司り給う御方の、上に述べた公正、叡智、慈悲、王権が確立しうるためである。また、かの永続し給う主の、上に述べたまことの友たちと、憧れ慕う者たちとが、永遠の処刑から救われるためであり、その友たちのうちの最も大いなる、最も貴き御方が、万有のすべてを喜ばせ、感謝の念を抱かせた、その聖なる奉仕の報奨を見るためである。そして、常久なる帝王の完全性が、⟦P104⟧欠陥と不足から、その御力が無力から、その叡智が放蕩から、その公正が不義から、遠く超越し、聖にして、まったく無縁であられるためである。
 
-== 873 (sonra çevrilecek, ATLA) Elbette ve elbette ve herhalde iman-ı billahın yüzer nüktesinden bu altı mademlerdeki hakikatların muktezasıyla; kıyamet kopacak, haşr u neşr olacak, dâr-ı mücazat ve mükâfat açılacak. Tâ ki Arz'ın me…
+@@ 873
+Elbette ve elbette ve herhalde iman-ı billahın yüzer nüktesinden bu altı mademlerdeki hakikatların muktezasıyla; kıyamet kopacak, haşr u neşr olacak, dâr-ı mücazat ve mükâfat açılacak. Tâ ki Arz'ın mezkûr ehemmiyeti ve merkeziyeti ve insanın ehemmiyeti ve kıymeti tahakkuk edebilsin ve Arz ve insanın Hâlıkı ve Rabbi olan Mutasarrıf-ı Hakîm'in mezkûr adaleti, hikmeti, rahmeti, saltanatı takarrur edebilsin ve o Bâki Rabb'in mezkûr hakikî dostları ve müştakları i'dam-ı ebedîden kurtulsun ve o dostların en büyüğü ve en kıymetdarı, bütün kâinatı memnun ve minnetdar eden kudsî hizmetlerinin mükâfatını görsün ve Sultan-ı Sermedî'nin kemalâtı naks ve kusurdan ve kudreti acizden ve hikmeti sefahetten ve adaleti zulümden tenezzüh ve takaddüs ve teberri etsin.
+~~ BENZER sozler:00560
+~~ KAYNAK: Ve madem Yedinci Şua olan "Âyet-ül Kübra"da herbiri bir dağ kuvvetinde otuzüç aded icma-ı azîm isbat etmişler ki: Bu kâinat bir elden çıkmış ve bir tek zâtın mülküdür. Ve kemalât-ı İlahiyenin medarı olan vahdetini ve ehadiyetini bedahetle göstermişler ve vahdet ve ehadiyet ile bütün kâinat, o Zât-ı Vâhid'in emirber neferleri ve müsahhar memurları hükmüne geçiyor ve âhiretin gelmesiyle, kemalâtı sukuttan ve adalet-i mutlakası müstehziyane gadr-ı mutlaktan ve hikmet-i âmmesi sefahetkârane abesiyetten ve rahmet-i vasiası lâhiyane tazibden ve izzet-i kudreti zelilane acizden kurtulurlar, takaddüs ederler. Elbette ve elbette ve herhalde iman-ı billahın yüzer nüktesinden bu sekiz mademlerdeki hakikatların muktezasıyla; kıyamet kopacak, haşir ve neşir olacak, dâr-ı mücazat ve mükâfat açılacak. Tâ ki Arzın mezkûr ehemmiyeti ve merkeziyeti ve insanın ehemmiyeti ve kıymeti tahakkuk edebilsin ve Arz ve insanın Hâlıkı ve Rabbi olan Mutasarrıf-ı Hakîm'in mezkûr adaleti, hikmeti, rahmeti, saltanatı takarrur edebilsin ve o Bâki Rabb'in mezkûr hakikî dostları ve müştakları i'dam-ı ebedîden kurtulsun ve o dostların en büyüğü ve en kıymetdarı, bütün kâinatı memnun ve minnetdar eden kudsî hizmetlerinin mükâfatını görsün ve Sultan-ı Sermedî'nin kemalâtı ⟦P104⟧ naks u kusurdan ve kudreti acizden ve hikmeti sefahetten ve adaleti zulümden tenezzüh ve takaddüs ve teberri etsin.
+~~ ÇEVİRİSİ: また、第七の光線である『最大の徴』において、一つひとつが山のごとき力をもつ三十三の大いなる合意が、この万有は一つの御手から出たものであり、ただお一方の御方の領有であることを立証し、アッラーの完全性の拠りどころである、かれの一性と独一性（アハディーヤ）とを、自明に示した。そして、一性と独一性とによって、万有のすべては、その唯一なる御方の、御命令を待つ兵卒、服従せしめられた役人も同然となる。また、来世の到来によって、その完全性は失墜から、その絶対の公正は嘲弄めいた絶対の不当から、その普遍の叡智は放蕩めいた無意味さから、その広大なる慈悲は戯れめいた責め苦から、その御力の尊厳は卑しき無力から免れて、聖なるものとしてある。そうである以上、必ずや、必ずや、そして疑いなく、アッラーへの信仰の幾百もの機微のうちの、これら八つの「……である以上」に含まれる諸々の真理の要請するところによって、終末（キヤーマ）は起こり、復活と蘇りは行われ、懲罰と報奨との館は開かれるであろう。それは、上に述べた大地の重要性と中心性、また人間の重要性と価値とが実現しうるためであり、大地と人間との創造主にして主である、叡智をもって万物を司り給う御方の、上に述べた公正、叡智、慈悲、王権が確立しうるためである。また、かの永続し給う主の、上に述べたまことの友たちと、憧れ慕う者たちとが、永遠の処刑から救われるためであり、その友たちのうちの最も大いなる、最も貴き御方が、万有のすべてを喜ばせ、感謝の念を抱かせた、その聖なる奉仕の報奨を見るためである。そして、常久なる帝王の完全性が、⟦P104⟧欠陥と不足から、その御力が無力から、その叡智が放蕩から、その公正が不義から、遠く超越し、聖にして、まったく無縁であられるためである。
 
 == 874 (tekrar; ÇEVRİLMEYECEK) Elhasıl: Madem Allah var, elbette âhiret vardır.
+   → 要するに、アッラーがおわす以上、来世は必ずや在る……
 
 == 875 (tekrar; ÇEVRİLMEYECEK) Hem nasılki mezkûr üç erkân-ı imaniye onları isbat eden bütün delilleriyle haşre şehadet ve delalet ederler. Öyle de وَ بِمَلٰٓئِكَتِه۪ وَ بِالْقَدَرِ خَيْرِه۪ …
+   → また、上に述べた信仰の三つの柱が、それらを立証するすべての証拠とともに、復活を証言し、示しているのと同じように、وَ بِمَلٰٓئِكَتِه۪ وَ بِالْقَدَرِ خَيْرِه۪ وَ شَرِّه۪ مِنَ اللّٰ…
 
 == 876 (tekrar; ÇEVRİLMEYECEK) Hem Yirmialtıncı Söz olan Risale-i Kader'de "İman-ı Bilkader" rüknünü isbat eden bütün deliller; dolayısıyla haşre ve neşr-i suhufa ve mizan-ı ekberdeki müvazen…
+   → また、第二十六の言葉である『定命の論考』において、「定命（カダル）への信仰」という柱を立証するすべての証拠は、ひいては、復活と、記録の書巻が開かれることと、最大の秤（ミーザーン）における行いの計量とをも示している。なぜなら、万物の定めを、わ…
 
 == 877 (tekrar; ÇEVRİLMEYECEK) Elhasıl:
+   → 要するに
 
-== 878 (sonra çevrilecek, ATLA) İmanın beş rüknü bütün delilleriyle, haşr u neşrin vukuuna ve vücuduna ve dâr-ı âhiretin vücuduna ve açılmasına delalet edip isterler ve şehadet edip taleb ederler. İşte hakikat-ı haşriyenin azametine…
+@@ 878
+İmanın beş rüknü bütün delilleriyle, haşr u neşrin vukuuna ve vücuduna ve dâr-ı âhiretin vücuduna ve açılmasına delalet edip isterler ve şehadet edip taleb ederler. İşte hakikat-ı haşriyenin azametine tam muvafık böyle azametli ve sarsılmaz direkleri ve bürhanları bulunduğu içindir ki; Kur'an-ı Mu'ciz-ül Beyan'ın hemen hemen üçten birisi haşir ve âhireti teşkil ediyor ve onu bütün hakaikine temel taşı ve üss-ül esas yapıyor ve herşeyi onun üstüne bina ediyor.
+~~ BENZER sozler:00565
+~~ KAYNAK: Elhasıl: İmanın beş rüknü bütün delilleriyle, haşir ve neşrin vukuuna ve vücuduna ve dâr-ı âhiretin vücuduna ve açılmasına delalet edip isterler ve şehadet edip taleb ederler. İşte hakikat-ı haşriyenin azametine tam muvafık böyle azametli ve sarsılmaz direkleri ve bürhanları bulunduğu içindir ki; Kur'an-ı Mu'ciz-ül Beyan'ın hemen hemen üçten birisi haşir ve âhireti teşkil ediyor ve onu bütün hakaikına temel taşı ve üss-ül esas yapıyor ve herşeyi onun üstüne bina ediyor.
+~~ ÇEVİRİSİ: 要するに、信仰の五つの柱は、そのすべての証拠をもって、復活と蘇りとの到来と存在、また来世の館の存在と、それが開かれることとを示して、これを必要とし、証言して、これを求めている。復活の真理の偉大さにまったくふさわしい、このように偉大で揺るぎない柱と論証とがあるからこそ、奇跡の語りなるクルアーンのほぼ三分の一は復活と来世とから成り、クルアーンは、それを自らのすべての真理の礎石、根本の土台となし、万事をその上に築いているのである。
 
 @@ 879
 (Mukaddeme nihayet buldu.)
@@ -314,6 +469,7 @@ Onbirinci Şua
 Bu risale, Denizli hapishanesinin bir meyvesi ve bir hatırası ve iki cuma gününün mahsulüdür.]
 
 == 885 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
 
 @@ 886 [başlık]
 Meyve Risalesi
@@ -325,6 +481,7 @@ Meyve Risalesi
 ⟦A1: فَلَبِثَ فِى السِّجْنِ بِضْعَ سِن۪ينَ⟧ [Meali: "Yusuf (a.s.) daha yıllarca zindanda kaldı." Yûsuf Sûresi, 12:42.] âyetinin ihbarı ve sırrıyla Yusuf Aleyhisselâm mahpusların pîridir. Ve hapishane bir nevi Medrese-i Yusufiye olur. Madem Risale-i Nur şakirdleri, iki defadır çoklukla bu medreseye giriyorlar; elbette Risale-i Nur'un hapse temas ve isbat ettiği bir kısım mes'elelerinin kısacık hülâsalarını, bu terbiye için açılan dershanede okumak ve okutmakla tam terbiye almak lâzım geliyor. İşte o hülâsalardan beş-altı tanesini beyan ediyoruz.
 
 == 889 (tekrar; ÇEVRİLMEYECEK) Birincisi
+   → 第一は、
 
 @@ 890
 Dördüncü Söz'de izahı bulunan, her gün yirmidört saat sermaye-i hayatı Hâlıkımız bize ihsan ediyor. Tâ ki, iki hayatımıza lâzım şeyler o sermaye ile alınsın. Biz kısacık hayat-ı dünyeviyeye yirmiüç saatı sarfedip, beş farz namaza kâfi gelen bir saati, pek çok uzun olan hayat-ı uhreviyemize sarfetmezsek; ne kadar hilaf-ı akıl bir hata ve o hatanın cezası olarak hem kalbî, hem ruhî sıkıntıları çekmek ve o sıkıntılar yüzünden ahlâkını bozmak ve me'yusane hayatını geçirmek sebebiyle, değil terbiye almak, belki terbiyenin aksine gitmekle ne derece hasaret ederiz, kıyas edilsin. Eğer, bir saati beş farz namaza sarfetsek; o halde hapis ve musibet müddetinin herbir saati, bazan bir gün ibadet ve fâni bir saati bâki saatler hükmüne geçebilmesi ve kalbî ve ruhî me'yusiyet ve sıkıntıların kısmen zeval bulması ve hapse sebebiyet veren hatalara keffareten afvettirmesi ve hapsin hikmeti olan terbiyeyi alması ne derece kârlı bir imtihan, bir ders ve musibet arkadaşlarıyla tesellidarane bir hoş-sohbet olduğu düşünülsün.
@@ -363,6 +520,7 @@ Madem ölüm öldürülmüyor ve kabir kapısı kapanmıyor; elbette bu ecel cel
 Madem hakikat-ı hal budur.. biz mahpuslar, bu hapis musibetinden intikamımızı tam almak için o mübarek ikinci heyetin hediyelerini kabul etmeliyiz. Yani, nasılki bir dakika intikam lezzeti ve birkaç dakika veya bir-iki saat sefahet lezzetleriyle bu musibet bizi onbeş ve beş ve on ve iki-üç sene bu hapse soktu; dünyamızı bize zindan eyledi. Biz dahi bu musibetin rağmına ve inadına, bir-iki saat müddet-i hapsi bir-iki gün ibadete ve iki-üç sene cezamızı -mübarek kafilenin hediyeleriyle- yirmi-otuz sene bâki bir ömre ve on ve yirmi sene hapiste cezamızı milyonlar sene Cehennem hapsinden afvımıza vesile edip fâni dünyamızın ağlamasına mukabil bâki hayatımızı güldürerek bu musibetten tam intikamımızı almalıyız. Hapishaneyi terbiyehane gösterip vatanımıza ve milletimize birer terbiyeli, emniyetli, menfaatli adam olmağa çalışmalıyız. Ve hapishane memurları ve müdürleri ve müdebbirleri dahi, câni ve eşkiya ve serseri ve katil ve sefahetçi ve vatana muzır zannettikleri adamları, bir mübarek dershanede çalışan talebeler görsünler ve müftehirane Allah'a şükretsinler.
 
 == 902 (tekrar; ÇEVRİLMEYECEK) Üçüncü Mes'ele
+   → 第三の問題
 
 @@ 903
 Gençlik Rehberi'nde izahı bulunan ibretli bir hâdisenin hülâsası şudur:

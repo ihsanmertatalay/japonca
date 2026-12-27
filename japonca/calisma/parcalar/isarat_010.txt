@@ -1,0 +1,508 @@
+# PARÇA isarat_010 — İşârâtü'l-İ'caz (sayfa 127–142)
+
+## Terimler (bu parçada geçenler; bağlayıcı)
+cenab i hak → 至高なるアッラー  ※Cenab-ı Hak(k)
+sani → 造り主  ※Sâni' (masnu' = 御作品, san'at = 匠の技・御業)
+halik → 創造主
+kerim → 寛大なる御方  ※Kur'an-ı Kerim'de 尊き
+mabud → 崇拝される御方  ※bâtıl için 崇拝の対象
+ferd → 無二なる御方（ファルド）  ※İsm-i Ferd
+sifat → 属性  ※Allah için 御属性
+azamet → 偉大さ
+kudret → 御力  ※insan/mahluk için 力
+hikmet → 叡智  ※felsefe/tabiî ilim manasında 哲学・学問; "hikmet-i beşeriye" 人間の哲学
+rahmet → 慈悲
+emr i ilahi → アッラーの御命令
+kesb → 獲得（カスブ）
+kuran i kerim → 尊きクルアーン
+i caz → 奇跡性（イウジャーズ）  ※i'caz 模倣を許さぬ奇跡性; îcaz (kısalık) ise 簡潔さ
+ayet → 御言葉（アーヤ）  ※Kur'an âyeti; kevnî delil manasında 徴; sayı verirken 節
+sure → 章  ※sure adı §7
+nuzul → 啓示の降下
+belagat → 修辞の妙（バラーガ）  ※ilm-i belâgat 修辞学
+nazim → 構成（ナズム）  ※Kur'an nazmı; şiir ise 韻文
+fesahat → 明晰な麗しさ
+resul i ekrem → 最も高貴なる使徒
+peygamber → 預言者
+resul → 使徒
+nebi → 預言者
+nubuvvet → 預言者性
+hadis → ハディース
+sunnet → スンナ
+ehl i sunnet → スンナの民  ※Ehl-i Sünnet ve Cemaat: スンナと共同体の民
+amel i salih → 善行  ※a'mal-i sâliha
+tovbe → 悔悟（タウバ）
+sena → 賛辞
+zikir → 唱念（ズィクル）  ※"söz etme" manasında 言及
+fikir → 思索・考え
+ibadet → 崇拝行為（イバーダ）
+abd → しもべ
+iman → 信仰（イーマーン）  ※parantez yalnız ilk geçişte
+hakaik → 諸真理
+tevhid → 唯一性の信仰（タウヒード）
+sirk → 多神崇拝（シルク）
+kufur → 不信仰
+kafir → 不信仰者
+munafik → 偽信者
+hasir → 復活（ハシュル）  ※haşr-i cismanî 肉体の復活, haşr-i a'zam 最大の復活
+kiyamet → 終末（キヤーマ）  ※kıyamet günü 復活の日
+hesab → 清算  ※âhiret hesabı
+ahiret → 来世
+saadet i ebediye → 永遠の幸福
+cennet → 楽園  ※cennet-i a'lâ 至高の楽園, Firdevs フィルダウス
+cehennem → 火獄
+cin → ジン
+ecel → 定められた寿命（アジャル）
+alem i sehadet → 可視界
+dunya → 現世  ※yerküre/âlem manasında 世界
+ebedi → 永遠の
+imkan → 可能性（イムカーン）  ※kelâm; mümkinat 可能的存在
+mumkinat → 可能的存在
+kainat → 万有  ※bağlama göre 宇宙
+alem → 世界
+esbab → 諸原因  ※sebeb 原因
+tabiat → 自然
+devr → 循環と無限遡及  ※kelâm terimi devr ve teselsül
+muhal → 不可能  ※farz-ı muhal: 不可能を仮定するならば
+mutezile → ムウタズィラ派
+nefis → ナフス（自我）  ※bölümde ilk geçişten sonra ナフス; "nefsinde/nefs-i emirde" gibi deyimlere dikkat
+kalb → 心  ※organ ise 心臓
+akil → 理性
+vicdan → 良心
+letaif → 精妙なる諸機能（ラターイフ）  ※latife 精妙な機能; "latife" şaka manasında 戯言
+fitrat → 天性（フィトラ）  ※yaratılış manasında 創造
+acz → 無力  ※âciz 無力なる
+sidk → 誠実
+muhabbet → 愛
+musibet → 災厄
+bela → 試練・災い
+kanaat → 足るを知ること  ※kanaat-ı kat'iye ise 確信
+rizk → 糧（リズク）
+nev i beser → 人類
+kutub → 極（クトゥブ）  ※kutb-u a'zam 最大の極
+sozler → 『言葉集』  ※tek söz: 第〜の言葉
+soz → 言葉  ※Yirminci Söz: 第二十の言葉
+sua → 光線  ※Yedinci Şua: 第七の光線
+hakki → ハック
+hoca → 師（ホジャ）
+zemahseri → ザマフシャリー
+sekkaki → サッカーキー
+curcani → ジュルジャーニー
+unsur → 元素・要素  ※kavmî bağlamda 民族
+kure i arz → 地球
+semavat → 諸天
+alim → 全知なる御方  ※Alîm; âlim/ülema (şahıs): 学者
+kadir → 全能なる御方  ※Kadîr; Leyle-i Kadir ayrıdır
+ism i → 御名  ※İsm-i Rahman: 「慈悲あまねく御方」の御名
+vehim → 妄想・思い過ごし
+sirr i teklif → 責務を課すこと（タクリーフ）
+hilkat → 創造
+hak → 真理・権利・正当  ※bağlama göre; ihkak-ı hak 権利の実現
+batil → 虚偽・偽り
+vucud → 存在  ※beden manasında 身体
+vesselam → 平安あれ（ワッサラーム）
+mazhar → 顕れの場
+ziya → 光輝  ※nur'dan ayrı
+kabiliyet → 受容力
+masadak → （意味の）当てはまるもの
+ummi → 読み書きを学ばれなかった（ウンミー）
+kiyas i istisnai → 仮言的推論（キヤース・イスティスナーイー）
+illet → 原因  ※hikmet mukabili
+sadik → サードゥク  ※şahıs
+mulk → 外的王国（ムルク）  ※melekût mukabili
+mertebe → 位階  ※Lem'a-i Arabiye
+kull → 全体（クッル）
+muvazene → 均衡
+secere i hilkat → 創造の樹
+muaraza → 対抗
+fezleke → 結びの総括（ファズラカ）
+sikk → シック  ※kâhin
+mevcud → 存在し給う御方（マウジュード）  ※isim
+nasibe → ナースィバ派
+fitrat i selime → 健やかなる天性
+kelime → 句（第一の句…第十一の句）  ※Yirminci Mektub'un onbir kelimesi
+
+## Önceki bağlam (çevrilmeyecek)
+5- İbadetin yapılması, ateşe girmemeğe vesiledir.
+İşte bu cümlelerin arasında bulunan lüzumların silsilesinden, فَاتَّقُوا [Meali: "Sakının." Bakara Sûresi, 2:24.] ile اِنْ لَمْ تَفْعَلُوا [Meali: "Bunu yapamazsanız..." Bakara Sûresi, 2:24.] arasındaki o gizli lüzum tezahür eder. Ve bu yapılan îcaz ve ihtisardan, i'cazın bir şuaı meydana gelir.
+الَّت۪ى وَقُودُهَا النَّاسُ وَالْحِجَارَةُ [Meali: "Yakıtı insanlar ve taşlar olan Cehennem ateşi." Bakara Sûresi, 2:24.]
+
+## BİRİMLER
+
+@@ 1006
+: Kur'an-ı Kerim, onları ⟦A1: فَاتَّقُوا النَّارَ⟧ [Meali: "Cehennem ateşinden sakının." Bakara Sûresi, 2:24.] cümlesi ile tehdid ettikten sonra, ⟦A2: نار⟧ [Meali: Ateş.] kelimesinin bu cümle ile vasıflandırılmasıyla da o tehdidi te'kid ve teşdid etmiştir. Zira odunu insanlar ile taşlar olan bir ateşin heybeti, dehşeti ve havfı daha şediddir. Ve keza bu cümle ile sanemlere ibadet yapanları zecr ü men'etmeye işaret yapılmıştır. Şöyle ki: "Ey insanlar! Allah'ın emirlerine imtisal etmeyip, bilhâssa taşlara ve camid şeylere ibadet yaparsanız, muhakkak biliniz ki, tapanlar ile taptıkları şeyleri yiyip yutacak bir ateşe gireceksiniz."
+
+@@ 1007
+⟦A1: اُعِدَّتْ لِلْكَافِر۪ينَ⟧
+
+@@ 1008
+: Bu cümle, ⟦A1: فَاتَّقُوا⟧ [Meali: "Sakının." Bakara Sûresi, 2:24.] ile ⟦A2: اِنْ لَمْ تَفْعَلُوا⟧ [Meali: "Bunu yapamazsanız..." Bakara Sûresi, 2:24.] cümleleri arasındaki lüzumu izah eder ve kararlaştırır. Yani şu ateş azabı, Kur'ana imtisal etmeyen kâfirlere hazırlanmıştır. Hem bu ateş, tufan vesair musibetler gibi iyi-kötü bütün insanlara şamil musibetlerden değildir. Ancak bu musibeti celbeden, küfürdür. Bu beladan kurtuluş çaresi, ancak Kur'an-ı Kerim'e imtisaldir.
+
+@@ 1009
+Mazi sîgasıyla zikredilen ⟦A1: اُعِدَّتْ⟧ [Meali: Hazırlandı.] kelimesi, Cehennem'in el-ân mahluk ve mevcud olup, Ehl-i İtizal'in bilâhere vücuda geleceğine zehabları gibi olmadığına işarettir.
+
+@@ 1010
+Ey arkadaş! Ateş unsuru, kâinatın bütün kısımlarını istila etmiş pek büyük bir unsurdur. Bir damar gibi kâinatın yaratılışından başlayarak her tarafa dal-budak salıp gelen şu şecere-i nâriyeye nazar-ı hikmetle dikkat edilirse, bu şecerenin başında yani sonunda büyük bir meyvenin bulunduğu anlaşılır. Evet toprağın içinde büyük ve uzun bir damarı gören adam, o damarın başında kavun gibi bir meyvenin bulunduğunu zannetmesi gibi, âlemin her tarafında damarları bulunan şu şecere-i nâriyenin de Cehennem gibi bir meyvesinin bulunduğuna bilhads yani sür'at-i intikal ile hükmedebilir.
+
+@@ 1011
+S- Cehennem şimdi mevcud olduğu takdirde, yeri nerededir?
+
+@@ 1012
+C- Biz Ehl-i Sünnet ve-l Cemaat el-ân Cehennem'in vücuduna itikad ediyoruz, amma yerini tayin edemiyoruz.
+
+@@ 1013
+S- Bazı hadîslerin zahirine göre, Cehennem taht-el Arz'dır; yani yerin altındadır. Ve keza bir hadîse nazaran, Cehennem ateşinin dünya ateşinden iki yüz derece fazla harareti vardır. Bu noktaların izahı?
+
+@@ 1014
+C- Kürenin tahtı, merkezinden ibarettir. Buna binaen Arz'ın tahtı, merkezidir. Nazariyat-ı hikemiyece sabit olduğu vecihle, Arz'ın merkezinde, harareti iki yüz bin dereceye baliğ bir ateş vardır. Çünki her otuzüç zira' derinliğinde, tahminen bir derece hararet artar. Buna binaen merkeze kadar ikiyüz bin dereceli bir hararet meydana gelir. İşte bu nazariyeye, mezkûr hadîsin meali mutabık gelir. Buna binaen Küre-i Arz'ın merkezinde bulunan ikiyüz bin derece hararetli bir ateş, Cehennem'e bir çekirdek hükmünde olup, kıyamette kabuğu hükmünde bulunan tabaka-i türabiyeyi çatlatıp, bütün dehşetiyle çıkar, tevessü etmeye başlar ve tam techizatıyla Cehennem meydana gelir, denilebilir. Ve keza bir hadîse nazaran, "zemherir" namında, bürudet ile yakan bir ateş vardır. Bu hadîs de, o nazariyeye mutabıktır. Zira merkez-i Arz'dan sathına kadar derece derece artan veya tenakus eden ateş, zemherir de dâhil olmak üzere ateşin bütün mertebelerine şamildir. Hikmet-i tabiiyede takarrur ettiği gibi, ateş bazan öyle bir dereceye gelir ki, yakınında bulunan şeylerden hararetleri tamamen celb ve cezb etmekle, onları bürudet ile yakar ve suyu incimad ettirir.
+
+@@ 1015
+S- Mezkûr hadîse göre; Cehennem Arz'ın merkezindedir. Halbuki Arz, Cehennem'e nisbeten bir yumurta kadardır. O kocaman Cehennem, Arz'ın karnında nasıl yerleşir?
+
+@@ 1016
+C- Evet âlem-i mülk yani âlem-i şehadet, yani bu görmekte olduğumuz âleme göre, Cehennem Arz'ın içindedir diye, Cehennem'i küçük gösteriyoruz. Amma âlem-i âhirete nazaran, Cehennem öyle azamet ⟦P129⟧ peyda eder ki, binlerce Arzları içine alır, doymaz. Bu âlem-i şehadet, bir perde gibi onun tevessüüne mani olmuştur. Binaenaleyh Arz'ın içindeki Cehennem'den maksad, Cehennem'in kalbi ve Cehennem'in çekirdeğidir. Ve keza Cehennem'in Arz'ın altında bulunması, Arz'ın karnında veya Arz ile muttasıl, yapışık olmasını istilzam etmez. Zira şems, kamer, yıldız, Arz gibi küreler, hep şecere-i hilkatin meyveleridir. Malûmdur ki, meyvenin altı, bütün dalların aralarına şümulü vardır. Binaenaleyh Allah'ın mülkü pek geniştir. Şecere-i hilkatin dalları da, her tarafa uzanıp gitmiştir; Cehennem nereye giderse yeri vardır. Ve keza bir hadîse göre Cehennem matvîdir, yani bükülmüştür, yani tam açık değildir. Demek Cehennem'in bir yumurta gibi Arz'ın merkezinde mevcud ve bilâhere tezahür edeceği mümkinattandır.
+
+== 1017 (tekrar; ÇEVRİLMEYECEK) İhtar:
+   → 注意
+
+@@ 1018
+Cehennem'in şimdi mevcud olmadığına Mu'tezileleri sevkeden bu hadîs olsa gerektir.
+
+@@ 1019
+Arkadaş! Bu âyetin cümlelerini yoklayalım, bakalım; o zarflar nasıl sadeflerdir, içlerinde ne gibi cevherler vardır:
+
+@@ 1020
+Evet ⟦A1: وَاِنْ كُنْتُمْ ف۪ى رَيْبٍ مِمَّا نَزَّلْنَا عَلٰى عَبْدِنَا⟧ cümlesinin başındaki ⟦A2: و⟧ [Meali: Vakitlerde.] harf-i atftır. Malûm ya, birşeyin diğer birşeye atfı, aralarında bir münasebetin bulunmasına mütevakkıftır. Halbuki ⟦A3: اِنْ كُنْتُمْ ف۪ى رَيْبٍ⟧ [Meali: "Herhangi bir şüpheniz var ise." Bakara Sûresi, 2:23.] ile ⟦A4: يَٓا اَيُّهَا النَّاسُ اعْبُدُوا⟧ [Meali: "Ey insanlar! Rabbinize ibadet ediniz." Bakara Sûresi, 2:21.] cümleleri arasında münasebet görünmüyor. Bunların aralarındaki münasebet, ancak iki sual ve cevabın takdiriyle tezahür eder. Şöyle ki:
+
+@@ 1021
+Evvelki âyette ibadete emredildiğinde, "İbadet nasıldır?" diye vârid olan suale cevaben: "Kur'anın talim ettiği gibi" denildi. "Kur'an Allah'ın kelâmı mıdır?" diye edilen ikinci suale cevaben ⟦A1: وَاِنْ كُنْتُمْ ف۪ى رَيْبٍ⟧ [Meali: "Bir şüpheniz var ise." Bakara Sûresi, 2:23] ilââhir, denildi. İşte her iki cümle arasında bu suretle münasebet tezahür eder ve harf-i atfın da muktezası yerine gelir.
+
+@@ 1022
+S- ⟦A1: اِنْ⟧ [Meali: (*) اِنْ şayet مَسَّتْ hafifçe; نَفْحَةٌ küçük bir esinti, bir üfürük; مِنْ ...dan عَذَابٌ az bir azap; رَبِّكَ Rabbin.] şekk ve tereddüdü ifade eder.
+
+@@ 1023
+⟦A1: اِذَا⟧ [Meali: Zaman.] ise, cezm ve kat'iyyete delalet eder. Onların şekk ve raybları, Kur'an hakkında kat'îdir.
+
+@@ 1024
+Binaenaleyh makamın iktizası hilafına ⟦A1: اِنْ⟧ [Meali: (*) اِنْ şayet مَسَّتْ hafifçe; نَفْحَةٌ küçük bir esinti, bir üfürük; مِنْ ...dan عَذَابٌ az bir azap; رَبِّكَ Rabbin.] kelimesinin ⟦A2: اِذَا⟧ [Meali: Zaman.] kelimesine tercihan zikrinde ne gibi bir işaret vardır?
+
+@@ 1025
+C- Evet onların şekk ve rayblarını izale edecek esbabın zuhurundan dolayı, o gibi şübhelerin vücuduna kat'iyyetle hükmedilemiyeceğine, ancak o şeklerin vücuduna yine şekk ve şübhe ile hükmedilebileceğine işarettir.
+
+== 1026 (tekrar; ÇEVRİLMEYECEK) İhtar:
+   → 注意
+
+@@ 1027
+⟦A1: اِنْ⟧ [Meali: (*) اِنْ şayet مَسَّتْ hafifçe; نَفْحَةٌ küçük bir esinti, bir üfürük; مِنْ ...dan عَذَابٌ az bir azap; رَبِّكَ Rabbin.] kelimesinin ifade ettiği şekk ve tereddüd, üslûbun iktizasına göredir. Hâşâ mütekellime ait değildir.
+
+@@ 1028
+⟦A1: اِنْ كُنْتُمْ ف۪ى رَيْبٍ⟧ [Meali: "Herhangi bir şüpheniz var ise." Bakara Sûresi, 2:23.] ile ⟦A2: اِنِ ارْتَبْتُمْ⟧ [Meali: Şüpheye düştüyseniz.] cümleleri bir manayı ifade ettikleri ve ikinci cümle, birinci cümleden kısa olması üslûba daha uygun olduğu halde, birinci cümlenin ikinci cümleye tercihan zikri, onların rayblarının menşei; hasta tabiatlarıyla, kötü vücudları olduğuna işarettir.
+
+@@ 1029
+S- Onlar rayblara zarf ve mahal oldukları halde, onları mazruf, raybı onlara zarf göstermek neye binaendir?
+
+@@ 1030
+C- Evet kalblerindeki raybın zulmeti bütün bedenlerine, kalıblarına intişar ve istila etmiş olduğundan, kendilerinin rayb içinde bulundukları sanılmakta olduğuna işarettir.
+
+@@ 1031
+Nekre olarak ⟦A1: رَيْبٍ⟧ [Meali: Şüphe.] kelimesinin zikri, tamim içindir. Yani hangi raybınız varsa, cevab birdir; herbir raybınıza karşı mahsus bir cevab lâzım değildir. Hangi çareye başvurursanız, alacağınız cevab Kur'anın i'cazıdır. Evet bir çeşme başında su içip tatlılığını anlayan bir adam, bütün o çeşmeden teşa'ub eden arkları tecrübe etmeye hakkı yoktur; zira menbaı birdir. Kezalik bir surenin muarazasından âciz kalan adamın, bütün Kur'anı tecrübeye hakkı yoktur. Çünki kâtib birdir.
+
+@@ 1032
+⟦A1: مِمَّا⟧ daki ⟦A2: مِنْ⟧ [Meali: …den] beyanı ifade ettiğinden, ⟦A3: ف۪ى شَيْءٍ⟧ [Meali: Bir şeyle ilgili.] kelimesinin takdirini ister. Takdir-i kelâm, ⟦A4: وَاِنْ كُنْتُمْ ف۪ى رَيْبٍ ف۪ى شَيْءٍ مِمَّا نَزَّلْنَا⟧ [Meali: "Eğer indirdiklerimizden herhangibir şüphe duyuyorsanız.." Bakara Sûresi, 2:23.] olsa gerektir.
+
+@@ 1033
+⟦A1: نَزَّلْنَا⟧ [Meali: İndirdik.] tabirinden anlaşılır ki; onların şübhelerinin menşei nüzul sıfatı ⟦P131⟧ olup, kat'î cevabları da, isbat-ı nüzuldür.
+
+@@ 1034
+Tedricen yani âyet âyet, sure sure, hâdiselere göre nüzulü ifade eden tef'il bâbından ⟦A1: نَزَّلْنَا⟧ [Meali: İndirdik.] kelimesinin, def'aten nüzule delalet eden if'al bâbından ⟦A2: اَنْزَلْنَا⟧ [Meali: Bir defada indirdik.] kelimesine tercihan zikredilmesi; onların davalarında "Ne için Kur'an def'aten nâzil olmamıştır?" diye delil getirdiklerine işarettir.
+
+@@ 1035
+⟦A1: عَبْدِنَا⟧ [Meali: Kulumuza.]
+
+@@ 1036
+: Abd lafzının nebi veya Muhammed (A.S.M.) lafızlarına cihet-i tercihi; abd tabiri, Peygamber Aleyhissalâtü Vesselâm'ın azametine ve ibadetin ulüvv-ü derecesine işaret olduğu gibi, ⟦A1: اُعْبُدُوا⟧ [Meali: İbadet ediniz] emrini te'kiddir ve Resul-i Ekrem hakkında vârid olan vehimleri def'etmektir ki, o zât bütün insanlardan ziyade ibadet yapmış ve Kur'anı okumuştur.
+
+@@ 1037
+⟦A1: فَاْتُوا⟧
+
+@@ 1038
+: Bu emir, taciz içindir. Yani emirden maksad, muhatabdan birşey taleb değildir. Ancak başlarına vurmakla muarazaya, tecrübeye davet etmektir ki, aczleri meydana çıksın.
+
+@@ 1039
+⟦A1: بِسُورَةٍ⟧ [Meali: Bir sûre ile.] ilââhir... Bu tabirden anlaşılır ki; onların ilzamları, acizleri son hadde baliğ olmuştur. Zira dokuz dereceye baliğ olan tahaddinin, yani muarazaya davet etmenin tabirleri, tabakaları vardır.
+
+@@ 1040
+1- Yüksek nazmıyla, ihbarat-ı gaybiyesiyle, ihtiva ettiği ulûmu ve âlî hakaikıyla beraber tam bir Kur'anın mislini, ümmi bir şahıstan getiriniz.
+
+@@ 1041
+2- Eğer böylece mislini getirmek tâkatinizin fevkinde ise, belig bir nazımla uydurma şeylerden olsun, getiriniz.
+
+@@ 1042
+3- Eğer buna da kudretiniz olmazsa, on sure kadar bir mislini yapınız.
+
+@@ 1043
+4- Bu da mümkün olmadı ise, uzun bir surenin mislini yapınız.
+
+@@ 1044
+5- Eğer bu da size kolay değilse, kısa bir surenin misli olsun.
+
+@@ 1045
+6- Eğer ümmi bir şahıstan imkân bulamadı iseniz, âlim ve kâtib bir adamdan olsun.
+
+@@ 1046
+7- Bu da olmadığı takdirde, birbirinize yardım etmek suretiyle yapınız.
+
+@@ 1047
+8- Buna da imkân bulunamadığı takdirde, bütün ins ve cinlerden yardım isteyiniz ve bütün efkârın neticelerinden istimdad ediniz. Neticeleri, tamamen yanınızda bulunan kütüb-ü Arabiyede mevcuddur. Bütün kütüb-ü Arabiye ile Kur'an arasında bir mukayese yapılırsa, Kur'an mukayeseye gelmez. Çünki hiçbirine benzemiyor. Öyle ise Kur'an ya hepsinden aşağıdır veya hepsinden yukarıdır. Birinci ihtimal bâtıl ve muhaldir. Öyle ise hepsinden yukarı, fevk-al küll bir kitabdır. Onüç asırdan beri misli vücuda gelmemiştir, bundan sonra da vücuda gelemeyecektir vesselâm.
+
+@@ 1048
+9- "Bizim şahidlerimiz yoktur. Eğer muarazaya girişsek, bizi destekleyecek kimse yoktur." diye gösterdikleri o bahaneyi de def'etmek için, "Şühedanıza da müsaade edilmiştir. Onları da çağırın, size yardım etsinler."
+
+@@ 1049
+İşte bu tabakalara dikkat edilirse, muarazanın şu mertebelerine işareten, Kur'an-ı Kerim'in yaptığı îcaz ile gösterdiği i'caza bir şua görünür.
+
+@@ 1050
+Arkadaş! Kur'an-ı Kerim'den en kısa bir sureye muaraza etmekten beşerin aczi, mezkûr izahat ile sabit oldu. Amma i'cazın limmiyet ciheti kaldı. Yani beşerin aczini intac eden illet ve sebeb nedir? Evet Kur'an ile muaraza ve mübarezeye çıkan insanların kuvveti Cenab-ı Hak tarafından körleştirilerek, muarazayı yapabilecek kabiliyetten sukut ettirilmiştir. Fakat Abdülkahir-i Cürcanî, Zemahşerî, Sekkakî gibi belâgat imamlarınca beşerin kuvveti Kur'anın yüksek üslûb ve nazmına yetişemediğinden, aczi tezahür etmiştir. Bir de Sekkakî demiştir ki: "İ'caz zevkîdir, tarif ve tabir edilemez.
+
+@@ 1051
+⟦A1: مَنْ لَمْ يَذُقْ لَمْ يَدْرِ⟧
+
+@@ 1052
+Yani fikri ile i'cazı zevketmeyen, tarif ile vâkıf olamaz.. bal gibidir." Lâkin Abdülkahir'in iltizam ettiği veche göre, i'cazı tarif ve tabir etmek mümkündür. Biz de bu vechi kabul ediyoruz.
+
+@@ 1053
+S- "Taife", "necm" "nevbet" kelimeleri, "sure" kelimesinin vazifesini îfa edebilirler. "Sure" kelimesinin onlara tercihan zikrinde ne vardır?
+
+@@ 1054
+C- Onları şübhelerinin menşei ile ilzam ve boğmaktır. Şöyle ki:
+
+@@ 1055
+Onları şübheye düşürten, güya Kur'anın def'aten nâzil olmamasıdır. Demek Kur'an def'aten nâzil olmuş olsaydı, Allah'ın kelâmı olduğunda şübheleri olmazdı. Lâkin parça parça nâzil olduğundan, şübhelerine ⟦P133⟧ bâis olmuştur ki; "Bu beşerin kelâmıdır, parça parça yapılışı kolaydır, biz de yapabiliriz." diye şübheye düştüler. Kur'an-ı Kerim de onların kolay zannettikleri yolu, ⟦A1: بِسُورَةٍ⟧ [Meali: Bir sûre ile.] tabiriyle ihtar ve "Haydi mislini getiriniz de, sizin kolay zannettiğiniz parça parça şeklinde olsun" diye, onları kolay addettikleri yolda boğmuştur. Ve keza Zemahşerî'nin beyanı vechiyle, Kur'an-ı Kerim'in surelere taksim edilmiş bir şekilde nâzil olmasında çok faideler vardır. Evet çok garib letaifi hâvi olduğu için, şu üslûb-u garib ihtiyar edilmiştir.
+
+@@ 1056
+⟦A1: مِنْ مِثْلِه۪⟧ deki zamir ya Kur'ana raci'dir, yani "Kur'anın mislini getiriniz" veya Hazret-i Muhammed'e (A.M.) aittir. Yani bir sureyi o zâtın (A.M.) misli olan ümmi bir şahıstan getiriniz. Lâkin birinci ihtimale göre ibarenin hakkı ⟦A2: مِثْلِ سُورَةٍ مِنْهُ⟧ [Meali: Ondan bir sûrenin benzerini.] iken, iktizanın hilafına ⟦A3: بِسُورَةٍ مِنْ مِثْلِه۪⟧ [Meali: Onun benzerinden bir sûre ile.] denilmiştir. Bunun esbabı: Çünki birinci ihtimalde, ikinci ihtimalin de mülahazası ve riayeti lâzımdır. Zira yalnız Kur'anın mislini getirmekle mes'ele bitmiş olmuyor. Ancak ümmi bir şahıstan getirilmesi lâzımdır ve muarazanın tamamiyetine şarttır. İşte bunun için hem ⟦A4: مِنْ مِثْلِه۪⟧ deki zamirin Kur'ana raci' olması lâzımdır, hem ibarenin tebdili lâzımdır ki, her iki ihtimal mer'î olsun. Ve keza muarazanın tamamiyeti, yalnız bir surenin mislini getirmekle olmuyor. Ancak Kur'anın tamamına misil olacak bir mecmu'dan, bir kitabdan alınan bir surenin mislini getirmek şart olduğuna işarettir. Ve keza nüzulde Kur'anın emsali olan kütüb-ü semaviyeye zihinleri çevirir ki, aralarında yapılacak müvazene ile Kur'anın ulviyeti anlaşılsın.
+
+@@ 1057
+⟦A1: وَادْعُوا⟧
+
+@@ 1058
+Bu tabirin "istiane" veya "istimdad" kelimelerine cihet-i tercihi, "davet" kelimesinin kullanış yerlerinden anlaşıldığı vechile; onları belalardan, zahmetlerden kurtarıp yardım edenler hazır bulunup, yalnız çağırmaları lâzımdır, fazla bir zahmete ihtiyaç olmadığına işarettir. "İstiane ve istimdad" kelimeleri ise yardımcıların hazır bulunduklarına delalet etmezler.
+
+@@ 1059
+⟦A1: شُهَدَٓاءَ⟧ [Meali: Şahitler (yardımcılar).]
+
+@@ 1060
+Bu tabir, üç manaya tatbik edilebilir:
+
+== 1061 (tekrar; ÇEVRİLMEYECEK) Birincisi:
+   → 第一は、
+
+@@ 1062
+Büyük ediblerdir. Bu manaya göre, onların muaraza manasında "Bizim kuvvetimiz muarazaya kâfi değilse de, büyük edib ve hocalarımızın muarazaya kudretleri vardır" diye söyledikleri yalanı da, Kur'an-ı Kerim ⟦A1: وَادْعُوا⟧ emriyle kesip atmıştır.
+
+== 1063 (tekrar; ÇEVRİLMEYECEK) İkincisi:
+   → 第二は、
+
+@@ 1064
+Muarazayı destekleyip şehadet edenlerdir. Bu ihtimale nazaran, onların "Biz muarazaya girişsek bizi destekleyen, şehadet eden yoktur" diye gösterdikleri bahaneyi de Kur'an-ı Kerim, müsaade vermek suretiyle "Haydi şahidlerinizi de çağırınız, sizi takviye etsinler" diye o bahaneyi de yalana çıkartmıştır.
+
+== 1065 (tekrar; ÇEVRİLMEYECEK) Üçüncüsü:
+   → 第三は、
+
+@@ 1066
+Âlihe manasınadır. Bu manaya nazaran, sanki Kur'an-ı Kerim onlara karşı "Yahu bu kadar taptığınız ilahlarınız varken, böyle dar ve sıkıntılı bir vaktinizde ne için onlardan yardım istemiyorsunuz? Onları çağırınız ki, bu muaraza belasından sizi kurtarsınlar." diye bu cümle ile onlara tehekküm etmiş, yüzlerine gülmüştür.
+
+@@ 1067
+⟦A1: شُهَدَٓاءَكُمْ⟧
+
+@@ 1068
+: İhtisası ifade eden şu izafe, ⟦A1: شُهَدَٓاءَ⟧ [Meali: Şahitler (yardımcılar).] kelimesinin her üç manasına da bakar. Şöyle ki:
+
+@@ 1069
+1- Madem ki büyük edib ve hocalarınız vardır, tabiî aranızda irtibat, hürmet ve muhabbet vardır ve yanınızda hazır olup, gaib de değillerdir. Eğer onların bu dehşetli muarazaya kudretleri olsaydı, herhalde yardım edeceklerdi. Demek onlar da sizler gibi âcizdirler, kusurlarına bakmayınız.
+
+@@ 1070
+2- Muarazada sizleri destekleyecek, şehadet edecek her kim olursa olsun kabul ederiz, çağırınız. Amma onlar böyle bedih-ül butlan bir davada yalan şehadete cesaret edemezler.
+
+@@ 1071
+3- Mabud ittihaz ettiğiniz âliheleriniz nasıl size yardım etmiyorlar? Onları da çağırınız bakalım. Fakat onlarda can yok, şuurları da olmadığı gibi, hiçbir şeye de kadir değillerdir. Onları da mazur görünüz.
+
+@@ 1072
+⟦A1: مِنْ دُونِ اللّٰهِ⟧ [Meali: "Onlar hahamlarını ve papazlarını kendilerine Allahtan başka rab edindiler." Tevbe Sûresi, 9:31.]
+
+@@ 1073
+Yani: Allah'tan maada. Bu kayıd, şühedanın birinci manasına göre tamimi ifade eder. Yani: "Allah'tan maada, dünyada ne ⟦P135⟧ kadar erbab-ı fesahat varsa çağırınız." Şühedanın ikinci manasına nazaran, aczlerine işarettir. Çünki bir mes'elede âciz ve mağlub olan, yemin eder, şahidleri gösterir. Bu, âcizler için bir usûldür. Şühedanın üçüncü manasına göre, onların Resul-ü Ekrem ile muarazaları, âdeta şirk ile tevhid veya cemadat ile Hâlık-ı Arz ve Semavat arasında bir muaraza olduğuna işarettir.
+
+@@ 1074
+⟦A1: اِنْ كُنْتُمْ صَادِق۪ينَ⟧ [Meali: "Eğer iddianızda sadıksanız." Bakara Sûresi, 2:23.]
+
+@@ 1075
+: Bu cümle, "Biz istersek Kur'anın mislini yaparız" diye evvelce sarfettikleri sözlerine işarettir. Ve keza onların yalancı olduklarına bir ta'rizdir. Yani: Sıdk erbabı değilsiniz, ancak safsatacı adamlarsınız. Evet siz hakkı taleb ederken rayb, şübhe kuyusuna düşmediniz; ancak rayb, şekk ve şübhelere koşarken içine düşmüş kafasız adamlarsınız.
+
+== 1076 (tekrar; ÇEVRİLMEYECEK) İhtar:
+   → 注意
+
+@@ 1077
+⟦A1: اِنْ كُنْتُمْ صَادِق۪ينَ⟧ [Meali: "Eğer iddianızda sadıksanız." Bakara Sûresi, 2:23.] cümlesinin ceza-üş şartı, mâkablinin hülâsasıdır. Takdir-i kelâm:
+
+@@ 1078
+⟦A1: اِنْ كُنْتُمْ صَادِق۪ينَ تَفْعَلُوا⟧
+
+@@ 1079
+Yani: "Sözünüzde sadık olsaydınız, yapacaktınız."
+
+== 1080 (sonra çevrilecek, ATLA) فَاِنْ لَمْ تَفْعَلُوا وَلَنْ تَفْعَلُوا فَاتَّقُوا النَّارَ …
+
+== 1081 (tekrar; ÇEVRİLMEYECEK) Arkadaş!
+
+@@ 1082
+⟦A1: اِنْ كُنْتُمْ صَادِق۪ينَ تَفْعَلُوا⟧ cümlesi, onların aleyhine bir kıyas-ı istisnaîyi tazammun etmiştir. O kıyasın suret-i teşekkülü: "Eğer sadık olsaydınız yapacaktınız; lâkin yapamadınız, öyle ise sadık değilsiniz." Fakat Kur'an-ı Kerim, mukaddeme-i istisnaiye yerinde, yani "Lâkin yapamadığınız"a bedel, ⟦A2: فَاِنْ لَمْ تَفْعَلُوا⟧ [Meali: "Bunu yapamazsanız ki..." Bakara Sûresi, 2:24.] ilââhir cümlesini, şekki ifade eden ⟦A3: اِنْ⟧ [Meali: (*) اِنْ şayet مَسَّتْ hafifçe; نَفْحَةٌ küçük bir esinti, bir üfürük; مِنْ ...dan عَذَابٌ az bir azap; رَبِّكَ Rabbin.] ile söylemiştir. Bunun esbabı ise, onların "yapacağız" diye ettikleri zannı bir derece okşamak içindir. Ve keza o kıyasın neticesi olan "sadık değilsiniz" yerine de, o neticenin üçüncü derecede lâzımının illeti olan ⟦A4: فَاتَّقُوا النَّارَ⟧ [Meali: "Cehennem ateşinden sakının." Bakara Sûresi, 2:24.] söylemiştir. Takdir-i kelâm: "Eğer sadık olsaydınız yapacaktınız, lâkin yapamadınız. Öyle ise ⟦P136⟧ sadık değilsiniz. Öyle ise hasmınız olan Resul-ü Ekrem sadıktır. Öyle ise Kur'an, mu'cizdir. Öyle ise iman ve tasdikiniz lâzımdır ki, ateşe düşmeyesiniz."
+
+@@ 1083
+⟦A1: فَاتَّقُوا النَّارَ⟧ [Meali: "Cehennem ateşinden sakının." Bakara Sûresi, 2:24.]
+
+@@ 1084
+Bu emr-i İlahî, onlara yapılan tehdidleri dehşetlendiriyor.
+
+@@ 1085
+⟦A1: اِنْ لَمْ تَفْعَلُوا⟧ [Meali: "Bunu yapamazsanız..." Bakara Sûresi, 2:24.] cümlesindeki ⟦A2: تَفْعَلُوا⟧ [Meali: Yaparsınız.] kelimesi, fiil-i muzaridir. Bu fiil zaman-ı hal ile istikbal arasında müşterektir. Huruf-u şartiyeden olan ⟦A3: اِنْ⟧ [Meali: (*) اِنْ şayet مَسَّتْ hafifçe; نَفْحَةٌ küçük bir esinti, bir üfürük; مِنْ ...dan عَذَابٌ az bir azap; رَبِّكَ Rabbin.] zaman-ı halden istikbal dağlarına atıyor. Huruf-u câzimeden olan ⟦A4: لَمْ⟧ [Meali: (Olumsuzluk edatı) "Değildir."] istikbalden mazi derelerine fırlatıyor. Zavallı ⟦A5: تَفْعَلُوا⟧ [Meali: Yaparsınız.] her iki edatın ellerinde top gibi oyuncak olmuştur. Bu edatların bu vaziyetleri zihinleri hem maziye, hem istikbale gönderiyor ki; maziyi süslendiren belig hitabeleri, altun ile yazılan muallakatları, Kur'anın yakınına bile gelemediklerini görsünler. O sahifeyi gördükten sonra, istikbal sahifesini de ona kıyas etsinler.
+
+@@ 1086
+⟦A1: تَفْعَلُوا⟧ [Meali: Yaparsınız.] nun ⟦A2: تَاْتُوا⟧ kelimesine tercihinde, iki nükte vardır:
+
+@@ 1087
+Birisi: Kur'anın i'cazı, onların aczindendir. Aczleri ise, eserden olmayıp fiilden olduğuna işarettir. Yani aczlerinin menşei; Kur'anın misli değildir, o misli yapmaktandır.
+
+@@ 1088
+İkincisi ise: İlm-i Sarf'ta ⟦A1: ف ع ل⟧ bütün fiillerin terazisi olduğu gibi; üslûblarda da uzun hikâyeleri, işleri, vakıaları, kıssaları bir lafız ile ifade eden bir fezlekedir. Sanki kinaye kabîlinden cümleleri tabir eden bir zamirdir.
+
+@@ 1089
+⟦A1: وَلَنْ تَفْعَلُوا⟧ [Meali: "Allah seni insanlardan korur." Mâide Sûresi, 5:67.] daki ⟦A2: لَنْ⟧ huruf-u nâsibeden olup, dâhil olduğu fiili istikbale nakleder, müekked veya müebbed olarak istikbalde nefyeder. Demek bu cümlenin kaili, pek büyük bir itminan ve ciddiyet ile, şekk ve şübhe etmeyerek bu hükmü vermiştir. Bundan anlaşılır ki, o zâtın işlerinde hile yoktur.
+
+@@ 1090
+S-
+
+@@ 1091
+⟦A1: فَاتَّقُوا⟧ [Meali: "Sakının." Bakara Sûresi, 2:24.]
+
+@@ 1092
+İttika ile tecennüb, ikisi de bir manayı ifade ederler. İttikanın tecennübe cihet-i tercihi nedir?
+
+@@ 1093
+C- Evet ittika, imana tâbidir. Yani ittika, iman olduktan sonra husule gelir. Tecennübde bu tebaiyet yoktur. Binaenaleyh ittika kelimesi imanı andırır ve ittika lafzıyla, imana îma ve işaret edilebilir. Fakat tecennüb kelimesi bu işi göremez. Bunun içindir ki, ⟦A1: اِنْ لَمْ تَفْعَلُوا⟧ [Meali: "Bunu yapamazsanız..." Bakara Sûresi, 2:24.] nun hakikî cezası olan ⟦A2: اٰمَنُوا⟧ [Meali: İman edin.] nun yerinde ⟦A3: تَجَنَّبُوا⟧ [Meali: Çekinin, kaçının.] ya tercihan ⟦A4: فَاتَّقُوا⟧ [Meali: "Sakının." Bakara Sûresi, 2:24.] ihtiyar ve ikame edilmiştir.
+
+@@ 1094
+⟦A1: النَّارَ⟧
+
+@@ 1095
+: Nârın ⟦A1: ال⟧ ile tarifi, nârın ma'hudiyet ve malûmiyetine işarettir. Çünki enbiya-i izamdan işitilmek suretiyle, zihinlerde malûmiyeti takarrur etmiştir.
+
+@@ 1096
+S- ⟦A1: اَلَّت۪ى⟧ esma-i mevsuledendir. "Sıla" dâhil olduğu cümlenin evvelce malûm olduğunu iktiza eder. Halbuki sılası olan ⟦A2: وَقُودُهَا النَّاسُ وَالْحِجَارَةُ⟧ [Meali: "Yakıtı insanlar ve taşlar olan Cehennem ateşi." Bakara Sûresi, 2:24.] evvelce muhatablara malûm değilmiş?
+
+@@ 1097
+C- ⟦A1: نَارًا وَقُودُهَا النَّاسُ وَالْحِجَارَةُ⟧ [Meali: "Yakıtı insanlar ve taşlar olan ateş..." Tahrîm Sûresi, 66:6.] âyeti bu âyetten evvel nâzil olduğuna nazaran muhatablar ondan kesb-i malûmat ettiklerine binaen, burada ⟦A2: النَّارَ⟧ ile ⟦A3: اَلَّت۪ى⟧ arasında tavsif muamelesi yapılmıştır.
+
+@@ 1098
+⟦A1: وَقُودُهَا النَّاسُ وَالْحِجَارَةُ⟧ [Meali: "Yakıtı insanlar ve taşlar olan Cehennem ateşi." Bakara Sûresi, 2:24.]
+
+@@ 1099
+: Bu kayıdlardan maksad, tehdiddir. Tehdidlerin te'kid ve teşdid edildiğine binaen, burada ⟦A1: النَّاس⟧ kelimesiyle te'kid edilmiştir;
+
+@@ 1100
+⟦A1: حِجَارَة⟧ [Meali: Taşlar.] lafzıyla da teşdid ve tevbih edilmiştir. Şöyle ki: "Menfaat, necat ümidiyle taştan mamul mabud ittihaz ettiğiniz ⟦P138⟧ sanemler, size tazib âleti, yani sizi yandırıp yakan ateşe odun olmuşlardır. Zavallılar! Ne için bunu düşünmüyorsunuz?"
+
+== 1101 (tekrar; ÇEVRİLMEYECEK) S-
+
+== 1102 (tekrar; ÇEVRİLMEYECEK) اُعِدَّتْ لِلْكَافِر۪ينَ
+
+@@ 1103
+Cümlede makamın iktizası hilafına ⟦A1: لَكُمْ⟧ [Meali: Size, sizin için.] yerine ⟦A2: لِلْكَافِر۪ينَ⟧ [Meali: Kâfirler için.] denilmesi neye binaendir?
+
+@@ 1104
+C- Evet Kur'an-ı Kerim'in takib etti⟦A1: ۛ⟧i usûl, alelekser âyetlerin sonunda küll kaideleri, fezlekeleri söyledi⟦A2: ۛ⟧ine göre, Kur'an-ı Kerim onların Cehennemlik olduklarını isbat eden delilin ikinci mukaddemesine işaret etmek üzere, ism-i zahiri zamir yerine, yani ⟦A3: لِلْكَافِر۪ينَ⟧ [Meali: Kâfirler için.] cümlesini ⟦A4: لَكُمْ⟧ [Meali: Size, sizin için.] yerine ikame ile tamim yapmıştır. Takdir-i kelâm:
+
+@@ 1105
+⟦A1: اُعِدَّتْ لَكُمْ لِاَنَّكُمْ مِنَ الْكَافِر۪ينَ وَالنَّارُ اُعِدَّتْ لِلْكَافِر۪ينَ⟧
+
+@@ 1106
+Yani: "Siz Cehennemliksiniz, zira kâfirlerdensiniz. Cehennem de kâfirler içindir."
+
+== 1107 (tekrar; ÇEVRİLMEYECEK) وَبَشِّرِ الَّذ۪ينَ اٰمَنُوا وَعَمِلُوا الصَّالِحَاتِ اَنَّ لَهُمْ جَنَّاتٍ تَجْر۪ى مِنْ تَحْتِهَا الْاَنْهَارُ كُلَّمَا رُزِقُوا مِنْهَا مِنْ ثَمَرَةٍ رِزْقًا …
+   → وَبَشِّرِ الَّذِينَ اٰمَنُوا وَعَمِلُوا الصَّالِحَاتِ اَنَّ لَهُمْ جَنَّاتٍ تَجْر۪ى مِنْ تَحْتِهَا الْاَنْهَارُ كُلَّمَا…
+
+@@ 1108
+Yani: "İman eden ve iyi işler işleyen mü'minlere beşaret ver ki, altında nehirler akan Cennetler onlarındır. O Cennetlerden bir meyve yedikleri zaman; bu, bundan evvel yediğimiz meyvedir derler. Birbirine benzer bir surette rızıkları getirilip verilir. Ve o Cennetlerde onlar için temiz kadınlar vardır. Ve onlar o Cennetlerde de daimî bir şekilde kalacaklardır."
+
+@@ 1109
+Arkadaş! Bu âyetin evvelâ mâkabliyle olan irtibatından bahsedeceğiz. Şöyle ki:
+
+@@ 1110
+Bu âyetin geçen âyetler ile mütefavit çok irtibatları vardır. Yani mezkûr cümlelere doğru bu âyetten uzanıp giden muhtelif hatlar vardır. Bakınız, Kur'an-ı Kerim'in bu âyetle işaret ettiği netice, imanla amel-i sâlihin semeresi, surenin başında mü'minlere yaptığı medh ü senaya bakıyor.
+
+@@ 1111
+Ve yine surenin başında, kâfir ve münafıklara yaptığı zemm ve tahkirlerden sonra tuttukları yolun onları ebedî bir şekavete sevkedeceğini beyan etmiştir. Bu âyetle tasrih ettiği saadet-i ebediyenin nurunu göstererek, onların bu büyük nimetleri kaybettiklerinden çektikleri hasretleri tezyid ve arttırmıştır.
+
+@@ 1112
+Ve yine ⟦A1: يَٓا اَيُّهَا النَّاسُ اعْبُدُوا⟧ [Meali: "Ey insanlar! Rabbinize ibadet ediniz." Bakara Sûresi, 2:21.] ile emrettiği bir kısım dünya lezzetlerinin terkine bâis olan ibadetten neş'et eden zahmet ve meşakkatlere karşı, bu âyetle Cennet'in kapısını açarak, Cennet'in lezaizini göstermekle mü'minlerin kalblerini tatmin ve temin etmiştir.
+
+@@ 1113
+Ve yine teklifin esası ve imanın birinci rüknü olan tevhidi, evvelce isbat etmiştir. Bu âyette dahi tevhidin semeresini ve rahmetin ünvanını Cennet ve saadet-i ebediye ile göstermiştir.
+
+@@ 1114
+Ve yine yukarıda nübüvvet-i Muhammediye (A.S.M.)
+
+@@ 1115
+⟦A1: اِنْ كُنْتُمْ ف۪ى رَيْبٍ⟧ [Meali: "Herhangi bir şüpheniz var ise." Bakara Sûresi, 2:23.] ilââhir âyetiyle işaret edilen i'caz ile isbat edilmiştir. Burada da, tebşir ve inzar gibi nübüvvet vazifelerine lisan-ı Kur'an ile işaret edilmiştir.
+
+@@ 1116
+Ve yine yukarıda îâd ve inzar; yani tahvif ve tehdidler yapılmıştır. Burada da va'dler, rağbetler, beşaretler yapılmıştır. Bunların arasındaki münasebet, tezadî bir münasebettir.
+
+@@ 1117
+Ve yine nefsi ve vicdanı, aklın hükümlerine itaatlerini devam ettiren tergib ve terhib, yani ümid ve korku hisleri lâzımdır. Bu hislerin vücud bulup devam etmeleri ancak tergib ve terhib yani ümidlendirmek ve korkutmakla olur. Tergib ve terhibin devamı ancak vicdanda mevcud tahrik edici bir âmirin vücuduyla olur. İşte bu âyetle, tergib hissi uyandırılmıştır. Evvelki âyetler ile de terhib hissi tahrik edilmiştir. Bu itibarla aralarında tezadî bir münasebet vardır. Ve yine geçen âyetlerde âhiretin bir şıkkına, yani Cehennem'e işaret yapılmıştır. Bu âyette, ikinci şıkkı olan Cennet'ten haber verilmiştir. Bu itibarla âhiretin her iki şıkkı da zikredilmiş bulunuyor.
+
+@@ 1118
+Arkadaş! Cennet ve Cehennem, şecere-i hilkatten ebede doğru uzanıp giden iki daldan tezahür eden iki semeredir ve kâinatın teselsülen gelmekte olan silsilelerinin iki neticesidir ve ebede doğru akıp giden kâinat seylinin iki mahzeni ve iki havuzudur. Evet Cenab-ı Hak gayr-ı mütenahî hikmetler için bu âlemi, imtihana sahne yaptı; yine sonsuz hikmetler için tegayyürata, tahavvülâta, inkılablara mahal olmasını irade etti; ve yine sonsuz gayeler için hayır ile şerri, nef' ile zararı, hüsün ile kubhu, hülâsa iyilikle kötülüğü karışık bir şekilde Cennet ve Cehennem'e tohum olmak üzere kâinatın şu mezraasına serpti. Evet madem ki bu âlem, nev'-i beşerin imtihan meydanıdır ve müsabaka yeridir; iyilikle kötülüğün birbirinden tefrik edilemiyecek derecede muhtelit ve karışık ⟦P141⟧ olmaları lâzımdır ki, insanların dereceleri tezahür etsin. İmtihan ve tecrübe zamanları bittikten sonra, kötü insanlar:
+
+@@ 1119
+⟦A1: وَ امْتَازُوا الْيَوْمَ اَيُّهَا الْمُجْرِمُونَ⟧ [Meali: Yâsin Sûresi, 36:59.]
+
+@@ 1120
+"Ey mücrimler! Bir tarafa çekiliniz" diye olan tüy ürpertici, sâıkavari, şiddetli emr-i İlahîye maruz kalacakları gibi; iyi insanlar da
+
+@@ 1121
+⟦A1: فَادْخُلُوهَا خَالِد۪ينَ⟧ [Meali: Zümer Sûresi, 39:73.]
+
+@@ 1122
+"Daimî kalmak üzere Cennet'e giriniz." diye olan Cenab-ı Hakk'ın mün'imane, şefikane, lütufkârane emirlerine mazhar olacaklardır. İnsanlar bu iki kısma ayrıldıktan sonra, kâinat da tasfiye ameliyatına uğrayacak. Kötülüğü, şerri, zararı tevlid eden maddelerin bir tarafa çekilmesiyle Cehennem'in; iyiliği, hayrı, nef'i doğuran maddelerin de diğer tarafa çekilmesiyle Cennet'in teçhizatları ikmal edilecektir.
+
+== 1123 (tekrar; ÇEVRİLMEYECEK) Mukaddeme
+   → 序論
+
+@@ 1124
+Bu âyet mâkabliyle beraber kıyamete, haşre işaret eder. Binaenaleyh bu mes'elede nazara alınacak dört nokta vardır:
+
+== 1125 (tekrar; ÇEVRİLMEYECEK) Birincisi:
+   → 第一は、
+
+@@ 1126
+Âlemin imkân-ı harabiyetiyle ölümüdür. İkincisi: Harabiyetin vukua gelmesidir. Üçüncüsü: Tamir ve ihyasıdır. Dördüncüsü: Tamirinin imkânı ve vukuudur.
+
+== 1127 (tekrar; ÇEVRİLMEYECEK) Evvelâ:
+   → 第一に、
+
+@@ 1128
+Harabiyet-i âlem imkân dairesinde olup olmadığından bahsedeceğiz. Evet âlemde tekâmül kanunu vardır. Bu kanuna tâbi' olan, neşv ü nema kanununa dâhildir. Bu kanuna dâhil olanın bir ömr-ü tabiîsi vardır. Ömr-ü tabiîsi olanın, ecel-i fıtrîsi vardır; ecelin pençesinden kurtulamaz. Evet kâinatın ihtiva ettiği enva'ın ve bu enva'ın ihata ettiği efradın kısm-ı ekserîsi bu kanunlara tâbidirler. Binaenaleyh âlem-i sagir denilen insan, ölümden ve harabiyetten kurtulamadığı gibi; insan-ı kebir denilen âlemin de ölümden necatı yoktur. Ve keza kâinatın bir ağacı ölümden, dağılmaktan halâs olmadığı gibi, şecere-i hilkatten olan kâinat silsilesinin de harabiyetten kurtuluşu yoktur. Evet eğer kâinat ömr-ü fıtrîsinden evvel haricî bir tahribata veya Sâni'i tarafından bir hedm ve kıyamete maruz kalmasa bile, fennî bir hesab ile kâinatın öyle bir günü gelecektir ki;
+
+@@ 1129
+⟦A1: اِذَا السَّمَٓاءُ انْشَقَّتْ ٭ اِذَا الشَّمْسُ كُوِّرَتْ ٭ اِذَا النُّجُومُ انْكَدَرَتْ⟧ gibi âyetlere mâsadak olacaktır ve insan-ı kebir denilen koca kâinat, şu boşluğu sekeratının bağırtılarıyla dolduracaktır.
+
+== 1130 (tekrar; ÇEVRİLMEYECEK) İkinci Nokta:
+   → 第二の論点
+
+@@ 1131
+Harabiyet-i âlemin vukua geleceğidir. Evet bütün semavî dinler, âlemin harab olacağında müttefiktirler. Hem herbir fıtrat-ı selime, âlemin öleceğine şehadet eder. Ve kâinatta gözle görünen şu kadar nev'î, ferdî, yevmî, şehrî, senevî tegayyürat, tahavvülât, inkılabların yalnız işaretleriyle değil, sarahatlarıyla, kıyametin geleceği sabittir. Eğer bu icmal ile kanaat hasıl edemediysen bir parça izahat verelim.
+
+## Sonraki bağlam (çevrilmeyecek)
+Arkadaş! Kâinat dediğimiz şu apartman-ı İlahî öyle ulvî, yüksek, derin, ince nizamlara tâbi' ve öyle acib garib rabıtalara bağlıdır ki, eğer bir duvarı veya bir taşı, "Yerinden çık!" emrine hedef olsa; derhal âlem, ölüm hastalığına düşer, sekerata başlar; yıldızlar arasında müsademeler, ecram arasın
+İşte bu şiddetli ölüm ile hilkat bayılır, kâinat yayılır, hilkatin yağı ayranı birbirinden ayrılır. Cehennem maddesiyle, aşiretiyle bir tarafa çekilir; Cennet de letafetiyle, lezaiziyle ve bütün güzel unsurlarıyla tecelli ve incilâ eder.

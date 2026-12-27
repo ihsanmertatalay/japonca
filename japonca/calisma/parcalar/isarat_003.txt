@@ -1,0 +1,480 @@
+# PARÇA isarat_003 — İşârâtü'l-İ'caz (sayfa 30–43)
+
+## Terimler (bu parçada geçenler; bağlayıcı)
+sani → 造り主  ※Sâni' (masnu' = 御作品, san'at = 匠の技・御業)
+halik i zulcelal → 威厳あふれる創造主
+halik → 創造主
+rahman → 慈悲あまねく御方（ラフマーン）
+kerim → 寛大なる御方  ※Kur'an-ı Kerim'de 尊き
+sems i ezeli → 無始の太陽  ※Allah'ın nuru için temsil
+musemma → 御名の主  ※isim için 名指されるもの
+sifat → 属性  ※Allah için 御属性
+tecelli → 顕現
+celal → 威厳（ジャラール）  ※cemal ile karşıt kullanımda
+cemal → 美（ジャマール）
+kemal → 完全性  ※kemal-i intizam: 完全なる秩序; kemalât: 諸々の完成・完全性
+azamet → 偉大さ
+kudret → 御力  ※insan/mahluk için 力
+hikmet → 叡智  ※felsefe/tabiî ilim manasında 哲学・学問; "hikmet-i beşeriye" 人間の哲学
+ihsan → 恵与  ※tasavvuf bağlamında 善美（イフサーン）
+sefkat → 慈愛
+cuz i ihtiyari → 限られた自由意志
+kesb → 獲得（カスブ）
+kur an i mu ciz → 奇跡の語りなるクルアーン  ※Kur'an-ı Mu'ciz-ül Beyan
+kuran i kerim → 尊きクルアーン
+kuran i azimussan → いと偉大なるクルアーン
+i caz → 奇跡性（イウジャーズ）  ※i'caz 模倣を許さぬ奇跡性; îcaz (kısalık) ise 簡潔さ
+ayet i kerime → 尊き御言葉（アーヤ）
+ayet → 御言葉（アーヤ）  ※Kur'an âyeti; kevnî delil manasında 徴; sayı verirken 節
+sure → 章  ※sure adı §7
+tefsir → 解釈（タフスィール）  ※eser için 注釈書
+belagat → 修辞の妙（バラーガ）  ※ilm-i belâgat 修辞学
+fesahat → 明晰な麗しさ
+resul i ekrem → 最も高貴なる使徒
+resul → 使徒
+nubuvvet → 預言者性
+mezheb → 法学派
+takva → 敬畏（タクワー）
+namaz → 礼拝
+ezan i muhammedi → ムハンマドの礼拝の呼びかけ（アザーン）
+ezan → 礼拝の呼びかけ（アザーン）
+zekat → 浄財（ザカート）
+hac → 巡礼（ハッジ）
+munacat → 密やかな祈願（ムナージャート）
+sena → 賛辞
+zikir → 唱念（ズィクル）  ※"söz etme" manasında 言及
+fikir → 思索・考え
+ibadet → 崇拝行為（イバーダ）
+iman → 信仰（イーマーン）  ※parantez yalnız ilk geçişte
+hakikat → 真理  ※bir şeyin iç yüzü manasında 真実相・実相
+hakaik → 諸真理
+tevhid → 唯一性の信仰（タウヒード）
+sirk → 多神崇拝（シルク）
+hidayet → 導き
+hasir → 復活（ハシュル）  ※haşr-i cismanî 肉体の復活, haşr-i a'zam 最大の復活
+saadet i ebediye → 永遠の幸福
+cennet → 楽園  ※cennet-i a'lâ 至高の楽園, Firdevs フィルダウス
+tuba → トゥーバー（楽園の樹）
+kevser → カウサル
+melaike → 天使
+cebrail → ジブリール
+ruhani → 霊的存在  ※ruhaniyat 霊的存在たち; sıfat ise 霊的な
+alem i gayb → 不可視界
+gayb → 不可視（ガイブ）  ※gaybî 不可視界よりの
+baki → 永続する
+ezeli → 無始の
+mahlukat → 被造物
+kainat → 万有  ※bağlama göre 宇宙
+alem → 世界
+nizam → 秩序
+intizam → 整然たる秩序
+kanun u → 法則
+tabiat → 自然
+muhal → 不可能  ※farz-ı muhal: 不可能を仮定するならば
+burhan i inni → 結果から原因への論証
+yakin → 確信  ※mekân/zaman yakınlığına dikkat
+kalb → 心  ※organ ise 心臓
+ruh → 魂  ※霊魂; "Ruh-ul Kudüs" 聖なる霊
+akil → 理性
+vicdan → 良心
+letaif → 精妙なる諸機能（ラターイフ）  ※latife 精妙な機能; "latife" şaka manasında 戯言
+istidad → 素質
+kuvve i maneviye → 精神力
+zaaf → 弱さ
+ihlas → 至誠（イフラース）
+muhabbet → 愛
+musibet → 災厄
+rizk → 糧（リズク）
+gunah → 罪
+nev i beser → 人類
+kutub → 極（クトゥブ）  ※kutb-u a'zam 最大の極
+istigrak → 没入
+avam → 一般の人々
+alem i islam → イスラーム世界
+risale i nur → 『リサーレイ・ヌール』  ※kitap külliyatı; 『』ile
+nurlar → 『ヌール』の諸書  ※Risale-i Nur kasdediliyorsa; değilse 光
+risale → 論考
+lem alar → 『閃光集』
+lem a → 閃光  ※Otuzuncu Lem'a: 第三十の閃光
+sua → 光線  ※Yedinci Şua: 第七の光線
+hakikat nurlari → 『真理の諸光』
+hizmet → 奉仕
+husnu → ヒュスニュ
+sa d i taftazani → タフターザーニー
+sekkaki → サッカーキー
+tirmizi → ティルミズィー
+musa → ムーサー
+lokman → ルクマーン
+ukde i hayatiye → 生命の結び目
+hakim → 英明なる御方（ハキーム）  ※Hakîm (hikmet sahibi); Hâkim (hükmeden) ise 統治者・裁定者; mahkeme hâkimi 裁判官; felsefeci "hakîm/hükema" 哲人
+rahim → 慈愛深き御方（ラヒーム）
+latif → 精妙なる御方  ※Allah'ın ismi Latîf; sıfat ise 麗しい・精妙な
+ism i → 御名  ※İsm-i Rahman: 「慈悲あまねく御方」の御名
+lisan i hal → あり様の言葉（無言の言葉）
+taklid → 模倣
+hak → 真理・権利・正当  ※bağlama göre; ihkak-ı hak 権利の実現
+vucud → 存在  ※beden manasında 身体
+kufv → 比類
+besmele → バスマラ
+zevk → 内なる味わい（ザウク）  ※manevî
+vesselam → 平安あれ（ワッサラーム）
+musned → 『ムスナド』
+mazhar → 顕れの場
+ziya → 光輝  ※nur'dan ayrı
+kesret → 多
+inikas → 反映
+meslek → 道筋  ※velayet mesleği
+ummi → 読み書きを学ばれなかった（ウンミー）
+masiva → アッラー以外のもの（マースィワー）
+futuhat → 勝利の開け
+mubtedi → ビドアの徒
+elif → アリフ
+malik → 所有し給う御方（マーリク）  ※ism-i İlahî
+masdar → 源泉  ※müessir kaynak
+ilm i usul → 方法論（ウスール）の学
+tesettur → ヒジャーブ（身を覆うこと）
+insa → 築き上げること（インシャー）
+sadik → サードゥク  ※şahıs
+tezyin → 飾りつけ
+tathir → 浄化
+mertebe → 位階  ※Lem'a-i Arabiye
+kull → 全体（クッル）
+yed i beyza → 白く輝く手（ヤド・バイダー）
+ukde → 節（ウクダ）  ※Cevşen
+el hakim el mustedrek → ハーキム『ムスタドラク』
+ibni mace → イブン・マージャ
+terkib → 組み合わせること（タルキーブ）
+muaraza → 対抗
+zaruriyat i diniye → 宗教の必須の事柄
+futuhat i mekkiye → 『マッカ開示（フトゥーハート・マッキーヤ）』
+kelime → 句（第一の句…第十一の句）  ※Yirminci Mektub'un onbir kelimesi
+mutenebbi → ムタナッビー
+
+## Önceki bağlam (çevrilmeyecek)
+… uzanıp giden emellerini, istidadlarını düşündüğü zaman, saadet-i ebediyeyi tasavvur eder. O saadet-i ebediyenin mâ-ül hayatından bir yudum içer, kalbindeki emellerini teskin eder. Yine o şahıs, başını kaldırıp semaya ve etrafa bakar; herşeyle ünsiyet peyda eder. Yine o şahıs, semadaki ecrama bakar; hareketlerinden dehşet değil, ünsiyet ve emniyet peyda ⟦P29⟧ eder.. ve onların o hareketlerini, ibret ve hayretle tefekkür eder. Yine o şahıs, ecram-ı ulviye ile öyle bir kesb-i muarefe eder ki, hangi bir cirme bakarsa baksın, o cirmlerden: "Ey arkadaş! Bizden tevahhuş etme! Hareketlerimizden korkma! Hepimiz bir Hâlık'ın memurlarıyız" diye, me'nus ve emniyet verici sesleri kalben işitmeye başlar.
+Hülâsa: O şahıs, evvelki vaziyetinde, vicdanındaki o dehşetli ve vahşetli ve korkunç âlâm-ı şedideden kurtulmak için teselliler ile hissini ibtal ve sarhoşlukla o halleri unutmak ister. İkinci haletinde ise, ruhunda yüksek lezzetleri ve saadetleri hisseder; kalbini ikaz, vicdanını tahrik edip ruhunu ihsas ettikçe, o saadetler ziyadeleşir ve ona manevî Cennetlerin kapıları açılır.
+اَللّٰهُمَّ بِحُرْمَةِ هٰذِهِ السُّورَةِ اجْعَلْنَا مِنْ اَصْحَابِ الصِّرَاطِ الْمُسْتَق۪يمِ اٰم۪ينَ [Meali: Allahım, bizi bu sûrenin hürmetine sırât-ı müstakim ehlinden eyle. Âmin.]
+
+## BİRİMLER
+
+@@ 198 [başlık]
+Sure-i Bakara
+
+== 199 (tekrar; ÇEVRİLMEYECEK) Sual:
+   → 問：
+
+@@ 200
+Îcaz ile i'caz sıfatlarını hâvi Kur'an-ı Azîmüşşan'da ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ⟧ [Meali: Rahmân ve Rahîm olan Allahın adıyla.] ve ⟦A2: فَبِاَىِّ اٰلَٓاءِ رَبِّكُمَا⟧ [Meali: "Rabbinizin nimetlerinden hangi birini inkâr edersiniz." Rahmân Sûresi, 55:13.] ve ⟦A3: وَيْلٌ يَوْمَئِذٍ الخ⟧ ... gibi pek çok âyetler tekerrür etmektedir. Halbuki bu tekrarlar, belâgata münafîdir, usanç veriyor?
+
+== 201 (tekrar; ÇEVRİLMEYECEK) Cevab:
+
+@@ 202
+Ey arkadaş! Her parlayan şey, yakıcı ateş değildir. Evet tekrar ve tekerrür bazan usanç veriyor, fakat umumî değildir. Her yere, her kelâma ve her kitaba şamil değildir. Usanç verici addedilen pek çok zahirî tekrarlar, belâgatça istihsan ve takdir edilmektedir. Evet insanın yediği yemekler; biri gıda, diğeri tefekküh (meyve) olmak üzere iki kısımdır. Birinci kısım tekerrür ettikçe memnuniyet verir, kuvvet verir, kat kat teşekkürlere sebeb olur. İkinci kısmın tekerrüründe usanç, teceddüdünde lezzet vardır. Kezalik kelâmlar da iki kısımdır. Bir kısmı ruhlara kut, fikirlere kuvvet verici hakikatlardır ki, tekerrür ettikçe güneşin ziyası gibi, ruhlara, fikirlere hayat verir. Meyve kabîlinden iştihayı açan kısımda tekerrür makbul değildir, istihsan edilmez. Buna binaen Kur'an heyet-i mecmuasıyla kalblere kut ve kuvvet olup, tekrarı usanç değil, halâvet ve lezzet verdiği gibi, Kur'anın âyetlerinde de öyle bir kısım vardır ki, o kuvvetin ruhu hükmünde olup tekerrür ettikçe daha ziyade parlar, hak ve hakikat nurlarını saçar.
+
+@@ 203
+⟦A1: هُوَ الْمِسْكُ مَا كَرَّرْتَهُ يَتَضَوَّعُ⟧ [Meali: O misk gibidir, karıştırıldıkça kokususu yayılır.]
+
+== 204 (tekrar; ÇEVRİLMEYECEK) Ezcümle:
+   → たとえば、
+
+@@ 205
+⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ⟧ [Meali: Rahmân ve Rahîm olan Allahın adıyla.] gibi âyetlerde bulunan ukde-i hayatiye ve nurani esaslar, tekerrür ettikçe iştihaları açar; misk gibi, karıştırıldıkça kokar. Demek tekerrür zannedilen, hakikatte tekerrür değildir. Ancak ⟦A2: وَ اُتُوا بِه۪ مُتَشَابِهًا⟧ [Meali: "(Cennet ehline) Rızıkları birbirine benzer şekilde kendilerine sunulur." Bakara Sûresi, 2:25.] kabîlinden, o ayrı ayrı hikmetleri, nükteleri, gayeleri ifade eden tekrarlı kelâmlar yalnız ibarece, lafızca birbirine benzedikleri için tekrar zannedilir. Hattâ kıssa-i Musa, çok meziyetleri ve hikmetleri müştemildir. Her makamda o makama münasib bir vecihle zikredilmesi, ayn-ı belâgattır. Evet Kur'an-ı Azîmüşşan, o kıssa-i meşhureyi, gümüş iken yed-i beyzasına alarak altun şekline ifrağıyla öyle bir nakş-ı belâgata mazhar etmiştir ki, bütün ehl-i belâgat, onun belâgatına hayran olmuşlar, secdeye varmışlardır. Ve keza teyemmün, teberrük ve istiane gibi çok vecihleri hâvi; ve tevhid, tenzih, sena, celal ve cemal ve ihsan gibi çok makamları tazammun; ve tevhid ve nübüvvet, haşir ve adalet gibi makasıd-ı erbaaya işaret eden Besmele, zikredilen yerlerin herbirisinde bu vecihlerden, bu makamlardan biri itibariyle zikredilmiş ve edilmektedir. Maahâza hangi surede tekerrür varsa, o surenin ruhuyla münasib olan bir vecih bizzât kasdedilmekle, öteki vecihlerin istitradî ve tebaî zikirleri, belâgata münafî değildir.
+
+@@ 206
+⟦A1: الٓمٓ⟧ [Meali: Bakara Sûresi, 2:1; Âl-i İmran Sûresi, 3:1; Ankebût Sûresi, 29:1; Rûm Sûresi, 30:1; Lokman Sûresi, 31:1; Secde Sûresi, 32:1.]
+
+@@ 207
+: Surelerin başlarında bulunan huruf-u mukattaaya ait izahatı "Dört Mebhas"da zikredeceğiz.
+
+== 208 (tekrar; ÇEVRİLMEYECEK) Birinci Mebhas:
+   → 第一の論題
+
+@@ 209
+⟦A1: الٓمٓ⟧ [Meali: Bakara Sûresi, 2:1; Âl-i İmran Sûresi, 3:1; Ankebût Sûresi, 29:1; Rûm Sûresi, 30:1; Lokman Sûresi, 31:1; Secde Sûresi, 32:1.] ile, surelerin evvellerinde bulunan huruf-u mukattaadan teneffüs eden i'caz hakkındadır. İ'caz, inci gibi incecik letaif-i belâgatın parıltılarının imtizac ve içtimaından tecelli eden bir nurdur. Bu mebhasda, bu nuru birkaç letaif zımnında izah etmekle parlatacağız. Fakat herbir latife ince ve ziyası az ise de, letaifin heyet-i mecmuasından hasıl olan tam bir ziya ile fecr-i sadık çıkacaktır.
+
+@@ 210
+1- Hece harflerinin adedi -elif-i sâkine hariç kalmak şartıyla- yirmisekiz harftir. Kur'an-ı Azîmüşşan, surelerin başında bu harflerin yarısını zikretmiş, yarısını da terketmiştir.
+
+@@ 211
+2- Kur'anın almış olduğu nısf, terkettiği nısıftan daha ziyade kesîr-ül istimaldir.
+
+@@ 212
+3- Kur'an, surelerin başında zikrettiği kısım içinde, lisan üzerine daha sühuletli olan "elif, lâm"ı çok tekrar etmiştir.
+
+@@ 213
+4- Kur'an aldığı harfleri, hece harflerinin adedince surelere tevzi etmiştir.
+
+@@ 214
+5- Hece harflerinin mehmuse, mechure, şedide, rahve, müsta'liye, münhafıza, müntabıka, münfetiha gibi çiftli cinslerinin herbirisinden yine nısıf almıştır.
+
+@@ 215
+6- Çifti, yani eşi olmayan -evtar- kısmında sakilden azı, hafiften çoğu almıştır. Kalkale, zelâka gibi.
+
+@@ 216
+7- Kur'an-ı Azîmüşşan'ın, surelerin başındaki huruf-u mukattaanın zikredilen minval üzerine tansifleri hakkında ihtiyar ettiği tarîk, beşyüzdört ihtimalden intihab edilmiştir. Ve intihab edilen şu tarîkten başka hiçbir ihtimal ile mezkûr tansif mümkün değildir. Çünki taksimler pek çok birbirine girmiş ve çok mütefavittir. Bu gibi i'caz lem'alarından hisse alamayan, zevkine levm ü itab etsin.
+
+== 217 (tekrar; ÇEVRİLMEYECEK) İkinci Mebhas:
+   → 第二の論題
+
+@@ 218
+Bu mebhasde de birkaç letaif vardır:
+
+@@ 219
+1- ⟦A1: الٓمٓ⟧ [Meali: Bakara Sûresi, 2:1; Âl-i İmran Sûresi, 3:1; Ankebût Sûresi, 29:1; Rûm Sûresi, 30:1; Lokman Sûresi, 31:1; Secde Sûresi, 32:1.] ile emsalinde göze çarpan garabet, bu harflerin pek garib ve acib bir şeyin mukaddemesi ve keşif kolları olduklarına işarettir.
+
+@@ 220
+2- Bu surelerin başlarındaki taktî-i huruf ile isimleri hecelemek, müsemmanın me'hazine ve neden neş'et ettiğine işarettir.
+
+@@ 221
+3- Bu harflerin taktîi; müsemmanın vâhid-i itibarî olup, terkib-i mezcî olmadığına işarettir.
+
+@@ 222
+4- Bu harflerin taktî' ile ta'dadı, san'atın madde ve me'hazini muhataba göstermekle muarazaya talib olanlara karşı meydan okuyarak, "İşte i'caz san'atını, şu gördüğünüz harflerin nazm ve nakışlarından yaptım. Buyurunuz meydana!" diye, onların tahkirane tebkitlerine (tekdirlerine) işarettir.
+
+@@ 223
+5- Manadan soyulmuş şu hece harflerinin zikri, muarızları hüccetsiz bırakmaya işarettir. Evet Kur'an-ı Mu'ciz-ül Beyan, şu manasız harflerin lisan-ı haliyle ilân ediyor ki: "Ben sizden belig manaları, hükümleri, hakikatları ifade eden yüksek hutbeleri ve nutukları istemiyorum. Yalnız şu ta'dad ettiğim harflerden bir nazire yapınız, velev iftira ve hikâyelerden ibaret bile olursa olsun!"
+
+@@ 224
+6- Harfleri ta'dad ile hecelemek, yeni kıraata ve kitabete başlayan ⟦P33⟧ mübtedilere mahsustur. Bundan anlaşılıyor ki: Kur'an, ümmi bir kavme ve mübtedi bir muhite muallimlik yapıyor.
+
+@@ 225
+7- ⟦A1: ا ل د⟧ gibi harfleri, meselâ "elif, lâm, dal" gibi isimleriyle tabir ve zikretmek, ehl-i kıraat ve erbab-ı kitabetin ittihaz ettikleri bir usûldür. Bundan anlaşılıyor ki, hem söyleyen, hem dinleyen ümmi olduklarına nazaran, bu tabirler, söyleyenden doğmuyor ve onun malı değildir; ancak başka bir yerden ona geliyor.
+
+@@ 226
+Ey arkadaş! Bu letaifin ince iplerinden dokunan yüksek nakş-ı belâgatı göremeyen adam, belâgat ehlinden değildir. Erbab-ı belâgata müracaat etsin.
+
+== 227 (tekrar; ÇEVRİLMEYECEK) Üçüncü Mebhas:
+   → 第三の論題
+
+@@ 228
+⟦A1: الٓمٓ⟧ [Meali: Bakara Sûresi, 2:1; Âl-i İmran Sûresi, 3:1; Ankebût Sûresi, 29:1; Rûm Sûresi, 30:1; Lokman Sûresi, 31:1; Secde Sûresi, 32:1.] i'cazın esaslarından îcazın en yüksek ve en ince derecesine bir misaldir. Bunda da birkaç letaif vardır:
+
+@@ 229
+1- ⟦A1: الٓمٓ⟧ [Meali: Bakara Sûresi, 2:1; Âl-i İmran Sûresi, 3:1; Ankebût Sûresi, 29:1; Rûm Sûresi, 30:1; Lokman Sûresi, 31:1; Secde Sûresi, 32:1.] üç harfiyle üç hükme işarettir. Şöyle ki: Elif, ⟦A2: هٰذَا كَلَامُ اللّٰهِ الْاَزَلِىِّ⟧ [Meali: Bu Ezelî olan, Allahın kelâmıdır.] hükmüne ve kaziyesine; lâm, ⟦A3: نَزَلَ بِهِ جِبْر۪يلُ⟧ [Meali: Onu Cebrâil (a.s.) indirmiştir.] hükmüne ve kaziyesine; mim ⟦A4: عَلٰى مُحَمَّدٍ ع.ص.م⟧. [Meali: Muhammede (a.s.m.).] hükmüne ve kaziyesine remzen ve îmaen işarettir.
+
+@@ 230
+Evet nasılki Kur'anın hükümleri uzun bir surede, uzun bir sure kısa bir surede, kısa bir sure bir âyette, bir âyet bir cümlede, bir cümle bir kelimede, o kelime de "sin, lâm, mim" gibi huruf-u mukattaada irtisam eder, görünür. Kezalik ⟦A1: الٓمٓ⟧ [Meali: Bakara Sûresi, 2:1; Âl-i İmran Sûresi, 3:1; Ankebût Sûresi, 29:1; Rûm Sûresi, 30:1; Lokman Sûresi, 31:1; Secde Sûresi, 32:1.] in herbir harfinde mezkûr hükümlerden biri temessül etmiş görünüyor.
+
+@@ 231
+2- Surelerin başlarındaki huruf-u mukattaa, İlahî bir şifredir. Beşer fikri ona yetişemiyor. Anahtarı, ancak Hazret-i Muhammed Aleyhissalâtü Vesselâm'dadır.
+
+@@ 232
+3- Şifrevari şu huruf-u mukattaanın zikri, Hazret-i Muhammed Aleyhissalâtü Vesselâm'ın fevkalâde bir zekâya mâlik olduğuna işarettir ki:
+
+@@ 233
+Muhammed Aleyhissalâtü Vesselâm remizleri, îmaları ve en gizli şeyleri sarih gibi telakki eder, anlar.
+
+@@ 234
+4- Şu harflerin taktîi; harf ve lafızların hâvi oldukları kıymet, yalnız ifade ettikleri manalara göre olmayıp, ilm-i esrar-ül hurufta beyan edildiği gibi, aded ve sayılar misillü, harflerin arasında fıtrî münasebetlerin bulunduğuna işarettir.
+
+@@ 235
+{(Haşiye): Kırk sene sonra Risale-i Nur, bu lem'a-i i'cazı körlere dahi göstermiştir.}
+
+@@ 236
+5- ⟦A1: الٓمٓ⟧ [Meali: Bakara Sûresi, 2:1; Âl-i İmran Sûresi, 3:1; Ankebût Sûresi, 29:1; Rûm Sûresi, 30:1; Lokman Sûresi, 31:1; Secde Sûresi, 32:1.] taktîiyle, bütün harflerin esas mahreçleri olan "halk, vasat, şefe" mahreçlerine işarettir. Ve zihinlerin nazar-ı dikkatini şu mahreçlere çeviriyor ki; zihinler, gerek bu üç mahreçte, gerek bunlara bağlı küçük küçük mahreçlerde lafızların ve harflerin nasıl vücuda geldiklerini hayret ve ibretle mütalaa etsinler.
+
+@@ 237
+Ey zihnini belâgatın boyasıyla boyayan arkadaş! Bu letaifi sıkacak olursan, ⟦A1: هٰذَا كَلَامُ اللّٰهِ⟧ [Meali: Bu Allahın kelâmıdır.] içinden çıkacaktır.
+
+== 238 (tekrar; ÇEVRİLMEYECEK) Dördüncü Mebhas:
+   → 第四の論題
+
+@@ 239
+⟦A1: الٓمٓ⟧ [Meali: Bakara Sûresi, 2:1; Âl-i İmran Sûresi, 3:1; Ankebût Sûresi, 29:1; Rûm Sûresi, 30:1; Lokman Sûresi, 31:1; Secde Sûresi, 32:1.] emsaliyle beraber, terkib şeklinden taktî' suretinde zikirleri, bu şeklin müstakil olup hiçbir imama tâbi' olmadığına ve hiç kimseyi taklid etmiş olmadığına ve üslûbları acib, çeşitleri garib yeni saha-i vücuda gelen bir bedîa olduğuna işarettir. Bu mebhasda da birkaç letaif vardır.
+
+@@ 240
+1- Hatib ve beliglerin âdetindendir ki mesleklerinde daima bir misale tâbi' oluyorlar ve bir örnek üzerine nakış dokuyorlar ve işlenmiş bir yolda yürüyorlar. Halbuki bu harflerden anlaşıldığına nazaran, Kur'an hiçbir misale tâbi' olmamıştır ve hiçbir nakş-ı belâgat örneği üzerine nakış yapmamıştır ve işlenmemiş bir yolda yürümüştür.
+
+@@ 241
+2- Kur'an baştan aşağıya kadar, nâzil olduğu heyet üzerine bâkidir. Bu kadar Kur'anı taklid etmeye müştak olan dostlar ve mütehacim düşmanlara rağmen, şimdiye kadar Kur'anın ne taklidi yapılmış ve ne de bir misali gösterilmiştir. Evet Kur'an, milyonlarca Arabî kitablarla mukayese edilirse benzeri bulunamaz. O halde Kur'an ya hepsinin altındadır, bu ise muhaldir; öyle ise hepsinin fevkindedir, öyle ise Allah'ın kelâmıdır.
+
+@@ 242
+3- Beşerin san'atı olan bir şey, bidayette çirkin ve gayr-ı muntazam olur, sonra yavaş yavaş intizama sokulur. Kur'an ise, ilk zuhurunda gösterdiği halâveti, güzelliği, gençliği şimdi de öylece muhafaza etmektedir.
+
+@@ 243
+Ey belâgat letafetinin kokusunu koklayan arkadaş! Zihnini şu mebahis-i erbaaya gönder ki, bal arısı ⟦A1: اَشْهَدُ اَنَّ هٰذَا كَلَامُ اللّٰهِ⟧ [Meali: Bunun Allahın kelâmı olduğuna şehadet ederim.] balını çıkarsın.
+
+@@ 244
+⟦A1: ذٰلِكَ الْكِتَابُ لَا رَيْبَ ف۪يهِ هُدًى لِلْمُتَّق۪ينَ⟧ [Meali: "Elif, Lâm, Mîm. İşte bu kitapta hiç şüpheye yer yoktur; takvâ sahipleri için bir hidâyet kaynağıdır." Bakara Sûresi, 2:1,2.]
+~~ BENZER sozler:02332
+~~ KAYNAK: الٓمٓ ٭ ذٰلِكَ الْكِتَابُ لَا رَيْبَ ف۪يهِ هُدًى لِلْمُتَّق۪ينَ 
+~~ ÇEVİRİSİ: الٓمٓ ٭ ذٰلِكَ الْكِتَابُ لَا رَيْبَ ف۪يهِ هُدًى لِلْمُتَّق۪ينَ［「アリフ・ラーム・ミーム。かの啓典。そこに疑いの余地はない。敬畏ある者たちへの導きである」（雌牛章2:1-2）］
+
+@@ 245
+: Arkadaş! Kelâmların hüsnünü artıran ve güzelliğini fazlaca parlatan belâgatın esaslarından biri de şudur ki: Bir havuzu doldurmak için etrafından süzülen sular gibi, belig kelâmlarda da zikredilen kelimelerin, kayıdların, heyetlerin tamamen o kelâmın takib ettiği esas maksada nâzır olmakla onun takviyesine hizmet etmeleri, belâgat mezhebinde lâzımdır.
+
+== 246 (tekrar; ÇEVRİLMEYECEK) Birinci Misal:
+   → 第一の例
+
+@@ 247
+⟦A1: وَ لَئِنْ مَسَّتْهُمْ نَفْحَةٌ مِنْ عَذَابِ رَبِّكَ⟧ [Meali: "Rabbinin azâbından küçük bir esinti onlara hafifçe dokunacak olsa..." Enbiyâ Sûresi, 21:46.] olan âyet-i kerime nazar-ı dikkate alınırsa görülür ki: Bu kelâmdaki maksad ve esas, pek az bir azab ile fazla korkutmaktır. Ve bu kelâmda olan mezkûr kelimeler ve kayıdlar, tamamen o maksadı takviye için çalışıyorlar. Ezcümle: Şekk ve ihtimali ifade eden ⟦A2: اِنْ⟧ [Meali: (*) اِنْ şayet مَسَّتْ hafifçe; نَفْحَةٌ küçük bir esinti, bir üfürük; مِنْ ...dan عَذَابٌ az bir azap; رَبِّكَ Rabbin.] şartiye olup, azabın azlığına ve ehemmiyetsizliğine işarettir. Ve keza ⟦A3: نَفْحَةٌ⟧ [Meali: Küçük bir esinti.] sîgasıyla ve tenviniyle, azabın ehemmiyetsizliğine îmadır. Ve keza ⟦A4: مَسَّ⟧ [Meali: Hafifçe dokunma, temas etme.] kelimesi, azabın şedid olmadığına işarettir. Ve keza teb'îzi ifade eden ⟦A5: مِنْ⟧ [Meali: …den] ve şiddeti gösteren "nekal" kelimesine bedel, hıffeti îma eden ⟦A6: عَذَابِ⟧ [Meali: Azap.] kelimesi ve ⟦A7: رَبّ⟧ [Meali: Her bir varlığa yaratılış gayelerine ulaşmaları için muhtaç olduğu şeyleri veren, onları terbiye eden; tedbir, tasarruf ve egemenliği altında bulunduran Allah.] kelimesinden îma edilen şefkat, hepsi de azabın kıllet ve ehemmiyetsizliğine işaret etmekle, şu şiiri lisan-ı halleriyle temessül ediyorlar:
+
+== 248 (tekrar; ÇEVRİLMEYECEK) عِبَارَاتُنَا شَتّٰى وَ حُسْنُكَ وَاحِدٌ وَ كُلٌّ اِلٰى ذَاكَ الْجَمَالِ يُش۪يرُ 
+
+@@ 249
+Yani: "İbarelerimiz ayrı ayrı ise de, hüsnün birdir. Hepsi de o hüsne işaret ediyorlar."
+
+== 250 (tekrar; ÇEVRİLMEYECEK) İkinci Misal:
+   → 第二の例
+
+@@ 251
+⟦A1: الٓمٓ ٭ ذٰلِكَ الْكِتَابُ لَا رَيْبَ ف۪يهِ هُدًى لِلْمُتَّق۪ينَ⟧ [Meali: "Elif, Lâm, Mîm. İşte bu kitapta hiç şüpheye yer yoktur; takvâ sahipleri için bir hidâyet kaynağıdır." Bakara Sûresi, 2:1,2.] olan âyet-i kerimedir. Bu âyette maksad-ı esas, Kur'anın yüksekliğini göstermektir. Ve bu maksadı takviye eden, ⟦A2: الٓمٓ، ذٰلِكَ، الْكِتَاب، لَا رَيْبَ ف۪يهِ⟧ [Meali: "Elif lâm mim. Şu yüce kitap ki, onda asla şüphe yoktur." Bakara Sûresi, 2:1-2] kayıdlarıdır. Evet bu kayıdlar, istinad ettikleri pek ince ve gizli delillerine işaret etmekle beraber, o maksadın takviyesine koşuyorlar.
+
+== 252 (tekrar; ÇEVRİLMEYECEK) Ezcümle:
+   → たとえば、
+
+@@ 253
+⟦A1: الٓمٓ⟧ [Meali: Bakara Sûresi, 2:1; Âl-i İmran Sûresi, 3:1; Ankebût Sûresi, 29:1; Rûm Sûresi, 30:1; Lokman Sûresi, 31:1; Secde Sûresi, 32:1.] kasem olduğu cihetle Kur'anın azametine ve altında müstetir, gizli o mezkûr letaif cihetiyle de davanın isbatına işaret eder. Ve keza ⟦A2: ذٰلِكَ⟧ zât ile sıfâtı gösteren bir işaret olması itibariyle hem Kur'anın azametine, hem azameti isbat eden sıfât-ı kemaliyeye işaret eder. Ve keza ⟦A3: ذٰلِكَ⟧ işaret-i hissiyeye mahsus iken, işaret-i akliyede kullanılması, ta'zim ve ehemmiyeti ifade ettiği gibi, makul olan Kur'anı mahsûs suretinde göstermesi, Kur'anı ezhan ve enzarın nazar-ı dikkatine arzetmekle, tesettürü îcab eden hile, za'fiyet ve sair çirkin şeylerden münezzeh olduğunu izhar ve itiraf ettirmektir. Ve keza ⟦A4: ذٰلِكَ⟧ nin ⟦A5: ل⟧ vasıtasıyla ifade ettiği bu'd, Kur'anın kemaline delalet eden ulüvv-ü rütbesine işarettir. Ve keza ⟦A6: الْكِتَاب⟧ [Meali: "Kitap." Bakara Sûresi, 2:2.] daki ⟦A7: ال⟧ hasr-ı örfîyi ifade ettiğinden, Kur'anın azametine ve başka kitabların mehasinini cem'etmekle onların fevkinde olduğuna işarettir. Ve keza "kitab" tabiri, ehl-i kıraat ve kitabetten olmayan bir ümminin mahsulü olmadığına işarettir. Ve keza ⟦A8: لَا رَيْبَ ف۪يهِ⟧ [Meali: "Onda hiç şüpheye yer yoktur." Bakara Sûresi, 2:2.] , zamirinin her iki ⟦P37⟧ ihtimaline binaen Kur'anın kemalini isbat veya te'kid eder. Ve keza istiğrakı ifade eden
+
+@@ 254
+⟦A1: لَا⟧
+
+@@ 255
+Kur'anın her köşesinde rekz ve her yerinde zikredilen deliller, bürhanlar, hücuma gelen şek ve şübheleri def' ile, Kur'anın o gibi lekelerden münezzeh olduğunu ilân eder. Ve lisan-ı haliyle şu şiiri okur:
+
+@@ 256
+⟦A1: وَ كَمْ مِنْ عَٓائِبٍ قَوْلاً صَحِيحًا وَ اٰفَتُهُ مِنَ الْفَهْمِ السَّق۪يمِ⟧ [Meali: El-Mütenebbî, Dîvan, 4:246.]
+
+@@ 257
+Yani: Kur'anda ta'yib edilecek hiçbir nokta yoktur. Kur'an gibi sahih kavilleri ta'yib etmek, ancak fehimlerin sekametinden ileri geliyor. Ve keza zarfiyeti ifade eden ⟦A1: فِى⟧ tabiri, Kur'anın sathına ve zahirine konan şek ve şübhe varsa, içerisindeki hakaik ile def'edilebileceğine işarettir.
+
+@@ 258
+Arkadaş! Tahlil vasıtasıyla terkibin kıymetini ve küll ile cüzler arasındaki farkı idrak edebildiysen, bu misallerdeki kuyud ve hey'ata dikkat et. Ve o kelimelerden nebean eden zülâl-i belâgatı ve kevser-i fesahatı doyuncaya kadar iç, "Elhamdülillah!" de.
+
+@@ 259
+S- ⟦A1: الٓمٓ ٭ ذٰلِكَ الْكِتَابُ لَا رَيْبَ ف۪يهِ هُدًى لِلْمُتَّق۪ينَ⟧ [Meali: "Elif, Lâm, Mîm. İşte bu kitapta hiç şüpheye yer yoktur; takvâ sahipleri için bir hidâyet kaynağıdır." Bakara Sûresi, 2:1,2.] âyet-i kerimesinin cümleleri, atf ile birbiriyle bağlanmamış olması neye binaendir?
+
+@@ 260
+C- O cümleler arasındaki şiddet-i ittisal, bağlılık ve sarılmaktan bir ayrılık yoktur ki, birbiriyle bağlanmaya lüzum olsun. Zira o cümlelerin herbirisi, arkadaşlarına hem babadır, hem oğul. Yani hem delildir, hem neticedir. Evet ⟦A1: الٓمٓ⟧ [Meali: Bakara Sûresi, 2:1; Âl-i İmran Sûresi, 3:1; Ankebût Sûresi, 29:1; Rûm Sûresi, 30:1; Lokman Sûresi, 31:1; Secde Sûresi, 32:1.] lisan-ı haliyle hem muarazaya meydan okur, hem mu'ciz olduğunu ilân eder.
+
+@@ 261
+⟦A1: ذٰلِكَ الْكِتَابُ⟧ [Meali: "Bu kitap (Kurân-ı Kerim)." Bakara Sûresi, 2:2.] hem bütün kitablara faik olduğunu tasrih eder, hem müstesna ve mümtaz olduğunu izhar eder.
+
+@@ 262
+⟦A1: لَا رَيْبَ ف۪يهِ⟧ [Meali: "Onda hiç şüpheye yer yoktur." Bakara Sûresi, 2:2.] hem Kur'anın şek ve şübhe yeri olmadığını tasrih eder, hem müstesna ve mümtaz olduğunu izhar eder.
+
+@@ 263
+⟦A1: هُدًى لِلْمُتَّق۪ينَ⟧ [Meali: "Takvâ sahipleri için bir hidâyet kaynağıdır." Bakara Sûresi, 2:2.] hem tarîk-ı müstakimi irae etmekle muvazzaf olduğunu ⟦P38⟧ gösterir, hem mücessem bir nur-u hidayet olduğunu ilân eder. İşte bu cümlelerden herbirisi, ifade ettiği birinci manasıyla arkadaşlarına delil olduğu gibi, ikinci manasıyla da onlara neticedir. Sonra bu âyetin şu cümleleri arasında i'caza menba, belâgata medar olan oniki münasebet, alâka ve bağlılık vardır. Bunlardan misal olarak üç taneyi zikr, ötekileri de sana havale ederim.
+
+@@ 264
+1- ⟦A1: الٓمٓ⟧ [Meali: Bakara Sûresi, 2:1; Âl-i İmran Sûresi, 3:1; Ankebût Sûresi, 29:1; Rûm Sûresi, 30:1; Lokman Sûresi, 31:1; Secde Sûresi, 32:1.] bütün muarızları, muarazaya davet eder. Öyle ise, en yüksek bir kitabdır. Öyle ise, bir yakîn sadefidir. Zira kitabın kemali, yakîn iledir. Öyle ise, nev'-i beşer için mücessem bir hidayettir.
+
+@@ 265
+2- ⟦A1: ذٰلِكَ الْكِتَابُ⟧ [Meali: "Bu kitap (Kurân-ı Kerim)." Bakara Sûresi, 2:2.] yani emsaline tefevvuk etmiştir. Öyle ise, müstesnadır. Çünki şek ve şübhe yeri değildir. Çünki müttakilere doğru yolu gösterir. Öyle ise, mu'cizdir.
+
+== 266 (tekrar; ÇEVRİLMEYECEK) 3-
+
+@@ 267
+⟦A1: هُدًى لِلْمُتَّق۪ينَ⟧ [Meali: "Takvâ sahipleri için bir hidâyet kaynağıdır." Bakara Sûresi, 2:2.]
+
+@@ 268
+Yani, tarîk-ı müstakime irşad eder. Öyle ise, yakîniyattandır. Öyle ise, mümtazdır. Öyle ise, mu'cizdir.
+
+@@ 269
+Ey arkadaş! Şu ⟦A1: هُدًى لِلْمُتَّق۪ينَ⟧ [Meali: "Takvâ sahipleri için bir hidâyet kaynağıdır." Bakara Sûresi, 2:2.] cümlesindeki nur-u belâgat ve hüsn-ü kelâm, dört noktadan tezahür etmiştir.
+
+@@ 270
+1- Bu cümlede mübteda mahzuftur. Bu hazf; (cümleyi teşkil eden mübteda ile haber arasındaki ittihad öyle bir dereceye varmış ki, sanki mübteda hazfolmayıp haberin içerisine girmiş) haricen ikisi müttehid oldukları gibi, zihnen de müttehid olduklarına işarettir.
+
+@@ 271
+2- ⟦A1: هَاد۪ى⟧ [Meali: "Hidâyet veren; doğru yolu gösteren." Bakara Sûresi, 2:2.] yerinde ⟦A2: هُدًى⟧ [Meali: "Hidayet." Bakara Sûresi, 2:2.] yani ism-i fâil mevkiinde masdarın kullanılması, tecessüm eden nur-u hidayetten cevher-i Kur'anın husule geldiğine işarettir.
+
+@@ 272
+3- ⟦A1: هُدًى⟧ [Meali: "Hidayet." Bakara Sûresi, 2:2.] deki tenvin-i tenkirden anlaşılıyor ki, hidayet-i Kur'an ⟦P39⟧ öyle ince bir dereceye varmıştır ki, hakikatı idrak edilemez ve öyle geniş bir sahayı işgal etmiştir ki, ihatası ilmen kabil değildir. Çünki marifenin zıddı olan "nekre"; ya şiddet-i hafâdan olur veya kesret-i zuhurdan neş'et eder. Buna binaendir ki, "tenkir" bazan tahkiri bazan ta'zimi ifade eder, denilmiştir.
+
+@@ 273
+4- Müteaddid kelimelere bedel ism-i fâil sîgasıyla ihtiyar edilen ⟦A1: مُتَّق۪ينَ⟧ [Meali: "Takvâ sahipleri." Bakara Sûresi, 2:2.] kelimesi ile yapılan îcaz, hidayetin semeresine ve tesirine işaret olduğu gibi, hidayetin vücuduna da bir delil-i innîdir.
+
+@@ 274
+S- Gayet mahdud, az birkaç noktadan beşerin tâkatinden hariç denilen i'cazın doğması ihtimali var mıdır?
+
+@@ 275
+C- Maddî ve manevî her şeyde yardımın ve içtimaın büyük kuvvet ve tesiri vardır. Evet in'ikas sırrıyla, üç şeyin hüsnü içtima ederse, beş olur. Beş içtima ederse, on olur. On içtima ederse, kırk olur. Çünki herşeyde bir nevi in'ikas ve bir nevi temessül vardır. Nasılki birbirine mukabil tutulan iki âyinede çok âyineler görünüyor; kezalik iki-üç nükte veya iki-üç hüsn içtima ettikleri zaman pekçok nükteler, pekçok hüsünler tevellüd eder. Bu sırra binaendir ki, her hüsn sahibinin ve herbir sahib-i kemalin emsaliyle içtima etmeye fıtrî bir meyli vardır ki, içtimaları zamanında hüsünleri, kemalleri bir iken iki olur. Hattâ bir taş, taşlığıyla beraber kubbeli binalarda ustanın elinden çıkar çıkmaz başını eğer, arkadaşıyla birleşmeğe meyleder ki, sukut tehlikesinden kurtulsunlar. Maalesef insanlar, teavün sırrını idrak edememişler. Hiç olmazsa, taşlar arasındaki yardım vaziyetinden ders alsınlar.
+
+@@ 276
+S- Belâgat ve hidayetten maksad, hakikatı vâzıh bir şekilde gösterip fikirleri ve zihinleri ihtilaflardan kurtarmak iken; müfessirlerin bu gibi âyetlerde yaptıkları ihtilafat, gösterdikleri ihtimaller, beyan ettikleri ayrı ayrı birbirine uymayan vecihler altında hak ve hakikat ne suretle görülebilir?
+
+@@ 277
+C- Malûmdur ki, Kur'an-ı Azîmüşşan yalnız bir asra değil, bütün asırlara nâzil olmuştur. Hem bir tabaka insanlara mahsus değil, bütün tabakat-ı beşere şümulü vardır. Hem bir sınıf insanlara ait değil, bütün beşerin sınıflarına raci'dir. Binaenaleyh herkes, her tabaka, her zaman, fehmine, istidadına göre Kur'anın hakaikından hisse alabilir ve hissedardır. Halbuki nev'-i beşer derece itibariyle muhtelif ve zevk cihetiyle mütefavit ve keza meyl, istihsan, lezzet, tabiat itibariyle birbirine uymuyor. Meselâ: Bir taifenin istihsan ettiği bir şey, öteki taifenin ⟦P40⟧ zevkine muhaliftir. Bir kavmin meylettiği bir şeyden, öteki kavim nefret ediyor. Bu sırra binaendir ki, Kur'an-ı Kerim günahların cezası veya hayırların mükâfatı hakkında zikrettiği âyetlerde tahsisat yapmamış; âmm bir şekilde bırakmıştır ki, herkes zevkine göre fehmetsin.
+
+@@ 278
+Hülâsa: Kur'an-ı Mu'ciz-ül Beyan âyetlerini, cümlelerini öyle bir şekilde nazmetmiş ve vaz'etmiştir ki, her cihetten ihtimal yolları bulunsun ki, muhtelif fehimler ve istidadlar, zevklerine göre hisselerini alabilsinler. Binaenaleyh ulûm-u Arabiyenin kaidelerine muvafık ve belâgatın prensiplerine uygun ve ilm-i usûle mutabık olmak şartıyla, müfessirlerin birbirine muhalif olan beyanatı ve ihtimalleri; zamanlara, tabakalara ve fehimlere göre murad ve caizdir diye hükmedilebilir. Bu nükteden anlaşıldı ki, Kur'anın i'caz vecihlerinden biri odur ki; nazmı, öyle bir üslûbdadır ki, bütün asırlara, tabakalara intibak edebilir.
+
+== 279 (tekrar; ÇEVRİLMEYECEK) اَلَّذ۪ينَ يُؤْمِنُونَ بِالْغَيْبِ 
+   → اَلَّذ۪ينَ يُؤْمِنُونَ بِالْغَيْبِ［「不可視（ガイブ）を信ずる者たち」（雌牛章2:3）］
+
+@@ 280
+: Bu cümlenin evvelki cümle ile nazmını îcab ettiren münasebet vecihleri ise: Bu cümle, mü'minleri medheder, evvelki cümle de Kur'anı medheder. Şu her iki medih arasında bir insibab (dökülmek) vardır ki; o onu ister, o onu ister. Çünki ikinci medih, birinci medhin neticesidir ve birinci medhe bir bürhan-ı innîdir ve hidayetin semeresi ve şahididir. Ve aynı zamanda hidayete bir yardımcı vazifesi görüyor. Çünki mü'minleri medhetmekte imana gelmek için bir teşvik vardır. Teşvik ise, bir nevi hidayettir.
+
+@@ 281
+⟦A1: اَلَّذ۪ينَ⟧ [Meali: O kimseler ki .] ile ⟦A2: مُتَّق۪ينَ⟧ [Meali: "Takvâ sahipleri." Bakara Sûresi, 2:2.] arasındaki münasebete gelince: Bunların biri tahliye ⟦A3: تَخْلِيَه⟧ , diğeri tahliye ⟦A4: تَحْلِيَه⟧ dir. Tahliye ⟦A5: تَخْلِيَه⟧ tathir etmek ve temizlemektir. Tahliye ⟦A6: تَحْلِيَه⟧ ise, tezyin etmek ve süslendirmek manasınadır. Bunlar birbiriyle arkadaş olup burada olduğu gibi, daima birbirini takib ediyorlar. Onun için kalb, takva ile seyyiattan temizlenir temizlenmez hemen onun ardında iman ile tezyin edilmiş ve süslendirilmiştir.
+
+@@ 282
+Kur'an-ı Kerim, tahliye-i seyyiatı üç mertebesiyle zikretmiştir: Birincisi, şirki terk; ikincisi, maasiyi terk; üçüncüsü, masivaullahı terk etmektir. Tahliye ⟦A1: تَحْلِيَه⟧ ise, hasenat ile olur. Hasenat da, ya kalb ⟦P41⟧ ile olur veya kalıb ve beden ile olur veyahut mal ile olur. A'mal-i kalbînin şemsi, imandır. A'mal-i bedeniyenin fihristesi, namazdır. A'mal-i maliyenin kutbu, zekattır.
+
+@@ 283
+S- ⟦A1: اَلَّذ۪ينَ يُؤْمِنُونَ بِالْغَيْبِ⟧ [Meali: "Onlar ki gayba inanırlar." Bakara Sûresi, 2:3.] hal iktizasına göre îcaz ise de, aynı manayı ifade eden ⟦A2: اَلْمُؤْمِنُونَ⟧ [Meali: Müminler.] kelimesine nazaran itnabdır (uzundur). Evet ⟦A3: ال⟧ harfi ⟦A4: اَلَّذ۪ينَ⟧ [Meali: O kimseler ki .] ile;
+
+@@ 284
+⟦A1: مُؤْمِنُونَ⟧ [Meali: Müminler, Allaha inananlar.] kelimesi ⟦A2: يُؤْمِنُونَ⟧ [Meali: İnanırlar.] fiiliyle tebdil edilmiştir. Bu itnabın îcaza tercih sebebi nedir?
+
+@@ 285
+C- ⟦A1: اَلَّذ۪ينَ⟧ [Meali: O kimseler ki .] esma-i mübhemeden olduğundan, onu tayin ve temyiz eden yalnız sılasıdır. Demek bütün kıymet, sılasına aittir. Başka sıfatlarında hiç kıymet yoktur. Bu ise, burada sılası olan imana büyük bir azamet vermekle insanları iman etmeye teşvik eder. Amma ⟦A2: مُؤْمِنُونَ⟧ [Meali: Müminler, Allaha inananlar.] kelimesine bedel, fiil sîgasıyla ⟦A3: يُؤْمِنُونَ⟧ [Meali: İnanırlar.] nin tercihi; iman fiilini hayal nazarına gösterip keyfiyetin tasvir edilmesine, dâhilî ve haricî delillerin tecellisiyle imanın istimrar ve devam ile teceddüd etmesine işarettir. Evet delailin zuhuru nisbetinde iman ziyadeleşir, teceddüd eder.
+
+@@ 286
+⟦A1: بِالْغَيْبِ⟧ [Meali: Gayba; Bilinmez hâller ve görünmez şeylere.]
+
+@@ 287
+Yani, nifaksız ihlas-ı kalb ile iman ediyorlar. Veya iman edilen şeyler gayb olmakla beraber iman ediyorlar. Veyahut gaibe veya âlem-i gayba iman ediyorlar.
+
+@@ 288
+İman, Resul-i Ekrem Aleyhissalâtü Vesselâm'ın tebliğ ettiği zaruriyat-ı diniyeyi tafsilen ve zaruriyatın gayrisini icmalen tasdik etmekten hasıl olan bir nurdur.
+
+@@ 289
+S- Avam-ı nâstan, hakaik-i diniyeyi tabir eden ancak yüzde birdir?
+
+@@ 290
+C- Tabir etmemesi, bilmemesine delil olamaz. Evet çok defa lisan, ⟦P42⟧ insanın tasavvuratından incelerini tabirden âciz olduğu gibi kalbindeki ve vicdanındaki inceler de akla görünmez. Hattâ belâgat dâhîlerinden Sekkakî gibi bir zât; İmri-ül Kays veya başka bir bedevinin ibraz ettiği belâgat incelerini kavramamıştır. Maahâza imanın var olup olmadığı sorgu ile anlaşılır. Meselâ âmi bir adama, bu âlem bütün cihetleriyle, eczasıyla kudretinde, tasarrufunda bulunan Sâni'in yarattığı bu âlemin bir cihetinde olup olmadığı gibi bir sorgu yapıldığı zaman, "Hiçbir cihetinde değildir!" dese kâfidir. Çünki nefiy cihetinin, yani Sâni'siz olamayacağının onun vicdanında sabit olduğuna delalet eder.
+
+@@ 291
+İman, Sa'd-ı Taftazanî'nin tefsirine göre: "Cenab-ı Hakk'ın istediği kulunun kalbine, cüz'-i ihtiyarının sarfından sonra ilka ettiği bir nurdur." denilmiştir. Öyle ise iman, Şems-i Ezelî'den vicdan-ı beşere ihsan edilen bir nur ve bir şuadır ki, vicdanın içyüzünü tamamıyla ışıklandırır. Ve bu sayede bütün kâinat ile bir ünsiyet, bir emniyet peyda olur. Ve herşeyle kesb-i muarefe eder. Ve insanın kalbinde öyle bir kuvve-i maneviye husule gelir ki, insan o kuvvet ile her musibete, her hâdiseye karşı mukavemet edebilir. Ve öyle bir vüs'at ve genişlik verir ki, insan o vüs'atle geçmiş ve gelecek zamanları yutabilir.
+
+@@ 292
+Ve keza iman, Şems-i Ezelî'den ihsan edilmiş bir nur olduğu gibi; saadet-i ebediyeden de bir parıltıdır. Ve o parıltı ile, vicdanında bulunan bütün emel ve istidadlarının tohumları, bir şecere-i tûbâ gibi neşv ü nemaya başlar, ebed memleketine doğru hareket eder, gider.
+
+@@ 293
+⟦A1: وَ يُق۪يمُونَ الصَّلٰوةَ⟧
+
+@@ 294
+: Bu cümlenin evvelki cümle ile bağlılığı ve münasebeti gün gibi aşikârdır. Lâkin bedenî ibadet ve taatlardan namazın tahsisi, namazın bütün hasenata fihrist ve örnek olduğuna işarettir. Evet nasılki Fatiha Kur'ana, insan kâinata fihristedir; namaz da hasenata fihristedir. Çünki namaz; savm, hac, zekat ve sair hakikatları hâvi olduğu gibi, idrakli ve idraksiz mahlukatın ihtiyarî ve fıtrî ibadetlerinin nümunelerine de şamildir. Meselâ: Secdede, rükû'da, kıyamda olan melaikenin ibadetlerini, hem taş, ağaç ve hayvanların o ibadetlere benzeyen durumlarını andıran bir ibadettir.
+
+@@ 295
+S- ⟦A1: يُق۪يمُونَ⟧ [Meali: "Namazlarını kılarlar." Bakara Sûresi, 2:3.] nin fiil sîgasıyla zikrinde ne hikmet vardır?
+
+@@ 296
+C- Ruha hayat veren namazın o geniş hareketini ve âlem-i İslâma ⟦P43⟧ yayılmış olan o intibah-ı ruhanîyi muhataba ihtar edip göstermektir. Ve o güzel vaziyeti ve o muntazam haleti hayale götürüp tasvir etmekle sami'lerin namaza meylini ikaz edip artırmaktır.
+
+@@ 297
+Evet dağınık bir vaziyette bulunan efradı büyük bir sevinçle içtimaa sevkettiren malûm âletin sesi gibi, âlem sahrasında dağılmış insanları cemaate davet eden ezan-ı Muhammedî'nin (A.M.) o tatlı sesiyle, ibadete ve cemaate bir meyl, bir şevk husule gelir.
+
+@@ 298
+S- ⟦A1: يُصَلُّونَ⟧ [Meali: Namaz kılarlar.] kelimesine bedel, itnablı ⟦A2: يُق۪يمُونَ الصَّلٰوةَ⟧ [Meali: "Namazı (ikame ederler) dos doğru kılarlar." Bakara Sûresi, 2:3.] nin zikrinde ne hikmet vardır?
+
+@@ 299
+C- Namazda lâzım olan ta'dil-i erkân, müdavemet, muhafaza gibi ikamenin manalarını müraat etmeye işarettir.
+
+@@ 300
+Arkadaş! Namaz, kul ile Allah arasında yüksek bir nisbet ve ulvî bir münasebet ve nezih bir hizmettir ki, her ruhu celb ve cezbetmek namazın şe'nindendir. Namazın erkânı, Fütuhat-ı Mekkiye'nin şerhettiği gibi, öyle esrarı hâvidir ki, her vicdanın muhabbetini celbetmek, namazın şe'nindendir. Namaz, Hâlık-ı Zülcelal tarafından her yirmidört saat zarfında tayin edilen vakitlerde manevî huzuruna yapılan bir davettir. Bu davetin şe'nindendir ki, her kalb kemal-i şevk ve iştiyakla icabet etsin. Ve mi'racvari olan o yüksek münacata mazhar olsun.
+
+@@ 301
+Namaz, kalblerde azamet-i İlahiyeyi tesbit ve idame ve akılları ona tevcih ettirmekle adalet-i İlahiyenin kanununa itaat ve nizam-ı Rabbanîye imtisal ettirmek için yegâne İlahî bir vesiledir. Zâten insan medenî olduğu cihetle, şahsî ve içtimaî hayatını kurtarmak için, o kanun-u İlahîye muhtaçtır. O vesileye müraat etmeyen veya tenbellikle namazı terkeden veyahut kıymetini bilmeyen; ne kadar cahil, ne derece hâsir, ne kadar zararlı olduğunu bilâhere anlar, ama iş işten geçer.
+
+@@ 302
+⟦A1: وَ مِمَّا رَزَقْنَاهُمْ يُنْفِقُونَ⟧ [Meali: "Kendilerine rızık olarak verdiklerimizden muhtaçların ihtiyaçlarını giderirler." Bakara Sûresi, 2:3.]
+
+@@ 303
+Bu kelâmın mâkabliyle nazmını îcab ettiren münasebet ise: Namaz ⟦A1: عِمَادُ الدّ۪ينِ⟧ [Meali: "(Namaz) Dinin direğidir. (Tirmizi, İmân: 8; İbni Mâce, Fiten: 12; Müsned, 5:231, 237; el-Hâkim, el-Müstedrek, 2:76.)] yani dinin direği ve kıvamı olduğu gibi, zekat da İslâmın kantarası, yani köprüsüdür. Demek birisi dini, diğeri asayişi muhafaza eden İlahî iki esastırlar. Bunun için birbiriyle bağlanmışlardır.
+
+## Sonraki bağlam (çevrilmeyecek)
+Zekat ile sadakanın lâyık oldukları mevkilerini bulmak için birkaç şart vardır:
+1- Sadakayı vermekte israf olmaması.

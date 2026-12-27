@@ -104,6 +104,7 @@ eskisehir → エスキシェヒル
 harb i umumi → 世界大戦  ※Birinci: 第一次世界大戦
 dar ul hikmet → イスラーム叡智院（ダールルヒクメ）
 abdulhamid → アブデュルハミト
+hakim → 英明なる御方（ハキーム）  ※Hakîm (hikmet sahibi); Hâkim (hükmeden) ise 統治者・裁定者; mahkeme hâkimi 裁判官; felsefeci "hakîm/hükema" 哲人
 alim → 全知なる御方  ※Alîm; âlim/ülema (şahıs): 学者
 hak → 真理・権利・正当  ※bağlama göre; ihkak-ı hak 権利の実現
 sefaatci → 執り成し手
@@ -111,6 +112,26 @@ tercuman → 代弁者  ※mecazî
 vesselam → 平安あれ（ワッサラーム）
 ziya → 光輝  ※nur'dan ayrı
 mesreb → 流儀
+fitne → 騒乱（フィトナ）  ※sahabe devri
+kaside → 頌詩（カスィーダ）
+elif → アリフ
+cengiz → チンギス・ハーン
+dustur → 規範
+fazilet → 徳
+isar → イーサール（他者を己に優先させること）
+dellal → 触れ役  ※Kur'an dellâlı
+mertebe → 位階  ※Lem'a-i Arabiye
+camiiyet → 包括性
+kaside i celcelutiye → 『ジャルジャルーティーヤの頌詩』
+fikra → 小節（第六の小節）  ※Yirminci Mektub, İkinci Makam
+muftu → ムフティー
+vekil → 委ねられる御方（ワキール）  ※ni'mel vekil
+tahdis i nimet → 授かった恵みを語り伝えること
+suhuf → 書巻（スフフ）
+isarat i kuraniye → 『クルアーンの示唆』  ※Birinci Şua
+kelime → 句（第一の句…第十一の句）  ※Yirminci Mektub'un onbir kelimesi
+mirac risalesi → 「昇天（ミウラージュ）の論考」
+radiyallahu anh → ラディヤッラーフ・アンフ（アッラーのご満悦が彼にあれ）  ※terkip olarak
 
 ## Önceki bağlam (çevrilmeyecek)
 …uz dörde, tâ ellidörde tam tamına tevafukla, o herc ü merc içinde Kur'anın nurunu muhafazaya çalışanlar içinde Resail-in Nur müellifi yirmidörtte (1324) ve Resail-in Nur'un mukaddematı otuzdörtte (1334) ve Resail-in Nur'un nuranî cüzleri ve fedakâr şakirdleri ellidörtte (1354) mukabeleye çalışmaları göze çarpıyor. Hattâ hakikat-ı hali bilmeyen bir kısım ehl-i siyaseti telaşa sevkettiler ve bu itfa sû'-i kasdına karşı tenvir vazifesini tam îfa ettiklerinden bu âyetin mana-yı işarîsi cihetinde bir medar-ı nazarı olduklarına kuvvetli bir emaredir. Şimdi İslâmlar içinde Nur-u Kur'ana muhalif haletlerin ekserîsi, o sû'-i kasdların ve Sevr Muahedesi gibi gaddarane muahedelerin vahîm neticeleridir.
@@ -126,11 +147,13 @@ Yirmidokuzuncu Âyet:
 Sure-i İbrahim'in başında ⟦A1: الٓرٰ كِتَابٌ اَنْزَلْنَاهُ اِلَيْكَ لِتُخْرِجَ النَّاسَ مِنَ الظُّلُمَاتِ اِلَى النُّورِ بِاِذْنِ رَبِّهِمْ اِلٰى صِرَاطِ الْعَز۪يزِ الْحَم۪يدِ⟧ [Meali: "Elif lâm râ. Bu bir kitap ki, insanları Rablerinin izniyle zulümattan çıkarman; kudreti herşeye galip olan ve her türlü hamde lâyık Allahın yoluna kavuşturman için onu sana indirdik." İbrahim Sûresi, 14:1.] âyetidir. Şu âyetin dört-beş cümlesinde dört-beş îma var. Mecmuu bir işaret hükmüne geçer.
 
 == 4196 (tekrar; ÇEVRİLMEYECEK) Birincisi:
+   → 第一は、
 
 @@ 4197
 ⟦A1: اِلَى النُّورِ بِاِذْنِ رَبِّهِمْ⟧ [Meali: "…İnsanları Rablerinin izniyle inkâr karanlıklarından îman nûruna…" İbrahim Sûresi, 14:1.] cümlesi ifade eder ki: "Kitab-ı Mübin vasıtasıyla, ondördüncü asırdaki zulümattan, insanlar biiznillah Kur'andan gelen bir nura çıkarlar." Bu meal ve hususan nur lafzı, Resail-in Nur'a mutabık olduğu gibi, makam-ı cifrîsi şeddeli "nun" iki "nun" olmak üzere bin üçyüz otuzsekiz veya dokuz (1338-1339) ederek harb-i umumî zulümatında te'lif edilen Resail-in Nur'un fatihası olan İşarat-ül İ'caz Tefsiri, o zulmetler içindeki zuhuru tarihine tam tamına tevafuku ve âyetteki Nur kelimesi Risale-i Nur'daki Nur lafzına îma ile bakıyor.
 
 == 4198 (tekrar; ÇEVRİLMEYECEK) İkincisi:
+   → 第二は、
 
 @@ 4199
 ⟦A1: اِلٰى صِرَاطِ الْعَز۪يزِ الْحَم۪يدِ⟧ [Meali: "…Kudreti herşeye galip olan ve her türlü hamde lâyık olan Allahın yoluna…" İbrahim Sûresi, 14:1.] cümlesi evvelki cümledeki Nur'u tarif ederek der: O Nur Cenab-ı Hakk'ın izzet ve mahmudiyetini gösteren yoldur. Bu cümlenin makam-ı ebcedîsi beşyüz kırk sekiz veya elli (548-550) olarak Resail-in Nur'un şeddeli "nun" bir "nun" olmak üzere ⟦P721⟧ adedi olan beşyüz kırksekize tam tamına tevafuk eder. Eğer okunmayan iki "elif" sayılsa, mertebesine işaret eden iki farkla yine tam tamına tevafuk eder. Bu îmayı teyid eden, hem letafetlendiren bir münasebet var. Şöyle ki:
@@ -142,26 +165,34 @@ Sure-i İbrahim'in başında ⟦A1: الٓرٰ كِتَابٌ اَنْزَلْن
 Hem sâbık âyetlerde ise, Resail-in Nur'un ikinci ismine tevafukla işaret eden umum o âyetler, dehşetli asır olan Hülâgu ve Cengiz asrına dahi îma ederler. Hattâ o âyetlerin hem o asra, hem bu asra îmaları içindir ki, Hazret-i Ali (R.A.) Ercuze'sinde ve Gavs-ı A'zam (R.A.) Kasidesinde Resail-in Nur'a kerametkârane işaret ettikleri vakit hem o asra, hem şu asra bakıp hiddetle işaret etmişler.
 
 == 4202 (tekrar; ÇEVRİLMEYECEK) Üçüncüsü:
+   → 第三は、
 
 @@ 4203
 ⟦A1: مِنَ الظُّلُمَاتِ⟧ kelimesindeki ⟦A2: الظُّلُمَاتِ⟧ ın adedi bin üçyüz yetmişiki (1372) ederek bu asrın zulümleri, zulmetleri ne vakte kadar devam edeceğini, o zulmetlerin içinde bir Nur daima tenvire çalışacağına îma ile Risale-i Nur'un tenvirine remzen bakar.
 
 == 4204 (tekrar; ÇEVRİLMEYECEK) Dördüncüsü:
+   → 第四は、
 
 @@ 4205
 ⟦A1: لِتُخْرِجَ النَّاسَ⟧ cümlesi diyor ki: "Bin üçyüz kırkbeşte (1345) Kur'andan gelen bir Nur ile insanlar karanlıklardan ışıklara çıkarılacak." Bu meal ise, bin üçyüz kırkbeşte fevkalâde tenvire başlayan Resail-in Nur'a tam tamına cifirce, hem mealce muvafık ve mutabık olmakla Risale-i Nur'un makbuliyetine îma belki remzediyor.
 
 == 4206 (tekrar; ÇEVRİLMEYECEK) Beşincisi:
+   → 第五は、
 
 @@ 4207
 ⟦A1: الٓرٰ كِتَابٌ اَنْزَلْنَاهُ اِلَيْكَ⟧ [Meali: "Elif lâm râ. Bu bir kitap ki, onu sana indirdik…" İbrahim Sûresi, 14:1.] deki ⟦A2: اِلَيْكَ⟧ [Meali: Sana.] kelimesi Kur'ana has baktığı için hariç kalmak üzere, ⟦A3: الٓرٰ كِتَابٌ اَنْزَلْنَاهُ⟧ cümlesinin makamı Risalet-ün Nur'un birinci ismine tam tamına tevafuk ⟦P722⟧ etmesi Risalet-ün Nur'un, Kitab-ı Münzel'in tam bir tefsiri ve manası olduğunu ve ondan yabani olmadığını remzen ifade eder. Çünki ⟦A4: الٓرٰ⟧ üçyüz sekseniki, ⟦A5: كِتَابٌ⟧ dörtyüz yirmiüç, ⟦A6: اَنْزَلْنَاهُ⟧ yüz kırkdört, yekûnü dokuzyüz kırkdokuz (949); eğer tenvin "nun" sayılsa dokuzyüz doksandokuz (999) ederek Risalet-ün Nur'un -eğer şeddeli "nun" bir "nun" sayılsa- adedi olan dokuzyüz kırksekize eğer şeddeli "nun" iki "nun" olsa, dokuzyüz doksansekize (998) sırlı (yani vahiy olmadığını ifade için) bir tek farkla tevafuk edip ona îma eder.
 
 == 4208 (tekrar; ÇEVRİLMEYECEK) Elhasıl:
+   → 要するに
 
 @@ 4209
 Bu bir tek âyette mezkûr beş cümlenin münasebet-i maneviyeyi gözeterek beş aded îmaları bir kuvvetli işaret, belki bir delalet hükmüne geçebilir kanaatı bana bunu yazdırdı. Hata etmişsem Kitab-ı Mübin'i şefaatçı edip Erhamürrâhimîn'den kusurumun afvını niyaz ederim.
 
-== 4210 (sonra çevrilecek, ATLA) سُبْحَانَكَ لَا عِلْمَ لَنَٓا اِلَّا مَا عَلَّمْتَنَٓا اِنَّكَ اَنْتَ الْعَل۪يمُ الْحَك۪يمُ …
+@@ 4210
+⟦A1: سُبْحَانَكَ لَا عِلْمَ لَنَٓا اِلَّا مَا عَلَّمْتَنَٓا اِنَّكَ اَنْتَ الْعَل۪يمُ الْحَك۪يمُ⟧ [Meali: "Seni her türlü noksandan tenzih ederiz. Senin bize öğrettiğinden başka bilgimiz yoktur. Muhakkak ki Sen, ilmi ve hikmeti herşeyi kuşatan Alîm-i Hakîmsin." Bakara Sûresi, 2:32.]
+~~ BENZER sozler:00068
+~~ KAYNAK: سُبْحَانَكَ لَا عِلْمَ لَنَٓا اِلَّا مَا عَلَّمْتَنَٓا اِنَّكَ اَنْتَ الْعَل۪يمُ الْحَك۪يمُ 
+~~ ÇEVİRİSİ: سُبْحَانَكَ لَا عِلْمَ لَنَٓا اِلَّا مَا عَلَّمْتَنَٓا اِنَّكَ اَنْتَ الْعَل۪يمُ الْحَك۪يمُ［「あなたに讃えあれ。あなたがわれらに教え給うたもののほか、われらに知識はない。まことにあなたこそは、全知なる御方、英明なる御方であられる」（雌牛章2:32）］
 
 == 4212 (tekrar; ÇEVRİLMEYECEK) بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ 
    → بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ［「慈悲あまねく慈愛深きアッラーの御名によって」］
@@ -241,6 +272,7 @@ Bir İfade-i Meram
 Evet Onsekizinci ve Yirmisekizinci Lem'alarda izah ve isbat edilen iki zahir kerametini teyid ve takviye ederek Kaside-i Celcelutiye'sinde Siracünnur'dan sarahat derecesinde haber verdiği gibi, yine o kasidede Siracünnur'un en namdar risalelerine parmak basıyor, âdeta alkışlıyor; ve sekiz aded remz ile meşhur bir kısım risalelerini gösteriyor.
 
 == 4240 (tekrar; ÇEVRİLMEYECEK) Birincisi:
+   → 第一は、
 
 @@ 4241
 Risale-i Nur'a tasrih eden ⟦A1: تُقَادُ سِرَاجُ النُّورِ سِرًّا بَيَانَةً⟧ [Meali: Siracün-Nur (Nur Kandili) gizliden gizliye yanıp intişar eder, yayılır.] fıkrasından sonra Süryanî lisanıyla esma-i hüsnadan istimdad ve suver-i Kur'aniye ile bir münacat yapıyor. Tam otuzüç surelerle öyle garib ve manidar bir tarzda zikrediyor ki; bir kısım sırları ve gaybî haberleri dahi bildirmek istediği anlaşılıyor. Ben sıkıntılı bir zamanda İmam-ı Ali'nin (Radıyallahü Anh) Âyet-ül Kübra namını verdiği Yedinci Şua'ı bitirdiğim aynı vakitte -itikadımca bana acele bir mükâfat ve bir ücret olarak- geceleyin Celcelutiye'yi okudum. Birden bir ihtar-ı gaybî gibi kalbime denildi: İmam-ı Ali Radıyallahü Anh, Risale-i Nur ile çok meşguldür. Mecmuundan haber verdiği gibi kıymetdar risalelerine de işaret derecesinde remzedip îma ediyor. Eğer sarih bir surette gaybdan haber vermek çok zararları bulunduğundan, hikmete münafî olduğu cihetle hikmet-i İlahiye tarafından yasak olmasa idi tasrih edecekti. Meselâ; sureleri ta'dad ederken, yirmibeşinciye geldiği vakit diyor ki:

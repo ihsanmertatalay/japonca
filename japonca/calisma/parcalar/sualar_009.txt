@@ -34,7 +34,9 @@ cemal → 美（ジャマール）
 kemal → 完全性  ※kemal-i intizam: 完全なる秩序; kemalât: 諸々の完成・完全性
 uluhiyet → 神性（ウルーヒーヤ）
 rububiyet → 主性（ルブービーヤ）  ※養い育て統べる主としての働き
+hakimiyet → 統治・主権
 azamet → 偉大さ
+hasmet → 荘厳さ
 kudret → 御力  ※insan/mahluk için 力
 hikmet → 叡智  ※felsefe/tabiî ilim manasında 哲学・学問; "hikmet-i beşeriye" 人間の哲学
 inayet → 恩顧
@@ -43,30 +45,53 @@ ikram → 厚遇・恩賜  ※ikram-ı İlahî アッラーの恩賜
 rahmet → 慈悲
 sefkat → 慈愛
 kader → 定命（カダル）
+ars i azam → 至大なる玉座（アルシュ）
 ars → 玉座（アルシュ）
+sikke → 刻印
 kur an i mu ciz → 奇跡の語りなるクルアーン  ※Kur'an-ı Mu'ciz-ül Beyan
 furkan → 識別の書（フルカーン）
 kelamullah → アッラーの御言葉
+i caz → 奇跡性（イウジャーズ）  ※i'caz 模倣を許さぬ奇跡性; îcaz (kısalık) ise 簡潔さ
 mucize → 奇跡  ※mu'cizat 諸奇跡
 ayet → 御言葉（アーヤ）  ※Kur'an âyeti; kevnî delil manasında 徴; sayı verirken 節
+ayat → 御言葉・徴
 sure → 章  ※sure adı §7
 vahy → 啓示（ワフイ）
 ilham → 霊感（イルハーム）
+nuzul → 啓示の降下
+tefsir → 解釈（タフスィール）  ※eser için 注釈書
 belagat → 修辞の妙（バラーガ）  ※ilm-i belâgat 修辞学
+risalet → 使徒性
 mirac → 昇天（ミウラージュ）
+kab i kavseyn → 二張りの弓の間合い  ※Necm 53:9
 vacib → 必須（ワージブ）  ※kelâm/felsefede 必然（的存在）
+teslim → 帰順  ※silah/evrak teslimi vb. ise bağlama göre
+tesbih → 讃美（タスビーフ）  ※alet ise 数珠
+hamd → 称讃
 sena → 賛辞
+zikir → 唱念（ズィクル）  ※"söz etme" manasında 言及
+fikir → 思索・考え
+ibadet → 崇拝行為（イバーダ）
+abd → しもべ
 iman → 信仰（イーマーン）  ※parantez yalnız ilk geçişte
+hakaik i kuraniye → クルアーンの諸真理
 hakikat → 真理  ※bir şeyin iç yüzü manasında 真実相・実相
+hakaik → 諸真理
+ilhad → 背信  ※ehl-i ilhad 背信の徒, mülhid 背信者
 hasir → 復活（ハシュル）  ※haşr-i cismanî 肉体の復活, haşr-i a'zam 最大の復活
+hesab → 清算  ※âhiret hesabı
 mizan → 秤（ミーザーン）  ※düzen/ölçü manasında 均衡・尺度
+saadet i dareyn → 両世の幸福
 kevser → カウサル
 melaike → 天使
+israfil → イスラーフィール
 ruhani → 霊的存在  ※ruhaniyat 霊的存在たち; sıfat ise 霊的な
 ecel → 定められた寿命（アジャル）
+gayb → 不可視（ガイブ）  ※gaybî 不可視界よりの
 dunya → 現世  ※yerküre/âlem manasında 世界
 fani → はかない・滅びゆく
 baki → 永続する
+fena → 消滅  ※kötü manasında 悪い; tasavvufta 滅却（ファナー）
 ezeli → 無始の
 ebedi → 永遠の
 sermedi → 常久の
@@ -85,27 +110,50 @@ muhal → 不可能  ※farz-ı muhal: 不可能を仮定するならば
 ilmelyakin → 知識による確信（イルム・アルヤキーン）
 aynelyakin → 目睹による確信（アイン・アルヤキーン）
 hakkalyakin → 体得による確信（ハック・アルヤキーン）
+yakin → 確信  ※mekân/zaman yakınlığına dikkat
 ilm i kelam → 神学（カラーム学）  ※İslâm kelâmı: 必ず（カラーム学）付き
+kalb → 心  ※organ ise 心臓
 akil → 理性
+vicdan → 良心
 mahiyet → 本質
+nokta i istinad → 拠り所
+sidk → 誠実
+sevab → 報奨
+nev i beser → 人類
 nev i insan → 人類
+veli → 聖者（ワリー）  ※evliya 聖者たち
 kutub → 極（クトゥブ）  ※kutb-u a'zam 最大の極
+gavs i azam → 最大の救援者（ガウス・アーザム）  ※Abdülkadir Geylanî
+gavs → 救援者（ガウス）
 kesf → 霊的開示（カシュフ）  ※fennî keşif: 発見
+tevafuk → 符合（タワーフク）
+ehl i iman → 信仰の徒
 risale i nur → 『リサーレイ・ヌール』  ※kitap külliyatı; 『』ile
+risalet un nur → 『リサーレトゥン・ヌール』
+resail un nur → 『リサーレイ・ヌール』の諸論考
 risale → 論考
+risaleler → 諸論考
+ustad → 師  ※hitapta わが師よ／師; Üstadımız われらの師
 sozler → 『言葉集』  ※tek söz: 第〜の言葉
 soz → 言葉  ※Yirminci Söz: 第二十の言葉
 mektub → 書簡  ※Yirminci Mektub: 第二十の書簡; sıradan mektup: 手紙
+lem alar → 『閃光集』
+lem a → 閃光  ※Otuzuncu Lem'a: 第三十の閃光
 zerre → 微粒子
 katre → 『雫（カトラ）』
+tilsim → 謎・封印された秘密（ティルスム）
 hizmet → 奉仕
+imam i ali → アリー  ※İmam-ı Ali: イマーム・アリー
 adem → アーダム  ※aleyhisselâm; "adem" (yokluk) ise 無
+kabe → カアバ
+sam → ダマスカス
 misir → エジプト
 unsur → 元素・要素  ※kavmî bağlamda 民族
 semavat → 諸天
 nebatat → 植物
 hayvanat → 動物
 zihayat → 生命あるもの
+zisuur → 意識あるもの
 manzume i semsiye → 太陽系
 kehkesan → 銀河
 seyyarat → 惑星
@@ -116,14 +164,64 @@ kadir → 全能なる御方  ※Kadîr; Leyle-i Kadir ayrıdır
 mudebbir → 差配し給う御方
 murebbi → 養い育て給う御方
 ism i → 御名  ※İsm-i Rahman: 「慈悲あまねく御方」の御名
+taklid → 模倣
+hilkat → 創造
 icad → 存在を与えること
 hak → 真理・権利・正当  ※bağlama göre; ihkak-ı hak 権利の実現
 batil → 虚偽・偽り
 vucud → 存在  ※beden manasında 身体
 kufv → 比類
+zevk → 内なる味わい（ザウク）  ※manevî
+tercuman → 代弁者  ※mecazî
+vesselam → 平安あれ（ワッサラーム）
+mazhar → 顕れの場
 ziya → 光輝  ※nur'dan ayrı
+hallak → 創造してやまぬ御方
 defter i amal → 行いの記録簿
 kabiliyet → 受容力
+habibullah → アッラーに愛されし御方（ハビーブッラー）
+nesir → ナスル（鷲）  ※hamele-i arş meleği
+idam i ebedi → 永遠の処刑
+masiva → アッラー以外のもの（マースィワー）
+huzur → 御前にあるという自覚（フズール）  ※gafletin zıddı
+kaside → 頌詩（カスィーダ）
+aktab → 枢軸（クトゥブ）たる大聖者たち
+masdar → 源泉  ※müessir kaynak
+dustur → 規範
+tevfik → 御助け（タウフィーク）
+ihtira → 無からの創出（イフティラー）
+ibda → 先例なき創始（イブダー）
+insa → 築き上げること（インシャー）
+kadir i kulli sey → 万物に対して全能なる御方
+sadik → サードゥク  ※şahıs
+mulk → 外的王国（ムルク）  ※melekût mukabili
+tanzim → 秩序づけ  ※fiil-i tanzim
+tezyin → 飾りつけ
+hallakiyet → 創造の御業
+mertebe → 位階  ※Lem'a-i Arabiye
+kull → 全体（クッル）
+kulli → 普遍なるもの（クッリー）
+cuzi → 個別なるもの（ジュズイー）
+usul ud din → 宗教の根本原理の学（ウスール・アッディーン）
+muvazene → 均衡
+alim i kulli sey → 万物を知り給う御方
+icma → 合意（イジュマー）
+maslahat → 福利
+imkanat → 可能性（イムカーン）
+hasir ve nesir → 復活と蘇り
+muaraza → 対抗
+muallakat i seba → 七つのムアッラカート（掲げられし詩）
+dunya seyyahi → 世界の旅人
+mutekellim i ezeli → 無始より語り給う御方
+sikk → シック  ※kâhin
+muhakkik → 究明の学者／究明を極めた
+aziz → 威力並びなき御方（アズィーズ）  ※esmâ
+mevcud → 存在し給う御方（マウジュード）  ※isim
+kelime → 句（第一の句…第十一の句）  ※Yirminci Mektub'un onbir kelimesi
+al ve ashab → 一族（アール）と教友（アスハーブ）
+muhammed i kureysi → クライシュ族のムハンマド
+radiyallahu anh → ラディヤッラーフ・アンフ（アッラーのご満悦が彼にあれ）  ※terkip olarak
+sahsiyet → 人格
 
 ## Önceki bağlam (çevrilmeyecek)
 Altıncısı:
@@ -132,51 +230,98 @@ Yedincisi:
 
 ## BİRİMLER
 
-== 617 (sonra çevrilecek, ATLA) Âl ve ashab namında ve nev'-i beşerin enbiyadan sonra feraset ve dirayet ve kemalâtla en meşhuru ve en muhterem ve en namdarı ve en dindar ve keskin nazarlı taife-i azîmesi; kemal-i merak ile ve gayet…
+@@ 617
+Âl ve ashab namında ve nev'-i beşerin enbiyadan sonra feraset ve dirayet ve kemalâtla en meşhuru ve en muhterem ve en namdarı ve en dindar ve keskin nazarlı taife-i azîmesi; kemal-i merak ile ve gayet dikkat ve nihayet ciddiyetle, bu zâtın bütün gizli ve aşikâr hallerini ve fikirlerini ve vaziyetlerini taharri ve teftiş ve tedkik etmeleri neticesinde; bu zâtın dünyada en sadık ve ⟦P131⟧ en yüksek ve en haklı ve hakikatlı olduğuna ittifak ile ve icma' ile sarsılmaz tasdikleri ve kuvvetli imanları, güneşin ziyasına delalet eden gündüz gibi bir delildir, diye anladı.
+~~ BENZER mektubat:01833
+~~ KAYNAK: Âl ve Ashab namında nev'-i beşerin Enbiyadan sonra feraset ve dirayet ve kemalâtla en meşhur, en muhterem, en namdarı, en dindar, en keskin nazarlı taife-i azîmesi; kemal-i merak ile ve gayet dikkat ve nihayet ciddiyetle, bu zâtın bütün gizli ve aşikâr hallerini ve fikirlerini ve vaziyetlerini taharri ve teftiş ve tedkik etmeleri neticesinde, bu zâtın dünyada en sadık ve en yüksek ve en haklı ve hakikatlı olduğuna ittifakla, icma' ile sarsılmaz tasdikleri ve kuvvetli imanları, Güneş'in ziyasına delalet eden gündüz gibi bir delildir, diye anladı.
+~~ ÇEVİRİSİ: 一族（アール）と教友（アスハーブ）の名のもとに、人類のうちで預言者たちに次いで、洞察と見識と諸々の完全性とにおいて最も名高く、最も敬われ、最も名だたる、最も信仰篤く、最も鋭い眼識をもつ偉大なる一団は、この上ない関心をもって、きわめて注意深く、極みまで真剣に、この御方の、隠れた、また露わなすべてのあり様と、考えと、振る舞いとを探り、調べ、綿密に究めた。その結果として彼らは、この御方がこの世で最も誠実であり、最も高く、最も正しく、最も真理に根ざした御方であることを、全員一致して、合意をもって、揺るぎなく真実と認め、力強い信仰を抱いた。これは、太陽の光輝を指し示す昼のような一つの証拠である――旅人はそう理解した。
 
 == 618 (tekrar; ÇEVRİLMEYECEK) Sekizincisi:
+   → 第八は、
 
 == 619 (tekrar; ÇEVRİLMEYECEK) Bu kâinat, nasılki kendini icad ve idare ve tertib eden ve tasvir ve takdir ve tedbir ile bir saray gibi, bir kitab gibi, bir sergi gibi, bir temaşagâh gibi tas…
+   → この万有は、己を存在せしめ、治め、秩序立て、そして描き、定め、取り計らいつつ、一つの宮殿のように、一冊の書物のように、一つの展覧会のように、一つの観覧の場のように司り給う、その造り主と書き手と彩りの匠とを指し示している。それと同じように、万…
 
 == 620 (tekrar; ÇEVRİLMEYECEK) Dokuzuncusu:
+   → 第九は、
 
-== 621 (sonra çevrilecek, ATLA) Madem bu san'atlı ve hikmetli masnuatıyla kendi hünerlerini ve san'atkârlığının kemalâtını teşhir etmek ve bu süslü, zînetli nihayetsiz mahlukatıyla kendini tanıttırmak ve sevdirmek ve bu lezzetli ve …
+@@ 621
+Madem bu san'atlı ve hikmetli masnuatıyla kendi hünerlerini ve san'atkârlığının kemalâtını teşhir etmek ve bu süslü, zînetli nihayetsiz mahlukatıyla kendini tanıttırmak ve sevdirmek ve bu lezzetli ve kıymetli hesabsız nimetleriyle kendine teşekkür ve hamd ettirmek ve bu şefkatli ve himayetli umumî terbiye ve iaşe ile, hattâ ağızların en ince zevklerini ve iştihaların her nev'ini tatmin edecek bir surette ihzar edilen Rabbanî it'amlar ve ziyafetler ile, kendi rububiyetine karşı minnetdarane ve müteşekkirane ve perestişkârane ibadet ettirmek ve mevsimlerin tebdili ve gece gündüzün tahvili ve ihtilafı gibi, azametli ve haşmetli tasarrufat ve icraat ve dehşetli ve hikmetli faaliyet ve hallakıyet ile, kendi uluhiyetini izhar ederek, o uluhiyetine karşı iman ve teslim ve inkıyad ve itaat ettirmek ve her vakit iyiliği ve iyileri himaye, fenalığı ve fenaları izale ve semavî tokatlar ile zalimleri ve yalancıları imha etmek cihetiyle, hakkaniyet ve adaletini göstermek isteyen perde arkasında birisi var. Elbette ve herhalde, o gaybî zâtın yanında en sevgili mahluku ve en doğru abdi ve onun mezkûr maksadlarına tam hizmet ederek, hilkat-i kâinatın tılsımını ve muammasını hall ve keşfeden ve daima o Hâlıkının namına hareket eden ve ondan istimdad eden ve muvaffakıyet isteyen ve onun tarafından imdada ve tevfike mazhar olan ve Muhammed-i Kureyşî denilen bu zât olacak. (A.M.)
+~~ BENZER mektubat:01837
+~~ KAYNAK: Madem bu san'atlı ve hikmetli masnuatıyla kendi hünerlerini ve san'atkârlığının kemalâtını teşhir etmek.. ve bu süslü ve zînetli nihayetsiz mahlukatıyla kendini tanıttırmak ve sevdirmek.. ve bu lezzetli ve kıymetli hesabsız nimetleriyle kendine teşekkür ve hamd ettirmek.. ve bu şefkatli ve himayetli umumî terbiye ve iaşe ile, hattâ ağızların en ince zevklerini ve iştihaların her nev'ini tatmin edecek bir surette ihzar edilen Rabbanî it'amlar ve ziyafetlerle, kendi rububiyetine karşı minnetdarane, müteşekkirane ve perestişkârane ibadet ⟦P220⟧ ettirmek.. ve mevsimlerin tebdili ve gece ve gündüzün tahvili ve ihtilafı gibi, azametli ve haşmetli tasarrufat ve icraat ve dehşetli ve hikmetli faaliyet ve Hallakıyet ile, kendi uluhiyetini izhar ederek, o uluhiyete karşı iman ve teslim ve inkıyad ve itaat ettirmek.. ve her vakit iyiliği ve iyileri himaye ve fenalığı ve fenaları izale ve semavî tokatlarla zalimleri ve yalancıları imha etmek cihetiyle, hakkaniyet ve adaletini göstermek isteyen perde arkasında birisi var. Elbette ve her halde o gaybî zâtın yanında en sevgili mahluku ve en doğru abdi; onun mezkûr maksadlarına tam hizmet ederek, hilkat-i kâinatın tılsımını ve muammasını hall ve keşfeden ve daima o Hâlıkının namına hareket eden ve ondan istimdad eden ve muvaffakıyet isteyen ve onun tarafından imdada ve tevfike mazhar olan Muhammed-i Kureyşî (A.M.) denilen bu zât olacak!..
+~~ ÇEVİRİSİ: 匠の技と叡智に満ちたこの御作品をもって、御自らの妙技と、造り手としての御技の諸々の完全性とを展示すること、飾られ、装われたこの果てしない被造物をもって、御自らを知らしめ、愛させること、美味にして価値あるこの数知れぬ恵みをもって、御自らに感謝と称讃とを捧げさせること、慈愛と庇護に満ちたこのあまねき養育と糧の給与とをもって、さらには、口の最も細やかな味わいと、食欲のあらゆる種類とを満たすような形で調えられた、主の御馳走と饗宴とをもって、御自らの主性（ルブービーヤ）に対し、恩義を感じ、感謝し、崇め慕いつつ、崇拝行為を⟦P220⟧なさしめること、季節の移り変わりや、夜と昼の転換と交替のような、偉大にして荘厳なる采配と御業、畏るべく叡智に満ちた御働きと、創造してやまぬ御働きとをもって、御自らの神性（ウルーヒーヤ）を顕し、その神性に対して、信仰と帰順と服従と従順とをなさしめること、そしてつねに、善と善き者たちとを庇護し、悪と悪しき者たちとを取り除き、天よりの平手打ちをもって不義なる者たちと偽る者たちとを滅ぼし去ることをもって、御自らの正しさと公正とを示すこと――これらを望み給う御方が、帳の背後におられる。そうである以上、必ずや、いかなる場合にも、その不可視なる御方の御もとで最も愛される被造物であり、最も真実なるしもべであるのは、かれの上述の諸目的に余すところなく仕え、万有の創造の封印された秘密（ティルスム）と謎とを解き、見いだし、つねにその創造主の御名において振る舞い、かれに助けを求め、成功を願い、かれの側から助けと成就の恵み（タウフィーク）とを授かる、クライシュ族のムハンマド（彼に祝福と平安あれ）と呼ばれる、この御方であろう！
 
 == 622 (tekrar; ÇEVRİLMEYECEK) Hem aklına dedi: Madem bu mezkûr dokuz hakikatlar bu zâtın sıdkına şehadet ederler; elbette bu âdem, benî-Âdemin medar-ı şerefi ve bu âlemin medar-ı iftiharıdır…
+   → また、己の理性に言った。「上に述べたこの九つの真理が、この御方の真実さを証言している以上、必ずや、この御方こそは、アーダムの子らの栄誉の基であり、この世界の誇りの基である。この御方が『世界の誉れなる御方』、『アーダムの子らの栄誉』と呼ばれる…
 
-== 623 (sonra çevrilecek, ATLA) İşte gel bak! Bu hârika zâtın yüzer zahir ve bahir kat'î mu'cizelerinin kuvvetine ve dinindeki binler âlî ve esaslı hakikatlarına istinaden, bütün davalarının esası ve bütün hayatının gayesi; Vâcib-ül…
+@@ 623
+İşte gel bak! Bu hârika zâtın yüzer zahir ve bahir kat'î mu'cizelerinin kuvvetine ve dinindeki binler âlî ve esaslı hakikatlarına istinaden, bütün davalarının esası ve bütün hayatının gayesi; Vâcib-ül Vücud'un vücuduna ve vahdetine ve sıfâtına ve esmasına delalet ve şehadet ve o Vâcib-ül Vücud'u isbat ve ilân ve i'lam etmektir.
+~~ BENZER mektubat:01839
+~~ KAYNAK: İşte gel bak: Bu hârika zâtın yüzer zahir ve bahir kat'î mu'cizelerinin kuvvetine ve dinindeki binler âlî ve esaslı hakikatlarına istinaden bütün davalarının esası ve bütün hayatının gayesi, Vâcib-ül Vücud'un vücuduna ve vahdetine ve sıfâtına ve esmasına delalet ve şehadet ve o Vâcib-ül Vücud'u isbat ve ilân ve i'lam etmektir. Demek bu kâinatın bir manevî güneşi ve Hâlıkımızın en parlak bürhanı, bu Habibullah denilen zâttır ki; onun şehadetini teyid ve tasdik ve imza eden, aldanmaz ve aldatmaz üç büyük icma' var:
+~~ ÇEVİRİSİ: さあ、来て見よ。この驚異的な御方が、その幾百もの明らかにして輝かしい決定的な奇跡の力と、その宗教のうちにある幾千もの高遠にして根本的な真理とに拠りつつ、そのすべての主張の基礎とし、その全生涯の目的とされたのは、必然的に在る御方の、存在と一性と諸属性と諸々の御名とを指し示し、証言し、その必然的に在る御方を証明し、宣言し、告げ知らせることである。すなわち、この万有の一つの精神的な太陽、われらの創造主の最も輝かしい論証は、アッラーに愛されし御方（ハビーブッラー）と呼ばれる、この御方なのである。その証言を裏づけ、真実と認め、これに署名する、欺かれることも欺くこともない、三つの大いなる合意がある。
 
-== 624 (sonra çevrilecek, ATLA) Demek bu kâinatın manevî güneşi ve Hâlıkımızın en parlak bir bürhanı bu Habibullah denilen zâttır ki; onun şehadetini teyid ve tasdik ve imza eden aldanmaz ve aldatmaz üç büyük icma' var:…
+@@ 624
+Demek bu kâinatın manevî güneşi ve Hâlıkımızın en parlak bir bürhanı bu Habibullah denilen zâttır ki; onun şehadetini teyid ve tasdik ve imza eden aldanmaz ve aldatmaz üç büyük icma' var:
+~~ BENZER mektubat:01839
+~~ KAYNAK: İşte gel bak: Bu hârika zâtın yüzer zahir ve bahir kat'î mu'cizelerinin kuvvetine ve dinindeki binler âlî ve esaslı hakikatlarına istinaden bütün davalarının esası ve bütün hayatının gayesi, Vâcib-ül Vücud'un vücuduna ve vahdetine ve sıfâtına ve esmasına delalet ve şehadet ve o Vâcib-ül Vücud'u isbat ve ilân ve i'lam etmektir. Demek bu kâinatın bir manevî güneşi ve Hâlıkımızın en parlak bürhanı, bu Habibullah denilen zâttır ki; onun şehadetini teyid ve tasdik ve imza eden, aldanmaz ve aldatmaz üç büyük icma' var:
+~~ ÇEVİRİSİ: さあ、来て見よ。この驚異的な御方が、その幾百もの明らかにして輝かしい決定的な奇跡の力と、その宗教のうちにある幾千もの高遠にして根本的な真理とに拠りつつ、そのすべての主張の基礎とし、その全生涯の目的とされたのは、必然的に在る御方の、存在と一性と諸属性と諸々の御名とを指し示し、証言し、その必然的に在る御方を証明し、宣言し、告げ知らせることである。すなわち、この万有の一つの精神的な太陽、われらの創造主の最も輝かしい論証は、アッラーに愛されし御方（ハビーブッラー）と呼ばれる、この御方なのである。その証言を裏づけ、真実と認め、これに署名する、欺かれることも欺くこともない、三つの大いなる合意がある。
 
 == 625 (tekrar; ÇEVRİLMEYECEK) Birincisi:
+   → 第一は、
 
-== 626 (sonra çevrilecek, ATLA) "Eğer perde-i gayb açılsa yakînim ziyadeleşmeyecek" diyen İmam-ı Ali (Radıyallahü Anh) ve yerde iken arş-ı a'zamı ve İsrafil'in azamet-i heykelini temaşa eden Gavs-ı A'zam (K.S.) gibi keskin nazar ve …
+@@ 626
+"Eğer perde-i gayb açılsa yakînim ziyadeleşmeyecek" diyen İmam-ı Ali (Radıyallahü Anh) ve yerde iken arş-ı a'zamı ve İsrafil'in azamet-i heykelini temaşa eden Gavs-ı A'zam (K.S.) gibi keskin nazar ve gaybbîn gözleri bulunan binler aktab ve evliya-i azîmeyi câmi' ve Âl-i Muhammed namıyla şöhretşiar-ı âlem olan cemaat-ı nuraniyenin icma' ile tasdikleridir.
+~~ BENZER mektubat:01841
+~~ KAYNAK: "Eğer perde-i gayb açılsa yakînim ziyadeleşmeyecek" diyen İmam-ı Ali (R.A.) ve yerde iken Arş-ı A'zam'ı ve İsrafil'in azamet-i heykelini temaşa eden Gavs-ı A'zam (K.S.) gibi keskin nazar ve gaybbîn gözleri bulunan binler aktab ve evliya-i azîmeyi câmi' ve Âl-i Muhammed Aleyhissalâtü Vesselâm namıyla şöhret-şiar-ı âlem olan cemaat-ı nuraniyenin icma' ile tasdikleridir.
+~~ ÇEVİRİSİ: 「たとえ不可視（ガイブ）の帳が開かれようとも、私の確信が増すことはない」と言ったイマーム・アリー（アッラーのご満悦が彼にあれ）や、地上にありながら、至大なる玉座（アルシュ）とイスラーフィールの巨大なる姿とを眺めた最大の救援者（ガウス・アーザム）（その秘奥が聖められんことを）のように、鋭い眼差しと、不可視を見る眼とをもつ、幾千もの極（クトゥブ）たちと偉大なる聖者たちとを擁し、「ムハンマド（彼に祝福と平安あれ）の一族」の名で世界に名を轟かせている光り輝く集団が、合意をもって真実と認めていることである。
 
 == 627 (tekrar; ÇEVRİLMEYECEK) İkincisi:
+   → 第二は、
 
 == 628 (tekrar; ÇEVRİLMEYECEK) Bedevi bir kavim ve ümmi bir muhitte, hayat-ı içtimaiyeden ve efkâr-ı siyasiyeden hâlî ve kitabsız ve fetret asrının karanlıklarında bulunan ve pek az bir zaman…
+   → 荒野の一民族であり、読み書きを知らぬ環境のうちにあって、社会生活と政治の思想とから遠く離れ、啓典をもたず、啓示の途絶えた時代（ファトラ）の闇の中にありながら、ごくわずかな時のうちに、最も文明的で、知識に富み、社会生活と政治生活とにおいて最も…
 
 == 629 (tekrar; ÇEVRİLMEYECEK) Üçüncüsü:
+   → 第三は、
 
 == 630 (tekrar; ÇEVRİLMEYECEK) Her asırda binlerle efradı bulunan ve her fende dâhiyane ileri giden ve muhtelif mesleklerde çalışan, ümmetinde yetişen hadsiz muhakkik ve mütebahhir ülemasının…
+   → 各時代に幾千もの人を擁し、あらゆる学問において天才的に先へと進み、さまざまな道筋において働き、その共同体のうちに育った、究明を事とし、海のごとき学識をもつ、数限りない学者たちの最も偉大なる集団が、符合（タワーフク）をもって、しかも知識による…
 
 == 632 (tekrar; ÇEVRİLMEYECEK) لَٓا اِلٰهَ اِلَّا اللّٰهُ الْوَاجِبُ الْوُجُودِ اَلْوَاحِدُ الْاَحَدُ الَّذ۪ى دَلَّ عَلٰى وُجُوبِ وُجُودِهِ ف۪ى وَحْدَتِهِ فَخْرُ الْعَالَمِ وَ شَرَفُ نَوْعِ ب…
+   → لَٓا اِلٰهَ اِلَّا اللّٰهُ الْوَاجِبُ الْوُجُودِ الْوَاحِدُ الْاَحَدُ الَّذ۪ى دَلَّ عَلٰى وُجُوبِ وُجُودِهِ ف۪ى وَحْدَتِ…
 
-== 633 (sonra çevrilecek, ATLA) Sonra, bu dünyada hayatın gayesi ve hayatın hayatı iman olduğunu bilen bu yorulmaz ve tok olmaz yolcu, kendi kalbine dedi ki: "Aradığımız zâtın sözü ve kelâmı denilen bu dünyada en meşhur ve en parlak…
+@@ 633
+Sonra, bu dünyada hayatın gayesi ve hayatın hayatı iman olduğunu bilen bu yorulmaz ve tok olmaz yolcu, kendi kalbine dedi ki: "Aradığımız zâtın sözü ve kelâmı denilen bu dünyada en meşhur ve en parlak ve en hâkim ve ona teslim olmayan herkese, her asırda meydan okuyan Kur'an-ı Mu'ciz-ül Beyan namındaki kitaba müracaat edip, o ne diyor, bilelim. Fakat en evvel, bu kitab bizim hâlıkımızın kitabı olduğunu isbat etmek lâzımdır." diye taharriye başladı.
+~~ BENZER sozler:02757
+~~ KAYNAK: Bu dünyada hayatın gayesi ve hayatın hayatı iman olduğunu bilen bu yorulmaz ve tok olmaz dünya seyyahı ve kâinattan Rabbini soran yolcu, kendi kalbine dedi ki: "Aradığımız zâtın sözü ve kelâmı denilen, bu dünyada en meşhur ve en parlak ve en hâkim ve ona teslim olmayan herkese, her asırda meydan okuyan Kur'an-ı Mu'ciz-ül Beyan namındaki kitaba müracaat edip, o ne diyor, bilelim. Fakat en evvel bu kitab, bizim Hâlıkımızın kitabı olduğunu isbat etmek lâzımdır, diye taharriye başladı. Bu seyyah bu zamanda bulunduğu münasebetiyle en evvel manevî i'caz-ı Kur'anînin lem'aları olan Risale-i Nur'a baktı ve onun yüzotuz risaleleri, âyât-ı Furkaniyenin nükteleri ve ışıkları ve esaslı tefsirleri olduğunu gördü. Ve Risale-i Nur, bu kadar muannid ve mülhid bir asırda her tarafa hakaik-i Kur'aniyeyi mücahidane neşrettiği halde, karşısına kimse çıkamadığından isbat eder ki; onun üstadı ve menbaı ve mercii ve güneşi olan Kur'an semavîdir, beşer kelâmı değildir. Hattâ Risale-i Nur'un yüzer hüccetlerinden bir tek hüccet-i Kur'aniyesi olan Yirmibeşinci Söz ile Ondokuzuncu Mektub'un âhiri, Kur'anın kırk vecihle mu'cize olduğunu öyle isbat etmiş ki; kim görmüşse değil tenkid ve itiraz etmek, belki isbatlarına hayran olmuş, takdir ederek çok sena etmiş. Kur'anın vech-i i'cazını ve Hak kelâmullah olduğunu isbat etmek cihetini Risale-i Nur'a havale ederek, yalnız kısa bir işaretle büyüklüğünü gösteren birkaç noktaya dikkat etti.
+~~ ÇEVİRİSİ: この現世において、生の目的にして生の生命とは信仰（イーマーン）であると知る、この疲れを知らず、飽くことを知らぬ世界の旅人、万有に己の主を尋ねて歩む旅ゆく者は、己の心に言った。「われらの探し求める御方の御言葉、御語りと言われ、この世界で最も名高く、最も輝かしく、最も力強く統べる書、そして、これに帰順しないあらゆる者に、いずれの世紀にも挑戦を突きつける、奇跡の語りなるクルアーンという名の書物に尋ね、それが何と言っているかを知ろう。だが、まず何よりも先に、この書物がわれらの創造主の書物であることを立証しなければならない」。そう言って、探究に取りかかった。この旅人は今の時代にいるのであるから、まず最初に、クルアーンの精神的な奇跡性（イウジャーズ）の閃光である『リサーレイ・ヌール』に目を向けた。そして、その百三十の論考が、識別の書（フルカーン）の御言葉（アーヤ）の機微であり、光明であり、根本をなす解釈（タフスィール）であることを見た。『リサーレイ・ヌール』は、かくも頑迷で背信に満ちた世紀にあって、クルアーンの諸真理を、奮闘する者の気概をもって四方へと広めているのに、これに立ち向かい得た者は誰もいない。そのことによって、次のことを立証している。すなわち、その師であり、源泉であり、拠り所であり、太陽であるクルアーンは、天より下されたものであって、人間の言葉ではない、と。現に、『リサーレイ・ヌール』の幾百もの明証のうち、クルアーンについてのただ一つの明証にすぎない第二十五の言葉と、第十九の書簡の末尾とは、クルアーンが四十の側面において奇跡であることを、見事に立証している。それを見た者は誰であれ、批判し異を唱えるどころか、かえってその立証に感嘆し、その価値を認めて、大いに賛辞を捧げたほどである。そこで旅人は、クルアーンの奇跡性の側面と、それがまことにアッラーの御言葉であることとを立証する務めは、『リサーレイ・ヌール』に委ね、ただ短い示唆をもってその偉大さを示す、いくつかの論点だけに注意を向けた。
 
-== 634 (sonra çevrilecek, ATLA) Bu seyyah bu zamanda bulunduğu münasebetiyle en evvel manevî i'caz-ı Kur'anînin lem'aları olan Resail-in Nur'a baktı ve onun yüzotuz risaleleri, âyât-ı Furkaniyenin nükteleri ve ışıkları ve esaslı tef…
+@@ 634
+Bu seyyah bu zamanda bulunduğu münasebetiyle en evvel manevî i'caz-ı Kur'anînin lem'aları olan Resail-in Nur'a baktı ve onun yüzotuz risaleleri, âyât-ı Furkaniyenin nükteleri ve ışıkları ve esaslı tefsirleri olduğunu gördü. Ve Risalet-ün Nur, bu kadar muannid ve mülhid bir asırda her tarafa hakaik-i Kur'aniyeyi mücahidane neşrettiği halde, karşısına kimse çıkamadığından isbat eder ki; onun üstadı ve menbaı ve mercii ve güneşi olan Kur'an semavîdir, beşer ⟦P134⟧ kelâmı değildir. Hattâ Resail-in Nur'un yüzer hüccetlerinden bir tek hüccet-i Kur'aniyesi olan Yirmibeşinci Söz ile Ondokuzuncu Mektub'un âhiri, Kur'anın kırk vecihle mu'cize olduğunu öyle isbat etmiş ki; kim görmüş ise değil tenkid ve itiraz etmek, belki isbatlarına hayran olmuş, takdir ederek çok sena etmiş. Kur'anın vech-i i'cazını ve hak Kelâmullah olduğunu isbat etmek cihetini Risalet-ün Nur'a havale ederek yalnız bir kısa işaretle büyüklüğünü gösteren birkaç noktaya dikkat etti:
+~~ BENZER sozler:02757
+~~ KAYNAK: Bu dünyada hayatın gayesi ve hayatın hayatı iman olduğunu bilen bu yorulmaz ve tok olmaz dünya seyyahı ve kâinattan Rabbini soran yolcu, kendi kalbine dedi ki: "Aradığımız zâtın sözü ve kelâmı denilen, bu dünyada en meşhur ve en parlak ve en hâkim ve ona teslim olmayan herkese, her asırda meydan okuyan Kur'an-ı Mu'ciz-ül Beyan namındaki kitaba müracaat edip, o ne diyor, bilelim. Fakat en evvel bu kitab, bizim Hâlıkımızın kitabı olduğunu isbat etmek lâzımdır, diye taharriye başladı. Bu seyyah bu zamanda bulunduğu münasebetiyle en evvel manevî i'caz-ı Kur'anînin lem'aları olan Risale-i Nur'a baktı ve onun yüzotuz risaleleri, âyât-ı Furkaniyenin nükteleri ve ışıkları ve esaslı tefsirleri olduğunu gördü. Ve Risale-i Nur, bu kadar muannid ve mülhid bir asırda her tarafa hakaik-i Kur'aniyeyi mücahidane neşrettiği halde, karşısına kimse çıkamadığından isbat eder ki; onun üstadı ve menbaı ve mercii ve güneşi olan Kur'an semavîdir, beşer kelâmı değildir. Hattâ Risale-i Nur'un yüzer hüccetlerinden bir tek hüccet-i Kur'aniyesi olan Yirmibeşinci Söz ile Ondokuzuncu Mektub'un âhiri, Kur'anın kırk vecihle mu'cize olduğunu öyle isbat etmiş ki; kim görmüşse değil tenkid ve itiraz etmek, belki isbatlarına hayran olmuş, takdir ederek çok sena etmiş. Kur'anın vech-i i'cazını ve Hak kelâmullah olduğunu isbat etmek cihetini Risale-i Nur'a havale ederek, yalnız kısa bir işaretle büyüklüğünü gösteren birkaç noktaya dikkat etti.
+~~ ÇEVİRİSİ: この現世において、生の目的にして生の生命とは信仰（イーマーン）であると知る、この疲れを知らず、飽くことを知らぬ世界の旅人、万有に己の主を尋ねて歩む旅ゆく者は、己の心に言った。「われらの探し求める御方の御言葉、御語りと言われ、この世界で最も名高く、最も輝かしく、最も力強く統べる書、そして、これに帰順しないあらゆる者に、いずれの世紀にも挑戦を突きつける、奇跡の語りなるクルアーンという名の書物に尋ね、それが何と言っているかを知ろう。だが、まず何よりも先に、この書物がわれらの創造主の書物であることを立証しなければならない」。そう言って、探究に取りかかった。この旅人は今の時代にいるのであるから、まず最初に、クルアーンの精神的な奇跡性（イウジャーズ）の閃光である『リサーレイ・ヌール』に目を向けた。そして、その百三十の論考が、識別の書（フルカーン）の御言葉（アーヤ）の機微であり、光明であり、根本をなす解釈（タフスィール）であることを見た。『リサーレイ・ヌール』は、かくも頑迷で背信に満ちた世紀にあって、クルアーンの諸真理を、奮闘する者の気概をもって四方へと広めているのに、これに立ち向かい得た者は誰もいない。そのことによって、次のことを立証している。すなわち、その師であり、源泉であり、拠り所であり、太陽であるクルアーンは、天より下されたものであって、人間の言葉ではない、と。現に、『リサーレイ・ヌール』の幾百もの明証のうち、クルアーンについてのただ一つの明証にすぎない第二十五の言葉と、第十九の書簡の末尾とは、クルアーンが四十の側面において奇跡であることを、見事に立証している。それを見た者は誰であれ、批判し異を唱えるどころか、かえってその立証に感嘆し、その価値を認めて、大いに賛辞を捧げたほどである。そこで旅人は、クルアーンの奇跡性の側面と、それがまことにアッラーの御言葉であることとを立証する務めは、『リサーレイ・ヌール』に委ね、ただ短い示唆をもってその偉大さを示す、いくつかの論点だけに注意を向けた。
 
 == 635 (tekrar; ÇEVRİLMEYECEK) Birinci Nokta:
+   → 第一の論点
 
 == 636 (tekrar; ÇEVRİLMEYECEK) Nasılki Kur'an bütün mu'cizatıyla ve hakkaniyetine delil olan bütün hakaikıyla, Muhammed Aleyhissalâtü Vesselâm'ın bir mu'cizesidir. Öyle de Muhammed Aleyhissal…
+   → クルアーンは、そのすべての奇跡をもって、また、その真実性の証拠であるすべての真理をもって、ムハンマド（彼に祝福と平安あれ）の一つの奇跡である。それと同じく、ムハンマド（彼に祝福と平安あれ）もまた、そのすべての奇跡をもって、その預言者性の諸々…
 
 == 637 (tekrar; ÇEVRİLMEYECEK) İkinci Nokta:
+   → 第二の論点
 
 == 638 (tekrar; ÇEVRİLMEYECEK) Kur'an, bu dünyada öyle nuranî ve saadetli ve hakikatlı bir surette bir tebdil-i hayat-ı içtimaiye ile beraber, insanların hem nefislerinde, hem kalblerinde, he…
+   → クルアーンは、この現世において、まことに光に満ち、幸福に満ち、⟦P446⟧真理に満ちたかたちで社会生活を一変させるとともに、人々のナフス（自我）においても、心においても、魂においても、理性においても、個人生活においても、社会生活においても、…
 
 == 639 (tekrar; ÇEVRİLMEYECEK) Üçüncü Nokta:
+   → 第三の論点：
 
-== 640 (sonra çevrilecek, ATLA) Kur'an, o asırdan tâ şimdiye kadar öyle bir belâgat göstermiş ki, Kâ'be'nin duvarında altun ile yazılan en meşhur ediblerin "Muallakat-ı Seb'a" namıyla şöhretşiar kasidelerini o dereceye indirdi ki, L…
+@@ 640
+Kur'an, o asırdan tâ şimdiye kadar öyle bir belâgat göstermiş ki, Kâ'be'nin duvarında altun ile yazılan en meşhur ediblerin "Muallakat-ı Seb'a" namıyla şöhretşiar kasidelerini o dereceye indirdi ki, Lebid'in kızı, babasının kasidesini Kâ'be'den indirirken demiş: "Âyâta karşı bunun kıymeti kalmadı."
+~~ BENZER sozler:02763
+~~ KAYNAK: Kur'an, o asırdan tâ şimdiye kadar öyle bir belâgat göstermiş ki, Kâ'be'nin duvarında altunla yazılan en meşhur ediblerin "Muallakat-ı Seb'a" namıyla şöhret-şiar kasidelerini o dereceye indirdi ki, Lebid'in kızı babasının kasidesini Kâ'be'den indirirken demiş: "Âyâta karşı bunun kıymeti kalmadı." Hem bedevi bir edib فَاصْدَعْ بِمَا تُؤْمَرُ  âyeti okunurken işittiği vakit secdeye kapanmış. Ona dediler: "Sen müslüman mı oldun?" Dedi: "Yok, ben bu âyetin belâgatına secde ettim."
+~~ ÇEVİRİSİ: クルアーンは、それが下されたかの世紀から今日に至るまで、まことに大いなる修辞の妙（バラーガ）を示してきた。カアバの壁に金で書かれ、「七つのムアッラカート（掲げられし詩）」の名で世に聞こえた、最も名高い文人たちの頌詩（カスィーダ）の価値を、次のように言わせるほどにまで引き下ろしたのである。すなわち、ラビードの娘は、父の頌詩をカアバから取り下ろすとき、こう言った。「御言葉を前にしては、これにはもう何の値打ちもない」。また、ある遊牧民の文人は、فَاصْدَعْ بِمَا تُؤْمَرُ［「汝に命ぜられたことを、公然と宣べ伝えよ」（ヒジュル章15:94）］という御言葉が読誦されるのを聞いたとき、跪拝（サジダ）した。人々は彼に言った。「あなたはムスリムになったのか」。彼は言った。「いや。私はこの御言葉の修辞の妙に対して跪拝したのだ」。
 
 @@ 641
 Hem bedevi bir edib:
@@ -185,39 +330,73 @@ Hem bedevi bir edib:
 ⟦A1: فَاصْدَعْ بِمَا تُؤْمَرُ⟧ [Meali: Emrolunduğun şeyi açıkla." Hicr Sûresi, 15:94.] âyeti okunurken işittiği vakit secdeye kapanmış. Ona demişler: "Sen müslüman mı oldun?" O demiş: "Hâyır, ben bu âyetin belâgatına secde ettim."
 
 == 643 (tekrar; ÇEVRİLMEYECEK) Hem ilm-i belâgatın dâhîlerinden Abdülkahir-i Cürcanî ve Sekkakî ve Zemahşerî gibi binlerle dâhî imamlar ve mütefennin edibler icma' ve ittifakla karar vermişle…
+   → また、修辞学の天才たちのうち、アブドゥルカーヒル・ジュルジャーニー、サッカーキー、ザマフシャリーのような、幾千もの天才的な導師たちと、諸学に通じた文人たちは、合意（イジュマー）と一致とをもって、こう判定を下した。「クルアーンの修辞の妙は、人…
 
 == 644 (tekrar; ÇEVRİLMEYECEK) Hem o zamandan beri mütemadiyen meydan-ı muarazaya davet edip, mağrur ve enaniyetli ediblerin ve beliglerin damarlarına dokundurup, gururlarını kıracak bir tarz…
+   → また、クルアーンは、かの時代から絶えることなく対抗の場へと招き、傲慢で我執の強い文人たちや弁舌家たちの神経に触れ、その慢心を打ち砕くような仕方で、こう言う。「ただ一つの章に匹敵するものをもたらすか、さもなくば、現世と来世とにおける破滅と屈辱…
 
-== 646 (sonra çevrilecek, ATLA) Hattâ bir adam سَبَّحَ لِلّٰهِ مَا فِى السَّمٰوَاتِ وَالْاَرْضِ  âyetini okudu. Dedi ki: "Bu âyetin hârika telakki edilen belâgatını göremiyorum." Ona denildi: "Sen dahi bu seyyah gibi o zamana git, o…
+@@ 646
+Hattâ bir adam ⟦A1: سَبَّحَ لِلّٰهِ مَا فِى السَّمٰوَاتِ وَالْاَرْضِ⟧ [Meali: "Göklerde ve yerde ne varsa Allahı tesbih eder." Hadîd Sûresi, 57:1.] âyetini okudu. Dedi ki: "Bu âyetin hârika telakki edilen belâgatını göremiyorum." Ona denildi: "Sen dahi bu seyyah gibi o zamana git, orada dinle." O da kendini Kur'andan evvel orada tahayyül ederken gördü ki: Mevcudat-ı âlem perişan, karanlık, camid ve şuursuz ve vazifesiz olarak hâlî, hadsiz, hududsuz bir fezada; kararsız, fâni bir dünyada bulunuyorlar. Birden Kur'anın lisanından bu âyeti dinlerken gördü: Bu âyet, kâinat üstünde, dünyanın yüzünde öyle bir perde açtı ve ışıklandırdı ki, bu ezelî nutuk ve bu sermedî ferman asırlar sıralarında dizilen zîşuurlara ders verip gösteriyor ki; bu kâinat bir câmi-i kebir hükmünde, başta semavat ve arz olarak umum mahlukatı hayatdarane zikir ve tesbihte ve vazife başında cûş u huruşla mes'udane ve memnunane bir vaziyette bulunduruyor, diye müşahede etti ve bu âyetin derece-i belâgatını zevkederek sair âyetleri ⟦P136⟧ buna kıyasla Kur'anın zemzeme-i belâgatı arzın nısfını ve nev'-i beşerin humsunu istila ederek haşmet-i saltanatı kemal-i ihtiramla ondört asır bilâ-fasıla idame ettiğinin binler hikmetlerinden bir hikmetini anladı.
+~~ BENZER sozler:02766
+~~ KAYNAK: Hattâ bir adam سَبَّحَ لِلّٰهِ مَا فِى السَّمٰوَاتِ وَالْاَرْضِ  âyetini okudu. Dedi: "Bunun hârika telakki edilen belâgatını göremiyorum." Ona denildi: "Sen dahi bu seyyah gibi o zamana git, orada dinle." O da kendini Kur'andan evvel orada tahayyül ederken gördü ki: Mevcudat-ı âlem perişan, karanlıklı camid ve şuursuz ve vazifesiz olarak halî, hadsiz, hududsuz bir fezada; kararsız, fâni bir dünyada bulunuyorlar. Birden Kur'anın lisanından bu âyeti dinlerken gördü: Bu âyet, kâinat üstünde, dünyanın yüzünde öyle bir perde açtı, ışıklandırdı ki; bu ezelî nutuk ve sermedî ferman, asırlar sıralarında dizilen zîşuurlara ders verip gösteriyor ki, bu kâinat bir câmi-i kebir hükmünde başta semavat ve arz olarak umum mahlukat hayatdarane zikir ve tesbihte ve vazifeler başında cûş u huruşla mes'udane ve memnunane bir vaziyette bulunuyor diye müşahede etti ve bu âyetin derece-i belâgatını zevkederek sair âyetleri buna kıyasla Kur'anın zemzeme-i belâgatı arzın nısfını ve nev'-i beşerin humsunu istila ederek haşmet-i saltanatı kemal-i ihtiramla ondört asır bilâ-fasıla idame ettiğinin binler hikmetlerinden bir hikmetini anladı.
+~~ ÇEVİRİSİ: 現に、ある人がسَبَّحَ لِلّٰهِ مَا فِى السَّمٰوَاتِ وَالْاَرْضِ［「諸天と大地にあるものは、アッラーを讃美する」（鉄章57:1）］という御言葉を読んで、言った。「驚異と見なされているその修辞の妙が、私には見えない」。彼に言われた。「あなたもまた、この旅人のようにかの時代へ行き、そこで聴くがよい」。そこで彼は、クルアーンが下される以前のその場に己がいるさまを思い描いて、こう見た。世界の存在物は、惨めに散り乱れ、闇に覆われ、生命なく、意識なく、務めもなく、空虚で、限りなく果てしない虚空のうちに、定まりなく、はかない現世のうちにある。ところが突然、クルアーンの舌からこの御言葉を聴いたとき、彼は見た。この御言葉は、万有の上に、世界の面に、一つの幕を開いて、それを照らし出した。この無始の御語り、常久の勅令は、諸世紀という列に並ぶ意識あるものたちに教えを授けて、こう示しているのである。すなわち、この万有は一つの大いなるモスクのごときものであり、諸天と大地とをはじめとして、すべての被造物が、生き生きと唱念（ズィクル）と讃美（タスビーフ）のうちにあり、それぞれの務めに就いて、沸き立つ歓喜のうちに、幸せに、満ち足りたありさまにある、と。彼はこのことを目の当たりにして、この御言葉の修辞の妙の高さを味わった。そして、ほかの御言葉をこれに照らして推し量り、クルアーンの修辞の妙の響き渡る調べが、大地の半ばと人類の五分の一とを覆い尽くし、その王権の荘厳さが、この上ない敬意のうちに、十四世紀にわたって途切れることなく続いてきたことの、幾千もの叡智のうちの一つの叡智を悟ったのである。
 
 == 647 (tekrar; ÇEVRİLMEYECEK) Dördüncü Nokta:
+   → 第四の論点
 
 == 648 (tekrar; ÇEVRİLMEYECEK) Kur'an, öyle hakikatlı bir halâvet göstermiş ki, en tatlı birşeyden dahi usandıran çok tekrar, Kur'anı tilavet edenler için değil usandırmak, belki kalbi çürüme…
+   → クルアーンは、まことに真理に満ちた甘美さを示してきた。多くの繰り返しは、最も甘いものにさえ人を飽きさせる。ところがクルアーンを読誦する者たちにとっては、飽きさせるどころか、心が朽ちておらず、味わう力の損なわれていない人々には、その読誦を繰り…
 
 == 649 (tekrar; ÇEVRİLMEYECEK) Beşincisi:
+   → 第五は、
 
 == 650 (tekrar; ÇEVRİLMEYECEK) Kur'anın bir cenahı mazide, bir cenahı müstakbelde, kökü ve bir kanadı eski Peygamberlerin ittifaklı hakikatları olduğu ve bu onları tasdik ve teyid ettiği ve o…
+   → クルアーンの一方の翼は過去に、もう一方の翼は未来にある。その根と一方の翼とは、いにしえの預言者たちの、一致した諸真理である。クルアーンは彼らを確証し、支え、彼らもまた、符合（タワーフク）という、あり様の言葉（無言の言葉）をもって、クルアーン…
 
 == 651 (tekrar; ÇEVRİLMEYECEK) Altıncısı:
+   → 第六は、
 
-== 652 (sonra çevrilecek, ATLA) Kur'anın altı ciheti nuranidir, sıdk ve hakkaniyetini gösterir. Evet altında hüccet ve bürhan direkleri, üstünde sikke-i i'caz lem'aları, önünde ve hedefinde saadet-i dâreyn hediyeleri, arkasında nokt…
+@@ 652
+Kur'anın altı ciheti nuranidir, sıdk ve hakkaniyetini gösterir. Evet altında hüccet ve bürhan direkleri, üstünde sikke-i i'caz lem'aları, önünde ve hedefinde saadet-i dâreyn hediyeleri, arkasında nokta-i istinadı vahy-i semavî hakikatları, sağında hadsiz ukûl-ü müstakimenin delillerle tasdikleri, solunda selim kalblerin ve temiz vicdanların ciddî itminanları ve samimî incizabları ve teslimleri; Kur'anın fevkalâde, hârika, metin ve hücum edilmez bir kal'a-i semaviye-i arziye olduğunu isbat ettikleri gibi, altı makamdan dahi onun ayn-ı hak ve sadık olduğuna ve beşerin kelâmı olmadığına, hem yanlış olmadığına imza eden, başta bu kâinatta daima ⟦P137⟧ güzelliği izhar, iyiliği ve doğruluğu himaye ve sahtekârları ve müfterileri imha ve izale etmek âdetini bir düstur-u faaliyet ittihaz eden bu kâinatın mutasarrıfı, o Kur'ana âlemde en makbul, en yüksek, en hâkimane bir makam-ı hürmet ve bir mertebe-i muvaffakıyet vermesiyle onu tasdik ve imza ettiği gibi, İslâmiyetin menbaı ve Kur'anın tercümanı olan zâtın (Aleyhissalâtü Vesselâm) herkesten ziyade ona itikad ve ihtiramı ve nüzulü zamanında uyku gibi bir vaziyet-i naimanede bulunması ve sair kelâmları ona yetişememesi ve bir derece benzememesi ve ümmiyetiyle beraber gitmiş ve gelecek hakikî hâdisat-ı kevniyeyi, gaybiyane Kur'an ile tereddüdsüz ve itminan ile beyan etmesi ve çok dikkatli gözlerin nazarı altında hiçbir hile, hiçbir yanlış vaziyeti görülmeyen o tercümanın, bütün kuvvetiyle Kur'anın herbir hükmüne iman edip tasdik etmesi ve hiçbir şey onu sarsmaması; Kur'an semavî, hakkaniyetli ve kendi Hâlık-ı Rahîminin mübarek kelâmı olduğunu imza ediyor.
+~~ BENZER sozler:02772
+~~ KAYNAK: Kur'anın altı ciheti nuranidir, sıdk ve hakkaniyetini gösterir. Evet, altında hüccet ve bürhan direkleri, üstünde sikke-i i'caz lem'aları, önünde ve hedefinde saadet-i dâreyn hediyeleri ve arkasında nokta-i istinadı vahy-i semavî hakikatları, sağında hadsiz ukûl-ü müstakimenin deliller ile tasdikleri, solunda selim kalblerin ve temiz vicdanların ciddî itminanları ve samimî incizabları ve teslimleri; Kur'anın fevkalâde, hârika, metin, hücum edilmez bir kal'a-i semaviye-i arziye olduğunu isbat ettikleri gibi; altı makamdan dahi onun ayn-ı hak ve sadık olduğunu ve beşerin kelâmı olmadığını ve yanlışı bulunmadığını imza eden, başta bu kâinatta daima güzelliği izhar, iyiliği ve doğruluğu himaye ve sahtekârları ve müfterileri imha ve izale etmek âdetini bir düstur-u faaliyet ittihaz eden bu kâinatın mutasarrıfı, o Kur'ana âlemde en makbul, en yüksek, en hâkimane bir makam-ı hürmet ve bir mertebe-i muvaffakıyet vermesiyle onu tasdik ve imza ettiği gibi; İslâmiyetin menbaı ve Kur'anın bir tercümanı olan zâtın (A.M.) herkesten ziyade ona itikad ve ihtiramı ve nüzulü zamanında uyku gibi bir vaziyet-i naimanede bulunması ve sair kelâmları ona yetişememesi ve bir derece benzememesi ve ümmiyetiyle beraber gitmiş ve gelecek hakikî hâdisat-ı kevniyeyi, gaybiyane Kur'an ile tereddüdsüz ve itminan ile beyan etmesi ve çok dikkatli gözlerin nazarı altında hiçbir hile, hiçbir yanlış vaziyeti görülmeyen o tercüman, bütün kuvvetiyle Kur'anın herbir hükmünü öyle iman ve tasdik edip hiçbir şey onu sarsmaması dahi Kur'anın semavî, hakkaniyetli ve kendi Hâlık-ı Rahîminin mübarek kelâmı olduğunu imza ediyor.
+~~ ÇEVİRİSİ: クルアーンの六つの方位は光に満ちており、その誠実さと真実性とを示している。しかり、その下には、明証と論証との柱がある。その上には、奇跡性の刻印の閃光がある。その前方、その目指すところには、両世の幸福という贈り物がある。その背後には、拠り所として、天よりの啓示（ワフイ）の諸真理がある。その右には、限りない、まっすぐな理性の、証拠を伴う承認がある。その左には、健やかな心と清らかな良心との、真摯なる安らぎと、心からなる傾倒と、帰順とがある。これらは、クルアーンが、並外れた、驚異的な、堅固な、攻め落とし得ない、地上に立つ天の城塞であることを立証している。それと同じく、六つの座からもまた、クルアーンが真理そのものにして真実であること、人間の言葉ではないこと、そして誤りのないことに、署名がなされている。その筆頭は、この万有において、常に美を顕し、善と正しさとを庇護し、欺く者と捏造する者とを滅ぼして除き去ることを、常の習いとし、働きの原則とし給う、この万有を采配し給う御方である。かれは、かのクルアーンに、世界において最も受け入れられ、最も高く、最も力強く統べる、敬意の座と成就の位とを授け給うことによって、これを承認し、これに署名し給うている。それと同じく、イスラームの源であり、クルアーンの代弁者である御方（彼に祝福と平安あれ）が、誰にもまさってクルアーンを信じ、敬われたこと、啓示の降下の時には、眠りに似た、まどろむようなご様子にあられたこと、その方のほかのお言葉が、クルアーンには及ばず、ある程度それとは似ていないこと、また、読み書きを知らぬ御方（ウンミー）でありながら、過ぎ去った、また来たるべき、万有の真の出来事を、クルアーンによって、不可視（ガイブ）のうちより、ためらいなく、揺るぎない心をもって説き明かされたこと、そして、きわめて注意深い人々の眼差しのもとにあって、いかなる欺きも、いかなる誤った振る舞いも見られなかった、かの代弁者なる御方が、全力をもってクルアーンの一つ一つの定めを信じ、承認され、何ものもその方を揺るがさなかったこと――これらもまた、クルアーンが、天より下された、真実なるものであり、その方ご自身の、慈愛深き創造主の祝福された御言葉であることに、署名しているのである。
 
 @@ 653
 Hem nev'-i insanın humsu, belki kısm-ı a'zamı, göz önünde ona müncezibane ve dindarane irtibatı ve hakikatperestane ve müştakane kulak vermesi ve çok emarelerin ve vakıaların ve keşfiyatın şehadetiyle, cinn ve melek ve ruhanîlerin dahi, tilaveti vaktinde pervane gibi hakperestane etrafında toplanması, Kur'anın kâinatça makbuliyetine ve en yüksek bir makamda bulunduğuna bir imzadır.
+~~ BENZER sozler:02773
+~~ KAYNAK: Hem nev'-i insanın humsu, belki kısm-ı a'zamı, göz önündeki o Kur'ana müncezibane ve dindarane irtibatı ve hakikatperestane ve müştakane kulak vermesi ve çok emarelerin ve vakıaların ve keşfiyatın şehadetiyle, cin ve melek ve ruhanîler dahi, tilaveti vaktinde pervane gibi etrafında hakperestane toplanmaları, Kur'anın kâinatça makbuliyetine ve en yüksek bir makamda bulunduğuna bir imzadır.
+~~ ÇEVİRİSİ: また、人類の五分の一が、いや、その大部分が、目の前にあるかのクルアーンに惹きつけられ、敬虔に結びつき、真理を愛し、憧れをもって耳を傾けること、また、数多くの兆しと出来事と霊的開示（カシュフ）との証言によって知られるとおり、ジンと天使と霊的存在たちもまた、その読誦の時には、灯火を慕う蛾のごとく、真理を慕ってその周りに集うことは、クルアーンが万有に受け入れられ、最も高い座にあることの、一つの署名である。
 
 == 654 (tekrar; ÇEVRİLMEYECEK) Hem nev'-i beşerin umum tabakaları, en gabi ve âmiden tut, tâ en zeki ve âlime kadar herbirisi, Kur'anın dersinden tam hisse almaları ve en derin hakikatları fe…
+   → また、人類のあらゆる階層が、最も鈍い者、無学な者から、最も聡明な者、学識ある者に至るまで、その一人一人が、クルアーンの教えから十全な分け前を受け取り、最も深い諸真理を理解すること、そして、幾百もの学問とイスラームの諸学の、とりわけ至大なるシ…
 
-== 655 (sonra çevrilecek, ATLA) Hem edebiyatça en ileri bulunan Arab edibleri, -İslâmiyete girmeyenler- şimdiye kadar muarazaya pekçok muhtaç oldukları halde Kur'anın i'cazından yedi büyük vechi varken, yalnız bir tek vechi olan bel…
+@@ 655
+Hem edebiyatça en ileri bulunan Arab edibleri, -İslâmiyete girmeyenler- şimdiye kadar muarazaya pekçok muhtaç oldukları halde Kur'anın i'cazından yedi büyük vechi varken, yalnız bir tek vechi olan belâgatının, (tek bir surenin) mislini getirmekten istinkâfları ve şimdiye kadar gelen ve muaraza ile şöhret kazanmak isteyen meşhur beliglerin ve dâhî âlimlerin onun hiçbir vech-i i'cazına karşı çıkamamaları ve âcizane sükût etmeleri; Kur'an mu'cize ve tâkat-ı beşerin fevkinde olduğuna bir imzadır.
+~~ BENZER sozler:02775
+~~ KAYNAK: Hem edebiyatça en ileri bulunan Arab edibleri, (şimdiye kadar müslüman ⟦P449⟧ olmayanlar) muarazaya pekçok muhtaç oldukları halde, Kur'anın i'cazından yedi büyük vechi varken, yalnız bir tek vechi olan belâgatının (tek bir suresinin) mislini getirmekten istinkâfları ve şimdiye kadar gelen ve muaraza ile şöhret kazanmak isteyen meşhur beliglerin ve dâhî âlimlerin onun hiçbir vech-i i'cazına karşı çıkamamaları ve âcizane sükût etmeleri; Kur'an mu'cize ve tâkat-ı beşerin fevkinde olduğuna bir imzadır.
+~~ ÇEVİRİSİ: また、文学において最も先を行くアラブの文人たち（今日に至るまで⟦P449⟧ムスリムとならなかった者たち）は、対抗することをはなはだ必要としていた。それなのに、クルアーンの奇跡性に七つの大きな側面があるなかで、ただその一つにすぎない修辞の妙において、（わずか一章に）匹敵するものをもたらすことをさえ避けてきた。また、今日に至るまでに現れ、対抗によって名声を得ようと望んだ名高い弁舌家たちや天才的な学者たちも、その奇跡性のいかなる側面にも立ち向かうことができず、無力のうちに沈黙した。このことは、クルアーンが奇跡であり、人間の力の及ぶところを超えていることの、一つの署名である。
 
-== 656 (sonra çevrilecek, ATLA) Evet bir kelâm "Kimden gelmiş ve kime gelmiş ve ne için?" denilmesiyle kıymeti ve ulviyeti ve belâgatı tezahür etmesi noktasından, Kur'anın misli olamaz ve ona yetişilemez. Çünki Kur'an, bütün âlemler…
+@@ 656
+Evet bir kelâm "Kimden gelmiş ve kime gelmiş ve ne için?" denilmesiyle kıymeti ve ulviyeti ve belâgatı tezahür etmesi noktasından, Kur'anın misli olamaz ve ona yetişilemez. Çünki Kur'an, bütün âlemlerin Rabbi ve Hâlıkının hitabı ve konuşması ve hiçbir cihette taklidi ve tasannuu ihsas edecek bir emare bulunmayan bir mükâlemesi ve bütün insanların belki bütün mahlukatın namına meb'us ve nev'-i beşerin en meşhur ve namdar muhatabı bulunan ve o muhatabın kuvvet ve vüs'at-i imanı, koca İslâmiyeti tereşşuh edip sahibini Kab-ı Kavseyn makamına çıkararak muhatab-ı Samedaniyeye mazhariyetle nüzul eden ve saadet-i dâreyne dair ve hilkat-i kâinatın neticelerine ve ondaki Rabbanî maksadlara ait mesaili ve o muhatabın bütün hakaik-i İslâmiyeyi taşıyan en yüksek ve en geniş olan imanını beyan ve izah eden ve koca kâinatın bir harita, bir saat, bir hane gibi her tarafını gösterip çevirip, onları yapan san'atkârı tavrıyla ifade ve talim eden Kur'an-ı Mu'ciz-ül Beyan'ın elbette mislini getirmek mümkün değildir ve derece-i i'cazına yetişilmez.
+~~ BENZER sozler:02776
+~~ KAYNAK: Evet, bir kelâm "Kimden gelmiş ve kime gelmiş ve ne için?" denilmesiyle kıymeti ve ulviyeti ve belâgatı tezahür etmesi noktasından Kur'anın misli olamaz ve ona yetişilemez. Çünki Kur'an, bütün âlemlerin Rabbi ve bütün kâinatın Hâlıkının hitabı ve konuşması ve hiçbir cihette taklidi ve tasannuu ihsas edecek hiçbir emare bulunmayan bir mükâlemesi ve bütün insanların belki bütün mahlukatın namına meb'us ve nev'-i beşerin en meşhur ve namdar muhatabı bulunan ve o muhatabın kuvvet ve vüs'at-i imanı, koca İslâmiyeti tereşşuh edip sahibini Kab-ı Kavseyn makamına çıkararak muhatab-ı Samedaniyeye mazhariyetle nüzul eden ve saadet-i dâreyne dair ve hilkat-i kâinatın neticelerine ve ondaki Rabbanî maksadlara ait mesaili ve o muhatabın bütün hakaik-i İslâmiyeyi taşıyan en yüksek ve en geniş olan imanını beyan ve izah eden ve koca kâinatı bir harita, bir saat, bir hane gibi her tarafını gösterip çevirip, onları yapan san'atkârı tavrıyla ifade ve talim eden Kur'an-ı Mu'ciz-ül Beyan'ın elbette mislini getirmek mümkün değildir ve derece-i i'cazına yetişilmez.
+~~ ÇEVİRİSİ: しかり、言葉というものは、「誰から来たのか、誰のもとに来たのか、何のために来たのか」と問われることによって、その価値と崇高さと修辞の妙とが現れる。この点からして、クルアーンに匹敵するものはあり得ず、それに及ぶことはできない。なぜなら、クルアーンは、すべての世界の主にして全万有の創造主の語りかけであり、御語りであり、いかなる面においても、模倣と作為とを感じさせるようないかなる兆しも見いだされない、かれの御対話だからである。また、クルアーンは、すべての人間の、いや、すべての被造物の名において遣わされた、人類のうち最も名高く、最も誉れある、語りかけを受ける御方のもとに降された。その御方の信仰の力と広大さとは、かの大いなるイスラームを滲み出させ、その信仰の持ち主を二張りの弓の間合いの座へと昇らせて、サマドなる御方の語りかけを受ける栄に浴させたのである。さらに、クルアーンは、両世の幸福に関する、また、万有の創造の諸結果と、そこにある主の諸目的とに関わる諸問題と、その御方の、イスラームのすべての真理を担う、最も高く、最も広大なる信仰とを、説き明かし、解き明かしている。そして、巨大なる万有を、一枚の地図、一つの時計、一軒の家のように、そのあらゆる面を示し、回して見せながら、それらを造り給うた匠なる御方としての語り口をもって述べ、教えている。このような奇跡の語りなるクルアーンに匹敵するものをもたらすことは、当然ながら不可能であり、その奇跡性の高みに及ぶことはできないのである。
 
 == 657 (tekrar; ÇEVRİLMEYECEK) Hem, Kur'anı tefsir eden ve bir kısmı otuz-kırk hattâ yetmiş cild olarak birer tefsir yazan yüksek zekâlı müdakkik binlerle mütefennin ülemanın, senedleri ve de…
+   → また、クルアーンを解釈し、その一部は三十巻、四十巻、さらには七十巻に及ぶ注釈書をそれぞれに著した、高い知性をもち、精緻に究める、諸学に通じた幾千もの学者たちは、その典拠と証拠とをもって説き明かしたところの、クルアーンにある限りない美点と、機…
 
-== 658 (sonra çevrilecek, ATLA) İşte altı noktada ve altı cihette ve altı makamda işaret edilen, Kur'anın mezkûr meziyetleri ve hâsiyetleri içindir ki; haşmetli ⟦P139⟧ hâkimiyet-i nuraniyesi ve azametli saltanat-ı kudsiyesi, asırlar…
+@@ 658
+İşte altı noktada ve altı cihette ve altı makamda işaret edilen, Kur'anın mezkûr meziyetleri ve hâsiyetleri içindir ki; haşmetli ⟦P139⟧ hâkimiyet-i nuraniyesi ve azametli saltanat-ı kudsiyesi, asırların yüzlerini ışıklandırarak zemin yüzünü dahi bin üçyüz sene tenvir ederek kemal-i ihtiramla devam etmesi, hem o hâsiyetleri içindir ki, Kur'anın herbir harfi, hiç olmazsa on sevabı ve on hasenesi olması ve on meyve-i bâki vermesi, hattâ bir kısım âyâtın ve surelerin herbir harfi, yüz ve bin ve daha ziyade meyve vermesi ve mübarek vakitlerde her harfin nuru ve sevabı ve kıymeti ondan yüzlere çıkması gibi kudsî imtiyazları kazanmış, diye dünya seyyahı anladı ve kalbine dedi: İşte böyle her cihetle mu'cizatlı bu Kur'an; surelerinin icmaıyla ve âyâtının ittifakıyla ve esrar u envârının tevafukuyla ve semerat ve âsârının tetabukuyla bir tek Vâcib-ül Vücud'un vücuduna ve vahdetine ve sıfât ve esmasına deliller ile isbat suretinde öyle şehadet etmiş ki, bütün ehl-i imanın hadsiz şehadetleri, onun şehadetinden tereşşuh etmişler.
+~~ BENZER sozler:02778
+~~ KAYNAK: İşte altı noktada ve altı cihette ve altı makamda işaret edilen, Kur'anın mezkûr meziyetleri ve hâsiyetleri içindir ki, haşmetli hâkimiyet-i nuraniyesi ve azametli saltanat-ı kudsiyesi, asırların yüzlerini ışıklandırarak zemin yüzünü dahi bin üçyüz sene tenvir ederek kemal-i ihtiram ile devam etmesi, hem o hâsiyetleri içindir ki, Kur'anın herbir harfi, hiç olmazsa on sevabı, on haseneyi ve on meyve-i bâki vermesi, hattâ bir kısım âyâtın ve surelerin herbir harfi, yüz ve bin ve daha ziyade meyve vermesi ve mübarek vakitlerde herbir harfin nuru ve sevabı ve kıymeti ondan yüzlere çıkması gibi kudsî imtiyazları kazanmış, diye dünya seyyahı anladı ve kalbine dedi: "İşte böyle her cihetle mu'cizatlı bu Kur'an, surelerinin icmaıyla ve âyâtının ittifakıyla ve esrar ve envârının tevafukuyla ve semerat ve âsârının tetabukuyla bir tek Vâcib-ül Vücud'un vücuduna ve vahdetine ve sıfâtına ve esmasına deliller ile isbat suretinde öyle şehadet etmiş ki; bütün ehl-i imanın hadsiz şehadetleri, onun şehadetinden tereşşuh etmişler."
+~~ ÇEVİRİSİ: かくして、六つの論点、六つの方位、六つの座において示唆された、クルアーンの上述の美点と特質とのゆえにこそ、その荘厳なる光の統治と、その偉大なる聖なる王権とは、諸世紀の面を照らし、大地の面をも千三百年にわたって輝かせながら、この上ない敬意のうちに続いているのである。また、それらの特質のゆえにこそ、クルアーンの一文字一文字は、少なくとも十の報奨、十の善、十の永続する果実をもたらし、さらには、一部の御言葉と章との一文字一文字は、百、千、あるいはそれ以上の果実をもたらし、祝福された時においては、一文字一文字の光と報奨と価値とが、十から幾百にも昇るといった、数々の聖なる特権を得たのである。世界の旅人は、このことを悟って、己の心に言った。「まことに、このようにあらゆる面で奇跡に満ちたこのクルアーンは、その諸章の合意をもって、その御言葉の一致をもって、その諸々の秘義と光との符合をもって、その諸々の果実と所産との照応をもって、必然的に在るただお一方の御方の、その存在と一性と諸属性と諸々の御名とを、証拠を挙げて立証するかたちで証言している。信仰の徒すべての限りない証言は、そのクルアーンの証言から滲み出たものなのだ」。
 
 == 659 (tekrar; ÇEVRİLMEYECEK) İşte bu yolcunun Kur'andan aldığı ders-i tevhid ve imana kısa bir işaret olarak Birinci Makam'ın onyedinci mertebesinde böyle:
+   → かくして、この旅人がクルアーンから受けた、唯一性の信仰（タウヒード）と信仰との教えへの短い示唆として、第一の部の第十七の段階において、次のように、
 
 == 660 (tekrar; ÇEVRİLMEYECEK) لَٓا اِلٰهَ اِلَّا اللّٰهُ الْوَاجِبُ الْوُجُودِ اَلْوَاحِدُ الْاَحَدُ الَّذ۪ى دَلَّ عَلٰى وُجُوبِ وُجُودِهِ ف۪ى وَحْدَتِهِ الْقُرْاٰنُ الْمُعْجِزُ الْبَيَانِ ا…
+   → لَٓا اِلٰهَ اِلَّا اللّٰهُ الْوَاجِبُ الْوُجُودِ الْوَاحِدُ الْاَحَدُ الَّذ۪ى دَلَّ عَلٰى وُجُوبِ وُجُودِه۪ ف۪ى وَحْدَتِ…
 
 @@ 661
 Sonra, bir fakir insana değil fâni ve muvakkat bir tarlayı, bir haneyi, belki koca kâinatı ve dünya kadar bir mülk-ü bâkiyi kazandıran ve bir fâni adama ebedî bir hayatın levazımatını bulduran ve ecelin darağacını bekleyen bir bîçareyi i'dam-ı ebedîden kurtaran ve saadet-i sermediyenin hazinesini açan en kıymetdar sermaye-i insaniyenin iman olduğunu bilen mezkûr misafir ve hayat yolcusu, kendi nefsine dedi ki: "Haydi, ileri! İmanın hadsiz mertebelerinden bir mertebe daha kazanmak için kâinatın heyet-i mecmuasına müracaat edip, o da ne diyor, dinlemeliyiz; erkânından ve eczasından aldığımız dersleri tekmil ve tenvir etmeliyiz." diye, Kur'andan aldığı geniş ve ihatalı bir dûrbîn ile baktı, gördü:
@@ -226,6 +405,7 @@ Sonra, bir fakir insana değil fâni ve muvakkat bir tarlayı, bir haneyi, belki
 Bu kâinat, o kadar manidar ve muntazamdır ki; mücessem bir kitab-ı Sübhanî ve cismanî bir Kur'an-ı Rabbanî ve müzeyyen bir saray-ı Samedanî ve muntazam bir şehr-i Rahmanî suretinde görünüyor. O kitabın bütün sureleri, âyetleri ve kelimatları, hattâ harfleri ve bâbları ve fasılları ve sayfaları ve satırları.. umumunun, her vakit manidarane mahv u isbatları ve hakîmane tağyir ve tahvilleri; icma' ile, bir Alîm-i Külli Şey'in ve bir Kadîr-i Külli Şey'in ve bir musannıfın, herşeyde herşeyi gören ve herşeyin herşeyi ile münasebetini bilen, riayet eden bir Nakkaş-ı Zülcelal'in ve bir Kâtib-i Zülkemal'in vücudunu ve mevcudiyetini bilbedahe ifade ettikleri gibi, bütün erkân ve enva'ıyla ve ecza ve cüz'iyatıyla ve sekeneleri ve müştemilâtıyla ve vâridat ve masarıfatıyla ve onlarda maslahatkârane tebdilleriyle ve hikmetperverane tecdidleriyle, bil'ittifak hadsiz bir kudret ve nihayetsiz bir hikmetle iş gören âlî bir ustanın ve misilsiz bir Sâni'in mevcudiyetini ve vahdetini bildiriyorlar. Ve kâinatın azametine münasib iki büyük ve geniş hakikatın şehadetleri, kâinatın bu büyük şehadetini isbat ediyorlar.
 
 == 663 (tekrar; ÇEVRİLMEYECEK) Birinci Hakikat:
+   → 第一の真理
 
 @@ 664
 Usûl-üd din ve ilm-i Kelâm'ın dâhî ülemasının ve hükema-i İslâmiyenin gördükleri ve hadsiz bürhanlarla isbat ettikleri "hudûs" ve "imkân" hakikatlarıdır. Onlar demişler ki: "Madem âlemde ve herşeyde tegayyür ve tebeddül var; elbette fânidir, hâdistir, kadîm olamaz. Madem hâdistir, elbette onu ihdas eden bir Sâni' var. Ve madem herşeyin zâtında vücudu ve ademi, bir sebeb bulunmazsa müsavidir; elbette vâcib ve ezelî olamaz. Ve madem muhal ve bâtıl olan devir ve teselsül ile birbirini icad etmek mümkün olmadığı kat'î bürhanlarla isbat edilmiş; elbette öyle bir ⟦P141⟧ Vâcib-ül Vücud'un mevcudiyeti lâzımdır ki, naziri mümteni', misli muhal ve bütün maadası mümkün ve masivası mahluku olacak."
@@ -243,6 +423,7 @@ Amma "imkân" ciheti ise; o da kâinatı istila ve ihata etmiş. Çünki görüy
 Kâinatın heyet-i mecmuasından gelen büyük ve küllî şehadetin ikinci kanadını isbat eden:
 
 == 669 (tekrar; ÇEVRİLMEYECEK) İkinci Hakikat:
+   → 第二の真理
 
 @@ 670
 Bu mütemadiyen çalkanan inkılablar ve tahavvülâtlar içinde vücudunu ve hizmetini ve zîhayat ise hayatını muhafazaya ve vazifesini yerine getirmeğe çalışan mahlukatta, kuvvetlerinin bütün bütün haricinde bir teavün hakikatı görünüyor. Meselâ: Unsurları zîhayatın imdadına, hususan bulutları nebatatın mededine ve nebatatı dahi hayvanatın yardımına ve hayvanat ise insanların muavenetine ve memelerin kevser gibi sütleri, yavruların ⟦P143⟧ beslenmelerine ve zîhayatların iktidarları haricindeki pek çok hacetleri ve erzakları, umulmadık yerlerden onların ellerine verilmesi, hattâ zerrat-ı taamiye dahi hüceyrat-ı bedeniyenin tamirine koşmaları gibi teshir-i Rabbanî ile ve istihdam-ı Rahmanî ile, hakikat-ı teavünün pek çok misalleri doğrudan doğruya, bütün kâinatı bir saray gibi idare eden bir Rabb-ül Âlemîn'in umumî ve rahîmane rububiyetini gösteriyorlar.
@@ -266,6 +447,7 @@ Sonra, dünyaya gelen ve dünyanın yaratanını arayan ve onsekiz aded mertebel
 Bu maksadın hadsiz yollarından iki yolu ve o iki yolun hadsiz mertebelerinden iki mertebeyi ve o iki mertebenin pek çok hakikatlarından ve pek çok uzun tafsilâtından yalnız iki hakikatı icmal ve ihtisar ile bu risalede beyan edeceğiz.
 
 == 677 (tekrar; ÇEVRİLMEYECEK) Birinci Hakikat:
+   → 第一の真理
 
 @@ 678
 Bilmüşahede gözümüzle görünen ve muhit ve daimî ve muntazam ve dehşetli ve semavî ve arzî olan bütün mevcudatı çeviren ve tebdil ve tecdid eden ve kâinatı kaplayan faaliyet-i müstevliye hakikatı görünmesi ve o her cihetle hikmet-medar ⟦P145⟧ faaliyet hakikatının içinde tezahür-ü rububiyet hakikatının bilbedahe hissedilmesi ve o her cihetle rahmet-feşan tezahür-ü rububiyet hakikatının içinde, tebarüz-ü uluhiyet hakikatı bizzarure bilinmiş olmasıdır.
@@ -289,6 +471,7 @@ Hem o sıfatlar, Zât-ı Zülcelal'in vücuduna delalet ettikleri gibi, hayatın
 İşte bu noktalardan anlaşılır ki; hayat sıfatının yedi defa kâinat kadar delilleri ve kendi vücudunu ve mevsufun vücudunu bildiren bürhanları vardır ki, bütün sıfatların esası ve menbaı ve ism-i a'zamın masdarı ve medarı olmuştur. Risale-i Nur, bu birinci hakikatı kuvvetli bürhanlar ile isbat ve bir derece izah ettiğinden, bu denizden bu mezkûr katre ile şimdilik iktifa ediyoruz.
 
 == 685 (tekrar; ÇEVRİLMEYECEK) İkinci Hakikat:
+   → 第二の真理
 
 @@ 686
 Sıfat-ı kelâmdan gelen tekellüm-ü İlahîdir.

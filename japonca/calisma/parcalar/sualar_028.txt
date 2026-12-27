@@ -25,6 +25,7 @@ hadis → ハディース
 seriat → シャリーア（聖法）
 seair i islamiye → イスラームの標章
 namaz → 礼拝
+ezan → 礼拝の呼びかけ（アザーン）
 zekat → 浄財（ザカート）
 hac → 巡礼（ハッジ）
 ramazan → ラマダーン月
@@ -47,6 +48,7 @@ gafil → 無自覚な者
 sefahet → 放蕩
 zindik → 隠れたる背教者（ズィンディーク）
 dinsiz → 無宗教の  ※dinsizlik 無宗教
+ilhad → 背信  ※ehl-i ilhad 背信の徒, mülhid 背信者
 irtidad → 背教  ※mürted 背教者
 hasir → 復活（ハシュル）  ※haşr-i cismanî 肉体の復活, haşr-i a'zam 最大の復活
 mahkeme i kubra → 最大の法廷
@@ -76,6 +78,7 @@ zaaf → 弱さ
 ihlas → 至誠（イフラース）
 musibet → 災厄
 bela → 試練・災い
+sabir → 忍耐
 kanaat → 足るを知ること  ※kanaat-ı kat'iye ise 確信
 iktisad → 節度・倹約
 rizk → 糧（リズク）
@@ -88,8 +91,10 @@ murid → 弟子（ムリード）
 muceddid → 革新者（ムジャッディド）
 naksi → ナクシュバンディー  ※şah-ı nakşibend シャー・ナクシュバンド
 kadiri → カーディリー
+ehl i iman → 信仰の徒
 ehl i dunya → 現世の徒
 ehl i siyaset → 政治家たち
+ehl i bid → ビドアの徒
 avam → 一般の人々
 nasara → キリスト教徒
 yahudi → ユダヤ教徒
@@ -119,6 +124,7 @@ hutuvat i sitte → 『六つの歩み』
 hucumat i sitte → 『六つの攻撃』
 zeyl → 補遺
 siracunnur → 『光の灯火（スィラージュンヌール）』
+hizmet i kuraniye → クルアーンへの奉仕
 hizmet → 奉仕
 medrese → メドレセ（イスラーム学院）
 husrev → フスレヴ
@@ -131,6 +137,7 @@ pasa → パシャ
 imam i ali → アリー  ※İmam-ı Ali: イマーム・アリー
 osman → ウスマーン  ※sahabe; Türk şahıs オスマン
 hasan → ハサン
+firavun → フィルアウン
 isparta → ウスパルタ
 eskisehir → エスキシェヒル
 denizli → デニズリ
@@ -171,6 +178,45 @@ dergah → 御許  ※-ı İlahî
 tercuman → 代弁者  ※mecazî
 ziya → 光輝  ※nur'dan ayrı
 asfiya → 清められし人々（アスフィヤー）
+mucahede → 奮闘（ムジャーハダ）
+futur → 倦怠
+zinnureyn → ズンヌーライン
+huzur → 御前にあるという自覚（フズール）  ※gafletin zıddı
+sadaka → 施し（サダカ）
+hisset → 吝嗇
+illet → 原因  ※hikmet mukabili
+dustur → 規範
+mimsiz medeniyet → 「ミームの字を欠いた文明」
+fazilet → 徳
+zindika → 隠れたる背教（ザンダカ）
+tevfik → 御助け（タウフィーク）
+komite → 秘密組織  ※gizli
+tesettur → ヒジャーブ（身を覆うこと）
+mahrem → 婚姻の禁じられた近親者（マフラム）  ※akraba
+ayasofya → アヤソフィア
+rica → 希望  ※İhtiyarlar Risalesi bölümü
+beddua → 災いあれとの祈願
+emniyeti ihlal → 治安の攪乱
+sadik → サードゥク  ※şahıs
+tezyin → 飾りつけ
+kull → 全体（クッル）
+kulli → 普遍なるもの（クッリー）
+cuzi → 個別なるもの（ジュズイー）
+isarat i seba → 『七つの示唆』
+takriz → 推賛の辞（タクリーズ）
+fikra → 小節（第六の小節）  ※Yirminci Mektub, İkinci Makam
+bida → ビドア（後代の逸脱）
+tevfik i ilahi → アッラーの御助け（タウフィーク）
+sema → 旋舞（サマーウ）  ※Mevlevî
+adil → 公正なる御方（アーディル）  ※ism-i İlahî
+maslahat → 福利
+imkanat → 可能性（イムカーン）
+mevzu → 捏造（マウドゥーウ）  ※hadis
+cebbar → 比類なき権勢の御方（ジャッバール）
+mevcud → 存在し給う御方（マウジュード）  ※isim
+kelime → 句（第一の句…第十一の句）  ※Yirminci Mektub'un onbir kelimesi
+garazkarane → 私怨に駆られた
+sahsiyet → 人格
 
 ## Önceki bağlam (çevrilmeyecek)
 Ey din ve âhiretini dünyaya satan bedbahtlar! Yaşamanızı isterseniz bana ilişmeyiniz. İlişseniz, intikamım muzaaf bir surette sizden alınacağını biliniz, titreyiniz! Ben rahmet-i İlahiyeden ümid ederim ki, mevtim hayatımdan ziyade dine hizmet edecek ve ölümüm başınızda bomba gibi patlayıp, başınızı dağıtacak. Cesaretiniz varsa ilişiniz. Yapacağınız varsa göreceğiniz de var." deniliyor ve bir âyetle bitiriliyor.
@@ -213,7 +259,11 @@ Risale-i Nur'u yazmanın uhrevî ve dünyevî pekçok faideleri olduğu, bunlar�
 @@ 2308
 4- Kalem ile ilmi tahsil etmek,
 
-== 2309 (sonra çevrilecek, ATLA) 5- Bazan bir saati bir sene ibadet hükmüne geçen tefekkürî ibadeti yapmak,…
+@@ 2309
+5- Bazan bir saati bir sene ibadet hükmüne geçen tefekkürî ibadeti yapmak,
+~~ BENZER lemalar:01101
+~~ KAYNAK: {(Haşiye): Bu kıymetli mektubda Üstadımızın işaret ettiği beş nevi ibadetin kendilerinden izahını taleb ettik. Aldığımız izah aşağıya yazılmıştır. 1 - En mühim bir mücahede olan ehl-i dalalete karşı manen mücahede etmektir. 2 - Üstadına neşr-i hakikat cihetinde yardım suretiyle hizmet etmektir. 3 - Müslümanlara iman cihetinde hizmet etmektir. 4 - Kalemle ilmi tahsil etmektir. 5 - Bazan bir saati bir sene ibadet hükmüne geçen tefekkürî olan ibadeti yapmaktır. Rüşdü, Hüsrev, Re'fet}
+~~ ÇEVİRİSİ: 〔原注：この貴重な手紙において、われらの師が示唆された五種の崇拝行為について、私たちは師ご自身に説明をお願いいたしました。いただいた説明を以下に記します。1．最も重要な奮闘（ムジャーハダ）である、迷誤の徒に対する精神的な奮闘を行うこと。2．真理を広めるという面で助力する形をもって、師に奉仕すること。3．信仰の面で、ムスリムたちに奉仕すること。4．筆をもって知識を習得すること。5．ときに一時間が一年の崇拝行為に等しいものとなる、省察による崇拝行為を行うこと。リュシュデュ、フスレヴ、レフェト〕
 
 @@ 2310
 6- İman ile kabre girmektir.
@@ -274,25 +324,45 @@ Hem kitablarımı en ziyade izah ve tenvir eden nur temsilleridir. Hem hakaik-i 
 
 @@ 2333
 Hücumat-ı Sitte'nin Zeyli başlıklı yazı: "İstikbalde gelecek nefret ve tahkirden sakınmak için şu mahrem zeyl yazılmıştır. Yani; "Tuh o asrın gayretsiz adamlarına" denildiği zaman, yüzümüze tükürükleri gelmemek veyahut silmek için yazılmıştır. Avrupa'nın insaniyetperver maskesi altındaki vahşi reislerinin sağır kulakları çınlasın ve bu vicdansız gaddarları bize musallat eden o zalimlerin görmeyen gözlerine sokulsun. Bu asırda yüz bin cihette yaşasın Cehennem dedirten mimsiz medeniyetperestlerin başlarına vurulmak için yazılmış bir arzuhaldir." yazısıyla başlıyor.
+~~ BENZER mektubat:03413
+~~ KAYNAK: Avrupa'nın insaniyetperver maskesi altında vahşi reislerinin sağır kulakları çınlasın!.. Ve bu vicdansız gaddarları bize musallat eden o insafsız zalimlerin görmeyen gözlerine sokulsun! Ve bu asırda, yüzbin cihette "Yaşasın Cehennem" dedirten mimsiz medeniyetperestlerin başlarına vurulmak için yazılmış bir arzuhaldir.]
+~~ ÇEVİRİSİ: 人道主義者の仮面をかぶったヨーロッパの、野蛮な首魁たちの聞こえぬ耳に、鳴り響け！……　そして、これらの良心なき暴虐の徒をわれらにけしかけた、かの情け容赦なき圧制者たちの見えぬ目に、突きつけられよ！　これは、この世紀において、十万の面から「火獄万歳」と言わしめる、「ミームの字を欠いた文明」［訳注：トルコ語の「文明（メデニイェト）」から頭の文字ミームを除くと、「卑しさ（デニイェト）」という語になる］の崇拝者たちの頭に打ち下ろすために書かれた、一つの訴状である。〕
 
-== 2334 (sonra çevrilecek, ATLA) "Bu yakınlarda ehl-i ilhadın perde altında tecavüzleri gayet çirkin bir suret aldığından, çok bîçare ehl-i imana ettikleri zalimane ve dinsizcesine tecavüz nev'inden, hususî ve gayr-ı resmî kendim tam…
+@@ 2334
+"Bu yakınlarda ehl-i ilhadın perde altında tecavüzleri gayet çirkin bir suret aldığından, çok bîçare ehl-i imana ettikleri zalimane ve dinsizcesine tecavüz nev'inden, hususî ve gayr-ı resmî kendim tamir ettiğim bir mabedimde bana ve hususî bir-iki kardeşimle hususî ibadetime ve gizli ezan ve kametimize müdahale edildi. Ne için Arabî kamet ediyorsunuz ve gizli ezan okuyorsunuz denildi. Sükûtta sabrım tükendi. Kabil-i hitab olmayan öyle vicdansız alçaklara değil, belki milletin mukadderatıyla keyfî istibdad ile oynayan bir kısım firavunmeşreb gizli komitenin başlarına derim ki: Ey ehl-i bid'a ve ilhad! Altı sualime cevab isterim.
+~~ BENZER mektubat:03416
+~~ KAYNAK: Bu yakınlarda ehl-i ilhadın perde altında tecavüzleri gayet çirkin bir suret aldığından; çok bîçare ehl-i imana ettikleri zalimane ve dinsizcesine tecavüz nev'inden; bana, hususî ve gayr-ı resmî, kendim tamir ettiğim bir mabedimde, hususî bir-iki kardeşimle hususî ibadetimde, gizli ezan ve kametimize müdahale edildi. "Ne için Arabca kamet ediyorsunuz ve gizli ezan okuyorsunuz?" denildi. Sükûtta sabrım tükendi. Kabil-i hitab olmayan öyle vicdansız alçaklara değil; belki milletin mukadderatıyla, keyfî istibdad ile oynayan firavun-meşreb komitenin başlarına derim ki: Ey ehl-i bid'a ve ilhad!.. Altı sualime cevab isterim.
+~~ ÇEVİRİSİ: 近ごろ、背信の徒が帳の陰で加えてくる侵害は、きわめて醜い様相を帯びるに至った。彼らが多くの哀れな信仰の徒に加えている、不義にして無宗教的な侵害の類として、私に対してもまた、次のことがなされた。すなわち、私が自ら修繕した、私的で公のものではない私の礼拝所において、私的な一、二の兄弟とともに行う私的な崇拝行為のさなか、われらの密やかな礼拝の呼びかけ（アザーン）とイカーマ（礼拝開始の告知）とに、干渉が加えられたのである。「なぜアラビア語でイカーマを唱え、密かに礼拝の呼びかけをするのか」と言われた。黙していようにも、私の忍耐は尽きた。語りかけるにも値しない、そのような良心なき卑劣漢どもにではなく、むしろ、恣意的な専制をもって国民の運命を弄ぶ、フィルアウンのごとき気質の委員会（コミテ）の頭目たちに、私は言う。ビドア（後代の逸脱）と背信の徒よ！……　私の六つの問いに、答えを求める。
 
 @@ 2335
 Birincisi: Dünyada hükûmet süren, hükmeden her kavmin, hattâ insan eti yiyen yamyamların ve vahşi canavar çete reislerinin dahi bir usûlü var, bir düstur ile hükmeder. Siz hangi usûl ile bu acib tecavüzü yapıyorsunuz? Kanununuzu ibraz ediniz. Yoksa bazı alçak memurların keyiflerini kanun mu kabul ediyorsunuz? Böyle hususî ibadette kanun olmaz."
+~~ BENZER mektubat:03418
+~~ KAYNAK: Dünyada hükûmet süren, hükmeden her kavmin, hattâ insan eti yiyen yamyamların, hattâ vahşi canavar bir çete reisinin bir usûlü var, bir düstur ile hükmeder. Siz hangi usûlle bu acib tecavüzü yapıyorsunuz? Kanununuzu ibraz ediniz! Yoksa bazı alçak memurların keyiflerini, kanun mu kabul ediyorsunuz? Çünki böyle hususî ibadatta kanun yapılmaz ve kanun olamaz!
+~~ ÇEVİRİSİ: この世で政府を営み、支配を行ういかなる民にも、人肉を食らう人食いどもにさえ、また、野獣のごとき残忍な一味の頭目にさえ、一つの流儀があり、何らかの規範によって支配する。あなた方は、いかなる流儀によって、この奇怪な侵害を行っているのか。あなた方の法を示せ！　それとも、一部の卑劣な役人どもの恣意を、法と認めているのか。なぜなら、このような私的な崇拝行為について法が作られることはなく、それが法となることもあり得ないからである！
 
 @@ 2337
 [Medar-ı teessüftür ki; hem eski, hem mahrem, hem hakikatlı olan İşarat-ı Seb'ada bir-iki cümleye ilişip müsaderesine ve bize suç yapmağa çalışmışlar. Halbuki o hakikat o kadar kuvvetlidir ki, bütün beşeriyete ve dünyaya ilân edilecek bir maslahat-ı hayat-ı içtimaiyedir.]
 
 @@ 2338
 Dünyada en büyük ahmak odur ki; dinsiz serserilerden terakkiyi ve saadet-i hayatiyeyi beklesin. Böyle ahmaklardan mühim bir mevkiyi işgal eden birisi demiş ki: "Biz Allah Allah diye diye geri kaldık. Avrupa top tüfenk diye diye ileri gitti."
+~~ BENZER mektubat:03483
+~~ KAYNAK: Acaba bu ehl-i bid'a ve doğrusu ehl-i ilhad, bu dinsizlikte hangi menfaati buluyorlar? Eğer idare ve asayişi düşünüyorlarsa; Allah'ı bilmeyen dinsiz on serserinin idaresi ve şerlerini def'etmesi, bin ehl-i diyanetin idaresinden daha müşkildir. Eğer terakkiyi düşünüyorlarsa; öyle dinsizler idare-i hükûmete muzır oldukları gibi, terakkiye dahi manidirler. Terakki ve ticaretin esası olan emniyet ve asayişi kırıyorlar. Doğrusu onlar, meslekçe tahribatçıdırlar. Dünyada en büyük ahmak odur ki, böyle dinsiz serserilerden terakki ve saadet-i hayatiyeyi beklesin. Böyle ahmaklardan mühim bir mevkii işgal eden birisi demiş ki: "Biz, Allah Allah diye diye geri kaldık. Avrupa, top tüfek diye diye ileri gitti."
+~~ ÇEVİRİSİ: いったい、これらのビドアの徒、正しくいえば背信の徒は、この無宗教のうちに、いかなる利益を見いだしているのか。もし、統治と治安とを考えているのであれば、アッラーを知らぬ無宗教の無頼漢十人を治め、その害悪を退けることは、千人の宗教の徒を治めることよりも困難である。もし、進歩を考えているのであれば、そのような無宗教の者たちは、政府の統治にとって有害であるのと同じように、進歩をも妨げる者である。彼らは、進歩と商業との根本である安全と治安とを打ち壊す。正しくいえば、彼らは、その道筋からして破壊者なのである。この世で最も大きな愚か者とは、このような無宗教の無頼漢から、進歩と生活の幸福とを期待する者である。このような愚か者のうちで、重要な地位を占める一人の者は、こう言った。「われらは、アッラー、アッラーと言いながら、後れてしまった。ヨーロッパは、大砲だ、小銃だと言いながら、前へ進んだ。」
 
 @@ 2339
 "Cevab-ül ahmak-is sükût" kaidesince böylelere karşı cevab, sükûttur. Fakat bazı ahmakların arkasında bedbaht gafiller de bulunduğundan deriz ki: Ey bîçareler! Bu dünya bir misafirhanedir. Madem ölüm var, kabre girilecek. Bu hayat gidiyor, bâki bir hayat geliyor. Bir defa top tüfenk denilse, bin defa Allah Allah demek lâzım gelir.
+~~ BENZER mektubat:03485
+~~ KAYNAK: Ey bîçareler! Bu dünya bir misafirhanedir. Her günde otuzbin şahid, cenazeleriyle "El-mevtü hak" hükmünü imza ediyorlar ve o davaya şehadet ediyorlar. Ölümü öldürebilir misiniz? Bu şahidleri tekzib edebilir misiniz? Madem edemiyorsunuz; mevt, Allah Allah dedirtir. Sekeratta Allah Allah yerine; hangi topunuz, hangi tüfeğiniz, zulümat-ı ⟦P439⟧ ebedîyi o sekerattakinin önünde ışıklandırır, ye's-i mutlakını ümid-i mutlaka çevirebilir? Madem ölüm var, kabre girilecek; bu hayat gidiyor, bâki bir hayat geliyor. Bir defa top tüfek denilse; bin defa Allah Allah demek lâzım gelir. Hem Allah yolunda olsa; tüfek de Allah der, top da Allahü Ekber diye bağırır, Allah ile iftar eder, imsak eder.
+~~ ÇEVİRİSİ: 哀れなる者たちよ！　この現世は、一つの旅の宿である。日ごとに三万の証人が、その亡骸をもって「死は真実なり」という判決に署名し、その主張の正しさを証言している。おまえたちは、死を殺すことができるのか。この証人たちを偽りだと言うことができるのか。できない以上、死は「アッラー、アッラー」と言わせるのである。死の苦しみのさなかで、「アッラー、アッラー」に代わって、いったいおまえたちのどの大砲、どの小銃が、⟦P439⟧その死にゆく者の前に広がる永遠の闇を照らし、その絶対的な絶望を絶対的な希望へと変えることができるのか。死があり、墓に入らねばならず、この生は去りゆき、永続する生がやって来る以上、一度「大砲だ、小銃だ」と言うならば、千度「アッラー、アッラー」と言わねばならない。しかも、アッラーの道にあるならば、小銃もまた「アッラー」と唱え、大砲もまた「アッラーフ・アクバル（アッラーは至大なり）」と叫び、アッラーの御名とともに断食を解き、アッラーの御名とともに断食に入るのである［訳注：ラマダーン月には、断食明けと断食入りの時刻が大砲の音で告げられた］。
 
 @@ 2341
 [Mûcib-i hayrettir ki; Onaltıncı Lem'ada bizim lehimizde olan bir cümleyi aleyhimize çevirip o kıymetdar menfaatli risalenin müsaderesine meyil göstermişler.]
 
-== 2342 (sonra çevrilecek, ATLA) Onaltıncı Lem'adan: Harb belası bizim hizmet-i Kur'aniyemize mühim bir zarardır. Kadir-i Küll-i Şey bir dakikada bulutlarla dolmuş cevv-i havayı süpürüp temizleyerek semanın berrak yüzünde ziyadar gün…
+@@ 2342
+Onaltıncı Lem'adan: Harb belası bizim hizmet-i Kur'aniyemize mühim bir zarardır. Kadir-i Küll-i Şey bir dakikada bulutlarla dolmuş cevv-i havayı süpürüp temizleyerek semanın berrak yüzünde ziyadar güneşi gösterdiği gibi, bu zulümatlı ve rahmetsiz bulutları izale edip hakaik-i şeriatı güneş gibi gösterir. Onun rahmetinden bekleriz ki, bize pahalı satmasın. Baştakilerin başlarına akıl ve kalblerine iman versin, o vakit kendi kendine iş düzelir.
+~~ BENZER lemalar:00701
+~~ KAYNAK: Biz, ferec ve ferah ve sürur ve fütuhat isteriz. Fakat kâfirlerin kılıncı ile değil. Kâfirlerin kılınçları başlarını yesin; kılınçlarından gelen faide bize lâzım değil. Zâten o mütemerrid ecnebilerdir ki, münafıkları ehl-i imana musallat ettiler ve zındıkları yetiştirdiler. Hem harb belası ise hizmet-i Kur'aniyemize mühim bir zarardır. Bizim en fedakâr ve en kıymetdar kardeşlerimizin ekserîsi kırkbeşten aşağı olduğundan, harb vasıtasıyla vazife-i kudsiye-i Kur'aniyeyi bırakıp askere gitmeye mecbur olacaktılar. Benim param olsa, hüsn-ü rızam ile, böyle kıymetdar kardeşlerimin herbirisini askerlikten kurtarmak için, bedel-i nakdiye bin lira kadar da olsa, verirdim. Böyle yüzer kıymetdar kardeşlerimizin hizmet-i Kur'aniye-i Nuriyeyi bırakıp maddî cihad topuzuna el atmakta, yüzbin lira kendi zararımızı hissediyordum. Hattâ Zekâi'nin bu bir-iki sene askerliği, belki bin lira kadar manevî faidesini kaybettirdi. Her ne ise... Kadir-i Küll-i Şey, bir dakikada bulutlarla dolmuş cevv-i havayı süpürüp temizleyerek, semanın berrak yüzünde ziyadar güneşi gösterdiği gibi, bu zulümatlı ve rahmetsiz bulutları da izale edip hakaik-i şeriatı güneş gibi gösterir ve ucuz ve dağdağasız verebilir. Onun rahmetinden bekleriz ki, bize pahalı satmasın. Baştakilerin başlarına akıl ve kalblerine iman versin, yeter. O vakit kendi kendine iş düzelir.
+~~ ÇEVİRİSİ: 我々は、苦境からの解放と、安らぎと、喜びと、勝利の開けとを望む。だが、不信仰者たちの剣によってではない。不信仰者たちの剣など、彼ら自身の首を食らうがよい。その剣から来る利益など、我々には要らない。そもそも、かの頑迷な外国人たちこそが、偽信者たちを信仰の徒の上にのしかからせ、隠れたる背教者（ズィンディーク）たちを育て上げたのである。しかも戦争という災いは、クルアーンへの我々の奉仕にとって、重大な損害である。最も献身的で最も貴重なわが兄弟たちの大半は四十五歳に満たないため、戦争によって、クルアーンへの聖なる務めを置いて兵役に就かざるを得なくなったであろう。もし私に金があったなら、このような貴重な兄弟たちの一人一人を兵役から救うために、たとえ免除の代納金が千リラに及ぼうとも、心から喜んで払ったであろう。このような幾百もの貴重な兄弟たちが、『ヌール』によるクルアーンへの奉仕を置いて、物質的なジハードの棍棒に手を伸ばすことに、私は、我々自身の十万リラの損失を感じていた。現に、ゼキャーイのこの一、二年の兵役でさえ、おそらく千リラにも値するその精神的な益を失わせたのである。それはともかくとして……。万物に対して全能なる御方は、雲に満ちた大気を一分のうちに掃き清めて、天の澄みきった面に光り輝く太陽をお示しになる。それと同じく、この闇に満ちた、慈悲なき雲をも払い除けて、シャリーア（聖法）の諸真理を太陽のように示し、それを安く、また騒ぎもなしに与えることがおできになる。我々はかれの慈悲に、それを我々に高い代価でお売りにならぬようにと望みをかける。上に立つ者たちの頭には理性を、その心には信仰を与え給うなら、それで足りる。そのとき、事はおのずから正されるのである。
 
 @@ 2343
 Madem ki sizin elinizdeki nurdur. Nurdan zarar gelmez. Neden arkadaşlarınıza ihtiyat tavsiye ediyorsunuz?" Bu suale karşı muhtasar cevabım şudur:
@@ -303,7 +373,11 @@ Baştaki başların bir kısmı sarhoştur okumaz, okusa da anlamaz, yanlış ma
 @@ 2345
 [Tesettür, Kur'anın emri ve çok kuvvetli cevabı verilmiş ve eski yazılmış ve cezayı çektirmişken yine suç yapmaları ve İhtiyar Lem'asından gayet kıymetli ve herkese menfaatli ve Rehber'de yazılmış bir hakikatın yalnız başını yazıp bir suç mevzuu diye müsaderesine yürümek gösteriyor ki; medar-ı tenkid bir şey bulamıyorlar.]
 
-== 2346 (sonra çevrilecek, ATLA) Yirmidördüncü Lem'ada tesettür hakkında, tesettür Kur'anın emri olduğunu izahtan sonra: "Mesmuatıma göre: Merkez-i hükûmette, çarşı içinde, gündüzde, ahalinin gözleri önünde, gayet âdi bir kundura boy…
+@@ 2346
+Yirmidördüncü Lem'ada tesettür hakkında, tesettür Kur'anın emri olduğunu izahtan sonra: "Mesmuatıma göre: Merkez-i hükûmette, çarşı içinde, gündüzde, ahalinin gözleri önünde, gayet âdi bir kundura boyacısı, dünyaca rütbeten büyük bir adamın açık bacaklı karısına sarkıntılık etmesi, tesettür aleyhinde olanların hayâsız yüzlerine bir şamar vuruyor!" denilmektedir.
+~~ BENZER lemalar:01308
+~~ KAYNAK: Hem kadınlarda, ecnebi erkeklere karşı fıtraten korkaklık, tahavvüf var. Tahavvüf ise, fıtraten tesettürü iktiza ediyor. Çünki sekiz dokuz dakika bir zevki cidden acılaştıracak sekiz dokuz ay ağır bir veled yükünü zahmet ile çekmekle beraber, hamisiz bir veledin terbiyesiyle sekiz dokuz sene, o sekiz dokuz dakika gayr-ı meşru zevkin belasını çekmek ihtimali var. Ve kesretle vaki olduğundan, cidden şiddetle nâmahremlerden fıtratı korkar ve cibilliyeti sakınmak ister. Ve tesettür ile nâmahremin iştihasını açmamak ve tecavüzüne meydan vermemek, zaîf hilkati emreder ve kuvvetli ihtar eder. Ve bir siperi ve kal'ası çarşafı olduğunu gösteriyor. Mesmuatıma göre: Merkez ve payitaht-ı hükûmette, çarşı içinde, gündüzde, ahalinin gözleri önünde, gayet âdi bir kundura boyacısı, dünyaca rütbeten büyük bir adamın açık bacaklı karısına bilfiil sarkıntılık etmesi, tesettür aleyhinde olanların hayâsız yüzlerine bir şamar vuruyor!..
+~~ ÇEVİRİSİ: また、女性には、見知らぬ男性たちに対する、天性からの臆病さと警戒の念とがある。そして警戒の念は、天性からしてヒジャーブを必要とする。なぜなら、八、九分間の快楽を真に苦いものに変えてしまう、八、九か月にわたる、子を宿す重い負担を、苦労して担ったうえに、守り手のない子を育てることによって、八、九年の間、その八、九分間の不法な快楽の災いをこうむるおそれがあるからである。しかも、それは実際に数多く起こっているのであるから、その天性は、近親ならぬ異性を真に激しく恐れ、その生まれつきの性は、身を避けることを望む。そして、ヒジャーブによって、近親ならぬ異性の欲望を呼び起こさず、その侵害に余地を与えないようにと、か弱く創造されたその身が命じ、強く警告する。また、その盾であり砦であるものが、全身を覆う外衣（チャルシャフ）であることを示しているのである。私の伝え聞くところによれば、政府の中枢である首都において、市場の中で、白昼、人々の目の前で、ごく卑しい一人の靴磨きが、現世の位の高いある人物の、脚をあらわにした妻に、現にみだらな振る舞いに及んだという。このことは、ヒジャーブに反対する者たちの恥知らずの顔に、平手打ちを食らわせるものである！
 
 @@ 2347
 Yirmialtıncı Lem'a, ihtiyarlar hakkında: "Ankara'nın eskimiş kal'asının başına çıktım. O kal'a tahaccür etmiş hâdisat-ı tarihiye suretinde bana göründü. Benim ihtiyarlığım, kal'anın ihtiyarlığı, şanlı Osmanlı Devleti'nin ihtiyarlığı, hilafet saltanatının vefatı bana gayet hazîn geldi. Firkatli bir halet içinde geçmiş zamanın derelerine ve gelecek zamanın tepelerine baktım. Mazi, teselli yerine dehşet verdi; istikbal, benim ve emsalimin ve nesl-i âtinin büyük ve karanlık bir kabri suretinde göründü. Hazır günüme baktım. Ölümle bir hareket-i mezbuhanenin ızdırabını çeken cismimin cenazesini taşıyan bir tabut suretinde göründü." denilmektedir.
@@ -399,6 +473,7 @@ Mahkemeye tarihsiz ibraz ettiği bir müdafaasında neticeten: Kendisinin ve şa
 Bu nümunelere daha kıyas edilsin...
 
 == 2385 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
 
 @@ 2387 [başlık]
 Temyiz Mahkemesi Riyasetine
@@ -407,11 +482,13 @@ Temyiz Mahkemesi Riyasetine
 Afyon Mahkemesinden hakkımızda sâdır olan haksız hükmün temyizen bozulması üzerine yapılan duruşmamızda beni yine konuşturmadılar. Hakkımızda üçüncü bir şiddetli iddianameyi bize dinlettirdiler. Hem yanıma kimseyi bırakmadılar ki, gelsin yazıyla bana yardım etsin. Yazım noksan olmakla beraber hasta halimle beraber yazdığım bu şekvamı bu zamanda hakkımda iki defa tam adalet eden makamınıza bir layiha-i temyizim olarak takdim ediyorum.
 
 == 2389 (tekrar; ÇEVRİLMEYECEK) بِاسْمِه۪ سُبْحَانَهُ 
+   → بِاسْمِهِ سُبْحَانَهُ［あらゆる欠如から超絶し給うアッラーの御名によって］
 
 @@ 2390
 [Haşirdeki mahkeme-i kübraya bir arzuhaldir ve dergâh-ı İlahîye bir şekvadır. Ve bu zamanda Mahkeme-i Temyiz ve istikbaldeki nesl-i âti ve dârülfünunların münevver muallim ve talebeleri dahi dinlesinler. İşte bu yirmiüç senede yüzer işkenceli musibetlerden (on tanesini) âdil Hâkim-i Zülcelal'in dergâh-ı adaletine müştekiyane takdim ediyorum.]
 
 == 2391 (tekrar; ÇEVRİLMEYECEK) Birincisi:
+   → 第一は、
 
 @@ 2392
 Ben kusurlarımla beraber bu milletin saadetine ve imanının kurtulmasına hayatımı vakfettim. Ve milyonlarla kahraman başların feda oldukları bir hakikata, yani Kur'an hakikatına benim başım dahi feda olsun diye bütün kuvvetimle Risale-i Nur'la çalıştım. Bütün zalimane taziblere karşı tevfik-i İlahî ile dayandım, geri çekilmedim.
@@ -426,6 +503,7 @@ Ben yirmi ay tecrid-i mutlakta durdurulduğum halde yalnız üç-dört saat bir-
 Hem dininizi inkâr, hem ecdadınızı dalaletle tahkir eden ve Peygamberinizi (A.S.M.) ve Kur'anınızın kanunlarını reddedip kabul etmeyen yahudi ve nasrani ve mecusilere, hususan şimdi bolşevizm perdesi altındaki anarşist ve mürted ve münafıklara hürriyet-i vicdan, hürriyet-i fikir bahanesiyle ilişmediğiniz halde ve İngiliz gibi hristiyanlıkta mutaassıb, cebbar bir hükûmetin daire-i mülkünde ve hâkimiyetinde, milyonlarla müslümanlar her vakit Kur'an dersiyle İngiliz'in bütün bâtıl akidelerini ve küfrî düsturlarını reddettikleri halde onlara mahkemeleriyle ilişmediği ve her hükûmette bulunan muhalifler alenen fikirlerinin neşrinde, o hükûmetlerin mahkemeleri ilişmediği halde, benim kırk senelik hayatımı ve yüzotuz kitabımı ve en mahrem risale ve mektublarımı, hem Isparta hükûmeti, hem Denizli Mahkemesi, hem Ankara Ceza Mahkemesi, hem Diyanet Riyaseti, hem iki defa belki üç defa Mahkeme-i Temyiz tam tedkik ettikleri ve onların ellerinde iki-üç sene Risale-i Nur'un mahrem ve gayr-ı mahrem bütün nüshaları kaldığı ve bir küçük cezayı îcab edecek bir tek maddeyi göstermedikleri, hem bu derece za'fiyetim ve mazlumiyetim ve mağlubiyetim ve ağır şerait ile beraber ikiyüz bin hakikî ve fedakâr şakirdlere vatan ve millet ve asayiş menfaatinde en kuvvetli ve sağlam ve hakikatlı bir rehber olarak kendini gösteren Risale-i Nur'un elinizdeki mecmuaları ve dörtyüz sahife müdafaatımız masumiyetimizi isbat ettikleri halde, hangi kanun ile, hangi vicdan ile, hangi maslahat ile, hangi suç ile bizi ağır ceza ve pek ağır ihanetler ve tecridlerle mahkûm ediyorsunuz? Elbette mahkeme-i kübra-i haşirde sizden sorulacak.
 
 == 2396 (tekrar; ÇEVRİLMEYECEK) İkincisi:
+   → 第二は、
 
 @@ 2397
 Beni cezalandırmağa gösterdikleri bir sebeb: Benim tesettür, irsiyet, zikrullah, taaddüd-ü zevcat hakkında Kur'anın gayet sarih âyetlerine, medeniyetin itirazlarına karşı onları susturacak tefsirimdir.
@@ -435,8 +513,12 @@ Onbeş sene evvel Eskişehir Mahkemesine ve Ankara'ya Mahkeme-i Temyiz'e ve tash
 
 @@ 2399
 İşte ben de adliyenin mahkemesine derim ki: Binüçyüzelli senede ve her asırda üçyüzelli milyon müslümanların hayat-ı içtimaiyesinde kudsî ve hakikî bir düstur-u İlahîyi üçyüzelli bin tefsirin tasdiklerine ve ittifaklarına istinaden ve binüçyüz senede geçmiş ecdadımızın itikadlarına iktidaen tefsir eden bir adamı mahkûm eden haksız bir kararı, elbette rûy-i zeminde adalet varsa, o kararı red ve bu hükmü nakzedecektir diye bağırıyorum. Bu asrın sağır kulakları dahi işitsin! Acaba bu zamanın bazı ilcaatının iktizasıyla muvakkaten kabul edilen bir kısım ecnebi kanunlarını fikren ve ilmen kabul etmeyen ve siyaseti bırakan ve hayat-ı içtimaiyeden çekilen bir adamı, o âyâtın tefsirleriyle suçlu yapmakla, İslâmiyeti inkâr ve dindar ve kahraman bir milyar ecdadımıza ihanet ve milyonlarla tefsirleri itham çıkmaz mı?
+~~ BENZER sozler:02568
+~~ KAYNAK: {(Haşiye-1): Mahkemeye karşı ve mahkemeyi susturan layiha-i Temyiz'in müdafaatından bir parçadır. Bu makama haşiye olmuş. "Ben de adliyenin mahkemesine derim ki: Bin üçyüz elli senede ve her asırda üç yüz elli milyon insanların hayat-ı içtimaiyesinde en kudsî ve hakikatlı bir düstur-u İlahîyi, üçyüzelli bin tefsirin tasdiklerine ve ittifaklarına istinaden ve bin üçyüzelli sene zarfında geçmiş ecdadımızın itikadlarına iktidaen tefsir eden bir adamı mahkûm eden haksız bir kararı, elbette rûy-i zeminde adalet varsa, o kararı red ve bu hükmü nakzedecektir."}
+~~ ÇEVİRİSİ: 〔原注1：これは、法廷に対して述べられ、法廷を沈黙させた、破毀院への上告趣意書にある弁明の一節である。この箇所の注となった。「私もまた、司法の法廷に向かって言う。千三百五十年のあいだ、そしていずれの世紀においても、三億五千万の人々の社会生活における、最も聖にして真理に満ちた、アッラーの定め給うた一つの原則を、三十五万の注釈書の確証と一致とに依拠し、また、千三百五十年のあいだに過ぎ去ったわれらの父祖たちの信条に従って解釈した一人の人間を、有罪とする不当な判決がある。もし地上に正義があるならば、必ずやその判決を退け、この裁定を破棄するであろう。」〕
 
 == 2400 (tekrar; ÇEVRİLMEYECEK) Üçüncüsü:
+   → 第三は、
 
 @@ 2401
 Mahkûmiyetime gösterdikleri bir sebeb; emniyeti ihlâl ve asayişi bozmaktır. Pek uzak bir ihtimal ve yüzde belki binde bir imkân ile hattâ uzak imkânatı vukuat yerinde koyup, bazı mahrem risale ve hususî mektublardan Risale-i Nur'un yüzbin kelime ve cümlelerinden kırk-elli kelimesine yanlış mana vererek bir sened gösterip bizi ittiham ve cezalandırmak istiyorlar.

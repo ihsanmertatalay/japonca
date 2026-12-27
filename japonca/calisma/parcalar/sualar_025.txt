@@ -59,6 +59,7 @@ ihlas → 至誠（イフラース）
 uhuvvet → 同胞愛
 muhabbet → 愛
 husn u zan → 好意的な見方
+musibet → 災厄
 kanaat → 足るを知ること  ※kanaat-ı kat'iye ise 確信
 sevab → 報奨
 nev i beser → 人類
@@ -132,6 +133,39 @@ adem i → 〜の無・〜しないこと  ※adem-i kabul 受け入れないこ
 tercuman → 代弁者  ※mecazî
 ziya → 光輝  ※nur'dan ayrı
 meslek → 道筋  ※velayet mesleği
+desise → 策略  ※şeytanın desisesi
+himmet → 霊的な助力（ヒンマ）  ※Gavs'ın himmeti
+dustur → 規範
+tesanud → 連帯
+hodfurusluk → 自己の売り込み
+teveccuh u amme → 世の人々の好意
+fazilet → 徳
+zindika → 隠れたる背教（ザンダカ）
+komite → 秘密組織  ※gizli
+tesettur → ヒジャーブ（身を覆うこと）
+mahrem → 婚姻の禁じられた近親者（マフラム）  ※akraba
+ayasofya → アヤソフィア
+gurbet → 異郷の孤独
+beddua → 災いあれとの祈願
+dellal → 触れ役  ※Kur'an dellâlı
+emniyeti ihlal → 治安の攪乱
+mertebe → 位階  ※Lem'a-i Arabiye
+kull → 全体（クッル）
+kulli → 普遍なるもの（クッリー）
+takriz → 推賛の辞（タクリーズ）
+fikra → 小節（第六の小節）  ※Yirminci Mektub, İkinci Makam
+muftu → ムフティー
+inziva → 隠遁
+vekil → 委ねられる御方（ワキール）  ※ni'mel vekil
+sahsiyet i maneviye → 霊的人格  ※Hz. Peygamber
+adil → 公正なる御方（アーディル）  ※ism-i İlahî
+maslahat → 福利
+imkanat → 可能性（イムカーン）
+muhakkik → 究明の学者／究明を極めた
+mudur → 行政長  ※nahiye müdürü
+kelime → 句（第一の句…第十一の句）  ※Yirminci Mektub'un onbir kelimesi
+tarafgirlik → 党派心
+sahsiyet → 人格
 
 ## Önceki bağlam (çevrilmeyecek)
 İki sene Denizli ve Ankara Ağır Ceza Mahkemelerinde inceden inceye tedkikten sonra, bize beraet verip o kitabı bize iade ettikleri halde, o Beşinci Şua'ın bir-iki mes'elesini, ölmüş gitmiş bir kumandana tatbik edip, bize suç gösteriyor. Biz dahi deriz: Ölmüş gitmiş, hükûmetten alâkası kesilmiş bir şahıs aleyhinde tatbik edilebilen küllî bir haklı tenkidi hiçbir kanun suç saymaz.
@@ -153,11 +187,13 @@ Hem o şahsı tenkid, o içinde bulunduğu ve kusurlara sebeb olduğu bir inkıl
 Emirdağı'nda emniyeti ihlâle teşviktir. Buna karşı itiraz ise:
 
 == 1976 (tekrar; ÇEVRİLMEYECEK) Evvelâ:
+   → 第一に、
 
 @@ 1977
 Buradaki mahkemeye, hem Ankara'nın altı makamatına bu mahkemenin malûmat ve müsaadesiyle verilen ve cerhedilmeyen itiraznamedir. Onu aynen şimdi iddianameye karşı itiraz olarak izhar ediyorum.
 
 == 1978 (tekrar; ÇEVRİLMEYECEK) Sâniyen:
+   → 第二に、
 
 @@ 1979
 Emirdağı'nda orada bütün benim ile konuşan zâtların şehadetleriyle ve ahalinin ve zabıtanın tasdikiyle beraetimden sonra bütün kuvvetimle inzivamda dünya siyasetine karışmaktan çekinmişim. Hattâ te'lifi ve muhabereyi de bırakmıştım. Yalnız tekrarat-ı Kur'aniye ve meleklere dair iki nükteden başka te'lif etmedim. Ve haftada bir mektub bir yere Nurlara teşvik için yazardım. Hattâ müftü olan öz kardeşime ve yirmi sene yanımda talebelik eden ve beni çok merak eden ve bayram tebrikleri yazan o biraderime üç senede üç-dört mektub yazdım. Memleketimdeki biraderime yirmi senede hiç yazmadığım halde iddianamede beni emniyeti ihlâl suçu ile ittiham edip ve cerbeze ile eski nakaratı tazeleyerek "İnkılaba karşı geliyor" demiş. Buna karşı deriz: Yirmi sene zarfında yirmi bin Nur nüshalarını merak ve kabul ile okuyan yirmi bin, belki yüz bin adamdan altı mahkeme ve alâkadar on vilayetin zabıtaları emniyeti ihlâle dair hiçbir maddeyi kaydetmemesi gösteriyor ki; hakkımızda binler ihtimalden ancak bir tek ihtimal ile bir imkâna kat'î vukuat nazarıyla bakıyor. Halbuki iki-üç ihtimalden bir ihtimal olsa, eseri görülmezse hiçbir suç olmaz. Hem binler ihtimalden bir ihtimal değil, belki her adam, hem aleyhime hücum eden müddeî çok adamları öldürebilir. Anarşist ve komünist hesabına emniyeti, asayişi bozabilir, emniyeti ihlâl edebilir. Demek böyle pek acib ve ifratkârane imkânatı vukuat yerinde istimal etmek, adliyeye ve kanuna karşı ihanettir.
@@ -177,9 +213,14 @@ Evet Nur şakirdleri biliyorlar ve mahkemelerde hüccetlerini göstermişim ki; 
 @@ 1985
 Acaba, bu bedbahtlar dünyayı ebedî ve herkesi kendileri gibi dini ve imanı dünyaya âlet ediyor tevehhümüyle dünyadaki ehl-i dalalete meydan okuyan ve hizmet-i imaniye yolunda hem dünyevî hem -lüzum olsa- uhrevî hayatlarını feda eden ve mahkemelerde dava ettiği gibi, bir tek hakikat-ı imaniyeyi dünya saltanatıyla değiştirmeyen ⟦P388⟧ ve siyasetten ve siyasî manasını işmam eden maddî ve manevî mertebelerden ihlas sırrı ile bütün kuvvetiyle kaçan ve yirmi sene emsalsiz işkencelere tahammül edip siyasete -meslek itibariyle- tenezzül etmeyen ve kendini nefsi itibariyle talebelerinden çok aşağı bilen ve onlardan daima himmet ve dua bekleyen ve kendi nefsini çok bîçare ve ehemmiyetsiz itikad eden bir adam hakkında bazı hâlis kardeşleri, Risale-i Nur'dan aldıkları fevkalâde kuvve-i imaniyeye mukabil onun tercümanı olan o bîçareye -tercümanlık münasebetiyle- Nurların bazı faziletlerini hususî mektublarında ona isnad etmeleri ve hiçbir siyaset hatırlarına gelmeyerek âdete binaen, insanlar sevdiği âdi bir adama da: "Sultanımsın, velinimetimsin" demeleri nev'inden yüksek makam vermeleri ve haddinden bin derece ziyade hüsn-ü zan etmeleri ve eskiden beri üstad ve talebeler mabeyninde cari ve itiraz edilmeyen makbul bir âdet ile teşekkür manasında pek fazla medh ü sena etmeleri ve eskiden beri makbul kitabların âhirlerinde mübalağa ile medhiyeler ve takrizler yazılmasına binaen, hiçbir cihetle suç sayılabilir mi? Gerçi mübalağa itibariyle hakikata bir cihette muhaliftir; fakat kimsesiz, garib ve düşmanları pekçok ve onun yardımcılarını kaçıracak çok esbab varken, insafsız çok mu'terizlere karşı sırf yardımcılarının kuvve-i maneviyelerini takviye etmek ve kaçmaktan kurtarmak ve mübalağalı medhedenlerin şevklerini kırmamak için onların bir kısım medihlerini Nurlara çevirip bütün bütün reddetmediği halde onun bu yaşta ve kabir kapısındaki hizmet-i imaniyesini dünya cihetine çevirmeğe çalışan bazı resmî memurların ne derece haktan, kanundan, insaftan uzak düştükleri anlaşılır. Son sözüm:
 
-== 1986 (sonra çevrilecek, ATLA) لِكُلِّ مُص۪يبَةٍ اِنَّا لِلّٰهِ وَاِنَّٓا اِلَيْهِ رَاجِعُونَ  dur.…
+@@ 1986
+⟦A1: لِكُلِّ مُص۪يبَةٍ اِنَّا لِلّٰهِ وَاِنَّٓا اِلَيْهِ رَاجِعُونَ⟧ [Meali: Her musibet karşısında deriz ki: "Biz Allahın kullarıyız; sonunda yine Ona döneceğiz." Bakara Sûresi, 2:156.] dur.
+~~ BENZER lemalar:01417
+~~ KAYNAK: لِكُلِّ مُص۪يبَةٍ اِنَّا لِلّٰهِ وَاِنَّٓا اِلَيْهِ رَاجِعُونَ  sırrıyla teslim olup sabretsin; tâ o hastalık, vazifesini bitirsin gitsin.
+~~ ÇEVİRİSİ: لِكُلِّ مُص۪يبَةٍ اِنَّا لِلّٰهِ وَاِنَّٓا اِلَيْهِ رَاجِعُونَ［「いかなる災厄に対しても、『まことにわれらはアッラーのもの、まことにわれらはかれの御許へ帰りゆく者である』」（雌牛章2:156参照）］の秘義によって帰順し、その病が務めを終えて去りゆくまで、忍耐する者である。
 
 == 1987 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
 
 @@ 1989
 Lâhika
@@ -197,16 +238,19 @@ Bir ay evvel bize verilen kırk sahifelik iddianameyi birisi yanıma gelip bana 
 Ben iddianameyi nazar-ı itibara alıp cevab vermediğimin sebebi, bizi beraet ettiren üç âdil mahkemenin haysiyetini kırmamak ve ⟦P390⟧ ihanet etmemek içindir. Çünki o mahkemeler, şimdi iddianamedeki esasları tamamıyla inceden inceye tedkikten sonra bize beraet vermişler. Onların beraetini hiçe saymak, adliyenin şerefine ilişmektir.
 
 == 1995 (tekrar; ÇEVRİLMEYECEK) İkinci Nokta:
+   → 第二の論点
 
 @@ 1996
 Makam-ı iddia cerbezesiyle binler mesail içinde, bir-iki mes'eleye, hatırımıza gelmeyen bazı manalar vererek bizi ittiham ediyor. Halbuki o mesailler Nur'un büyük mecmualarında var. Mısır Câmi-ül Ezher üleması ve Şam-ı Şerif büyük âlimleri ve Mekke-i Mükerreme ve Medine-i Münevvere'nin müdakkik hocaları ve Haleb ve saire hususan Diyanet Riyasetinin muhakkik âlimleri onları görüp kemal-i takdirle tahsin ve tasdik ettikleri halde, hocavari ve âlimane bazı ilmî itirazları bu iddianamede hayretle ve taaccüble gördüm. Haydi bazı yanlışlarım bulunsa bile, binler âlimlerin görmedikleri veya ilişmedikleri, itiraznamedeki o yanlışlar hakikî olsa da bir suç olamaz, yalnız ilmî bir hata olabilir. Hem üç mahkeme bütün Risale-i Nur'u ve bizleri beraet ettirdi. Yalnız Eskişehir Mahkemesi bir tesettür-ü nisvan mes'elesine dair Yirmidördüncü Lem'anın onbeş kelimesini sebeb gösterip bana ve yüzde onbeş arkadaşıma hafifçe bir ceza verdi. Size takdim ettiğim tetimme-i itirazımda üçyüzelli bin tefsirin hükmüne ittiba ile o tefsirim için mahkûmiyetimi, rûy-i zeminde adalet varsa o hükmü kabul etmez diye yazmışım. Makam-ı iddia bin dereden su getirir gibi, yirmi seneden beri yazılan kitab ve mektubların bazı cümlelerini zekâvetiyle aleyhimize çevirmeğe çalışmış. Halbuki bu noktada bizi beraet ettiren üç değil belki beş-altı mahkeme bu mevhum suçta bize şerik oluyorlar. Ben o âdil mahkemelerin haysiyetine ilişmemek lâzım geliyor diye makam-ı iddiaya hatırlatıyorum.
 
 == 1997 (tekrar; ÇEVRİLMEYECEK) Üçüncüsü:
+   → 第三は、
 
 @@ 1998
 Ölmüş gitmiş, hükûmetten alâkası kesilmiş ve inkılabdaki bazı kusurata sebeb olmuş bir reise, sarihan tenkid ve itiraz da olsa kanunen bir suç olamaz. Halbuki sarahat değil, o kendi cerbezesiyle küllî beyanatımızı ona tatbik etmiş. O mahrem ve herkese bildirmediğimiz manaları izhar ve teşhir edip umumun nazar-ı dikkatini celbediyor. Eğer onda bir suç varsa, o makam-ı iddia suçlu olur. Çünki halkı teşvik edip, o manalara nazar-ı dikkati celbediyor.
 
 == 1999 (tekrar; ÇEVRİLMEYECEK) Dördüncüsü:
+   → 第四は、
 
 @@ 2000
 Üç mahkeme cem'iyet noktasında bize kat'î beraet verdiği halde, yine eski nakarat gibi gizli cem'iyet vehmine bin dereden su toplamak gibi emareler araştırmış. Halbuki siyasî ve vatan ve millete zararlı olan müteaddid cem'iyetler varken, onlara ⟦P391⟧ müsaade ve müsamahakârane bakmak ile beraber, bizim gibi binlerle şahidlerin ve emarelerin şehadetleriyle ve altı vilayetin ilişmemeleri ile sabit olan Nur talebelerinin ders arkadaşlıklarına ve sırf vatan ve millet ve din menfaatine ve saadet-i dünyeviye ve uhreviye hesabına ve hariçten ve dâhilden gelen ifsad cereyanlarına karşı mücahidane tesanüdlerine gizli cem'iyet namını vermek ve yirmi senede yüzbinler Risale-i Nur şakirdlerinin emniyeti ihlâle dair hiçbir vukuatları kaydedilmediği halde, "Dini âlet ederek emniyeti ihlâle halkı teşvik ediyor" diye makam-ı iddia onları ittiham etmesi, değil nev'-i beşeri belki zemini de hiddete getirip o ittihamı reddeder. Her ne ise.. daha fazla söylemeye lüzum görmüyorum. İddianameden çok evvel yazılan itirazname ve tetimmesi ona bir cevabımızdır.
@@ -215,8 +259,10 @@ Makam-ı iddia cerbezesiyle binler mesail içinde, bir-iki mes'eleye, hatırım�
 Afyon Cezaevinde Mevkuf
 
 == 2002 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
 
 == 2004 (tekrar; ÇEVRİLMEYECEK) بِاسْمِه۪ سُبْحَانَهُ 
+   → بِاسْمِهِ سُبْحَانَهُ［あらゆる欠如から超絶し給うアッラーの御名によって］
 
 @@ 2005
 Afyon Mahkemesine ve Ağır Ceza Reisine beyan ediyorum ki:
@@ -233,16 +279,19 @@ Hayat-ı içtimaiye-i insaniyenin hususan millet-i İslâmiyenin üss-ül esası
 == 2009 (tekrar; ÇEVRİLMEYECEK) Mevkuf
 
 == 2010 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
 
 @@ 2012 [başlık]
 Afyon Mahkemesine iddianameye karşı verilen itirazname tetimmesinin bir zeylidir
 
 == 2013 (tekrar; ÇEVRİLMEYECEK) Evvelâ:
+   → 第一に、
 
 @@ 2014
 Mahkemeye beyan ediyorum ki; bu yeni iddianame de Denizli ve Eskişehir Mahkemelerimizdeki o eski iddianamelere ve aleyhimizde sathî ehl-i vukufların sathî tahkikatlarına bina edildiğinden mahkemenizde dava ettim ki: Bu iddianamenin yüz yanlışını isbat etmezsem, yüz sene cezaya razıyım. İşte o davamı isbat ettim, yüzden ziyade yanlışların cedvelini isterseniz takdim edeceğim.
 
 == 2015 (tekrar; ÇEVRİLMEYECEK) Sâniyen:
+   → 第二に、
 
 @@ 2016
 Ben Denizli Mahkemesinde, kitab ve evraklarımız Ankara'ya gittiği sırada, aleyhimize hüküm verilecek diye telaş ve me'yusiyetle beraber, arkadaşlarıma yazdım. Ve bazı müdafaatımın âhirinde bulunan o yazdığım parça şudur: Eğer Risale-i Nur'u tenkid fikriyle tedkik eden adliye memurları, imanlarını onunla kuvvetlendirip veya kurtarsalar, sonra beni i'dam ile mahkûm etseler; şahid olunuz, ben hakkımı onlara helâl ediyorum. Çünki biz hizmetkârız. Risale-i Nur'un vazifesi, imanı kuvvetlendirip kurtarmaktır. Dost ve düşmanı tefrik etmeyerek, hizmet-i imaniyeyi hiçbir tarafgirlik girmeyerek yapmağa mükellefiz.
@@ -257,6 +306,7 @@ Medar-ı hayrettir ki: Mısır, Şam, Haleb, Medine-i Münevvere, Mekke-i Müker
 Hem size şekva ediyorum ki; kırk sahifeli ve yüzer yanlışı bulunan ve kalblerimizi yaralayan iddianameyi tamamıyla bize iki saat dinlettirdiğiniz halde, ayn-ı hakikat birbuçuk sahifeyi ona karşı -ısrarımla beraber- iki dakika okumağa müsaade etmediğiniz için, ona mukabil itiraznamemi tamamıyla okumağa, adalet namına sizden istiyorum.
 
 == 2020 (tekrar; ÇEVRİLMEYECEK) Sâlisen:
+   → 第三に、
 
 @@ 2021
 Herbir hükûmette muhalifler var. Asayişe ilişmemek şartıyla, kanunen onlara ilişilmez. Ben ve benim gibi dünyadan küsmüş ve yalnız kabrine çalışanlar; elbette bin üçyüzelli senede, ecdadımızın mesleğinde ve Kur'anımızın daire-i terbiyesinde ve her zamanda üçyüzelli milyon mü'minlerin takdis ettiği düsturlarının müsaade ettiği tarzda hayat-ı bâkiyesine çalışmayı terkedip; gizli düşmanlarımızın icbarıyla ve desiseleriyle fâni ve kısacık hayat-ı dünyeviyesi için, sefihane bir medeniyetin ahlâksızcasına belki bir nevi bolşevizmde olduğu gibi vahşiyane kanunlara, düsturlara tarafdar olup onları meslek kabul etmekliğimiz hiç mümkün müdür? Ve dünyada hiçbir kanun ve zerre mikdar insafı bulunan hiçbir insan bunları onlara kabul ettirmeğe cebretmez. Yalnız o muhaliflere deriz: Bize ilişmeyiniz, biz de ilişmemişiz.
@@ -268,16 +318,19 @@ Herbir hükûmette muhalifler var. Asayişe ilişmemek şartıyla, kanunen onlar
 {(Haşiye): Şimdi onyedi ay oldu aynı hal devam eder.} tecrid-i mutlakta bulunduğum hapse razı oldum. Fakat, bu istidayı masum arkadaşlarımın hatırları için şimdilik vermedim.
 
 == 2024 (tekrar; ÇEVRİLMEYECEK) Râbian:
+   → 第四に、
 
 @@ 2025
 Benim bu otuz sene hayatımda ve Yeni Said tabir ettiğim zamanımda bütün Risale-i Nur'da yazdıklarım ve şahsıma temas eden hakikatlarının tasdikiyle ve benimle ciddî görüşen ehl-i insaf zâtların ve arkadaşların şehadetleriyle iddia ediyorum ki: Ben nefs-i emmaremi elimden geldiği kadar hodfüruşluktan, şöhretperestlikten, tefahurdan men'e çalışmışım ve şahsıma ziyade hüsn-ü zan eden Nur talebelerinin belki yüz defa hatırlarını kırıp cerhetmişim. Ben mal sahibi değilim, Kur'anın mücevherat dükkânının bir bîçare dellâlıyım dediğimi hem yakın dostlarım, hem kardeşlerimin tasdikleriyle ve emarelerini görmeleriyle, ben değil dünyevî makamatı ve şan ü şerefi şahsıma kazandırmak, belki manevî büyük makamat farazâ bana verilse de, fakat hizmetteki ihlasıma nefsimin hissesi karışmak ihtimaline binaen korkarak o makamatı da hizmetime feda etmeğe karar verdiğim ve fiilen de öylece hareket ettiğim halde; mahkeme-i âlînizde güya en büyük bir siyasî mes'ele gibi, bana karşı bazı kardeşlerimin Nur'dan istifadelerine manevî bir şükran olarak ben kabul etmediğim halde pederinden çok fazla hürmet etmesini medar-ı sual ve cevab yaptınız. Bir kısmını inkâra sevkettiniz ve bize hayret ile dinlettirdiniz. Acaba kendi razı olmadığı ve kendini lâyık bulmadığı halde, başkaların onu medhetmeleriyle o bîçareye bir suç tevehhüm edilebilir mi?
 
 == 2026 (tekrar; ÇEVRİLMEYECEK) Hâmisen:
+   → 第五に、
 
 @@ 2027
 Kat'iyyen size beyan ediyorum ki; hiçbir cem'iyetçilik ⟦P396⟧ ve cem'iyetlerle ve siyasî cereyanlarla hiçbir alâkası olmayan Nur talebelerini, cem'iyetçilik ve siyasetçilik ile itham etmek; doğrudan doğruya kırk seneden beri İslâmiyet ve iman aleyhinde çalışan gizli bir zındıka komitesi ve bu vatanda anarşiliği yetiştiren bir nevi bolşevizm namına bilerek veya bilmeyerek bizimle bir mücadeledir ki, üç mahkeme cem'iyetçilik cihetinde bütün Nurcuların ve Nur risalelerinin beraetlerine karar vermişler. Yalnız Eskişehir Mahkemesi tesettür-ü nisa hakkında bir küçük risalenin bir tek mes'elesini belki bu gelen cümleyi "Mesmuatıma göre: Merkez-i hükûmette, bir kundura boyacısı çarşı içinde bir büyük adamın yarım çıplak karısına sarkıntılık edip o acib edebsizliği yapması, tesettür aleyhinde olanın hayâsız yüzüne şamar vuruyor." diye eskiden yazılmış cümle sebebiyle, bir sene bana ve yüzyirmi adamdan onbeş arkadaşıma altışar ay ceza verdiler. Demek şimdi Risale-i Nur'u ve şakirdlerini ittiham etmek, o üç mahkemeyi mahkûm etmek ve itham ve ihanet etmek demektir.
 
 == 2028 (tekrar; ÇEVRİLMEYECEK) Sâdisen:
+   → 第六に、
 
 @@ 2029
 Risale-i Nur ile mübareze edilmez. Onu gören bütün ülema-i İslâm, Kur'anın gayet hakikatlı bir tefsiri, yani hakikatlarının kuvvetli hüccetleri ve bu asırda bir mu'cize-i maneviyesi ve şimalden gelen tehlikelere karşı bu millet ve bu vatanın bir kuvvetli seddi olduğunu tasdik ettiklerinden, mahkemeniz bunun talebelerini bundan ürkütmek değil, belki hukuk-u âmme noktasında tergib etmek bir vazifeniz biliyoruz ve onu sizden bekliyoruz. Millete, vatana, asayişe muzır dinsizlerin ve bazı siyasî zındıkların kitablarına ve mecmualarına hürriyet-i ilmiye serbestiyetiyle ilişilmediği halde; masum ve muhtaç bir gencin imanını kurtarmak ve sû'-i ahlâktan kurtulmak için Nur'a talebe olması elbette değil bir suç, belki hükûmet ve maarif dairesi teşvik ve takdir edecek bir halettir.
@@ -286,6 +339,7 @@ Risale-i Nur ile mübareze edilmez. Onu gören bütün ülema-i İslâm, Kur'an�
 Son sözüm: Cenab-ı Hak, hâkimleri adalet-i hakikiyeye muvaffak etsin. Âmîn deyip, ⟦A1: حَسْبُنَا اللّٰهُ وَنِعْمَ الْوَك۪يلُ نِعْمَ الْمَوْلٰى وَ نِعْمَ النَّص۪يرُ ٭ اَلْحَمْدُ لِلّٰهِ رَبِّ اْلعَالَم۪ينَ⟧ [Meali: "Allah bize yeter; O ne güzel vekildir." Âl-i İmrân Sûresi, 3:173. "O ne güzel dost ve O ne güzel yardımcıdır." Enfâl Sûresi, 8:40; Hac Sûresi, 22:78. "Ezelden ebede her türlü hamd ve övgü, şükür ve minnet, âlemlerin Rabbi olan Allaha mahsustur." Fâtiha Sûresi, 1:2.] dir.
 
 == 2031 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
 
 @@ 2033
 Son Sözüm
@@ -305,7 +359,11 @@ Risale-i Nur'un hakikatı ve şakirdlerinin şahs-ı manevîsi, bu zaman ve bu z
 @@ 2038
 Size ihtar ediyorum: Fâni ve kabir kapısındaki çürük şahsımı çürütmeğe ihtiyaç yok ve bu kadar ehemmiyet vermeğe de lüzum yok. Fakat Risale-i Nur'la mübareze edemezsiniz ve etmeyiniz. Onu mağlub edemezsiniz. Mübarezede millet ve vatana büyük zarar edersiniz. Fakat şakirdlerini dağıtamazsınız. Çünki hakikat-ı Kur'aniyenin muhafazası yolunda kırk-elli milyon şehid veren bu vatandaki geçmiş ecdadlarımızın ahfadlarına bu zamanda hakikat-ı Kur'aniyenin muhafazası ve âlem-i İslâmın nazarında eskisi gibi dindarane kahramanlıkları terk ettirilmeyecek. Zahiren çekilseler de, o hâlis şakirdler ruh u canıyla o hakikata bağlıdırlar. Ve o hakikatın bir âyinesi olan Risale-i Nur'u terkedip, o terk ile vatan ve millet ve asayişe zarar vermeyeceklerdir. Son sözüm:
 
-== 2039 (sonra çevrilecek, ATLA) فَاِنْ تَوَلَّوْا فَقُلْ حَسْبِىَ اللّٰهُ لَٓا اِلٰهَ اِلَّا هُوَ عَلَيْهِ تَوَكَّلْتُ وَهُوَ رَبُّ الْعَرْشِ الْعَظ۪يمِ…
+@@ 2039
+⟦A1: فَاِنْ تَوَلَّوْا فَقُلْ حَسْبِىَ اللّٰهُ لَٓا اِلٰهَ اِلَّا هُوَ عَلَيْهِ تَوَكَّلْتُ وَهُوَ رَبُّ الْعَرْشِ الْعَظ۪يمِ⟧
+~~ BENZER mektubat:00172
+~~ KAYNAK: Birden nur-u iman, feyz-i Kur'an, lütf-u Rahman imdadıma yetiştiler. O beş karanlıklı gurbetleri, beş nuranî ünsiyet dairelerine çevirdiler. Lisanım حَسْبُنَا اللّٰهُ وَنِعْمَ الْوَك۪يلُ  söyledi. Kalbim فَاِنْ تَوَلَّوْا فَقُلْ حَسْبِىَ اللّٰهُ لَٓا اِلٰهَ اِلَّا هُوَ عَلَيْهِ تَوَكَّلْتُ وَهُوَ رَبُّ الْعَرْشِ الْعَظ۪يمِ  âyetini okudu. Aklım dahi ızdırabından ve dehşetinden feryad eden nefsime hitaben dedi:
+~~ ÇEVİRİSİ: 突如として、信仰の光と、クルアーンの溢れる恵みと、慈悲あまねく御方（ラフマーン）の恩恵とが、私の救援に駆けつけた。それらは、あの五つの暗き異郷の孤独を、五つの光に満ちた親しみの輪へと変えた。わが舌は、حَسْبُنَا اللّٰهُ وَنِعْمَ الْوَك۪يلُ［「われらにはアッラーで十分である。何と善き委ね先であられることか」（イムラーン家章3:173）］と唱えた。わが心は、فَاِنْ تَوَلَّوْا فَقُلْ حَسْبِىَ اللّٰهُ لَٓا اِلٰهَ اِلَّا هُوَ عَلَيْهِ تَوَكَّلْتُ وَهُوَ رَبُّ الْعَرْشِ الْعَظ۪يمِ［「それでも彼らが背を向けるなら、言え、『私にはアッラーで十分である。かれのほかに神はない。私はかれに身を委ねた。かれこそは、大いなる玉座（アルシュ）の主であられる』と」（悔悟章9:129）］という御言葉（アーヤ）を誦んだ。わが理性もまた、苦悶と恐怖のあまり叫びを上げているナフス（自我）に向かって、こう言った。
 
 ## Sonraki bağlam (çevrilmeyecek)
 Heyet-i Vekile'ye gönderilmiş bir istidadır. Heyet-i Vekile'ye gayet ehemmiyetli bir ricam var:

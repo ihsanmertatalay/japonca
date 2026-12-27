@@ -16,8 +16,10 @@ rezzak → 糧を授け給う御方（ラッザーク）
 kerim → 寛大なる御方  ※Kur'an-ı Kerim'de 尊き
 samediyet → サマド性  ※万物が求め自らは何も要されぬこと
 ehadiyet → 独一性（アハディーヤ）  ※her bir şeyde görünen birlik
+vahdet → 一性  ※çokluğun mukabili; bağlama göre 統一・唯一性
 mahbub → 愛される者  ※Mahbub-u Hakikî: 真に愛さるべき御方
 rabb i rahim → 慈愛深き主
+cemil i zulcelal → 威厳あふれる美しき御方
 baki i zulcelal → 威厳あふれる永続なる御方
 ganiyy i mutlak → 絶対的に自足なる御方
 esma i husna → 最も美しき御名（美名）
@@ -31,9 +33,12 @@ tecelliyat → 諸々の顕現
 cemal → 美（ジャマール）
 kemal → 完全性  ※kemal-i intizam: 完全なる秩序; kemalât: 諸々の完成・完全性
 rububiyet → 主性（ルブービーヤ）  ※養い育て統べる主としての働き
+azamet → 偉大さ
+hasmet → 荘厳さ
 kudret → 御力  ※insan/mahluk için 力
 ilm i ezeli → 無始の御知識
 hikmet → 叡智  ※felsefe/tabiî ilim manasında 哲学・学問; "hikmet-i beşeriye" 人間の哲学
+inayet → 恩顧
 ihsan → 恵与  ※tasavvuf bağlamında 善美（イフサーン）
 ikram → 厚遇・恩賜  ※ikram-ı İlahî アッラーの恩賜
 rahmet → 慈悲
@@ -63,6 +68,7 @@ hakaik → 諸真理
 tevhid → 唯一性の信仰（タウヒード）
 gaflet → 無自覚（ガフラ）  ※アッラーを忘れた状態
 hasir → 復活（ハシュル）  ※haşr-i cismanî 肉体の復活, haşr-i a'zam 最大の復活
+hesab → 清算  ※âhiret hesabı
 mizan → 秤（ミーザーン）  ※düzen/ölçü manasında 均衡・尺度
 kabir → 墓
 ahiret → 来世
@@ -79,6 +85,7 @@ fani → はかない・滅びゆく
 baki → 永続する
 beka → 永続
 fena → 消滅  ※kötü manasında 悪い; tasavvufta 滅却（ファナー）
+zeval → 衰滅
 ezeli → 無始の
 ebedi → 永遠の
 sermedi → 常久の
@@ -93,6 +100,7 @@ muhal → 不可能  ※farz-ı muhal: 不可能を仮定するならば
 temsil → 譬え
 ilmelyakin → 知識による確信（イルム・アルヤキーン）
 hakkalyakin → 体得による確信（ハック・アルヤキーン）
+ahirzaman → 終末の世
 nefis → ナフス（自我）  ※bölümde ilk geçişten sonra ナフス; "nefsinde/nefs-i emirde" gibi deyimlere dikkat
 ene → 「我」（アナー）
 enaniyet → 我執
@@ -146,8 +154,50 @@ mazhar → 顕れの場
 ziya → 光輝  ※nur'dan ayrı
 asfiya → 清められし人々（アスフィヤー）
 barekallah → バーラカッラー（アッラーの祝福あれ）
+hallak → 創造してやまぬ御方
 sermediyet → 常久性
 kabiliyet → 受容力
+desise → 策略  ※şeytanın desisesi
+idam i ebedi → 永遠の処刑
+baki i hakiki → 真に永続なる御方
+hisset → 吝嗇
+sule → 『炎（シュウラ）』  ※risale
+malik → 所有し給う御方（マーリク）  ※ism-i İlahî
+illet → 原因  ※hikmet mukabili
+carsaf → 外衣（チャルシャフ）  ※örtü
+insa → 築き上げること（インシャー）
+intisab → つながり
+gurbet → 異郷の孤独
+rikkat i cinsiye → 同じ人間としての思いやり
+baki i zulkemal → 完全無欠なる永続の御方
+ask i beka → 永続への熱愛
+kaf nun fabrikasi → 「カーフ・ヌーン」の工場
+cemil → 美しき御方（ジャミール）  ※ism-i
+ayet i hasbiye → ハスビーヤの御言葉
+hassa → 特質  ※hayatın hâssaları
+fettah → 開き給う御方（ファッターフ）
+tezyin → 飾りつけ
+hallakiyet → 創造の御業
+mertebe → 位階  ※Lem'a-i Arabiye
+kull → 全体（クッル）
+kulli → 普遍なるもの（クッリー）
+cuzi → 個別なるもの（ジュズイー）
+istirak → 主権の分かち合い  ※hâkimiyette
+camiiyet → 包括性
+latifeler → 精妙なる諸機能（ラターイフ）  ※insandaki
+vekil → 委ねられる御方（ワキール）  ※ni'mel vekil
+ask i mecazi → 仮の愛
+sems i ezel ve ebed → 無始無終の太陽
+suunat i zatiye → 御方そのものに属する御働きの本然（シュウーナート）
+misal i musaggar → 縮小された雛形
+suhuf → 書巻（スフフ）
+elvah i mahfuza → 諸々の護られた書板
+sani i zulcemal → 美あふれる造り主
+alem i mana → 意味の世界
+mevcud → 存在し給う御方（マウジュード）  ※isim
+kelime → 句（第一の句…第十一の句）  ※Yirminci Mektub'un onbir kelimesi
+alem i ekber → 大いなる世界
+huviyet i misaliye → 像としての固有の姿
 
 ## Önceki bağlam (çevrilmeyecek)
 Hem o şuur-u imaniyle ve intisab ve münasebet ile umum mevcudata bir alâka, bir nevi ittisal peyda olur. Ve o halde, ikinci derecede vücud-u şahsîsinden başka hadsiz bir vücud, o şuur-u imanî ve intisab ve münasebet ve alâka ve ittisal cihetinde güya onun bir nevi varlığıdır gibi var olur; varlığa karşı fıtrî aşk teskin edilir.
@@ -178,20 +228,40 @@ Hem gayet kat'î bir surette hissettim ve o şuur-u imanî ile hakkalyakîn bild
 ⟦A1: حَسْبِى مِنَ الْبَقَاءِ لَذَّةً وَ سَعَادَةً اِيمَانِى وَ شُعُورِى وَ اِذْعَانِى بِاَنَّهُ هُوَ اِلٰهِىَ الْبَاقِى حَسْبُنَا اللّٰهُ وَنِعْمَ الْوَك۪يلُ⟧ [Meali: “Allah bize yeter; O ne güzel vekildir.” Âl-i İmrân Sûresi, 3:173.]
 
 == 261 (tekrar; ÇEVRİLMEYECEK) İkinci Mertebe-i Nuriye-i Hasbiye:
+   → 光に満ちたハスビーヤの第二の段階
 
 @@ 262
 Fıtratımdaki hadsiz aczimle beraber, ihtiyarlık ve gurbet ve kimsesizlik ve tecridim içinde; ehl-i dünya desiseleriyle, casuslarıyla bana hücum ettikleri hengâmda kalbimde dedim: "Elleri bağlı, zaîf ve hasta bir tek adama ordular taarruz ediyor. O bîçarenin (yani benim için) bir nokta-i istinad yok mu?" diye ⟦A1: حَسْبُنَا اللّٰهُ وَنِعْمَ الْوَك۪يلُ⟧ [Meali: "Bize Allah yeter. O ne güzel vekildir." Âl-i İmrân Sûresi, 3:173.] âyetine müracaat ettim. Bana bildirdi ki; intisab-ı imanî tezkeresiyle, Kadîr-i ⟦P65⟧ Mutlak öyle bir sultana istinad edersin ki; zemin yüzünde her baharda dörtyüzbin milletten mürekkeb nebatat ve hayvanat ordularının bütün cihazatlarını kemal-i intizam ile vermekle beraber, her sene eşcar ve tuyur denilen o iki muazzam ordusunun elbiselerini tazelendirerek yeni libaslar giydirir, urbalarını ve formalarını değiştirir. Ve tavuğun ve kuşun fistanlarını ve çarşaflarını tazelendirdiği gibi, dağın libasını ve sahranın yüz örtüsünü değiştirir. Ve başta insan olarak, hayvanatın muazzam ordusunun bütün erzaklarını, değil medenî insanların son zamanda keşfettikleri et ve şeker ve sair taamların hülâsaları gibi, belki yüz derece o medenî hülâsalardan daha mükemmel ve bütün taamların her nev'inden tohum ve çekirdek denilen Rahmanî hülâsalara koyup; ve o hülâsaları dahi, onların pişirmelerine ve inbisatlarına dair kaderî tarifeleri içine sarıp muhafaza için küçücük sandukçalara koyup tevdi eder. O sandukçukların icadı "Kâf-Nun" fabrikasından o kadar çabuk ve kolay ve çoklukladır ki, Kur'an der: "Bir emir ile yapılır." Hem o umum hülâsalar bir şehri doldurmadığı ve birbirine benzedikleri ve aynı madde oldukları halde, Rezzak-ı Kerim onlardan bir yaz mevsiminde pişirdiği gayet mütenevvi ve leziz taamlar, zeminin bütün şehirlerini bir cihette doldurabilir. İşte sen, intisab-ı imanî tezkeresiyle böyle bir nokta-i istinad bulabildiğinden hadsiz bir kuvvete ve kudrete dayanabilirsin.
+~~ BENZER lemalar:01627
+~~ KAYNAK: Fıtratımdaki hadsiz aczimle beraber, ihtiyarlık ve gurbet ve kimsesizlik ve tecridim içinde; ehl-i dünya desiseleriyle, casuslarıyla bana hücum ettikleri hengâmda kalbime dedim: "Elleri bağlı, zaîf ve hasta bir tek adama ordular taarruz ediyor. Benim için bir nokta-i istinad yok mu?" diye حَسْبُنَا اللّٰهُ وَنِعْمَ الْوَك۪يلُ  âyetine müracaat ettim. Bana o âyet bildirdi ki: İntisab-ı imanî vesikasıyla Kadîr-i Mutlak öyle bir Sultan'a intisab edersin ki; zemin yüzünde her baharda dörtyüzbin milletten mürekkeb nebatat ve hayvanat ordularının bütün cihazatlarını kemal-i intizam ile vermekle beraber, başta insan olarak, hayvanatın muazzam ordusunun bütün erzaklarını, değil medenî insanların son zamanlarda keşfettikleri et ve şeker ve sair taamların hülâsaları gibi, belki yüz derece o medenî hülâsalardan daha mükemmel ve bütün taamların her nev'inden tohum ve çekirdek denilen Rahmanî hülâsalara koyup; ve o hülâsaları dahi, onların pişirmelerine ve inbisatlarına dair kaderî tarifeler içinde sarıp, muhafaza için küçük sandukçalara koyup, tevdi' eder. O sandukçaların icadı, "Kün" emrinde bulunan "kâf-nun" fabrikasından o kadar çabuk ve kolay ve çoklukla olur ki; Kur'an der: "Hâlık emreder, meydana gelir." Madem sen, intisab-ı imanî tezkeresiyle böyle bir nokta-i istinad bulabildiğinden, hadsiz bir kuvvete ve kudrete dayanabilirsin.
+~~ ÇEVİRİSİ: わが天性のうちなる限りない無力に加え、老いと異郷の孤独と寄る辺なさと隔離のなかにあって、現世の徒が、その策謀と密偵とをもって私に襲いかかっていた折、私はわが心に言った。「両手を縛られ、弱く、病める、ただ一人の人間に、幾つもの軍隊が攻めかかっている。私には拠り所はないのか」。こう言って、حَسْبُنَا اللّٰهُ وَنِعْمَ الْوَك۪يلُ［「われらにはアッラーで十分である。何とすばらしい、委ねられる御方であられることか」（イムラーン家章3:173）］という御言葉に助けを求めた。その御言葉は、私にこう知らせた。「おまえは、信仰による帰属という証書をもって、絶対的に全能なる御方であられる、次のような王者に帰属するのである。その王者は、地の面において、春ごとに、四十万の民から成る植物と動物の軍隊のあらゆる装備を、完全なる秩序をもって与え給う。それとともに、人間をはじめとする動物たちの壮大な軍隊のあらゆる糧食を、種子や核と呼ばれる、慈悲あまねく御方の御業になるエキスのうちに納め給う。それは、文明人が近年になって発見した、肉や砂糖やその他の食物のエキスのごときものにとどまらず、それら文明のエキスよりも百倍も完全な、あらゆる食物のあらゆる種類のエキスである。そして、そのエキスをもまた、それらの調理と展開とに関する定命（カダル）の処方のうちに包み、保護のために小さな箱に納めて、託し給う。その小箱に存在を与えることは、『在れ（クン）』との御命令にある二文字、『カーフ・ヌーン』の工場から、かくも速く、かくも容易に、かくもおびただしくなされるので、クルアーンはこう語る。『創造主が命じ給えば、それは成る』と。このように、おまえは、信仰による帰属という許可証をもって、このような拠り所を見いだしうるのであるから、限りない力と御力とに拠り頼むことができるのだ」
 
 @@ 263
 Ben de âyetten bu dersimi aldıkça öyle bir kuvve-i maneviyeyi buldum ki, değil şimdiki düşmanlarıma belki dünyaya meydan okutturabilir bir iktidar-ı imanî hissederek bütün ruhum ile "Hasbünallahü ve ni'melvekil" dedim. Ve hadsiz fakrım ve ihtiyacım cihetinde dahi bir nokta-i istimdad için yine o âyete müracaat ettim. Bana dedi ki: "Sen memlukiyet ve ubudiyet intisabıyla öyle bir Mâlik-i Kerim'e mensub ve iaşe defterinde mukayyedsin ki; her bahar ve yazda gaybdan ve hiçten umulmadığı yerden ve kuru bir topraktan kaldırır, indirir tarzında yüz defa zemin sofrasını ayrı ayrı yemekleriyle tezyin eder, serer. Güya zamanın seneleri ve her senenin günleri, birbiri arkasından gelen ihsan meyvelerine ve rahmet ⟦P66⟧ taamlarına birer kap ve bir Rezzak-ı Rahîm'in küllî ve cüz'î ihsanat mertebelerine birer meşherdirler. İşte sen böyle bir Ganiyy-i Mutlak'ın abdisin. Abdiyetine şuurun varsa, senin elîm fakrın leziz bir iştiha olur." Ben de o dersimi aldım. Nefsimle beraber "Evet evet, doğrudur." deyip mütevekkilane "Hasbünallahü ve ni'melvekil" dedim.
+~~ BENZER lemalar:01628
+~~ KAYNAK: Ben de âyetten bu dersimi aldıkça öyle bir kuvve-i maneviyeyi buldum ki; değil şimdiki düşmanlarıma, belki dünyaya meydan okuyabilir bir iktidar-ı imanî hissederek, bütün ruhumla beraber حَسْبُنَا اللّٰهُ وَنِعْمَ الْوَك۪يلُ  dedim.
+~~ ÇEVİRİSİ: 私もまた、御言葉からこの教えを受けるほどに、今の敵どころか、全世界に挑みうるほどの信仰の力を感じさせる、まことに強い精神力を見いだした。そして、わが魂のすべてをもって、حَسْبُنَا اللّٰهُ وَنِعْمَ الْوَك۪يلُ［「われらにはアッラーで十分である。何とすばらしい、委ねられる御方であられることか」（イムラーン家章3:173）］と言った。
 
 == 264 (tekrar; ÇEVRİLMEYECEK) Üçüncü Mertebe-i Nuriye-i Hasbiye:
+   → 光に満ちたハスビーヤの第三の段階
 
-== 265 (sonra çevrilecek, ATLA) Ben o gurbetler ve hastalıklar ve mazlumiyetlerin tazyikiyle dünyadan alâkamı kesilmiş bularak, ebedî bir dünyada ve bâki bir memlekette daimî bir saadete namzed olduğumu iman telkin ettiği hengâmda "…
+@@ 265
+Ben o gurbetler ve hastalıklar ve mazlumiyetlerin tazyikiyle dünyadan alâkamı kesilmiş bularak, ebedî bir dünyada ve bâki bir memlekette daimî bir saadete namzed olduğumu iman telkin ettiği hengâmda "of! of!"tan vazgeçtim, "oh! oh!" dedim. Fakat bu gaye-i hayal ve hedef-i ruh ve netice-i fıtratın tahakkuku, ancak ve ancak bütün mahlukatın bütün harekât ve sekenatlarını ve ahval ve a'mallerini, kavlen ve fiilen bilen ve kaydeden ve bu küçücük ve âciz-i mutlak olan insanı kendine dost ve muhatab eden ve bütün mahlukat üstünde bir makam veren bir Kadîr-i Mutlak'ın hadsiz kudretiyle ve insana nihayetsiz inayet ve ehemmiyet vermesiyle olabilir, diye düşünüp bu iki noktada; yani böyle bir kudretin faaliyeti ve zahiren bu ehemmiyetsiz insanın hakikatlı ehemmiyeti hakkında imanın inkişafını ve kalbin itminanını veren bir izah istedim. Yine o âyete müracaat ettim; dedi ki: "
+~~ BENZER lemalar:01630
+~~ KAYNAK: Ben o gurbetler ve hastalıklar ve mazlumiyetlerin tazyikiyle dünyadan alâkamı kesilmiş bularak, ebedî bir dünyada ve bâki bir memlekette daimî bir saadete namzed olduğumu iman telkin ettiği hengâmda; tahassür akıtan ⟦P255⟧ "of! of!"dan vazgeçip, beşaşet izhar eden "oh! oh!" dedim. Fakat bu gaye-i hayal ve hedef-i ruh ve netice-i fıtratın tahakkuku, ancak ve ancak bütün mahlukatının bütün harekâtlarını ve sekenatlarını ve ahval ve a'mallerini, kavlen ve fiilen bilen ve kaydeden ve bu küçücük ve âciz-i mutlak nev'-i insanı kendine dost ve muhatab eden ve bütün mahlukat üstünde bir makam veren bir Kadîr-i Mutlak'ın hadsiz kudretiyle ve insana nihayetsiz inayet ve ehemmiyet vermesiyle olabilir, diye düşünürken bu iki noktada, yani böyle bir kudretin faaliyeti ve zahiren bu ehemmiyetsiz insanın hakikatlı ehemmiyeti hakkında imanın inkişafını ve kalbin itminanını veren bir izah istedim. Yine o âyete müracaat ettim. Dedi ki: "
+~~ ÇEVİRİSİ: 私は、あの異郷の孤独と病と虐げとの圧迫によって、現世との絆が断ち切られているのを見いだした。そして、永遠の世界において、永続する国において、絶え間なき幸福に与るべき者とされていることを、信仰が私に教え聞かせていた折、嘆きを滴らせる⟦P255⟧「ああ！　ああ！」をやめて、喜びを表す「おお！　おお！」と言った。しかし、この理想の目的、魂の目標、天性の帰結が実現するのは、ただひとえに、絶対的に全能なる御方の限りない御力によって、またその御方が人間に果てしない恩顧を垂れ、果てしない重きを置き給うことによってのみである。その御方は、そのすべての被造物のあらゆる動きと静止とを、ありさまと行いとを、言葉においても行為においても知り、記録し給い、このちっぽけで絶対的に無力な人類を、ご自身の友とし、語りかける相手となし給い、すべての被造物の上なる位を授け給う。そう考えながら、私は、この二つの点について、すなわち、このような御力の働きと、見かけの上では取るに足りぬこの人間の、真実の重要性とについて、信仰を開花させ、心に安らぎを与える説明を望んだ。そこで再び、あの御言葉に助けを求めた。御言葉は、こう言った。
 
-== 266 (sonra çevrilecek, ATLA) حَسْبُنَا  daki نَا ya dikkat edip, senin ile beraber lisan-ı hal ve lisan-ı kal ile kimler حَسْبُنَا  yı söylüyorlar, dinle!" emretti.…
+@@ 266
+⟦A1: حَسْبُنَا⟧ [Meali: Bize yeter.] daki ⟦A2: نَا⟧ ya dikkat edip, senin ile beraber lisan-ı hal ve lisan-ı kal ile kimler ⟦A3: حَسْبُنَا⟧ [Meali: Bize yeter.] yı söylüyorlar, dinle!" emretti.
+~~ BENZER lemalar:01631
+~~ KAYNAK: حَسْبُنَا  daki نَا ya dikkat edip, senin ile beraber lisan-ı hal ve lisan-ı kal ile حَسْبُنَا  yı kimler söylüyorlar, dinle!" emretti.
+~~ ÇEVİRİSİ: 「حَسْبُنَا［「われらには十分である」］のなかのنَا（ナー、「われら」）に注意を払え。そして、おまえと共に、あり様の言葉と口による言葉とをもって、حَسْبُنَاと言っているのは誰々なのか、耳を傾けよ！」と命じた。
 
-== 267 (sonra çevrilecek, ATLA) Birden baktım ki, hadsiz kuşlar ve kuşçuklar ve sinekler ve hesabsız hayvanlar ve hayvancıklar ve nihayetsiz nebatlar, yeşilcikler ve gayetsiz ağaçlar ve ağaççıklar dahi benim gibi lisan-ı hal ile "Ha…
+@@ 267
+Birden baktım ki, hadsiz kuşlar ve kuşçuklar ve sinekler ve hesabsız hayvanlar ve hayvancıklar ve nihayetsiz nebatlar, yeşilcikler ve gayetsiz ağaçlar ve ağaççıklar dahi benim gibi lisan-ı hal ile "Hasbünallahü ve ni'melvekil"in manasını yâdediyorlar ve yâda getiriyorlar ki; bütün şerait-i hayatiyelerini tekeffül eden öyle bir vekilleri var ki, birbirine benzeyen ve maddeleri bir olan yumurtalar ve birbirinin misli gibi katreler ve birbirinin aynı gibi habbeler ve birbirine müşabih çekirdeklerden kuşların yüzbin çeşitlerini ve hayvanların yüzbin tarzlarını, nebatatın yüzbin nev'ini, ağaçların ⟦P67⟧ yüzbin sınıfını yanlışsız, noksansız, iltibassız, süslü, mizanlı, intizamlı, birbirinden ayrı, farikalı bir surette gözümüz önünde, hususan her baharda gayet çabuk, gayet kolay, gayet geniş bir dairede gayet çoklukla halkeder, yapar. Kudretinin azamet ve haşmeti içinde, beraberlik ve benzeyişlik ve birbiri içinde ve bir tarzda yapılmaları, vahdetini ve ehadiyetini bize gösterir ve böyle hadsiz mu'cizatı ibraz eden bir fiil-i rububiyete ve bir tasarruf-u Hallakıyete müdahale ve iştirak mümkün olmadığını bildirir diye bildim.
+~~ BENZER lemalar:01632
+~~ KAYNAK: Birden baktım ki: Hadsiz kuşlar ve kuşçuklar olan sinekler ve hesabsız hayvanlar ve nihayetsiz nebatlar ve gayetsiz ağaçlar dahi benim gibi lisan-ı hal ile حَسْبُنَا اللّٰهُ وَنِعْمَ الْوَك۪يلُ  manasını yâdediyorlar ve herkesin yâdına getiriyorlar ki; bütün şerait-i hayatiyelerini tekeffül eden öyle bir vekilleri var ki, birbirine benzeyen ve maddeleri bir olan yumurtalar ve birbirinin misli gibi katreler ve birbirinin aynı gibi habbeler ve birbirine müşabih çekirdeklerden kuşların yüzbin çeşitlerini, hayvanların yüzbin tarzlarını, nebatatın yüzbin nev'ini ve ağaçların yüzbin sınıfını yanlışsız, noksansız, iltibassız, süslü, mizanlı, intizamlı, birbirinden ayrı farikalı bir surette gözümüz önünde, hususan her baharda gayet çok, gayet kolay, gayet geniş bir dairede, gayet çoklukla halkeder, yapar bir kudretin azamet ve haşmeti içinde beraberlik ve benzeyişlik ve birbiri içinde ve bir tarzda yapılmalarıyla vahdetini ve ehadiyetini bize gösterir ve böyle hadsiz mu'cizatı ibraz eden bir fiil-i rububiyete, bir tasarruf-u Hallakıyete müdahale ve iştirak mümkün olmadığını bildirir diye anladım.
+~~ ÇEVİRİSİ: 突如、私は見た。限りない鳥たちと、小さな鳥ともいうべき蠅たち、数え切れぬ動物たち、果てしない植物、際限のない木々もまた、私のように、あり様の言葉をもって、حَسْبُنَا اللّٰهُ وَنِعْمَ الْوَك۪يلُ［「われらにはアッラーで十分である。何とすばらしい、委ねられる御方であられることか」（イムラーン家章3:173）］の意味を想い起こし、また皆に想い起こさせているのを。すなわち、彼らには、その生の諸条件のすべてを引き受け給う、委ねられる御方がおられる。その御方は、互いに似通い、物質を一つにする卵から、互いに同様の雫から、互いにまったく同じかのような種粒から、互いに類似した核から、鳥の十万の種類を、動物の十万の様式を、植物の十万の種を、木々の十万の類を、誤りなく、欠けるところなく、混同なく、飾りを施し、釣り合いを保ち、秩序正しく、互いを分かつ特徴をそなえた姿で、われらの眼前に、とりわけ春ごとに、きわめて多く、きわめて容易に、きわめて広い範囲において、きわめておびただしく創造し、造り給う。そして、その御力の偉大さと荘厳さのなかで、それらが共々に、似通って、互いに入り交じり、一つの様式で造られていることによって、その一性と独一性（アハディーヤ）とをわれらに示し給う。また、このように限りない奇跡を顕し示す主性（ルブービーヤ）の御業にも、創造してやまぬ御方の統御にも、何ものも干渉し、与ることはできないと知らせ給うのである。私は、このように悟った。
 
 @@ 268
 Sonra ⟦A1: حَسْبُنَا⟧ [Meali: Bize yeter.] daki ⟦A2: نَا⟧ da bulunan "ene"ye yani nefsime baktım, gördüm ki: Hayvanat içinde beni dahi menşeim olan bir katre sudan yaratan yaratmış, mu'cizane yapmış, kulağımı açıp gözümü takmış, kafama öyle bir dimağ, sineme öyle bir kalb, ağzıma öyle bir dil koymuş ki, o dimağ ve kalb ve dilde rahmetin umum hazinelerinde iddihar edilen bütün rahmanî hediyeleri, atiyyeleri tartacak, bilecek yüzer mizancıkları, ölçücükleri ve esma-i hüsnanın nihayetsiz cilvelerinin definelerini açacak, anlayacak binler âletleri yaratmış, yapmış, yazmış; kokuların, tatların, renklerin adedince tarifeleri o âletlere yardımcı vermiş.
@@ -209,12 +279,19 @@ Ve enbiyalarla insanlara gönderdiği bütün mukaddes kitabların ve suhufları
 Ve böyle hadsiz hayvanat ve nebatatın yüzbinler nevilerinin ve çeşitlerinin suretlerini "Fettah" ismiyle mahdud ve müteşabih katrelerden ve habbelerden gayet kolay ve çabuk ve mükemmel açan ve insana sâbıkan beyan ettiğimiz gibi hayret verici bu kadar ehemmiyet veren ve rububiyetin ehemmiyetli işlerine medar yapan bir Zât-ı Zülcelal Ve'l-ikram olan rabbim var olduğunu ve gelecek baharın icadı gibi kolay ve kat'î ve muhakkak bir surette haşri icad ve Cennet'i ihsan ve saadet-i ebediyeyi halkedeceğini bu Âyet-i Hasbiye'den ders aldım. Elimden gelseydi bilfiil ve gelmediği için binniyet, bittasavvur, bilhayal bütün mahlukat dilleriyle "Hasbünallahü ve ni'melvekil" dedim ve ebed-ül âbidîn daima tekrar etmek istiyorum.
 
 == 273 (tekrar; ÇEVRİLMEYECEK) Dördüncü Mertebe-i Nuriye-i Hasbiye:
+   → 光に満ちたハスビーヤの第四の段階
 
 @@ 274
 Bir vakit ihtiyarlık, gurbet, hastalık, mağlubiyet gibi vücudumu sarsan ârızalar bir gaflet zamanıma rast gelip -şiddetli alâkadar ve meftun olduğum vücudum, belki mahlukatın vücudları ademe gidiyor diye- elîm bir endişe verirken yine Âyet-i Hasbiyeye müracaat ettim. Dedi: "Manama dikkat et ve iman dûrbîniyle bak!" Ben de baktım ve iman gözüyle gördüm ki: Bu zerrecik vücudum hadsiz bir vücudun âyinesi ve nihayetsiz bir inbisat ile hadsiz vücudları kazanmasına bir vesile ve kendinden daha kıymetdar bâki, müteaddid vücudları meyve veren bir kelime-i hikmet hükmünde bulunduğunu ve mensubiyet cihetiyle bir an yaşaması ebedî bir vücud kadar kıymetdar olduğunu ilmelyakîn ile bildim. Çünki şuur-u iman ile bu vücudum Vâcib-ül Vücud'un eseri ve san'atı ve cilvesi olduğunu anlamakla, vahşi evhamın hadsiz karanlıklarından ve hadsiz müfarakat ve firakların elemlerinden kurtulup mevcudata, hususan zîhayatlara taalluk eden ef'alde, esma-i İlahiye adedince uhuvvet rabıtalarıyla münasebet peyda ettiğim bütün sevdiğim mevcudata muvakkat bir firak içinde daimî bir visal var olduğunu bildim. Malûmdur ki, karyeleri ve şehirleri ve memleketleri veya taburları ve kumandanları ve üstadları gibi rabıtaları bir olan adamlar sevimli bir uhuvvet ve dostane bir arkadaşlık hissederler. Ve bu gibi rabıtalardan mahrum olanlar daimî, elîm karanlıklar içinde azab çekiyorlar. Hem bir ağacın meyveleri, şuurları olsa, birbirinin kardeşi ve birbirinin bedeli ve musahibi ve nâzırı olduklarını hissederler. Eğer ağaç olmazsa veya ondan koparılsa, herbiri o meyveler adedince firakları hissedecek.
+~~ BENZER lemalar:01635
+~~ KAYNAK: Bir vakit ihtiyarlık, gurbet, hastalık, mağlubiyet gibi vücudumu sarsan ârızalar, bir gaflet zamanıma rastgelip şiddetle alâkadar ve meftun olduğum vücudumu, belki mahlukatın vücudlarını "ademe gidiyor" diye elîm bir endişe verirken, yine bu Âyet-i Hasbiyeye müracaat ettim. Dedi: "Manama dikkat et ve iman dûrbîniyle bak!" Ben de baktım ve iman gözüyle gördüm ki: Bu zerrecik vücudum, her mü'minin vücudu gibi hadsiz bir vücudun âyinesi ve nihayetsiz bir inbisat ile hadsiz vücudları kazanmasına bir vesile ve kendinden daha kıymetdar bâki, müteaddid vücudları meyve veren bir kelime-i hikmet bulunduğunu ve mensubiyet cihetiyle bir an yaşaması, ebedî bir vücud kadar kıymetdar olduğunu ilmelyakîn ile bildim. Çünki şuur-u iman ile bu vücudum Vâcib-ül Vücud'un eseri ve san'atı ve cilvesi olduğunu anlamakla, vahşi evhamdan ve hadsiz firaklardan ve hadsiz müfarakat ve firakların elemlerinden kurtulup; mevcudata, hususan zîhayatlara taalluk eden ef'al ve esma-i İlahiye adedince uhuvvet rabıtalarıyla münasebet peyda eylediğim bütün sevdiğim mevcudata muvakkat bir firak içinde daimî bir visal var olduğunu bildim. İşte iman ile ve imandaki intisab ile, her mü'min gibi, bu vücudum dahi hadsiz vücudların firaksız envârını kazanır; kendi gitse de onlar arkada kaldığından kendisi kalmış gibi memnun olur.
+~~ ÇEVİRİSİ: ある時、老い、異郷の寂しさ、病、敗北といった、私の存在を揺るがす障りの数々が、たまたま私の無自覚（ガフラ）の時に重なった。そして、私が激しく心を寄せ、魅せられていた己の存在が、いや、それどころか被造物たちの存在までもが「無へと去ってゆく」と思われて、私は痛ましい不安に襲われていた。その時、私はふたたび、このハスビーヤの御言葉（アーヤ）に教えを求めた。御言葉は言った。「わが意味に注意を向けよ。そして信仰（イーマーン）の望遠鏡をもって見よ！」そこで私は見た。そして信仰の眼によって、次のことを見たのである。塵の一粒にも等しい私のこの存在は、あらゆる信者の存在と同じように、限りなき存在を映す鏡であり、果てしない広がりをもって限りない諸々の存在を得るための手立てであり、己よりもさらに価値ある、永続する数多の存在を果実として実らせる、叡智の一語である。そして、かの御方に属しているという結びつきの面からすれば、その一瞬の生は、永遠の存在と同じほどに価値がある。このことを、私は知識による確信（イルム・アルヤキーン）をもって知った。なぜなら、信仰の自覚によって、私のこの存在が、必然的に在る御方の御業であり、その技巧であり、その顕れであることを悟り、それによって、荒涼とした恐ろしい妄念から、限りない別離から、そして数限りない離別や別れのもたらす苦しみから救われたからである。また、存在物に、とりわけ生命あるものに関わる、アッラーの御働きと御名との数と同じだけの同胞愛の絆をもって、私は、愛するすべての存在物と結びつきを得ているのであり、それらとの束の間の別離のうちには、絶えることのない再会があるのだと知った。まことに、信仰によって、また信仰のうちにある帰属の絆によって、あらゆる信者と同じく、私のこの存在もまた、限りない諸々の存在の、別離なき光を得る。たとえ自らは去っても、それらが後に残るのであるから、あたかも自らが残ったかのように満ち足りるのである。
 
 @@ 275
 İşte iman ile ve imandaki intisab ile, her mü'min gibi, bu vücudum dahi hadsiz vücudların firaksız envârını kazanır; kendisi gitse de, onlar arkada kaldığından kendisi kalmış gibi memnun olur. Bununla beraber -Yirmidördüncü Mektub'da tafsilen kat'î isbat edildiği gibi- her zîhayatın, hususan zîruhun vücudu bir kelime gibidir. Söylenir ve yazılır, sonra kaybolur. Fakat kendi vücuduna bedel ikinci derecede vücudları sayılan hem manası, hem hüviyet-i misaliyesi ve sureti, hem neticeleri, hem mübarek ise sevabı, hem hakikatı gibi çok vücudlarını bırakır, sonra perde altına girdiği gibi, aynen öyle de: Bu vücudum ve her zîhayatın vücudu, zahirî vücuddan gitse, zîruh ise hem ruhunu, hem manasını, hem hakikatını, hem misalini, hem mahiyet-i şahsiyesinin dünyevî neticelerini ve uhrevî semerelerini, hem hüviyet ve suretini hâfızalarda ve elvah-ı mahfuzada ⟦P70⟧ ve sermedî manzaraların film şeritlerinde ve ilm-i ezelînin meşherlerinde ve kendini temsil eden ve beka veren fıtrî tesbihatını defter-i a'malinde ve esma-i İlahiyenin cilvelerine ve mukteziyatlarına fıtrî mukabelelerini ve vücudî âyinedarlıklarını daire-i esmada ve daha bunlar gibi zahirî vücudundan daha kıymetdar müteaddid manevî vücudlarını kendi yerinde bırakır, sonra gider; ilmelyakîn suretinde bildim.
+~~ BENZER lemalar:01635
+~~ KAYNAK: Bir vakit ihtiyarlık, gurbet, hastalık, mağlubiyet gibi vücudumu sarsan ârızalar, bir gaflet zamanıma rastgelip şiddetle alâkadar ve meftun olduğum vücudumu, belki mahlukatın vücudlarını "ademe gidiyor" diye elîm bir endişe verirken, yine bu Âyet-i Hasbiyeye müracaat ettim. Dedi: "Manama dikkat et ve iman dûrbîniyle bak!" Ben de baktım ve iman gözüyle gördüm ki: Bu zerrecik vücudum, her mü'minin vücudu gibi hadsiz bir vücudun âyinesi ve nihayetsiz bir inbisat ile hadsiz vücudları kazanmasına bir vesile ve kendinden daha kıymetdar bâki, müteaddid vücudları meyve veren bir kelime-i hikmet bulunduğunu ve mensubiyet cihetiyle bir an yaşaması, ebedî bir vücud kadar kıymetdar olduğunu ilmelyakîn ile bildim. Çünki şuur-u iman ile bu vücudum Vâcib-ül Vücud'un eseri ve san'atı ve cilvesi olduğunu anlamakla, vahşi evhamdan ve hadsiz firaklardan ve hadsiz müfarakat ve firakların elemlerinden kurtulup; mevcudata, hususan zîhayatlara taalluk eden ef'al ve esma-i İlahiye adedince uhuvvet rabıtalarıyla münasebet peyda eylediğim bütün sevdiğim mevcudata muvakkat bir firak içinde daimî bir visal var olduğunu bildim. İşte iman ile ve imandaki intisab ile, her mü'min gibi, bu vücudum dahi hadsiz vücudların firaksız envârını kazanır; kendi gitse de onlar arkada kaldığından kendisi kalmış gibi memnun olur.
+~~ ÇEVİRİSİ: ある時、老い、異郷の寂しさ、病、敗北といった、私の存在を揺るがす障りの数々が、たまたま私の無自覚（ガフラ）の時に重なった。そして、私が激しく心を寄せ、魅せられていた己の存在が、いや、それどころか被造物たちの存在までもが「無へと去ってゆく」と思われて、私は痛ましい不安に襲われていた。その時、私はふたたび、このハスビーヤの御言葉（アーヤ）に教えを求めた。御言葉は言った。「わが意味に注意を向けよ。そして信仰（イーマーン）の望遠鏡をもって見よ！」そこで私は見た。そして信仰の眼によって、次のことを見たのである。塵の一粒にも等しい私のこの存在は、あらゆる信者の存在と同じように、限りなき存在を映す鏡であり、果てしない広がりをもって限りない諸々の存在を得るための手立てであり、己よりもさらに価値ある、永続する数多の存在を果実として実らせる、叡智の一語である。そして、かの御方に属しているという結びつきの面からすれば、その一瞬の生は、永遠の存在と同じほどに価値がある。このことを、私は知識による確信（イルム・アルヤキーン）をもって知った。なぜなら、信仰の自覚によって、私のこの存在が、必然的に在る御方の御業であり、その技巧であり、その顕れであることを悟り、それによって、荒涼とした恐ろしい妄念から、限りない別離から、そして数限りない離別や別れのもたらす苦しみから救われたからである。また、存在物に、とりわけ生命あるものに関わる、アッラーの御働きと御名との数と同じだけの同胞愛の絆をもって、私は、愛するすべての存在物と結びつきを得ているのであり、それらとの束の間の別離のうちには、絶えることのない再会があるのだと知った。まことに、信仰によって、また信仰のうちにある帰属の絆によって、あらゆる信者と同じく、私のこの存在もまた、限りない諸々の存在の、別離なき光を得る。たとえ自らは去っても、それらが後に残るのであるから、あたかも自らが残ったかのように満ち足りるのである。
 
 @@ 276
 İşte iman ve imandaki şuur ve intisab ile bu mezkûr bâki, manevî vücudlara sahib olunabilir. İman olmazsa, bütün o vücudlardan mahrum olmakla beraber zahirî vücudu dahi onun hakkında ademe ve hiçliğe gider gibi zayi' olur.
@@ -226,55 +303,85 @@ Bir zaman bahar çiçeklerinin çabuk mahvolmalarına çok yazığım geliyordu;
 İşte imanın şuuruyla ve iman rabıtasıyla, arz ve semavat san'atkârına intisab noktasında gökleri yıldızlarla, zemini çiçekler ve güzel mahluklarla yapan, süslendiren ve böyle herbir san'atta yüzer mu'cize gösteren bir san'atkârın eser-i san'atı ve böyle hadsiz hârikalı bir ustanın yapılışı olmak, ne kadar antika ve kıymetdar ve şuuru varsa ne kadar iftihar eder ve şereflenir diye uzaktan hissettim. Hususan o nihayetsiz mu'cizekâr usta, koca semavat ve arzın büyük kitabını insan gibi küçük bir nüshada yazsa, belki insanı, o kitaba müntehab ve mükemmel bir hülâsa yapsa; o insan ne kadar büyük bir şeref, bir kemal, bir kıymete medar ve iman ile mazhar ve şuur ve intisab ile o şerefe sahib olacağını bu âyetten ders aldığımdan, niyet ve tasavvur cihetinde bütün mevcudatın dilleriyle "Hasbünallahü ve ni'melvekil" dedim.
 
 == 279 (tekrar; ÇEVRİLMEYECEK) Beşinci Mertebe-i Nuriye-i Hasbiye:
+   → 光に満ちたハスビーヤの第五の段階
 
 @@ 280
 Yine bir vakit hayatım çok ağır şerait ile sarsıldı. Nazar-ı dikkatimi ömre ve hayata çevirdi; gördüm: Ömrüm koşarak gidiyor; âhire yakınlaşmış hayatım dahi tazyikat altında sönmeğe yüz tutmuş. Halbuki "Hayy" ismine dair risalede izah edilen hayatın mühim vazifeleri ve büyük meziyetleri ve kıymetdar faideleri, böyle çabuk sönmeğe değil, belki pek uzun yaşamağa lâyıktır diye müteellimane düşündüm. Yine üstadım olan ⟦A1: حَسْبُنَا اللّٰهُ وَنِعْمَ الْوَك۪يلُ⟧ [Meali: "Bize Allah yeter. O ne güzel vekildir." Âl-i İmrân Sûresi, 3:173.] âyetine müracaat ettim. Dedi: "Sana hayatı veren Zât-ı Hayy-u Kayyum'a göre hayata bak!" Ben de baktım, gördüm ki: Hayatımın bana bakması bir ise, Zât-ı Hayy ve Muhyî'ye bakması yüzdür. Bana ait neticesi bir ise, Hâlıkıma ait bindir. O cihet uzun zaman, belki zaman istemez; bir an yaşaması yeter. Bu hakikat, Risale-i Nur'un risalelerinde bürhanlar ile izah edildiğinden burada dört mes'ele içinde kısa bir hülâsası beyan edilecek.
+~~ BENZER lemalar:01638
+~~ KAYNAK: Yine bir vakit hayatım çok ağır şerait ile sarsıldı ve nazar-ı dikkatimi ömre ve hayata çevirdi. Gördüm ki: Ömrüm koşarak gidiyor, âhirete yakınlaşmış. Hayatım dahi tazyikat altında sönmeye yüz tutmuş. Halbuki Hayy ismine dair risalede izah edilen hayatın mühim vazifeleri ve büyük meziyetleri ve kıymetdar faideleri böyle çabuk sönmeye değil, belki uzun yaşamağa lâyıktır, diye müteellimane düşündüm. Yine üstadım olan حَسْبُنَا اللّٰهُ وَنِعْمَ الْوَك۪يلُ  âyetine müracaat ettim. Dedi: "Sana hayatı veren Hayy-u Kayyum'a göre hayata bak!" Ben de baktım, gördüm ki: Hayatımın bana bakması bir ise, Zât-ı Hayy-u Kayyum'a bakması yüzdür; ve bana ait neticesi bir ise, Hâlık'ıma ait bindir. Şu halde marzî-i İlahî dairesinde bir an yaşaması kâfidir, uzun zaman istemez.
+~~ ÇEVİRİSİ: またある時、私の生は、きわめて重い境遇によって揺さぶられ、私の注意の眼差しは、寿命と生とに向けられた。見れば、私の寿命は駆け足で過ぎゆき、来世に近づいている。私の生もまた、圧迫のもとで、いまにも消えようとしている。ところが、「永生なる御方（ハイイ）」の御名に関する論考に説き明かされている、生の重要な務めと、大いなる美点と、価値ある益とは、このように早々と消えることにではなく、むしろ長く生きることにこそふさわしいのに、と私は苦しみのうちに思った。ふたたび、わが師であるحَسْبُنَا اللّٰهُ وَنِعْمَ الْوَك۪يلُ［「われらにはアッラーで十分である。何とすばらしい、委ねられる御方であられることか」（イムラーン家章3:173）］という御言葉に教えを求めた。御言葉は言った。「おまえに生を授け給うた、永生にして自存なる御方の側から、生を見よ！」そこで私は見た。すると、次のことがわかった。私の生が私に向かう面が一つであるとすれば、永生にして自存なる御方に向かう面は百であり、私に属する結果が一つであるとすれば、わが創造主に属する結果は千である。そうである以上、アッラーのご満悦の圏のうちに一瞬生きれば足りるのであって、長い時を要しない。
 
 == 281 (tekrar; ÇEVRİLMEYECEK) Birinci Mes'ele:
+   → 第一の問題
 
 @@ 282
 Hayatın mahiyeti ve hakikatı Hayy-u Kayyum'a baktığı cihetle baktım, gördüm ki: Mahiyet-i hayatım esma-i İlahiyenin definelerini açan anahtarların mahzeni ve nakışlarının bir küçük haritası ve cilvelerinin bir fihristesi ve kâinatın büyük hakikatlarına ince bir mikyas ve mizan ve Hayy-u Kayyum'un manidar ve kıymetdar isimlerini bilen, bildiren, fehmedip tefhim eden yazılmış bir kelime-i hikmettir anladım. Ve hayatın bu tarzdaki hakikatı bin derece kıymet kazanıyor ve bir saat devamı bir ömür kadar ehemmiyet alır. Zamanı olmayan Zât-ı Ezeliyeye münasebeti cihetinde uzun ve kısalığına bakılmaz.
 
 == 283 (tekrar; ÇEVRİLMEYECEK) İkinci Mes'ele:
+   → 第二の問題
 
 @@ 284
 Hayatın hakikî hukukuna baktım, gördüm ki: Hayatım Rabbanî bir mektubdur; kardeşlerim olan zîşuur mahlukata kendini okutturur, yaratanı bildirir bir mütalaagâhtır. Hem Hâlıkımın kemalâtını teşhir eden bir ilânnameliktir. Hem hayatı yaratanın hayat ile ihsan ettiği kıymetdar hediyeler ve nişanlar ile bilerek süslenip her gün tekerrür eden resm-i küşadda mü'minane, şuurdarane, şâkirane, minnetdarane Padişah-ı Bîmisalinin nazarına arzetmektir. Hem hadsiz zîhayatların hâlıklarına vasıfane tahiyyatlarını ve şâkirane tesbihat hediyelerini anlamak, müşahede etmek ve şehadetle ilân etmektir. Hem lisan-ı hal ve lisan-ı kal ve lisan-ı ⟦P72⟧ ubudiyet ile Hayy-u Kayyum'un mehasin-i rububiyetini izhar etmektir. İşte bunlar gibi hayatın yüksek hukukları uzun zaman istemediği gibi, hayatı bin derece i'lâ eder ve dünyevî olan hukuk-u hayatiyeden yüz derece daha kıymetdardır diye ilmelyakîn ile bildim ve dedim: Sübhanallah! İman ne kadar kıymetdar ve hayatdardır ki, hangi şeye girse canlandırır ve bir şu'lesi böyle fâni hayatı, bâkiyane hayatlandırır, üstündeki fenayı siler.
 
 == 285 (tekrar; ÇEVRİLMEYECEK) Üçüncü Mes'ele:
+   → 第三の問題
 
 @@ 286
 Hayatımın Hâlıkıma bakan fıtrî vazifelerine ve manevî faidelerine baktım, gördüm ki: Hayatım, hayatın Hâlıkına üç cihetle âyinedarlık ediyor:
 
 == 287 (tekrar; ÇEVRİLMEYECEK) Birinci Vecih:
+   → 第一の側面
 
 @@ 288
 Hayatım, acz ve za'fıyla ve fakr ve ihtiyacıyla Hâlık-ı Hayat'ın kudret ve kuvvetine ve gına ve rahmetine âyinedarlık eder. Evet nasılki açlık derecesiyle yemeğin lezzet dereceleri ve karanlığın mertebeleriyle ışık mertebeleri ve soğuğun mikyasıyla hararetin mizan dereceleri bilinir; öyle de hayatımdaki hadsiz acz ve fakr ile beraber hadsiz ihtiyaçlarımı izale ve hadsiz düşmanlarımı def'etmek noktasında Hâlıkımın hadsiz kudret ve rahmetini bildim; sual ve dua ve iltica ve tezellül ve ubudiyet vazifesini anladım ve aldım.
 
 == 289 (tekrar; ÇEVRİLMEYECEK) İkinci Vecih:
+   → 第二の側面
 
 @@ 290
 Hayatımdaki cüz'î ilim ve irade ve sem' ve basar gibi manalarıyla, Hâlıkımın küllî ve ihatalı sıfatlarına ve şuunatına âyinedarlıktır. Evet ben kendi hayatımda ve şuurlu fiillerimde bilmek, işitmek, görmek, söylemek, istemek gibi çok manalarıyla bildim ki; bu kâinatın şahsımdan büyüklüğü derecesinde daha büyük bir mikyasta Hâlıkımın muhit ilmini, iradesini, sem' ve basar ve kudret ve hayat gibi evsafını ve muhabbet ve gazab ve şefkat gibi şuunatını anladım; iman ederek tasdik ettim ve itiraf ederek bir marifet yolunu daha buldum.
 
 == 291 (tekrar; ÇEVRİLMEYECEK) Üçüncü Vecih:
+   → 第三の側面
 
 @@ 292
 Hayatımda nakışları ve cilveleri bulunan esma-i İlahiyeye âyinedarlıktır. Evet ben kendi hayatıma ve cismime baktıkça, yüzer tarzda mu'cizane eserler, nakışlar, san'atlar görmekle beraber çok şefkatkârane beslendiğimi müşahede ettiğimden, beni yaratan ve yaşatan zât, ne kadar fevkalâde sehavetli, merhametli, san'atkâr, lütufkâr, ne derece hârika iktidarlı, -tabirde hata olmasın- meharetli, hüşyar, işgüzar olduğunu iman nuruyla bildim, tesbih ve takdis ve hamd ve şükür ve tekbir ve ta'zim ve tevhid ve tehlil gibi ⟦P73⟧ fıtrat vazifeleri ve hilkat gayeleri ve hayat neticeleri ne olduğunu bildim. Ve kâinatta en kıymetdar mahluk hayat olduğunun sebebini ve her şey hayata müsahhar olmasının sırrını ve hayata karşı herkeste fıtrî bir iştiyak bulunduğunun hikmetini ve hayatın hayatı iman olduğunu ilmelyakîn ile anladım.
 
 == 293 (tekrar; ÇEVRİLMEYECEK) Dördüncü Mes'ele:
+   → 第四の問題
 
 @@ 294
 Dünyadaki bu hayatımın hakikî lezzeti ve saadeti nedir diye yine bu ⟦A1: حَسْبُنَا اللّٰهُ وَنِعْمَ الْوَك۪يلُ⟧ [Meali: "Bize Allah yeter. O ne güzel vekildir." Âl-i İmrân Sûresi, 3:173.] âyetine baktım, gördüm ki: Bu hayatımın en saf lezzeti ve en hâlis saadeti imandadır. Yani, beni yaratan ve yaşatan bir Rabb-ı Rahîm'in mahluku ve masnuu ve memlukü ve terbiyegerdesi ve nazarı altında olmasına ve ona her vakit muhtaç bulunmasına ve o ise hem Rabbim, hem İlahım, hem bana karşı gayet merhametli ve şefkatli bulunduğuna kat'î imanım öyle kâfi ve vâfi ve elemsiz ve daimî bir lezzet ve saadettir ki, tarif edilmez. Ve "Elhamdülillahi alâ nimet-il iman" ne kadar yerindedir diye âyetten fehmettim.
 
 @@ 295
 İşte hayatın hakikatına ve hukukuna ve vazifelerine ve manevî lezzetine ait olan bu dört mes'ele gösterdiler ki; hayat, Zât-ı Bâki-i Hayy-u Kayyum'a baktıkça ve iman dahi hayata hayat ve ruh oldukça, hem beka bulur, hem bâki meyveler verir. Hem öyle yükseklenir ki, sermediyet cilvesini alır; daha ömrün kısa ve uzunluğuna bakmaz diye bu âyetten dersimi aldım ve niyet ve tasavvur ve hayalce bütün hayatların ve zîhayatların namına "Hasbünallahü ve ni'melvekil" dedim.
+~~ BENZER lemalar:01640
+~~ KAYNAK: Hülâsası şudur ki: Hayat, Zât-ı Hayy-u Kayyum'a baktıkça ve iman dahi hayata hayat ve ruh oldukça beka bulur, hem bâki meyveler verir, hem öyle yükseklenir ki, sermediyet cilvesini alır, daha ömrün kısalığına ve uzunluğuna bakılmaz.
+~~ ÇEVİRİSİ: その要約は、こうである。生は、永生にして自存なる御方に向かうほどに、また、信仰が生にとっての生命となり魂となるほどに、永続を得る。また、永続する果実を実らせもする。さらには、常久性の顕れを帯びるほどに高められるのであって、もはや寿命の短さや長さは問われない。
 
 == 296 (tekrar; ÇEVRİLMEYECEK) Altıncı Mertebe-i Nuriye-i Hasbiye:
+   → 光に満ちたハスビーヤの第六の段階
 
-== 297 (sonra çevrilecek, ATLA) Müfarakat-ı umumiye hengâmı olan harab-ı dünyadan haber veren âhirzaman hâdisatı içinde müfarakat-ı hususiyemi ihtar eden ihtiyarlık ve âhir ömrümde bir hassasiyet-i fevkalâde ile fıtratımdaki cemalpe…
+@@ 297
+Müfarakat-ı umumiye hengâmı olan harab-ı dünyadan haber veren âhirzaman hâdisatı içinde müfarakat-ı hususiyemi ihtar eden ihtiyarlık ve âhir ömrümde bir hassasiyet-i fevkalâde ile fıtratımdaki cemalperestlik ve güzellik ⟦P74⟧ sevdası ve kemalâta meftuniyet hisleri inkişaf ettikleri bir zamanda daimî ve tahribatçı olan zeval ve fena ve mütemadi ve tefrik edici olan mevt ve adem, dehşetli bir surette bu güzel dünyayı ve bu güzel mahlukatı hırpaladığını, parça parça edip güzelliklerini bozduğunu fevkalâde bir şuur ve teessürle gördüm. Fıtratımdaki aşk-ı mecazî bu hale karşı şiddetli galeyan ve isyan ettiği zamanda bir medar-ı teselli bulmak için yine bu Âyet-i Hasbiye'ye müracaat ettim. dedi: "Beni oku ve dikkatle manama bak!" Ben de, Sure-i Nur'daki Âyet-i Nur'un rasadhanesine girip imanın dûrbîniyle Âyet-i Hasbiye'nin en uzak tabakalarına ve şuur-u imanî hurdebîni ile en ince esrarına baktım, gördüm:
+~~ BENZER lemalar:01642
+~~ KAYNAK: Müfarakat-ı umumiye hengâmında olan harab-ı dünyadan haber veren âhirzaman hâdisatı içinde müfarakat-ı hususiyemi ihtar eden ihtiyarlık ve âhir ömrümde bir hassasiyet-i fevkalâde ile fıtratımdaki cemalperestlik ve güzellik sevdası ve kemalâta meftuniyet hisleri inkişaf ettikleri bir zamanda, daimî tahribatçı olan zeval ve fena ve mütemadi tefrik edici olan mevt ve adem, dehşetli bir surette bu güzel dünyayı ve bu güzel mahlukatı hırpaladığını, parça parça edip güzelliklerini bozduğunu; fevkalâde bir şuur ve teessür ile gördüm. Fıtratımdaki aşk-ı mecazî, bu hale karşı şiddetli galeyan ve isyan ettiği zamanda bir medar-ı teselli bulmak için yine bu Âyet-i Hasbiyeye müracaat ettim. Dedi: "Beni oku ve dikkatle manama bak!"
+~~ ÇEVİRİSİ: すべてが別れゆく時に訪れる現世の崩壊を告げ知らせる、終末の世の諸々の出来事のただ中にあって、老いは、私自身の別れの時を私に気づかせていた。そして生涯の終わりに、並外れた感受性とともに、私の天性（フィトラ）のうちにある、美を熱愛する心と、麗しさへの恋慕と、完全性に魅せられる思いとが開き育った、その時のことである。絶えざる破壊者である衰滅と消滅、そして、間断なく引き離すものである死と無とが、恐るべき有様で、この美しい現世と、この美しい被造物とを痛めつけ、ばらばらに引き裂いて、その美しさを損なっているのを、私は並外れた自覚と悲痛とをもって見た。私の天性のうちにある仮の愛が、このありさまに対して激しく沸き立ち、反逆した時、私は慰めのよりどころを見いだすために、ふたたび、このハスビーヤの御言葉に教えを求めた。御言葉は言った。「われを読め。そして注意深く、わが意味を見よ！」
+~~ BENZER lemalar:01643
+~~ KAYNAK: Ben de Sure-i Nur'daki اَللّٰهُ نُورُ السَّمٰوَاتِ وَالْاَرْضِ  ilâ âhir... âyetinin rasathanesine girip imanın dûrbîniyle bu Âyet-i Hasbiye'nin en uzak tabakalarına ve şuur-u imanî hurdebîni ile en ince esrarına baktım, gördüm: Nasılki âyineler, şişeler, şeffaf şeyler, hattâ kabarcıklar; Güneş ziyasının gizli ve çeşit çeşit cemalini ve o ziyanın elvan-ı seb'a denilen yedi renginin mütenevvi güzelliklerini gösteriyorlar ve teceddüd ve teharrükleriyle ve ayrı ayrı kabiliyetleriyle ve inkisaratlarıyla o cemal ve o güzellikleri tazeleştiriyorlar ve inkisaratlarıyla Güneş'in ve ziyasının ve elvan-ı seb'asının gizli güzelliklerini güzel izhar ediyorlar.
+~~ ÇEVİRİSİ: そこで私は、御光章のاَللّٰهُ نُورُ السَّمٰوَاتِ وَالْاَرْضِ［「アッラーは諸天と大地の光であられる」（御光章24:35）］に始まる御言葉の天文台に入り、信仰の望遠鏡をもって、このハスビーヤの御言葉の最も遠い諸層を、また、信仰の自覚という顕微鏡をもって、その最も細やかな秘義の数々を見つめた。そして、次のことを見た。鏡や、ガラスや、透きとおったもの、さらには泡に至るまでが、太陽の光輝の、隠れた、さまざまな美（ジャマール）と、その光輝の「七つの彩り」と呼ばれる七色の、多様な麗しさとを示している。そして、自らが新たになり、動くことによって、それぞれに異なる受容力によって、また屈折によって、その美と麗しさとを新たにしている。そして、その屈折によって、太陽と、その光輝と、その七つの彩りとの隠れた麗しさを、美しく顕している。
 
-== 298 (sonra çevrilecek, ATLA) Nasılki âyineler, şişeler, şeffaf şeyler, hattâ kabarcıklar güneş ziyasının gizli ve çeşit çeşit cemalini ve o ziyanın elvan-ı seb'a denilen yedi renginin mütenevvi güzelliklerini gösteriyorlar ve tec…
+@@ 298
+Nasılki âyineler, şişeler, şeffaf şeyler, hattâ kabarcıklar güneş ziyasının gizli ve çeşit çeşit cemalini ve o ziyanın elvan-ı seb'a denilen yedi renginin mütenevvi güzelliklerini gösteriyorlar ve teceddüd ve taharrükleriyle ve ayrı ayrı kabiliyetleriyle ve inkisaratlarıyla o cemali ve o güzellikleri tazelendiriyorlar ve inkisaratlarıyla güneşin ve ziyasının ve elvan-ı seb'asının gizli güzelliklerini izhar ediyorlar. Aynen öyle de: Şems-i Ezel ve Ebed olan Cemil-i Zülcelal'in cemal-i kudsîsine ve nihayetsiz güzel olan esma-i hüsnasının sermedî güzelliklerine âyinedarlık edip cilvelerini tazelendirmek için bu güzel masnular, bu tatlı mahluklar ve bu cemalli mevcudat hiç durmayarak gelip gidiyorlar. Kendilerinde görünen güzellikler ve cemaller, kendilerinin malı olmadığını, belki tezahür etmek isteyen sermedî ve mukaddes bir cemalin ve daimî tecelli eden ve görünmek isteyen mücerred ve münezzeh bir hüsnün işaretleri ve alâmetleri ve lem'aları ve cilveleri olduğu, pek çok kuvvetli delilleri ile Risale-i Nur'da tafsilen izah edilmiş. Burada o bürhanlardan üç tanesine kısaca işaret edilecek:
+~~ BENZER lemalar:01644
+~~ KAYNAK: Aynen öyle de: Şems-i Ezel ve Ebed olan Cemil-i Zülcelal'in cemal-i kudsîsine ve nihayetsiz güzel esma-i hüsnasının sermedî güzelliklerine âyinedarlık edip cilvelerinin tazelenmesi için bu güzel masnu'lar, bu tatlı mahluklar, bu cemalli mevcudat, hiç durmayarak gelip gidiyorlar; kendilerinde görünen güzellikler ve cemaller, kendilerinin malı olmadığını, belki tezahür etmek isteyen sermedî ve mukaddes bir cemalin ve daimî tecelli eden ve görünmek isteyen mücerred ve münezzeh bir hüsnün işaretleri ve alâmetleri ve lem'aları ve cilveleri olduğunun pek çok kuvvetli delilleri Risale-i Nur'da tafsilen izah edilmiş. Burada o bürhanlardan üç tanesi, kısaca gayet makul bir surette zikredilmiştir, diye beyana başlar.
+~~ ÇEVİRİSİ: それとまったく同じように、無始無終の太陽なる、威厳あふれる美しき御方の聖なる美と、限りなく美しい、その最も美しき御名（美名）の常久の麗しさとを映す鏡となり、その顕れが新たにされるために、これらの美しい造られしもの、これらの愛らしい被造物、これらの美をまとう存在物は、いささかも止まることなく、来ては去ってゆく。それらのうちに見える麗しさと美とは、それら自身の所有するものではない。それはむしろ、顕れ出ることを望む、常久にして聖なる美の、また、絶えず顕現し、見られることを望む、いかなる束縛もなく、あらゆる欠陥を離れて清浄なる麗しさの、しるしであり、徴であり、閃光であり、顕れなのである。このことの、きわめて多くの力強い証拠が、『リサーレイ・ヌール』において詳しく説き明かされている。ここでは、それらの論証のうちの三つが、手短に、きわめて理に適った形で述べられている――こう言って、説き明かしは始まる。
+~~ BENZER lemalar:01643
+~~ KAYNAK: Ben de Sure-i Nur'daki اَللّٰهُ نُورُ السَّمٰوَاتِ وَالْاَرْضِ  ilâ âhir... âyetinin rasathanesine girip imanın dûrbîniyle bu Âyet-i Hasbiye'nin en uzak tabakalarına ve şuur-u imanî hurdebîni ile en ince esrarına baktım, gördüm: Nasılki âyineler, şişeler, şeffaf şeyler, hattâ kabarcıklar; Güneş ziyasının gizli ve çeşit çeşit cemalini ve o ziyanın elvan-ı seb'a denilen yedi renginin mütenevvi güzelliklerini gösteriyorlar ve teceddüd ve teharrükleriyle ve ayrı ayrı kabiliyetleriyle ve inkisaratlarıyla o cemal ve o güzellikleri tazeleştiriyorlar ve inkisaratlarıyla Güneş'in ve ziyasının ve elvan-ı seb'asının gizli güzelliklerini güzel izhar ediyorlar.
+~~ ÇEVİRİSİ: そこで私は、御光章のاَللّٰهُ نُورُ السَّمٰوَاتِ وَالْاَرْضِ［「アッラーは諸天と大地の光であられる」（御光章24:35）］に始まる御言葉の天文台に入り、信仰の望遠鏡をもって、このハスビーヤの御言葉の最も遠い諸層を、また、信仰の自覚という顕微鏡をもって、その最も細やかな秘義の数々を見つめた。そして、次のことを見た。鏡や、ガラスや、透きとおったもの、さらには泡に至るまでが、太陽の光輝の、隠れた、さまざまな美（ジャマール）と、その光輝の「七つの彩り」と呼ばれる七色の、多様な麗しさとを示している。そして、自らが新たになり、動くことによって、それぞれに異なる受容力によって、また屈折によって、その美と麗しさとを新たにしている。そして、その屈折によって、太陽と、その光輝と、その七つの彩りとの隠れた麗しさを、美しく顕している。
 
 == 299 (tekrar; ÇEVRİLMEYECEK) Birinci Bürhan:
+   → 第一の論証
 
 @@ 300
 Nasılki işlenmiş bir eserin güzelliği işlemesinin güzelliğine ve işlemek güzelliği ustalığın o san'attan gelen ünvanının güzelliğine ve ustadaki san'atkârlık ünvanının güzelliği o san'atkârın o san'ata ait sıfatının güzelliğine ve sıfatının güzelliği kabiliyet ve istidadının güzelliğine ve kabiliyetinin güzelliği zâtının ve hakikatının güzelliğine derece-i bedahette gayet kat'î bir surette delalet ettiği gibi, aynen öyle de: Bu kâinatın baştan başa bütün güzel mahluklarında ve yapılışları güzel umum masnularındaki hüsn ü cemal dahi San'atkâr-ı Zülcelal'deki fiillerinin hüsn ü cemaline kat'î şehadet ve ef'alindeki hüsn ü cemal ise, o fiillere bakan ünvanların, yani isimlerin hüsn ü cemaline şübhesiz delalet ve ⟦P75⟧ isimlerin hüsn ü cemali ise, isimlerin menşei olan kudsî sıfatların hüsn ü cemaline kat'î şehadet ve sıfatların hüsn ü cemali ise, sıfatların mebdei olan şuunat-ı zâtiyenin hüsn ü cemaline kat'î şehadet ve şuunat-ı zâtiyenin hüsn ü cemali ise, fâil ve müsemma ve mevsuf olan zâtının hüsn ü cemaline ve mahiyetinin kudsî kemaline ve hakikatının mukaddes güzelliğine bedahet derecede kat'î bir surette şehadet eder. Demek Sâni'-i Zülcemal'in kendi Zât-ı Akdesine lâyık öyle hadsiz bir hüsn ü cemali var ki, bir gölgesi bütün mevcudatı baştan başa güzelleştirmiş ve öyle münezzeh ve mukaddes bir güzelliği var ki, bir cilvesi kâinatı serbeser güzelleştirmiş ve bütün daire-i mümkinatı hüsn ü cemal lem'alarıyla tezyin edip ışıklandırmış.

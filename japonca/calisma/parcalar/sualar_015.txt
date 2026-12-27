@@ -53,6 +53,7 @@ sahabe → 教友（サハーバ）
 farz → 義務（ファルド）  ※farz-ı kifaye 連帯義務, farz-ı ayn 個人義務
 namaz → 礼拝
 hac → 巡礼（ハッジ）
+ramazan → ラマダーン月
 dua → 祈願  ※du'a
 tovbe → 悔悟（タウバ）
 tesbih → 讃美（タスビーフ）  ※alet ise 数珠
@@ -74,8 +75,10 @@ serik → 同位者  ※şürekâ 諸々の同位者
 kufr u mutlak → 絶対的不信仰
 kufur → 不信仰
 kafir → 不信仰者
+munafik → 偽信者
 dalalet → 迷誤
 hidayet → 導き
+zindik → 隠れたる背教者（ズィンディーク）
 ilhad → 背信  ※ehl-i ilhad 背信の徒, mülhid 背信者
 irtidad → 背教  ※mürted 背教者
 hasir → 復活（ハシュル）  ※haşr-i cismanî 肉体の復活, haşr-i a'zam 最大の復活
@@ -119,6 +122,7 @@ izzet → 尊厳
 musibet → 災厄
 kanaat → 足るを知ること  ※kanaat-ı kat'iye ise 確信
 israf → 浪費
+sevab → 報奨
 gunah → 罪
 nev i beser → 人類
 nev i insan → 人類
@@ -168,6 +172,30 @@ vesselam → 平安あれ（ワッサラーム）
 mazhar → 顕れの場
 ziya → 光輝  ※nur'dan ayrı
 kabiliyet → 受容力
+desise → 策略  ※şeytanın desisesi
+idam i ebedi → 永遠の処刑
+huzur → 御前にあるという自覚（フズール）  ※gafletin zıddı
+haps i ebedi → 永遠の牢獄
+insa → 築き上げること（インシャー）
+dellal → 触れ役  ※Kur'an dellâlı
+ayet i tekviniye → 創造の徴（アーヤ）
+tezyin → 飾りつけ
+mertebe → 位階  ※Lem'a-i Arabiye
+kull → 全体（クッル）
+kulli → 普遍なるもの（クッリー）
+cuzi → 個別なるもの（ジュズイー）
+hakim i hakim → 英明なる統治者
+mizan i ekber → 最大の秤（ミーザーン）
+musir → 元帥
+maslahat → 福利
+suhuf → 書巻（スフフ）
+fezleke → 結びの総括（ファズラカ）
+mutekellim i ezeli → 無始より語り給う御方
+mudur → 行政長  ※nahiye müdürü
+mevcud → 存在し給う御方（マウジュード）  ※isim
+kelime → 句（第一の句…第十一の句）  ※Yirminci Mektub'un onbir kelimesi
+ehl i suhud → 目睹の徒
+inad → 強情
 
 ## Önceki bağlam (çevrilmeyecek)
 …uları ve iman-ı âhiretin mezkûr netice ve faidelerini isteyen hakikatları ve istidadları daha kat'î olarak âhirete ve Cennet'e ve cismanî bâki lezzetlere delalet ve tahakkuklarına şehadet ettiği gibi, bu kâinatın hakikat-ı kemalâtı ve manidar tekvinî âyâtı ve insaniyetin mezkûr hakikatlar ile alâkadar bütün hakikatları, dâr-ı âhiretin vücuduna ve tahakkukuna ve haşrin gelmesine ve Cennet ve Cehennem'in açılmasına delalet ve şehadet ettiklerini, Risale-i Nur eczaları ve bilhâssa Onuncu ve Yirmisekizinci (İki Makamı), Yirmidokuzuncu Sözler ve Dokuzuncu Şua ve Münacat Risaleleri hüccetlerle, parlak ve şübhe bırakmaz bir tarzda isbat etmişler. Onlara havale ederek bu uzun kıssayı kısa kesiyoruz.
@@ -180,6 +208,7 @@ Birinci Nükte:
 Cehennem fikri, geçmiş iman meyvelerinin lezzetlerini korkusuyla kaçırmıyor. Çünki hadsiz rahmet-i Rabbaniye o korkan adama der: Bana gel, tövbe kapısıyla gir. Tâ Cehennem'in vücudu değil korkutmak, belki sana Cennet'in lezzetlerini tam bildirsin ve senin ve hukuklarına tecavüz edilen hadsiz mahlukatın intikamlarını alsın, sizi keyiflendirsin. Eğer sen dalalette boğulup çıkamıyorsan yine Cehennem'in vücudu, bin derece i'dam-ı ebedîden hayırlıdır ve kâfirlere de bir nevi merhamettir. Çünki insan hattâ yavrulu hayvanat dahi, akrabasının ve evlâdının ve ahbabının lezzetleriyle ve saadetleriyle lezzetlenir, bir cihette mes'ud olur. Şu halde sen ey mülhid, dalaletin itibariyle ya i'dam-ı ebedî ile ademe düşeceksin veya Cehennem'e gireceksin! Şerr-i mahz olan adem ise, ⟦P230⟧ senin bütün sevdiklerin ve saadetleriyle memnun ve bir derece mes'ud olduğun umum akraba ve asl u neslin seninle beraber i'dam olmasından, binler derece Cehennem'den ziyade senin ruhunu ve kalbini ve mahiyet-i insaniyeni yandırır. Çünki Cehennem olmazsa, Cennet de olmaz. Herşey senin küfrün ile ademe düşer. Eğer sen Cehennem'e girsen, vücud dairesinde kalsan, senin sevdiklerin ve akrabaların ya Cennet'te mes'ud veya vücud dairelerinde bir cihette merhametlere mazhar olurlar. Demek herhalde Cehennem'in vücuduna tarafdar olmak sana lâzımdır. Cehennem aleyhinde bulunmak, ademe tarafdar olmaktır ki, hadsiz dostlarının saadetlerinin hiç olmasına tarafdarlıktır. Evet Cehennem ise, hayr-ı mahz olan daire-i vücudun Hâkim-i Zülcelalinin hakîmane ve âdilane bir hapishane vazifesini gören dehşetli ve celalli bir mevcud ülkesidir. Hapishane vazifesini de görmekle beraber, başka pek çok vazifeleri var. Ve pek çok hikmetleri ve âlem-i bekaya ait hizmetleri var. Ve zebani gibi pek çok zîhayatın celaldarane meskenleridir.
 
 == 1017 (tekrar; ÇEVRİLMEYECEK) İkinci Nükte:
+   → 第二の機微
 
 @@ 1018
 Cehennem'in vücudu ve şiddetli azabı, hadsiz rahmete ve hakikî adalete ve israfsız, mizanlı hikmete zıddiyeti yoktur. Belki rahmet ve adalet ve hikmet, onun vücudunu isterler. Çünki nasıl bin masumların hukukunu çiğneyen bir zalimi cezalandırmak ve yüz mazlum hayvanları parçalayan bir canavarı öldürmek, adalet içinde mazlumlara bin rahmettir. Ve o zalimi afvetmek ve canavarı serbest bırakmak, bir tek yolsuz merhamete mukabil yüzer bîçarelere yüzer merhametsizliktir. Aynen öyle de; Cehennem hapsine girenlerden olan kâfir-i mutlak, küfrüyle hem esma-i İlahiyenin hukukuna inkâr ile tecavüz, hem o esmaya şehadet eden mevcudatın şehadetlerini tekzib ile hukuklarına tecavüz ve mahlukatın o esmaya karşı tesbihkârane yüksek vazifelerini inkâr etmekle hukuklarına tecavüz ve kâinatın gaye-i hilkati ve bir sebeb-i vücudu ve bekası olan tezahür-ü rububiyet-i İlahiyeye karşı ubudiyetlerle mukabelelerini ve âyinedarlıklarını tekzib ile hukukuna bir nevi tecavüz ettiği haysiyetiyle öyle azîm bir cinayet, bir zulümdür ki afva kabiliyeti kalmaz.
@@ -241,9 +270,14 @@ Bu risalenin başında Birinci Mes'elesi namaza dair güzel bir ders olduğu gib
 @@ 1037
 ⟦A1: اَلْحَمْدُ لِلّٰهِ عَلٰى اِنْعَامِه۪⟧ [Meali: "Verdiği nimetler üzerine Allaha hamd olsun."]
 
-== 1038 (sonra çevrilecek, ATLA) سُبْحَانَكَ لَا عِلْمَ لَنَٓا اِلَّا مَا عَلَّمْتَنَٓا اِنَّكَ اَنْتَ الْعَل۪يمُ الْحَك۪يمُ …
+@@ 1038
+⟦A1: سُبْحَانَكَ لَا عِلْمَ لَنَٓا اِلَّا مَا عَلَّمْتَنَٓا اِنَّكَ اَنْتَ الْعَل۪يمُ الْحَك۪يمُ⟧ [Meali: "Seni her türlü noksandan tenzih ederiz. Senin bize öğrettiğinden başka bilgimiz yoktur. Muhakkak ki Sen, ilmi ve hikmeti herşeyi kuşatan Alîm-i Hakîmsin." Bakara Sûresi, 2:32.]
+~~ BENZER sozler:00068
+~~ KAYNAK: سُبْحَانَكَ لَا عِلْمَ لَنَٓا اِلَّا مَا عَلَّمْتَنَٓا اِنَّكَ اَنْتَ الْعَل۪يمُ الْحَك۪يمُ 
+~~ ÇEVİRİSİ: سُبْحَانَكَ لَا عِلْمَ لَنَٓا اِلَّا مَا عَلَّمْتَنَٓا اِنَّكَ اَنْتَ الْعَل۪يمُ الْحَك۪يمُ［「あなたに讃えあれ。あなたがわれらに教え給うたもののほか、われらに知識はない。まことにあなたこそは、全知なる御方、英明なる御方であられる」（雌牛章2:32）］
 
 == 1040 (tekrar; ÇEVRİLMEYECEK) Dokuzuncu Mes'ele
+   → 第九の問題
 
 == 1041 (tekrar; ÇEVRİLMEYECEK) بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ 
    → بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ［「慈悲あまねく慈愛深きアッラーの御名によって」］
@@ -255,11 +289,13 @@ Bu risalenin başında Birinci Mes'elesi namaza dair güzel bir ders olduğu gib
 Bu âyet-i ecma ve a'lâ ve ekber'in bir küllî ve uzun nüktesini beyan etmeğe, bir dehşetli manevî sual ve bir azametli ve İlahî bir nimetin inkişafından neş'et eden bir hal sebebiyet verdiler. Şöyle ki: Manen ruha geldi; neden bir cüz'î hakikat-ı imaniyeyi inkâr eden kâfir olur ve kabul etmeyen müslüman olmaz? Halbuki Allah ve âhirete iman bir güneş gibi o karanlığı izale etmek lâzım geliyor. Hem neden bir rükün ve hakikat-ı imaniyeyi inkâr eden mürted olur, küfr-ü mutlaka düşer ve kabul etmeyen İslâmiyetten çıkar? Halbuki sair erkân-ı imaniyeye imanı varsa, onu küfr-ü mutlaktan kurtarmak lâzım geliyor?
 
 == 1044 (tekrar; ÇEVRİLMEYECEK) Elcevab:
+   → 答：
 
 @@ 1045
 İman altı rüknünden çıkan öyle bir vahdanî hakikattır ki, tefrik kabul etmez. Ve öyle bir küllîdir ki, tecezzi kaldırmaz. Ve öyle bir külldür ki kabil-i inkısam olmazlar. Çünki herbir rükn-ü imanî, kendini isbat eden hüccetleriyle sair erkân-ı imaniyeyi isbat eder. Herbiri herbirisine gayet kuvvetli bir hüccet-i a'zam olur. Öyle ise bütün erkânı, bütün delilleriyle sarsmayan bir fikr-i bâtıl, hakikat nazarında bir tek rüknü, belki bir hakikatı ibtal edip inkâr edemez. Belki adem-i kabul perdesi altında gözünü kapamakla, bir küfr-ü inadî yapabilir. Gitgide küfr-ü mutlaka düşer, insaniyeti mahvolur. Hem maddî, hem manevî Cehennem'e gider. İşte biz bu makamda, gayet muhtasar işaretlerle ve Meyve Risalesi'nde haşrin isbatında, sair erkân-ı imaniye haşri de isbat ettiklerini kısacık hülâsalarla beyanı gibi, bu makamda dahi mücmel fezleke ve muhtasar hülâsalarla -Cenab-ı Hakk'ın inayetiyle- bu nükte-i a'zam altı noktada beyan edilecek.
 
 == 1046 (tekrar; ÇEVRİLMEYECEK) Birinci Nokta:
+   → 第一の論点
 
 @@ 1047
 İman-ı Billah, kendi hüccetleriyle hem sair rükünlerini, hem iman-ı bil'âhireti isbat eder ki; Meyve Risalesi'nin Yedinci Mes'elesinde güzelce göstermiş. Evet bu hadsiz kâinatı bir saray, bir şehir, bir memleket gibi bütün levazımı ile idare eden ve mizan ve intizam dairesinde çeviren ve hikmetlerle değiştiren ve zerratı ve seyyaratı ve sinekleri ve yıldızları birer muntazam ordu gibi beraber techiz ve idare eden ve emir ve iradesi dairesinde mütemadiyen bir ulvî manevra içinde talim ve tavzifatla faaliyete ve seyr ü cevelana ve ubudiyetkârane bir resm-i küşada ve seyahata getiren ezelî ve bâki bir saltanat-ı rububiyet ve ebedî ve daimî bir hâkimiyet-i uluhiyet, hiç mümkün müdür ve hiç akıl kabul eder mi ve hiçbir ihtimal var mı ki, o ebedî ve sermedî ve bâki ve daimî saltanatın bâki bir makarrı ve daimî bir medarı ve sermedî bir mazharı olan dâr-ı âhiret olmasın? Bin defa hâşâ!
@@ -310,6 +346,7 @@ Hem hiçbir cihette imkânı var mı ki; bu kâinatı öyle bir kitab tarzında 
 Demek iman-ı billah hakikatı, hüccetleriyle hem melaikeye iman, hem kadere iman hakikatlarını dahi kat'î isbat eder. Güneş gündüzü ve gündüz güneşi gösterdiği gibi, imanın rükünleri birbirini isbat ederler.
 
 == 1063 (tekrar; ÇEVRİLMEYECEK) İkinci Nokta:
+   → 第二の論点
 
 @@ 1064
 Başta Kur'an, bütün semavî kitablar ve suhuflar ve başta Muhammed Aleyhissalâtü Vesselâm olarak bütün peygamberler (Aleyhimüsselâm), bütün davaları beş-altı esas üzerine ⟦P242⟧ dönüyorlar. Mütemadiyen o esasları ders vermeye ve isbat etmeye çalışıyorlar. Onların peygamberliklerine ve doğruluklarına şehadet eden bütün hüccetler ve deliller, o esaslara bakıyorlar. Onların hakkaniyetlerine kuvvet veriyorlar. O esaslar ise, iman-ı billah ve iman-ı bil'âhiret ve sair rükünlere imandır. Demek imanın altı rüknü birbirlerinden ayrılmaları mümkün değildir. Herbirisi umumunu isbat eder, ister, iktiza eder. O altı, öyle bir küll ve küllîdir ki, tecezzi kabul etmez ve inkısamı imkân haricindedir. Nasılki kökü göklerde Tûbâ ağacı gibi.. herbir dalı, herbir meyvesi, herbir yaprağı; o koca ağacın küllî, tükenmez hayatına dayanıyor. O kuvvetli ve güneş gibi zahir o hayatı inkâr edemeyen, bir tek muttasıl yaprağın hayatını inkâr edemez. Eğer etse; o ağaç, dalları ve meyveleri ve yaprakları sayısınca o münkiri tekzib edecek, susturacak. Öyle de iman, altı rükünleriyle aynı vaziyettedir.
@@ -318,6 +355,7 @@ Başta Kur'an, bütün semavî kitablar ve suhuflar ve başta Muhammed Aleyhissa
 Bu makamın başında, altı nokta ve herbir nokta dahi beş nükte olarak, altı erkân-ı imaniyeyi otuzaltı nüktede beyan etmek niyet edilmişti. Ve baştaki dehşetli suale izahat ile cevab vermek murad etmiştim. Fakat bazı ârızalar meydan vermediler. Tahmin ederim ki, birinci nokta kâfi bir mikyas olmasından daha zekilere ziyade izaha ihtiyaç kalmadı. Ve tam anlaşıldı ki; bir müslüman bir hakikat-ı imaniyeyi inkâr etse, küfr-ü mutlaka düşer. Çünki başka dinlerin icmallerine mukabil, İslâmiyet'te tam izahat verilmiş, rükünler birbiriyle zincirlenmiş. Muhammed Aleyhissalâtü Vesselâm'ı tanımayan, tasdik etmeyen bir müslüman, Allah'ı da (sıfâtıyla) daha tanımaz ve âhireti bilmez. Bir müslümanın imanı o kadar kuvvetli ve sarsılmaz hadsiz hüccetlere dayanıyor ki, inkârda hiçbir özür kalmıyor. Âdeta akıl, kabulde mecbur oluyor.
 
 == 1066 (tekrar; ÇEVRİLMEYECEK) Üçüncü Nokta:
+   → 第三の論点：
 
 @@ 1067
 Bir zaman "Elhamdülillah" dedim. Onun hadsiz geniş manasına mukabil gelecek bir nimet aradım. Birden bu cümle hatıra geldi:
@@ -329,105 +367,163 @@ Bir zaman "Elhamdülillah" dedim. Onun hadsiz geniş manasına mukabil gelecek b
 Ben de baktım; tam mutabıktır. Şöyle ki:.........
 
 == 1071 (tekrar; ÇEVRİLMEYECEK) Onuncu Mes'ele
+   → 第十の問題
 
 == 1072 (tekrar; ÇEVRİLMEYECEK) Emirdağı Çiçeği
+   → エミルダーの花
 
 == 1073 (tekrar; ÇEVRİLMEYECEK) Kur'anda olan tekrarata gelen itirazlara karşı gayet kuvvetli bir cevabdır.
+   → クルアーンにある繰り返しに対してなされる異論への、きわめて力強い答えである。
 
 == 1074 (tekrar; ÇEVRİLMEYECEK) Aziz sıddık kardeşlerim!
+   → 親愛なる、誠実なる兄弟たちよ！
 
-== 1075 (sonra çevrilecek, ATLA) Gerçi bu mes'ele, perişan vaziyetimden müşevveş ve letafetsiz olmuş. Fakat o müşevveş ibare altında çok kıymetli bir nevi i'cazı kat'î bildim. Maatteessüf ifadeye muktedir olamadım. Her ne kadar ibare…
+@@ 1075
+Gerçi bu mes'ele, perişan vaziyetimden müşevveş ve letafetsiz olmuş. Fakat o müşevveş ibare altında çok kıymetli bir nevi i'cazı kat'î bildim. Maatteessüf ifadeye muktedir olamadım. Her ne kadar ibaresi sönük olsa da, Kur'ana ait olmak cihetiyle hem ibadet-i tefekküriye, hem kudsî, yüksek, parlak bir cevherin sadefidir. Yırtık libasına değil, elindeki elmasa bakılsın. Eğer münasib ise, "Onuncu Mes'ele" yapınız; değilse, sizin tebrik mektublarınıza mukabil bir mektub kabul ediniz. Hem bunu gayet hasta ve perişan ve gıdasız, bir-iki gün Ramazanda, mecburiyetle gayet mücmel ve kısa ve bir cümlede pek çok hakikatleri ve müteaddid hüccetleri dercederek yazdım. Kusura bakılmasın.
+~~ BENZER sozler:02786
+~~ KAYNAK: Gerçi bu mes'ele, perişan vaziyetimden müşevveş ve letafetsiz olmuş. Fakat o müşevveş ibare altında çok kıymetli bir nevi i'cazı kat'î bildim. Maatteessüf ifadeye muktedir olamadım. Her ne kadar ibaresi sönük olsa da, Kur'ana ait olmak cihetiyle hem ibadet-i tefekküriye, hem kudsî, yüksek, parlak bir cevherin sadefidir. Yırtık libasına değil, elindeki elmasa bakılsın. Hem bunu gayet hasta ve perişan ve gıdasız, bir-iki gün Ramazanda, mecburiyetle gayet mücmel ve kısa ve bir cümlede pek çok hakikatleri ve müteaddid hüccetleri dercederek yazdım. Kusura bakılmasın.
+~~ ÇEVİRİSİ: たしかに、この問題は、私の苦しく乱れた境遇のために、錯綜した、優美さに欠けるものとなった。しかし、その錯綜した文言のもとに、きわめて価値ある一種の奇跡性があることを、私は確かに知った。惜しむらくは、それを言い表す力が私にはなかった。その文言がいかに精彩を欠いていようとも、クルアーンに関わるものであるという面において、それは省察（タファックル）による崇拝行為（イバーダ）であり、また、聖なる、高く、輝かしい宝玉を宿す貝でもある。その破れた衣ではなく、その手にあるダイヤモンドを見てほしい。また私は、これを、はなはだ病み、苦しみ乱れ、食も摂れぬなか、ラマダーン月の一日二日のうちに、やむを得ず、きわめて概略的に、短く、一つの文のなかに実に多くの真理とさまざまな明証とを収めて書いた。至らぬ点は、とがめないでいただきたい。
 
 == 1076 (tekrar; ÇEVRİLMEYECEK) {(1): Denizli hapsinin meyvesine Onuncu Mes'ele olarak Emirdağı'nın ve bu Ramazan-ı Şerifin nurlu bir küçük çiçeğidir. Tekrarat-ı Kur'aniyenin bir hikmetini bey…
+   → 〔原注1：デニズリの獄の『果実』に、第十の問題として加えられた、エミルダーの、そしてこの尊きラマダーン月の、光に満ちた小さな一輪の花である。クルアーンの繰り返しの叡智の一つを説き明かすことによって、迷誤の徒の、腐臭を放つ、毒に満ちた妄想を取…
 
 == 1077 (tekrar; ÇEVRİLMEYECEK) Aziz sıddık kardeşlerim!
+   → 親愛なる、誠実なる兄弟たちよ！
 
 == 1078 (tekrar; ÇEVRİLMEYECEK) Ramazan-ı Şerifte Kur'an-ı Mu'ciz-ül Beyan'ı okurken Risale-i Nur'a işaretleri Birinci Şua'da beyan olunan otuzüç âyetten hangisi gelse bakıyordum ki, o âyetin …
+   → 尊きラマダーン月に奇跡の語りなるクルアーンを読みながら、『リサーレイ・ヌール』への示唆が第一の光線に説き明かされている、かの三十三の御言葉のうちのどれに行き当たっても、私は気づいた。その御言葉のある頁も、紙葉も、物語もまた、物語から教訓の分…
 
 == 1079 (tekrar; ÇEVRİLMEYECEK) Evet Kur'anın hitabı, evvelâ Mütekellim-i Ezelî'nin rububiyet-i âmmesinin geniş makamından, hem nev'-i beşer, belki kâinat namına muhatab olan zâtın geniş makam…
+   → しかり、クルアーンの語りかけは、第一に、無始より語り給う御方の、あまねき主性（ルブービーヤ）の広大なる座から、また、人類の、いや、万有の名において語りかけを受ける御方の広大なる座から、また、あらゆる世紀におけるアーダムの子らすべてを教え導く…
 
 == 1080 (tekrar; ÇEVRİLMEYECEK) Evet nazar-ı gaflet ve dalalette, vahşetli ve dehşetli bir ademistan ve elîm ve mahvolmuş bir mezaristan olan bütün geçmiş zaman ve ölmüş karnlar ve asırlar; ca…
+   → しかり、過ぎ去ったすべての時と、死に絶えた諸世代と諸世紀とは、無自覚（ガフラ）と迷誤の眼には、荒涼として恐るべき無の国、痛ましく滅び去った墓場である。奇跡の語りなるクルアーンは、それらを、一枚一枚が生きた教訓の頁であり、端から端まで魂に満ち…
 
 == 1081 (tekrar; ÇEVRİLMEYECEK) Tekrarı iktiza eden dua ve davet, zikir ve tevhid kitabı dahi olduğunu bildirmek sırrıyla güzel, tatlı tekraratıyla bir tek cümlede ve bir tek kıssada ayrı ayrı…
+   → また、クルアーンは、繰り返しを必要とする、祈願と呼びかけの書、唱念と唯一性の信仰の書でもあることを知らせるという秘義によって、その美しく甘美な繰り返しをもって、ただ一つの文、ただ一つの物語のうちに、それぞれに異なる多くの意味を、語りかけを受…
 
 == 1082 (tekrar; ÇEVRİLMEYECEK) Evet ihtiyacın tekerrürüyle, tekrarın lüzumu haysiyetiyle, yirmi sene zarfında pek çok mükerrer suallere cevab olarak ayrı ayrı çok tabakalara ders veren ve koc…
+   → しかり、必要が繰り返されるがゆえに、繰り返しもまた必要となる。クルアーンは、二十年のあいだに、幾度となく繰り返された数多くの問いへの答えとして、それぞれに異なる多くの階層に教えを授けてきた。しかもそれは、限りなく驚異的で、果てしなく恐るべき…
 
 == 1083 (tekrar; ÇEVRİLMEYECEK) Meselâ: Bir tek âyet iken yüz ondört ⟦P246⟧ defa tekerrür eden "Bismillahirrahmanirrahîm" cümlesi, Risale-i Nur'un Ondördüncü Lem'asında beyan edildiği gibi; ar…
+   → たとえば、一つの御言葉でありながら百十四回繰り返される「ビスミッラーヒッラフマーニッラヒーム（慈悲あまねく慈愛深きアッラーの御名によって）」という文は、『リサーレイ・ヌール』の第十四の閃光に説き明かされているように、玉座（アルシュ）を大地の…
 
 == 1084 (tekrar; ÇEVRİLMEYECEK) Hem meselâ: Sure-i طٰسٓمٓ  de sekiz defa tekrar edilen şu اِنَّ رَبَّكَ لَهُوَ الْعَز۪يزُ الرَّح۪يمُ  âyeti, o surede hikâye edilen peygamberlerin necatlarını v…
+   → また、たとえば、طٰسٓمٓ［「ター・スィーン・ミーム」（詩人たち章26:1）］の章において八回繰り返される、اِنَّ رَبَّكَ لَهُوَ الْعَز۪يزُ الرَّح۪يمُ［「まことに汝の主こそは、威力ならびなき御方、…
 
 == 1085 (tekrar; ÇEVRİLMEYECEK) Hem meselâ: Sure-i Rahman'da tekrar edilen فَبِاَىِّ اٰلَٓاءِ رَبِّكُمَا تُكَذِّبَانِ  âyeti ile Sure-i Mürselât'ta وَيْلٌ يَوْمَئِذٍ لِلْمُكَذِّب۪ينَ  âyeti, c…
+   → また、たとえば、慈悲あまねく御方章において繰り返されるفَبِاَىِّ اٰلَٓاءِ رَبِّكُمَا تُكَذِّبَانِ［「汝ら二つの群れの主の恵みのうち、そのいずれを偽りとするのか」（慈悲あまねく御方章55:13ほか）］…
 
 == 1086 (tekrar; ÇEVRİLMEYECEK) Hem meselâ: Kur'anın hakikî ve tam bir nevi münacatı ve Kur'andan çıkan bir çeşit hülâsası olan Cevşen-ül Kebir namındaki münacat-ı Peygamberîde yüz defa سُبْحَ…
+   → また、たとえば、クルアーンの、真実にして完全なる一種の密やかな祈願（ムナージャート）であり、クルアーンから生まれ出た一種の要約である、『ジャウシャン・アルカビール』（大いなる鎧）という名の預言者の密やかな祈願においては、百回、سُبْحَا…
 
 == 1087 (tekrar; ÇEVRİLMEYECEK) İşte tekrarat-ı Kur'aniye
+   → かくして、クルアーンの繰り返しは、
 
 == 1088 (tekrar; ÇEVRİLMEYECEK) {(*): Namaz tesbihatı gibi, ibadetlerden bir kısmının tekrarı sünnet bulunan maddeler gibi.} bu gibi metin esaslara bakıyor. Hattâ bazan bir sahifede iktiza-yı …
+   → 〔原注：礼拝の後の讃美のように、崇拝行為のうち、繰り返すことがスンナとされている一部の事柄と同様である。〕このような堅固な諸原則に向けられている。現に、時にはただ一つの頁において、その場の求めと、理解させる必要と、語りの修辞の妙との面から、…
 
 == 1089 (tekrar; ÇEVRİLMEYECEK) Kur'an-ı Mu'ciz-ül Beyan'ın Mekkiye sureleriyle Medeniye sureleri belâgat noktasında ve i'caz cihetinde ve tafsil ve icmal vechinde birbirinden ayrı olmasının s…
+   → 奇跡の語りなるクルアーンの、マッカ啓示の諸章とマディーナ啓示の諸章とが、修辞の妙の点において、奇跡性の面において、また詳述と概述のあり方において、互いに異なっていることの、叡智の秘義は、次のとおりである。マッカにおいて、語りかけを受ける者、…
 
 == 1090 (tekrar; ÇEVRİLMEYECEK) Amma Medine sure ve âyetlerinin birinci safta muhatab ve muarızları ise, Allah'ı tasdik eden Yahudi ve Nasara gibi ehl-i kitab olduğundan mukteza-yı belâgat ve …
+   → 一方、マディーナの章と御言葉とにおいて、語りかけを受ける者、そして敵対する者の最前列にいたのは、アッラーを認めるユダヤ教徒やキリスト教徒のような啓典の民であった。それゆえ、修辞の妙と導きとの求めるところにより、また、その場と状況とにかなう必…
 
 == 1091 (tekrar; ÇEVRİLMEYECEK) Evet Kur'an, o teferruat-ı şer'iye ve kavanin-i içtimaiyenin beyanı içinde birden muhatabın nazarını en yüksek ve küllî noktalara kaldırıp, sade üslûbu bir ulvî…
+   → しかり、クルアーンは、それらの聖法の枝葉と社会の諸法とを説き明かすさなかに、突如として、語りかけを受ける者の眼差しを、最も高く普遍的な諸点へと引き上げ、平易な文体を崇高なる文体へと、シャリーアの教えを唯一性の信仰の教えへと転じる。そして、ク…
 
 == 1092 (tekrar; ÇEVRİLMEYECEK) خَلَقَ السَّمٰوَاتِ وَ الْاَرْضَ  âyetinden sonra يُولِجُ الَّيْلَ فِى النَّهَارِ وَ يُولِجُ النَّهَارَ فِى الَّيْلِ  âyetinin akabinde وَ هُوَ عَل۪يمٌ بِذَاتِ …
+   → خَلَقَ السَّمٰوَاتِ وَ الْاَرْضَ［「かれは諸天と大地とを創造し給うた」（鉄章57:4）］という御言葉の後に、يُولِجُ الَّيْلَ فِى النَّهَارِ وَ يُولِجُ النَّهَ…
 
 == 1093 (tekrar; ÇEVRİLMEYECEK) Ehemmiyetli Bir Sual:
+   → 重要な一つの問い：
 
 == 1094 (tekrar; ÇEVRİLMEYECEK) "Bazan bir hakikat, sathî nazarlara görünmediğinden ve bazı makamlarda cüz'î ve âdi bir hâdiseden yüksek bir fezleke-i tevhidi veya küllî bir düsturu beyan etme…
+   → 「時として、ある真理が表面的な眼差しには見えないために、また、いくつかの箇所において、個別のありふれた一つの出来事から、唯一性の信仰の高き結語や普遍的な原則を述べることの、その関連が知られないために、欠点があるかのように思いなされることがあ…
 
 == 1095 (tekrar; ÇEVRİLMEYECEK) Elcevab:
+   → 答：
 
 == 1096 (tekrar; ÇEVRİLMEYECEK) Herbiri birer küçük Kur'an olan ekser uzun sure ve mutavassıtlarda ve çok sahife ve makamlarda yalnız iki-üç maksad değil, belki Kur'an mahiyeti, hem bir kitab-…
+   → 長い章と中ほどの長さの章との多くは、その一つひとつが一つの小さなクルアーンである。そこでは、また多くの頁と多くの箇所においては、ただ二つ三つの主旨が追われているのではない。むしろクルアーンはその本質からして、唱念（ズィクル）と信仰（イーマー…
 
 == 1097 (tekrar; ÇEVRİLMEYECEK) İkinci Bir Sual:
+   → 第二の問：
 
 == 1098 (tekrar; ÇEVRİLMEYECEK) "Kur'anda sarihan ve zımnen ve işareten, âhiret ve tevhidi ve beşerin mükâfat ve mücazatını binler defa isbat edip nazara vermenin ve her surede, her sahifede, …
+   → 「クルアーンが、明言によって、含意によって、また示唆によって、来世と唯一性の信仰と、人間への報賞と懲罰とを、幾千度となく証明して人の眼前に示し、あらゆる章、あらゆる頁、あらゆる箇所において教えを授けることの叡智は何か」
 
 == 1099 (tekrar; ÇEVRİLMEYECEK) Elcevab:
+   → 答：
 
 == 1100 (tekrar; ÇEVRİLMEYECEK) Daire-i imkânda ve kâinatın sergüzeştine ait inkılablarda ve emanet-i kübrayı ve hilafet-i arziyeyi omuzuna alan nev'-i beşerin şekavet ve saadet-i ebediyeye me…
+   → 可能性（イムカーン）の圏において、また万有のたどる来歴にかかわる諸々の大変転において、さらには、最大の信託と大地の代理者（ハリーファ）の任とをその肩に担った人類の、永遠の不幸と永遠の幸福とを左右する務めについて、最も重要で、最も大きく、最も…
 
 == 1101 (tekrar; ÇEVRİLMEYECEK) Meselâ:
+   → たとえば、
 
 == 1102 (tekrar; ÇEVRİLMEYECEK) اِنَّ الَّذ۪ينَ اٰمَنُوا وَعَمِلُوا الصَّالِحَاتِ... لَهُمْ جَنَّاتٌ تَجْر۪ى مِنْ تَحْتِهَا الْاَنْهَارُ خَالِد۪ينَ ف۪يهَٓا اَبَدًا  âyetinin gösterdiği müjde-i…
+   → اِنَّ الَّذ۪ينَ اٰمَنُوا وَعَمِلُوا الصَّالِحَاتِ لَهُمْ جَنَّاتٌ تَجْر۪ى مِنْ تَحْتِهَا الْاَنْهَارُ خَالِد۪ينَ ف۪يهَٓا…
 
 == 1103 (tekrar; ÇEVRİLMEYECEK) Hem meselâ:
+   → また、たとえば、
 
 == 1104 (tekrar; ÇEVRİLMEYECEK) اِنَّ الْكَافِر۪ينَ ف۪ى نَارِ جَهَنَّمَ  ve اَلظَّالِم۪ينَ لَهُمْ عَذَابٌ اَل۪يمٌ  gibi tehdid âyetlerini Kur'an gayet şiddetle ve hiddetle ve gayet kuvvet ve t…
+   → اِنَّ الْكَافِر۪ينَ ف۪ى نَارِ جَهَنَّمَ［「まことに、不信仰者たちは火獄の火の中にある」（創始者章35:36、明証章98:6参照）］や、اَلظَّالِم۪ينَ لَهُمْ عَذَابٌ اَل…
 
 == 1105 (tekrar; ÇEVRİLMEYECEK) Evet her gün, her zaman, herkes için bir âlem gider, taze bir âlemin kapısı kendine açılmasından, o geçici herbir âlemini nurlandırmak için ihtiyaç ve iştiyakla…
+   → まことに、日ごとに、時ごとに、誰にとっても一つの世界が去りゆき、新たな一つの世界の扉がその人に開かれる。それゆえ人は、その移ろいゆく己の世界の一つひとつを照らすために、必要と熱望とをもって「ラー・イラーハ・イッラッラー（アッラーのほかに神は…
 
 == 1106 (tekrar; ÇEVRİLMEYECEK) Hem meselâ: Asâ-yı Musa gibi çok hikmetleri ve faideleri bulunan kıssa-i Musa'nın (A.S.) ve sair enbiyanın kıssalarını çok tekrarında, risalet-i Ahmediyenin hak…
+   → また、たとえば、ムーサーの杖のように多くの叡智と益とを有する、ムーサー（彼に平安あれ）の物語と、その他の預言者たちの物語とを、クルアーンが幾度となく繰り返すことにも、次の叡智がある。すなわち、アフマドの使徒性の正しさに対して、すべての預言者…
 
 == 1107 (tekrar; ÇEVRİLMEYECEK) Evet Kur'anda Zât-ı Ahmediyeye en büyük makam vermek ve dört erkân-ı imaniyeyi içine almakla "Lâ ilahe illallah" rüknüne ⟦P252⟧ denk tutulan "Muhammedürresulull…
+   → まことに、クルアーンにおいては、アフマドの御方に最大の位階が与えられている。信仰の四つの柱を内に含むことによって、「ラー・イラーハ・イッラッラー」の柱と等しい重みをもつとされる「ムハンマド・ラスールッラー（ムハンマドはアッラーの使徒なり）」…
 
 == 1108 (tekrar; ÇEVRİLMEYECEK) اَلسَّبَبُ كَالْفَاعِلِ  düsturuyla, bütün ümmetinin bütün zamanlarda işlediği hasenatın bir misli onun defter-i hasenatına girmesi ve bütün kâinatın hakikatlar…
+   → اَلسَّبَبُ كَالْفَاعِلِ［原因となる者は、それを行う者に等しい（「善へと導く者には、それを行う者と同じだけの報奨がある」というハディースの意味に適う言葉。ティルミズィー、知識の書: 14、『ムスナド』5:357、アブー…
 
 == 1109 (tekrar; ÇEVRİLMEYECEK) İşte Kur'anın tekrar edilen hakikatları bu kıymette olduğundan, tekraratında kuvvetli ve geniş bir mu'cize-i maneviye bulunmasına fıtrat-ı selime şehadet eder. …
+   → このように、クルアーンにおいて繰り返される諸真理は、これほどの価値をもつものである。それゆえ、その繰り返しのうちに、力強く、かつ広大な、意味における奇跡が存することを、健全なる天性（フィトラ）は証言する。ただし、唯物論という疫病によって、心…
 
-== 1110 (sonra çevrilecek, ATLA) قَدْ يُنْكِرُ الْمَرْءُ ضَوْءَ الشَّمْسِ مِنْ رَمَدٍ ٭ وَ يُنْكِرُ الْفَمُ طَعْمَ الْمَٓاءِ مِنْ سَقَمٍ  kaidesine dâhil olur.…
+@@ 1110
+⟦A1: قَدْ يُنْكِرُ الْمَرْءُ ضَوْءَ الشَّمْسِ مِنْ رَمَدٍ ٭ وَ يُنْكِرُ الْفَمُ طَعْمَ الْمَٓاءِ مِنْ سَقَمٍ⟧ [Meali: Bazen insan, göz hastalığından dolayı güneş ışığını inkâr eder. Ağız da hastalıktan dolayı bazen suyun tadını alamaz.] kaidesine dâhil olur.
+~~ BENZER sozler:02821
+~~ KAYNAK: قَدْ يُنْكِرُ الْمَرْءُ ضَوْءَ الشَّمْسِ مِنْ رَمَدٍ ٭ وَ يُنْكِرُ الْفَمُ طَعْمَ الْمَاءِ مِنْ سَقَمٍ  kaidesine dâhil olur.
+~~ ÇEVİRİSİ: そのような者は、قَدْ يُنْكِرُ الْمَرْءُ ضَوْءَ الشَّمْسِ مِنْ رَمَدٍ ٭ وَ يُنْكِرُ الْفَمُ طَعْمَ الْمَاءِ مِنْ سَقَمٍ［人は時に、眼の病のゆえに太陽の光を否み、口は時に、病のゆえに水の味を否む］という原則のうちに入ることになる。
 
 == 1112 (tekrar; ÇEVRİLMEYECEK) Bu Onuncu Mes'eleye bir hâtime olarak iki haşiyedir
+   → この第十の問題の結びとしての二つの原注
 
 == 1113 (tekrar; ÇEVRİLMEYECEK) Birincisi:
+   → 第一は、
 
 @@ 1114
 Bundan
 
-== 1115 (sonra çevrilecek, ATLA) {(*) :Bu risalenin te'lifinden oniki sene evvel.} oniki sene evvel işittim ki, en dehşetli ve muannid bir zındık Kur'ana karşı sû'-i kasdını tercümesiyle yapmağa başlamış ve demiş ki: "Kur'an tercüme …
+@@ 1115
+{(*) :Bu risalenin te'lifinden oniki sene evvel.} oniki sene evvel işittim ki, en dehşetli ve muannid bir zındık Kur'ana karşı sû'-i kasdını tercümesiyle yapmağa başlamış ve demiş ki: "Kur'an tercüme edilsin, tâ ne mal olduğu bilinsin." Yani, lüzumsuz tekraratı herkes görsün ve tercümesi onun yerinde okunsun diye dehşetli bir plân çevirmiş. Fakat Risale-i Nur'un cerhedilmez hüccetleri kat'î isbat etmiş ki: Kur'anın hakikî tercümesi kabil değil ve lisan-ı nahvî olan lisan-ı Arabî yerinde Kur'anın meziyetlerini ve nüktelerini başka lisan muhafaza edemez ve herbir harfi, on adedden bine kadar sevab veren kelimat-ı Kur'aniyenin mu'cizane ve cem'iyetli tabirleri yerinde, beşerin âdi ve cüz'î tercümeleri tutamaz, onun yerinde câmilerde okunmaz diye Risale-i Nur her tarafta intişarıyla o dehşetli plânı akîm bıraktı. Fakat o zındıktan ders alan münafıklar, yine şeytan hesabına Kur'an güneşini üflemekle söndürmeğe, aptal çocuklar gibi ahmakane ve divanecesine çalışmaları hikmetiyle, bana gayet sıkı ve sıkıcı ve sıkıntılı bir halette bu Onuncu Mes'ele yazdırıldı tahmin ediyorum. Başkalarla görüşemediğim için hakikat-ı hali bilemiyorum.
+~~ BENZER sozler:02825
+~~ KAYNAK: Bundan oniki sene evvel işittim ki, en dehşetli ve muannid bir zındık Kur'ana karşı sû'-i kasdını tercümesiyle yapmağa başlamış ve demiş ki: "Kur'an tercüme edilsin, tâ ne mal olduğu bilinsin." Yani, lüzumsuz tekraratı herkes görsün ve tercümesi onun yerinde okunsun diye dehşetli bir plân çevirmiş. Fakat Risale-i Nur'un cerhedilmez hüccetleri kat'î isbat etmiş ki: Kur'anın hakikî tercümesi kabil değil ve lisan-ı nahvî olan lisan-ı Arabî yerinde Kur'anın meziyetlerini ve nüktelerini başka lisan muhafaza edemez ve herbir harfi, on adedden bine kadar sevab veren kelimat-ı Kur'aniyenin mu'cizane ve cem'iyetli tabirleri yerinde, beşerin âdi ve cüz'î tercümeleri tutamaz, onun yerinde câmilerde okunmaz diye Risale-i Nur her tarafta intişarıyla o dehşetli plânı akîm bıraktı. Fakat o zındıktan ders alan münafıklar, yine şeytan hesabına Kur'an güneşini üflemekle söndürmeğe, aptal çocuklar gibi ahmakane ve divanecesine çalışmaları hikmetiyle, bana gayet sıkı ve sıkıcı ve sıkıntılı bir halette bu Onuncu Mes'ele yazdırıldı tahmin ediyorum. Başkalarla görüşemediğim için hakikat-ı hali bilemiyorum.
+~~ ÇEVİRİSİ: 今から十二年前、私は次のようなことを耳にした。最も恐るべき、頑迷なる一人の隠れたる背教者（ズィンディーク）が、クルアーンに対する悪しき企てを、その翻訳によって行い始め、こう言ったという。「クルアーンを翻訳せよ。それがどれほどの代物であるか、知れわたるように」。すなわち、不必要な繰り返しを誰もが目にし、その翻訳がクルアーンの代わりに読まれるようにと、恐るべき計略をめぐらしたのである。しかし、『リサーレイ・ヌール』の論破されえぬ諸々の明証は、次のことを決定的に証明した。クルアーンの真の翻訳は不可能である。語尾の格変化に立つ言語（ナフウの言語）であるアラビア語に代わって、ほかの言語が、クルアーンの諸々の卓越と機微とを保つことはできない。その一文字一文字が、十から千に至るまでの報奨を与えるクルアーンの言葉の、奇跡的にして包括的な表現に、人間の平凡で部分的な翻訳が取って代わることはできず、その代わりにモスクで読まれることもない、と。かくして『リサーレイ・ヌール』は、至るところに広まることによって、かの恐るべき計略を不毛に終わらせたのである。ところが、かの隠れたる背教者から教えを受けた偽信者たちは、またもやシャイターンのために、クルアーンという太陽を息で吹き消そうと、愚かな子供たちのように、愚劣に、狂人のごとく努めている。このことのうちにある叡智によって、きわめて切迫した、息の詰まるような、苦しい状態のもとで、この第十の問題が私に書かせられたのだと推測している。ほかの人々と会うことができないため、事の実情は私には分からない。
 
 == 1116 (tekrar; ÇEVRİLMEYECEK) İkinci Haşiye:
+   → 第二の原注
 
 == 1117 (tekrar; ÇEVRİLMEYECEK) Denizli hapsinden tahliyemizden sonra meşhur Şehir Oteli'nin yüksek katında oturmuştum. Karşımda güzel bahçelerde kesretli kavak ağaçları birer halka-i zikir ta…
+   → デニズリの獄からわれらが釈放された後、私は名高いシェヒル・ホテルの上階に腰を下ろしていた。目の前の美しい庭々では、数多くのポプラの木々が、それぞれ唱念の輪のごとく、まことに麗しく甘美なさまで、その身も、枝も、葉も、風に触れられては、恍惚とし…
 
 == 1118 (tekrar; ÇEVRİLMEYECEK) Ol nazar-ı gaflet, o mübarek nazeninleri; vazifesiz, neticesiz, bir mevsimde görünüp, hareketleri neş'eden değil belki güya ademden ve firaktan titreyerek hiçli…
+   → かの無自覚の眼差しは、かの祝福されたたおやかなものたちを、務めもなく、結果ももたず、ただ一つの季節に姿を見せるだけのものとし、その動きは、喜びによるものではなく、むしろ、あたかも無と別離とのゆえに震えながら、虚無へと落ちてゆくものであるかの…
 
 == 1119 (tekrar; ÇEVRİLMEYECEK) Birinci kısım neticeleri, Sâni'-i Zülcelal'in esmasına bakar. Meselâ: Nasılki bir usta hârika bir makineyi yapsa; onu takdir eden herkes o zâta "Mâşâallah, bâre…
+   → 第一の部分の結果は、威厳あふれる造り主の御名にかかわる。たとえば、一人の名匠が驚嘆すべき機械を造ったとすれば、それを高く評価する者は誰でも、その人に「マーシャーアッラー、バーラカッラー（アッラーの祝福あれ）」と言って喝采を送る。それと同じよ…
 
 == 1120 (tekrar; ÇEVRİLMEYECEK) İkinci kısım hikmetleri ise:
+   → 第二の部分の叡智は、生命あるものと意識あるものとの眼差しにかかわる。それらにとって、それぞれが快い観照の場となり、知の書となる。そして、その意味を意識あるものの頭脳のうちに、その姿を彼らの記憶力のうちに、また像の世界の書板と不可視界の帳簿と…
 
 == 1122 (tekrar; ÇEVRİLMEYECEK) Elhasıl:
+   → 要するに
 
 ## Sonraki bağlam (çevrilmeyecek)
 Nasılki iman, ölüm vaktinde insanı i'dam-ı ebedîden kurtarıyor; öyle de herkesin hususî dünyasını dahi i'damdan ve hiçlik karanlıklarından kurtarıyor. Ve küfür ise, hususan küfr-ü mutlak olsa; hem o insanı, hem hususî dünyasını ölümle i'dam edip manevî cehennem zulmetlerine atar. Hayatının lezzetler

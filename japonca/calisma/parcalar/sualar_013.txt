@@ -3,10 +3,12 @@
 ## Terimler (bu parçada geçenler; bağlayıcı)
 kayyum → 自存し万物を支え給う御方（カイユーム）
 hayy → 永生なる御方（ハイイ）
+halik i zulcelal → 威厳あふれる創造主
 halik → 創造主
 rahman → 慈悲あまねく御方（ラフマーン）
 kerim → 寛大なる御方  ※Kur'an-ı Kerim'de 尊き
 sultan i ezeli → 無始の王者
+nakkas → 彩りの匠
 mahbub → 愛される者  ※Mahbub-u Hakikî: 真に愛さるべき御方
 rabb ul alemin → 万有の主
 hafiziyet → 守護・保存の働き（ハフィーズィーヤ）
@@ -49,6 +51,8 @@ ramazan → ラマダーン月
 dua → 祈願  ※du'a
 teslim → 帰順  ※silah/evrak teslimi vb. ise bağlama göre
 tesbih → 讃美（タスビーフ）  ※alet ise 数珠
+takdis → 聖化・聖なりと称えること
+sena → 賛辞
 fikir → 思索・考え
 sukur → 感謝
 iman i tahkiki → 究明に基づく信仰
@@ -157,6 +161,7 @@ rahim → 慈愛深き御方（ラヒーム）
 alim → 全知なる御方  ※Alîm; âlim/ülema (şahıs): 学者
 kadir → 全能なる御方  ※Kadîr; Leyle-i Kadir ayrıdır
 semi → よく聴き給う御方
+mudebbir → 差配し給う御方
 muhyi → 生を与え給う御方
 mumit → 死を与え給う御方
 lisan i hal → あり様の言葉（無言の言葉）
@@ -170,7 +175,35 @@ zevk → 内なる味わい（ザウク）  ※manevî
 vesselam → 平安あれ（ワッサラーム）
 mazhar → 顕れの場
 ziya → 光輝  ※nur'dan ayrı
+barekallah → バーラカッラー（アッラーの祝福あれ）
 inikas → 反映
+desise → 策略  ※şeytanın desisesi
+nesir → ナスル（鷲）  ※hamele-i arş meleği
+idam i ebedi → 永遠の処刑
+safi → 癒し給う御方（シャーフィー）  ※ism-i İlahî
+kaside → 頌詩（カスィーダ）
+hisset → 吝嗇
+melek i rad → 雷の天使
+dustur → 規範
+deyyan → 裁き報い給う御方（ダイヤーン）
+insa → 築き上げること（インシャー）
+intisab → つながり
+tiryak → 霊薬
+sadik → サードゥク  ※şahıs
+mulk → 外的王国（ムルク）  ※melekût mukabili
+mertebe → 位階  ※Lem'a-i Arabiye
+kull → 全体（クッル）
+kulli → 普遍なるもの（クッリー）
+cuzi → 個別なるもの（ジュズイー）
+istirak → 主権の分かち合い  ※hâkimiyette
+batman → バトマン
+vekil → 委ねられる御方（ワキール）  ※ni'mel vekil
+muvazene → 均衡
+adil → 公正なる御方（アーディル）  ※ism-i İlahî
+vesika → 許可証  ※sürgün için
+mudur → 行政長  ※nahiye müdürü
+kelime → 句（第一の句…第十一の句）  ※Yirminci Mektub'un onbir kelimesi
+inad → 強情
 
 ## Önceki bağlam (çevrilmeyecek)
 Ben o Eskişehir hapishanesindeki müşahede ile meşgul iken sefahet ve dalaleti tervic eden bir şahs-ı manevî, insî bir şeytan gibi karşıma dikildi ve dedi: "Biz hayatın herbir çeşit lezzetini ve keyiflerini tatmak ve tattırmak istiyoruz, bize karışma."
@@ -198,6 +231,7 @@ Cevaben dedim: "Ecnebi dinsizleri gibi de olamazsın. Çünki onlar bir Peygambe
 İşte ey bu Medrese-i Yusufiyede benim ders arkadaşlarım! Madem hakikat budur. Ve bu hakikatı Risale-i Nur o derece kat'î ve güneş gibi isbat etmiş ki; yirmi senedir mütemerridlerin inadlarını kırıp imana getiriyor. Biz dahi hem dünyamıza, hem istikbalimize, hem âhiretimize, hem vatanımıza, hem milletimize tam menfaatli ve kolay ve selâmetli olan iman ve istikamet yolunu takib edip, boş vaktimizi sıkıntılı hülyalar yerinde, Kur'andan bildiğimiz sureleri okumak ve manalarını bildiren arkadaşlardan öğrenmek ve kazaya kalmış farz namazlarımızı kaza etmek ve birbirinin güzel huylarından istifade edip bu hapishaneyi güzel seciyeli fidanlar yetiştiren bir mübarek bahçeye çevirmek gibi a'mal-i sâliha ile hapishane müdür ve alâkadarları, câni ve katillerin başlarında zebani gibi azab memurları değil, belki Medrese-i Yusufiyede Cennet'e adam yetiştirmek ve onların terbiyesine nezaret etmek vazifesiyle memur birer müstakim üstad ve birer şefkatli rehber olmalarına çalışmalıyız.
 
 == 915 (tekrar; ÇEVRİLMEYECEK) Dördüncü Mes'ele
+   → 第四の問題
 
 @@ 916
 Yine Gençlik Rehberi'nde izahı var. Bir zaman bana hizmet eden kardeşlerim tarafından sual edildi ki: "Küre-i arzı herc ü merce getiren ve İslâm mukadderatıyla alâkadar olan bu dehşetli harb-i umumîden elli gündür (şimdi yedi seneden geçti aynı hâl)
@@ -221,6 +255,7 @@ Evet bu cihan harbinden daha büyük bir hâdise ve bu zemin yüzündeki hâkimi
 Ey hapis musibetinde benim yeni kardeşlerim! Sizler, benim ile beraber gelen eski kardeşlerim gibi Risale-i Nur'u görmemişsiniz. Ben onları ve onlar gibi binler şakirdleri şahid göstererek derim ve isbat ederim ve isbat etmişim ki: O büyük davayı yüzde doksanına kazandıran ve yirmi senede yirmi bin adama o davanın kazancının vesikası ve senedi ve beratı olan iman-ı tahkikîyi eline veren ve Kur'an-ı Hakîm'in mu'cize-i maneviyesinden neş'et edip çıkan ve bu zamanın birinci bir dava vekili bulunan Risale-i Nur'dur. Bu onsekiz senedir benim düşmanlarım ve zındıklar ve maddiyyunlar, aleyhimde gayet gaddarane desiselerle hükûmetin bazı erkânlarını iğfal ederek bizi imha için bu defa gibi eskide dahi hapislere, zindanlara soktukları halde, Risale-i Nur'un çelik kal'asında yüzotuz parça cihazatından ancak iki-üç parçasına ilişebilmişler. Demek avukat tutmak isteyen onu elde etse yeter. Hem korkmayınız, RİSALE-İ NUR yasak olmaz; Hükûmet-i Cumhuriyenin meb'usları ve erkânlarının ellerinde mühim risaleleri iki-üçü müstesna olarak serbest geziyorlardı. İnşâallah, bir zaman hapishaneleri tam bir ıslahhane yapmak için bahtiyar müdürler ve memurlar, o Nurları, mahpuslara, ekmek ve ilâç gibi tevzi edecekler.
 
 == 923 (tekrar; ÇEVRİLMEYECEK) Beşinci Mes'ele
+   → 第五の問題
 
 @@ 924
 Gençlik Rehberi'nde izah edildiği gibi; gençlik hiç şübhe yok ki gidecek. Yaz güze ve kışa yer vermesi ve gündüz akşama ve geceye değişmesi kat'iyyetinde, gençlik dahi ihtiyarlığa ve ölüme değişecek. Eğer o fâni ve geçici gençliğini iffetle hayrata -istikamet dairesinde- sarfetse, onunla ebedî, bâki bir gençliği kazanacağını bütün semavî fermanlar müjde veriyorlar.
@@ -235,34 +270,64 @@ Meselâ, haram sevmekte bir kıskançlık elemi ve firak elemi ve mukabele görm
 Eğer istikamet dairesinde gitse, gençlik gayet şirin ve güzel bir nimet-i İlahiye ve tatlı ve kuvvetli bir vasıta-i hayrat olarak âhirette gayet parlak ve bâki bir gençlik netice vereceğini, başta Kur'an olarak çok kat'î âyâtıyla bütün semavî kitablar ve fermanlar haber verip müjde ediyorlar. Madem hakikat budur. Ve madem helâl dairesi keyfe kâfidir. Ve madem haram dairesindeki bir saat lezzet, bazan bir sene ve on sene hapis cezasını çektirir. Elbette gençlik nimetine bir şükür olarak, o tatlı nimeti iffette, istikamette sarfetmek lâzım ve elzemdir.
 
 == 929 (tekrar; ÇEVRİLMEYECEK) Altıncı Mes'ele
+   → 第六の問題：
 
 == 930 (tekrar; ÇEVRİLMEYECEK) Risale-i Nur'un çok yerlerinde izahı ve kat'î hadsiz hüccetleri bulunan iman-ı billah rüknünün binler küllî bürhanlarından bir tek bürhana kısaca bir işarettir.
+   → （『リサーレイ・ヌール』の多くの箇所において解き明かされ、決定的にして限りない明証をもって示されている、アッラーへの信仰という柱について、その幾千もの普遍的な論証のうちから、ただ一つの論証を簡潔に示唆するものである。）
 
 == 931 (tekrar; ÇEVRİLMEYECEK) Kastamonu'da lise talebelerinden bir kısmı yanıma geldiler. "Bize Hâlıkımızı tanıttır, muallimlerimiz Allah'tan bahsetmiyorlar." dediler. Ben dedim: Sizin okudu…
+   → カスタモヌで、高等学校の生徒たちの一部が私のもとへやって来て、「私たちに、私たちの創造主を教えてください。教師たちはアッラーのことを語ってくれないのです」と言った。そこで私は、次のように語った。あなたがたの学んでいる諸学問は、そのどれもが、…
 
 == 932 (tekrar; ÇEVRİLMEYECEK) Meselâ: Nasılki mükemmel bir eczahane ki, her kavanozunda hârika ve hassas mizanlarla alınmış hayatdar macunlar ve tiryaklar var. Şübhesiz gayet meharetli ve ki…
+   → たとえば、ここに一軒の完備した薬局があって、その壺の一つひとつに、驚くべき精密な秤で量り取られた、生命に満ちた練り薬と妙薬とが納められているとしよう。それは疑いなく、きわめて腕の立つ、化学に通じた、英明なる薬剤師のいることを示す。それと同じ…
 
 == 933 (tekrar; ÇEVRİLMEYECEK) Hem meselâ: Nasıl bir hârika fabrika ki, binler çeşit çeşit kumaşları basit bir maddeden dokuyor. Şeksiz, bir fabrikatörü ve meharetli bir makinisti tanıttırır.…
+   → また、たとえば、幾千種ものさまざまな織物を、一つの単純な素材から織り上げる、驚くべき工場があるとしよう。それは疑いなく、一人の工場主と、腕の立つ機械技師とを知らしめる。それと同じように、地球と呼ばれる、幾十万もの頭をもち、その頭の一つひとつ…
 
-== 934 (sonra çevrilecek, ATLA) Hem meselâ, nasılki gayet mükemmel binbir çeşit erzak etrafından celbedip içinde muntazaman istif ve ihzar edilmiş depo ve iaşe anbarı ve dükkân, şeksiz bir fevkalâde iaşe ve erzak mâlikini ve sahibin…
+@@ 934
+Hem meselâ, nasılki gayet mükemmel binbir çeşit erzak etrafından celbedip içinde muntazaman istif ve ihzar edilmiş depo ve iaşe anbarı ve dükkân, şeksiz bir fevkalâde iaşe ve erzak mâlikini ve sahibini ve memurunu bildirir. Öyle de, bir senede yirmidört bin senelik bir dairede muntazaman seyahat eden ve yüzbinler ve ayrı ayrı erzak isteyen taifeleri içine alan ve seyahatıyla mevsimlere uğrayıp, baharı bir büyük vagon gibi, binler ayrı ayrı taamlarla doldurarak, kışta erzakı tükenen bîçare zîhayatlara getiren ve küre-i arz denilen bu Rahmanî iaşe anbarı ve bu sefine-i Sübhaniye ve binbir ⟦P206⟧ çeşit cihazatı ve malları ve konserve paketleri taşıyan bu depo ve dükkân-ı Rabbanî, ne derece o fabrikadan büyük ve mükemmel ise; okuduğunuz veya okuyacağınız fenn-i iaşe mikyasıyla, o kat'iyyette ve o derecede küre-i arz deposunun sahibini, mutasarrıfını, müdebbirini, bildirir, tanıttırır, sevdirir.
+~~ BENZER sozler:00842
+~~ KAYNAK: Hem meselâ, nasılki gayet mükemmel binbir çeşit erzak etrafından celbedip içinde muntazaman istif ve ihzar edilmiş depo ve iaşe anbarı ve dükkân, şeksiz bir fevkalâde, iaşe ve erzak mâlikini ve sahibini ve memurunu bildirir. Öyle de, bir senede yirmidört bin senelik bir dairede muntazaman seyahat eden ve yüzbinler ve ayrı ayrı erzak isteyen ⟦P157⟧ taifeleri içine alan ve seyahatıyla mevsimlere uğrayıp, baharı bir büyük vagon gibi, binler ayrı ayrı taamlarla doldurarak, kışta erzakı tükenen bîçare zîhayatlara getiren ve küre-i arz denilen bu Rahmanî iaşe anbarı ve bir sefine-i Sübhaniye ve binbir çeşit cihazatı ve malları ve konserve paketleri taşıyan bu depo ve dükkân-ı Rabbanî, ne derece o fabrikadan büyük ve mükemmel ise; okuduğunuz ve okuyacağınız fenn-i iaşe mikyasıyla, o kat'iyyette ve o derecede küre-i arz deposunun sahibini, mutasarrıfını, müdebbirini bildirir, tanıttırır, sevdirir.
+~~ ÇEVİRİSİ: また、たとえば、千と一種もの糧食を四方から取り寄せて、その中に整然と積み上げ、備え置いた、きわめて完全な倉庫、糧食庫、店があるとしよう。それは疑いなく、並々ならぬ一人の、糧食の所有者を、持ち主を、そして係の者を告げ知らせる。それと同じように、二万四千年の道のりにあたる軌道を一年のうちに整然と旅し、それぞれに異なる糧食を求める幾十万もの⟦P157⟧種族をその内に収め、その旅によって季節から季節へと立ち寄り、春を一台の大きな貨車のように、幾千ものそれぞれに異なる食べ物で満たして、冬のあいだに糧食の尽きた哀れなる生命あるものたちのもとへと運んで来る、地球と呼ばれるこの慈悲あまねく御方の糧食庫、至聖なる御方のこの船、そして千と一種の装備と品々と缶詰の包みとを運ぶ、主のこの倉庫にして店は、あの工場よりもどれほど大きく、どれほど完全であるか。それと同じ確かさ、同じ度合いをもって、あなたがたの学んでいる、またこれから学ぶ糧食学の尺度によって、地球という倉庫の持ち主であられ、これを自在に司り給う御方、差配し給う御方を告げ、知らしめ、愛さしめるのである。
 
 == 935 (tekrar; ÇEVRİLMEYECEK) Hem nasılki: Dörtyüz bin millet içinde bulunan ve her milletin istediği erzakı ayrı ve istimal ettiği silâhı ayrı ve giydiği elbisesi ayrı ve talimatı ayrı ve t…
+   → また、四十万の民から成り、民ごとに、求める糧食も異なり、用いる武器も異なり、着る服も異なり、教練も異なり、除隊も異なる、そのような一つの軍があるとしよう。奇跡のごとき業をなす一人の司令官が、ただひとりで、それら異なるすべての民の、それぞれに…
 
 == 936 (tekrar; ÇEVRİLMEYECEK) Hem nasılki: Bir hârika şehirde milyonlar elektrik lâmbaları hareket ederek her yeri gezerler, yanmak maddeleri tükenmiyor bir tarzdaki elektrik lâmbaları ve fa…
+   → また、驚くべき一つの都市で、幾百万もの電灯が、動きながら至るところを巡り歩き、しかもその燃料が尽きることがないとしよう。そのような電灯とその発電所とは、疑いなく、明々白々に、電気を司り、動く電灯を造り、発電所を建て、燃やす材料を運んで来る、…
 
-== 937 (sonra çevrilecek, ATLA) Hem meselâ, nasılki bir kitab bulunsa ki: Bir satırında bir kitab ince yazılmış ve herbir kelimesinde ince kalemle bir sure-i Kur'aniye yazılmış, gayet manidar ve bütün mes'eleleri birbirini teyid ede…
+@@ 937
+Hem meselâ, nasılki bir kitab bulunsa ki: Bir satırında bir kitab ince yazılmış ve herbir kelimesinde ince kalemle bir sure-i Kur'aniye yazılmış, gayet manidar ve bütün mes'eleleri birbirini teyid eder ve kâtibini ve müellifini fevkalâde meharetli ve iktidarlı gösteren bir acib mecmua; şeksiz, gündüz gibi, kâtib ve musannifini kemalâtıyla, hünerleriyle bildirir, tanıttırır. Mâşâallah, Bârekâllah cümleleriyle takdir ettirir. Aynen öyle de, bu kâinat kitab-ı kebiri ki, bir tek sahifesi olan zemin yüzünde ve bir tek forması olan baharda, üçyüz bin ayrı ayrı kitablar hükmündeki üçyüz bin nebatî ve hayvanî taifeleri beraber, birbiri içinde, yanlışsız hatasız, karıştırmayarak, şaşırmayarak; mükemmel, muntazam ve bazan ağaç gibi bir kelimede bir kasideyi; ve çekirdek gibi bir noktada bir kitabın tamam bir fihristesini yazan bir kalem işlediğini gözümüzle gördüğümüz bu nihayetsiz manidar ve her kelimesinde çok hikmetler bulunan şu mecmua-i kâinat ve bu mücessem Kur'an-ı Ekber-i Âlem, mezkûr misaldeki kitabdan ne derece büyük ve mükemmel ve manidar ise, o derecede sizin okuduğunuz fenn-i hikmet-ül eşya ve mektebde bilfiil mübaşeret ettiğiniz fenn-i kıraat ve fenn-i kitabet, geniş mikyaslarıyla ve dûrbîn gözleriyle bu kitab-ı kâinatın nakkaşını, kâtibini hadsiz kemalâtıyla tanıttırır. "ALLAHÜ EKBER" cümlesiyle bildirir, "SÜBHANALLAH" takdisiyle tarif eder, "ELHAMDÜLİLLAH" senalarıyla sevdirir.
+~~ BENZER sozler:00845
+~~ KAYNAK: Hem meselâ, nasılki bir kitab bulunsa ki: Bir satırında bir kitab ince yazılmış ve herbir kelimesinde ince kalemle bir sure-i Kur'aniye yazılmış, gayet manidar ve bütün mes'eleleri birbirini teyid eder ve kâtibini ve müellifini fevkalâde meharetli ve iktidarlı gösteren bir acib mecmua; şeksiz, gündüz gibi, kâtib ve musannifini kemalâtıyla, hünerleriyle bildirir, tanıttırır. Mâşâallah, Bârekâllah cümleleriyle takdir ettirir. Aynen öyle de, bu kâinat kitab-ı kebiri ki; bir tek sahifesi olan zemin yüzünde ve bir tek forması olan baharda, üçyüz bin ayrı ayrı kitablar hükmündeki üçyüz bin nebatî ve hayvanî taifeleri beraber, birbiri içinde, yanlışsız hatasız, karıştırmayarak, şaşırmayarak; mükemmel, muntazam ve bazan ağaç gibi bir kelimede bir kasideyi ve çekirdek gibi bir noktada bir kitabın tamam fihristesini yazan bir kalem işlediğini gözümüzle gördüğümüz bu nihayetsiz manidar ve her kelimesinde çok hikmetler bulunan şu mecmua-i kâinat ve bu mücessem Kur'an-ı Ekber-i Âlem, mezkûr misaldeki kitabdan ne derece büyük ve mükemmel ve manidar ise, o derecede sizin okuduğunuz fenn-i hikmet-ül eşya ve mektebde bilfiil mübaşeret ettiğiniz fenn-i kıraat ve fenn-i kitabet, geniş mikyaslarıyla ve dûrbîn gözleriyle bu kitab-ı kâinatın nakkaşını, kâtibini hadsiz kemalâtıyla tanıttırır. "Allahü Ekber" cümlesiyle bildirir, "Sübhanallah" takdisiyle tarif eder, "Elhamdülillah" senalarıyla sevdirir. İşte bu fenlere kıyasen, yüzer fünundan herbir fen, geniş mikyasıyla ve hususî âyinesiyle ve dûrbînli gözüyle ve ibretli nazarlarıyla bu kâinatın Hâlık-ı Zülcelalini esmasıyla bildirir; sıfâtını, kemalâtını tanıttırır.
+~~ ÇEVİRİSİ: また、たとえば、ここに一冊の書物があって、その一行の中に一冊の書物が細やかに書き込まれ、その一語一語の中に、細い筆でクルアーンの一章が書き記されているとしよう。きわめて意味深く、そのすべての論題が互いに裏づけ合い、その書き手と著者とが並外れた技量と力とをもつことを示す、この驚嘆すべき書物の集成は、疑いなく、白日のように明らかに、その書き手にして編み手である者を、そのもろもろの完全性と技芸とともに告げ、知らしめ、「マーシャーアッラー（アッラーの望み給いしことかな）、バーラカッラー（アッラーの祝福あれ）」の言葉をもって賞嘆せしめる。まさにそれと同じように、万有というこの大いなる書物がある。そのただ一つの頁である地表において、そのただ一つの折丁である春において、一筋の筆が、三十万のそれぞれに異なる書物にも等しい三十万の植物と動物の種族を、ともに、互いに重なり合うままに、過ちも誤りもなく、混同することも取り違えることもなく、完全に、整然と書き記し、時には、樹木のごとき一語の中に一篇の頌詩（カスィーダ）を、種子のごとき一点の中に一冊の書物の完全な目録を書き込んでいる。その筆の働くさまを、われらはこの目で見ている。果てしなく意味深く、その一語一語に多くの叡智が宿る、この万有という集成、形をとって現れたこの世界という最大のクルアーンは、上に述べた譬えの書物よりも、どれほど大きく、完全で、意味深いことか。その度合いに応じて、それは、あなたがたの学んでいる、事物の理を究める学と、学校で実際に手がけている読み方の学と書き方の学とによって、それらの広い尺度と、遠くを見はるかす目とをもって、万有というこの書物の彩りの匠、その書き手であられる御方を、その限りない完全性とともに知らしめる。「アッラーフ・アクバル（アッラーは至大なり）」の言葉をもって告げ知らせ、「スブハーナッラー（アッラーに讃えあれ）」の聖化をもって言い表し、「アルハムドゥリッラー（称讃はアッラーに属す）」の賛辞をもって愛さしめるのである。これらの学問から推し量るならば、数百の学問のどれもが、その広い尺度と、それに固有の鏡と、遠くを見はるかす目と、教訓を汲み取る眼差しとをもって、この万有の威厳あふれる創造主を、その御名とともに告げ知らせ、その御属性とその完全性とを知らしめているのである。
 
-== 938 (sonra çevrilecek, ATLA) İşte bu fenlere kıyasen, yüzer fünundan herbir fen, geniş mikyasıyla ve hususî âyinesiyle ve dûrbînli gözüyle ve ibretli nazarıyla bu kâinatın Hâlık-ı Zülcelal'ini esmasıyla bildirir; sıfâtını, kemalâ…
+@@ 938
+İşte bu fenlere kıyasen, yüzer fünundan herbir fen, geniş mikyasıyla ve hususî âyinesiyle ve dûrbînli gözüyle ve ibretli nazarıyla bu kâinatın Hâlık-ı Zülcelal'ini esmasıyla bildirir; sıfâtını, kemalâtını tanıttırır.
+~~ BENZER sozler:00845
+~~ KAYNAK: Hem meselâ, nasılki bir kitab bulunsa ki: Bir satırında bir kitab ince yazılmış ve herbir kelimesinde ince kalemle bir sure-i Kur'aniye yazılmış, gayet manidar ve bütün mes'eleleri birbirini teyid eder ve kâtibini ve müellifini fevkalâde meharetli ve iktidarlı gösteren bir acib mecmua; şeksiz, gündüz gibi, kâtib ve musannifini kemalâtıyla, hünerleriyle bildirir, tanıttırır. Mâşâallah, Bârekâllah cümleleriyle takdir ettirir. Aynen öyle de, bu kâinat kitab-ı kebiri ki; bir tek sahifesi olan zemin yüzünde ve bir tek forması olan baharda, üçyüz bin ayrı ayrı kitablar hükmündeki üçyüz bin nebatî ve hayvanî taifeleri beraber, birbiri içinde, yanlışsız hatasız, karıştırmayarak, şaşırmayarak; mükemmel, muntazam ve bazan ağaç gibi bir kelimede bir kasideyi ve çekirdek gibi bir noktada bir kitabın tamam fihristesini yazan bir kalem işlediğini gözümüzle gördüğümüz bu nihayetsiz manidar ve her kelimesinde çok hikmetler bulunan şu mecmua-i kâinat ve bu mücessem Kur'an-ı Ekber-i Âlem, mezkûr misaldeki kitabdan ne derece büyük ve mükemmel ve manidar ise, o derecede sizin okuduğunuz fenn-i hikmet-ül eşya ve mektebde bilfiil mübaşeret ettiğiniz fenn-i kıraat ve fenn-i kitabet, geniş mikyaslarıyla ve dûrbîn gözleriyle bu kitab-ı kâinatın nakkaşını, kâtibini hadsiz kemalâtıyla tanıttırır. "Allahü Ekber" cümlesiyle bildirir, "Sübhanallah" takdisiyle tarif eder, "Elhamdülillah" senalarıyla sevdirir. İşte bu fenlere kıyasen, yüzer fünundan herbir fen, geniş mikyasıyla ve hususî âyinesiyle ve dûrbînli gözüyle ve ibretli nazarlarıyla bu kâinatın Hâlık-ı Zülcelalini esmasıyla bildirir; sıfâtını, kemalâtını tanıttırır.
+~~ ÇEVİRİSİ: また、たとえば、ここに一冊の書物があって、その一行の中に一冊の書物が細やかに書き込まれ、その一語一語の中に、細い筆でクルアーンの一章が書き記されているとしよう。きわめて意味深く、そのすべての論題が互いに裏づけ合い、その書き手と著者とが並外れた技量と力とをもつことを示す、この驚嘆すべき書物の集成は、疑いなく、白日のように明らかに、その書き手にして編み手である者を、そのもろもろの完全性と技芸とともに告げ、知らしめ、「マーシャーアッラー（アッラーの望み給いしことかな）、バーラカッラー（アッラーの祝福あれ）」の言葉をもって賞嘆せしめる。まさにそれと同じように、万有というこの大いなる書物がある。そのただ一つの頁である地表において、そのただ一つの折丁である春において、一筋の筆が、三十万のそれぞれに異なる書物にも等しい三十万の植物と動物の種族を、ともに、互いに重なり合うままに、過ちも誤りもなく、混同することも取り違えることもなく、完全に、整然と書き記し、時には、樹木のごとき一語の中に一篇の頌詩（カスィーダ）を、種子のごとき一点の中に一冊の書物の完全な目録を書き込んでいる。その筆の働くさまを、われらはこの目で見ている。果てしなく意味深く、その一語一語に多くの叡智が宿る、この万有という集成、形をとって現れたこの世界という最大のクルアーンは、上に述べた譬えの書物よりも、どれほど大きく、完全で、意味深いことか。その度合いに応じて、それは、あなたがたの学んでいる、事物の理を究める学と、学校で実際に手がけている読み方の学と書き方の学とによって、それらの広い尺度と、遠くを見はるかす目とをもって、万有というこの書物の彩りの匠、その書き手であられる御方を、その限りない完全性とともに知らしめる。「アッラーフ・アクバル（アッラーは至大なり）」の言葉をもって告げ知らせ、「スブハーナッラー（アッラーに讃えあれ）」の聖化をもって言い表し、「アルハムドゥリッラー（称讃はアッラーに属す）」の賛辞をもって愛さしめるのである。これらの学問から推し量るならば、数百の学問のどれもが、その広い尺度と、それに固有の鏡と、遠くを見はるかす目と、教訓を汲み取る眼差しとをもって、この万有の威厳あふれる創造主を、その御名とともに告げ知らせ、その御属性とその完全性とを知らしめているのである。
 
 == 939 (tekrar; ÇEVRİLMEYECEK) İşte bu muhteşem ve parlak bir bürhan-ı vahdaniyet olan mezkûr hücceti ders vermek içindir ki; Kur'an-ı Mu'ciz-ül Beyan çok tekrar ile en ziyade رَبُّ السَّمٰوَ…
+   → 私はその学生たちに、さらにこう言った。「唯一性の壮麗にして輝かしき論証である、上に述べたこの明証を教えるためにこそ、奇跡の語りなるクルアーンは、いくたびも繰り返しながら、何にもまして、رَبُّ السَّمٰوَاتِ وَالْاَرْ…
 
 == 940 (tekrar; ÇEVRİLMEYECEK) İnsan binler çeşit elemler ile müteellim ve binler nevi lezzetler ile mütelezziz olacak bir zîhayat makine ve gayet derece acziyle beraber hadsiz maddî, manevî …
+   → 「人間は、幾千ものさまざまな痛みに苦しみ、幾千もの種類の喜びを味わう、生命ある一つの機械である。このうえない無力さとともに、物質的な、また目に見えない限りない敵をもち、果てしない貧しさとともに、外なる、また内なる限りない必要を抱え、絶えず衰…
 
-== 941 (sonra çevrilecek, ATLA) O mektebli gençlere dediğim gibi musibetzede mahpuslara da tekrar ile derim: Onu tanıyan ve itaat eden zindanda dahi olsa bahtiyardır. Onu unutan saraylarda da olsa zindandadır, bedbahttır. Hattâ bir …
+@@ 941
+O mektebli gençlere dediğim gibi musibetzede mahpuslara da tekrar ile derim: Onu tanıyan ve itaat eden zindanda dahi olsa bahtiyardır. Onu unutan saraylarda da olsa zindandadır, bedbahttır. Hattâ bir bahtiyar mazlum i'dam olunurken bedbaht zalimlere demiş: "Ben i'dam olmuyorum. Belki terhis ile saadete gidiyorum. Fakat ben de sizi i'dam-ı ebedî ile mahkûm gördüğümden sizden tam intikamımı alıyorum." Lâ ilahe illallah diyerek sürur ile teslim-i ruh eder.
+~~ BENZER sozler:00848
+~~ KAYNAK: O mektebli gençlere dediğim gibi musibetzede mahpuslara da tekrar ile derim: Onu tanıyan ve itaat eden zindanda dahi olsa bahtiyardır. Onu unutan saraylarda da olsa zindandadır, bedbahttır. Hattâ bir bahtiyar mazlum i'dam olunurken bedbaht zalimlere demiş: "Ben i'dam olmuyorum. Belki terhis ile saadete gidiyorum. Fakat ben de sizi i'dam-ı ebedî ile mahkûm gördüğümden sizden tam intikamımı alıyorum."
+~~ ÇEVİRİSİ: あの学生たちに言ったように、災厄に打たれた囚人たちにもまた、繰り返して言う。かれを知り、かれに従う者は、たとえ牢獄にあっても幸福である。かれを忘れる者は、たとえ宮殿にあっても牢獄のうちにあり、不幸である。それどころか、ある幸福なる虐げられた者は、処刑されるにあたって、不幸なる圧制者たちにこう言ったのである。「私は処刑されるのではない。除隊となって、幸福へと赴くのだ。だが私は、おまえたちが永遠の処刑を宣告されているのを見ているのだから、おまえたちに対する私の復讐は、余すところなく果たされているのだ」と。
 
-== 942 (sonra çevrilecek, ATLA) سُبْحَانَكَ لَا عِلْمَ لَنَٓا اِلَّا مَا عَلَّمْتَنَٓا اِنَّكَ اَنْتَ الْعَل۪يمُ الْحَك۪يمُ …
+@@ 942
+⟦A1: سُبْحَانَكَ لَا عِلْمَ لَنَٓا اِلَّا مَا عَلَّمْتَنَٓا اِنَّكَ اَنْتَ الْعَل۪يمُ الْحَك۪يمُ⟧ [Meali: "Seni her türlü noksandan tenzih ederiz. Senin bize öğrettiğinden başka bilgimiz yoktur. Muhakkak ki Sen, ilmi ve hikmeti herşeyi kuşatan Alîm-i Hakîmsin." Bakara Sûresi, 2:32.]
+~~ BENZER sozler:00068
+~~ KAYNAK: سُبْحَانَكَ لَا عِلْمَ لَنَٓا اِلَّا مَا عَلَّمْتَنَٓا اِنَّكَ اَنْتَ الْعَل۪يمُ الْحَك۪يمُ 
+~~ ÇEVİRİSİ: سُبْحَانَكَ لَا عِلْمَ لَنَٓا اِلَّا مَا عَلَّمْتَنَٓا اِنَّكَ اَنْتَ الْعَل۪يمُ الْحَك۪يمُ［「あなたに讃えあれ。あなたがわれらに教え給うたもののほか、われらに知識はない。まことにあなたこそは、全知なる御方、英明なる御方であられる」（雌牛章2:32）］
 
 == 944 (tekrar; ÇEVRİLMEYECEK) Yedinci Mes'ele
+   → 第七の問題：
 
 @@ 945
 (Denizli Hapsinde bir Cuma gününün meyvesidir.)
@@ -272,6 +337,9 @@ Eğer istikamet dairesinde gitse, gençlik gayet şirin ve güzel bir nimet-i İ
 
 @@ 947
 ⟦A1: وَمَا اَمْرُ السَّاعَةِ اِلَّا كَلَمْحِ الْبَصَرِ اَوْ هُوَ اَقْرَبُ ٭ مَا خَلْقُكُمْ وَلَا بَعْثُكُمْ اِلَّا كَنَفْسٍ وَاحِدَةٍ ٭ فَانْظُرْ اِلٰٓى اٰثَارِ رَحْمَتِ اللّٰهِ كَيْفَ يُحْيِى الْاَرْضَ بَعْدَ مَوْتِهَا اِنَّ ذٰلِكَ لَمُحْيِى الْمَوْتٰى وَهُوَ عَلٰى كُلِّ شَيْءٍ قَد۪يرٌ⟧ [Meali: "Kıyâmetin gerçekleşmesi ise göz açıp kapayıncaya kadar, yahut ondan da yakındır." Nahl Sûresi, 16:77. "Sizin yaratılmanız da, diriltilmeniz de, tek bir kişinin yaratılıp diriltilmesi gibidir." Lokman Sûresi, 31:28. "Şimdi bak Allahın rahmet eserlerine: Yeryüzünü ölümünün ardından nasıl diriltiyor. Bunu yapan, elbette ölüleri de öylece diriltecektir; O herşeye hakkıyla kàdirdir." Rum sûresi, 30:50.]
+~~ BENZER sozler:00248
+~~ KAYNAK: فَانْظُرْ اِلٰٓى اٰثَارِ رَحْمَتِ اللّٰهِ كَيْفَ يُحْيِى الْاَرْضَ بَعْدَ مَوْتِهَا اِنَّ ذٰلِكَ لَمُحْيِى الْمَوْتٰى وَهُوَ عَلٰى كُلِّ شَيْءٍ قَد۪يرٌ 
+~~ ÇEVİRİSİ: فَانْظُرْ اِلٰٓى اٰثَارِ رَحْمَتِ اللّٰهِ كَيْفَ يُحْيِى الْاَرْضَ بَعْدَ مَوْتِهَا اِنَّ ذٰلِكَ لَمُحْيِى الْمَوْتٰى وَهُوَ عَلٰى كُلِّ شَيْءٍ قَد۪يرٌ［「さあ、アッラーの慈悲の跡を見よ。かれが大地を、その死の後にいかに生き返らせ給うかを。まことにその御方こそ、死者たちを生き返らせ給う御方であり、かれはあらゆることに全能であられる」（ローマ人章30:50）］
 
 @@ 948
 Bir zaman Kastamonu'da "Hâlıkımızı bize tanıttır" diyen lise talebelerine sâbık Altıncı Mes'ele'de mekteb fünununun dilleriyle verdiğim dersi, Denizli Hapishanesinde benimle temas edebilen mahpuslar okudular. Tam bir kanaat-ı imaniye aldıklarından âhirete bir iştiyak hissedip, "Bize âhiretimizi de tam bildir. Tâ ki nefsimiz ve zamanın şeytanları bizi yoldan çıkarmasın, daha böyle hapislere sokmasın." dediler. Ve Denizli Hapsindeki Risale-i Nur şakirdlerinin ve sâbıkan Altıncı Mes'ele'yi okuyanların arzuları ile âhiret rüknünün dahi bir hülâsasının beyanı lâzım geldi. Ben de Risale-i Nur'dan bir kısacık hülâsa ile derim:

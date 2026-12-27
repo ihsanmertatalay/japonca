@@ -1,0 +1,603 @@
+# PARÇA isarat_014 — İşârâtü'l-İ'caz (sayfa 185–200)
+
+## Terimler (bu parçada geçenler; bağlayıcı)
+cenab i hak → 至高なるアッラー  ※Cenab-ı Hak(k)
+sani → 造り主  ※Sâni' (masnu' = 御作品, san'at = 匠の技・御業)
+halik → 創造主
+allam ul guyub → 不可視なるものをことごとく知り給う御方
+kerim → 寛大なる御方  ※Kur'an-ı Kerim'de 尊き
+ferd → 無二なる御方（ファルド）  ※İsm-i Ferd
+suunat → 御働きの本然（シュウーナート）  ※şuunat-ı İlahiye
+sifat i seba → 七つの御属性
+sifat → 属性  ※Allah için 御属性
+tecelli → 顕現
+kemal → 完全性  ※kemal-i intizam: 完全なる秩序; kemalât: 諸々の完成・完全性
+azamet → 偉大さ
+kudret → 御力  ※insan/mahluk için 力
+hikmet → 叡智  ※felsefe/tabiî ilim manasında 哲学・学問; "hikmet-i beşeriye" 人間の哲学
+ihsan → 恵与  ※tasavvuf bağlamında 善美（イフサーン）
+rahmet → 慈悲
+merhamet → 憐れみ
+kader → 定命（カダル）
+kaza → 定めの執行（カダー）  ※"kaza ve kader" 定めの執行と定命; yargı/kazâ-i maaş gibi başka manaya dikkat
+ars → 玉座（アルシュ）
+kuran i kerim → 尊きクルアーン
+i caz → 奇跡性（イウジャーズ）  ※i'caz 模倣を許さぬ奇跡性; îcaz (kısalık) ise 簡潔さ
+ayet → 御言葉（アーヤ）  ※Kur'an âyeti; kevnî delil manasında 徴; sayı verirken 節
+sure → 章  ※sure adı §7
+tefsir → 解釈（タフスィール）  ※eser için 注釈書
+hadis → ハディース
+seriat → シャリーア（聖法）
+mezheb → 法学派
+vacib → 必須（ワージブ）  ※kelâm/felsefede 必然（的存在）
+tesbih → 讃美（タスビーフ）  ※alet ise 数珠
+takdis → 聖化・聖なりと称えること
+zikir → 唱念（ズィクル）  ※"söz etme" manasında 言及
+fikir → 思索・考え
+tefekkur → 省察（タファックル）
+ibadet → 崇拝行為（イバーダ）
+iman → 信仰（イーマーン）  ※parantez yalnız ilk geçişte
+hakikat → 真理  ※bir şeyin iç yüzü manasında 真実相・実相
+tevhid → 唯一性の信仰（タウヒード）
+hasir → 復活（ハシュル）  ※haşr-i cismanî 肉体の復活, haşr-i a'zam 最大の復活
+kiyamet → 終末（キヤーマ）  ※kıyamet günü 復活の日
+saadet i ebediye → 永遠の幸福
+melaike → 天使
+ruhani → 霊的存在  ※ruhaniyat 霊的存在たち; sıfat ise 霊的な
+cin → ジン
+alem i gayb → 不可視界
+alem i sehadet → 可視界
+gayb → 不可視（ガイブ）  ※gaybî 不可視界よりの
+dunya → 現世  ※yerküre/âlem manasında 世界
+beka → 永続
+ezeli → 無始の
+ebedi → 永遠の
+imkan → 可能性（イムカーン）  ※kelâm; mümkinat 可能的存在
+mevcudat → 存在物
+mahlukat → 被造物
+kainat → 万有  ※bağlama göre 宇宙
+alem → 世界
+nizam → 秩序
+intizam → 整然たる秩序
+esbab → 諸原因  ※sebeb 原因
+maddiyyun → 唯物論者
+tesaduf → 偶然
+muhal → 不可能  ※farz-ı muhal: 不可能を仮定するならば
+temsil → 譬え
+hads i kati → 直観（ハドス）
+akil → 理性
+mahiyet → 本質
+istidad → 素質
+fitrat → 天性（フィトラ）  ※yaratılış manasında 創造
+kuvve i gazabiye → 怒りの力
+izzet → 尊厳
+nev i beser → 人類
+halife i arz → 代理者（ハリーファ）  ※siyasî: カリフ
+veli → 聖者（ワリー）  ※evliya 聖者たち
+keramet → 聖者の奇瑞（カラーマ）
+mursid → 導師（ムルシド）
+sua → 光線  ※Yedinci Şua: 第七の光線
+hakki → ハック
+imam i ali → アリー  ※İmam-ı Ali: イマーム・アリー
+buhari → ブハーリー
+tirmizi → ティルミズィー
+omer → ウマル  ※sahabe; Türk şahıs オメル
+adem → アーダム  ※aleyhisselâm; "adem" (yokluk) ise 無
+sam → ダマスカス
+semavat → 諸天
+nebatat → 植物
+zihayat → 生命あるもの
+manzume i semsiye → 太陽系
+kehkesan → 銀河
+esir maddesi → エーテル  ※savaş bağlamında 捕虜
+seyyarat → 惑星
+hakim → 英明なる御方（ハキーム）  ※Hakîm (hikmet sahibi); Hâkim (hükmeden) ise 統治者・裁定者; mahkeme hâkimi 裁判官; felsefeci "hakîm/hükema" 哲人
+kadir → 全能なる御方  ※Kadîr; Leyle-i Kadir ayrıdır
+latif → 精妙なる御方  ※Allah'ın ismi Latîf; sıfat ise 麗しい・精妙な
+vehim → 妄想・思い過ごし
+vesvese → 囁き（ワスワサ）・疑念
+hilkat → 創造
+icad → 存在を与えること
+hak → 真理・権利・正当  ※bağlama göre; ihkak-ı hak 権利の実現
+adem i → 〜の無・〜しないこと  ※adem-i kabul 受け入れないこと, kabul-ü adem 無を肯定すること
+vucud → 存在  ※beden manasında 身体
+zevk → 内なる味わい（ザウク）  ※manevî
+musned → 『ムスナド』
+mazhar → 顕れの場
+ziya → 光輝  ※nur'dan ayrı
+kesret → 多
+meslek → 道筋  ※velayet mesleği
+tevatur → 多数一致伝承（タワートゥル）
+ismet → 無謬性（イスマ）
+ille i gaiye → 究極の目的
+dustur → 規範
+tevfik → 御助け（タウフィーク）
+insa → 築き上げること（インシャー）
+mulk → 外的王国（ムルク）  ※melekût mukabili
+allam → ことごとく知り給う御方（アッラーム）
+tanzim → 秩序づけ  ※fiil-i tanzim
+mertebe → 位階  ※Lem'a-i Arabiye
+kull → 全体（クッル）
+kulli → 普遍なるもの（クッリー）
+cuzi → 個別なるもの（ジュズイー）
+madde i esiriye → エーテルの物質
+burc → 宮（ブルジュ）  ※ism-i İlahînin burcu
+sema → 旋舞（サマーウ）  ※Mevlevî
+feyz → 霊的な恵み（ファイズ）
+icma → 合意（イジュマー）
+zeyd → ザイド  ※R.A.
+mevcud → 存在し給う御方（マウジュード）  ※isim
+sariye → サーリヤ
+kelime → 句（第一の句…第十一の句）  ※Yirminci Mektub'un onbir kelimesi
+musahedat → 霊的な目睹（ムシャーハダ）  ※velayet
+
+## Önceki bağlam (çevrilmeyecek)
+Hülâsa:
+İnsan mümtaz ve müstesnadır; hayvanlar gibi değildir. Onun için insan وَ اِلَيْهِ تُرْجَعُونَ [Meali: "Hepiniz Ona döndürüleceksiniz." Bakara Sûresi, 2:245.] cevherine bir sadef olmuştur.
+Bu âyetteki cümlelerin nüktelerine geçiyoruz:
+
+## BİRİMLER
+
+@@ 1451
+Ey arkadaş! Birinci cümlede ⟦A1: جَم۪يعًا⟧ [Meali: Tamamı, hepsi.] , ikinci cümlede ⟦A2: ثُمَّ⟧ [Meali: Sonra.] , üçüncü cümlede ⟦A3: سَبْعَ⟧ [Meali: Yedi.] kelimeleri için bir tahkikat lâzımdır. O tahkikatı, altı noktada izah edeceğiz:
+
+== 1452 (tekrar; ÇEVRİLMEYECEK) Birinci Nokta:
+   → 第一の論点
+
+@@ 1453
+Aşağıda beyan edildiği gibi, hayatın öyle bir hâsiyeti vardır ki, hayat cüz'ü küll, cüz'îyi küllî, ferdi nev', mukayyedi mutlak, bir şahsı bir âlem gibi kılar. Binaenaleyh tek bir insan, "Dünya benim evimdir. Dünyadaki enva' benim kavmimdir ve benim aşiretimdir ve bütün eşya ile muarefem ve münasebetim vardır." diyebilir.
+
+== 1454 (tekrar; ÇEVRİLMEYECEK) İkinci Nokta:
+   → 第二の論点
+
+@@ 1455
+Bilirsin ki; âlemde sabit bir nizam vardır, muhkem bir irtibat vardır ve daimî düsturlar, esaslı kanunlar vardır. Bu itibarla âlem, bir saat veya muntazam bir makine gibidir. Herbir çarkın, herbir vidanın, herbir çivinin; makinenin nizam ve intizamında bir hissesi ve makinenin netice ve faidelerinde bir tesiri olduğu gibi, ehl-i hayat için ve bilhâssa beşer için de bir faidesi var.
+
+== 1456 (tekrar; ÇEVRİLMEYECEK) Üçüncü Nokta:
+   → 第三の論点：
+
+@@ 1457
+Aşağıda işiteceğin gibi, istifadede müzahamet ve münakaşa yoktur. Nasılki Zeyd diyebilir ki: "Şems benim lâmbamdır, dünya benim evimdir." Ömer de öyle diyebilir ve aralarında münakaşa da olmaz. Evet Zeyd meselâ dünyada tek farzedilirse, istifadesi nasılsa, bütün insanlar içinde iken istifadesi yine öyledir, ne fazla olur ne noksan. Yalnız gareyne ait olan kısım müstesnadır. Zira yiyecek, içecek vesaire şeylerde münakaşa olur.
+
+== 1458 (tekrar; ÇEVRİLMEYECEK) Dördüncü Nokta:
+   → 第四の論点
+
+@@ 1459
+Âlem için tek bir yüz, bir cihet değil, pek çok umumî ve muhtelif vecihler vardır. Ve faideleri temin eden, kesretle umumî ve mütedâhil yani birbiri içinde cihetler vardır. Ve istifade yollarının da envaen türlü türlü tarîkleri vardır. Meselâ senin güzel bir bahçen vardır. O bahçe, bir cihetten senin istifadene tahsis edildiği gibi, diğer bir cihetten de halkı faidelendirir. Meselâ o bahçenin hüsnüne, güzelliğine her bakan bir zevk alır, bir inşirah peyda eder; bunda bir mâni' yoktur. Kezalik insanın beş zahirî, beş bâtınî olmak üzere on tane hâssesi ve duygusu vardır. İnsan bu duygularıyla ve keza cismiyle, ruhuyla, kalbiyle dünyanın herbir cüz'ünden istifade edebilir; mâni' yoktur.
+
+== 1460 (tekrar; ÇEVRİLMEYECEK) Beşinci Nokta:
+   → 第五の論点：
+
+@@ 1461
+Bu âyetle diğer bazı âyetlerden anlaşılıyor ki; bu büyük dünya, insan için yaratılmıştır. Ve yaratılışında, insanın istifadesi ille-i gaiye olarak nazara alınmıştır. Halbuki Arz'dan pek büyük olan Zühal'in, meselâ beşeri faidelendiren, yalnız zîneti ve zaîf bir ziyasıdır. Bu cüz'î faide için ne suretle beşer ona ille-i gaiye olur?
+
+@@ 1462
+Elcevab: Bir faideyi takib eden adam, bütün fikrini, hayalini o faideye hasreder ve ondan maada birşeye bakmaz ve herşeye kendi hesabına bakar, kimseyi nazara almaz, hattâ kendisini ille-i gaiye zanneder. Binaenaleyh bu gibi adama karşı makam-ı imtinanda söylenilen o gibi ⟦P187⟧ kelâmlarda mübalağa yoktur. Evet binlerce hikmetler için yaratılan Zühal'in herbir hikmetinde binlerce cihetler ve herbir cihetinde binlerce istifade edenler bulunduğu halde, "Hilkatinde o adamın istifadesi, ille-i gaiyeden bir cüz' olarak düşünülmüştür" denilirse ne manii var? Çünki ille-i gaiye, daima basit birşeyden ibaret değildir.
+
+== 1463 (tekrar; ÇEVRİLMEYECEK) Altıncı Nokta:
+   → 第六の論点：
+
+@@ 1464
+İmam-ı Ali'nin ⟦A1: وَ تَزْعُمُ اَنَّكَ جِرْمٌ صَغ۪يرٌ ٭ وَ ف۪يكَ انْطَوَى الْعَالَمُ الْاَكْبَرُ⟧ [Meali: Sen kendinin küçük bir varlık olduğunu zannedersin. Halbuki senin içinde büyük âlem dürülmüştür.] emrettiği gibi, insan küçük bir cisim ise de, büyük âlemi içine alacak kadar büyüktür. Öyle ise cüz'î istifadesi küllî olur, öyle ise abesiyet yoktur.
+
+== 1465 (tekrar; ÇEVRİLMEYECEK) İkinci Mes'ele:
+   → 第二の問題
+
+@@ 1466
+⟦A1: ثُمَّ⟧ [Meali: Sonra.] hakkındadır.
+
+@@ 1467
+Ey arkadaş! Bu âyet, Arz'ın semadan evvel yaratılmış olduğuna delalet eder ve ⟦A1: وَ الْاَرْضَ بَعْدَ ذٰلِكَ دَحٰيهَا⟧ [Meali: "Sonra da yeri yayıp (düzenleyip) döşedi." Nâziât Sûresi, 79:30.] âyeti de semavatın Arz'dan evvel halkedildiğine dâlldir. Ve ⟦A2: كَانَتَا رَتْقًا فَفَتَقْنَاهُمَا⟧ [Meali: "(Gök ile yer) bitişik iken, Biz onları birbirinden koparıp ayırdık." Enbiyâ Sûresi, 21:30.] âyeti ise ikisinin bir maddeden beraber halkedilmiş ve sonra birbirinden ayırdedilmiş olduklarını gösteriyor. Şeriatın nakliyatına nazaran, Cenab-ı Hak bir cevhereyi, bir maddeyi yaratmıştır. Sonra o maddeye tecelli etmekle bir kısmını buhar, bir kısmını da mayi kılmıştır; sonra mayi kısmı da, tecellisiyle tekâsüf edip "zebed" köpük kesilmiştir; sonra Arz veya yedi küre-i arziyeyi o köpükten halketmiştir. Bu itibarla herbir arz için hava-i nesimîden bir sema hasıl olmuştur. Sonra o madde-i buhariyeyi bastetmekle yedi kat semavatı tesviye edip yıldızları içine zer'etmiştir ve o yıldızlar tohumuna müştemil olan semavat in'ikad etmiş, vücuda gelmiştir.
+
+@@ 1468
+Hikmet-i cedidenin nazariyatı ise şu merkezdedir ki: Görmekte olduğumuz manzume-i şemsiye ile tabir edilen güneşle ona bağlı yıldızlar cemaatı, basit bir cevhere imiş; sonra bir nevi' buhara inkılab etmiştir; sonra o buhardan, mayi-i nârî hasıl olmuştur; sonra o mayi-i nârî bürudet ile tasallüb etmiş yani katılaşmış, sonra şiddet-i hareketiyle bazı büyük parçaları fırlatmıştır. O parçalar tekâsüf ederek seyyarat olmuşlardır; şu Arz da onlardan biridir. Bu izahata tevfikan, ⟦P188⟧ şu iki meslek arasında mutabakat hasıl olabilir. Şöyle ki:
+
+@@ 1469
+"İkisi de birbirine bitişikti, sonra ayrı ettik" manasında olan ⟦A1: كَانَتَا رَتْقًا فَفَتَقْنَاهُمَا⟧ [Meali: "(Gök ile yer) bitişik iken, Biz onları birbirinden koparıp ayırdık." Enbiyâ Sûresi, 21:30.] nın ifadesine nazaran, manzume-i şemsiye ile Arz, dest-i kudretin madde-i esîriyeden yoğurmuş olduğu bir hamur şeklinde imiş. Madde-i esîriye, mevcudata nazaran akıcı bir su gibi mevcudatın aralarına nüfuz etmiş bir maddedir.
+
+@@ 1470
+⟦A1: وَ كَانَ عَرْشُهُ عَلَى الْمَٓاءِ⟧ [Meali: "Arşı su üzerindeyken..." Hûd Sûresi, 11:7.] âyeti, şu madde-i esîriyeye işarettir ki, Cenab-ı Hakk'ın Arş'ı, su hükmünde olan şu esîr maddesi üzerinde imiş. Esîr maddesi yaratıldıktan sonra, Sâni'in ilk icadlarının tecellisine merkez olmuştur. Yani esîri halkettikten sonra, cevahir-i ferd'e kalbetmiştir. Sonra bir kısmını kesif kılmıştır ve bu kesif kısımdan, meskûn olmak üzere yedi küre yaratmıştır. Arz, bunlardandır. İşte Arz'ın -hepsinden evvel tekâsüf ve tasallüb etmekle acele kabuk bağlayarak uzun zamanlardan beri menşe-i hayat olması itibariyle- hilkat-i teşekkülü semavattan evveldir. Fakat Arz'ın bastedilmesiyle nev'-i beşerin taayyüşüne elverişli bir vaziyete geldiği, semavatın tesviye ve tanziminden sonra olduğu cihetle, hilkati semavattan sonra başlarsa da bidayette, mebde'de ikisi beraber imişler. Binaenalâhâzâ o üç âyetin aralarında bulunan zahirî muhalefet, bu üç cihetle mutabakata inkılab eder.
+
+@@ 1471
+İkinci bir cevab:
+
+@@ 1472
+Ey arkadaş! Kur'an-ı Kerim tarih, coğrafya muallimi değildir. Ancak âlemin nizam ve intizamından bahisle, Sâni'in marifet ve azametini cumhur-u nâsa ders veren mürşid bir kitabdır. Binaenaleyh bunda iki makam vardır:
+
+@@ 1473
+Birinci Makam: Nimetleri, ihsanları, merhametleri göstermekle delail-i zahiriyeyi beyan etmekten ibarettir. Bu itibarla Arz, semavattan evveldir.
+
+@@ 1474
+İkinci Makam: Azamet, izzet, kudret delillerini gösterir bir makamdır. Bu cihetle semavat, Arz'dan evveldir.
+
+@@ 1475
+⟦A1: ثُمَّ⟧ [Meali: Sonra.] mâba'dinin mâkablinden bir zaman sonra vücuda geldiğine delalet eder ki, buna "terahi" denilir. Demek burada Arz ile semavat arasında bir uzaklık vardır. Bu uzaklık, Arz'ın semavattan evvel halkedildiğine göre zâtîdir. Aksi halde rütebî ve tefekkürîdir. Yani semavatın hilkati birinci ise de, tefekkürce rütbesi ikincidir; Arz'ın hilkati ikinci ise de, tefekkürü birincidir. Yani evvelâ Arz'ın tefekkürü, sonra semavatın ⟦P189⟧ tefekkürü lâzımdır. Buna göre ⟦A2: ثُمَّ⟧ [Meali: Sonra.] ile ⟦A3: اِسْتَوٰى⟧ [Meali: Belli bir nizam ve intizamla düzenledi.] arasında ⟦A4: اِعْلَمُٓوا وَ تَفَكَّرُوا⟧ [Meali: Bilin ve tefekkür edin.] mukadderdir. Takdir-i kelâm:
+
+@@ 1476
+⟦A1: ثُمَّ اِعْلَمُوا وَ تَفَكَّرُوا اَنَّهُ اسْتَوٰى⟧ [Meali: Sonra, bilin ve tefekkür edin ki, hiç şüphesiz O yönelmiştir (iradesini yöneltmiştir.)...] ilââhirdir.
+
+== 1477 (tekrar; ÇEVRİLMEYECEK) Üçüncü Mes'ele:
+   → 第三の問題
+
+@@ 1478
+⟦A1: سَبْعَ⟧ [Meali: Yedi.] kelimesi hakkındadır.
+
+@@ 1479
+Ey arkadaş! Semavatın dokuz tabakadan ibaret olduğu, eski hikmetin hurafelerinden biridir. Onların o hurafevari fikirleri, efkâr-ı âmmeyi istila etmişti. Hattâ bazı müfessirler, bazı âyetlerin zahirini onların mezheblerine meylettirmişlerdir. Hikmet-i cedide ise, feza denilen şu boşlukta yalnız yıldızların muallak bir vaziyette durmakta olduklarına kaildir. Bunların mezhebinden, semavatın inkârı çıkıyor. Ve bu iki hikmetin birisi ifrata varmışsa da ötekisi tefritte kalmıştır. Şeriat ise, Cenab-ı Hakk'ın yedi tabakadan ibaret semavatı halketmiş olduğuna hâkimdir ve yıldızların da balık gibi o semalar denizlerinde yüzmekte olduklarına kaildir. Hadîs ise, semanın ⟦A1: مَوْجٌ مَكْفُوفٌ⟧ [Meali: "Sema, dalgaları karar kılmış bir denizdir." Tirmizî, Tefsîru Sûre 57:1; Müsned, 2:370.] den ibaret bulunduğunu emrediyor. Şu hak olan mezhebin, altı mukaddeme ile tahkikatını yapacağız.
+
+@@ 1480
+Birinci Mukaddeme:
+
+@@ 1481
+Şu geniş boşluğun esîr ile dolu olduğu, fennen ve hikmeten sabittir.
+
+@@ 1482
+İkinci Mukaddeme:
+
+@@ 1483
+Ecram-ı ulviyenin kanunlarını rabteden ve ziya ve hararetin emsalini neşr ve nakleden fezayı doldurmuş bir madde mevcuddur.
+
+@@ 1484
+Üçüncü Mukaddeme:
+
+@@ 1485
+Madde-i esîriyenin yine esîr olarak kalmak şartıyla, sair maddeler gibi muhtelif teşekkülâtı ve ayrı ayrı nevi'leri vardır. Buhar ile su ve buzun teşekkülâtları gibi.
+
+@@ 1486
+Dördüncü Mukaddeme:
+
+@@ 1487
+Ecram-ı ulviyeye dikkat edilirse, tabakaları arasında muhalefet görünür. Evet yeni teşekküle ve in'ikada başlamış milyarlarca yıldızlardan ibaret Kehkeşan ile anılan tabaka-i esîriye, sabit yıldızların tabakasına muhaliftir. Bu da manzume-i şemsiyenin tabakasına ve hâkeza yedi tabakaya kadar birbirine muhalif tabakalar vardır.
+
+@@ 1488
+Beşinci Mukaddeme:
+
+@@ 1489
+Araştırmalar neticesinde sabit olmuştur ki: Bir maddede teşkil, tanzim, tesviyeler vaki' olursa, birbirine muhalif ⟦P190⟧ tabakalar husule gelir. Bir madenden kül, kömür, elmas meydana gelir; ateşten alev, duman husule gelir. Müvellidülma ile müvellidülhumuzanın imtizacından su, buz, buhar tevellüd eder.
+
+@@ 1490
+Altıncı Mukaddeme:
+
+@@ 1491
+Şu müteaddid emarelerden anlaşıldı ki; semavat müteaddiddir, şeriat sahibi de yedidir demiştir, öyle ise yedidir. Maahâza yedi, yetmiş, yediyüz sayıları Arab üslûblarında kesret için kullanılır.
+
+@@ 1492
+Arkadaş! Pek geniş bulunan Kur'an-ı Kerim'in hitablarına, manalarına, işaretlerine dikkat edilmekle bir âmiden tut bir veliye kadar bütün tabakat-ı nâsa ve umum efkâr-ı âmmeye olan müraatları, okşamaları fevkalâde hayrete, taaccübe mûcibdir. Meselâ:
+
+@@ 1493
+⟦A1: سَبْعَ سَمٰوَاتٍ⟧ [Meali: Yedi gök.] kelimesinden bazı insanlar hava-i nesîmiyenin tabakalarını fehmetmiştir. Öbür bazı da, Arz'ımız ile arkadaşları olan hayatdar küreleri ihata eden nesîmî küreleri fehmetmiştir. Bir kısım da, seyyarat-ı seb'ayı fehmetmiştir. Bir kısmı da, manzume-i şemsiye içinde esîrin yedi tabakasını fehmetmiştir. Bir kısım da, şu bildiğimiz manzume-i şemsiye ile beraber altı tane daha manzume-i şemsiyeyi fehmetmiştir. Bir kısım da, esîrin teşekkülâtı yedi tabakaya inkısam ettiğini fehmetmiştir.
+
+== 1494 (tekrar; ÇEVRİLMEYECEK) Hülâsa:
+
+@@ 1495
+Herbir kısım insanlar, istidadlarına göre feyz-i Kur'andan hisselerini almışlardır. Evet Kur'an-ı Kerim bütün şu mefhumlara şamildir diyebiliriz.
+
+== 1496 (tekrar; ÇEVRİLMEYECEK) Birinci Cümle:
+
+@@ 1497
+⟦A1: هُوَ الَّذ۪ى خَلَقَ لَكُمْ مَا فِى الْاَرْضِ جَم۪يعً⟧
+~~ BENZER sozler:02601
+~~ KAYNAK: هُوَ الَّذ۪ى خَلَقَ لَكُمْ مَا فِى الْاَرْضِ جَم۪يعًا ثُمَّ اسْتَوٰٓى اِلَى السَّمَٓاءِ فَسَوّٰيهُنَّ سَبْعَ سَمٰوَاتٍ وَهُوَ بِكُلِّ شَيْءٍ عَل۪يمٌ 
+~~ ÇEVİRİSİ: هُوَ الَّذ۪ى خَلَقَ لَكُمْ مَا فِى الْاَرْضِ جَم۪يعًا ثُمَّ اسْتَوٰٓى اِلَى السَّمَٓاءِ فَسَوّٰيهُنَّ سَبْعَ سَمٰوَاتٍ وَهُوَ بِكُلِّ شَيْءٍ عَل۪يمٌ［「かれこそは、地にあるすべてのものをあなたがたのために創造し、次いで（その御意を）天に向けられ、それらを七つの天に整え給うた御方。かれは万事を全知し給う」（雌牛章2:29）］
+
+@@ 1498
+: Bu cümlenin beş vecihle mâkabliyle irtibatı vardır:
+
+== 1499 (tekrar; ÇEVRİLMEYECEK) Birinci Vecih:
+   → 第一の側面
+
+@@ 1500
+Evvelki âyet, vücud ve hayat nimetlerine işarettir. Bu âyet, beka ve bekanın esbab ve levazımatına işarettir.
+
+== 1501 (tekrar; ÇEVRİLMEYECEK) İkinci Vecih:
+   → 第二の側面
+
+@@ 1502
+Kur'an-ı Kerim vakta ki evvelki âyetle beşer için mertebelerin en yükseği olan rücuu isbat etti, sâmiin zihnine şöyle bir sual geldi: Şu zelil insanların bu yüksek mertebeye liyakatları nereden gelmiştir? Kur'an-ı Kerim bu cümle ile o suali şöylece cevablandırmıştır: Bütün dünya dest-i itaat ve teshirine verilen insanın, elbette Hâlıkının yanında büyük bir mevkii vardır.
+
+== 1503 (tekrar; ÇEVRİLMEYECEK) Üçüncü Vecih:
+   → 第三の側面
+
+@@ 1504
+Evvelki âyet beşer için haşir ve kıyametin vücuduna işaret etmesi, sâmi'ce güya "Beşerin ne kıymeti vardır ki onun saadeti için kıyamet kopacak?" diye vârid olan sual, bu âyetle: "Arz ⟦P191⟧ bütün müştemilâtıyla istifadesi için yaratılan ve bütün enva' itaat ve emrine verilen insan, netice-i hilkattir. Elbette ve elbette onun saadeti için kıyamet kopacaktır." diye cevablandırılmıştır.
+
+== 1505 (tekrar; ÇEVRİLMEYECEK) Dördüncü Vecih:
+   → 第四の側面
+
+@@ 1506
+Evvelki âyet, kıyamette esbab ve vesaitin ortadan kalkmasıyla, insanın mercii yalnız Cenab-ı Hakk'a münhasır kalacağına işaret etmiştir. Bu âyet ise, dünyada da insanın merci-i hakikîsi Cenab-ı Hakk'a münhasır olduğunu söylüyor. Zira esbab ve vesaitin arkasında, kudretin şuaı görünür; tesir onundur, esbab ise perdedir.
+
+== 1507 (tekrar; ÇEVRİLMEYECEK) Beşinci Vecih:
+   → 第五の側面
+
+@@ 1508
+Evvelki âyet, saadet-i ebediyeye işarettir. Bu âyet de, saadet-i ebediyenin insana verilmesini iktiza eden ve sebeb olan Cenab-ı Hak'tan sebkat etmiş fazl u in'ama işarettir ki; kendisine Arz'ın müştemilâtı ihsan edilmiş insanın elbette saadet-i ebediyeye liyakatı vardır.
+
+@@ 1509
+⟦A1: ثُمَّ اسْتَوٰٓى اِلَى السَّمَٓاءِ⟧ [Meali: Sonra gökyüzünü belli bir nizam ile düzenledi.]
+
+@@ 1510
+: Bunun mâkabliyle cihet-i irtibatı dörttür:
+
+== 1511 (tekrar; ÇEVRİLMEYECEK) Birinci Cihet:
+   → 第一の側面：
+
+@@ 1512
+Arz ve sema tev'em yani ikizdirler, birbirinden ayrılmazlar; zikirde, fikirde daima beraber dolaşıyorlar. Bu cümleden evvelki cümlede Arz zikredildiği gibi, bu cümlede de sema zikredilmiştir.
+
+== 1513 (tekrar; ÇEVRİLMEYECEK) İkinci Cihet:
+   → 第二の側面：
+
+@@ 1514
+Beşerin Arz'dan istifadesini ikmal ve itmam eden, ancak semavatın tanzimidir.
+
+== 1515 (tekrar; ÇEVRİLMEYECEK) Üçüncü Cihet:
+
+@@ 1516
+Evvelki âyet, ihsan ve fazl delillerine işaret etmiştir. Bu âyet de, kudret ve azamete işaret ediyor.
+
+@@ 1517
+Dördüncü Cihet:
+
+@@ 1518
+Bu cümle, beşerin istifadesi yalnız Arz'a münhasır olmadığına, sema dahi onun istifadesine teshir edildiğine işarettir.
+
+@@ 1519
+⟦A1: فَسَوّٰيهُنَّ سَبْعَ سَمٰوَاتٍ⟧ [Meali: "Gökleri yedi kat olarak tanzim etti." Bakara Sûresi, 2:29.]
+
+@@ 1520
+: Bu cümlenin mâkabliyle irtibatı, üç çeşittir:
+
+@@ 1521
+1- ⟦A1: كُنْ⟧ [Meali: Ol.] ile ⟦A2: فَيَكُونُ⟧ [Meali: Hemen oluverir.] arasındaki irtibat gibidir. Nasılki memurun husulü ⟦A3: كُنْ⟧ [Meali: Ol.] emrine bağlıdır; semavatın tesviyesi de ⟦A4: اِسْتَوٰى⟧ [Meali: Belli bir nizam ve intizamla düzenledi.] ya bağlıdır.
+
+@@ 1522
+2- Kudretin taallukuyla iradenin taalluku arasındaki irtibat gibidir. Yani "istiva" iradenin taallukuna, "tesviye" de kudretin taallukuna benzer bir irtibattır.
+
+@@ 1523
+3- Netice ile mukaddeme arasında bulunan irtibat gibidir. Çünki semavatın tesviyesi, mukaddemesi olan "istiva"ya terettüb eder.
+
+@@ 1524
+⟦A1: وَهُوَ بِكُلِّ شَيْءٍ عَل۪يمٌ⟧ [Meali: "O her şeyi hakkıyla bilendir." Bakara Sûresi, 2:29.]
+
+@@ 1525
+: Bu cümle mâkabliyle iki vecihle merbuttur:
+
+== 1526 (tekrar; ÇEVRİLMEYECEK) Birinci Vecih:
+   → 第一の側面
+
+@@ 1527
+Bu cümledeki ilm-i küllî, semavatın tanzim ve tesviyesine delil olduğu gibi, tanzim ve tesviyenin vücudu da ilm-i küllînin vücuduna delildir.
+
+== 1528 (tekrar; ÇEVRİLMEYECEK) İkinci Vecih ise:
+
+@@ 1529
+Evvelki cümle kudret-i kâmileye, bu cümle ise küllî ve şümullü ilme delalet eder.
+
+@@ 1530
+Cümlelerin nüktelerini beyan edeceğiz:
+
+@@ 1531
+⟦A1: هُوَ الَّذ۪ى⟧ ilââhir... Bu cümle mâkabliyle bağlı değildir. Ancak müste'nife olup beş sual ile cevablarına işarettir ki, bundan önce beyan edildiğinden tekrarına lüzum yoktur.
+
+@@ 1532
+⟦A1: هُوَ الَّذ۪ى⟧ deki ⟦A2: هُوَ⟧ [Meali: O.] mübtedadır, ⟦A3: اَلَّذ۪ى⟧ sılasıyla beraber haberdir. Bu cümlede mübteda ile haberin tarifleri tevhide işaret olduğu gibi, hasra da delalet eder. Yani müştemilât-ı Arziyenin halkı Cenab-ı Hakk'a münhasır olduğu gibi, Hâlıkı da yalnız Cenab-ı Hak'tır. Bu hasr, ⟦A4: ثُمَّ اِلَيْهِ تُرْجَعُونَ⟧ [Meali: "Sonra tekrar ona döndürülürsünüz." Bakara Sûresi, 2:28.] cümlesinde ⟦A5: اِلَيْهِ⟧ [Meali: Ona.] nin takdimiyle hasıl olan hasra delildir. Yani müştemilât-ı Arziyenin halkı Cenab-ı Hakk'a münhasır olduğu için, kıyamette merciiyet de Cenab-ı Hakk'a münhasırdır.
+
+@@ 1533
+⟦A1: اَلَّذ۪ى⟧ sılasıyla beraber haberdir. Haberin aslı ve müstehakkı, nekre olmaktır. Burada marife olarak gelmesi, hükmün zahir ve malûm olduğuna işarettir. Yani: "Cenab-ı Hakk'ın müştemilât-ı Arziyenin Hâlıkı olduğu malûm ve zahirdir."
+
+@@ 1534
+Menfaat için kullanılan ⟦A1: لَكُمْ⟧ [Meali: Size, sizin için.] deki "lâm" eşyanın hilkaten mubah, helâl, menfaatli olarak yaratılıp, bazı ârızalardan dolayı haram olmuş olduklarına işarettir. Meselâ ağyarın malı, ismet-i şer'iye için haram olmuştur. İnsanın eti, hürmet ve keramet için; zehir, zarar için; lâşe eti, necaset için haram olmuşlardır. Ve keza herbir şeyde bir faide, bir menfaat olduğuna remizdir. Ve keza beşer için herşeyde bir menfaati bulunduğuna remizdir. Evet hangi şey olursa olsun, beşere bir cihetten bir istifadeyi temin eder, velev ibret almak için olsun. Ve keza Arz'ın karnında istikbal insanlarını intizar eden pek çok rahmetin hazine ve definelerinin bulunduğuna remizdir.
+
+@@ 1535
+⟦A1: لَكُمْ⟧ [Meali: Size, sizin için.] câr ve mecrurunun ⟦A2: مَا فِى الْاَرْضِ⟧ [Meali: Yeryüzünde bulunan her şey.] üzerine takdimi, beşere ait istifadelerin her gayeden evvel ve evlâ olduğuna işarettir.
+
+@@ 1536
+Umumu ifade eden ⟦A1: مَا⟧ herşeyde menfaatleri aramaya insanları tergib ve teşvik içindir.
+
+@@ 1537
+⟦A1: فِى الْاَرْضِ⟧ [Meali: Yeryüzünde.] daki ⟦A2: فِى⟧ nin ⟦A3: عَلٰى⟧ [Meali: …üzerine .] ya tercihi, en çok menfaatlerin Arz'ın karnında olduğuna ve Arz'ın karnındaki eşyanın taharrisine insanları teşci' ettiğine işarettir. Ve keza Arz'ın içindeki maden ve maddelerin istifade-i beşer için yaratılışı, Arz'ın içinde henüz keşfedilemiyen anasır ve maddelerden -tekâlif-i hayatın zahmetlerinden müstakbelin insanlarını kurtaracak- bazı gıdaî vesaire maddelerin vücudu mümkün olduğuna delalet eder.
+
+@@ 1538
+⟦A1: جَم۪يعًا⟧ [Meali: Tamamı, hepsi.]
+
+@@ 1539
+: Arz'daki bazı eşyanın abes ve faidesiz olduklarına ait evhamı def'etmek içindir.
+
+@@ 1540
+⟦A1: ثُمَّ اسْتَوٰى⟧ [Meali: Sonra belli bir nizam ve intizamla düzenledi] daki
+
+@@ 1541
+⟦A1: ثُمَّ⟧ [Meali: Sonra.]
+
+@@ 1542
+Arz'ın hilkatiyle semavatın tesviyesi arasındaki Cenab-ı Hakk'ın ef'al ve şuunatının silsilesine işarettir. Ve keza beşere menfaat hususunda, semavatın tesviyesi Arz'ın hilkatinden rütbece ⟦P194⟧ uzak olduğuna delalet eder. Îcaz ve ihtisar için ⟦A1: اَرَادَ اَنْ يُسَوّ۪ى⟧ [Meali: Tesviyeyi (dengeli bir şekilde düzenlemeyi) irade etti.] yerinde ⟦A2: اِسْتَوٰى⟧ [Meali: Belli bir nizam ve intizamla düzenledi.] denilmiştir.
+
+@@ 1543
+⟦A1: اِسْتَوٰى⟧ [Meali: Belli bir nizam ve intizamla düzenledi.] kelimesinin istimali, burada mecazdır. Yani hedefe kasdını hasredip sağa sola bakmayanlar gibi, semavatın tesviyesini irade etmiştir.
+
+@@ 1544
+⟦A1: اِلَى السَّمَٓاءِ⟧ [Meali: Sonra gökyüzünü belli bir nizam ile düzenledi.]
+
+@@ 1545
+: Bu semadan maksad, semavatın maddesi olan buhardır.
+
+@@ 1546
+⟦A1: فَسَوّٰيهُنَّ⟧ [Meali: Onları belli bir nizam ve intizamla düzenledi.] deki ⟦A2: ف⟧ tefrîi ifade ettiğine nazaran, tesviyenin istivaya bağlanması;
+
+@@ 1547
+⟦A1: فَيَكُونُ⟧ [Meali: Hemen oluverir.] nün ⟦A2: كُنْ⟧ [Meali: Ol.] emrine veya kudretin taalluku iradenin taallukuna veya kazanın kadere olan terettüblerine benziyor ve takibi ifade ettiğine göre, mukadder bazı fiillere îmadır. Takdir-i kelâm:
+
+@@ 1548
+⟦A1: نَوَّعَهَا وَ نَظَّمَهَا وَ دَبَّرَ الْاَمْرَ بَيْنَهَا فَسَوّٰيهُنَّ⟧ ilââhir...den ibarettir. Yani: "Nevi'lere ayırdı, tanzim etti, aralarında lâzım gelen emirleri, tedbirleri yaptı; sonra yedi tabakaya tesviye etti."
+
+@@ 1549
+⟦A1: سَوّٰى⟧
+
+@@ 1550
+: Yani "Muntazam, müstevî; enva'ı, eczaları mütesavi olarak yarattı."
+
+@@ 1551
+⟦A1: هُنَّ⟧
+
+@@ 1552
+: Bu zamirin cem'i, semavat olacak maddenin nevi'lere münkasım olduğuna işarettir.
+
+@@ 1553
+⟦A1: سَبْعَ⟧ [Meali: Yedi.] tabiri, semavat tabakalarının kesretine işarettir ve bu tabakaların teşekkülât-ı Arziyenin edvar-ı seb'asıyla sıfât-ı seb'aya münasebetdar olduğuna îmadır.
+
+@@ 1554
+⟦A1: سَمٰوَاتٍ⟧ [Meali: Gökler]
+
+@@ 1555
+: Bu semaların bir kısmı, seyyarat balıklarına denizdir; bir kısmı da sabit yıldızlara mezraadır; bir kısmı da sema çiçekleri hükmünde olan "derârî" yıldızlara bahçe ve bostandır.
+
+== 1556 (tekrar; ÇEVRİLMEYECEK) وَهُوَ بِكُلِّ شَيْءٍ عَل۪يمٌ 
+
+@@ 1557
+: Bu "vav" atıf içindir. Halbuki burada ⟦P195⟧ atfın tarafeyni arasında münasebet yoktur. Öyle ise, bu münasebeti bulmak için takdire ihtiyaç vardır. Şöyle ki:
+
+@@ 1558
+⟦A1: وَهُوَ عَلٰى كُلِّ شَيْءٍ قَد۪يرٌ⟧ [Meali: "O herşeye kâdirdir." Hûd Sûresi, 11:4; Rûm Sûresi, 30:50; Şûrâ Sûresi, 42:9; Mülk Sûresi, 67:1.]
+
+@@ 1559
+"Öyle ise, bu büyük ecramın Hâlıkı odur."
+
+== 1560 (tekrar; ÇEVRİLMEYECEK) وَهُوَ بِكُلِّ شَيْءٍ عَل۪يمٌ 
+
+@@ 1561
+"Öyle ise o ecramdaki san'atı tanzim, tahkim eden odur."
+
+@@ 1562
+İlsakı ifade eden ⟦A1: بِكُلِّ⟧ [Meali: Her şeye.] kelimesindeki ⟦A2: ب⟧ , ilmin, malûmdan infikâk ve infisalinin mümkün olmadığına işarettir.
+
+@@ 1563
+⟦A1: كُلِّ⟧ [Meali: Her, hep] , tamimi ifade eden bir edattır. Burada ifade ettiği tamimden hiçbir şeyin, hiçbir ferdin tahsisi ve daire-i şümulünden ihracı yoktur. Bu itibarla ⟦A2: مَا مِنْ عَامٍ اِلَّا وَقَدْ خُصَّ مِنهُ الْبَعْضُ⟧ [Meali: Her umumî kâidenin bir istisnâsı vardır.] olan kaide-i külliyeyi tahsis ediyor. Çünki kendisi bu kaidenin şümulünden hariç kalmıştır.
+
+@@ 1564
+⟦A1: شَيْءٍ⟧ [Meali: Şey.]
+
+@@ 1565
+: Bu kelime; vâcib, mümkin, mümteni'a şamildir.
+
+@@ 1566
+⟦A1: عَل۪يمٌ⟧ [Meali: İlmi, ezelî ve ebedî olan ve herşeyi en iyi bilen Allah.]
+
+@@ 1567
+: Yani, zâtı ile ilim arasında zarurî, lüzumî bir sübut vardır.
+
+@@ 1568
+⟦A1: وَ اِذْ قَالَ رَبُّكَ لِلْمَلٰٓئِكَةِ اِنّ۪ى جَاعِلٌ فِى الْاَرْضِ خَل۪يفَةً قَالُٓوا اَتَجْعَلُ ف۪يهَا مَنْ يُفْسِدُ ف۪يهَا وَ يَسْفِكُ الدِّمَٓاءَ وَ نَحْنُ نُسَبِّحُ بِحَمْدِكَ وَ نُقَدِّسُ لَكَ قَالَ اِنّ۪ٓى اَعْلَمُ مَالَا تَعْلَمُونَ⟧
+
+@@ 1569
+Yani: Düşün o zamanı ki, Rabb'in melaikeye hitaben: "Ben yerde bir halifeyi yaratacağım!" dedi. Melaike de: "Yerde fesad yapacak, kan dökecek kimseleri mi yaratacaksın! Halbuki biz, hamdinle seni tesbih ve takdis ediyoruz." dediler. Rabb'in de: "Sizin bilmediğinizi ben biliyorum!" diye onlara cevab verdi.
+
+@@ 1570
+Arkadaş! Melaikenin vücudunu tasdik ve kabul etmek imanın rükünlerinden biridir. Birkaç makamda bu rüknü isbat ve izah edeceğiz.
+
+== 1571 (tekrar; ÇEVRİLMEYECEK) Birinci Makam:
+   → 第一部
+
+@@ 1572
+Arz'ın ecram-ı ulviyeye nisbeten pek küçük ve süflî olduğu halde canlı mahlukatla dolu olduğunu görüp âlemin de nizam ve intizamına dikkat eden insan, ecram-ı ulviyenin de o yüksek burçlarında, hayatlı sâkinleri olduğuna kat'î bir şekilde hükmeder.
+
+@@ 1573
+Evet o burçlarda melaikenin vücudunu kabul etmeyen adamın meseli şöyle bir adamın meseline benzer: O adam, büyük bir şehre giderken, şehrin bir kenarında pek küçük bir binaya tesadüf eder. Bakar ki insanlarla doludur. Ve arsalarına bakar ki, canlı mahlukatla dolu. Ve gıdalarına bakar ki; nebatat, balık vesaire gibi hayat şartları yerindedir. Sonra bakar ki; pek uzakta milyonlarca apartmanlar, köşkler var. Aralarında, uzun uzun meydanlar, tenezzühgâhlar bulunur. Fakat o küçük binadaki insanların hayat şartları, o büyük binalarda bulunmadığından; o yüksek, müzeyyen sarayları, sâkinlerden boş, hâlî olduğunu itikad eder.
+
+@@ 1574
+Melaikenin vücudunu tasdik eden adamın meseli ise şöyle bir şahsın meseli gibidir: O adam, o küçük hanenin insanlar ile dolu olduğunu görür görmez, bilâ-tereddüd o yüksek kasırların da hayat yeri ve ⟦P197⟧ onlarda da onlara münasib sâkinler bulunduğuna hükmeder. Ve o yüksek kasırlara mahsus ve münasib hayat şartları vardır. Fakat oraların sâkinleri pek uzak olduklarından görünmemeleri, yok olduklarına delalet etmez.
+
+@@ 1575
+Binaenaleyh Arz'ın zevilhayatla dolu olmasından kat'iyyetle anlaşılıyor ki; bu geniş boşlukta durmakta olan semalarda, yıldızlarda, burçlarda ve çok kısımlara münkasım ve müştemil semavatta, şeriatın melaike ile tesmiye ettiği zîhayatlar mevcuddur.
+
+== 1576 (tekrar; ÇEVRİLMEYECEK) İkinci Makam:
+   → 第二の部
+
+@@ 1577
+Bundan evvel isbat ve izah edildiği gibi; hayat, mevcudatın keşşafıdır, belki mevcudatın neticesidir. Binaenaleyh bu geniş fezanın sâkinlerden ve şu yüksek semavatın şenliklerden hâlî olduklarının imkânı var mıdır? Evet bütün ukalâ-i akl u nakl, manevî bir icma' ve ittifakla melaikenin mana ve hakikatlarına hükmetmişlerdir; fakat tabirleri çeşit çeşittir. Meselâ: Meşaiyyun, enva'-ı mevcudatı idare eden ruhanî mahiyet-i mücerrede ile; İşrakiyyun ise, ukûl ve erbab-ül enva' ile; dinler dahi melek-ül cibal, melek-ül bihar, melek-ül emtar gibi tabirlerle tabir etmişlerdir. Hattâ akılları kör gözlerinde bulunan maddiyyun taifesi de, melaikenin manasını inkâr etmeye mecal bulamadıklarından, fıtratın namuslarına nüfuz eden kuva-yı sâriye ile tabir etmişlerdir.
+
+@@ 1578
+S- Kâinatın irtibatını, hayatını temin için, hilkatte cereyan eden namuslar, kanunlar kâfi gelmez mi?
+
+@@ 1579
+C- Senin dediğin o sâri kanunlar, namuslar; itibarî ve vehmî emirlerdir. Muayyen vücudları, müşahhas hüviyetleri ancak onları temsil eden ve onların ma'kesi bulunan ve onların yularlarını ele alan melaike ile sabit olur.
+
+@@ 1580
+Ve keza teşekkül-ü ervaha münasebeti olmayan şu camid âlem-i şehadete vücudun münhasır olmadığına, akıl ve nakil müttefikan hükmetmişlerdir. Binaenaleyh ervaha münasib ve muvafık çok âlemlere müştemil olan âlem-i gayb, melaike ile dolu ve âlem-i şehadetin hayatına mazhardır.
+
+@@ 1581
+Hülâsa: Melaikenin mana-yı hakikatı, bu izah edilen emirlerden tebarüz etti. Binaenaleyh melaikenin suretleri, eşkâlleri arasında, ukûl-ü selimenin kabul ettiği vecihle, şeriatın izah ve beyan ettiği şekildir ki: Melekler mükerrem abddirler, emirlere muhalefetleri yoktur ve muhtelif kısımlara münkasım ve latif ve nuranî cisimlerdir.
+
+== 1582 (tekrar; ÇEVRİLMEYECEK) Üçüncü Makam:
+
+@@ 1583
+Arkadaş! Melaike mes'elesi öyle mes'elelerdendir ki; ⟦P198⟧ bir cüz'ün sübutuyla, küll sabit olur; bir ferdin vücuduyla, nev' tahakkuk eder. Zira inkâr eden küllünü inkâr eder. Binaenaleyh zaman-ı Âdem'den şimdiye kadar bütün din adamları her asırda icma' ve ittifakla melaikenin vücuduna ve aralarında muhaverenin sübutuna ve müşahedelerinin tahakkukuna ve onlardan edilen rivayetlerin nakline hükmettikleri halde melaikenin hiçbirisinin insanlara görünmediği veya vücudları hissedilmediği elbette muhaldir. Kezalik beşerin akaidine karışıp hiçbir zamanda, hiçbir inkılabda itirazlara maruz kalmayarak devam eden melaike itikadının bir hakikata, bir asla dayanmaması ve mebadi-i zaruriyeden tevellüd etmemesi muhaldir. Her halde beşerin bu umumî itikadı, mebadi-i zaruriyeden neş'et eden ve müşahedat vakıalarından hasıl olan ve muhtelif emarelerden tevellüd eden hadsî bir hükmün neticesidir. Evet bu itikad-ı umumînin sebebi; kat'î bir surette manevî bir tevatür kuvvetini veren, pek çok defalar vukua gelen melaikenin müşahedelerinden hasıl olan zarurî ve kat'î delil ve emarelerdir. Çünki melaike mes'elesi, beşerin malûmat-ı yakîniyesindendir. Eğer bunda şübhe olursa, beşerin yakîniyatında emniyet kalmaz.
+
+@@ 1584
+Hülâsa: Ruhanîlerden bir ferdin bir zamanda vücudu tahakkuk etse, bu nev'in vücudu tahakkuk eder. Nev'in vücudu tahakkuk etse, herhalde şeriatın beyan ettiği gibi olacaktır.
+
+@@ 1585
+Bu âyetin, sâbık âyetle dört vecihle irtibatı vardır:
+
+@@ 1586
+Birinci Vecih: Bu âyetler, beşere verilen büyük nimetleri ta'dad ediyor. Birinci âyetle en büyük nimete işaret edilmiştir ki; beşer, hilkatin neticesidir ve Arz'ın müştemilâtı ona teshir edilmiştir, istediği gibi tasarruf eder. Bu âyet ile de, beşerin Arz'a hâkim ve halife kılınmış olduğuna işaret edilmiştir.
+
+== 1587 (tekrar; ÇEVRİLMEYECEK) İkinci Vecih: .........
+   → 第二の側面
+
+@@ 1588
+Üçüncü Vecih: Evvelki âyetle, canlı mahlukatın meskenleri olan Arz ve semavata işaret edilmiştir. Bu âyet ile de, o meskenlerin sâkinleri olan beşer ve melaikeye işaret edilmiştir. Ve keza o âyet, hilkatin silsilesine; bu âyet ise, zevi-l ervahın silsilesine işaret etmişlerdir.
+
+@@ 1589
+Dördüncü Vecih: Evvelki âyette hilkatten maksad beşer olduğu ve Hâlık'ın yanında beşerin bir mevki sahibi bulunduğu tasrih edildiğinde sâmiin zihnine geldi ki: "Bu kadar fesad, şürur ve kötülüğü yapan beşere bu kadar kıymet neden verildi? Cenab-ı Hakk'a ibadet ve takdis için şu fesadcı beşerin vücuduna hikmetin iktizası ve rızası var mıdır?" Sâmiin bu vesvesesini def' için şöyle bir işarette bulundu ki: Beşerin o şürur ve fesadları, onda vedîa bırakılan sırra ⟦P199⟧ mukabele edemez, affolur. Ve Cenab-ı Hak onun ibadetine muhtaç değildir. Ancak Allâm-ül Guyub'un ilmindeki bir hikmet içindir.
+
+@@ 1590
+Cümlelerin arasındaki irtibata geldik:
+
+@@ 1591
+⟦A1: وَ اِذْ⟧
+
+@@ 1592
+: Bu kelime, ⟦A1: وَهُوَ بِكُلِّ شَيْءٍ عَل۪يمٌ⟧ [Meali: "O her şeyi hakkıyla bilendir." Bakara Sûresi, 2:29.] cümlesine atıftır. Halbuki aralarında münasebet olmadığı gibi ⟦A2: اِذْ⟧ , diğer bir ⟦A3: اِذْ⟧ i iktiza eder. Binaenaleyh böyle bir takdire lüzum vardır:
+
+@@ 1593
+⟦A1: اِذْ خَلَقَ مَا خَلَقَ مُنْتَظَمًا وَ اِذْ قَالَ رَبُّكَ⟧ [Meali: Allah yarattığı her şeyi muntazam olarak yarattığı ve Rabbin onlara şöyle dediği zaman…] ilââhir... Bu takdirde, ikinci ⟦A2: اِذْ⟧ birincisine atf olur ve her iki cümle arasında da münasebet bulunur.
+
+@@ 1594
+⟦A1: اِنّ۪ى جَاعِلٌ فِى الْاَرْضِ خَل۪يفَةً⟧ [Meali: "Ben yerde bir halifeyi yaratacağım." Bakara Sûresi, 2:30.]
+
+@@ 1595
+: Cenab-ı Hak müşavere yolunu öğretmek ile beşerin hilafetindeki hikmetin sırrını melaikeye istifsar ettirmek üzere bu cümleyi söyledi. Sâmiin zihni, üç noktayı nazara alarak harekete geçti: 1- Melaike ne dediler? 2- Taaccüble hikmeti sordular. 3- Cinlere halife olmakla beraber, beşerde de kuvve-i gazabiye ve şeheviye halkedilmiştir. Bunlar, cinlerden daha ziyade fesad yapacaklardır. İşte Kur'an-ı Kerim ⟦A1: قَالُٓوا اَتَجْعَلُ ف۪يهَا مَنْ يُفْسِدُ ف۪يهَا وَ يَسْفِكُ الدِّمَٓاءَ⟧ [Meali: "Melekler ‘Yerde fesat yapacak, kan dökecek kimseleri mi yapacaksın? dediler." Bakara Sûresi, 2:30.] cümlesiyle o üç noktaya işaret etmiştir. Melaikenin sual-i taaccüb ve istifsarları bittikten sonra, sâmi', Cenab-ı Hak'tan verilecek cevabı beklerken Kur'an-ı Kerim ⟦A2: قَالَ اِنّ۪ٓى اَعْلَمُ مَالَا تَعْلَمُونَ⟧ [Meali: "Allah buyurdu ki: Şüphesiz ki ben sizin bilmediklerinizi bilirim." Bakara Sûresi, 2:30] cümlesiyle cevab vermiştir. Yani "Eşya ve ahkâm, sizin malûmatınıza münhasır değildir. Adem-i ilminiz, onların vücuda gelmeyeceklerine sebeb olamaz. Benim, beşerin hilkati hakkında bir hikmetim vardır; o hikmetin hatırası için, fesadlarını nazara almam." ferman etmiştir.
+
+@@ 1596
+Cümlelerin heyet ve nüktelerine geldik:
+
+@@ 1597
+⟦A1: وَ اِذْ قَالَ رَبُّكَ⟧ [Meali: Allah yarattığı her şeyi muntazam olarak yarattığı ve Rabbin onlara şöyle dediği zaman…] ilââhir...: Atfı ifade eden bu "vav", münasebet-i atfiyenin iktizasına binaen ⟦A2: وَ اِذْ قَالَ رَبُّكَ⟧ [Meali: Allah yarattığı her şeyi muntazam olarak yarattığı ve Rabbin onlara şöyle dediği zaman…] ilââhir cümlesine ma'tufun aleyh olmak üzere ⟦A3: اِذْ خَلَقَ مَا خَلَقَ مُنْتَظَمًا⟧ [Meali: Allah, yarattığı her şeyi çok muntazam olarak yarattığında.] cümlesinin takdirine işarettir.
+
+@@ 1598
+Ve keza ⟦A1: اِذْ⟧ zaman-ı maziyi ifade ettiği cihetle, sanki zihinleri geçmiş zamanların silsilesine götürür veya o silsileyi bu zamana getirir, ihzar eder ki; zihinler, o zamanlarda vukua gelmiş olan hâdiseleri görsünler.
+
+@@ 1599
+⟦A1: رَبُّكَ⟧ [Meali: Rabbin.]
+
+@@ 1600
+: Bu tabir, melaikenin aleyhine bir hüccet ve bir delildir. Yani Allah seni terbiye etmiştir, hadd-i kemale eriştirmiştir ve seni beşere mürşid kılmıştır ki, fesadlarını izale edesin. Demek nev'-i beşerin en büyük hasenesi sensin ki, onların mefsedetlerini setrediyorsun.
+
+@@ 1601
+⟦A1: لِلْمَلٰٓئِكَةِ⟧ [Meali: Meleklere.]
+
+@@ 1602
+: Cenab-ı Hakk'ın müşavere şeklinde melaike ile yaptığı muhavere, melaikenin beşer ile fazla bir irtibat ve alâka ve münasebetleri olduğuna işarettir. Çünki melaikenin bir kısmı insanları hıfzediyor, bir kısmı kitabet işlerini görüyor. Demek insanlarla alâkaları ziyade olduğundan, insanların ahvaline ehemmiyet veriyorlar.
+
+@@ 1603
+⟦A1: اِنّ۪ى⟧ [Meali: Şüphesiz ki ben.]
+
+@@ 1604
+: Melaikenin ⟦A1: اَتَجْعَلُ⟧ [Meali: Yapacak mısın?] ile yaptıkları istifhamdan anlaşılan tereddüdlerini reddetmekle, mes'elenin azamet ve ehemmiyetine işarettir.
+
+== 1605 (tekrar; ÇEVRİLMEYECEK) اِنّ۪ى 
+
+## Sonraki bağlam (çevrilmeyecek)
+: Burada ى mütekellim-i vahde ile وَ اِذْ قُلْنَا [Meali: Şöyle dedik.] da, mütekellim-i maalgayr zamirinin zikirlerinden şöyle bir işaret çıkıyor ki: Cenab-ı Hakk'ın halk ve icad fiilinde vasıtanın bulunmadığına, kelâm ve hitabında vasıtaların bulunduğuna işarettir. Bu nükteye delalet eden başka ây
+اِنَّٓا اَنْزَلْنَٓا اِلَيْكَ الْكِتَابَ بِالْحَقِّ لِتَحْكُمَ بَيْنَ النَّاسِ بِمَٓا اَرٰيكَ اللّٰهُ [Meali: "Muhakkak ki Biz, Allahın sana gösterdiği şekilde insanlar arasında hükmedesin diye Kurânı sana hak ile indirdik." Nisâ Sûresi, 4:105.] âyet-i kerimesinde azamete delalet eden نَا zamir-i ce

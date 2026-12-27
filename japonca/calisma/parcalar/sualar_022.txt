@@ -8,6 +8,7 @@ hikmet → 叡智  ※felsefe/tabiî ilim manasında 哲学・学問; "hikmet-i 
 sefkat → 慈愛
 merhamet → 憐れみ
 riza yi ilahi → アッラーのご満悦
+ars → 玉座（アルシュ）
 ayet → 御言葉（アーヤ）  ※Kur'an âyeti; kevnî delil manasında 徴; sayı verirken 節
 sure → 章  ※sure adı §7
 nuzul → 啓示の降下
@@ -18,8 +19,11 @@ farz → 義務（ファルド）  ※farz-ı kifaye 連帯義務, farz-ı ayn �
 takva → 敬畏（タクワー）
 ramazan i serif → 尊きラマダーン月
 ramazan → ラマダーン月
+tevekkul → 委託（タワックル）
+tovbe → 悔悟（タウバ）
 fikir → 思索・考え
 sukur → 感謝
+ibadet → 崇拝行為（イバーダ）
 iman → 信仰（イーマーン）  ※parantez yalnız ilk geçişte
 hakikat i kuraniye → クルアーンの真理
 hakikat → 真理  ※bir şeyin iç yüzü manasında 真実相・実相
@@ -135,6 +139,38 @@ hak → 真理・権利・正当  ※bağlama göre; ihkak-ı hak 権利の実�
 vucud → 存在  ※beden manasında 身体
 mazhar → 顕れの場
 ziya → 光輝  ※nur'dan ayrı
+nesir → ナスル（鷲）  ※hamele-i arş meleği
+idam i ebedi → 永遠の処刑
+sedd i zulkarneyn → ズルカルナインの障壁
+futuhat → 勝利の開け
+dustur → 規範
+zindika → 隠れたる背教（ザンダカ）
+tevfik → 御助け（タウフィーク）
+tesettur → ヒジャーブ（身を覆うこと）
+mahrem → 婚姻の禁じられた近親者（マフラム）  ※akraba
+rica → 希望  ※İhtiyarlar Risalesi bölümü
+gurbet → 異郷の孤独
+cilehane → 籠りの間
+dahiliye vekaleti → 内務省
+adliye vekaleti → 司法省
+terhis tezkeresi → 任を解く証書
+hassa → 特質  ※hayatın hâssaları
+tanzim → 秩序づけ  ※fiil-i tanzim
+mertebe → 位階  ※Lem'a-i Arabiye
+kull → 全体（クッル）
+kulli → 普遍なるもの（クッリー）
+cuzi → 個別なるもの（ジュズイー）
+istirak → 主権の分かち合い  ※hâkimiyette
+inziva → 隠遁
+vekil → 委ねられる御方（ワキール）  ※ni'mel vekil
+asire → 極微の瞬間（アーシラ）
+maslahat → 福利
+imkanat → 可能性（イムカーン）
+mudur → 行政長  ※nahiye müdürü
+mevcud → 存在し給う御方（マウジュード）  ※isim
+kelime → 句（第一の句…第十一の句）  ※Yirminci Mektub'un onbir kelimesi
+tarafgirlik → 党派心
+hukuk u umumiye → 公の権利
 
 ## Önceki bağlam (çevrilmeyecek)
 Kardeşlerim!
@@ -158,7 +194,11 @@ Nazarınıza ve kanun adaletine takdim edilen ifademde bulunan; üç vecihle kan
 @@ 1766
 Çünki üç mahkeme ve üç ehl-i vukufun, iki sene, yirmi senelik kitablarımı ve mektublarımı inceden inceye tedkikinden sonra; ittifakla hem bize beraet verildi, hem kitablarımız ve mektublarımız iade edildi. Ve beraetten sonra üç sene fevkalâde bir inziva ve şiddetli bir tarassud altında haftada yalnız zararsız bir mektub bazı dostlarıma yazardım. Dünya ile alâkam kesilmiş gibi idi ki, serbestiyet verildiği halde memleketime gitmedim. Şimdi aynı mes'elede o üç mahkemenin âdilane hükümlerini hiçe saymak gibi mes'eleyi tazelendirmek, onların şerefini kırıyor. Benim hakkımda adalet eden o mahkemelerin haysiyetini muhafaza için mahkemenizden rica ederim; o aynı mes'ele olan "Risale-i Nur" ve "cem'iyetçilik" ve "tarîkatçılık" ve "ihlâl-i emniyet ve asayişi bozmak" ihtimalinden başka bir sebeb, bir mes'ele bulunuz, beni onunla muahaze ediniz. Benim kusurlarım çoktur. Ben de size mes'uliyetime dair yardım edeceğime dair karar verdim. Çünki hapsin haricinde hapisten çok ziyade azab çektim. Şimdi benim için medar-ı rahat; ya kabir, ya hapistir. Hakikaten hayattan usandım. Bu yirmi sene haps-i münferiddeki ⟦P348⟧ tazib ve işkenceli tarassudlar, ihanetler artık yeter. Sonra gayretullaha dokunur, bu vatana yazık olur. Sizlere hatırlatıyorum. Bizim en metin melce' ve siperimiz:
 
-== 1767 (sonra çevrilecek, ATLA) حَسْبُنَا اللّٰهُ وَنِعْمَ الْوَك۪يلُ ٭ حَسْبِىَ اللّٰهُ لَٓا اِلٰهَ اِلَّا هُوَ عَلَيْهِ تَوَكَّلْتُ وَهُوَ رَبُّ الْعَرْشِ الْعَظ۪يمِ …
+@@ 1767
+⟦A1: حَسْبُنَا اللّٰهُ وَنِعْمَ الْوَك۪يلُ ٭ حَسْبِىَ اللّٰهُ لَٓا اِلٰهَ اِلَّا هُوَ عَلَيْهِ تَوَكَّلْتُ وَهُوَ رَبُّ الْعَرْشِ الْعَظ۪يمِ⟧ [Meali: "Allah bize yeter; O ne güzel vekildir." Âl-i İmrân Sûresi, 3:173 "Allah bana yeter. Ondan başka ibâdete lâyık hiçbir ilâh yoktur. Ben Ona tevekkül ettim. Yüce Arşın Rabbi de Odur." Tevbe Sûresi, 9:129.]
+~~ BENZER mektubat:00172
+~~ KAYNAK: Birden nur-u iman, feyz-i Kur'an, lütf-u Rahman imdadıma yetiştiler. O beş karanlıklı gurbetleri, beş nuranî ünsiyet dairelerine çevirdiler. Lisanım حَسْبُنَا اللّٰهُ وَنِعْمَ الْوَك۪يلُ  söyledi. Kalbim فَاِنْ تَوَلَّوْا فَقُلْ حَسْبِىَ اللّٰهُ لَٓا اِلٰهَ اِلَّا هُوَ عَلَيْهِ تَوَكَّلْتُ وَهُوَ رَبُّ الْعَرْشِ الْعَظ۪يمِ  âyetini okudu. Aklım dahi ızdırabından ve dehşetinden feryad eden nefsime hitaben dedi:
+~~ ÇEVİRİSİ: 突如として、信仰の光と、クルアーンの溢れる恵みと、慈悲あまねく御方（ラフマーン）の恩恵とが、私の救援に駆けつけた。それらは、あの五つの暗き異郷の孤独を、五つの光に満ちた親しみの輪へと変えた。わが舌は、حَسْبُنَا اللّٰهُ وَنِعْمَ الْوَك۪يلُ［「われらにはアッラーで十分である。何と善き委ね先であられることか」（イムラーン家章3:173）］と唱えた。わが心は、فَاِنْ تَوَلَّوْا فَقُلْ حَسْبِىَ اللّٰهُ لَٓا اِلٰهَ اِلَّا هُوَ عَلَيْهِ تَوَكَّلْتُ وَهُوَ رَبُّ الْعَرْشِ الْعَظ۪يمِ［「それでも彼らが背を向けるなら、言え、『私にはアッラーで十分である。かれのほかに神はない。私はかれに身を委ねた。かれこそは、大いなる玉座（アルシュ）の主であられる』と」（悔悟章9:129）］という御言葉（アーヤ）を誦んだ。わが理性もまた、苦悶と恐怖のあまり叫びを上げているナフス（自我）に向かって、こう言った。
 
 == 1769 (tekrar; ÇEVRİLMEYECEK) بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ 
    → بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ［「慈悲あまねく慈愛深きアッラーの御名によって」］
@@ -179,16 +219,19 @@ Onlara dedim: Ben, onsekiz-yirmi senedir münzevi yaşıyorum. Hem Kastamonu'da 
 Biz Risale-i Nur şakirdleri, Risale-i Nur'u değil dünya cereyanlarına, belki kâinata da âlet edemeyiz. Hem Kur'an bizi siyasetten şiddetle men'etmiş. Evet Risale-i Nur'un vazifesi ise, hayat-ı ebediyeyi mahveden ve hayat-ı dünyeviyeyi de dehşetli bir zehire çeviren küfr-ü mutlaka karşı, imanî olan hakikatlarla gayet kat'î ve en mütemerrid zındık feylesofları dahi imana getiren kuvvetli bürhanlar ile Kur'ana hizmet etmektir. Onun için Risale-i Nur'u hiçbir şeye âlet edemeyiz.
 
 == 1775 (tekrar; ÇEVRİLMEYECEK) Evvelâ:
+   → 第一に、
 
 @@ 1776
 Kur'anın elmas gibi hakikatlarını, ehl-i gaflet nazarında bir propaganda-i siyaset tevehhümüyle cam parçalarına indirmemek ve o kıymetdar hakikatlara ihanet etmemektir.
 
 == 1777 (tekrar; ÇEVRİLMEYECEK) Sâniyen:
+   → 第二に、
 
 @@ 1778
 Risale-i Nur'un esas mesleği olan şefkat, hak ve hakikat ve vicdan, bizleri şiddetle siyasetten ve idareye ilişmekten men' etmiş. Çünki tokada ve belaya müstehak ve küfr-ü mutlaka düşmüş bir-iki dinsize müteallik yedi-sekiz çoluk-çocuk, hasta, ihtiyar masumlar bulunur. Musibet ve bela gelse, o bîçareler dahi yanarlar. Bunun için, neticenin de husulü meşkuk olduğu halde, siyaset yoluyla idare ve asayişin zararına hayat-ı içtimaiyeye karışmaktan şiddetle men'edilmişiz.
 
 == 1779 (tekrar; ÇEVRİLMEYECEK) Sâlisen:
+   → 第三に、
 
 @@ 1780
 Bu vatanın ve bu milletin hayat-ı içtimaiyesi bu acib zamanda anarşilikten kurtulmak için beş esas lâzım ve zarurîdir: Hürmet, merhamet, haramdan çekinmek, emniyet, serseriliği bırakıp itaat etmektir. Risale-i Nur hayat-ı içtimaiyeye baktığı zaman, bu beş esası kuvvetli ve kudsî bir surette tesbit ve tahkim ederek, asayişin temel taşını muhafaza ettiğine delil ise; bu yirmi sene zarfında Risale-i Nur'un, yüzbin adamı vatan ve millete zararsız birer uzv-u nâfi' haline getirmesidir. Isparta ve Kastamonu vilayetleri buna şahiddir. Demek Risale-i Nur'un ekseriyet-i mutlaka eczalarına ilişenler, herhalde bilerek veya bilmeyerek anarşilik hesabına vatana ve millete ve hâkimiyet-i İslâmiyeye hıyanet ederler. Risale-i Nur'un, yüzotuz risalelerinin bu vatana yüzotuz büyük faidesini ve hasenesini, vehham ehl-i gafletin sathî nazarlarında kusurlu tevehhüm edilen iki-üç risalenin mevhum zararları çürütemez. Onları bunlar ile çürüten, gayet derecede insafsız bir zalimdir.
@@ -200,13 +243,16 @@ Amma benim ehemmiyetsiz şahsımın kusurları ise, bilmecburiye istemeyerek der
 Eğer bu taharrilerde bazı vazifedar memurların itiraz ettikleri gibi derseniz ki: Sen ve bir-iki risalen rejime ve usûlümüze muhalif gidiyorsunuz?
 
 == 1783 (tekrar; ÇEVRİLMEYECEK) Elcevab:
+   → 答：
 
 == 1784 (tekrar; ÇEVRİLMEYECEK) Evvelen:
+   → 第一に、
 
 @@ 1785
 Bu yeni usûlünüzün münzevilerin çilehanelerine girmeğe hiçbir hakkı yoktur.
 
 == 1786 (tekrar; ÇEVRİLMEYECEK) Sâniyen:
+   → 第二に、
 
 @@ 1787
 Bir şeyi reddetmek ayrıdır, kalben kabul etmemek ayrıdır ve amel etmemek bütün bütün ayrıdır. Ehl-i hükûmet ele bakar, kalbe bakmaz. İdare ve asayişe ilişmeyen şiddetli muhalifler, her hükûmette bulunur. Hattâ Hazret-i Ömer'in (R.A.) taht-ı hâkimiyetindeki hristiyanlara, kanun-u şeriatı ve Kur'anı inkâr ettikleri halde ilişilmiyordu. Hürriyet-i fikir ve serbestiyet-i vicdan düsturu ile Risale-i Nur'un bir kısım şakirdleri; idareye dokunmamak şartıyla rejim ve usûlünüzü ilmen kabul etmezse ve muhalif amel etse hattâ rejimin sahibine adavet etse, onlara kanunen ilişilmez. Risaleler ise, o gibi risalelere mahrem demişiz, neşrini men'etmişiz. Hattâ ⟦P351⟧ bu defa bu hâdiseye sebebiyet veren risale Kastamonu'da sekiz sene zarfında bir veya iki defa bir tek nüsha birisi bana getirdi. Aynı günde kaybettirdik. Şimdi siz onu zor ile teşhir ediyorsunuz ve iştihar da etti.
@@ -218,6 +264,7 @@ Malûmdur ki; bir mektubda kusur olsa, yalnız o kusurlu kelimeler sansür edili
 Eğer dinsizliği bir nevi siyaset zannedip, bu hâdisede bazıların dedikleri gibi derseniz: "Bu risalelerin ile medeniyetimizi, keyfimizi bozuyorsun."
 
 == 1790 (tekrar; ÇEVRİLMEYECEK) Ben de derim:
+   → 私もこう言おう。
 
 @@ 1791
 "Dinsiz bir millet yaşayamaz" dünyaca bir umumî düsturdur ve bilhâssa küfr-ü mutlak olsa Cehennem'den daha ziyade elîm bir azabı dünyada dahi verdiğini, Risale-i Nur'dan Gençlik Rehberi gayet kat'î bir surette isbat etmiş. O risale ise, şimdi resmen tab'edildi. Bir müslüman el'iyazü billah, eğer irtidad etse, küfr-ü mutlaka düşer; bir derece yaşatan küfr-ü meşkukta kalmaz. Ecnebi dinsizleri gibi de olmaz. Ve lezzet-i hayat noktasında, mazi ve müstakbeli olmayan hayvandan yüz derece aşağı düşer. Çünki geçmiş ve gelecek mevcudatın ölümleri ve ebedî müfarakatları, onun dalaleti cihetiyle, onun kalbine mütemadiyen hadsiz firakları ve elemleri yağdırıyor. Eğer iman gelse kalbe girse, birden o hadsiz dostlar diriliyorlar. "Biz ölmemişiz, mahvolmamışız" lisan-ı halleriyle diyerek, o cehennemî halet, cennet lezzetine çevrilir. Madem hakikat budur, size ihtar ediyorum: Kur'ana dayanan Risale-i Nur ile mübareze etmeyiniz. O mağlub olmaz, bu memlekete yazık olur. {(Haşiye): Dört defa mübareze zamanında gelen dehşetli zelzeleler, "Yazık olur" hükmünü isbat ettiler.} O başka yere gider, yine tenvir eder. Hem eğer başımdaki saçlarım ⟦P352⟧ adedince başlarım bulunsa her gün biri kesilse, hakikat-ı Kur'aniyeye feda olan bu başı zındıkaya ve küfr-ü mutlaka eğmem ve bu hizmet-i imaniye ve nuriyeden vazgeçmem ve geçemem.
@@ -232,11 +279,13 @@ Yirmiiki seneden beri hayat-ı içtimaiyeden çekilen ve şimdiki kanunları ve 
 Eski Said de diyor ki: Yeni Said dünyadan yüzünü çevirdiği için, ehl-i dünya ile konuşmayı, müdafaat-ı kat'iyye mecburiyeti olmadan ⟦P353⟧ yapmıyor, lüzum görmüyor. Fakat bu mes'elede çok masum rençber ve esnaf adamlar bize az bir münasebetiyle tevkif edilerek, iş zamanında, çoluk-çocuklarına nafaka tedarik edemediklerinden, şiddetli rikkatime dokundu. Derinden derine beni ağlattı. Kasem ederim, eğer mümkün olsaydı, onların bütün zahmetlerini kendime alırdım. Zâten bir kusur varsa benimdir. Onlar masumdurlar. İşte bu elîm halet için, Yeni Said'in sükûtuna rağmen, ben diyorum: Madem Isparta ve Denizli ve Afyon müddeiumumîlerinin yüzer lüzumsuz suallerine bîçare Yeni Said cevab veriyor. Benim de, onüç sene evvel, başta Kaya Şükrü olarak, dâhiliye vekaletinden ve şimdiki adliye vekaletinden hukukumuzu müdafaa niyetiyle üç sual sormak bir hakkımdır:
 
 == 1795 (tekrar; ÇEVRİLMEYECEK) Birincisi:
+   → 第一は、
 
 @@ 1796
 Risale-i Nur'un talebesi olmayan ve yanında yalnız âdi bir mektubumuz bulunan Eğirdir'li bir adamın bir jandarma çavuşuyla vukuatsız bir münakaşa-i lisaniyesi yüzünden, beni ve yüzyirmi adamı tevkif ile, dört ay mahkeme tahkikinden sonra, onbeş bîçareden başka bütün beraet kazanmakla, masumiyetleri tahakkuk eden, yüzden ziyade adamlara binler lira zarar vermek, hangi kanun iledir. Böyle imkânatı vukuat yerinde istimal etmek hangi usûl iledir? Ve Denizli'de dokuz ay tedkikten sonra, beraet kazanan yetmiş bîçarelere binler lira zarar vermek, adaletin hangi düsturu iledir?
 
 == 1797 (tekrar; ÇEVRİLMEYECEK) İkinci Sual:
+   → 第二の問：
 
 @@ 1798
 ⟦A1: وَلَا تَزِرُ وَازِرَةٌ وِزْرَ اُخْرٰى⟧ [Meali: Enâm Sûresi, 6:164; İsrâ Sûresi, 17:15; Fâtır Sûresi, 35:18; Zümer Sûresi, 39:7.] ferman-ı esasîsi ile bir kardeşin hatasıyla, diğer öz kardeşi mes'ul olmadığı halde, yanlış mana verilmemek için neşrini men'ettiğimiz ve sekiz sene zarfında, bir veya iki defa elime geçen ve yirmibeş seneden daha evvel aslı yazılan ve ehemmiyetli noktalarda imanı şübhelerden ve manası anlaşılmayan bir kısım müteşabih hadîsleri inkârdan kurtaran bir küçük risalenin bizden uzak bir yerde, bilmediğimiz bir adamda bulunması ile ve yanlış mana verilmesiyle ve Kütahya ve Balıkesir tarafında bir dokunaklı mektub bulunmasıyla bizleri o vakit Ramazan-ı Şerifte ve şimdi bu dehşetli soğukta pekçok masum rençber ve esnafları, hattâ âdi ve eski bir mektubumuz yanında bulunmasıyla ve arabası beni gezdirmesiyle ve bize bir dostluk münasebetiyle veya bir kitabımı okumasıyla tevkif edip, perişan etmek ve maddeten ve manen onlara ve vatana ve millete lüzumsuz bir ⟦P354⟧ evham yüzünden, binler lira zarar vermek, hangi adalet kanunuyladır? Adliyenin, hangi madde-i kanuniyesiyledir? Ayağımızı yanlış atmamak için, o kanunları bilmek taleb ederiz.
@@ -245,11 +294,13 @@ Risale-i Nur'un talebesi olmayan ve yanında yalnız âdi bir mektubumuz bulunan
 Evet hem Denizli'de, hem Afyon'da tevkifimizin bir sebebinin bir hakikatı şudur ki: Bir kısım hadîslerin manası ve tevili bilinmemesinden, "Akıl kabul etmiyor" diye inkâr edenlere karşı avamın imanını kurtarmak fikriyle, çok zaman evvel Dâr-ül Hikmet-i İslâmiyede iken ve daha evvel aslı yazılan Beşinci Şua farz-ı muhal olarak, dünyaya ve siyasete baksa ve bu zamanda da yazılsa, madem gizlidir ve taharriyatta bizde bulunmadı ve gaybî haberleri doğrudur ve imanî şübheleri izale eder ve asayişe dokunmuyor ve mübareze etmiyor ve yalnız ihbar eder ve şahısları tayin etmiyor ve ilmî bir hakikatı, küllî bir surette beyan ediyor. Elbette o hakikat-ı hadîsiye bu zamanda dahi bir kısım şahıslara mutabık çıksa ve münakaşaya sebeb olmamak için mahkemelerin teşhir ve neşirlerinden evvel bizce tam mahrem tutulsa, adalet cihetinde hiçbir vecihle bir suç teşkil etmez. Hem bir şeyi reddetmek ayrıdır ve ilmen kabul etmemek veya amel etmemek bütün bütün ayrıdır. O risale yakın bir istikbalde gelecek bir rejimi ilmen kabul etmiyor diye bir suç olduğuna, dünyada adliyelerin bir kanunu bulunmasına ihtimal vermiyoruz.
 
 == 1800 (tekrar; ÇEVRİLMEYECEK) Elhasıl:
+   → 要するに
 
 @@ 1801
 Hayat-ı ebediyeyi mahveden ve hayat-ı dünyeviyeyi dehşetli bir zehire çeviren ve lezzetini imha eden küfr-ü mutlakı otuz seneden beri köküyle kesen ve tabiiyyunun dehşetli bir fikr-i küfrîlerini öldürmeğe muvaffak olan ve bu milletin iki hayatının saadet düsturlarını hârika hüccetleriyle parlak bir surette isbat eden ve Kur'anın hakikat-ı arşiyesine dayanan Risale-i Nur, böyle küçük bir risalenin bir-iki maddesiyle değil, belki bin kusuru dahi olsa onun binler büyük haseneleri onları affettirir diye dava ediyoruz ve isbatına da hazırız.
 
 == 1802 (tekrar; ÇEVRİLMEYECEK) Üçüncü sual:
+   → 第三の問：
 
 @@ 1803
 Bir mektubun yirmi kelimesinde beş kelime kusurlu görülse, o beş kelime sansür edilir. Mütebâkisine izin vermek bir düstur iken, Eskişehir Mahkemesi'nin dört ay tedkikten sonra, yüzbin kelime içinde zahirî nazarda zararlı tevehhüm edilen yalnız onbeş kelimeden başka bulmamasıyla ve heyet-i vekile de dört yüz sahifeli Zülfikar'ın yalnız iki sahifesinde (şimdiki kanuna uygun olmamasından) otuz sene evvel yazılan iki âyetin tefsirinden başka ⟦P355⟧ ilişmemesi ve Denizli ve Ankara ehl-i vukufu onbeş sehivden başka ilişmemesiyle ve şimdiye kadar yüzbinler adamın ıslahına vesile olmasıyla, vatana ve millete bin büyük menfaatı tahakkuk eden Risale-i Nur'a, küçük bir hizmet eden veya kendi imanını kurtardığı için bir risalesini yazan ve Emirdağı'nda garib ve ihtiyarlığıma şefkaten bana kardeşlik eden Çalışkanlar gibi rıza-yı İlahî için bana hizmet eden bîçareleri iş mevsiminde ve dehşetli kışta taht-ı tevkife almak, hükûmet-i cumhuriyenin hangi prensibiyle kabil-i tevfik olabilir? Ve hangi kanunu, müsaade etmeğe imkânı var?
@@ -276,21 +327,25 @@ Afyon Müddeiumumîsi ve Mahkeme Reisi ve A'zâlarına
 Yirmi senedir hayat-ı içtimaiyeyi ve bilhâssa böyle resmî ve ince ve siyasî hayatı terketmişim. O hallere karşı alınması lâzım gelen vaziyeti bilmiyorum ve düşünmüyorum ve düşünmesi beni cidden incitiyor. Fakat mecburiyetle başka mahkemede insafsız bir zâtın intizamsız ve mükerrer ve lüzumsuz pekçok suallerine verdiğim cevabların hâtimesi ve hülâsası olan bu intizamsız müdafaatım ve istidamda belki saded harici ve lüzumsuz tekrarat ve intizamsızlık ve aleyhime dönecek şiddetli tabirler ve bilmediğim yeni kanunlara muhalif ifadeler bulunabilir. Fakat madem hakikat üzere gidiyor, hakikatın hatırı için o kusurlara bakmamak gerektir. O istida ve müdafaatım, "Dokuz Esas" üzerine gidiyor.
 
 == 1812 (tekrar; ÇEVRİLMEYECEK) Birincisi:
+   → 第一は、
 
 @@ 1813
 Madem hükûmet-i cumhuriye, cumhuriyetteki hürriyet-i vicdan düsturuyla, dinsizlere ve sefahetçilere ilişmiyor. Elbette dindarlara ve takvacılara da ilişmemek gerektir. Ve madem dinsiz bir millet yaşamaz ve Asya din noktasında Avrupa'ya benzemez ve İslâmiyet hayat-ı şahsiye ve uhreviye cihetinde hristiyanlığa uymaz ve dinsiz bir müslüman başka dinsizler gibi olmaz. Ve bu bin seneden beri dünyayı diyanetiyle ışıklandıran ve bütün dünyanın tehacümatına karşı, salabet-i diniyesini kahramanane müdafaa eden bu vatandaki milletin bir ihtiyac-ı fıtrîsi hükmüne geçen diyanet, salahat ve bilhâssa iman hakikatlarının öğrenmesi yerlerine hiçbir terakkiyat, hiçbir medeniyet tutamaz ve o ihtiyacı onlara unutturamaz. Elbette bu vatandaki millete hükmeden bir hükûmet, Risale-i Nur'a adalet ve kanun ve asayiş cihetinde ilişemez ve iliştirmemeli.
 
 == 1814 (tekrar; ÇEVRİLMEYECEK) İkinci Esas:
+   → 第二の原則
 
 @@ 1815
 Madem bir şeyi reddetmek başkadır ve onun ile amel etmemek bütün bütün başkadır. Ve her hükûmette şiddetli muhalifler bulunur ve Mecusi hâkimiyeti altında Müslümanlar ve hükûmet-i İslâmiye-i Ömeriyede Yahudiler ve Hristiyanlar bulunması ve asayişe ve idareye ilişmeyenin hürriyet-i şahsiyesi her hükûmette vardır ve ilişilmez ve hükûmet ele bakar, kalbe bakmaz. Ve madem asayişe ve idareye ve siyasete ilişmek isteyen herhalde hiç şübhesiz gazetelerle ve dünya hâdisatı ile alâkadar olacak, tâ kendine yardım eden cereyanları ve vaziyetleri ve hâdisatı bilsin, tâ yanlış ayağını atmasın. Ve Risale-i Nur ise; şakirdlerini o derece men'etmiş ki, benim yakın dostlarım biliyorlar ki; yirmibeş senedir değil gazeteleri okumak, belki sormasını ve merak etmesini ve düşünmesini bana terkettirmiş. Şimdi on senedir, kat'iyyen dünya cereyanlarından ve vaziyetlerinden, Alman'ın mağlubiyeti ve Bolşevik'in istilasından başka hiçbir haber almayacak derecede beni hayat-ı içtimaiyeden çekmiş. Elbette ve elbette, hikmet-i hükûmet ve kanun-u siyaset ve düstur-u adalet bana ve benim gibi kardeşlerime ilişemez ve ilişen herhalde ya evhamından, ya garazından veya inadından ilişir.
 
 == 1816 (tekrar; ÇEVRİLMEYECEK) Üçüncü Esas:
+   → 第三の原則
 
 @@ 1817
 Sâbık mahkememizde bir müddeiumumînin yanlış bir mana ile Beşinci Şua'ya dair suallerinde kanun hesabına değil, belki bir ölmüş şahsın dostluğu taassubu hesabına manasız ve lüzumsuz itirazları sebebiyle bu gelecek uzunca tafsilâtı vermeğe mecbur oldum.
 
 == 1818 (tekrar; ÇEVRİLMEYECEK) Evvelâ:
+   → 第一に、
 
 @@ 1819
 Bu Beşinci Şua'yı hükûmetin eline geçmeden evvel biz mahrem tutuyorduk. Hem bütün taharrilerde bende bulunmadı. Hem maksadı yalnız avamın imanlarını şübhelerden ve müteşabih hadîsleri inkârdan kurtarmaktır. Dünya cihetine üçüncü, dördüncü derecede, dolayısıyla bakar. Hem verdiği haberler doğrudur. Hem ehl-i siyaset ve dünya ile mübareze etmiyor, yalnız ihbar eder. Hem şahısları tayin etmiyor. Küllî bir surette, bir hakikat-ı hadîsiyeyi beyan eder. Fakat o küllî hakikatı bu asırdaki dehşetli bir şahsa tam tatbik etmişler. Onun için bu senelerde yeni te'lif edilmiş zannıyla itiraz ettiler. Hem o risalenin aslı, Dâr-ül Hikmet'ten daha eskidir. Yalnız bir zaman sonra tanzim edildi, Risale-i Nur'a girdi. Şöyle ki:
@@ -329,6 +384,7 @@ Ben de dedim:
 O zâtlar benden ayrıldılar, kılınç çektiler, neticesiz Bitlis hâdisesi vücuda geldi. Az zaman sonra, harb-i umumî patladı. O ordu, din namına iştirak etti, cihada girdi. O ordudan yüzbin şehidler evliya mertebesine çıkıp beni o davamda tasdik edip kanlarıyla velayet fermanlarını imzaladılar. Her ne ise.. biraz uzun söylemeye mecbur oldum. Çünki hiçbir hissiyatla ve haricî tesiratla müteessir olmamak mahiyetinin kat'î bir hâssası bulunan adalet hakikatı namına, cüz'î ve hata hissiyat ve tarafgirlik ile bize ve Risale-i Nur'a karşı müzeyyifane hareket eden bir müddeiumumînin acib vaziyeti, beni bu uzun ifadeye sevketti.
 
 == 1831 (tekrar; ÇEVRİLMEYECEK) Dördüncü Esas:
+   → 第四の原則
 
 ## Sonraki bağlam (çevrilmeyecek)
 Eskişehir Mahkemesi, yüzer risaleleri ve mektubları dört ay tedkikten sonra yalnız yüzyirmi adamdan, onbeş adama altışar ay ceza ve bana da, yüz risaleden yalnız bir-iki risalede onbeş kelime ile bir sene ceza verebildi. Tarîkatçılık ve cem'iyetçilik ve şapka mes'elelerinde beraet ettirdiler. Biz da

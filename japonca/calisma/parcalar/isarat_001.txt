@@ -1,0 +1,595 @@
+# PARÇA isarat_001 — İşârâtü'l-İ'caz (sayfa 4–19)
+
+## Terimler (bu parçada geçenler; bağlayıcı)
+cenab i hak → 至高なるアッラー  ※Cenab-ı Hak(k)
+vacib ul vucud → 必然的に在る御方
+zat i akdes → 至聖なる御方
+hayy → 永生なる御方（ハイイ）
+sani → 造り主  ※Sâni' (masnu' = 御作品, san'at = 匠の技・御業)
+halik i zulcelal → 威厳あふれる創造主
+halik → 創造主
+rahman → 慈悲あまねく御方（ラフマーン）
+rezzak → 糧を授け給う御方（ラッザーク）
+sultan i ezeli → 無始の王者
+gaffar → よく赦し給う御方
+adl → 公正（アドル）
+ferd → 無二なる御方（ファルド）  ※İsm-i Ferd
+esma i husna → 最も美しき御名（美名）
+esma i ilahiye → アッラーの御名
+lafza i celal → 「アッラー」という威厳ある御名
+sifat i seba → 七つの御属性
+sifat → 属性  ※Allah için 御属性
+tecelli → 顕現
+celal → 威厳（ジャラール）  ※cemal ile karşıt kullanımda
+cemal → 美（ジャマール）
+kemal → 完全性  ※kemal-i intizam: 完全なる秩序; kemalât: 諸々の完成・完全性
+rububiyet → 主性（ルブービーヤ）  ※養い育て統べる主としての働き
+azamet → 偉大さ
+kudret i ezeliye → 無始の御力
+kudret → 御力  ※insan/mahluk için 力
+kelam i ezeli → 無始の御言葉
+hikmet → 叡智  ※felsefe/tabiî ilim manasında 哲学・学問; "hikmet-i beşeriye" 人間の哲学
+ihsan → 恵与  ※tasavvuf bağlamında 善美（イフサーン）
+rahmet → 慈悲
+sefkat → 慈愛
+merhamet → 憐れみ
+ars → 玉座（アルシュ）
+kuran i hakim → 英知に満ちたクルアーン
+kur an i mu ciz → 奇跡の語りなるクルアーン  ※Kur'an-ı Mu'ciz-ül Beyan
+kuran i azimussan → いと偉大なるクルアーン
+kelamullah → アッラーの御言葉
+icaz i kuran → クルアーンの奇跡性（イウジャーズ）
+i caz → 奇跡性（イウジャーズ）  ※i'caz 模倣を許さぬ奇跡性; îcaz (kısalık) ise 簡潔さ
+mucize i kubra → 最大の奇跡
+mucize → 奇跡  ※mu'cizat 諸奇跡
+ayat i tekviniye → 創造における徴
+ayet → 御言葉（アーヤ）  ※Kur'an âyeti; kevnî delil manasında 徴; sayı verirken 節
+ayat → 御言葉・徴
+sure → 章  ※sure adı §7
+tefsir → 解釈（タフスィール）  ※eser için 注釈書
+belagat → 修辞の妙（バラーガ）  ※ilm-i belâgat 修辞学
+muhammed i arabi → アラビアの人ムハンマド
+peygamber → 預言者
+resul → 使徒
+nubuvvet → 預言者性
+risalet → 使徒性
+sahs i manevi → 精神的共同人格  ※bir şahıs hakkında 霊的人格
+hadis → ハディース
+seriat → シャリーア（聖法）
+ictihad → 独自の法解釈の努力（イジュティハード）
+vacib → 必須（ワージブ）  ※kelâm/felsefede 必然（的存在）
+dua → 祈願  ※du'a
+tesbih → 讃美（タスビーフ）  ※alet ise 数珠
+tahmid → 称讃（タフミード）
+hamd → 称讃
+zikir → 唱念（ズィクル）  ※"söz etme" manasında 言及
+fikir → 思索・考え
+sukur → 感謝
+ubudiyet → しもべとしての務め（ウブーディーヤ）
+ibadet → 崇拝行為（イバーダ）
+abd → しもべ
+iman → 信仰（イーマーン）  ※parantez yalnız ilk geçişte
+hakaik i kuraniye → クルアーンの諸真理
+hakikat → 真理  ※bir şeyin iç yüzü manasında 真実相・実相
+hakaik → 諸真理
+tevhid → 唯一性の信仰（タウヒード）
+kafir → 不信仰者
+munafik → 偽信者
+hasir → 復活（ハシュル）  ※haşr-i cismanî 肉体の復活, haşr-i a'zam 最大の復活
+kiyamet → 終末（キヤーマ）  ※kıyamet günü 復活の日
+ahiret → 来世
+saadet i ebediye → 永遠の幸福
+cennet → 楽園  ※cennet-i a'lâ 至高の楽園, Firdevs フィルダウス
+kevser → カウサル
+cin → ジン
+alem i gayb → 不可視界
+alem i sehadet → 可視界
+gayb → 不可視（ガイブ）  ※gaybî 不可視界よりの
+dunya → 現世  ※yerküre/âlem manasında 世界
+baki → 永続する
+beka → 永続
+ezeli → 無始の
+ebedi → 永遠の
+imkan → 可能性（イムカーン）  ※kelâm; mümkinat 可能的存在
+mevcudat → 存在物
+mahlukat → 被造物
+kainat → 万有  ※bağlama göre 宇宙
+alem → 世界
+nizam → 秩序
+intizam → 整然たる秩序
+esbab → 諸原因  ※sebeb 原因
+devr → 循環と無限遡及  ※kelâm terimi devr ve teselsül
+muhal → 不可能  ※farz-ı muhal: 不可能を仮定するならば
+kalb → 心  ※organ ise 心臓
+ruh → 魂  ※霊魂; "Ruh-ul Kudüs" 聖なる霊
+akil → 理性
+sirr i → 秘義  ※latife olarak sır: 秘奥（スィッル）
+mahiyet → 本質
+istidad → 素質
+hiss i kabl el vuku → 予感
+acz → 無力  ※âciz 無力なる
+ihlas → 至誠（イフラース）
+siddik → 誠実なる  ※(R.A.) lakabı: スィッディーク
+muhabbet → 愛
+israf → 浪費
+rizk → 糧（リズク）
+sevab → 報奨
+nev i beser → 人類
+velayet → 聖者性（ワラーヤ）
+veli → 聖者（ワリー）  ※evliya 聖者たち
+kesf → 霊的開示（カシュフ）  ※fennî keşif: 発見
+mursid → 導師（ムルシド）
+tevafuk → 符合（タワーフク）
+ehl i tahkik → 究明の学徒
+risale i nur → 『リサーレイ・ヌール』  ※kitap külliyatı; 『』ile
+nur talebe → ヌールの学徒
+risale → 論考
+risaleler → 諸論考
+eski said → 旧サイード
+yeni said → 新サイード
+said → サイード
+ustad → 師  ※hitapta わが師よ／師; Üstadımız われらの師
+sozler → 『言葉集』  ※tek söz: 第〜の言葉
+soz → 言葉  ※Yirminci Söz: 第二十の言葉
+mektubat → 『書簡集』  ※mektubat-ı Samedaniye ise サマドなる御方の書簡
+mektub → 書簡  ※Yirminci Mektub: 第二十の書簡; sıradan mektup: 手紙
+sua → 光線  ※Yedinci Şua: 第七の光線
+isarat ul i caz → 『奇跡性の示唆』
+zerre → 微粒子
+sunuhat → 『閃き』
+rumuz → 『暗示』  ※eser adıysa
+medrese → メドレセ（イスラーム学院）
+tahiri → ターヒリ
+zubeyr → ズベイル
+ceylan → ジェイラン  ※Türkçe kelime olarak ガゼル
+sungur → スングル
+bayram → バイラム  ※dinî bayram: 祭り（イード）
+muhyiddin i arabi → ムフイーッディーン・イブン・アラビー
+celaleddin i suyuti → スユーティー
+adem → アーダム  ※aleyhisselâm; "adem" (yokluk) ise 無
+yusuf → ユースフ  ※Türk şahıs: ユスフ
+van → ヴァン
+harb i umumi → 世界大戦  ※Birinci: 第一次世界大戦
+hurriyet → 自由  ※Hürriyetin ilanı/devri: 立憲自由（1908年）
+alem i insaniyet → 人類世界
+unsur → 元素・要素  ※kavmî bağlamda 民族
+anasir i erbaa → 四大元素
+manzume i semsiye → 太陽系
+hakim → 英明なる御方（ハキーム）  ※Hakîm (hikmet sahibi); Hâkim (hükmeden) ise 統治者・裁定者; mahkeme hâkimi 裁判官; felsefeci "hakîm/hükema" 哲人
+rahim → 慈愛深き御方（ラヒーム）
+latif → 精妙なる御方  ※Allah'ın ismi Latîf; sıfat ise 麗しい・精妙な
+murebbi → 養い育て給う御方
+muhyi → 生を与え給う御方
+mumit → 死を与え給う御方
+ism i → 御名  ※İsm-i Rahman: 「慈悲あまねく御方」の御名
+vehim → 妄想・思い過ごし
+vesvese → 囁き（ワスワサ）・疑念
+emanet i kubra → 最大の信託
+hilkat → 創造
+hak → 真理・権利・正当  ※bağlama göre; ihkak-ı hak 権利の実現
+vucud → 存在  ※beden manasında 身体
+pencere → 窓（第二十一の窓）  ※Yirmibirinci Pencere
+besmele → バスマラ
+tercuman → 代弁者  ※mecazî
+vesselam → 平安あれ（ワッサラーム）
+mazhar → 顕れの場
+ziya → 光輝  ※nur'dan ayrı
+mesreb → 流儀
+kesret → 多
+meslek → 道筋  ※velayet mesleği
+mutesabihat → 多義的なる御言葉（ムタシャービハート）
+erzurum → エルズルム
+hisset → 吝嗇
+deha → 天才的知性  ※kör, bir gözlü dehâ
+malik → 所有し給う御方（マーリク）  ※ism-i İlahî
+dustur → 規範
+tesanud → 連帯
+cezalet → 力強い格調  ※üslûb-u Kur'an
+ehl i nifak → 偽信の徒
+insa → 築き上げること（インシャー）
+suyuti ed durerul muntesire → スユーティー『アッ・ドゥラル・アル・ムンタスィラ』
+horhor → ホルホル  ※medresesi
+kitab i kebir i kainat → 万有という大いなる書物
+esbab i zahiriye → 外面の諸原因
+tanzim → 秩序づけ  ※fiil-i tanzim
+mertebe → 位階  ※Lem'a-i Arabiye
+sefik → シェフィク
+kull → 全体（クッル）
+kulli → 普遍なるもの（クッリー）
+cuzi → 個別なるもの（ジュズイー）
+camiiyet → 包括性
+zaruret → やむを得ぬ必要  ※fıkhî
+icma → 合意（イジュマー）
+insaniyet i kubra → 最大の人間性
+mureccih → 後押しするもの  ※teşri bahsinde
+muhakkik → 究明の学者／究明を極めた
+mudur → 行政長  ※nahiye müdürü
+mevcud → 存在し給う御方（マウジュード）  ※isim
+kelime → 句（第一の句…第十一の句）  ※Yirminci Mektub'un onbir kelimesi
+telvih → 仄めかし（テルヴィーフ）
+
+## Önceki bağlam (çevrilmeyecek)
+
+
+## BİRİMLER
+
+== 1 (tekrar; ÇEVRİLMEYECEK) Risale-i Nur Külliyatından
+
+@@ 2 [başlık]
+İŞARAT-ÜL İ'CAZ
+
+== 3 (tekrar; ÇEVRİLMEYECEK) Müellifi
+   → 著者
+
+== 4 (tekrar; ÇEVRİLMEYECEK) Bedîüzzaman Said Nursi
+   → ベディウッザマン・サイード・ヌルスィー
+
+== 5 (tekrar; ÇEVRİLMEYECEK) Mütercimi
+
+== 6 (tekrar; ÇEVRİLMEYECEK) Abdülmecid Nursî
+
+== 7 (tekrar; ÇEVRİLMEYECEK) بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ 
+
+== 9 (tekrar; ÇEVRİLMEYECEK) Tenbih:
+
+@@ 10
+İşarat-ül İ'caz Tefsiri; eski Harb-i Umumî'nin birinci senesinde, cephe-i harbde, me'hazsiz ve kitab mevcud olmadığı halde te'lif edilmiştir. Harb zamanının zaruretinden başka, dört sebebe binaen gayet muhtasar ve îcazlı bir tarzda yazılmış; Fatiha ve nısf-ı evvel daha mücmel, daha muhtasar kalmıştır.
+
+== 11 (tekrar; ÇEVRİLMEYECEK) Evvelâ:
+   → 第一に、
+
+@@ 12
+O zaman, izaha müsaade etmiyordu. Eski Said, îcazlı ve kısa tabiratla ifade-i meram ediyordu.
+
+== 13 (tekrar; ÇEVRİLMEYECEK) Sâniyen:
+   → 第二に、
+
+@@ 14
+Gayet zeki olan kendi talebelerinin derece-i fehimlerini düşünüyordu, başkaların anlamalarını düşünmüyordu.
+
+== 15 (tekrar; ÇEVRİLMEYECEK) Sâlisen:
+   → 第三に、
+
+@@ 16
+Eski Said, en dakik ve en ince olan nazm-ı Kur'andaki îcazlı olan i'cazı beyan ettiği için, kısa ve ince düşmüştür. Fakat şimdi ise Yeni Said nazarıyla mütalaa ettim. Elhak, Eski Said'in bütün hatiatıyla beraber, şu tefsirdeki tedkikat-ı âliyesi, onun bir şaheseridir. Yazıldığı vakit daima şehid olmaya hazırlandığı için, hâlis bir niyet ile ve belâgatın kanunlarına ve ulûm-u Arabiyenin düsturlarına tatbik ederek yazdığı için hiçbirini cerhedemedim. Belki Cenab-ı Hak, bu eseri ona keffaret-i zünub yapacak ve bu tefsiri de tam anlayacak adamları yetiştirecek inşâallah.
+
+@@ 17
+Eğer Birinci Harb-i Umumî gibi mâniler olmasaydı, tefsirin şu birinci cildi, i'caz vücuhundan olan i'caz-ı nazmîyi beyan ettiği gibi, diğer cüzler ve mektublar da müteferrik hakaik-i tefsiriyeyi içine alsaydı, Kur'an-ı Mu'ciz-ül Beyan'a güzel bir tefsir-i câmi' olurdu. Belki inşâallah, şu cüz'-i tefsir ve altmışaltı aded, belki yüzotuz aded "Sözler" ve "Mektubat" Risaleleriyle beraber me'haz olursa, ileride bahtiyar bir heyet öyle bir tefsir-i Kur'anî yazsın, inşâallah...
+
+== 18 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+== 19 (tekrar; ÇEVRİLMEYECEK) Haşiye:
+   → 〔原注：
+
+@@ 20
+Bu hârika tefsirde, münafıklar hakkında olan oniki âyet ile muannid kâfirler için olan iki âyetin izahat ve tafsilâtının içinde çok münasebat-ı belâgatı çoklar anlamayacak ve istifade etmeyecek ehemmiyetsiz nüktelerinin zikredilmesinin sırrı ve diğer âyetlerdeki tahkike ve izaha muhalif olarak mahiyet-i küfriyenin tafsilâtına ve ehl-i nifakın temessük ettikleri şübhelerine pek az temas edilmesinin hikmeti ve yalnız elfaz-ı Kur'aniyenin ince işarat ve delaletlerinin ehemmiyetle beyan edilmesinin sebebi üç nüktedir:
+
+== 21 (tekrar; ÇEVRİLMEYECEK) Birinci Nükte:
+   → 第一の機微
+
+@@ 22
+Bidayet-i zuhur-u İslâmiyette muannid ve kitabsız kâfirlerin ve nifaka giren eski dinlerin münafıkları gibi, aynen bu zaman-ı âhirde bir naziresi çıkacağını, ders-i Kur'anîden gelen bir sünuhat ile Eski Said hissetmiş. Münafıklar hakkındaki âyetleri izah ile en ince nükteleri beyan etmiş, fakat mütalaacıların zihnini bulandırmamak için mahiyet-i mesleklerini ve istinad noktalarını mücmel bırakmış, izah etmemiş. Zâten Risale-i Nur'un mesleği odur ki; zihinlerde bir iz bırakmamak için, sair ülemaya muhalif olarak, muarızların şübhelerini zikretmeden öyle bir cevab verir ki, daha vehim ve vesveseye yer kalmaz. Eski Said bu tefsirde, Risale-i Nur gibi, zihinleri bulandırmamak için yalnız belâgat noktasında lafzın delaletine ve işaratına ehemmiyet vermiş.
+
+== 23 (tekrar; ÇEVRİLMEYECEK) İkinci Nükte:
+   → 第二の機微
+
+@@ 24
+Madem Kur'an-ı Hakîm'in her harfinin okunmasıyla öyle bir kıymeti olur ki; bir harf on, yüz, bin ve binler sevabı ve bâki meyve-i uhrevîyi verecek mahiyettedir; elbette Eski Said'in bu tefsirinde bir saç gibi, bir zerre gibi, Kur'anın kelimatına temas eden nükteleri izah etmesi israf değil, ehemmiyetsiz değil. Belki göz kapaklarının kirpikleri ve belki gözbebeğinin zerreleri gibi kıymetli olduğunu hissetmiş ki, o dehşetli harb içinde bu incecik saç gibi münasebetleri yazmaktan ve düşünmekten, avcı hattında düşman gülleleri onu şaşırtmamış, ondan vazgeçirmemiş.
+
+@@ 25
+{(Haşiye): Acaba böyle bir adam, hiç mümkün müdür ki; dini siyasete, dünyaya âlet etsin. Bu ittihamı yapanların, ne derece adaletten hariç bir zulüm ettikleri anlaşılır. Nur Talebelerinden Zübeyr, Bayram }
+
+== 26 (tekrar; ÇEVRİLMEYECEK) Üçüncü Nükte:
+   → 第三の機微
+
+@@ 27
+Türkçeye tercümesi, Arabçadaki cezalet, belâgat ve hârika kıymetini muhafaza edememiş. Bazan da muhtasar gitmiş. İnşâallah Arabî tefsir bu tercümenin âhirinde bir mâni' olmazsa neşredilecek, tercümedeki noksanlarını izale edecek. Fakat Arabî tefsirde tevafukun enva'ından çok hârikalar vardır, beşer ihtiyarı karışmamıştır. Onun için o matbuun aynı tarzında -imkânı varsa- mümkün olduğu kadar çalışmak lâzımdır ki, alâmet-i makbuliyet olan o hârikalar kaybolmasın.
+
+== 28 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+== 29 (tekrar; ÇEVRİLMEYECEK) بِاسْمِهِ سُبْحَانَهُ 
+   → بِاسْمِهِ سُبْحَانَهُ［あらゆる欠如から超絶し給うアッラーの御名によって］
+
+@@ 30
+Kırk sene evvel Harb-i Umumî'de, cephede avcı hattında bazan at üstünde te'lif edilen bu İşarat-ül İ'caz Tefsirinin bir kısmını Üstadımızdan ders aldık. İlm-i Belâgatı ve kavaid-i Arabiyeyi bilmediğimiz halde, aldığımız ders ile bundaki bir sırr-ı azîmi fehmettik ki; bu İşarat-ül İ'caz Tefsiri, hakikaten hârikadır. Bu tefsir, Kur'anın vücuh-u i'cazından yalnız nazmındaki i'cazı hârika bir tarzda göstermesi münasebetiyle dört noktayı beyan ediyoruz:
+
+== 31 (tekrar; ÇEVRİLMEYECEK) Birincisi:
+   → 第一は、
+
+@@ 32
+Madem Kur'an kelâmullahtır; umum asırlar üzerinde ve arkasında oturan muhtelif tabaka tabaka olarak dizilmiş bütün nev'-i beşere hitab ediyor, ders veriyor. Hem bu kâinat Hâlık-ı Zülcelal'inin kelâmı olarak rububiyetin en yüksek mertebesinden çıkıp, bu binler muhtelif tabaka muhatablarla konuşuyor, umumunun bütün suallerine ve ihtiyaçlarına cevab veriyor; elbette manaları, küllî ve umumîdir. Beşer kelâmı gibi mahsus bir zamana, muayyen bir taifeye ve cüz'î bir manaya inhisar etmiyor. Bütün cinn ve insin binler muhtelif tabakada olan efkâr ve ukûl ve kulûb ve ervahının herbirisine lâyık gıdaları veriyor, dağıtıyor.
+
+== 33 (tekrar; ÇEVRİLMEYECEK) İkincisi:
+   → 第二は、
+
+@@ 34
+Kelâm-ı Ezelî'den gelen ve bütün asırları ve bütün tavaif-i nev'-i beşeri muhatab ittihaz eden Kur'an-ı Hakîm'in gayet küllî manalarının, cevherlerinin sadefi hükmünde olan lafz-ı Kur'anî, elbette küllîdir. Yalnız kıraatında herbir harfinin on, yüz, bin ve binler ve eyyam-ı mübarekede otuz bine kadar sevab-ı uhrevî ve meyve-i Cennet veren huruf-u Kur'aniyenin herbirinde mevcudiyeti kat'î olan i'cazın bir kısmını bu tefsirde gördük.
+
+== 35 (tekrar; ÇEVRİLMEYECEK) Üçüncüsü:
+   → 第三は、
+
+@@ 36
+Bir şeyin hüsn ü cemali, o şeyin mecmuunda görünür. Cüz'lere ayrıldığı vakit, mecmuunda görünen hüsn ü cemal, parçalarında görünmez. O şeyin umumunda tezahür eden nakş ve güzellik, herbir kısmında aranmaz. Görünmediği vakit, görünmemesi onun sebeb-i kusuru tevehhüm edilmez. Böyle olmasına rağmen, Kur'an-ı Hakîm'in sure ve âyetlerinde görünen mu'cize-i nazm, hey'at ve keyfiyat itibariyle tahlil edildiği vakit, başka bir tarzda yine kendini ehl-i tedkike gösteriyor. İşte bu İşarat-ül İ'caz Arabî Tefsiri, i'caz-ı Kur'anın yedi menbaından bir menbaı olan nazmındaki cezaleti, en ince esrarına kadar beyan ve izhar ediyor. Kur'an-ı Hakîm'in on, yüz, bin ve binler ve eyyam-ı mübarekede otuz bine kadar semere-i uhrevî veren hurufatının herbirine ait, İşarat-ül İ'caz'ın a'zamî ihtimam ile onlardaki i'cazı göstermeye çalışması, elbette israf değil ayn-ı hakikattır.
+
+== 37 (tekrar; ÇEVRİLMEYECEK) Dördüncüsü:
+   → 第四は、
+
+@@ 38
+Kur'an-ı Hakîm'in Kelâm-ı Ezelî'den gelmesi ve bütün asırlardaki bütün tabakat-ı beşere hitab etmesi hasebiyle, manasında bir câmiiyet ve külliyet-i hârika vardır. İnsandaki akıl ve lisan gibi, bir anda yalnız bir mes'eleyi düşünmek ve yalnız bir lafzı söylemek gibi cüz'î değil, göz misillü muhit bir nazara sahib olmak gibi, Kelâm-ı Ezelî dahi bütün zamanı ve bütün taife-i insaniyeyi nazara alan bir külliyette bir kelâm-ı İlahîdir. Elbette onun manası, beşer kelâmı gibi cüz'î bir manaya ve hususî bir maksada münhasır değildir. Bu sebebden, bütün tefsirlerde görünen ve sarahat, işaret, remiz, îma, telvih, telmih gibi tabakalarla müfessirînin beyan ettikleri manalar, kavaid-i Arabiyeye ve usûl-ü nahve ve usûl-ü dine muhalif olmamak şartıyla, o manalar, o kelâmdan bizzât muraddır, maksuddur.
+
+@@ 39
+Tahirî, Zübeyr, Sungur, Ziya, Ceylan, Bayram
+
+@@ 40 [başlık]
+İfadet-ül Meram
+
+@@ 41
+Kur'an-ı Azîmüşşan bütün zamanlarda gelip geçen nev'-i beşerin tabakalarına, milletlerine ve ferdlerine hitaben Arş-ı A'lâdan îrad edilen İlahî ve şümullü bir nutuk ve umumî, Rabbanî bir hitabe olduğu gibi; bilinmesi, bir ferdin veya küçük bir cemaatin iktidarından hariç olan ve bilhâssa bu zamanda, dünya maddiyatına ait pek çok fenleri ve ilimleri câmi'dir.
+
+@@ 42
+Bu itibarla zamanca, mekânca, ihtisasça daire-i ihatası pek dar olan bir ferdin fehminden ve karihasından çıkan bir tefsir, bihakkın Kur'an-ı Azîmüşşan'a tefsir olamaz. Çünki Kur'anın hitabına muhatab olan milletlerin, insanların ahval-i ruhiyelerine ve maddiyatlarına, câmi' bulunduğu ince fenlere, ilimlere bir ferd vâkıf ve sahib-i ihtisas olamaz ki, ona göre bir tefsir yapabilsin. Hem bir ferdin mesleği ve meşrebi taassubdan hâlî olamaz ki, hakaik-i Kur'aniyeyi görsün, bîtarafane beyan etsin. Hem bir ferdin fehminden çıkan bir dava, kendisine has olup, başkası o davanın kabulüne davet edilemez. Meğer ki bir nevi icmaın tasdikine mazhar ola.
+
+@@ 43
+Binaenaleyh Kur'anın ince manalarının ve tefsirlerde dağınık bir surette bulunan mehasininin ve zamanın tecrübesiyle fennin keşfi sayesinde tecelli eden hakikatlarının tesbitiyle, herbiri birkaç fende mütehassıs olmak üzere muhakkikîn-i ülemadan yüksek bir heyetin tedkikatıyla, tahkikatıyla bir tefsirin yapılması lâzımdır. Nitekim kanunî hükümlerin tanzim ve ıttıradı, bir ferdin fikrinden değil, yüksek bir heyetin nazar-ı dikkat ve tedkikatından geçmesi lâzımdır ki, umumî bir emniyeti ve cumhur-u nâsın itimadını kazanmak üzere millete karşı bir kefalet-i zımniye husule gelsin ve icma-ı millet hücceti elde edebilsin.
+
+@@ 44
+Evet Kur'an-ı Azîmüşşan'ın müfessiri, yüksek bir dehâ sahibi ve nafiz bir içtihada mâlik ve bir velayet-i kâmileyi haiz bir zât olmalıdır. Bilhâssa bu zamanlarda, bu şartlar ancak yüksek ve azîm bir heyetin tesanüdüyle ve o heyetin telahuk-u efkârından ve ruhlarının tenasübüyle birbirine yardım etmesinden ve hürriyet-i fikirlerinden ve taassublarından âzade olarak tam ihlaslarından doğan dâhî bir şahs-ı manevîde bulunur. İşte Kur'anı ancak böyle bir şahs-ı manevî tefsir edebilir.
+
+@@ 45
+Çünki "Cüzde bulunmayan, küllde bulunur" kaidesine binaen, her ferdde bulunmayan bu gibi şartlar, heyette bulunur.
+
+@@ 46
+Böyle bir heyetin zuhurunu çoktan beri bekliyorken, hiss-i kabl-el vuku' kabîlinden olarak, memleketi yıkıp yakacak büyük bir zelzelenin arefesinde bulunduğumuz zihne geldi.
+
+@@ 47
+{(Haşiye-1): Evet Van'da Horhor Medresemizin damında esna-yı derste, büyük bir zelzelenin gelmekte olduğunu söyledi. Hakikaten söylediği gibi, az bir zaman sonra Harb-i Umumî başladı. Hamza, Mehmed Şefik, Mehmed Mihri}
+
+@@ 48
+"Bir şey tamamıyla elde edilemediği takdirde o şeyi tamamıyla terketmek caiz değildir" kaidesine binaen, acz ve kusurumla beraber; Kur'anın bazı hakikatlarıyla, nazmındaki i'cazına dair bazı işaretleri tek başıma kaydetmeye başladım. Fakat Birinci Harb-i Umumî'nin patlamasıyla Erzurum'un Pasinler'in dağ ve derelerine düştük. O kıyametlerde, o dağ ve tepelerde fırsat buldukça, kalbime gelenleri, birbirine uymayan ibarelerle, o dehşetli ve muhtelif hallerde yazıyordum. O zamanlarda, o gibi yerlerde, müracaat edilecek tefsirlerin, kitabların bulunması mümkün olmadığından; yazdıklarım yalnız sünuhat-ı kalbiyemden ibaret kaldı. Şu sünuhatım eğer tefsirlere muvafık ise, nurun alâ nur; şayet muhalif cihetleri varsa, benim kusurlarıma atfedilebilir. Evet tashihe muhtaç yerleri vardır, fakat hatt-ı harbde büyük bir ihlas ile, şehidler arasında yazılıp giydirilen o yırtık ibarelerin tebdiline (şehidlerin kan ve elbiselerinin tebdiline cevaz verilmediği gibi) cevaz veremedim ve kalbim razı olmadı. Şimdi de razı değildir, çünki o zamandaki ihlas ve hulûsu şimdi bulamıyorum.
+
+@@ 49
+{(Haşiye-2): Yeni Said, Risale-i Nur'daki hakikî ihlas ile yine o ihlası buldu. Yeni Said, aynı ihlas ile baktı, tashih yerini bulamadı. Demek sünuhat-ı Kur'aniye olduğundan, i'caz-ı Kur'aniye onu yanlışlardan himaye etmiş. Nur Talebeleri}
+
+@@ 50
+Maahâza kaleme aldığım şu İşarat-ül İ'caz adlı eserimi, hakikî bir tefsir niyetiyle yapmadım; ancak ülema-yı İslâmdan ehl-i tahkikin takdirlerine mazhar olduğu takdirde, uzak bir istikbalde yapılacak yüksek bir tefsire bir örnek ve bir me'haz olmak üzere o zamanların insanlarına bir yadigâr maksadıyla yaptım.
+
+== 51 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+@@ 52 [başlık]
+Kur'an Nedir? Tarifi Nasıldır?
+
+@@ 53
+Kur'an, şu kitab-ı kebir-i kâinatın bir tercüme-i ezeliyesi.. ve âyât-ı tekviniyeyi okuyan mütenevvi dillerinin tercüman-ı ebedîsi.. ve şu âlem-i gayb ve şehadet kitabının müfessiri.. ve zeminde ve gökte gizli esma-i İlahiyenin manevî hazinelerinin keşşafı.. ve sutûr-u hâdisatın altında muzmer hakaikin miftahı.. ve âlem-i şehadette âlem-i gaybın lisanı.. ve şu âlem-i şehadet perdesi arkasında olan ve âlem-i gayb cihetinden gelen iltifatat-ı ebediye-i Rahmaniye ve hitabat-ı ezeliye-i Sübhaniyenin hazinesi.. ve şu İslâmiyet âlem-i manevîsinin güneşi, temeli, hendesesi.. ve avalim-i uhreviyenin mukaddes haritası.. ve zât ve sıfât ve esma ve şuun-u İlahiyenin kavl-i şârihi, tefsir-i vâzıhı, bürhan-ı katı'ı, tercüman-ı satı'ı.. ve şu âlem-i insaniyetin mürebbisi.. ve insaniyet-i kübra olan İslâmiyetin mâ' ve ziyası.. ve nev'-i beşerin hikmet-i hakikiyesi.. ve insaniyeti saadete sevkeden hakikî mürşidi ve hâdîsi... ve insanlara hem bir kitab-ı şeriat, hem bir kitab-ı dua, hem bir kitab-ı hikmet, hem bir kitab-ı ubudiyet, hem bir kitab-ı emr ü davet, hem bir kitab-ı zikir, hem bir kitab-ı fikir, hem insanın bütün hacat-ı maneviyesine merci' olacak çok kitabları tazammun eden tek, câmi' bir kitab-ı mukaddes.. hem bütün evliya ve sıddıkînin ve urefa ve muhakkikînin muhtelif meşreblerine ve ayrı ayrı mesleklerine, herbirindeki meşrebin mezâkına lâyık ve o meşrebi tenvir edecek ve herbir mesleğin mesâkına muvafık ve onu tasvir edecek birer risale ibraz eden mukaddes bir kütübhane hükmünde bir kitab-ı semavîdir.
+~~ BENZER sozler:02277
+~~ KAYNAK: (Ondokuzuncu Söz'de beyan edildiği ve sair sözlerde isbat edildiği gibi) Kur'an, şu kitab-ı kebir-i kâinatın bir tercüme-i ezeliyesi.. ve âyât-i tekviniyeyi okuyan mütenevvi dillerinin tercüman-ı ebedîsi.. ve şu âlem-i gayb ve şehadet kitabının müfessiri... Ve zeminde ve gökte gizli esma-i İlahiyenin manevî hazinelerinin keşşafı.. ve sutur-u hâdisatın altında muzmer hakaikın miftahı.. ve âlem-i şehadette âlem-i gaybın lisanı.. ve şu âlem-i şehadet perdesi arkasında olan âlem-i gayb cihetinden gelen iltifatat-ı ebediye-i Rahmaniye ve hitabat-ı ezeliye-i Sübhaniyenin hazinesi.. ve şu İslâmiyet âlem-i manevîsinin güneşi, temeli, hendesesi.. ve avalim-i uhreviyenin mukaddes haritası... Ve zât ve sıfât ve esma ve şuun-u İlahiyenin kavl-i şârihi, tefsir-i vâzıhı, bürhan-ı katı'ı, tercüman-ı satı'ı... Ve şu âlem-i insaniyetin mürebbisi.. ve insaniyet-i kübra olan İslâmiyetin mâ ve ziyası.. ve nev'-i beşerin hikmet-i hakikiyesi.. ve insaniyeti saadete sevkeden hakikî mürşidi ve hâdîsi... ve insana hem bir kitab-ı şeriat, hem bir kitab-ı dua, hem ⟦P367⟧ bir kitab-ı hikmet, hem bir kitab-ı ubudiyet, hem bir kitab-ı emir ve davet, hem bir kitab-ı zikir, hem bir kitab-ı fikir, hem bütün insanın bütün hacat-ı maneviyesine merci' olacak çok kitabları tazammun eden tek, câmi' bir Kitab-ı Mukaddes'tir. Hem bütün evliya ve sıddıkîn ve urefa ve muhakkikînin muhtelif meşreblerine ve ayrı ayrı mesleklerine, her birindeki meşrebin mezâkına lâyık ve o meşrebi tenvir edecek ve herbir mesleğin mesâkına muvafık ve onu tasvir edecek birer risale ibraz eden mukaddes bir kütübhane hükmünde bir Kitab-ı Semavî'dir.
+~~ ÇEVİRİSİ: （第十九の言葉において説き明かされ、そのほかの言葉において証明されているように、）クルアーンとは、この万有という大いなる書物の、無始の翻訳であり……、創造における徴を読み上げる、その多種多様な言語の、永遠の代弁者であり……、この不可視界と可視界という書物の、解釈者であり……、大地と天とに隠された、アッラーの御名の内なる宝庫を開き明かすものであり……、出来事の行の下に秘められた、諸真理の鍵であり……、可視界における、不可視界の舌であり……、この可視界の帳の背後にある不可視界の側から来る、慈悲あまねく御方（ラフマーン）の永遠の御厚情と、至聖なる御方の無始の語りかけとの宝庫であり……、このイスラームの精神的世界の太陽、土台、設計図であり……、来世の諸世界の聖なる地図であり……、アッラーの御本質と御属性と御名と御働きの本然（シュウーナート）とを説き明かす言葉、明らかなる解釈（タフスィール）、決定的な論証、輝かしき代弁者であり……、この人類世界の養い育て手であり……、最大の人間性たるイスラームの、水にして光輝であり……、人類の真の叡智であり……、人類を幸福へと向かわせる、真の導師（ムルシド）にして導き手であり……、人間にとって、シャリーアの書であるとともに、祈願の書であり、また⟦P367⟧叡智の書であり、また、しもべとしての務めの書であり、また、命令と呼びかけの書であり、また、唱念（ズィクル）の書であり、また、思索の書であり、また、全人類のあらゆる精神的な必要の拠り所となる数多くの書を内に含む、ただ一つの、すべてを兼ね備えた聖なる書である。それはまた、すべての聖者（ワリー）たちと、誠実なる人々（スィッディーク）と、知者（アーリフ）たちと、究明者たちとの、さまざまに異なる流儀とそれぞれの道筋とに対して、一つひとつの流儀の味わいにふさわしく、その流儀を照らし出し、また、一つひとつの道筋の趣旨にかない、それを描き出す、それぞれ一篇の論考を差し出す、聖なる書庫にも等しい、天啓の書である。
+~~ BENZER sozler:01567
+~~ KAYNAK: İşte Rabbimizi bize tarif eden Kur'an-ı Hakîm; şu kitab-ı kebir-i kâinatın bir tercüme-i ezeliyesi... Şu sahaif-i Arz ve Semada müstetir künuz-u esma-i İlahiyenin keşşafı... Şu sutur-u hâdisatın altında muzmer hakaikın miftahı... Şu âlem-i şehadet perdesi arkasındaki âlem-i gayb cihetinden gelen iltifatat-ı Rahmaniye ve hitabat-ı ezeliyenin hazinesi... Şu âlem-i maneviye-i İslâmiyenin güneşi, temeli, hendesesi... Avalim-i uhreviyenin haritası... Zât ve sıfât ve şuun-u İlahiyenin kavl-i şârihi, tefsir-i vâzıhı, bürhan-ı nâtıkı, tercüman-ı sâtı'ı... Şu âlem-i insaniyetin mürebbisi, hikmet-i hakikîsi, mürşid ve hâdîsi... Hem bir kitab-ı hikmet ve şeriat, hem bir kitab-ı dua ve ubudiyet, hem bir kitab-ı emir ve davet, hem bir kitab-ı zikir ve marifet gibi; bütün hacat-ı maneviyesine karşı birer kitab ve bütün muhtelif ehl-i mesalik ve meşarib olan evliya ve sıddıkînin, asfiya ve muhakkikînin (her birinin) meşreblerine lâyık birer risale ibraz eden bir "Kütübhane-i Mukaddese"dir.
+~~ ÇEVİRİSİ: さて、われらの主をわれらに知らせてくれる、英知に満ちたクルアーンとは、この万有という大いなる書物の、無始の翻訳であり……、大地と天というこれらの頁に隠された、アッラーの御名の宝庫を開き明かすものであり……、これらの出来事の行の下に秘められた、諸真理の鍵であり……、この可視界の帳の背後にある不可視界の側から来る、慈悲あまねく御方（ラフマーン）の御厚情と、無始の語りかけとの宝庫であり……、このイスラームの精神的世界の太陽、土台、設計図であり……、来世の諸世界の地図であり……、アッラーの御本質と御属性と御働きの本然（シュウーナート）とを説き明かす言葉、明らかなる解釈（タフスィール）、語る論証、輝かしき代弁者であり……、この人類世界の養い育て手、真の叡智、導師（ムルシド）にして導き手である……。それはまた、叡智とシャリーアの書であり、祈願としもべとしての務めの書であり、命令と呼びかけの書であり、唱念とアッラーを知ること（マアリファトゥッラー）の書である。このように、人類のあらゆる精神的な必要に対してそれぞれ一冊の書を示し、また、さまざまな道と流儀とをもつ、すべての聖者たちと誠実なる人々（スィッディーク）、清められし人々（アスフィヤー）と究明者たちの、その一人ひとりの流儀にふさわしい、それぞれ一篇の論考を示す、一つの「聖なる書庫」なのである。
+
+== 54 (tekrar; ÇEVRİLMEYECEK) Kur'an arş-ı a'zamdan, ism-i a'zamdan, her ismin mertebe-i a'zamından geldiği için, Onikinci Söz'de beyan ve isbat edildiği gibi; Kur'an, bütün âlemlerin Rabbi …
+   → クルアーンは、至大なる玉座（アルシュ）から、最大の御名（イスム・アーザム）から、一つひとつの御名の最大の位階から下されたものであるがゆえに、（第十二の言葉において説き明かされ、証明されているように、）クルアーンは、あらゆる世界の主であられる…
+
+== 55 (tekrar; ÇEVRİLMEYECEK) Kur'an, asırları muhtelif bütün enbiyanın kitablarını ve meşrebleri muhtelif bütün evliyanın risalelerini ve meslekleri muhtelif bütün asfiyanın eserlerini icma…
+   → クルアーンは、時代を異にするすべての預言者たちの啓典と、流儀を異にするすべての聖者たちの論考と、道筋を異にするすべての清められし人々（アスフィヤー）の著作とを、要約して内に含むものである。その六方は輝かしく、妄想と疑念との暗闇から清められて…
+
+== 56 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
+
+== 57 (tekrar; ÇEVRİLMEYECEK) بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ 
+   → بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ［「慈悲あまねく慈愛深きアッラーの御名によって」］
+
+@@ 58
+⟦A1: اَلرَّحْمٰنُ ٭ عَلَّمَ الْقُرْاٰنَ ٭ خَلَقَ اْلاِنْسَانَ ٭ عَلَّمَهُ الْبَيَانَ ٭⟧ [Meali: "Rahmân ve Rahîm olan Allahın adıyla. O Rahmân ki Kurânı öğretti. İnsanı yarattı. Ona anlamayı ve anlatmayı öğretti." Rahmân Sûresi, 55:1-4.]
+
+@@ 59
+⟦A1: فَنَحْمَدُهُ مُصَلّ۪ينَ عَلٰى نَبِيِّه۪ مُحَمَّدٍالَّذ۪ى اَرْسَلَهُ رَحْمَةً لِلْعَالَم۪ينَ وَ جَعَلَ مُعْجِزَتَهُ الْكُبْرَى الْجَامِعَةَ بِرُمُوزِهَا وَ اِشَارَاتِهَا لِحَقَائِقِ الْكَائِنَاتِ بَاقِيَةً عَلٰى مَرِّ الدُّهُورِ اِلٰى يَوْمِ الدّ۪ينِ وَ عَلٰٓى اٰلِه۪ عَامَّةً وَ اَصْحَابِه۪ كَافَّةً⟧ [Meali: Biz dahi, kâinat hakaikine dair rumuz ve işârâtıyla câmi ve aradan geçen asırlara rağmen kıyamete kadar bâki kalacak mucize-i kübrâsı olan Kurân ile âlemlere rahmet olarak gönderdiği Muhammede ve bütün âl ve ashabına salât ve selâm ederek o Rahmâna hamd ederiz.]
+
+== 60 (tekrar; ÇEVRİLMEYECEK) Evvelâ:
+   → 第一に、
+
+@@ 61
+Şu İşarat-ül İ'caz adlı eserden maksadımız; Kur'anın nazmına, lafzına ve ibaresine ait i'caz işaretlerini ve remizlerini beyan etmektir. Çünki i'cazın mühim bir vechi, nazmından tecelli eder. Ve en parlak i'caz, Kur'anın nazmındaki nakışlardan ibarettir.
+
+== 62 (tekrar; ÇEVRİLMEYECEK) Sâniyen:
+   → 第二に、
+
+@@ 63
+Kur'andaki anasır-ı esasiye ve Kur'anın takib ettiği maksadlar; tevhid, nübüvvet, haşir, adalet ile ibadet olmak üzere dörttür. Bu dört unsuru beyan edeceğiz.
+
+== 64 (tekrar; ÇEVRİLMEYECEK) Sual:
+   → 問：
+
+@@ 65
+Kur'anın şu dört hedefe doğru yürüdüğü neden malûmdur?
+
+== 66 (tekrar; ÇEVRİLMEYECEK) Cevab:
+
+@@ 67
+Evet benî-Âdem, büyük bir kervan ve azîm bir kafile gibi mazinin derelerinden gelip, vücud ve hayat sahrasında misafir olup, istikbalin yüksek dağlarına ve müzeyyen bağlarına müteveccihen kafile kafile müteselsilen yürümekte iken, kâinatın nazar-ı dikkatini celbetti. "Şu garib ve acib mahluklar kimlerdir? Nereden geliyorlar? Nereye gidiyorlar?" diye ahvallerini anlamak üzere hilkat hükûmeti, fenn-i hikmeti karşılarına çıkardı. Ve aralarında şöyle bir muhavere başladı:
+
+@@ 68
+Hikmet: Nereden geliyorsunuz? Nereye gidiyorsunuz? Bu dünyada işiniz nedir? Reisiniz kimdir?
+
+@@ 69
+Bu suale, benî-Âdem namına, emsali olan büyük peygamberler gibi, Muhammed-i Arabî Aleyhissalâtü Vesselâm, nev'-i beşere vekaleten karşısına çıkarak şöyle cevabda bulundu:
+
+@@ 70
+Ey hikmet! Bu gördüğün insanlar, Sultan-ı Ezelî'nin kudretiyle yokluk karanlıklarından ziyadar varlık âlemine çıkarılan mahluklardır. Sultan-ı Ezelî, bütün mevcudatı içinde biz insanları seçmiş ve emanet-i kübrayı bize vermiştir. Biz haşir yoluyla saadet-i ebediyeye müteveccihen hareket etmekteyiz. Dünyadaki işimiz de, o saadet-i ebediye yollarını temin etmekle, re's-ül malımız olan istidadlarımızı nemalandırmaktır. Ve şu azîm insan kervanına, bundan sonra Sultan-ı Ezelî'den risalet vazifesiyle gelip riyaset eden benim. İşte o Sultan-ı Ezelî'nin risalet beratı olarak bana verdiği Kur'an-ı Azîmüşşan elimdedir. Şübhen varsa al, oku!
+
+@@ 71
+Muhammed-i Arabî Aleyhissalâtü Vesselâm'ın verdiği şu cevablar, Kur'andan muktebes ve Kur'an lisanıyla söylenildiğinden; Kur'anın anasır-ı esasiyesinin şu dört maksadda temerküz ettiği anlaşılıyor.
+
+@@ 72
+S- Şu makasıd-ı erbaa, Kur'anın hangi âyetlerinde bulunuyor?
+
+@@ 73
+C- O anasır-ı erbaa, Kur'anın heyet-i mecmuasında bulunduğu gibi; Kur'anın surelerinde, âyetlerinde, kelâmlarında, hattâ kelimelerinde bile sarahaten veya işareten veya remzen bulunmaktadır. Çünki Kur'anın küllü, cüz'lerinde göründüğü gibi; cüz'leri de, Kur'anın küllüne âyinedir. Bunun içindir ki, Kur'an müşahhas olduğu halde, efrad sahibi olan küllî gibi tarif edilir.
+
+@@ 74
+S- ⟦A1: بِسْمِ اللّٰهِ⟧ [Meali: Allahın adıyla.] ve ⟦A2: اَلْحَمْدُ لِلّٰهِ⟧ [Meali: "Ezelden ebede her türlü hamd ve övgü Allaha mahsustur." Fatiha Sûresi, 1:2.] gibi âyetlerde makasıd-ı erbaaya işaretler var mıdır?
+
+@@ 75
+C- Evet ⟦A1: قُلْ⟧ [Meali: De ki.] kelimesi, Kur'anın çok yerlerinde mezkûr veya mukadderdir. Bu mezkûr ve mukadder olan ⟦A2: قُلْ⟧ [Meali: De ki.] kelimelerine esas olmak üzere ⟦A3: بِسْمِ اللّٰهِ⟧ [Meali: Allahın adıyla.] dan evvel ⟦A4: قُلْ⟧ [Meali: De ki.] kelimesi mukadderdir. Yani, "Yâ Muhammed! Bu cümleyi insanlara söyle ve talim et." Demek besmelede İlahî ve zımnî bir emir var. Binaenaleyh şu mukadder olan ⟦A5: قُلْ⟧ [Meali: De ki.] emri, risalet ve nübüvvete işarettir. Çünki Resul olmasaydı, ⟦P14⟧ tebliğ ve talime memur olmazdı. Kezalik hasrı ifade eden "câr ve mecrur'un takdimi", tevhide îmadır. Ve keza ⟦A6: اَلرَّحْمٰن⟧ [Meali: "Kullarına karşı çok merhametli olan ve şefkat eserleri bütün varlık âlemini kuşatan Allah." Fatiha Sûresi, 1:3.] nizam ve adalete, ⟦A7: اَلرَّح۪يم⟧ [Meali: "Rahmeti herşeyi kuşatmakla birlikte, dilediği varlıklara çok özel ihsanı ve hususî rahmet tecelîsi olan Allah." Fatiha Sûresi, 1:3.] de haşre delalet eder. Ve keza ⟦A8: اَلْحَمْدُ لِلّٰهِ⟧ [Meali: "Ezelden ebede her türlü hamd ve övgü Allaha mahsustur." Fatiha Sûresi, 1:2.] daki ⟦A9: ل⟧ ihtisası ifade ettiğinden tevhide işarettir.
+
+@@ 76
+⟦A1: رَبُّ الْعَالَم۪ينَ⟧ [Meali: Âlemlerin Rabbi.] adaletle nübüvvete remizdir. Çünki terbiye, resuller vasıtasıyla olur.
+
+@@ 77
+⟦A1: مَالِكِ يَوْمِ الدّ۪ينِ⟧ [Meali: "O hesap gününün sahibidir." Fâtiha Sûresi, 1:4.] zâten sarahaten haşir ve kıyamete delalet eder.
+
+@@ 78
+Ve keza ⟦A1: اِنَّٓا اَعْطَيْنَاكَ الْكَوْثَرَ⟧ [Meali: "(Yâ Muhammed) Biz sana kevseri verdik." Kevser Sûresi, 108:1.] sadefi de, o makasıd-ı erbaa cevherlerini tazammun etmiştir.
+
+@@ 79
+⟦A1: بِسْمِ اللّٰهِ⟧ [Meali: Allahın adıyla.]
+
+@@ 80
+: Bu kelâm, güneş gibidir. Yani, güneş başkalarını gösterdiği gibi, kendini de gösterir; başka bir güneşe ihtiyaç bırakmaz.
+
+@@ 81
+⟦A1: بِسْمِ اللّٰهِ⟧ [Meali: Allahın adıyla.] başkalarına yaptığı vazifeyi, kendisine de yapıyor, ikinci bir ⟦A2: بِسْمِ اللّٰهِ⟧ [Meali: Allahın adıyla.] daha lâzım değildir. Evet ⟦A3: بِسْمِ اللّٰهِ⟧ [Meali: Allahın adıyla.] öyle müstakil bir nurdur ki, bu nur hiçbir şeye bağlı değildir. Hattâ bu nurun "câr ve mecrur"u bile hiçbir şeye muhtaç değildir. Ancak ⟦A4: ب⟧ harfinden müstefad olan ⟦A5: اَسْتَع۪ينُ⟧ [Meali: Yardım diliyorum.] veya örfen malûm olan ⟦A6: اَتَيَمَّنُ⟧ veyahut mukadder olan ⟦A7: قُلْ⟧ [Meali: De ki.] ün istilzam ettiği ⟦A8: اِقْرَاْ⟧ fiillerinden birine mütealliktir.
+
+== 82 (tekrar; ÇEVRİLMEYECEK) İhtar:
+   → 注意
+
+@@ 83
+⟦A1: بِسْمِ اللّٰهِ⟧ [Meali: Allahın adıyla.] daki "câr ve mecrur"a müteallik olarak ⟦P15⟧ mezkûr olan fiiller, besmeleden sonra takdir edilir ki, hasrı ifade etmekle ihlas ve tevhidi tazammun etsin.
+
+@@ 84
+⟦A1: اِسْم⟧
+
+@@ 85
+: Cenab-ı Hakk'ın zâtî isimleri olduğu gibi, fiilî isimleri de vardır. Bu fiilî isimlerin, Gaffar ve Rezzak, Muhyî ve Mümit gibi pekçok nev'leri vardır.
+
+@@ 86
+S- Bu fiilî isimlerinin kesretle tenevvüü neden meydana geliyor?
+
+@@ 87
+C- Kudret-i ezeliyenin kâinattaki mevcudatın nev'lerine, ferdlerine olan nisbet ve taallukundan husule gelir. Bu itibarla, ⟦A1: بِسْمِ اللّٰهِ⟧ [Meali: Allahın adıyla.] kudret-i ezeliyenin taalluk ve tesirini celbeder. Ve o taalluk, abdin kesbine ve işine yardım edici bir ruh gibi olur. Öyle ise hiç kimse, hiçbir işini besmelesiz bırakmasın!
+
+@@ 88
+⟦A1: اَللّٰه⟧ lafza-i celali, bütün sıfât-ı kemaliyeyi tazammun eden bir sadeftir. Çünki lafza-i celal, Zât-ı Akdes'e delalet eder; Zât-ı Akdes de, bütün sıfât-ı kemaliyeyi istilzam eder; öyle ise, o lafza-i mukaddese, delalet-i iltizamiye ile bütün sıfât-ı kemaliyeye delalet eder.
+
+== 89 (tekrar; ÇEVRİLMEYECEK) İhtar:
+   → 注意
+
+@@ 90
+Başka ism-i haslarda bu delalet yoktur. Çünki başka zâtlarda sıfât-ı kemaliyeyi istilzam etmek yoktur.
+
+@@ 91
+⟦A1: اَلرَّحْمٰنِ الرَّح۪يمِ⟧ [Meali: "Kullarına karşı sınırsız rahmet sahibi olan ve rahmetinin eserleri dünya ve âhireti dolduran Allah." Fatiha Sûresi, 1:3.]
+
+@@ 92
+: Bu iki sıfatın lafza-i celalden sonra zikirlerini îcab eden münasebetlerden birisi şudur ki: Lafza-i celalden celal silsilesi tecelli ettiği gibi, bu iki sıfattan dahi cemal silsilesi tecelli ediyor. Evet herbir âlemde emr ve nehiy, sevab ve azab, tergib ve terhib, tesbih ve tahmid, havf ve reca gibi pek çok füruat, celal ve cemalin tecellisiyle teselsül edegelmektedir. İkincisi: Cenab-ı Hakk'ın ismi, Zât-ı Akdes'ine ayn olduğu cihetle; lafza-i celal, sıfât-ı ayniyeye işarettir.
+
+@@ 93
+⟦A1: الرَّح۪يم⟧ [Meali: "Rahmeti herşeyi kuşatmakla birlikte, dilediği varlıklara çok özel ihsanı ve hususî rahmet tecelîsi olan Allah." Fatiha Sûresi, 1:3.] de, fiilî olan sıfât-ı gayriyeye îmadır.
+
+@@ 94
+⟦A1: اَلرَّحْمٰن⟧ [Meali: "Kullarına karşı çok merhametli olan ve şefkat eserleri bütün varlık âlemini kuşatan Allah." Fatiha Sûresi, 1:3.] dahi, ne ayn ne gayr olan sıfât-ı seb'aya remizdir. Zira Rahman, Rezzak manasınadır. Rızk, bekaya sebebdir. Beka, tekerrür-ü vücuddan ibarettir. Vücud ise; ⟦P16⟧ birincisi mümeyyize, ikincisi muhassısa, üçüncüsü müreccihe olmak üzere "ilim, irade, kudret" sıfatlarını istilzam eder. Beka dahi, semere-i rızık mahsulü olduğu için, "basar, sem', kelâm" sıfatlarını iktiza eder ki; merzuk istediği zaman, ihtiyacını görsün, istediği zaman işitsin, aralarında vasıta bulunduğu takdirde o vasıta ile konuşsun. Bu altı sıfat, şübhesiz birinci sıfatı olan hayatı istilzam ederler.
+
+@@ 95
+S- Rahman, büyük nimetlere; Rahîm, küçük nimetlere delalet ettikleri cihetle; Rahîm'in Rahman'dan sonra zikri, yukarıdan aşağıya inmek manasına olan "san'at-üt tedelli" kaidesine dâhildir. Bu ise, belâgatça makbul değildir?
+
+@@ 96
+C- Evet kaşlar göze, gem ata mütemmim oldukları ve onların noksanlarını ikmal ettikleri gibi; küçük nimetler de, büyük nimetlere mütemmimdirler. Bu itibarla mütemmim olan haddizâtında küçük de olsa, faideyi ikmal ettiğinden, büyükten daha büyük olması îcab eder. Ve keza büyükten beklenilen menfaat, küçüğe mütevakkıf ise; o küçük, büyük sırasına geçer; o büyük dahi, küçük hükmünde kalır. Kilit ile anahtar, lisan ile ruh gibi.
+
+@@ 97
+Ve keza bu makam, nimetlerin ta'dadı veya nimetler ile imtinan makamı değildir. Ancak insanları, gizli ve küçük nimetlere tenbih ve ikaz etmek makamıdır. Evvelki makamlardaki "tedelli", şu "tenbih" makamında terakki sayılır. Çünki gizli ve küçük nimetleri insanlara göstermek ve insanları onların vücuduna ikaz etmek, daha lâyık ve daha lâzımdır. Bu itibarla, şu mes'elemizde tedelli değil, terakki vardır.
+
+@@ 98
+S- Mebde' ve me'haz itibariyle rikkat-ül kalb manasını ifade eden bu iki sıfatın Cenab-ı Hak hakkında kullanılması caiz değildir. Eğer mana-yı hakikîlerinin lâzımı ve neticesi olan in'am ve ihsan kasdedilirse, mecazda ne hikmet vardır?
+
+@@ 99
+C- Bu iki sıfat, "yed" gibi mana-yı hakikîleriyle, Cenab-ı Hak hakkında kullanılması muhal olan müteşabihattandır. Müteşabihatta, mana-yı mecazînin mana-yı hakikînin lafzıyla, üslûbuyla gösterilmesindeki hikmet, insanların me'luf ve malûmları olmayan manaları ve hakikatları zihinlerine yakınlaştırıp kabul ettirmekten ibarettir. Meselâ "yed"in mana-yı mecazîsi insanlara me'nus olmadığından, mana-yı hakikînin şekliyle, lafzıyla gösterilmesi zarureti vardır.
+
+@@ 100
+⟦A1: اَلْحَمْدُ⟧ [Meali: Hamd, övgü.]
+
+@@ 101
+: Evvelâ bu kelimeyi mâkabline bağlattıran cihet-i münasebet; "Rahman" "Rahîm"in delalet ettikleri nimetlerin hamd ve şükür ile karşılanması lüzumundan ibarettir.
+
+== 102 (tekrar; ÇEVRİLMEYECEK) Sâniyen:
+   → 第二に、
+
+@@ 103
+Şu "Elhamdülillah" cümlesi, herbiri niam-ı esasiyeden birine işaret olmak üzere, Kur'anın dört suresinde tekerrür etmiştir. O nimetler de; neş'e-i ûlâ ile neş'e-i ûlâda beka, neş'e-i uhra ile neş'e-i uhrada beka nimetlerinden ibarettir.
+
+== 104 (tekrar; ÇEVRİLMEYECEK) Sâlisen:
+   → 第三に、
+
+@@ 105
+Bu cümlenin Kur'anın başlangıcı olan Fatiha Suresi'ne fatiha yani başlangıç yapılması neye binaendir?
+
+@@ 106
+C- Kâinatın ve dolayısıyla insanların hilkatindeki hikmet ve gaye, ⟦A1: وَ مَا خَلَقْتُ الْجِنَّ وَ اْلاِنْسَ اِلَّا لِيَعْبُدُونِ⟧ [Meali: "Cinleri ve insanları ancak Bana îman ve ibadet etsinler diye yarattım." Zâriyat Sûresi, 51:56.] ferman-ı celilince, ibadettir. Hamd ise, ibadetin icmalî bir sureti ve küçük bir nüshasıdır.
+
+@@ 107
+⟦A1: اَلْحَمْدُ لِلّٰهِ⟧ [Meali: "Ezelden ebede her türlü hamd ve övgü Allaha mahsustur." Fatiha Sûresi, 1:2.] ın bu makamda zikri, hilkatin gayesini tasavvur etmeğe işarettir.
+
+== 108 (tekrar; ÇEVRİLMEYECEK) Râbian:
+   → 第四に、
+
+@@ 109
+Hamdin en meşhur manası, sıfât-ı kemaliyeyi izhar etmektir. Şöyle ki: Cenab-ı Hak insanı kâinata câmi' bir nüsha ve onsekiz bin âlemi hâvi şu büyük âlemin kitabına bir fihrist olarak yaratmıştır. Ve esma-i hüsnadan herbirisinin tecelligâhı olan herbir âlemden bir örnek, bir nümune, insanın cevherinde vedîa bırakmıştır. Eğer insan maddî ve manevî herbir uzvunu Allah'ın emrettiği yere sarfetmekle hamdin şubelerinden olan şükr-ü örfîyi îfa ve şeriata imtisal ederse, insanın cevherinde vedîa bırakılan o örneklerin herbirisi, kendi âlemine bir pencere olur. İnsan o pencereden, o âleme bakar. Ve o âleme tecelli eden sıfatla, o âlemden tezahür eden isme bir mir'at ve bir âyine olur. O vakit insan ruhuyla, cismiyle âlem-i şehadet ve âlem-i gayba bir hülâsa olur. Ve her iki âleme tecelli eden, insana da tecelli eder. İşte bu cihetle insan, sıfât-ı kemaliye-i İlahiyeye hem mazhar olur, hem müzhir olur.
+
+@@ 110
+Nitekim Muhyiddin-i Arabî, ⟦A1: كُنْتُ كَنْزًا مَخْفِيًّا فَخَلَقْتُ الْخَلْقَ لِيَعْرِفُون۪ى⟧ [Meali: Süyûti, ed-Dürerül-Müntesire, s. 125; Ali el-Kàrî, el-Esrârül-Merfûa, s. 273.] hadîs-i şerifinin beyanında: "Mahlukatı yarattım ki, bana bir âyine olsun ve o âyinede cemalimi göreyim." demiştir.
+
+@@ 111
+⟦A1: لِلّٰهِ⟧
+
+@@ 112
+: "Lâm" burada ihtisas içindir. Hamdin Zât-ı Akdes'e has ve münhasır ⟦P18⟧ olduğunu ifade eder. Bu "lâm"ın müteallakı olan ihtisas hazf olduktan sonra ona intikal etmiştir ki, ihlas ve tevhidi ifade etsin.
+
+== 113 (tekrar; ÇEVRİLMEYECEK) İhtar:
+   → 注意
+
+@@ 114
+Müşahhas olan bir şeyin umumî bir mefhum ile mülahaza edildiğine binaen; Zât-ı Akdes de müşahhas olduğu halde, Vâcib-ül Vücud mefhumuyla tasavvur edilebilir.
+
+@@ 115
+⟦A1: رَبِّ⟧ [Meali: Her bir varlığa yaratılış gayelerine ulaşmaları için muhtaç olduğu şeyleri veren, onları terbiye eden; tedbir, tasarruf ve egemenliği altında bulunduran Allah.]
+
+@@ 116
+: Yani herbir cüz'ü bir âlem mesabesinde bulunan şu âlemi bütün eczasıyla terbiye ve yıldızlar hükmünde olan o cüz'lerin zerratını kemal-i intizamla tahrik eder. Evet Cenab-ı Hak, herşey için bir nokta-i kemal tayin etmiştir. Ve o noktayı elde etmek için o şeye bir meyil vermiştir. Her şey o nokta-i kemale doğru hareket etmek üzere, sanki manevî bir emir almış gibi muntazaman o noktaya müteveccihen hareket etmektedir. Esna-yı harekette onlara yardım eden ve mâni'lerini def'eden, şübhesiz Cenab-ı Hakk'ın terbiyesidir. Evet kâinata dikkatle bakıldığı zaman, insanların taife ve kabîleleri gibi, kâinatın zerratı münferiden ve müçtemian Hâlıklarının kanununa imtisalen, muayyen olan vazifelerine koşmakta oldukları hissedilir. Yalnız bedbaht insanlar müstesna!
+
+@@ 117
+⟦A1: الْعَالَم۪ينَ⟧ [Meali: "Ezelden ebede her türlü hamd ve övgü, şükür ve minnet, Âlemlerin Rabbi olan Allaha mahsustur." Fâtiha Sûresi, 1:2.]
+
+@@ 118
+: Bu kelimenin sonundaki ⟦A1: ين⟧ yalnız i'rab alâmetidir, ⟦A2: عِشْر۪ينَ ثَلَاث۪ينَ⟧ [Meali: Yirmi, otuz.] gibi. Veya cem' alâmetidir. Çünki âlemin ihtiva ettiği cüz'lerin herbirisi bir âlemdir. Veyahut yalnız manzume-i şemsiyeye münhasır değildir. Cenab-ı Hakk'ın şu gayr-ı mütenahî fezada çok âlemleri vardır. Evet ⟦A3: اَلْحَمْدُ لِلّٰهِ كَمْ لِلّٰهِ مِنْ فَلَكٍ ٭ تَجْرِى النُّجُومُ بِهِ وَ الشَّمْسُ وَ الْقَمَرُ⟧ [Meali: Hamd olsun Allaha ki Onun tayin ettiği nice yörüngeler vardır ki, yıldızlar, güneş ve ay o yörüngelerde akıp gider.]
+
+@@ 119
+⟦A1: رَاَيْتُهُمْ ل۪ى سَاجِد۪ينَ⟧ [Meali: "Bana secde ettiklerini gördüm." Yûsuf Sûresi, 12:4.] de olduğu gibi, burada da ukalâya mahsus cem' sîgasıyla gayr-ı ukalâ cem'lendirilmiştir. Bu ise, kavaide muhaliftir?
+
+@@ 120
+Evet âlemin ihtiva ettiği uzuvların birer âkıl, birer mütekellim suretinde tasavvur edilmesi, belâgatın en makbul bir prensibidir. Zira kâinatın ⟦P19⟧ "âlem" ile tesmiyesi, kâinatın Sâni'ine olan delaleti, şehadeti, işareti içindir. Binaenaleyh kâinatın uzuvları da Sâni'a olan delaletleri, şehadetleri için birer âlem olmaları îcabeder. Öyle ise Sâni'in o uzuvları terbiyesinden ve o uzuvların da Sâni'i i'lam etmelerinden anlaşılır ki; o uzuvlar birer hayy, birer âkıl, birer mütekellim suretinde tasavvur edilmiştir. Binaenaleyh bu cem'de, kavaide muhalefet yoktur.
+
+== 121 (tekrar; ÇEVRİLMEYECEK) اَلرَّحْمٰنِ الرَّح۪يمِ 
+
+@@ 122
+: Mâkabliyle bu iki sıfatın nazmını îcab eden şöyle bir münasebet vardır ki; biri menfaatleri celb, diğeri mazarratları def'etmek üzere terbiyenin iki esası vardır. Rezzak manasına olan "Er-Rahman" birinci esasa, Gaffar manasını ifade eden "Er-Rahîm" de ikinci esasa işaretleri için birbiriyle bağlanmıştır.
+
+@@ 123
+⟦A1: مَالِكِ يَوْمِ الدّ۪ينِ⟧ [Meali: "O hesap gününün sahibidir." Fâtiha Sûresi, 1:4.]
+
+@@ 124
+Mâkabliyle şu sıfatın nazmını iktiza eden sebeb şudur ki; şu sıfat, rahmeti ifade eden mâkabline neticedir. Zira kıyametle, saadet-i ebediyenin geleceğine en büyük delil, rahmettir. Evet rahmetin rahmet olması ve nimetin nimet olması ancak ve ancak haşir ve saadet-i ebediyeye bağlıdır. Evet saadet-i ebediye olmasa, en büyük nimetlerden sayılan aklın, insanın kafasında yılan vazifesini görmekten başka bir işi kalmaz. Kezalik en latif nimetlerden sayılan şefkat ve muhabbet, ebedî bir ayrılık düşüncesiyle, en büyük elemler sırasına geçerler.
+
+@@ 125
+S- Cenab-ı Hakk'ın her şeye mâlik olduğu bir hakikat iken, burada haşir ve ceza gününün tahsisi neye binaendir?
+
+@@ 126
+C- Şu âlemin insanlarca hakir ve hasis sayılan bazı şeylerine kudret-i ezeliyenin bizzât mübaşereti azamet-i İlahiyeye münasib görülmediğinden, vaz'edilen esbab-ı zahiriyenin o gün ref'iyle, her şeyin şeffaf, parlak içyüzüyle tecelli edip Sâni'ini, Hâlıkını vasıtasız göreceğine işarettir.
+
+@@ 127
+⟦A1: يَوْم⟧ [Meali: Gün.] tabiri ise, haşrin vukuunu gösteren emarelerden birine işarettir. Şöyle ki:
+
+## Sonraki bağlam (çevrilmeyecek)
+Sâniye, dakika, saat ve günleri gösteren haftalık bir saatin millerinden birisi devrini tamam ettiği zaman, behemehal ötekiler de devirlerini ⟦P20⟧ ikmal edeceklerine kanaat hasıl olur. Kezalik yevm, sene, ömr-ü beşer ve ömr-ü dünya içinde tayin edilen manevî millerden birisi devrini tamam ettiğinde
+د۪ين kelimesinden maksad ya cezadır, çünki o gün hayır ve şerlere ceza verilecek bir gündür veya hakaik-i diniyedir. Çünki hakaik-i diniye o gün tam manasıyla meydana çıkar. Ve daire-i itikadın, daire-i esbaba galebe edeceği bir gündür. Evet Cenab-ı Hak müsebbebatı esbaba bağlamakla, intizamı temin 

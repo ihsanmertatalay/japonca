@@ -62,6 +62,8 @@ iman → 信仰（イーマーン）  ※parantez yalnız ilk geçişte
 erkan i imaniye → 信仰の柱
 hakikat → 真理  ※bir şeyin iç yüzü manasında 真実相・実相
 tevhid → 唯一性の信仰（タウヒード）
+kufr u mutlak → 絶対的不信仰
+kufur → 不信仰
 dalalet → 迷誤
 ehl i dalalet → 迷誤の徒
 hidayet → 導き
@@ -70,6 +72,7 @@ dinsiz → 無宗教の  ※dinsizlik 無宗教
 hesab → 清算  ※âhiret hesabı
 mizan → 秤（ミーザーン）  ※düzen/ölçü manasında 均衡・尺度
 kabir → 墓
+ahiret → 来世
 hayat i dunyeviye → 現世の生
 hayat i ictimaiye → 社会生活
 saadet i ebediye → 永遠の幸福
@@ -180,6 +183,38 @@ barekallah → バーラカッラー（アッラーの祝福あれ）
 hallak → 創造してやまぬ御方
 kesret → 多
 kabiliyet → 受容力
+tevatur → 多数一致伝承（タワートゥル）
+desise → 策略  ※şeytanın desisesi
+sevr → サウル（牛）  ※melek/burç/öküz
+idam i ebedi → 永遠の処刑
+fazl i ilahi → アッラーの恩寵（ファドル）
+safi → 癒し給う御方（シャーフィー）  ※ism-i İlahî
+hisset → 吝嗇
+hirs → 貪欲
+elif → アリフ
+isar → イーサール（他者を己に優先させること）
+tevfik → 御助け（タウフィーク）
+insa → 築き上げること（インシャー）
+intisab → つながり
+gurbet → 異郷の孤独
+dellal → 触れ役  ※Kur'an dellâlı
+sadik → サードゥク  ※şahıs
+esbab i zahiriye → 外面の諸原因
+hallakiyet → 創造の御業
+kull → 全体（クッル）
+kulli → 普遍なるもの（クッリー）
+cuzi → 個別なるもの（ジュズイー）
+hikmet ul istiaze → 『庇護を求めることの叡智（ヒクマトゥル・イスティアーザ）』
+tahsidat → 力の結集
+ukde → 節（ウクダ）  ※Cevşen
+muvazene → 均衡
+perdedar i dest i kudret → 御力の御手を覆う帳の守り手
+sevr ve hut → サウル（牛）とフート（魚）
+feyz → 霊的な恵み（ファイズ）
+sureyya → すばる
+maslahat → 福利
+melek i muekkel → 委ねられた天使
+kelime → 句（第一の句…第十一の句）  ※Yirminci Mektub'un onbir kelimesi
 
 ## Önceki bağlam (çevrilmeyecek)
 İkinci kısım hikmetleri ise:
@@ -188,13 +223,20 @@ Elhasıl:
 
 ## BİRİMLER
 
-== 1123 (sonra çevrilecek, ATLA) Nasılki iman, ölüm vaktinde insanı i'dam-ı ebedîden kurtarıyor; öyle de herkesin hususî dünyasını dahi i'damdan ve hiçlik karanlıklarından kurtarıyor. Ve küfür ise, hususan küfr-ü mutlak olsa; hem o i…
+@@ 1123
+Nasılki iman, ölüm vaktinde insanı i'dam-ı ebedîden kurtarıyor; öyle de herkesin hususî dünyasını dahi i'damdan ve hiçlik karanlıklarından kurtarıyor. Ve küfür ise, hususan küfr-ü mutlak olsa; hem o insanı, hem hususî dünyasını ölümle i'dam edip manevî cehennem zulmetlerine atar. Hayatının lezzetlerini acı zehirlere çevirir. Hayat-ı dünyeviyeyi âhiretine tercih edenlerin kulakları çınlasın. Gelsinler, buna ya bir çare bulsunlar veya imana girsinler. Bu dehşetli hasarattan kurtulsunlar!
+~~ BENZER sozler:02831
+~~ KAYNAK: Elhasıl: Nasılki iman, ölüm vaktinde insanı i'dam-ı ebedîden kurtarıyor; öyle de herkesin hususî dünyasını dahi i'damdan ve hiçlik karanlıklarından kurtarıyor. Ve küfür ise, hususan küfr-ü mutlak olsa; hem o insanı, hem hususî dünyasını ölümle i'dam edip manevî cehennem zulmetlerine atar. Hayatının lezzetlerini acı zehirlere çevirir. Hayat-ı dünyeviyeyi âhiretine tercih edenlerin kulakları çınlasın. Gelsinler, buna ya bir çare bulsunlar veya imana girsinler. Bu dehşetli hasarattan kurtulsunlar!
+~~ ÇEVİRİSİ: 要するに、信仰は、死の時に人間を永遠の処刑から救うのと同じように、各人に固有の世界をも、処刑と虚無の闇とから救うのである。これに対して不信仰は、とりわけそれが絶対的不信仰であるならば、その人自身をも、その固有の世界をも、死によって処刑し、霊的な火獄の闇へと投げ込む。その生の快楽を、苦い毒に変えてしまう。現世の生を己の来世よりも重んじる者たちよ、耳を澄ませて聞くがよい。来たりて、これに一つの解決を見いだすか、さもなくば信仰に入るがよい。この恐るべき損失から救われるがよい。
 
 == 1124 (tekrar; ÇEVRİLMEYECEK) سُبْحَانَكَ لَا عِلْمَ لَنَٓا اِلَّا مَا عَلَّمْتَنَٓا اِنَّكَ اَنْتَ الْعَل۪يمُ الْحَك۪يمُ 
+   → سُبْحَانَكَ لَا عِلْمَ لَنَٓا اِلَّا مَا عَلَّمْتَنَٓا اِنَّكَ اَنْتَ الْعَل۪يمُ الْحَك۪يمُ［「あなたに讃えあれ。あなたがわれらに教え給うたもののほか…
 
 == 1125 (tekrar; ÇEVRİLMEYECEK) Duanıza çok muhtaç ve size çok müştak kardeşiniz
+   → あなた方の祈願を大いに必要とし、あなた方を切に慕う、あなた方の兄弟
 
 == 1126 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
 
 @@ 1127
 Onuncu Mes'ele münasebetiyle Hüsrev'in üstadına yazdığı mektub
@@ -221,16 +263,19 @@ Onbirinci Mes'ele
 Meyve'nin Onbirinci Mes'elesinin başı; bir meyvesi Cennet ve biri saadet-i ebediye ve biri rü'yetullah olan iman şecere-i kudsiyesinin hadsiz, küllî ve cüz'î meyvelerinden yüzer nümuneleri Risale-i Nur'da beyan ve hüccetlerle isbat edildiğinden, izahını "Siracünnur"a havale edip; küllî erkânının değil, belki cüz'î ve cüzlerin, cüz'î ve hususî meyvelerinden birkaç nümune beyan edilecek.
 
 == 1136 (tekrar; ÇEVRİLMEYECEK) Birisi:
+   → 第一は、
 
 @@ 1137
 Bir gün bir duada, "Yâ Rabbi! Cebrail, Mikâil, İsrafil, Azrail hürmetlerine ve şefaatlerine, beni cinn ve insin şerlerinden muhafaza eyle!" mealinde duayı dediğim zaman, herkesi titreten ve dehşet veren Azrail namını zikrettiğim vakit gayet tatlı ve tesellidar ve sevimli bir halet hissettim. Elhamdülillah dedim. Azrail'i cidden sevmeğe başladım. Melaikeye iman rüknünün bu cüz'î ferdinin pek çok meyvelerinden yalnız bir cüz'î meyvesine gayet kısa bir işaret ederiz.
 
 == 1138 (tekrar; ÇEVRİLMEYECEK) Birisi:
+   → 第一は、
 
 @@ 1139
 İnsanın en kıymetli ve üstünde titrediği malı, onun ruhudur. Onu zayi' olmaktan ve fenadan ve başıboşluktan muhafaza etmek için kuvvetli ve emin bir ele teslimin derin bir sevinç verdiğini kat'î hissettim. Ve insanın amelini yazan melekler hatırıma geldi. Baktım, aynen bu meyve gibi çok tatlı meyveleri var.
 
 == 1140 (tekrar; ÇEVRİLMEYECEK) Birisi:
+   → 第一は、
 
 @@ 1141
 Her insan kıymetli bir sözünü ve fiilini bâkileştirmek için iştiyakla kitabet ve şiir, hattâ sinema ile hıfzına çalışır. Hususan o fiillerin Cennet'te bâki meyveleri bulunsa, daha ziyade merak eder. "Kiramen Kâtibîn" insanın omuzlarında durup onları ebedî manzaralarda göstermek ve sahiblerine daimî mükâfat kazandırmak, o kadar bana şirin geldi ki tarif edemem.
@@ -271,7 +316,11 @@ Melaikeye iman rüknünün küllî meyvelerinden birisine, Yirmiikinci Söz'ün 
 @@ 1153
 Aynen bunun gibi bütün meleklerin, belki bütün esbab-ı zahiriyenin vazifeleri, izzet-i rububiyetin perdeleridir. Tâ güzellikleri görünmeyen ve hikmetleri bilinmeyen şeylerde kudret-i İlahiyenin izzeti ve kudsiyeti ve rahmetinin ihatası muhafaza edilsin, itiraza hedef olmasın ve hasis ve ehemmiyetsiz ve merhametsiz şeyler ile kudretin mübaşereti -nazar-ı zahirîde- görünmesin. Yoksa hiçbir sebebin hakikî tesiri ve icada hiç kabiliyeti olmadığını, her şeyde tevhid sikkeleri kat'î gösterdiğini, Risale-i Nur hadsiz delilleriyle isbat etmiş. Halketmek, icad etmek ona mahsustur. Esbab, yalnız bir perdedir. Melaike gibi zîşuur olanların, yalnız cüz-i ihtiyarıyla cüz'î, icadsız, kesb denilen bir nevi hizmet-i fıtriye ve amelî bir nevi ubudiyetten başka ellerinde yoktur.
 
-== 1154 (sonra çevrilecek, ATLA) Evet, izzet ve azamet isterler ki; esbab, perdedar-ı dest-i kudret ola aklın nazarında.…
+@@ 1154
+Evet, izzet ve azamet isterler ki; esbab, perdedar-ı dest-i kudret ola aklın nazarında.
+~~ BENZER sozler:01890
+~~ KAYNAK: Hem esbab-ı zahiriyenin diğer bir hikmeti şudur ki: Haksız şekvaları ⟦P294⟧ ve bâtıl itirazları Âdil-i Mutlak'a tevcih etmemek için, o şekvalara, o itirazlara hedef olacak esbab vaz'edilmiştir. Çünki kusur onlardan çıkıyor, onların kabiliyetsizliğinden ileri geliyor. Bu sırra bir misal-i latif suretinde bir temsil-i manevî rivayet ediliyor ki: Hazret-i Azrail Aleyhisselâm, Cenab-ı Hakk'a demiş ki: "Kabz-ı ervah vazifesinde senin ibadın benden şekva edecekler, benden küsecekler." Cenab-ı Hak lisan-ı hikmetle ona demiş ki: "Seninle ibadımın ortasında, musibetler, hastalıklar perdesini bırakacağım. Tâ şekvaları onlara gidip senden küsmesinler." İşte bak, nasıl hastalıklar perdedir; ecelde tevehhüm olunan fenalıklara mercidirler ve kabz-ı ervahta hakikat olarak olan hikmet ve güzellik, Azrail Aleyhisselâm'ın vazifesine mütealliktir. Öyle de: Hazret-i Azrail dahi bir perdedir. Kabz-ı ervahta zahiren merhametsiz görünen ve rahmetin kemaline münasib düşmeyen bazı hâlâta merci olmak için, o memuriyete bir nâzır ve kudret-i İlahiyeye bir perdedir. Evet izzet ve azamet ister ki, esbab perdedar-ı dest-i kudret ola aklın nazarında... Tevhid ve celal ister ki; esbab ellerini çeksinler tesir-i hakikîden...
+~~ ÇEVİRİSİ: また、外見上の諸原因のもう一つの叡智は、次のとおりである。すなわち、不当な不平⟦P294⟧と偽りの異議とが、絶対的に公正なる御方に向けられることのないように、それらの不平、それらの異議の的となるべき諸原因が置かれたのである。なぜなら、欠陥はそれらの原因から生じ、それらの受容力のなさに由来するからである。この秘義について、一つの麗しい例として、内なる意味をもつ一つの譬えが、次のように伝えられている。貴きアズラーイール（彼に平安あれ）が、至高なるアッラーに申し上げた。「魂を召し取る任務において、あなたのしもべたちは、私のことで不平を言い、私を恨むことでしょう」。至高なるアッラーは、叡智の言葉をもって、彼に仰せになった。「そなたとわがしもべたちとの間に、諸々の災厄と病という帳を置こう。彼らの不平がそれらに向かい、そなたを恨むことのないように」。かくして、見よ、病が帳であって、定められた寿命（アジャル）のうちにあると思いなされる諸々の悪しきことの帰せられる先であり、そして、魂を召し取ることのうちに真実としてある叡智と美しさとが、アズラーイール（彼に平安あれ）の任務に関わるものであるように、それと同じく、貴きアズラーイールもまた一つの帳である。彼は、魂を召し取ることのうちにあって、外見上は憐れみを欠くものと見え、慈悲の完全性にふさわしからぬ、いくつかの有様の帰せられる先となるために、その任務の監督者となり、アッラーの御力を覆う帳となっているのである。然り、尊厳と偉大さとは求める。理性の眼差しにおいて、諸原因が、御力の御手を覆う帳の守り手であることを……。タウヒードと威厳とは求める。諸原因が、真の作用から手を引くことを……。
 
 @@ 1155
 Tevhid ve ehadiyet isterler ki; esbab, ellerini çeksinler tesir-i hakikîden.
@@ -280,6 +329,7 @@ Tevhid ve ehadiyet isterler ki; esbab, ellerini çeksinler tesir-i hakikîden.
 İşte nasılki melekler ve umûr-u hayriyede ve vücudiyede istihdam edilen zahirî sebebler, güzellikleri görünmeyen ve bilinmeyen ⟦P262⟧ şeylerde kudret-i Rabbaniyeyi kusurdan, zulümden muhafaza edip takdis ve tesbih-i İlahîde birer vesiledirler. Aynen öyle de: Cinnî ve insî şeytanlar ve muzır maddelerin umûr-u şerriyede ve ademiyede istimalleri dahi, yine kudret-i Sübhaniyeyi gadirden ve haksız itirazlardan ve şekvalara hedef olmaktan kurtarmak ile takdis ve tesbihat-ı Rabbaniyeye ve kâinattaki bütün kusurattan müberra ve münezzehiyetine hizmet ediyorlar. Çünki bütün kusurlar ademden ve kabiliyetsizlikten ve tahribden ve vazife yapmamaktan -ki birer ademdirler- ve vücudî olmayan ademî fiillerden geliyor. Bu şeytanî ve şerli perdeler, o kusurata merci olup itiraz ve şekvaları bi'l-istihkak kendilerine alarak Cenab-ı Hakk'ın takdisine vesile oluyorlar. Zâten şerli ve ademî ve tahribçi işlerde kuvvet ve iktidar lâzım değil; az bir fiil ve cüz'î bir kuvvet, belki vazifesini yapmamak ile bazan büyük ademler ve bozmaklar oluyor. O şerir fâiller, muktedir zannedilirler. Halbuki ademden başka hiç tesirleri ve cüz'î bir kesbden hariç bir kuvvetleri yoktur. Fakat o şerler ademden geldiklerinden, o şerirler hakikî fâildirler. Bil-istihkak, eğer zîşuur ise cezayı çekerler. Demek seyyiatta o fenalar fâildirler; fakat haseneler ve hayırlarda ve amel-i sâlihte vücud olmasından, o iyiler hakikî fâil ve müessir değiller. Belki kabildirler; feyz-i İlahîyi kabul ederler ve mükâfatları dahi sırf bir fazl-ı İlahîdir diye, Kur'an-ı Hakîm ⟦A1: مَٓا اَصَابَكَ مِنْ حَسَنَةٍ فَمِنَ اللّٰهِ وَمَٓا اَصَابَكَ مِنْ سَيِّئَةٍ فَمِنْ نَفْسِكَ⟧ [Meali: "Sana her ne iyilik erişirse Allahtandır. Sana her ne kötülük gelirse, o da kendi nefsindendir." Nisâ Sûresi, 4:79.] ferman eder.
 
 == 1157 (tekrar; ÇEVRİLMEYECEK) Elhasıl:
+   → 要するに
 
 @@ 1158
 Vücud kâinatları ve hadsiz adem âlemleri birbirleriyle çarpışırken ve Cennet ve Cehennem gibi meyveler verirken ve bütün vücud âlemleri "Elhamdülillah Elhamdülillah" ve bütün adem âlemleri "Sübhanallah Sübhanallah" derken ve ihatalı bir kanun-u mübareze ile melekler şeytanlarla ve hayırlar şerlerle, tâ kalbin etrafındaki ilham, vesvese ile mücadele ederken; birden meleklere imanın bu meyvesi tecelli eder, mes'eleyi halledip karanlık kâinatı ışıklandırır.
@@ -309,6 +359,7 @@ Tetimme:
 Nasılki vahdet ve ehadiyet sırrıyla kâinatın her tarafında aynı kudret, aynı isim, aynı hikmet, aynı san'at bulunmasıyla Hâlık'ın vahdet ve tasarrufu ve icad ve rububiyeti ve hallakıyet ve kudsiyeti, cüz'î-küllî herbir masnu'un hal dili ile ilân ediliyor. Aynen öyle de; her tarafta melekleri halkedip her mahlukun ⟦P265⟧ lisan-ı hal ile şuursuz yaptıkları tesbihatı, meleklerin ubudiyetkârane dilleriyle yaptırıyor. Meleklerin hiçbir cihette hilaf-ı emir hareketleri yoktur. Hâlis bir ubudiyetten başka hiçbir icad ve emirsiz hiçbir müdahale, hattâ izinsiz şefaatları dahi olmaz. Tam ⟦A1: بَلْ عِبَادٌ مُكْرَمُونَ ٭ وَ يَفْعَلُونَ مَا يُؤْمَرُونَ⟧ [Meali: “Hayır, (onların evlât dedikleri) Allah’ın ikramda bulunduğu kullardır.” Enbiyâ Sûresi, 21:26.“Verilen emri yerine getirirler.” Tahrîm Sûresi, 66:6.] sırrına mazhardırlar.
 
 == 1167 (tekrar; ÇEVRİLMEYECEK) Hâtime
+   → 結び
 
 @@ 1168
 [Gayet ehemmiyetli bir nükte-i i'caziyeye dair, birden ihtiyarsız, mağribden sonra kalbe ihtar edilen ve sure-i ⟦A1: قُلْ اَعُوذُ بِرَبِّ الْفَلَقِ⟧ [Meali: "De ki: Sığınırım sabahın Rabbine." Felâk Sûresi, 113:1.] ın zahir bir mu'cize-i gaybiyesini gösteren uzun bir hakikata kısa bir işarettir.]
@@ -326,6 +377,7 @@ Nasılki vahdet ve ehadiyet sırrıyla kâinatın her tarafında aynı kudret, a
 Bu surenin herbir âyetinin manaları çoktur. Yalnız mana-yı işarî ile beş cümlesinde dört defa "şerr" kelimesini tekrar etmek ve kuvvetli münasebet-i maneviye ile beraber dört tarzda bu asrın emsalsiz dört dehşetli ve fırtınalı maddî ve manevî şerlerine ve inkılablarına ve mübarezelerine aynı tarihiyle parmak basmak ve manen "Bunlardan çekininiz" emretmek, elbette Kur'an'ın i'cazına yakışır bir irşad-ı gaybîdir.
 
 == 1173 (tekrar; ÇEVRİLMEYECEK) Meselâ:
+   → たとえば、
 
 @@ 1174
 Başta ⟦A1: قُلْ اَعُوذُ بِرَبِّ الْفَلَقِ⟧ [Meali: "De ki: Sığınırım sabahın Rabbine." Felâk Sûresi, 113:1.] cümlesi, bin üçyüz elliiki veya dört (1352-1354) tarihine hesab-ı ebcedî ve cifrîyle tevafuk edip nev'-i beşerde en geniş hırs ve hasedle ve birinci harbin sebebiyle vukua gelmeye hazırlanan ikinci harb-i umumîye işaret eder. Ve ümmet-i Muhammediyeye (A.S.M.) manen der: "Bu harbe girmeyiniz ve Rabbinize iltica ediniz." Ve bir mana-yı remziyle, Kur'an'ın hizmetkârlarından olan Risale-i Nur şakirdlerine hususî bir iltifat ile onların Eskişehir hapsinden, dehşetli bir şerden aynı tarihiyle kurtulmalarına ve haklarındaki imha plânının akîm bırakılmasına remzen haber verir; manen "İstiaze ediniz" emreder gibi bir remz verir.
@@ -334,11 +386,13 @@ Başta ⟦A1: قُلْ اَعُوذُ بِرَبِّ الْفَلَقِ⟧ [Meal
 Hem meselâ ⟦A1: مِنْ شَرِّ مَا خَلَقَ⟧ [Meali: "Yarattığı şeylerin şerrinden." Felâk Sûresi, 113:2.] cümlesi -şedde sayılmaz- bin üçyüz altmış bir (1361) ederek bu emsalsiz harbin merhametsiz ve zalimane tahribatına rumi ve hicri tarihiyle parmak bastığı gibi; aynı zamanda bütün kuvvetleriyle Kur'anın hizmetine çalışan Nur şakirdlerinin geniş bir imha plânından ve elîm ve dehşetli bir beladan ve Denizli hapsinden kurtulmalarına tevafukla, bir mana-yı remzî ile onlara da bakar. "Halk'ın şerrinden kendinizi koruyunuz" gizli bir îma ile der.
 
 == 1176 (tekrar; ÇEVRİLMEYECEK) Hem meselâ:
+   → また、たとえば、
 
 @@ 1177
 ⟦A1: اَلنَّفَّاثَاتِ فِى الْعُقَدِ⟧ [Meali: "Düğümlere üfleyen büyücüler..." Felak Sûresi, 113:4.] cümlesi -şeddeler sayılmaz- bin üçyüz yirmisekiz (1328); eğer şeddedeki (lâm) sayılsa, bin üçyüz ellisekiz (1358) adediyle bu umumî harbleri yapan ecnebi gaddarların, hırs ve hased ile bizdeki Hürriyet İnkılabı'nın Kur'an lehindeki neticelerini bozmak fikri ile tebeddül-ü saltanat ve Balkan ve İtalyan Harbleri ve Birinci Harb-i Umumî'nin patlamasıyla maddî ve manevî şerlerini, siyasî diplomatların radyo diliyle herkesin kafalarına sihirbaz ve zehirli üflemeleriyle ve mukadderat-ı beşerin düğme ve ukdelerine gizli plânlarını telkin etmeleriyle bin senelik medeniyet terakkiyatını vahşiyane mahveden şerlerin vücuda gelmeye hazırlanmaları tarihine tevafuk ederek, ⟦A2: اَلنَّفَّاثَاتِ فِى الْعُقَدِ⟧ [Meali: "Düğümlere üfleyen büyücüler..." Felak Sûresi, 113:4.] in tam manasına tetabuk eder.
 
 == 1178 (tekrar; ÇEVRİLMEYECEK) Hem meselâ:
+   → また、たとえば、
 
 @@ 1179
 ⟦A1: وَمِنْ شَرِّ حَاسِدٍ اِذَا حَسَدَ⟧ [Meali: "Haset ettiğinde hasetçinin şerrinden." Felâk Sûresi, 113:5.] cümlesi -şedde ve tenvin sayılmaz- yine bin üçyüz kırkyedi (1347) edip, aynı tarihte, ecnebi ⟦P268⟧ muahedelerin icbarıyla bu vatanda ehemmiyetli sarsıntılar ve felsefenin tahakkümüyle bu dindar millette ehemmiyetli tahavvüller vücuda gelmesine ve aynı tarihte, devletlerde ikinci harb-i umumîyi ihzar eden dehşetli hasedler ve rekabetlerin çarpışmaları tarihine bu mana-yı işarî ile tam tamına tevafuku ve manen tetabuku, elbette bu kudsî surenin bir lem'a-i i'caz-ı gaybîsidir.

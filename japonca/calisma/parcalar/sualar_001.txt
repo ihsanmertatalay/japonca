@@ -54,6 +54,7 @@ sahabe → 教友（サハーバ）
 hadis → ハディース
 salavat → 預言者への祝福祈願（サラワート）
 namaz → 礼拝
+hac → 巡礼（ハッジ）
 tesbih → 讃美（タスビーフ）  ※alet ise 数珠
 takdis → 聖化・聖なりと称えること
 hamd → 称讃
@@ -181,6 +182,41 @@ ziya → 光輝  ※nur'dan ayrı
 asfiya → 清められし人々（アスフィヤー）
 barekallah → バーラカッラー（アッラーの祝福あれ）
 kesret → 多
+safi → 癒し給う御方（シャーフィー）  ※ism-i İlahî
+huzur → 御前にあるという自覚（フズール）  ※gafletin zıddı
+kaside → 頌詩（カスィーダ）
+hisset → 吝嗇
+malik → 所有し給う御方（マーリク）  ※ism-i İlahî
+fazilet → 徳
+deva → 薬  ※Hastalar Lem'ası
+insa → 築き上げること（インシャー）
+acluni kesful hafa → アジュルーニー『カシュフル・ハファー』
+intisab → つながり
+rica → 希望  ※İhtiyarlar Risalesi bölümü
+istigna → 自足の驕り  ※menfî manada
+rikkat i cinsiye → 同じ人間としての思いやり
+el acluni kesful hafa → アジュルーニー『カシュフル・ハファー』
+ask i beka → 永続への熱愛
+terhis tezkeresi → 任を解く証書
+hassa → 特質  ※hayatın hâssaları
+mulk → 外的王国（ムルク）  ※melekût mukabili
+kull → 全体（クッル）
+kulli → 普遍なるもの（クッリー）
+cuzi → 個別なるもの（ジュズイー）
+istirak → 主権の分かち合い  ※hâkimiyette
+hakim i hakim → 英明なる統治者
+camiiyet → 包括性
+muhtar → 村長
+latifeler → 精妙なる諸機能（ラターイフ）  ※insandaki
+mezar i ekber → 巨大な墓所
+elvah i mahfuza → 諸々の護られた書板
+secere i hilkat → 創造の樹
+mevcud → 存在し給う御方（マウジュード）  ※isim
+muvatta → 『ムワッタア』
+kelime → 句（第一の句…第十一の句）  ※Yirminci Mektub'un onbir kelimesi
+tesahhus → 個体としての姿
+sahsiyet → 人格
+mukadderat i hayatiye → 生命の定め
 
 ## Önceki bağlam (çevrilmeyecek)
 
@@ -200,6 +236,7 @@ Risale-i Nur Külliyatından
    → ベディウッザマン・サイード・ヌルスィー
 
 == 5 (tekrar; ÇEVRİLMEYECEK) İkinci Şua
+   → 第二の光線：
 
 @@ 6
 Eskişehir Hapishanesinin Son Meyvesi
@@ -214,6 +251,7 @@ Otuzbirinci Lem'anın İkinci Şuaı
 Onaltı sene evvel, Eskişehir Hapishanesinde, arkadaşlarımın tahliyeleriyle yalnız kaldığım bir vakitte şu Şua, gayet acele, pek noksan kalemimle, sıkıntılı, rahatsızlık bir zamanda te'lif edildiğinden bir derece intizamsız olmakla beraber, bugünlerde tashih ederken iman ve tevhid noktasında pek çok kıymetdar ve kuvvetli ve ehemmiyetli gördüm.
 
 == 10 (tekrar; ÇEVRİLMEYECEK) Said Nursî
+   → サイード・ヌルスィー
 
 @@ 11
 ["Allahü Ehad" ism-i a'zamına dair yedinci nükte-i a'zam ve altı ism-i a'zamın altı nüktesinin yedincisi]
@@ -251,7 +289,11 @@ Hem meselâ: Dalaletin gayet müdhiş manevî elemini hisseden bir adama, iman i
 @@ 22
 İşte bu üç misale kıyasen, daire-i kesretin müntehasındaki cüz'iyatın, cüz'iyat-ı ahvalinde tevhid noktasında cemal-i İlahînin ve kemal-i Rabbanînin binler enva'ı ve yüzbin çeşitleri onlarda temerküz cihetinde görünür, anlaşılır, bilinir, tahakkuku sabit olur. İşte tevhidde cemal ve kemal-i İlahînin kalben görünmesi ve ruhen hissedilmesi içindir ki; bütün evliya ve asfiya, en tatlı zevklerini ve en şirin manevî rızıklarını kelime-i tevhid olan "Lâ ilahe illallah" zikrinde ve tekrarında buluyorlar. Hem kelime-i tevhidde azamet-i kibriya ve celal-i Sübhanî ve saltanat-ı mutlaka-i rububiyet-i Samedaniye tahakkuk etmesi içindir ki, Resul-i Ekrem Aleyhissalâtü Vesselâm ferman etmiş:
 
-== 23 (sonra çevrilecek, ATLA) اَفْضَلُ مَا قُلْتُ اَنَا وَالنَّبِيُّونَ مِنْ قَبْل۪ى لَٓا اِلٰهَ اِلَّا اللّٰهُ …
+@@ 23
+⟦A1: اَفْضَلُ مَا قُلْتُ اَنَا وَالنَّبِيُّونَ مِنْ قَبْل۪ى لَٓا اِلٰهَ اِلَّا اللّٰهُ⟧ [Meali: Muvatta, Kurân, 32, Hac, 246; el-Aclûnî, Keşfül-Hafâ, 1:153; el-Elbânî, Sahihul-Câmiis-Sağîr, no: 1113.]
+~~ BENZER mektubat:02686
+~~ KAYNAK: اَللّٰهُمَّ صَلِّ عَلٰى مَنْ قَالَ ﴿اَفْضَلُ مَا قُلْتُ اَنَا وَالنَّبِيُّونَ مِنْ قَبْل۪ى لَٓا اِلٰهَ اِلَّا اللّٰهُ﴾ وَ عَلٰٓى اٰلِه۪ وَصَحْبِه۪ وَسَلِّمْ ]
+~~ ÇEVİRİSİ: اَللّٰهُمَّ صَلِّ عَلٰى مَنْ قَالَ ﴿اَفْضَلُ مَا قُلْتُ اَنَا وَالنَّبِيُّونَ مِنْ قَبْل۪ى لَٓا اِلٰهَ اِلَّا اللّٰهُ﴾ وَ عَلٰٓى اٰلِه۪ وَصَحْبِه۪ وَسَلِّمْ［アッラーよ、「私と、私以前の預言者たちとが述べた言葉のうち、最もすぐれたものは、ラー・イラーハ・イッラッラー（アッラーのほかに神はなし）である」と仰せになった御方に、またその御一族と教友たちとに、祝福と平安とを授け給え。（『ムワッタア』クルアーンの書: 32、巡礼の書: 246；アジュルーニー『カシュフル・ハファー』1:153；アルバーニー『サヒーフル・ジャーミイッ・サギール』1113番）］
 
 @@ 24
 Yani: "Ben ve benden evvel gelen peygamberlerin en ziyade faziletli ve kıymetli sözleri, "Lâ ilahe illallah" kelâmıdır." Evet bir meyve, bir çiçek, bir ışık gibi küçücük bir ihsan, bir nimet, bir rızık; bir küçük âyine iken, tevhidin sırrıyla birden bütün emsaline omuz omuza verip ittisal ettiğinden, o nevi büyük âyineye dönüp o nev'e mahsus cilvelenen bir çeşit cemal-i İlahîyi gösterir. Ve fâni, muvakkat olan güzellik ile, bâki bir nevi hüsn-ü sermedîyi irae eder. Ve Mevlâna Celaleddin'in dediği gibi, ⟦A1: آنْ خَيَالَات۪ى كِه دَامِ اَوْلِيَاسْتْ ٭ عَكْسِ مَهْرُويَانِ بُوسْتَانِ خُدَاسْتْ⟧ [Meali: "Evliyaya tuzak olan hayaller, ilahî bahçelerin ay yüzlü güzellerinin akisleridir." Mevlânâ Celâleddîn-i Rûmî] sırrıyla bir âyine-i cemal-i İlahî olur. Yoksa eğer tevhid sırrı olmazsa, o cüz'î meyve tek başına kalır. Ne o kudsî cemal, ne de o ulvî kemali gösterir. Ve içindeki cüz'î bir lem'a dahi söner, kaybolur. Âdeta başaşağı olup elmastan şişeye döner.
@@ -299,6 +341,7 @@ Herbir zîhayat, meselâ bu süslü çiçek ve şu tatlıcı sinek, öyle manida
 Evet kâinatın bütün tabakatında ve umum nevilerinde göz ile görünen ve her tarafa kök salan gayet esaslı ve çok kuvvetli ve kusursuz ve nihayet derecede parlak olan bu cemaller ve güzellikler, elbette şirkin iktiza ettiği çok çirkin ve haşin ve gayet menfur ve perişan olan evvelki vaziyet muhal ve mevhum olduğunu gösteriyor. Çünki böyle çok esaslı bir cemal perdesi altında, böyle dehşetli bir çirkinlik saklanamaz ve bulunamaz. Eğer bulunsa; o hakikatlı cemal hakikatsız, asılsız, vâhî ve vehmî olur. Demek şirkin hakikatı yok, yolu kapalı, bataklıkta saplanır; hükmü muhal, mümteni'dir. Bu mezkûr hissî olan hakikat-ı imaniye, tafsilatla ve kat'î bürhanlar ile Siracünnur'un müteaddid risalelerinde beyan edildiğinden burada bu kısacık işaretle iktifa ederiz.
 
 == 39 (tekrar; ÇEVRİLMEYECEK) Üçüncü Meyve
+   → 第三の果実
 
 @@ 40
 Zîşuura, bilhâssa insana bakar. Evet sırr-ı vahdet ile insan, bütün mahlukat içinde büyük bir kemal sahibi ve kâinatın en kıymetdar meyvesi ve mahlukatın en nazenini ve en mükemmeli ve zîhayatın en bahtiyarı ve en mes'udu ve Hâlık-ı Âlem'in muhatabı ve dostu olabilir. Hattâ bütün kemalât-ı insaniye ve beşerin bütün ulvî maksadları tevhid ile bağlıdır ve sırr-ı vahdetle vücud bulur. Yoksa eğer vahdet olmazsa, insan mahlukatın en bedbahtı ve mevcudatın en süflîsi ve hayvanatın en bîçaresi ve zîşuurun en hüzünlüsü ve azablısı ve gamlısı olur. Çünki insan nihayetsiz bir aczi ve nihayetsiz düşmanları ve hadsiz bir fakrı ve hadsiz ihtiyaçları bulunmakla beraber, mahiyeti öyle çok ve mütenevvi âlâtla ve hissiyatla teçhiz edilmiş ki, yüz bin çeşit elemleri hisseder ve yüzbinler tarzlarda lezzetleri zevkederek ister. Ve öyle maksadları ve arzuları var ki, bütün kâinata birden hükmü geçmeyen bir zât o arzuları yerine getiremez. Meselâ, insanda gayet şedid bir arzu-yu beka var. İnsanın bu maksadını öyle bir zât verebilir ki, bütün kâinatı bir saray hükmünde tasarruf eder. Bir odanın kapısını kapayıp, diğer bir menzilin kapısını açmak gibi kolay bir surette dünya kapısını kapayıp âhiret kapısını açabilsin. Beşerin bu arzu-yu beka gibi ebed tarafına uzanmış ve aktar-ı âleme yayılmış binler menfî ve müsbet arzuları var ki, onları vermekle beşerin iki dehşetli yaraları olan aczini ve fakrını tedavi eden zât ise, ancak sırr-ı vahdetle bütün kâinatı kabzasında ⟦P16⟧ tutan Zât-ı Ehad olabilir.
@@ -328,11 +371,13 @@ Sonra altı cihete baktım, gördüm ki: Sırr-ı tevhid ile o kadar nuranidir k
 Bu üçüncü meyveye ait bu zevkimi ve hissimi Siracünnur'un belki kırk risalelerinde cüz'î, küllî deliller ile beyan etmişim. Ve bilhâssa "Yirmialtıncı Lem'a" olan İhtiyarlar Risalesi'nin onüç aded ricalarında o derece kat'î ve güzel izah edilmiştir ki, daha fevkinde izah olmaz. Onun için bu pek uzun kıssayı bu makamda pek çok kısa kestim.
 
 == 49 (tekrar; ÇEVRİLMEYECEK) İkinci Makam
+   → 第二の部
 
 @@ 50
 [Tevhidi ve vahdaniyeti ve vahdeti, kat'î bir surette iktiza ve istilzam ve îcab eden ve şirki ve iştiraki kabul etmeyen ve müsaade vermeyen deliller hadsizdirler. Onlardan yüzler, belki binler bürhanlar Risale-i Nur'da tafsilen isbat edildiğinden, burada muktezilerin üç adedine icmalen işaret edilecek.]
 
 == 51 (tekrar; ÇEVRİLMEYECEK) Birincisi:
+   → 第一は、
 
 @@ 52
 Bu kâinatta göz ile görünen hakîmane ef'alin ve basîrane tasarrufatın şehadetiyle; bu masnuat bir Hâkim-i Hakîm'in, bir Kebir-i Kâmil'in hududsuz sıfât ve isimleriyle ve nihayetsiz mutlak olan ilim ve kudretiyle yapılıyor, icad ediliyor.

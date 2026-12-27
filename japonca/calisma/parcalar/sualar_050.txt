@@ -4,10 +4,17 @@
 halik → 創造主
 rahman i rahim → 慈悲あまねく慈愛深き御方
 rahman → 慈悲あまねく御方（ラフマーン）
+vahdet → 一性  ※çokluğun mukabili; bağlama göre 統一・唯一性
 sultan i ezeli → 無始の王者
+rabb i rahim → 慈愛深き主
+ism i azam → 最大の御名（イスム・アーザム）
+musemma → 御名の主  ※isim için 名指されるもの
 celal → 威厳（ジャラール）  ※cemal ile karşıt kullanımda
 azamet → 偉大さ
 kudret → 御力  ※insan/mahluk için 力
+hikmet → 叡智  ※felsefe/tabiî ilim manasında 哲学・学問; "hikmet-i beşeriye" 人間の哲学
+inayet i ilahiye → アッラーの御恩顧
+inayet → 恩顧
 ihsan → 恵与  ※tasavvuf bağlamında 善美（イフサーン）
 ikram → 厚遇・恩賜  ※ikram-ı İlahî アッラーの恩賜
 rahmet → 慈悲
@@ -19,30 +26,43 @@ mucize → 奇跡  ※mu'cizat 諸奇跡
 ayet i kerime → 尊き御言葉（アーヤ）
 ayet → 御言葉（アーヤ）  ※Kur'an âyeti; kevnî delil manasında 徴; sayı verirken 節
 sure → 章  ※sure adı §7
+vahy → 啓示（ワフイ）
 tefsir → 解釈（タフスィール）  ※eser için 注釈書
 belagat → 修辞の妙（バラーガ）  ※ilm-i belâgat 修辞学
+peygamber i zisan → 誉れ高き預言者
+peygamber → 預言者
+bid a → ビドア（後代の逸脱）
+ummet → 共同体（ウンマ）
+seriat → シャリーア（聖法）
 celcelutiye → 『ジャルジャルーティーヤ』
 dua → 祈願  ※du'a
 munacat → 密やかな祈願（ムナージャート）
+istiaze → 庇護を求めること（イスティアーザ）
 tesbih → 讃美（タスビーフ）  ※alet ise 数珠
 hamd → 称讃
 sena → 賛辞
+fikir → 思索・考え
 tefekkur → 省察（タファックル）
 sukur → 感謝
+ibadet → 崇拝行為（イバーダ）
 iman → 信仰（イーマーン）  ※parantez yalnız ilk geçişte
 hakikat i kuraniye → クルアーンの真理
 hakikat → 真理  ※bir şeyin iç yüzü manasında 真実相・実相
+tevhid → 唯一性の信仰（タウヒード）
+sirk → 多神崇拝（シルク）
 munafik → 偽信者
 dalalet → 迷誤
 ehl i dalalet → 迷誤の徒
 gaflet → 無自覚（ガフラ）  ※アッラーを忘れた状態
 dinsiz → 無宗教の  ※dinsizlik 無宗教
 kiyamet → 終末（キヤーマ）  ※kıyamet günü 復活の日
+hesab → 清算  ※âhiret hesabı
 kabir → 墓
 ahiret → 来世
 cennet → 楽園  ※cennet-i a'lâ 至高の楽園, Firdevs フィルダウス
 cehennem → 火獄
 ecnebi → 外国の
+gayb → 不可視（ガイブ）  ※gaybî 不可視界よりの
 dunya → 現世  ※yerküre/âlem manasında 世界
 fani → はかない・滅びゆく
 baki → 永続する
@@ -73,7 +93,11 @@ bela → 試練・災い
 kanaat → 足るを知ること  ※kanaat-ı kat'iye ise 確信
 nev i beser → 人類
 velayet → 聖者性（ワラーヤ）
+gavs i azam → 最大の救援者（ガウス・アーザム）  ※Abdülkadir Geylanî
+gavs → 救援者（ガウス）
 keramet → 聖者の奇瑞（カラーマ）
+keramet i aleviye → アリーの奇瑞
+cifir → ジフル（文字の数秘学）
 tevafuk → 符合（タワーフク）
 ehl i iman → 信仰の徒
 risale i nur → 『リサーレイ・ヌール』  ※kitap külliyatı; 『』ile
@@ -88,14 +112,21 @@ mektubat → 『書簡集』  ※mektubat-ı Samedaniye ise サマドなる御�
 mektub → 書簡  ※Yirminci Mektub: 第二十の書簡; sıradan mektup: 手紙
 lem alar → 『閃光集』
 lem a → 閃光  ※Otuzuncu Lem'a: 第三十の閃光
+sualar → 『光線集』
 sua → 光線  ※Yedinci Şua: 第七の光線
+asa yi musa → 『ムーサーの杖』  ※kitap adı; mucize ise ムーサーの杖
+ayet ul kubra → 『最大の徴』  ※âyet-i kübra 最大の徴; Âyet-ül Kürsî: 玉座の節
 zeyl → 補遺
+siracunnur → 『光の灯火（スィラージュンヌール）』
 tilsim → 謎・封印された秘密（ティルスム）
 hizmet → 奉仕
+hakki → ハック
 imam i gazali → ガザーリー  ※İmam-ı: イマーム・ガザーリー
 imam i ali → アリー  ※İmam-ı Ali: イマーム・アリー
 adem → アーダム  ※aleyhisselâm; "adem" (yokluk) ise 無
 yusuf → ユースフ  ※Türk şahıs: ユスフ
+musa → ムーサー
+eskisehir → エスキシェヒル
 misir → エジプト
 avrupa → ヨーロッパ
 medeniyet → 文明
@@ -104,12 +135,36 @@ semavat → 諸天
 rahim → 慈愛深き御方（ラヒーム）
 kadir → 全能なる御方  ※Kadîr; Leyle-i Kadir ayrıdır
 halim → 寛容なる御方
+ism i → 御名  ※İsm-i Rahman: 「慈悲あまねく御方」の御名
 taklid → 模倣
 hilkat → 創造
+hak → 真理・権利・正当  ※bağlama göre; ihkak-ı hak 権利の実現
 maruf → 知られ給う御方（マアルーフ）  ※esma
+bereket → 祝福（バラカ）
 zevk → 内なる味わい（ザウク）  ※manevî
+tercuman → 代弁者  ※mecazî
 ziya → 光輝  ※nur'dan ayrı
 kesret → 多
+fitne → 騒乱（フィトナ）  ※sahabe devri
+mustetbeat ut terakib → 構文に随伴する意味（ムスタトバアートゥッ・タラーキーブ）
+sah i velayet → 聖者性の王（シャー・イ・ワラーヤト）
+kaside → 頌詩（カスィーダ）
+isar → イーサール（他者を己に優先させること）
+insa → 築き上げること（インシャー）
+gurbet → 異郷の孤独
+cihat i sitte → 六方
+ayet i hasbiye → ハスビーヤの御言葉
+tezyin → 飾りつけ
+mertebe → 位階  ※Lem'a-i Arabiye
+kull → 全体（クッル）
+kulli → 普遍なるもの（クッリー）
+cuzi → 個別なるもの（ジュズイー）
+sekine → サキーナ（静穏）  ※İsm-i a'zam'ın nam-ı âlîsi
+tefekkurname → 『省察の書』
+fikra → 小節（第六の小節）  ※Yirminci Mektub, İkinci Makam
+mevcud → 存在し給う御方（マウジュード）  ※isim
+kelime → 句（第一の句…第十一の句）  ※Yirminci Mektub'un onbir kelimesi
+telvih → 仄めかし（テルヴィーフ）
 
 ## Önceki bağlam (çevrilmeyecek)
 Beşinci Remz:
@@ -131,6 +186,7 @@ Madem Hazret-i İmam-ı Ali (R.A.), üstad-ı kudsîsinden aldığı derse binae
 ⟦A1: بِتَعْدَادِ اَبْرُومٍ وَ سِمْرَازِ اَبْرَمٍ ٭ وَ بَهْرَةِ تِبْر۪يزٍ وَ اُمٍّ تَبَرَّكَتْ⟧ fıkrasıyla Risale-i Nur'un bidayette Oniki Söz namında iştihar ve intişar eden oniki küçük risalelerine ⟦A2: اَقِدْ كَوْكَب۪ى⟧ [Meali: Yıldızımı parlat.] karinesiyle, bu fıkradaki oniki Süryanî kelimeler onlara birer işarettir. Gerçi elimde bulunan Celcelutiye nüshası en sahih ve en mutemeddir. İmam-ı Gazalî (R.A.) gibi çok imamlar Celcelutiye'yi şerh etmişler. Fakat bu Süryanî kelimelerin manasını tam bilmediğimden ve nüshalarda ihtilaf bulunduğundan, herbirisinin vech-i işaretini ve münasebetini şimdilik bilmediğimden bırakıyorum.
 
 == 4319 (tekrar; ÇEVRİLMEYECEK) Elhasıl:
+   → 要するに
 
 @@ 4320
 Hazret-i İmam-ı Ali (R.A.) bir defa ⟦A1: اَقِدْ كَوْكَب۪ى⟧ [Meali: Yıldızımı parlat.] fıkrasıyla, âhirzamanda Risale-i Nur'u dua ile Allah'tan niyaz eder, ister ve bidayette oniki risaleden ibaret bulunduğundan yalnız oniki risalesine işaret ediyor. İkinci defada ⟦A2: تُقَادُ سِرَاجُ النُّورِ⟧ [Meali: Siracün-Nur (nur kandili) yanıp parlıyor.] fıkrasıyla daha sarih bir surette Risale-i Nur'u medh ü sena ile göstererek tekemmülüne işareten, umum Sözler'i ve Mektublar'ı ve Lem'alar'ı remzen haber verir. Hem Oniki Söz namı ile çok intişar eden o küçücük risaleler, bu fıkradaki kelimeler gibi birbirine ismen ve sureten benzedikleri gibi bedî' manasında olan Celcelutiye kelimesine mutabık olarak herbiri gayet bedî' bir tarzda, güzel bir temsil ile, büyük ve derin bir hakikat-ı Kur'aniyeyi tefsir ve isbat eder.
@@ -138,38 +194,95 @@ Hazret-i İmam-ı Ali (R.A.) bir defa ⟦A1: اَقِدْ كَوْكَب۪ى⟧ 
 @@ 4321
 Eğer bir muannid tarafından denilse: Hazret-i İmam-ı Ali (R.A.) bu umum mecazî manaları irade etmemiş?
 
-== 4322 (sonra çevrilecek, ATLA) Biz de deriz ki: Farazâ Hazret-i İmam-ı Ali (R.A.) irade etmezse, fakat kelâm delalet eder ve karinelerin kuvvetiyle işarî ve zımnî delaletle manaları içine dâhil eder. Hem madem o mecazî manalar ve i…
+@@ 4322
+Biz de deriz ki: Farazâ Hazret-i İmam-ı Ali (R.A.) irade etmezse, fakat kelâm delalet eder ve karinelerin kuvvetiyle işarî ve zımnî delaletle manaları içine dâhil eder. Hem madem o mecazî manalar ve işarî mefhumlar haktır, doğrudur ve vakıa mutabıktır ve bu iltifata lâyıktırlar ve karineleri kuvvetlidir; elbette Hazret-i İmam-ı Ali'nin (R.A.) böyle bütün işarî manaları irade edecek küllî bir teveccühü farazâ bulunmazsa -Celcelutiye vahiy olmak cihetiyle- hakikî sahibi Hazret-i İmam-ı Ali'nin (R.A.) üstadı olan Peygamber-i Zîşan'ın (A.S.M.) küllî teveccühü ve Üstadının Üstad-ı Zülcelalinin ihatalı ilmi onlara bakar, irade dairesine alır.
+~~ BENZER mektubat:03696
+~~ KAYNAK: Eğer bir muannid tarafından denilse: "Hazret-i İmam-ı Ali Radıyallahü Anh, bu umum mecazî manaları irade etmemiş." Biz de deriz ki: Farazâ Hazret-i İmam-ı Ali Radıyallahü Anh irade etmezse, fakat kelâmı delalet eder ve karinelerin kuvvetiyle, işarî ve zımnî delaletle manaları içine dâhil eder. Hem madem o mecazî mana ve işarî mefhumlar haktır, doğrudur ve vakıa mutabıktır ve bu iltifata lâyıktır ve karineleri kuvvetlidir; elbette Hazret-i İmam-ı Ali Radıyallahü Anh'ın, böyle bütün işarî manaları irade edecek küllî bir teveccühü farazâ bulunmazsa; Celcelutiye vahiy olmak cihetiyle hakikî sahibi, Hazret-i İmam-ı Ali Radıyallahü Anh'ın üstadı olan Peygamber-i Zîşan Aleyhissalâtü Vesselâm'ın küllî teveccühü ve üstadının Üstad-ı Zülcelal'inin ihatalı ilmi onlara bakar, irade dairesine alır.
+~~ ÇEVİRİSİ: もし、ある頑なな者から、「イマーム・アリー（アッラーのご満悦が彼にあれ）は、これらすべての比喩的な意味を意図してはいなかった」と言われるならば、われらもこう言おう。かりにイマーム・アリー（アッラーのご満悦が彼にあれ）が意図していなかったとしても、その言葉はそれらを指し表しており、傍証の力によって、示唆的また含意的な指し表しをもって、それらの意味をみずからのうちに含み入れているのである。しかも、それらの比喩的な意味と示唆的な含意とは、真理であり、正しく、事実に合致し、この顧みにふさわしく、その傍証は有力である。そうである以上、かりにイマーム・アリー（アッラーのご満悦が彼にあれ）に、このような示唆的意味のすべてを意図するほどの普遍的な心の向けようがなかったとしても、『ジャルジャルーティーヤ』が啓示であるという点から、その真の持ち主である、イマーム・アリー（アッラーのご満悦が彼にあれ）の師、誉れ高き預言者（彼に祝福と平安あれ）の普遍的な心の向けようと、その師の、威厳あふれる教え主なる御方の、すべてを包み込む御知識とが、必ずやそれらに目を向け、意志の圏のうちに入れるのである。
 
-== 4323 (sonra çevrilecek, ATLA) Bu hususta benim hususî ve kat'î ve yakîn derecesindeki kanaatimin bir sebebi şudur ki: Müşkilât-ı azîme içinde, El-Âyet-ül Kübra'nın tefsir-i ekberi olan Yedinci Şua'ı yazmakta çok zahmet çektiğimden…
+@@ 4323
+Bu hususta benim hususî ve kat'î ve yakîn derecesindeki kanaatimin bir sebebi şudur ki: Müşkilât-ı azîme içinde, El-Âyet-ül Kübra'nın tefsir-i ekberi olan Yedinci Şua'ı yazmakta çok zahmet çektiğimden, bir kudsî teselli ve teşvike cidden çok muhtaç idim. Şimdiye kadar mükerrer tecrübeler ile bu gibi haletlerimde, inayet-i İlahiye imdadıma yetişiyordu. Risaleyi bitirdiğim aynı vakitte -hiç hatırıma gelmediği halde- birden bu keramet-i Aleviyenin zuhuru, bende hiçbir şübhe bırakmadı ki; bu dahi benim imdadıma gelen sair inayet-i İlahiye gibi, Rabb-ı Rahîm'in bir inayetidir. İnayet ise aldatmaz, hakikatsız olmaz.
+~~ BENZER mektubat:03697
+~~ KAYNAK: Bu hususta kat'î ve yakîn derecesindeki kanaatımın bir sebebi şudur ki: Müşkilât-ı azîme içinde, El-Âyet-ül Kübra'nın tefsir-i ekberi olan Yedinci Şua'ı yazmakta çok zahmet çektiğimden, bir kudsî teselli ve teşvike cidden çok muhtaç idim. Şimdiye kadar mükerrer tecrübelerle bu gibi haletlerimde, inayet-i İlahiye imdadıma yetişiyordu. Risaleyi bitirdiğim aynı vakitte -hiç hatırıma gelmediği halde- birden bu keramet-i Aleviyenin zuhuru, bende hiçbir şübhe bırakmadı ki; bu dahi benim imdadıma gelen sair inayet-i İlahiye gibi, Rabb-ı Rahîm'in bir inayetidir. İnayet ise aldatmaz, hakikatsız olmaz.
+~~ ÇEVİRİSİ: このことについての、私の断固たる、確信（ヤキーン）の域に達した納得の一つの理由は、こうである。大いなる困難の数々のただ中で、「最大の徴（アル＝アーヤトゥル・クブラー）」の最も大いなる解釈（タフスィール）である第七の光線を書くにあたって、私はたいへんな苦労をしたので、聖なる慰めと励ましとを、切実に必要としていた。これまで繰り返し経験してきたところでは、私がこのような状態にある時には、アッラーの御恩顧が、わが救いに駆けつけるのであった。その論考を書き終えたまさにその時に、――まったく私の念頭になかったにもかかわらず――突然、このアリーの奇瑞が現れたことは、私のうちにいかなる疑いをも残さなかった。これもまた、わが救いに来たほかの諸々のアッラーの御恩顧と同じく、慈愛深き主の御恩顧の一つなのである。御恩顧は、欺くことなく、真実を欠くことはない。
 
 @@ 4324 [başlık]
 Yedinci Remz:
 
-== 4325 (sonra çevrilecek, ATLA) Hazret-i İmam-ı Ali (R.A.) nasılki وَ بِاْلاٰيَةِ الْكُبْرٰى اَمِنّ۪ى مِنَ الْفَجَتْ ٭ وَ بِحَقِّ فَقَجٍ مَعَ مَخْمَةٍ يَٓا اِلٰهَنَا…
+@@ 4325
+Hazret-i İmam-ı Ali (R.A.) nasılki ⟦A1: وَ بِاْلاٰيَةِ الْكُبْرٰى اَمِنّ۪ى مِنَ الْفَجَتْ ٭ وَ بِحَقِّ فَقَجٍ مَعَ مَخْمَةٍ يَٓا اِلٰهَنَا⟧
+~~ BENZER mektubat:03676
+~~ KAYNAK: Hazret-i İmam-ı Ali Radıyallahü Anh, nasılki وَ بِاْلاٰيَةِ الْكُبْرٰى اَمِنّ۪ى مِنَ الْفَجَتْ ٭ وَ بِحَقِّ فَقَجٍ مَعَ مَخْمَةٍ يَٓا اِلٰهَنَا ٭ وَ بِاَسْمَٓائِكَ الْحُسْنٰى اَجِرْن۪ى مِنَ الشَّتَتْ ٭ حُرُوفٌ لِبَهْرَامٍ عَلَتْ وَ تَشَامَخَتْ ٭ وَ اسْمُ عَصَا مُوسٰى بِهِ الظُّلْمَةُ انْجَلَتْ  diye birinci fıkrasıyla Yedinci Şua'a işaret etmiş; öyle de: Aynı fıkra ile, âlî bir tefekkürname ve tevhide dair yüksek bir marifetname namında olan Yirmidokuzuncu Arabî Lem'aya dahi işaret eder. İkinci fıkrasıyla İsm-i A'zam ve Sekine denilen Esma-i Sitte-i Meşhurenin hakikatlarını gayet âlî bir tarzda beyan ve isbat eden ve Yirmidokuzuncu Lem'ayı takib eyleyen Otuzuncu Lem'a namında Altı Nükte-i Esma Risalesine بِاَسْمَٓائِكَ الْحُسْنٰى اَجِرْن۪ى مِنَ الشَّتَتْ  cümlesiyle işaret ettiğinden sonra akabinde, Risale-i Esma'yı takib eden Otuzbirinci Lem'anın Birinci Şuaı olarak, otuzüç âyet-i Kur'aniyenin Risale-i Nur'a işaratını kaydedip, hesab-ı cifrî münasebetiyle, baştan başa İlm-i Huruf Risalesi gibi görünen ve bir mu'cize-i Kur'aniye hükmünde bulunan risaleye ⟦P463⟧ حُرُوفٌ لِبَهْرَامٍ عَلَتْ وَ تَشَامَخَتْ  kelimesiyle işaret edip, der-akab وَ اسْمُ عَصَا مُوسٰى بِهِ الظُّلْمَةُ انْجَلَتْ  kelâmıyla dahi, Risale-i Hurufiyeyi takib eden ve El-Âyet-ül Kübra'dan ve başka Resail-i Nuriyeden terekküb eden ve Asâ-yı Musa namını alan ve Asâ-yı Musa gibi, dalaletin ve şirkin sihirlerini ibtal eden Risale-i Nur'un şimdilik en son ve âhir risalesine Asâ-yı Musa namını vererek işaretle beraber, manevî karanlıkları dağıtacağını müjde ediyor.
+~~ ÇEVİRİSİ: イマーム・アリー（アッラーのご満悦が彼にあれ）は、وَ بِاْلاٰيَةِ الْكُبْرٰى اَمِنّ۪ى مِنَ الْفَجَتْ ٭ وَ بِحَقِّ فَقَجٍ مَعَ مَخْمَةٍ يَٓا اِلٰهَنَا ٭ وَ بِاَسْمَٓائِكَ الْحُسْنٰى اَجِرْن۪ى مِنَ الشَّتَتْ ٭ حُرُوفٌ لِبَهْرَامٍ عَلَتْ وَ تَشَامَخَتْ ٭ وَ اسْمُ عَصَا مُوسٰى بِهِ الظُّلْمَةُ انْجَلَتْ［最大の徴にかけて、不意の災いより私を守り、安らかならしめ給え。ファカジュとマフマとの権利にかけて、おお、われらの崇拝する御方よ。また、あなたの最も美しき御名にかけて、離散と困窮とより私を庇護し給え。火星（バフラーム）の文字は、高く昇り、聳え立った。そして、ムーサーの杖の名、それによって闇は晴れわたった］と述べ、その第一の句によって第七の光線を示唆しているが、それと同じく、その同じ句によって、崇高なる省察（タファックル）の書、唯一性の信仰（タウヒード）に関する高き知の書の名をもつ、第二十九のアラビア語の閃光をも示唆している。第二の句によっては、最大の御名（イスム・アーザム）、またサキーナ（静穏）と呼ばれる、名高き六つの御名の諸真理を、きわめて崇高な仕方で説き明かし、立証するもので、第二十九の閃光に続く、第三十の閃光という名の『御名の六つの機微』の論考を、بِاَسْمَٓائِكَ الْحُسْنٰى اَجِرْن۪ى مِنَ الشَّتَتْ［あなたの最も美しき御名にかけて、離散と困窮とより私を庇護し給え］という文をもって示唆している。その後に続けて、『御名の論考』に続く第三十一の閃光の第一の光線として、クルアーンの三十三の御言葉（アーヤ）が『リサーレイ・ヌール』に向けている諸々の示唆を書き留め、ジフル（文字の数秘学）の計算に関わるがゆえに、始めから終わりまで文字の学の論考のように見え、しかもクルアーンの一つの奇跡に等しいものである論考を、⟦P463⟧حُرُوفٌ لِبَهْرَامٍ عَلَتْ وَ تَشَامَخَتْ［火星の文字は、高く昇り、聳え立った］という語をもって示唆している。そのすぐ後に、وَ اسْمُ عَصَا مُوسٰى بِهِ الظُّلْمَةُ انْجَلَتْ［ムーサーの杖の名、それによって闇は晴れわたった］という言葉をもって、今度は、『文字の論考』に続き、『最大の徴』とそのほかの『ヌール』の諸論考とから成り、『ムーサーの杖』の名を得て、ムーサーの杖のごとく、迷誤と多神崇拝（シルク）との魔術を無に帰せしめる、今のところ『リサーレイ・ヌール』の最も新しい、最後の論考に、「ムーサーの杖」の名を与えて示唆するとともに、それが精神的な闇を払い散らすであろうという吉報を告げているのである。
 
-== 4326 (sonra çevrilecek, ATLA) وَ بِاَسْمَٓائِكَ الْحُسْنٰى اَجِرْن۪ى مِنَ الشَّتَتْ ٭ حُرُوفٌ لِبَهْرَامٍ عَلَتْ وَ تَشَامَخَتْ …
+@@ 4326
+⟦A1: وَ بِاَسْمَٓائِكَ الْحُسْنٰى اَجِرْن۪ى مِنَ الشَّتَتْ ٭ حُرُوفٌ لِبَهْرَامٍ عَلَتْ وَ تَشَامَخَتْ⟧ [Meali: Yâ Rab! Âyetül-Kübrâ hakkı için beni bütün sıkıntılardan kurtar, eman ve emniyet ver. Güzel isimlerin ile beni sıkıntı ve perişaniyetten koru. Öyle nurlu harfler ki Mars yıldızı gibi yücedir.]
+~~ BENZER mektubat:03676
+~~ KAYNAK: Hazret-i İmam-ı Ali Radıyallahü Anh, nasılki وَ بِاْلاٰيَةِ الْكُبْرٰى اَمِنّ۪ى مِنَ الْفَجَتْ ٭ وَ بِحَقِّ فَقَجٍ مَعَ مَخْمَةٍ يَٓا اِلٰهَنَا ٭ وَ بِاَسْمَٓائِكَ الْحُسْنٰى اَجِرْن۪ى مِنَ الشَّتَتْ ٭ حُرُوفٌ لِبَهْرَامٍ عَلَتْ وَ تَشَامَخَتْ ٭ وَ اسْمُ عَصَا مُوسٰى بِهِ الظُّلْمَةُ انْجَلَتْ  diye birinci fıkrasıyla Yedinci Şua'a işaret etmiş; öyle de: Aynı fıkra ile, âlî bir tefekkürname ve tevhide dair yüksek bir marifetname namında olan Yirmidokuzuncu Arabî Lem'aya dahi işaret eder. İkinci fıkrasıyla İsm-i A'zam ve Sekine denilen Esma-i Sitte-i Meşhurenin hakikatlarını gayet âlî bir tarzda beyan ve isbat eden ve Yirmidokuzuncu Lem'ayı takib eyleyen Otuzuncu Lem'a namında Altı Nükte-i Esma Risalesine بِاَسْمَٓائِكَ الْحُسْنٰى اَجِرْن۪ى مِنَ الشَّتَتْ  cümlesiyle işaret ettiğinden sonra akabinde, Risale-i Esma'yı takib eden Otuzbirinci Lem'anın Birinci Şuaı olarak, otuzüç âyet-i Kur'aniyenin Risale-i Nur'a işaratını kaydedip, hesab-ı cifrî münasebetiyle, baştan başa İlm-i Huruf Risalesi gibi görünen ve bir mu'cize-i Kur'aniye hükmünde bulunan risaleye ⟦P463⟧ حُرُوفٌ لِبَهْرَامٍ عَلَتْ وَ تَشَامَخَتْ  kelimesiyle işaret edip, der-akab وَ اسْمُ عَصَا مُوسٰى بِهِ الظُّلْمَةُ انْجَلَتْ  kelâmıyla dahi, Risale-i Hurufiyeyi takib eden ve El-Âyet-ül Kübra'dan ve başka Resail-i Nuriyeden terekküb eden ve Asâ-yı Musa namını alan ve Asâ-yı Musa gibi, dalaletin ve şirkin sihirlerini ibtal eden Risale-i Nur'un şimdilik en son ve âhir risalesine Asâ-yı Musa namını vererek işaretle beraber, manevî karanlıkları dağıtacağını müjde ediyor.
+~~ ÇEVİRİSİ: イマーム・アリー（アッラーのご満悦が彼にあれ）は、وَ بِاْلاٰيَةِ الْكُبْرٰى اَمِنّ۪ى مِنَ الْفَجَتْ ٭ وَ بِحَقِّ فَقَجٍ مَعَ مَخْمَةٍ يَٓا اِلٰهَنَا ٭ وَ بِاَسْمَٓائِكَ الْحُسْنٰى اَجِرْن۪ى مِنَ الشَّتَتْ ٭ حُرُوفٌ لِبَهْرَامٍ عَلَتْ وَ تَشَامَخَتْ ٭ وَ اسْمُ عَصَا مُوسٰى بِهِ الظُّلْمَةُ انْجَلَتْ［最大の徴にかけて、不意の災いより私を守り、安らかならしめ給え。ファカジュとマフマとの権利にかけて、おお、われらの崇拝する御方よ。また、あなたの最も美しき御名にかけて、離散と困窮とより私を庇護し給え。火星（バフラーム）の文字は、高く昇り、聳え立った。そして、ムーサーの杖の名、それによって闇は晴れわたった］と述べ、その第一の句によって第七の光線を示唆しているが、それと同じく、その同じ句によって、崇高なる省察（タファックル）の書、唯一性の信仰（タウヒード）に関する高き知の書の名をもつ、第二十九のアラビア語の閃光をも示唆している。第二の句によっては、最大の御名（イスム・アーザム）、またサキーナ（静穏）と呼ばれる、名高き六つの御名の諸真理を、きわめて崇高な仕方で説き明かし、立証するもので、第二十九の閃光に続く、第三十の閃光という名の『御名の六つの機微』の論考を、بِاَسْمَٓائِكَ الْحُسْنٰى اَجِرْن۪ى مِنَ الشَّتَتْ［あなたの最も美しき御名にかけて、離散と困窮とより私を庇護し給え］という文をもって示唆している。その後に続けて、『御名の論考』に続く第三十一の閃光の第一の光線として、クルアーンの三十三の御言葉（アーヤ）が『リサーレイ・ヌール』に向けている諸々の示唆を書き留め、ジフル（文字の数秘学）の計算に関わるがゆえに、始めから終わりまで文字の学の論考のように見え、しかもクルアーンの一つの奇跡に等しいものである論考を、⟦P463⟧حُرُوفٌ لِبَهْرَامٍ عَلَتْ وَ تَشَامَخَتْ［火星の文字は、高く昇り、聳え立った］という語をもって示唆している。そのすぐ後に、وَ اسْمُ عَصَا مُوسٰى بِهِ الظُّلْمَةُ انْجَلَتْ［ムーサーの杖の名、それによって闇は晴れわたった］という言葉をもって、今度は、『文字の論考』に続き、『最大の徴』とそのほかの『ヌール』の諸論考とから成り、『ムーサーの杖』の名を得て、ムーサーの杖のごとく、迷誤と多神崇拝（シルク）との魔術を無に帰せしめる、今のところ『リサーレイ・ヌール』の最も新しい、最後の論考に、「ムーサーの杖」の名を与えて示唆するとともに、それが精神的な闇を払い散らすであろうという吉報を告げているのである。
 
-== 4327 (sonra çevrilecek, ATLA) وَ اسْمُ عَصَا مُوسٰى بِهِ الظُّلْمَتُ انْجَلَتْ  diye birinci fıkrasıyla Yedinci Şua'a işaret etmiş. Öyle de, aynı fıkra ile âlî bir tefekkürname ve tevhide dair yüksek bir marifetname namında olan Y…
+@@ 4327
+⟦A1: وَ اسْمُ عَصَا مُوسٰى بِهِ الظُّلْمَتُ انْجَلَتْ⟧ [Meali: Asâ-yı Mûsa ismi ki, mânevî karanlıklar onunla dağılır.] diye birinci fıkrasıyla Yedinci Şua'a işaret etmiş. Öyle de, aynı fıkra ile âlî bir tefekkürname ve tevhide dair yüksek bir marifetname namında olan Yirmidokuzuncu Arabî Lem'aya dahi işaret eder. İkinci fıkrasıyla İsm-i A'zam ve Sekine denilen esma-i sitte-i meşhurenin hakikatlarını gayet âlî bir tarzda beyan ve isbat eden ve Yirmidokuzuncu Lem'ayı takib eyleyen Otuzuncu Lem'a namında altı nükte-i esma risalesine ⟦A2: بِاَسْمَٓائِكَ الْحُسْنٰى اَجِرْن۪ى مِنَ الشَّتَتْ⟧ [Meali: Güzel isimlerin ile beni sıkıntı ve perişaniyetten koru.] cümlesiyle işaret ettiğinden sonra akibinde risale-i esmayı takib eden Otuzbirinci Lem'anın Birinci Şua'ı olarak, otuzüç âyet-i Kur'aniyenin Risale-i Nur'a işaratını kaydedip, hesab-ı cifrî münasebetiyle, baştan başa ilm-i huruf risalesi gibi görünen ve bir mu'cize-i Kur'aniye hükmünde bulunan risaleye ⟦A3: حُرُوفٌ لِبَهْرَامٍ عَلَتْ وَ تَشَامَخَتْ⟧ [Meali: Öyle harfler ki Mars yıldızı gibi yücedir.] kelimesiyle işaret edip, der-akab ⟦A4: وَ اسْمُ عَصَا مُوسٰى بِهِ الظُّلْمَتُ انْجَلَتْ⟧ [Meali: Asâ-yı Mûsa ismi ki, mânevî karanlıklar onunla dağılır.] kelâmıyla dahi, risale-i hurufiyeyi takib eden ve El-Âyet-ül Kübra'dan ve başka Resail-i Nuriye'den terekküb eden ve Asâ-yı Musa namını alan ve asâ-yı Musa gibi, dalaletin ve şirkin sihirlerini ibtal eden Risale-i Nur'un şimdilik en son ve âhir risalesine Asâ-yı Musa namını vererek işaretle beraber, manevî karanlıkları dağıtacağını müjde ediyor.
+~~ BENZER mektubat:03676
+~~ KAYNAK: Hazret-i İmam-ı Ali Radıyallahü Anh, nasılki وَ بِاْلاٰيَةِ الْكُبْرٰى اَمِنّ۪ى مِنَ الْفَجَتْ ٭ وَ بِحَقِّ فَقَجٍ مَعَ مَخْمَةٍ يَٓا اِلٰهَنَا ٭ وَ بِاَسْمَٓائِكَ الْحُسْنٰى اَجِرْن۪ى مِنَ الشَّتَتْ ٭ حُرُوفٌ لِبَهْرَامٍ عَلَتْ وَ تَشَامَخَتْ ٭ وَ اسْمُ عَصَا مُوسٰى بِهِ الظُّلْمَةُ انْجَلَتْ  diye birinci fıkrasıyla Yedinci Şua'a işaret etmiş; öyle de: Aynı fıkra ile, âlî bir tefekkürname ve tevhide dair yüksek bir marifetname namında olan Yirmidokuzuncu Arabî Lem'aya dahi işaret eder. İkinci fıkrasıyla İsm-i A'zam ve Sekine denilen Esma-i Sitte-i Meşhurenin hakikatlarını gayet âlî bir tarzda beyan ve isbat eden ve Yirmidokuzuncu Lem'ayı takib eyleyen Otuzuncu Lem'a namında Altı Nükte-i Esma Risalesine بِاَسْمَٓائِكَ الْحُسْنٰى اَجِرْن۪ى مِنَ الشَّتَتْ  cümlesiyle işaret ettiğinden sonra akabinde, Risale-i Esma'yı takib eden Otuzbirinci Lem'anın Birinci Şuaı olarak, otuzüç âyet-i Kur'aniyenin Risale-i Nur'a işaratını kaydedip, hesab-ı cifrî münasebetiyle, baştan başa İlm-i Huruf Risalesi gibi görünen ve bir mu'cize-i Kur'aniye hükmünde bulunan risaleye ⟦P463⟧ حُرُوفٌ لِبَهْرَامٍ عَلَتْ وَ تَشَامَخَتْ  kelimesiyle işaret edip, der-akab وَ اسْمُ عَصَا مُوسٰى بِهِ الظُّلْمَةُ انْجَلَتْ  kelâmıyla dahi, Risale-i Hurufiyeyi takib eden ve El-Âyet-ül Kübra'dan ve başka Resail-i Nuriyeden terekküb eden ve Asâ-yı Musa namını alan ve Asâ-yı Musa gibi, dalaletin ve şirkin sihirlerini ibtal eden Risale-i Nur'un şimdilik en son ve âhir risalesine Asâ-yı Musa namını vererek işaretle beraber, manevî karanlıkları dağıtacağını müjde ediyor.
+~~ ÇEVİRİSİ: イマーム・アリー（アッラーのご満悦が彼にあれ）は、وَ بِاْلاٰيَةِ الْكُبْرٰى اَمِنّ۪ى مِنَ الْفَجَتْ ٭ وَ بِحَقِّ فَقَجٍ مَعَ مَخْمَةٍ يَٓا اِلٰهَنَا ٭ وَ بِاَسْمَٓائِكَ الْحُسْنٰى اَجِرْن۪ى مِنَ الشَّتَتْ ٭ حُرُوفٌ لِبَهْرَامٍ عَلَتْ وَ تَشَامَخَتْ ٭ وَ اسْمُ عَصَا مُوسٰى بِهِ الظُّلْمَةُ انْجَلَتْ［最大の徴にかけて、不意の災いより私を守り、安らかならしめ給え。ファカジュとマフマとの権利にかけて、おお、われらの崇拝する御方よ。また、あなたの最も美しき御名にかけて、離散と困窮とより私を庇護し給え。火星（バフラーム）の文字は、高く昇り、聳え立った。そして、ムーサーの杖の名、それによって闇は晴れわたった］と述べ、その第一の句によって第七の光線を示唆しているが、それと同じく、その同じ句によって、崇高なる省察（タファックル）の書、唯一性の信仰（タウヒード）に関する高き知の書の名をもつ、第二十九のアラビア語の閃光をも示唆している。第二の句によっては、最大の御名（イスム・アーザム）、またサキーナ（静穏）と呼ばれる、名高き六つの御名の諸真理を、きわめて崇高な仕方で説き明かし、立証するもので、第二十九の閃光に続く、第三十の閃光という名の『御名の六つの機微』の論考を、بِاَسْمَٓائِكَ الْحُسْنٰى اَجِرْن۪ى مِنَ الشَّتَتْ［あなたの最も美しき御名にかけて、離散と困窮とより私を庇護し給え］という文をもって示唆している。その後に続けて、『御名の論考』に続く第三十一の閃光の第一の光線として、クルアーンの三十三の御言葉（アーヤ）が『リサーレイ・ヌール』に向けている諸々の示唆を書き留め、ジフル（文字の数秘学）の計算に関わるがゆえに、始めから終わりまで文字の学の論考のように見え、しかもクルアーンの一つの奇跡に等しいものである論考を、⟦P463⟧حُرُوفٌ لِبَهْرَامٍ عَلَتْ وَ تَشَامَخَتْ［火星の文字は、高く昇り、聳え立った］という語をもって示唆している。そのすぐ後に、وَ اسْمُ عَصَا مُوسٰى بِهِ الظُّلْمَةُ انْجَلَتْ［ムーサーの杖の名、それによって闇は晴れわたった］という言葉をもって、今度は、『文字の論考』に続き、『最大の徴』とそのほかの『ヌール』の諸論考とから成り、『ムーサーの杖』の名を得て、ムーサーの杖のごとく、迷誤と多神崇拝（シルク）との魔術を無に帰せしめる、今のところ『リサーレイ・ヌール』の最も新しい、最後の論考に、「ムーサーの杖」の名を与えて示唆するとともに、それが精神的な闇を払い散らすであろうという吉報を告げているのである。
 
-== 4328 (sonra çevrilecek, ATLA) Evet وَ بِاْلاٰيَةِ الْكُبْرٰى kelimesiyle Yedinci Şua'a işareti, kuvvetli karineler ile isbat edildiği gibi, aynı kelime, diğer bir mana ⟦P745⟧ ile elhak Risale-i Nur'un Âyet-ül Kübrası hükmünde ve e…
+@@ 4328
+Evet ⟦A1: وَ بِاْلاٰيَةِ الْكُبْرٰى⟧ kelimesiyle Yedinci Şua'a işareti, kuvvetli karineler ile isbat edildiği gibi, aynı kelime, diğer bir mana ⟦P745⟧ ile elhak Risale-i Nur'un Âyet-ül Kübrası hükmünde ve ekser risalelerin ruhlarını cem'eden ve Arabî bulunan Yirmidokuzuncu Lem'aya bu kelâm, "müstetbeat-üt terakib" kaidesiyle ona bakıyor, efradına dâhil ediyor. Öyle ise Hazret-i İmam-ı Ali (R.A.) dahi bu fıkradan ona bakıp işaret eder diyebiliriz.
+~~ BENZER mektubat:03677
+~~ KAYNAK: Evet وَ بِاْلاٰيَةِ الْكُبْرٰى kelimesiyle Yedinci Şua'a işareti, kuvvetli karineler ile isbat edildiği gibi; aynı kelime, diğer bir mana ile elhak Risale-i Nur'un âyet-i kübrası hükmünde ve ekser risalelerin ruhlarını cem'eden ve Arabî bulunan Yirmidokuzuncu Lem'aya bu kelâm, "müstetbeat-üt terakib" kaidesiyle ona bakıyor, efradına dâhil ediyor. Öyle ise; Hazret-i İmam-ı Ali Radıyallahü Anh dahi bu fıkradan ona bakıp işaret eder diyebiliriz.
+~~ ÇEVİRİSİ: まことに、وَ بِاْلاٰيَةِ الْكُبْرٰى［最大の徴にかけて］という語によって第七の光線を示唆していることは、有力な傍証の数々をもって立証されている。それと同じく、この同じ語は、もう一つの意味において、まさしく『リサーレイ・ヌール』の「最大の徴」に等しいものであり、大部分の論考の魂を一つに集めた、アラビア語の第二十九の閃光にも、「構文に随伴する意味（ムスタトバアートゥッ・タラーキーブ）」の原則によって目を向けており、それを、みずからの指し示すものの中に含み入れている。そうであるならば、イマーム・アリー（アッラーのご満悦が彼にあれ）もまた、この句からそれに目を向け、示唆していると、われらは言うことができる。
 
-== 4329 (sonra çevrilecek, ATLA) Hem sair işaratın karinesiyle, hem Mektubat'tan sonra Lem'alar'a başka bir tarz-ı ibare ile îma ederek; Lem'aların en parlağının te'lifi, dehşetli bir zamanda ve hapis ve i'damdan kurtulmak ve emniyet…
+@@ 4329
+Hem sair işaratın karinesiyle, hem Mektubat'tan sonra Lem'alar'a başka bir tarz-ı ibare ile îma ederek; Lem'aların en parlağının te'lifi, dehşetli bir zamanda ve hapis ve i'damdan kurtulmak ve emniyet ve selâmet bulmak için, mana-yı mecazî ve mefhum-u işarî ile, Hazret-i Ali (R.A.) kendi lisanını, büyük tehlikelerde bulunan müellifin hesabına istimal ederek;
+~~ BENZER mektubat:03678
+~~ KAYNAK: Hem sair işaratın karinesiyle, hem Mektubat'tan sonra Lem'alara başka bir tarz-ı ibare ile îma ederek; Lem'aların en parlağının te'lifi, dehşetli bir zamanda ve hapis ve i'damdan kurtulmak ve emniyet ve selâmet bulmak için, mana-yı mecazî ve mefhum-u işarî ile, Hazret-i Ali Radıyallahü Anh kendi lisanını, büyük tehlikelerde bulunan müellifin hesabına istimal ederek;
+~~ ÇEVİRİSİ: また、ほかの諸々の示唆という傍証があり、しかも、『書簡集』の後に、別の表現の仕方をもって諸々の閃光をほのめかしている。諸々の閃光のうち最も輝かしいものが著されたのは、恐るべき時のことであった。そこでアリー（アッラーのご満悦が彼にあれ）は、獄と死刑とから救われ、安全と無事とを得るために、比喩的な意味と示唆的な含意とをもって、みずからの舌を、大いなる危険の数々のただ中にある著者のために用いて、
 
-== 4330 (sonra çevrilecek, ATLA) وَ بِاْلاٰيَةِ الْكُبْرٰى اَمِنّ۪ى مِنَ الْفَجَتْ  yani "Yâ Rab! Beni kurtar, eman ve emniyet ver." diye dua etmesiyle, tam tamına Eskişehir hapishanesinde i'dam ve uzun hapis tehlikesi içinde te'lif …
+@@ 4330
+⟦A1: وَ بِاْلاٰيَةِ الْكُبْرٰى اَمِنّ۪ى مِنَ الْفَجَتْ⟧ [Meali: Ey Mevlâm! Âyetül-Kübrâ hürmetine, beni tüm sıkıntılardan kurtar.] yani "Yâ Rab! Beni kurtar, eman ve emniyet ver." diye dua etmesiyle, tam tamına Eskişehir hapishanesinde i'dam ve uzun hapis tehlikesi içinde te'lif edilen Yirmidokuzuncu Lem'anın ve sahibinin vaziyetine tevafuk karinesiyle, kelâm zımnî ve işarî delalet ettiğinden diyebiliriz ki; Hazret-i İmam-ı Ali (R.A.) dahi bundan, ona işaret eder.
+~~ BENZER mektubat:03679
+~~ KAYNAK: وَ بِاْلاٰيَةِ الْكُبْرٰى اَمِنّ۪ى مِنَ الْفَجَتْ  yani "Yâ Rab! Beni kurtar. Eman ve emniyet ver." diye dua etmesiyle, tam tamına Eskişehir hapishanesinde i'dam ve uzun hapis tehlikesi içinde te'lif edilen Yirmidokuzuncu Lem'anın ve sahibinin vaziyetine tevafuk karinesiyle, kelâm zımnî ve işarî delalet ettiğinden diyebiliriz ki; Hazret-i İmam-ı Ali Radıyallahü Anh dahi, bundan ona işaret eder.
+~~ ÇEVİRİSİ: وَ بِاْلاٰيَةِ الْكُبْرٰى اَمِنّ۪ى مِنَ الْفَجَتْ［最大の徴にかけて、不意の災いより私を守り、安らかならしめ給え］、すなわち「主よ！　私を救い給え。庇護と安全とを授け給え」と祈願しているのである。これは、エスキシェヒルの刑務所において、死刑と長い獄との危険のうちに著された第二十九の閃光と、その主との置かれた状況に、寸分たがわず符合（タワーフク）している。この符合という傍証によって、この言葉は、含意として、また示唆として、それを指し表しているのであるから、われらはこう言うことができる。イマーム・アリー（アッラーのご満悦が彼にあれ）もまた、ここからそれを示唆しているのである、と。
 
-== 4331 (sonra çevrilecek, ATLA) Hem Otuzuncu Lem'a namında ve altı nükte olan risale-i esmaya bakarak وَ بِاَسْمَٓائِكَ الْحُسْنٰى  deyip, sair işaratın karinesiyle, hem Yirmidokuzuncu Lem'aya takib karinesiyle, hem ikisinin isimde …
+@@ 4331
+Hem Otuzuncu Lem'a namında ve altı nükte olan risale-i esmaya bakarak ⟦A1: وَ بِاَسْمَٓائِكَ الْحُسْنٰى⟧ [Meali: Güzel isimlerin ile...] deyip, sair işaratın karinesiyle, hem Yirmidokuzuncu Lem'aya takib karinesiyle, hem ikisinin isimde ve esma lafzında tevafuk karinesiyle, hem teşettüt-ü hale ve sıkıntılı bir gurbete ve perişaniyete düşen müellifi, onun te'lifi bereketiyle teselli ve tahammül bulmasına ve mana-yı mecazî cihetinde, Hazret-i İmam-ı Ali'nin (R.A.) lisanıyla kendine dua olan ⟦A2: وَ بِاَسْمَٓائِكَ الْحُسْنٰى اَجِرْن۪ى مِنَ الشَّتَتْ⟧ [Meali: Güzel isimlerin ile beni sıkıntı ve perişaniyetten koru.] yani ism-i a'zam olan o esma risalesinin bereketiyle beni teşettütten, perişaniyetten hıfzeyle ya Rabbi meali, tam tamına o risale ve sahibinin vaziyetine tevafuk karinesiyle kelâm mecazî delalet ve İmam-ı Ali (R.A.) ise gaybî işaret eder diyebiliriz.
+~~ BENZER mektubat:03680
+~~ KAYNAK: Hem Otuzuncu Lem'a namında ve altı nükte olan Risale-i Esma'ya bakarak بِاَسْمَٓائِكَ الْحُسْنٰى  deyip, sair işaratın karinesiyle, hem Yirmidokuzuncu Lem'aya takib karinesiyle, hem ikisinin isimde ve esma lafzına tevafuk karinesiyle, hem teşettüt-ü hale ve sıkıntılı bir gurbete ve perişaniyete düşen müellifi, onun te'lifi bereketiyle teselli ve tahammül bulmasına ve mana-yı mecazî cihetinde, Hazret-i İmam-ı Ali Radıyallahü Anh lisanıyla kendine dua olan وَبِاَسْمَٓائِكَ الْحُسْنٰى اَجِرْن۪ى مِنَ الشَّتَتْ  yani "İsm-i A'zam olan o Esma Risalesinin ⟦P464⟧ bereketiyle beni teşettütten perişaniyetten hıfzeyle yâ Rabbi!" meali; tam tamına o risale ve sahibinin vaziyetine tevafuk karinesiyle kelâm mecazî delalet ve İmam-ı Ali Radıyallahü Anh ise, gaybî işaret eder diyebiliriz.
+~~ ÇEVİRİSİ: また、第三十の閃光という名の、六つの機微から成る『御名の論考』に目を向けて、بِاَسْمَٓائِكَ الْحُسْنٰى［あなたの最も美しき御名にかけて］と述べている。ここには、ほかの諸々の示唆という傍証があり、第二十九の閃光の後に続いているという傍証があり、両者がその名において、「御名（エスマー）」という語に符合しているという傍証がある。さらに、境遇の離散と、苦しい異郷の身の上と、困窮とに陥った著者が、それを著すことの祝福（バラカ）によって慰めと耐える力とを得たことに符合しており、また、比喩的な意味の面において、イマーム・アリー（アッラーのご満悦が彼にあれ）の舌をもってする、著者自身のための祈願であるوَبِاَسْمَٓائِكَ الْحُسْنٰى اَجِرْن۪ى مِنَ الشَّتَتْ［あなたの最も美しき御名にかけて、離散と困窮とより私を庇護し給え］、すなわち「最大の御名である、かの『御名の論考』の⟦P464⟧祝福によって、私を離散から、困窮から守り給え、主よ！」という趣旨は、その論考とその主との置かれた状況に、寸分たがわず符合している。この符合という傍証によって、言葉は比喩的に指し表し、イマーム・アリー（アッラーのご満悦が彼にあれ）は不可視界より示唆していると、われらは言うことができる。
 
-== 4332 (sonra çevrilecek, ATLA) Hem madem Celcelutiye'nin aslı vahiydir ve esrarlıdır ve gelecek zamana bakıyor ve gaybî umûr-u istikbaliyeden haber veriyor. ⟦P746⟧ Ve madem Kur'an itibariyle bu asır dehşetlidir ve Kur'an hesabıyla,…
+@@ 4332
+Hem madem Celcelutiye'nin aslı vahiydir ve esrarlıdır ve gelecek zamana bakıyor ve gaybî umûr-u istikbaliyeden haber veriyor. ⟦P746⟧ Ve madem Kur'an itibariyle bu asır dehşetlidir ve Kur'an hesabıyla, Risale-i Nur bu karanlık asırda ehemmiyetli bir hâdisedir. Ve madem sarahat derecesinde çok karine ve emarelerle; Risale-i Nur Celcelutiye'nin içine girmiş, en mühim yerinde yerleşmiş. Ve madem Risale-i Nur ve eczaları bu mevkie lâyıktırlar ve Hazret-i İmam-ı Ali'nin (R.A.) nazar-ı takdirine ve tahsinine ve onlardan haber vermesine liyakatları ve kıymetleri var. Ve madem Hazret-i İmam-ı Ali (R.A.) Siracünnur'dan zahir bir surette haber verdikten sonra ikinci derecede perdeli bir tarzda Sözler'den, sonra Mektublar'dan, sonra Lem'alar'dan, risalelerdeki gibi aynı tertib, aynı makam, aynı numara tahtında, kuvvetli karinelerin sevkiyle kelâm delalet ve Hazret-i İmam-ı Ali'nin (R.A.) işaret ettiğini isbat eylemiş. Ve madem başta ⟦A1: بَدَئْتُ بِبِسْمِ اللّٰهِ رُوح۪ى بِهِ اهْتَدَتْ اِلٰى كَشْفِ اَسْرَارٍ بِبَاطِنِهِ انْطَوَتْ⟧ [Meali: Sırlar hazinesi olan بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيمِ ile başladım. Ruhum, onunla o hazineyi keşfetti.] risalelerin başı ve Birinci Söz olan Bismillah Risalesi'ne baktığı gibi, kasem-i câmi-i muazzamın âhirinde, risalelerin kısm-ı âhirleri olan son Lem'alar'a ve Şualar'a, hususan bir âyet-ül kübra-yı tevhid olan Yirmidokuzuncu Lem'a-i hârika-i Arabiye ve Risale-i Esma-i Sitte ve Risale-i İşarat-ı Huruf-u Kur'aniye ve bilhâssa şimdilik en âhir Şua ve asâ-yı Musa gibi, dalaletlerin bütün manevî sihirlerini ibtal edebilen bir mahiyette bulunan ve bir manada Âyet-ül Kübra namını alan risale-i hârikaya bakıyor gibi bir tarz-ı ifade görünüyor. Ve madem bir tek mes'elede bulunan emareler ve karineler, mes'elenin vahdeti haysiyetiyle, emareler birbirine kuvvet verir, zaîf bir münasebetle bir tereşşuh dahi menbaına ilhak edilir.
+~~ BENZER mektubat:03681
+~~ KAYNAK: Hem madem Celcelutiye'nin aslı vahiydir ve esrarlıdır ve gelecek zamana bakıyor ve gaybî umûr-u istikbaliyeden haber veriyor. Ve madem Kur'an itibariyle bu asır dehşetlidir ve Kur'an hesabıyla, Risale-i Nur bu karanlık asırda ehemmiyetli bir hâdisedir. Ve madem sarahat derecesinde çok karine ve emarelerle; Risale-i Nur Celcelutiye'nin içine girmiş, en mühim yerinde yerleşmiş. Ve madem Risale-i Nur ve eczaları bu mevkie lâyıktır ve Hazret-i İmam-ı Ali Radıyallahü Anh'ın nazar-ı takdirine ve tahsinine ve onlardan haber vermesine liyakatları ve kıymetleri var. Ve madem Hazret-i İmam-ı Ali Radıyallahü Anh, Siracünnur'dan zahir bir surette haber verdiğinden sonra ikinci derecede, perdeli bir tarzda Sözler'den, sonra Mektublar'dan, sonra Lem'alar'dan, risalelerdeki aynı tertib, aynı makam, aynı numara tahtında, kuvvetli karinelerin sevkiyle kelâm delalet ve Hazret-i İmam-ı Ali Radıyallahü Anh'ın işaret ettiğini isbat eylemiş. Ve madem başta بَدَئْتُ بِبِسْمِ اللّٰهِ رُوح۪ى بِهِ اهْتَدَتْ ٭ اِلٰى كَشْفِ اَسْرَارٍ بِبَاطِنِهِ انْطَوَتْ  risalelerin başı ve Birinci Söz olan Bismillah Risalesine baktığı gibi; Kasem-i Câmi'-i Muazzama'nın âhirinde, risalelerin kısm-ı âhirleri olan son Lem'alara ve Şualara; hususan bir âyet-i kübra-yı tevhid olan Yirmidokuzuncu Lem'a-i Hârika-i Arabiye ve Risale-i Esma-i Sitte ve Risale-i İşarat-ı Huruf-u Kur'aniye ve bilhâssa şimdilik en âhir Şua ve asâ-yı Musa gibi dalaletlerin bütün manevî sihirlerini ibtal edebilen bir mahiyette bulunan ve bir manada Âyet-ül Kübra namını alan risale-i hârikaya bakıyor gibi bir tarz-ı ifade görünüyor. Ve madem bir tek mes'elede bulunan emareler ve karineler, mes'elenin vahdeti haysiyetiyle birbirine kuvvet verir, zaîf bir münasebetle bir tereşşuh dahi menbaına ilhak edilir. Elbette bu yedi aded esaslara istinaden deriz:
+~~ ÇEVİRİSİ: また、『ジャルジャルーティーヤ』の根源は啓示（ワフイ）であり、諸々の秘義を蔵し、来たるべき時に目を向け、不可視（ガイブ）なる未来の事柄について告げている。また、クルアーンの観点からして、今の世紀は恐るべきものであり、クルアーンのためという見地からして、『リサーレイ・ヌール』は、この暗黒の世紀における一つの重要な出来事である。また、明示と言うべきほどの、数多くの傍証と兆しとをもって、『リサーレイ・ヌール』は『ジャルジャルーティーヤ』の中に入り、その最も重要な場所に位置を占めている。また、『リサーレイ・ヌール』とその諸部分とは、この位置にふさわしく、イマーム・アリー（アッラーのご満悦が彼にあれ）の、高く評価し称讃する眼差しを受け、それらについて告げられるだけの資格と価値とを備えている。また、イマーム・アリー（アッラーのご満悦が彼にあれ）は、『光の灯火（スィラージュンヌール）』について明らかな形で告げた後、第二の段階において、帳に覆われた仕方で、諸々の言葉について、次いで諸々の書簡について、次いで諸々の閃光について、諸論考におけるのと同じ配列、同じ位置、同じ番号のもとに告げており、有力な傍証の数々の導くところによって、言葉がそれを指し表し、イマーム・アリー（アッラーのご満悦が彼にあれ）がそれを示唆していることは、すでに立証されている。また、冒頭において、بَدَئْتُ بِبِسْمِ اللّٰهِ رُوح۪ى بِهِ اهْتَدَتْ ٭ اِلٰى كَشْفِ اَسْرَارٍ بِبَاطِنِهِ انْطَوَتْ［「アッラーの御名によって」をもって、私は始めた。わが魂は、それによって、その内奥に秘められた諸々の秘義の開示へと導かれた］が、諸論考の始まりであり、第一の言葉である「ビスミッラー」の論考に目を向けているように、「大いなる包括の誓い（カサム・ジャーミウ）」の末尾においては、諸論考の終わりの部分である最後の諸々の閃光と光線とに、とりわけ、唯一性の信仰の一つの最大の徴である、驚嘆すべき第二十九のアラビア語の閃光と、『六つの御名の論考』と、『クルアーンの文字の示唆』の論考とに、なかんずく、今のところ最後の光線であって、ムーサーの杖のごとく、もろもろの迷誤の精神的な魔術のすべてを無に帰せしめ得る本質を備え、ある意味において『最大の徴』の名を得た、驚嘆すべき論考に、目を向けているかのような言い表し方が見られる。また、ただ一つの問題に存する兆しと傍証とは、その問題が一つであるという点から、互いに力を与え合い、弱い関わりをもつ一滴の滲み出しでさえも、その源泉へと結びつけられるものである。これらのことがみなそのとおりである以上、必ずや、これら七つの原則に拠って、われらは言う。
 
-== 4333 (sonra çevrilecek, ATLA) Elbette bu yedi aded esaslara istinaden deriz: Hazret-i İmam-ı Ali (R.A.) nasılki meşhur Sözler'e tertibleri üzerine işaret etmiş ve Mektubat'tan bir kısmına ve Lem'alar'dan en mühimlerine tertible ba…
+@@ 4333
+Elbette bu yedi aded esaslara istinaden deriz: Hazret-i İmam-ı Ali (R.A.) nasılki meşhur Sözler'e tertibleri üzerine işaret etmiş ve Mektubat'tan bir kısmına ve Lem'alar'dan en mühimlerine tertible bakmış; öyle de ⟦A1: بِاَسْمَٓائِكَ الْحُسْنٰى اَجِرْن۪ى مِنَ الشَّتَتْ⟧ [Meali: Güzel isimlerin ile beni sıkıntı ve perişaniyetten koru.] cümlesiyle, Otuzuncu Lem'aya, yani müstakil Lem'alardan en son olan Esma-i Sitte Risalesi'ne tahsin ederek bakıyor. Ve ⟦A2: حُرُوفٌ لِبَهْرَامٍ عَلَتْ وَ تَشَامَخَتْ⟧ [Meali: Öyle harfler ki Mars yıldızı gibi yücedir.] ⟦P747⟧ kelâmıyla dahi, Otuzuncu Lem'ayı takib eden İşarat-ı Huruf-u Kur'aniye Risalesi'ni takdir edip, işaretle tasdik ediyor.
+~~ BENZER mektubat:03683
+~~ KAYNAK: بِاَسْمَٓائِكَ الْحُسْنٰى اَجِرْن۪ى مِنَ الشَّتَتْ  cümlesiyle, Otuzuncu Lem'aya, yani müstakil Lem'aların en son olan Esma-i Sitte Risalesi'ne, tahsin ederek bakıyor. Ve حُرُوفٌ لِبَهْرَامٍ عَلَتْ وَ تَشَامَخَتْ  kelâmıyla dahi, Otuzuncu Lem'ayı takib ⟦P465⟧ eden İşarat-ı Huruf-u Kur'aniye risalesini takdir edip, işaretle tasdik ediyor.
+~~ ÇEVİRİSİ: بِاَسْمَٓائِكَ الْحُسْنٰى اَجِرْن۪ى مِنَ الشَّتَتْ［あなたの最も美しき御名にかけて、離散と困窮とより私を庇護し給え］という文をもって、第三十の閃光、すなわち独立した諸々の閃光の最後のものである『六つの御名の論考』に、称讃しつつ目を向けている。また、حُرُوفٌ لِبَهْرَامٍ عَلَتْ وَ تَشَامَخَتْ［火星の文字は、高く昇り、聳え立った］という言葉をもって、第三十の閃光に続く⟦P465⟧『クルアーンの文字の示唆』の論考を高く評価し、示唆によって承認を与えている。
+~~ BENZER mektubat:03682
+~~ KAYNAK: Hazret-i İmam-ı Ali Radıyallahü Anh, nasılki meşhur Sözlere tertibleri üzerine işaret etmiş ve Mektubat'tan bir kısmına ve Lem'alardan en mühimlerine tertible bakmış; öyle de:
+~~ ÇEVİRİSİ: イマーム・アリー（アッラーのご満悦が彼にあれ）は、名高い諸々の言葉を、その配列に従って示唆し、また『書簡集』の一部と、諸々の閃光のうち最も重要なものとに、順序立てて目を向けている。それと同じく、
 
-== 4334 (sonra çevrilecek, ATLA) وَ اسْمُ عَصَا مُوسٰى بِهِ الظُّلْمَتُ انْجَلَتْ  kelimesiyle dahi şimdilik en âhir risale ve tevhid ve imanın elinde asâ-yı Musa gibi hârikalı, en kuvvetli bürhan olan mecmua risalesini senakârane re…
+@@ 4334
+⟦A1: وَ اسْمُ عَصَا مُوسٰى بِهِ الظُّلْمَتُ انْجَلَتْ⟧ [Meali: Asâ-yı Mûsa ismi ki, mânevî karanlıklar onunla dağılır.] kelimesiyle dahi şimdilik en âhir risale ve tevhid ve imanın elinde asâ-yı Musa gibi hârikalı, en kuvvetli bürhan olan mecmua risalesini senakârane remzen gösteriyor gibi bir tarz-ı ifadeden bilâ-perva hükmediyoruz ki: Hazret-i İmam-ı Ali (R.A.) hem Risale-i Nur'dan, hem çok ehemmiyetli risalelerinden mana-yı hakikî ve mecazî ile; işarî ve remzî ve îmaî ve telvihî bir surette haber veriyor. Kimin şübhesi varsa, işaret olunan risalelere bir kerre dikkatle baksın. İnsafı varsa, şübhesi kalmaz zannediyorum.
+~~ BENZER mektubat:03684
+~~ KAYNAK: وَ اسْمُ عَصَا مُوسٰى بِهِ الظُّلْمَةُ انْجَلَتْ  kelimesiyle dahi şimdilik en âhir risale ve tevhid ve imanın elinde asâ-yı Musa gibi hârikalı, en kuvvetli bürhan olan mecmua risalesini senakârane remzen gösteriyor gibi bir tarz-ı ifadeden bilâ-perva hükmediyoruz ki: Hazret-i İmam-ı Ali Radıyallahü Anh hem Risale-i Nur'dan, hem çok ehemmiyetli risalelerinden mana-yı hakikî ve mecazî ile; işarî ve remzî ve îmaî ve telvihî bir surette haber veriyor. Kimin şübhesi varsa, işaret olunan risalelere bir kerre dikkatle baksın. İnsafı varsa, şübhesi kalmaz zannediyorum.
+~~ ÇEVİRİSİ: さらに、وَ اسْمُ عَصَا مُوسٰى بِهِ الظُّلْمَةُ انْجَلَتْ［ムーサーの杖の名、それによって闇は晴れわたった］という語をもって、今のところ最後の論考であり、唯一性の信仰と、信仰（イーマーン）との手の中にあって、ムーサーの杖のごとく驚異に満ちた、最も強力な論証である集成の論考を、賛辞をこめて、暗示的に指し示しているかのように見える。このような言い表し方からして、われらは、憚ることなくこう断ずる。イマーム・アリー（アッラーのご満悦が彼にあれ）は、『リサーレイ・ヌール』についても、またそのきわめて重要な諸論考についても、本来の意味と比喩的な意味とをもって、示唆し、暗示し、ほのめかし、遠回しに指すという形で告げているのである、と。疑いを抱く者は誰でも、示唆された諸論考を、一度注意深く見るがよい。公正な心があるならば、疑いは残るまいと、私は思う。
 
 == 4335 (tekrar; ÇEVRİLMEYECEK) Buradaki mana-yı işarî ve medlûl-ü mecazîlere, karinelerin en güzeli ve latifi; aynı tertibi muhafaza ile verilen isimlerin münasebetidir. Meselâ: Yirmidokuz, o…
+   → ここにおける示唆的意味と、比喩的に指し表されるものとに対する傍証のうち、最も美しく、最も精妙なものは、同じ配列を保ちつつ与えられた諸々の名の、照応である。たとえば、数え上げの順位における二十九、三十、三十一、三十二において、第二十九、第三十…
 
 == 4336 (tekrar; ÇEVRİLMEYECEK) Ben itiraf ediyorum ki: Böyle makbul bir eserin mazharı olmak, hiçbir vecihle o makama liyakatım yoktur. Fakat küçük ehemmiyetsiz bir çekirdekten, koca dağ gibi…
+   → 私は告白する。このような嘉納された作品の顕れの場となるという、その位に値する資格は、いかなる点においても私にはない。しかし、小さく取るに足りぬ一つの種子から、山のような巨木を創造することは、アッラーの御力の本然に属することであり、その常であ…
 
-== 4338 (sonra çevrilecek, ATLA) Celcelutiye, Süryanîce bedî' demektir ve bedî' manasındadır. İbareleri bedî' olan Risale-i Nur, Celcelutiye'de mühim bir mevki tutup ekser yerlerinde tereşşuhatı göründüğünden, kasidenin ismi ona bakı…
+@@ 4338
+Celcelutiye, Süryanîce bedî' demektir ve bedî' manasındadır. İbareleri bedî' olan Risale-i Nur, Celcelutiye'de mühim bir mevki tutup ekser yerlerinde tereşşuhatı göründüğünden, kasidenin ismi ona bakıyor ⟦P748⟧ gibi verilmiş. Hem şimdi anlıyorum ki; eskiden beri benim liyakatım olmadığı halde bana verilen Bedîüzzaman lakabı benim değildi, belki Risale-i Nur'un manevî bir ismi idi. Zahir bir tercümanına âriyeten ve emaneten takılmış. Şimdi o emanet isim, hakikî sahibine iade edilmiş. Demek, Süryanîce bedî' manasında ve kasidede tekerrürüne binaen kasideye verilen Celcelutiye ismi işarî bir tarzda, bid'at zamanında çıkan Bedîülbeyan ve Bedîüzzaman olan Risale-i Nur'un hem ibare, hem mana, hem isim noktalarıyla bedî'liğine münasebetdarlığını ihsas etmesine ve bu isim bir parça ona da bakmasına; bu ismin müsemmasında, Risale-i Nur çok yer işgal ettiği için hak kazanmış tahmin ediyorum.
+~~ BENZER mektubat:03688
+~~ KAYNAK: Celcelutiye, Süryanice bedî' demektir ve bedî' manasındadır. İbareleri bedî' olan Risale-i Nur, Celcelutiye'de mühim bir mevki tutup ekser yerlerinde tereşşuhatı göründüğünden, kasidenin ismi ona bakıyor gibi verilmiş. Hem şimdi anlıyorum ki, eskiden beri benim liyakatım olmadığı halde bana verilen Bedîüzzaman lakabı, benim değildi; belki Risale-i Nur'un manevî bir ismi idi. Zahir bir tercümanına âriyeten ve emaneten takılmış. Şimdi o emanet isim, hakikî sahibine iade edilmiş. Demek, Süryanice bedî' manasında ve kasidede tekerrürüne binaen kasideye verilen Celcelutiye ismi işarî bir tarzda, bid'at zamanında çıkan bedîülbeyan ve bedîüzzaman olan Risale-i Nur'un; hem ibare, hem ⟦P466⟧ mana, hem isim noktalarıyla bedî'liğine münasebetdarlığı ihsas etmesine ve bu isim bir parça ona da bakmasına ve bu ismin müsemmasında, Risale-i Nur çok yer işgal ettiği için, hak kazanmış olmasına tahmin ediyorum.
+~~ ÇEVİRİSİ: 『ジャルジャルーティーヤ』とは、シリア語で「ベディー（比類なく斬新にして美しきもの）」ということであり、ベディーの意味をもつ。その表現がベディーである『リサーレイ・ヌール』は、『ジャルジャルーティーヤ』において重要な位置を占め、その大部分の箇所にその滲み出しが見られるので、この頌詩の名は、『リサーレイ・ヌール』に目を向けて付けられたかのようである。しかも今、私は悟る。昔から、私にその資格がないにもかかわらず、私に与えられてきた「ベディウッザマン（時代の比類なきもの）」という称号は、私のものではなかった。それは、『リサーレイ・ヌール』の、目に見えぬ一つの名だったのである。それが、表に立つ一人の代弁者に、借り物として、預かり物として付けられていたのであり、今や、その預かり物の名は、真の持ち主に返されたのである。してみれば、シリア語で「ベディー」の意味をもち、頌詩の中で繰り返されていることによって頌詩に与えられた『ジャルジャルーティーヤ』という名は、示唆的な仕方で、ビドア（後代の逸脱）の時代に現れた、「説き明かしの比類なきもの（ベディーウル・バヤーン）」にして「時代の比類なきもの（ベディーウッ・ザマーン）」である『リサーレイ・ヌール』が、その表現においても、⟦P466⟧その意味においても、その名においても、ベディーであることと関わりをもつことを、感じ取らせているのであろう。そして、この名はいくらか『リサーレイ・ヌール』にも目を向けており、この名の指すもののうちに『リサーレイ・ヌール』が多くの場所を占めているがゆえに、その名を得る権利を獲得したのであろうと、私は推測している。
 
 == 4339 (tekrar; ÇEVRİLMEYECEK) رَبَّنَا لَا تُؤَاخِذْنَٓا اِنْ نَس۪ينَٓا اَوْ اَخْطَاْنَا 
 
@@ -180,21 +293,34 @@ Sekizinci Remz:
 Bu remzin beyanından evvel en mühim iki suale cevab yazılacak.
 
 == 4342 (tekrar; ÇEVRİLMEYECEK) Birinci Sual:
+   → 第一の問：
 
-== 4343 (sonra çevrilecek, ATLA) Bütün kıymetdar kitablar içinde Risale-i Nur, Kur'anın işaretine ve iltifatına ve Hazret-i İmam-ı Ali'nin (R.A.) takdir ve tahsinine ve Gavs-ı A'zam'ın teveccüh ve tebşirine vech-i ihtisası nedir? O i…
+@@ 4343
+Bütün kıymetdar kitablar içinde Risale-i Nur, Kur'anın işaretine ve iltifatına ve Hazret-i İmam-ı Ali'nin (R.A.) takdir ve tahsinine ve Gavs-ı A'zam'ın teveccüh ve tebşirine vech-i ihtisası nedir? O iki zâtın kerametle Risale-i Nur'a bu kadar kıymet ve ehemmiyet vermesinin hikmeti nedir?
+~~ BENZER mektubat:03692
+~~ KAYNAK: Bütün kıymetdar kitablar içinde Risale-i Nur, Kur'anın işaretine ve iltifatına ve Hazret-i İmam-ı Ali Radıyallahü Anh'ın takdir ve tahsinine ve Gavs-ı A'zam'ın (K.S.) teveccüh ve tebşirine vech-i ihtisası nedir? O iki zâtın kerametle Risale-i Nur'a bu kadar kıymet ve ehemmiyet vermesinin hikmeti nedir?
+~~ ÇEVİRİSİ: あらゆる価値ある書物の中で、『リサーレイ・ヌール』が、とりわけクルアーンの示唆と顧みとに、イマーム・アリー（アッラーのご満悦が彼にあれ）の高い評価と称讃とに、そして最大の救援者（ガウス・アーザム）（その秘奥が聖められんことを）の関心と吉報とに、選ばれて浴している理由は何か。このお二人が、奇瑞をもって、『リサーレイ・ヌール』にこれほどの価値と重要性とを与えていることの叡智は何か。
 
 == 4344 (tekrar; ÇEVRİLMEYECEK) Elcevab:
+   → 答：
 
-== 4345 (sonra çevrilecek, ATLA) Malûmdur ki, bazı vakit olur bir dakika; bir saat ve belki bir gün, belki seneler kadar.. ve bir saat; bir sene, belki bir ömür kadar netice verir ve ehemmiyetli olur. Meselâ: Bir dakikada şehid olan …
+@@ 4345
+Malûmdur ki, bazı vakit olur bir dakika; bir saat ve belki bir gün, belki seneler kadar.. ve bir saat; bir sene, belki bir ömür kadar netice verir ve ehemmiyetli olur. Meselâ: Bir dakikada şehid olan bir adam, bir velayet kazanır; ve soğuğun şiddetinden incimad etmek zamanında ve düşmanın dehşet-i hücumunda bir saat nöbet, bir sene ibadet hükmüne geçebilir. İşte aynen öyle de: Risale-i Nur'a verilen ehemmiyet dahi, zamanın ehemmiyetinden, hem bu asrın şeriat-ı Muhammediyeye (A.M.) ve şeair-i Ahmediyeye (A.M.) ettiği tahribatın dehşetinden, hem bu âhirzamanın fitnesinden eski zamandan beri bütün ümmet istiaze etmesi cihetinden, hem o fitnelerin savletinden mü'minlerin imanlarını kurtarması noktasından Risale-i Nur öyle bir ehemmiyet kesbetmiş ki; Kur'an ona kuvvetli işaretle iltifat etmiş ve Hazret-i İmam-ı Ali (R.A.) üç kerametle ona beşaret vermiş ve Gavs-ı A'zam (R.A.) kerametkârane ondan haber verip tercümanını teşci' etmiş.
+~~ BENZER mektubat:03694
+~~ KAYNAK: Malûmdur ki bazı vakit olur, bir dakika; bir saat ve belki bir gün, belki seneler kadar ve bir saat; bir sene, belki bir ömür kadar netice verir ve ehemmiyetli olur. Meselâ: Bir dakikada şehid olan bir adam, bir velayet kazanır; ve soğuğun şiddetinden incimad etmek zamanında ve düşmanın dehşet-i hücumunda bir saat nöbet, bir sene ibadet hükmüne geçebilir. İşte aynen öyle de: Risale-i Nur'a verilen ehemmiyet dahi, zamanın ehemmiyetinden, hem bu asrın şeriat-ı Muhammediyeye (A.M.) ve şeair-i Ahmediyeye (A.M.) ettiği tahribatın dehşetinden, hem bu âhirzamanın fitnesinden eski zamandan beri bütün ümmet istiaze etmesi cihetinden, hem o fitnelerin savletinden mü'minlerin imanlarını kurtarması noktasından Risale-i Nur öyle bir ehemmiyet kesbetmiş ki: Kur'an ona kuvvetli işaretle iltifat etmiş ve Hazret-i İmam-ı Ali Radıyallahü Anh üç kerametle ona beşaret vermiş ve Gavs-ı A'zam (K.S.) kerametkârane ondan haber verip, tercümanını teşci' etmiş.
+~~ ÇEVİRİSİ: 周知のとおり、時として、一分が、一時間、さらには一日、いや、幾年にも匹敵するほどの、また一時間が、一年、いや、一生にも匹敵するほどの成果を生み、重要なものとなることがある。たとえば、一分のうちに殉教者（シャヒード）となった人は、一つの聖者性（ワラーヤ）を得る。また、厳しい寒さに凍りつくような時、敵の恐るべき襲撃のもとでの一時間の見張りは、一年の崇拝行為（イバーダ）にも等しいものとなり得る。まさにそれと同じように、『リサーレイ・ヌール』に与えられた重要性についても、まず時の重要性から、また、今の世紀が、ムハンマド（彼に祝福と平安あれ）のシャリーア（聖法）と、アフマド（彼に祝福と平安あれ）の諸々の標章とに加えた破壊の恐ろしさから、また、この終末の世の騒乱（フィトナ）について、昔より共同体（ウンマ）のすべてが、庇護を求めること（イスティアーザ）を続けてきたという点から、また、それらの騒乱の襲撃から信仰者たちの信仰を救うという点から、『リサーレイ・ヌール』は、かくも大きな重要性を得たのである。それゆえにこそ、クルアーンは力強い示唆をもってそれを顧み、イマーム・アリー（アッラーのご満悦が彼にあれ）は三つの奇瑞をもってその吉報を伝え、最大の救援者（その秘奥が聖められんことを）は奇瑞をもってそれについて告げ、その代弁者を励ましたのである。
 
 == 4346 (tekrar; ÇEVRİLMEYECEK) Evet bu asrın dehşetine karşı, taklidî olan itikadın istinad kal'aları sarsılmış ve uzaklaşmış ve perdelenmiş olduğundan; her mü'min, tek başıyla ⟦P749⟧ dalalet…
+   → まことに、今の世紀の恐ろしさを前にして、模倣による信条の拠って立つ城砦は、揺らぎ、遠ざかり、帳に覆われてしまった。それゆえ、すべての信仰者にとって、迷誤が集団をもって仕掛けてくる攻撃に、ただ独りで抵抗させるほどの、きわめて強力な、究明に基づ…
 
 == 4347 (tekrar; ÇEVRİLMEYECEK) İkinci Sual:
+   → 第二の問：
 
 @@ 4348
 Keramet izhar edilmezse daha evlâ olduğu halde, neden sen ilân edersin?
 
 == 4349 (tekrar; ÇEVRİLMEYECEK) Elcevab:
+   → 答：
 
 @@ 4350
 Bu, bana ait bir keramet değildir. Belki Kur'anın i'caz-ı manevîsinden tereşşuh ederek has bir tefsirinden keramet suretinde bizlere ve ehl-i imana bir ikram-ı Rabbanî ve in'am-ı İlahîdir. Elbette mu'cize-i Kur'aniye ve onun lem'aları izhar edilir. Ve nimet ise, şükür niyetiyle ilân etmek, bir tahdis-i nimettir.
@@ -206,21 +332,28 @@ Bu, bana ait bir keramet değildir. Belki Kur'anın i'caz-ı manevîsinden tere�
 Bu remizde hususî kanaatımı teyid eden ve kendime mahsus çok emare ve karineler var. Fakat başkalara isbat edemediğimden yazamıyorum. Yalnız iki-üçüne işaret etmeğe münasebet gelmiş:
 
 == 4353 (tekrar; ÇEVRİLMEYECEK) Birincisi:
+   → 第一は、
 
 @@ 4354
 Ben Celcelutiye'yi okuduğum vakit, sair münacatlara muhalif olarak kendim bizzât hissiyatımla münacat ediyorum diye hissederdim. Ve başkasının lisanıyla taklidkârane olmuyordu. Benim için gayet fıtrî ve dertlerime alâkadar ve tefekkürat-ı ruhiyeme ⟦P750⟧ hoş bir zemin oluyordu. Birkaç sene sonra kerametini ve Risale-i Nur ile münasebetini gördüm ve anladım ki; o halet, bu münasebetten ileri gelmiş.
 
 == 4355 (tekrar; ÇEVRİLMEYECEK) İkincisi:
+   → 第二は、
 
 @@ 4356
 Hazret-i İmam-ı Ali (R.A.) başta ⟦A1: رُوح۪ى بِهِ اهْتَدَتْ اِلٰى كَشْفِ اَسْرَارٍ بِبَاطِنِهِ انْطَوَتْ⟧ [Meali: İçinde sırların dürülü olduğu hazinelerin keşfine ruhum onunla ulaştı.] ve ortalarında ⟦A2: وَاَمْنِحْن۪ى يَا ذَا الْجَلَالِ كَرَامَةً ٭ بِاَسْرَارِ عِلْمٍ يَا حَل۪يمُ بِكَ انْجَلَتْ⟧ [Meali: Ey celâl sahibi Allahım, bana ilmin sırlarını lütfunla bildir, seninle anlaşılır onlar ya Halîm!] ve âhirde ⟦A3: مَقَالُ عَلِىٍّ وَ ابْنِ عَمِّ مُحَمَّدٍ ٭ وَ سِرُّ عُلُومٍ لِلْخَلَائِقِ جُمِّعَتْ⟧ [Meali: Bu sözler Muhammedin (a.s.m.) amcasının oğlu Alinindir (r.a.) ve yaratılmış olan herşey hakkındaki ilimlerin sırlarını toplamıştır.] bir hazine-i ulûm olarak gösteriyor. Halbuki zahirinde yalnız bir münacattır. Hattâ İmam-ı Ali'nin (R.A) hakikat-feşan sair kasideleri ve ilmî başka münacatları gibi, esrar-ı ilmiye ile tam münasebeti görünmüyor. Benim hususî kanaatım şudur ki: Celcelutiye, madem Risale-i Nur'u içine almış ve sînesine basıp manevî veled gibi kabul etmiş, elbette ⟦A4: وَ سِرُّ عُلُومٍ لِلْخَلَائِقِ جُمِّعَتْ⟧ [Meali: Yaratılmış olan herşey hakkındaki ilimlerin sırlarını toplamıştır.] fıkrası ile, kendi hazinesinin bir kısım pırlantalarını âhirzamanda neşreden Risale-i Nur'u şahid gösterip Celcelutiye'yi bir hazine-i ulûm ve bir define-i ilmiyedir diye bihakkın medh ü sena edebilir.
 
 == 4357 (tekrar; ÇEVRİLMEYECEK) Üçüncüsü:
+   → 第三は、
 
 @@ 4358
 Malûmdur ki, bazan gayet küçük bir emare, bazı şerait dâhilinde gayet kuvvetli bir delil hükmüne geçer. Yakîn derecesinde kanaat verir. Bana böyle kanaat veren çok misallerinden yalnız sâbık beyan ettiğim bir tek misal bana kâfi geliyor. Şöyle ki:
 
-== 4359 (sonra çevrilecek, ATLA) Hazret-i İmam-ı Ali (R.A.)…
+@@ 4359
+Hazret-i İmam-ı Ali (R.A.)
+~~ BENZER lemalar:02096
+~~ KAYNAK: بِيَدِه۪ مَلَكُوتُ كُلِّ شَيْءٍ ٭ لَهُ مَقَال۪يدُ السَّمٰوَاتِ وَ الْاَرْضِ ٭ وَاِنْ مِنْ شَيْءٍ اِلَّا عِنْدَنَا خَزَٓائِنُهُ ٭ مَا مِنْ دَٓابَّةٍ اِلَّا هُوَ اٰخِذٌ بِنَاصِيَتِهَا ⟦P341⟧ gibi kayyumiyet-i İlahiyeye işaret eden âyetlerin bir nüktesi ve ism-i a'zam veyahud ism-i a'zamın iki ziyasından ikinci ziyası veyahud ism-i a'zamın altı nurundan altıncı nuru olan Kayyum isminin bir cilve-i a'zamı, Zilkade ayında aklıma göründü. Eskişehir hapishanesindeki müsaadesizliğim cihetiyle o nur-u a'zamı elbette tamamıyla beyan edemeyeceğim, fakat Hazret-i İmam-ı Ali (R.A.), Kaside-i Ercuze'sinde "Sekine" nam-ı âlîsiyle beyan ettiği ism-i a'zam ve Celcelutiye'sinde pek muhteşem isimlerle ism-i a'zam içinde bulunan o altı ismi en a'zam, en ehemmiyetli tuttuğu için ve onların bahsi içinde kerametkârane bize teselli verdiği için bu İsm-i Kayyum'a dahi, evvelki beş esma gibi, hiç olmazsa muhtasar bir surette "Beş Şua" ile, o nur-u a'zama işaret edeceğiz.
+~~ ÇEVİRİSİ: بِيَدِه۪ مَلَكُوتُ كُلِّ شَيْءٍ ٭ لَهُ مَقَال۪يدُ السَّمٰوَاتِ وَ الْاَرْضِ ٭ وَاِنْ مِنْ شَيْءٍ اِلَّا عِنْدَنَا خَزَٓائِنُهُ ٭ مَا مِنْ دَٓابَّةٍ اِلَّا هُوَ اٰخِذٌ بِنَاصِيَتِهَا［「万物の内的王権（マラクート）は、その御手のうちにある」（ヤー・スィーン章36:83）、「諸天と大地の鍵は、かれに属する」（集団章39:63）、「いかなるものであれ、その宝庫がわれらのもとにないものはない」（ヒジュル章15:21）、「いかなる生き物も、かれがその前髪を摑んでおられぬものはない」（フード章11:56）］⟦P341⟧のような、アッラーの、自存し万物を支える働き（カイユーミーヤ）を指し示す諸々の御言葉（アーヤ）の一つの機微と、最大の御名、あるいは最大の御名の二つの光輝のうちの第二の光輝、あるいは最大の御名の六つの光のうちの第六の光である、「自存し万物を支え給う御方」の御名の一つの最大の顕れとが、ズルカアダ月に、私の理性に姿を見せた。エスキシェヒルの監獄において私が思うに任せぬ身であるために、その最大の光を余すところなく明らかにすることは、もとよりできないであろう。しかし、貴きイマーム・アリー（アッラーのご満悦が彼にあれ）は、その『ウルジューザの頌詩』において、「サキーナ（静穏）」という崇高な名のもとに最大の御名を明らかにし、また『ジャルジャルーティーヤ』において、きわめて壮麗な御名の数々をもって、最大の御名のうちに含まれるかの六つの御名を、最も偉大で最も重要なものとされた。そして、それらについて述べる中で、聖者の奇瑞をもって、われらに慰めを与えてくださった。それゆえわれらは、この「自存し万物を支え給う御方」の御名についても、先の五つの御名と同じように、せめて簡略なかたちで、「五つの光線」をもって、その最大の光を指し示すことにしよう。
 
 @@ 4360
 ⟦A1: تُقَادُ سِرَاجُ النُّورِ⟧ [Meali: Siracün-Nur (nur kandili) yanıp parlıyor.] fıkrasıyla Risale-i Nur'u tarihiyle ve ismiyle ve mahiyetiyle ve esaslarıyla ve hizmetiyle ve vazifesiyle gösterdikten sonra, Süryanîce isimleri ta'dad ederek münacat eder. Otuziki veya otuzüç aded isimlerde iki defa ⟦A2: بَعْدَهَا⟧ kelimesini tekrar eder. Biri, yirmiyedincide ⟦A3: وَ ذَيْمُوخٍ بَعْدَهَا⟧ diğeri, ⟦P751⟧ otuzbirde ⟦A4: وَ بَازُوخٍ بَعْدَهَا⟧ der. İşte Risale-i Nur'un Sözler'i otuzüç ve bir cihette otuziki.. ve Mektubat namındaki risalelerin dahi bir cihette otuziki ve bir cihette otuzüç olup bu münacatla mutabık olması ve yalnız risale şeklinde iki aded zeyilleri bulunması ve o zeyillerin birisi Yirmiyedinci Söz'ün ehemmiyetli zeyli ve diğeri Otuzbirinci Söz'ün kıymetdar zeyli olması ve o iki zeyl risalesinin müstakil mertebe ve numaraları bulunmaması ve ⟦A5: بَعْدَهَا⟧ kelimesi dahi aynı yerde, aynı manada tevafuk etmesi bana iki kerre iki dört eder derecesinde kanaat veriyor ki; Hazret-i İmam-ı Ali (R.A.) tebaî bir mana ile ve işarî bir mefhum ile Risale-i Nur'a, hattâ zeyillerine bakmak için öyle yapmış. Daha çok karineler ve birer Söz'e işaret eden münasebetler var. Fakat gizli ve ince olduklarından zikredilmedi.
@@ -238,11 +371,13 @@ Malûmdur ki, bazan gayet küçük bir emare, bazı şerait dâhilinde gayet kuv
 ⟦A1: اَللّٰهُمَّ صَلِّ وَ سَلِّمْ عَلٰى مُحَمَّدٍ وَ عَلٰٓى اٰلِهِ وَ اَصْحَابِهِ بِعَدَدِهَا وَارْحَمْنَا وَ ارْحَمْ طَلَبَةَ رَسَٓائِلِ النُّورِ بِعَدَدِهَا اٰم۪ينَ وَ الْحَمْدُ لِلّٰهِ رَبِّ الْعَالَم۪ينَ⟧
 
 == 4365 (tekrar; ÇEVRİLMEYECEK) سُبْحَانَكَ لَا عِلْمَ لَنَٓا اِلَّا مَا عَلَّمْتَنَٓا اِنَّكَ اَنْتَ الْعَل۪يمُ الْحَك۪يمُ 
+   → سُبْحَانَكَ لَا عِلْمَ لَنَٓا اِلَّا مَا عَلَّمْتَنَٓا اِنَّكَ اَنْتَ الْعَل۪يمُ الْحَك۪يمُ［「あなたに讃えあれ。あなたがわれらに教え給うたもののほか…
 
 @@ 4366 [başlık]
 Yirmidokuzuncu Lem'adan İkinci Bâb
 
 == 4367 (tekrar; ÇEVRİLMEYECEK) بِاسْمِه۪ سُبْحَانَهُ 
+   → بِاسْمِهِ سُبْحَانَهُ［あらゆる欠如から超絶し給うアッラーの御名によって］
 
 @@ 4368
 (Bu İkinci Bâb, "Elhamdülillah" hakkındadır.)
@@ -254,6 +389,7 @@ Yirmidokuzuncu Lem'adan İkinci Bâb
    → بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ［「慈悲あまねく慈愛深きアッラーの御名によって」］
 
 == 4371 (tekrar; ÇEVRİLMEYECEK) Birinci Nokta:
+   → 第一の論点
 
 @@ 4372
 Evvelâ iki şey ihtar edilecektir:
@@ -316,6 +452,7 @@ Fakat nur-u iman gözlüğüyle bakarsa, insanların kâinat sergisinde teşhir 
 Demek bir hamd-i vâhidden doğan hamdlerden ibaret gayr-ı mütenahî bir silsile-i hamdiye husule geliyor.
 
 == 4392 (tekrar; ÇEVRİLMEYECEK) İkinci Nokta:
+   → 第二の論点
 
 @@ 4393
 Cihat-ı sitteyi tenvir eden iman nimetine de ⟦P756⟧ Elhamdülillah demesi lâzımdır. Çünki, iman cihat-ı sittenin zulümatını izale etmekle def'-ul bela kabîlinden büyük bir nimet sayıldığı gibi -tabiî- o cihat-ı sitteyi tenvir ettiği cihetle de celb-ül menafi' kabîlinden ikinci bir nimet sayılır. Binaenaleyh insan fıtrî bir medeniyete sahib olduğundan cihat-ı sittede bulunan mahlukatla alâkadar olur. Ve iman nimetiyle de, insanın bütün cihat-ı sitteden istifade edebilmesi imkânı vardır.
@@ -327,6 +464,7 @@ Binaenaleyh ⟦A1: اَيْنَمَا تُوَلُّوا فَثَمَّ وَجْ
 Ve keza cihat-ı sitteyi tenvir eden iman sayesinde insanın şu dar zaman ve mekânı geniş ve rahat bir âleme inkılab eder. Ve bu büyük âlem, bir insanın hanesi gibi olur. Ve mazi, müstakbel zamanları, insanın ruhuna, kalbine bir zaman-ı hal hükmünde olur. Aralarında uzaklık kalkıyor.
 
 == 4396 (tekrar; ÇEVRİLMEYECEK) Üçüncü Nokta:
+   → 第三の論点：
 
 @@ 4397
 İmanın istinad ve istimdad noktalarını hâvi olmasından da Elhamdülillah demesini iktiza eder.
@@ -338,6 +476,7 @@ Evet nev'-i beşer, aczi ve düşmanların kesreti dolayısıyla dayanacak bir n
 Ey insan! Senin nokta-i istinadın ancak ve ancak Allah'a olan imandır. Ruhuna, vicdanına nokta-i istimdad ise ancak âhirete olan imandır. Binaenaleyh bu her iki noktadan haberi olmayan bir insanın kalbi, ruhu tevahhuş eder; vicdanı daima muazzeb olur. Lâkin birinci noktaya istinad ve ikincisinden de istimdad eden adam kalben ve ruhen pekçok zevk ve lezzetleri, ünsiyetleri hisseder ki; hem müteselli, hem vicdanı mutmain olur.
 
 == 4400 (tekrar; ÇEVRİLMEYECEK) Dördüncü Nokta:
+   → 第四の論点
 
 @@ 4401
 İman nuru lezaiz-i meşruanın zevale başladıkları zaman hasıl olan elemleri, emsalinin vürud ve gelmekte olduklarını göstermekle izale eder. Ve keza nimetlerin devam edip tenakus etmemesini, nimetlerin menbaını göstermekle temin eder.
@@ -349,6 +488,7 @@ Ve keza firak ve ayrılmaların elemlerini teceddüd-ü emsalinin lezzetini gös
 Ve keza ruh-u beşeri en ziyade sıkan, ayrılmalardan neş'et eden elemlerdir. Nur-u iman o elemleri teceddüd-ü emsal ve tahaddüs-ü visal ümidiyle izale eder.
 
 == 4404 (tekrar; ÇEVRİLMEYECEK) Beşinci Nokta:
+   → 第五の論点：
 
 @@ 4405
 İnsan şu mevcudattan kendisine düşman ve ecnebi tevehhüm ettiği veya ölüler, yetimler gibi hayatsız, perişan vehmettiği şeyleri nur-u iman, ahbab ve kardeş sıfatıyla gösterir ve hayatdar tesbihhan (tesbih eden) şeklinde irae eder. Yani gaflet ile bakan adam, âlemin mevcudatını düşman gibi muzır telakki ederek tevahhuş eder. Ve eşyayı ecnebiler gibi görür. Çünki dalalet nazarında mazi ve istikbal zamanlarındaki eşya arasında uhuvvet, kardeşlik rabıtası, bağlanışı yoktur. Ancak zaman-ı halde eşya arasında küçük, cüz'î bir alâka olur. Binaenaleyh ehl-i dalaletin yekdiğerine olan uhuvvetleri, binler senelik uzun bir zamanda bir dakika kadardır.
@@ -360,6 +500,7 @@ Ve keza iman nazarı bütün ecramı hayatdar, birbirine ünsiyetli oldukların�
 Dalalet nazarı, matlublarını tahsil etmekten âciz olan insanların sahibsiz, hâmisiz olduklarını telakki eder ve hüzün, keder, aczlerinden dolayı ağlayan yetimler gibi zanneder. İman nazarı ise, canlı mahlukata, ağlar yetimler gibi değil, ancak mükellef memur, muvazzaf zâkir ve tesbihhan ibad sıfatıyla bakar.
 
 == 4408 (tekrar; ÇEVRİLMEYECEK) Altıncı Nokta:
+   → 第六の論点：
 
 @@ 4409
 Nur-u iman, dünya ve âhiret âlemlerini çeşit çeşit nimetlere zarf iki sofra ile tasvir eder ki; mü'min olan kimse iman eliyle ve zahirî, bâtınî duygularıyla ve manevî, ruhî ⟦P758⟧ olan letaifiyle o sofralardan istifade ediyor. Dalalet nazarında ise, zevilhayatın daire-i istifadesi küçülür, maddî lezzetlere münhasırdır.

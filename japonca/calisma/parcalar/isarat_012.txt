@@ -1,0 +1,383 @@
+# PARÇA isarat_012 — İşârâtü'l-İ'caz (sayfa 157–170)
+
+## Terimler (bu parçada geçenler; bağlayıcı)
+cenab i hak → 至高なるアッラー  ※Cenab-ı Hak(k)
+zat i akdes → 至聖なる御方
+sani → 造り主  ※Sâni' (masnu' = 御作品, san'at = 匠の技・御業)
+halik → 創造主
+kerim → 寛大なる御方  ※Kur'an-ı Kerim'de 尊き
+vahdet → 一性  ※çokluğun mukabili; bağlama göre 統一・唯一性
+ferd → 無二なる御方（ファルド）  ※İsm-i Ferd
+sifat → 属性  ※Allah için 御属性
+celal → 威厳（ジャラール）  ※cemal ile karşıt kullanımda
+cemal → 美（ジャマール）
+uluhiyet → 神性（ウルーヒーヤ）
+rububiyet → 主性（ルブービーヤ）  ※養い育て統べる主としての働き
+azamet → 偉大さ
+kudret i ilahiye → アッラーの御力
+kudret i ezeliye → 無始の御力
+kudret → 御力  ※insan/mahluk için 力
+hikmet → 叡智  ※felsefe/tabiî ilim manasında 哲学・学問; "hikmet-i beşeriye" 人間の哲学
+inayet i ilahiye → アッラーの御恩顧
+inayet → 恩顧
+lutuf → 恩恵
+rahmet → 慈悲
+sefkat → 慈愛
+cuz i ihtiyari → 限られた自由意志
+sikke → 刻印
+kuran i kerim → 尊きクルアーン
+i caz → 奇跡性（イウジャーズ）  ※i'caz 模倣を許さぬ奇跡性; îcaz (kısalık) ise 簡潔さ
+ayet → 御言葉（アーヤ）  ※Kur'an âyeti; kevnî delil manasında 徴; sayı verirken 節
+sure → 章  ※sure adı §7
+ilham → 霊感（イルハーム）
+tefsir → 解釈（タフスィール）  ※eser için 注釈書
+belagat → 修辞の妙（バラーガ）  ※ilm-i belâgat 修辞学
+peygamber → 預言者
+seriat → シャリーア（聖法）
+ictihad → 独自の法解釈の努力（イジュティハード）
+zikir → 唱念（ズィクル）  ※"söz etme" manasında 言及
+fikir → 思索・考え
+tefekkur → 省察（タファックル）
+ibadet → 崇拝行為（イバーダ）
+iman → 信仰（イーマーン）  ※parantez yalnız ilk geçişte
+hakikat → 真理  ※bir şeyin iç yüzü manasında 真実相・実相
+hakaik → 諸真理
+kufur → 不信仰
+kafir → 不信仰者
+fasik → 背徳者
+fisk → 背徳
+dalalet → 迷誤
+hidayet → 導き
+ahiret → 来世
+hayat i ebediye → 永遠の生
+hayat i ictimaiye → 社会生活
+cin → ジン
+alem i melekut → 内的王権（マラクート）  ※mülk ve melekût 外的王国と内的王権
+dunya → 現世  ※yerküre/âlem manasında 世界
+ezeli → 無始の
+imkan → 可能性（イムカーン）  ※kelâm; mümkinat 可能的存在
+mumkinat → 可能的存在
+kainat → 万有  ※bağlama göre 宇宙
+alem → 世界
+nizam → 秩序
+intizam → 整然たる秩序
+esbab → 諸原因  ※sebeb 原因
+feylesof → 哲学者
+tesaduf → 偶然
+devr → 循環と無限遡及  ※kelâm terimi devr ve teselsül
+muhal → 不可能  ※farz-ı muhal: 不可能を仮定するならば
+temsil → 譬え
+nefis → ナフス（自我）  ※bölümde ilk geçişten sonra ナフス; "nefsinde/nefs-i emirde" gibi deyimlere dikkat
+ruh → 魂  ※霊魂; "Ruh-ul Kudüs" 聖なる霊
+akil → 理性
+vicdan → 良心
+sirr i → 秘義  ※latife olarak sır: 秘奥（スィッル）
+istidad → 素質
+fitrat → 天性（フィトラ）  ※yaratılış manasında 創造
+kuvve i gazabiye → 怒りの力
+kuvve i seheviye → 欲望の力
+acz → 無力  ※âciz 無力なる
+izzet → 尊厳
+nev i beser → 人類
+avam → 一般の人々
+sozler → 『言葉集』  ※tek söz: 第〜の言葉
+soz → 言葉  ※Yirminci Söz: 第二十の言葉
+zerre → 微粒子
+katre → 『雫（カトラ）』
+hizmet → 奉仕
+husnu → ヒュスニュ
+abdulmecid → アブドゥルメジド
+galib → ガーリプ
+hakki → ハック
+adem → アーダム  ※aleyhisselâm; "adem" (yokluk) ise 無
+sam → ダマスカス
+uhud → ウフド
+hakim → 英明なる御方（ハキーム）  ※Hakîm (hikmet sahibi); Hâkim (hükmeden) ise 統治者・裁定者; mahkeme hâkimi 裁判官; felsefeci "hakîm/hükema" 哲人
+latif → 精妙なる御方  ※Allah'ın ismi Latîf; sıfat ise 麗しい・精妙な
+lisan i hal → あり様の言葉（無言の言葉）
+lisan i kal → 口による言葉
+vehim → 妄想・思い過ごし
+sirr i teklif → 責務を課すこと（タクリーフ）
+hilkat → 創造
+hak → 真理・権利・正当  ※bağlama göre; ihkak-ı hak 権利の実現
+adem i → 〜の無・〜しないこと  ※adem-i kabul 受け入れないこと, kabul-ü adem 無を肯定すること
+vucud → 存在  ※beden manasında 身体
+kufv → 比類
+ziya → 光輝  ※nur'dan ayrı
+timsal → 写し像  ※güneşin
+kabiliyet → 受容力
+mutesabihat → 多義的なる御言葉（ムタシャービハート）
+mucahede → 奮闘（ムジャーハダ）
+hisset → 吝嗇
+illet → 原因  ※hikmet mukabili
+ille i gaiye → 究極の目的
+masdar → 源泉  ※müessir kaynak
+insa → 築き上げること（インシャー）
+kitab i kebir i kainat → 万有という大いなる書物
+mulk → 外的王国（ムルク）  ※melekût mukabili
+esbab i zahiriye → 外面の諸原因
+tanzim → 秩序づけ  ※fiil-i tanzim
+tanzif → 清め  ※İlahî fiil
+mertebe → 位階  ※Lem'a-i Arabiye
+cevher i ferd → それ以上分かちえぬ一粒
+cuzi → 個別なるもの（ジュズイー）
+bida → ビドア（後代の逸脱）
+muvazene → 均衡
+sema → 旋舞（サマーウ）  ※Mevlevî
+selaset → 流麗さ
+sikk → シック  ※kâhin
+mevcud → 存在し給う御方（マウジュード）  ※isim
+kelime → 句（第一の句…第十一の句）  ※Yirminci Mektub'un onbir kelimesi
+inad → 強情
+
+## Önceki bağlam (çevrilmeyecek)
+3- Himmetin yüksek ve alçak kısımlarını tefrik eden mikyasın, iştigal ve ihtimamdan ibaret olduğunu düşünmüşlerdir. Yani yüksek ⟦P157⟧ şeylere ihtimam edenin himmeti yüksektir, alçak işlerde iştigal edenin himmeti alçaktır.
+4- Kıymet ve azametin, himmet nisbetinde olduğunu zannetmişlerdir. Hattâ küçük veya alçak birşeyi, yüksek ve büyük şahıslara isnad etmezler. Güya azîm insanlar, kıymeti olmayan şeylere tenezzül etmezler ve zaîf, küçük birşey, o büyük himmet ve azameti tahammül edemez.
+İşte o boş kafalılar, bu noktalara istinaden Cenab-ı Hakk'ı da insanlara kıyas ederek diyorlar ki: "Allah celal ve azametiyle insanların konuştukları gibi nasıl insanlar ile tekellüm etmeye tenezzül eder? Ve bu cüz'î ve hakir şeylerden nasıl bahseder? Azametine yakışır mı?" Acaba o süfeha takımı; Allah'ın iradesi, ilmi, kudreti gibi sair sıfatlarının da küllî, umumî, şamil, muhit olduklarını bilmezler mi? Ve yine bilmezler mi ki; Cenab-ı Hakk'ın azametine mikyas, ancak mecmu' âsârıdır, yalnız bir eser mikyas olamaz! Ve yine bilmezler mi ki; Cenab-ı Hakk'ın tecellisine mizan olacak, kâffe-i kelimatıdır ki; eşcar kalem, denizler mürekkeb olsa, o kelimatı yazıp bitiremezler.
+
+## BİRİMLER
+
+@@ 1253
+{(Haşiye): Bu mealdeki âyette bir mübalağa, bir müzayede görünür. Fakat hakikata, vakıa bakılırsa ziyadelik yoktur. Çünki "kelime", bir manayı ifade eden şeye denir. Amma Nahvîlerin lafz ile takyid ve tahsis ettikleri, onlara mahsus bir ıstılahtır. Evet biri kal, diğeri hal olmak üzere iki lisan vardır. Lisan-ı kalin kelimatı elfaz ise, lisan-ı halin kelimatı da ahvaldir. Binaenaleyh kudsî şâirin ⟦A1: وَ ف۪ى كُلِّ شَيْءٍ لَهُ اٰيَةٌ تَدُلُّ عَلٰى اَنَّهُ وَاحِدٌ⟧ [Meali: "Her bir şeyde, Onun bir olduğuna delâlet eden bir âyet vardır." İbnü-Mutezin bir şiirinden alınmıştır. İbn-i Kesîr, Tefsîrül-Kuranil-Azîm, 1:24.] dediği gibi; kitab-ı kebir-i kâinatta yaratılan herhangi bir şey, Hâlık'ın azametine delalet eden bir kelime-i haliyedir. Eşcar ile denizler, kâinat kitabında mevcud kelimat-ı haliyelerin yazılmasına kâfi geldiği takdirde, o denizlerin katreleri, o ağaçların zerreleri birer halî kelime olduğundan, onların da yazılması için mürekkeb, kalem lâzımdır. Öyle ise onlar için de, onlar kadar başka eşcar ve denizler lâzımdır. Ve hâkeza herbir birincinin katreleri ve kelimatı yazıldıktan sonra, ona da onun kadar ikinci bir takım eşcar ve denizler lâzımdır. Hal böylece ilâ-gayr-ın nihaye teselsül eder gider. Cenab-ı Hakk'ın kelimatı, yani Cenab-ı Hakk'ın azametine delalet eden kelimat-ı haliyesi bitmez. Demek hakikatta ⟦A2: اَنْ تَنْفَدَ كَلِمَاتُ رَبّ۪ى وَ لَوْ جِئْنَا بِمِثْلِه۪ مَدَدًا⟧ âyetinin ifade ettiği manada hiçbir cihetle mübalağa, müzayede yoktur, belki tenakus vardır. Mütercim Abdülmecid}
+
+@@ 1254
+Meselâ: Şems âkıl, ihtiyar ve irade sahibi farzedilse, ziyasını bütün âleme neşrettiği bir sırada pis, mülevves bir zerre de onun ziyasından istifade ettiği vakit, şemse karşı "Ne için bu pis, bu mülevves zerre ile meşgul oldu ve ⟦P158⟧ ne için ona ziyasını verdi" diye itiraz edilebilir mi? Hâşâ! Şemsin azametine bir nakîse gelir mi? Yok. Binaenaleyh gayet büyük olan bu âlemi, büyük bir san'at ile ve büyük bir ihtimamla halkettiği gibi, cevher-i ferd ile tabir edilen zerre de onun destgâh-ı kudretinden çıkan bir eser-i san'atıdır. Çünki o büyük kudretin nazarında cevahir-i ferd, yani zerrelerle nücum-u seyyare, yani gezici yıldızlar müsavidirler. Zira o büyük Allah'ın kudreti, ilmi, iradesi, kelâmı, zâtî sıfatlarıdır. Zât-ı Akdes'e lâzımdırlar. Onlarda teceddüd yok, ziyade ve noksan olmaya kabiliyet yok, tegayyürleri yok ki, mertebeleri olsun. Maahâza acz bu sıfatların zıddı olduğundan, onların içine girip oturamaz. Binaenaleyh kudret-i İlahiyede zerre ile şems arasında fark yoktur. Meselâ terazinin her iki gözünde iki güneş veya iki zerre bulunduğu farzedilse, aralarında müsavat ve müvazene bulunduğundan hariçten bir kuvvet bir gözüne basarsa, öteki göz havaya kalkar. İster o gözde zerre olsun, ister güneş olsun, o kuvvete göre farkları yoktur; ikisi de birdir. Kezalik mümkin olan bir şeyin tarafeyni, yani vücud ve ademi arasında, terazinin gözleri gibi müsavat olduğundan, kudret-i ezeliye hangi tarafa basarsa, öteki taraf heba gibi havaya kalkar. Güneş, sinek, zerre bu hususta hepsi de birdir.
+
+== 1255 (tekrar; ÇEVRİLMEYECEK) Hülâsa:
+
+@@ 1256
+Zerre gibi küçük şeyler veya âdi fiiller, Hâlık'ın halkıyla vücuda geldikleri için, onun daire-i ilminde dâhil oldukları bedihîdir. Bu itibarla onlardan bahsetmekte bilbedahe müşahhat (münakaşa etmek) yoktur. Kur'an-ı Kerim ⟦A1: اَلَا يَعْلَمُ مَنْ خَلَقَ وَهُوَ اللَّط۪يفُ الْخَب۪يرُ⟧ [Meali: Mülk Sûresi, 67:14.] âyetiyle bu sırra işaret etmiştir. Yani halkeden Hâlık, mahlukunu bilmez mi ve bilmemesinin imkânı var mı? Öyle ise mahlukundan ne için bahsetmesin, ne için mahlukuyla konuşmasın?
+
+@@ 1257
+İkinci Mugalata:
+
+@@ 1258
+Onlar "Kur'anın üslûbları ve şivesi altında bir insanın timsali görünür" diyorlar. Çünki Kur'anda bahsedilen âdi işler ve hakir şeyler, insanların arasında yapılan muhavere ve konuşmalar gibidir. Bu cahil herifler bilmezler mi ki söylenilen bir kelâm, bir cihetten mütekellimine bakarsa birkaç cihetten de muhatabına bakar. Çünki muhatabın ahvalini nazara almak lâzımdır ki, söylenilen söz o ahvalin iktizası üzerine söylensin. Binaenaleyh Kur'anın muhatabı beşerdir. Kur'anın maksadı da tefhimdir. Yani beşerin bilmediği şeyleri bildirmektir. Buna binaendir ki, belâgatın iktizası üzerine Kur'an beşerin hissiyatıyla memzuc olan üslûblarını giyer ve şivesiyle söyler ki, beşerin fehmi söylenilen sözden tevahhuş edip ürkmesin. Evet yüksek bir insan, bir çocukla konuştuğu zaman çocukların şivesiyle konuşursa, çocuğun zihnini okşamış olur. Çocuğun fehmi, onun çat-pat söylediği ⟦P159⟧ sözler ile ünsiyet peyda eder; söylediklerini dinler ve anlar. Aksi halde o insan ile o çocuk arasında bir malûmat alış-verişi olamaz. Allah ile beşer arasındaki ahz u i'talar da böyledir. Eğer Cenab-ı Hak beşere i'ta edeceği malûmatı beşerin terazisiyle tartıp vermezse, beşer kat'iyyen ne bakar ve ne de alır. Çünki beşer ancak alışmış olduğu terazisinin dilinden anlar, bu fennî terazilerin dilinden anlamaz.
+
+@@ 1259
+S- Hakikaten eşyanın hakareti, hısseti; kudretin azametine, kelâmın nezahet ve nezaketine münafîdir?
+
+@@ 1260
+C- Bazı şeylerde veya işlerde görünen hakaret, çirkinlik; eşyanın mülk cihetine aittir. Yani dış yüzüne nâzırdır ve bizim nazarımızda öyle görünür. Ve bunun için, eşya ile yed-i kudret arasına perde olarak esbab-ı zahiriye vaz'edilmiştir ki, sathî nazarımızda yed-i kudretin o gibi eşya ile mübaşereti görünmesin. Fakat melekût ciheti, yani içyüzü ise şeffaf ve yüksektir. Kudretin taalluk ettiği bu cihette, hiçbir şey kudretin taallukundan hariç değildir. Evet azamet-i İlahiye esbab-ı zahiriyenin vaz'ını iktiza ettiği gibi, vahdet ve izzet-i İlahiye de kudretin bütün eşyaya şümulünü ve kelâmın herşeye ihatasını iktiza ederler. Maahâza bir zerre üstünde zerreler ile yazılan bir Kur'an, sahife-i semada yıldızlar ile yazılacak Kur'andan hüsün ve güzellikte aşağı değildir. Ve keza
+
+@@ 1261
+{(Haşiye-1): Sivrisineğin başında mızrak gibi bir hortum vardır. Filin başına konar, hortumunu filin hortumuna batırır, fil kaçmaya başlar, hiçbir suretle elinden kurtulamaz. Demek Cenab-ı Hak, sivrisineği file galib ve hâkim kılmıştır. Binaenaleyh hilkatça dûn ise de, cesaret hususunda faiktir. Mütercim Abdülmecid} bir sivrisineğin yaratılışı, san'atça filin hilkatinden dûn değildir. Kelâm sıfatı da aynen kudret sıfatı gibidir. Bir çocukla konuşup söz anlatmak, bir feylesofla konuşmaktan aşağı değildir.
+
+@@ 1262
+S- Şu temsillerde görünen hakaret-i zahiriye neye aittir?
+
+@@ 1263
+C- O gibi haller temsil getirene ait değildir, ancak mümessel-i lehe aittir. Yani kime ve ne şeye temsil getirilmişse, ona aittir. Zâten kelâmın güzelliği, belâgatı; mümessel-i lehe mutabakatı nisbetindedir. Evet bir padişah bir çobana, çobanlara mahsus bir aba, bir palto ve kelbine de bir kemik verirse, "Padişah iyi yapmadı" diye kimse itiraz edemez. Çünki herşeyi lâyıkına vermiştir. Binaenaleyh mümessel-i leh ne kadar hakir olursa, temsili de o kadar hakir olur ve ne kadar büyük olursa, temsili de o kadar büyük olur. Evet sanemler pek âdi, hakir olduklarından; Cenab-ı Hak sineği
+
+@@ 1264
+{(Haşiye-2): Bir A'rabînin taptığı bir sanemi varmış. Bir gün ibadete gitmiş. Bakmış ki, bir tilki sanemin başına bevletmiş. Bu hali görünce, ⟦A1: اَرَبٌ يَبُولُ الثَّعْلَبَانُ بِرَاْسِه۪⟧ demekle, sanemi kırmış atmış. Demek sanemlerin hakaretinden, yalnız sinekler değil, tilkiler de başlarına çıkar, telvis eder. Mütercim Abdülmecid} onlara musallat kılmıştır; ⟦P160⟧ ve ibadetleri de o kadar çirkindir ki, nesc-ül ankebut ile yani örümceğin ağıyla tabir edilmiştir.
+
+@@ 1265
+Üçüncü Mugalata:
+
+@@ 1266
+Onlar diyorlar ki: "Hakikatı izhar etmekte, aczi îma eden bu gibi temsilâta ne ihtiyaç vardır?"
+
+@@ 1267
+Elcevab: Kur'anı inzal etmekten maksad, cumhur-u nâsı irşad etmektir. Cumhur ise avamdır. Avam-ı nâs, çıplak olan hakaiki göremez; ülfet peyda etmedikleri akliyat-ı mahzayı ve mücerredatı fehimleri alamaz. Bunun için Cenab-ı Hak lütf u ihsanıyla hakikatları onların ülfet ettikleri bir libas ile, bir şive ile göstermiştir ki, tevahhuş edip ürkmesinler. Bu bahis, müteşabihat bahsinde geçmiştir.
+
+@@ 1268
+Bu âyetin cümleleri arasındaki irtibata gelelim:
+
+@@ 1269
+Evet ⟦A1: اِنَّ اللّٰهَ لَا يَسْتَحْي۪ٓى اَنْ يَضْرِبَ مَثَلاً مَا بَعُوضَةً فَمَا فَوْقَهَا⟧ cümlesi onların îrad ettikleri aşağıdaki müteselsil itirazları reddediyor.
+
+@@ 1270
+1- Allah'ın beşer ile konuşmasında ve onlara kahr u itab etmekte ve onlardan şikayet etmekte ne hikmet vardır? Halbuki bu gibi şeylerden anlaşılır ki; âlemde insanın da başka bir tasarrufu, bir tesiri vardır.
+
+@@ 1271
+2- İnsanlar arasında cereyan eden konuşmalar gibi temsillerin getirilmesi... Zira bu Kur'anın beşer kelâmı olduğuna alâmettir.
+
+@@ 1272
+3- Kelâmın arkasında, üslûbların arasında insanın timsali görünür.
+
+@@ 1273
+4- Hakaik, temsilâtla tasvir ediliyor. Bu ise, hakikatı izhar etmekten âciz olduğuna delalet eder.
+
+@@ 1274
+5- Getirilen temsiller, âdi temsillerdir. Bu ise, mütekellimin zihni inhisar altında olduğuna emaredir.
+
+@@ 1275
+6- Hakir ve kıymetsiz şeylerden temsiller getiriliyor. Bu da mütekellimin zaîf olduğuna delildir.
+
+@@ 1276
+7- Getirilen temsillere mecburiyet olmadığından, terki zikrinden evlâdır.
+
+@@ 1277
+8- Bilhâssa, ehl-i izzetin hayâ ederek tenezzül etmedikleri şeylerden temsil getirilmiştir.
+
+@@ 1278
+Kur'an-ı Kerim bu itiraz silsilesini, ⟦A1: اِنَّ اللّٰهَ لَا يَسْتَحْي۪ٓى اَنْ يَضْرِبَ مَثَلاً مَا⟧ ilââhir cümlesiyle bir darbede kırmış ve yıkmıştır.
+
+@@ 1279
+1- Eşyanın içyüzleri yüksek ve şeffaf olduğundan, bu yüzlerden bahsetmek azamet ve celale münafî olmadığı gibi, uluhiyetin iktizası üzerine dış yüzleri çirkin görünenlerin bahsedilmekten, zikredilmekten hariç tutulmaları, uluhiyet kanununa muhaliftir. Çünki bir hâkim, tebaasından Çingeneleri hukuk-u medeniyeden ihraç etmez.
+
+@@ 1280
+2- Belâgat ve hikmetin iktizası üzerine, hakir manaları ifade için hakir temsillerin zikrinde bir muhalefet yoktur.
+
+@@ 1281
+3- Âdi temsillerde bir beis yoktur, terbiye ve irşad öyle ister.
+
+@@ 1282
+4- İnayet-i İlahiyenin iktizası üzerine, hakaik temsilâtla tasvir edilir.
+
+@@ 1283
+5- Rububiyet ve terbiyenin iktizasına binaen, insanları kendi aralarında cereyan eden muhavereleri, üslûbları, şiveleriyle irşad etmek lâzımdır.
+
+@@ 1284
+6- Hikmet ve nizamın iktizası üzerine, Cenab-ı Hakk'ın insanlar ile konuşması zarurîdir.
+
+@@ 1285
+Hülâsa: Cenab-ı Hak insanlara cüz'-i ihtiyarî vermekle, onları âlem-i ef'ale masdar yaptı. O âlem-i ef'ali bir nizam altına almak üzere kelâmını, yani Kur'anını da o âlem-i ef'ale gönderdi. Binaenaleyh tanzif ve tanzim için yapılan İlahî bir proğram, itirazlara mahal olamaz.
+
+== 1286 (sonra çevrilecek, ATLA) فَاَمَّا الَّذ۪ينَ اٰمَنُوا فَيَعْلَمُونَ اَنَّهُ الْحَقُّ مِنْ رَبِّهِمْ…
+
+@@ 1287
+Bu cümleyi evvelki cümle ile bağlayan alâkaya gelince: Evvelki cümledeki hükmü isbat için bu cümle, bir delilin yolunu gösteriyor ve zihne gelen vehimleri de def'ediyor. Şöyle ki:
+
+@@ 1288
+Her kim inayet-i ezeliye ile rububiyet-i İlahiyeyi gözönüne getirip Allah canibinden, kudretin azameti altında bakarsa, ⟦A1: بَعُوضَة⟧ [Meali: Sivrisinek.] ve emsaliyle ⟦P162⟧ getirilen temsillerin, belâgat kanunlarına muvafık ve Cenab-ı Hak'tan hak olduğunu tasdik eder. Fakat her kim nefsinin emri altında mümkinatı nazara alarak bakarsa, şübhesiz vehimler onu havalandırır, dalaletin bataklığına atar. Bu iki taife insanların meseli, şöyle iki şahsın meseline benzer ki: Onlardan birisi yukarıya, diğeri aşağıya gider. Her ikisi de pek çok su arklarını görürler. Yukarıya giden şahıs, doğru çeşmenin başına gider, suyun menbaını bulur; tatlı, temiz bir su olduğunu anlar. Sonra o çeşmeden teşa'ub edip dağılan bütün arkların temiz ve tatlı olduklarına hükmeder ve hangi arka tesadüf ederse, tatlı ve temiz olduğunda tereddüd etmez. İşte bu itibarla, kendisine vehimler tasallut etmezler. Aşağıya giden öteki şahıs ise arklara bakar, suyun menbaını göremediğinden, her rastgeldiği ark suyunun tatlı olup olmadığını anlamak için delilleri, emareleri aramaya mecbur olur. Bundan dolayı vehimlere maruz kalır. Edna bir vehim, o kafasızı yoldan çıkarır. Yahut o iki taifenin misali, ellerinde bir âyine bulunan iki şahsın misaline benzer ki; birisi âyinenin şeffaf yüzüne bakar, içinde kendisini gördüğü gibi çok şeyleri de görebilir. Öteki adam ise, âyinenin renkli yüzüne bakar, birşey anlayamaz.
+
+@@ 1289
+Hülâsa: Allah'ın sun'una, ef'aline, kelâmına, temsilâtına, üslûblarına; inayet ve rububiyetini mülahaza etmekle beraber Allah'ın canibinden bakmak lâzımdır. Bu bakış da ancak nur-u imanla olur. Bu itibarla vehimler olsa bile, ancak örümcek ağının kıymet ve kuvvetinde olur. Eğer mümkinat cihetinden cüz'î fikriyle, müşteri nazarıyla bakarsa, zaîf bir vehim bile onun nazarında bir dağ gibi olur. Cudi Dağı'nı gözün rü'yetinden men'eden sineğin kanadı gibi; zaîf, küçük bir vehim de, hakikatı onun gözünün görmesinden setreder.
+
+@@ 1290
+⟦A1: وَ اَمَّا الَّذ۪ينَ كَفَرُوا⟧ [Meali: Kafirler ise.] ilââhir... Bu cümlenin evvelki cümle ile cihet-i irtibatı:
+
+@@ 1291
+Evet temsilât-ı Kur'aniyedeki hikmeti fehmetmek için Allah canibinden nur-u imanla bakmak lâzım olduğuna evvelki cümle ile işaret edilmiştir. Bu cümlede ise, mezkûr temsilâttaki hikmetin adem-i fehmini intac eden ve aynı zamanda evham ve bahaneler yuvasına giden yol gösterilmiştir. Şöyle ki:
+
+@@ 1292
+Alçak nefis tarafından herşeyi karanlıklı gösteren küfür zulmetiyle temsilât-ı Kur'aniyeye bakan olursa; tabiî o temsilâtın hikmetini anlayamaz, evhama kapılır. Kalbindeki marazın yardımıyla, her vehim onun nazarında bir dev kesilir, tarîk-i hakkı kaybeder, tereddüdlere maruz kalır. Sonra istifhama, yani sorup sual etmeye başlar; içinden çıkamaz, en nihayet iş inkâra dayanır, inkârın içinde kalır. Kur'an-ı Kerim ihtisar ⟦P163⟧ ve kinaye tarîkıyla onların inkârı tazammun eden istifhamlarına, ⟦A1: مَاذَٓا اَرَادَ اللّٰهُ بِهٰذَا مَثَلاً⟧ [Meali: "Allah bu gibi hakîr misallerden neyi irade etmiştir?" Bakara Sûresi, 2:26.] cümlesiyle işaret etmiştir. Ve bu işaret içindir ki, evvelki cümlede mezkûr olan ⟦A2: يَعْلَمُونَ⟧ [Meali: Onlar bilirler.] ye mutabakat için, burada ⟦A3: لَا يَعْلَمُونَ⟧ [Meali: Bilmezler.] nin zikri lâzım iken ⟦A4: مَاذَٓا اَرَادَ اللّٰهُ بِهٰذَا مَثَلاً⟧ [Meali: "Allah bu gibi hakîr misallerden neyi irade etmiştir?" Bakara Sûresi, 2:26.] ilââhir denilmiştir.
+
+== 1293 (sonra çevrilecek, ATLA) يُضِلُّ بِه۪ كَث۪يرًا وَ يَهْد۪ى بِه۪ كَث۪يرًا …
+
+@@ 1294
+: Bu cümle, onların temsilâtının sebebini, ille-i gaiyesini anlamak üzere ⟦A1: مَاذَا⟧ [Meali: Ne?] ile yaptıkları istifhama cevabdır. Fakat Kur'an-ı Kerim usûl ittihaz ettiği îcaz ve ihtisara binaen, temsilâtın akibetini yani temsilâta terettüb eden dalalet ve hidayeti, ille-i gaiye menzilesinde göstermiştir. Evet dalalet ve hidayet, temsilâta illet olamaz. Eğer illet olsa, cebr olur. Ancak temsilâtın sebeb ve ille-i gaiyesi, cumhur-u avamı ikaz ve irşaddır. Sanki onlar "Ne için böyle oldu? Ne için i'caz bedihî olmadı? Ne için Allah'ın kelâmı olduğu zarurî olmadı? Ne için bu temsilât yüzünden vehimlere meydan verildi?" diye bir çok sualleri ortaya çıkardılar. Kur'an-ı Kerim ⟦A2: يُضِلُّ بِه۪ كَث۪يرًا وَ يَهْد۪ى بِه۪ كَث۪يرًا⟧ [Meali: "Allah, onunla çoklarını dalâlete atar ve çoklarını da hidayete götürür." Bakara Sûresi, 2:26.] cümlesiyle, o sual kümesini dağıttı. Şöyle ki:
+
+@@ 1295
+O temsilâtı nur-u iman ile tefekkür edenin nur-u imanı inkişaf eder, kuvvet bulur. Küfür zulmetiyle ve tenkid hırsıyla bakanın da, zulmeti ziyadeleşir ve gözü kör olur. Çünki nazarîdir, bedihî değildir. Evet bu temsilât, temiz ve yüksek ruhları, mülevves ve alçak ruhlardan tefrik içindir. Bu da, yüksek istidadları neşv ü nemalandırmakla pis istidadlardan temyiz içindir. Bu dahi, sağlam fıtratları, mücahede ile bozuk ve hasta fıtratlardan ayırmak içindir. Bunu da, imtihan-ı beşer istilzam ediyor. Bunu dahi, sırr-ı teklif iktiza etmiştir. Teklif ise saadet-i beşer içindir. Saadet ise tekemmülden sonradır.
+
+@@ 1296
+S- Diyorsun ki teklif, saadet içindir. Halbuki ekser nâsın şekavetine sebeb, tekliftir. Teklif olmasaydı, bu kadar tefavüt-ü şekavet de olmazdı?
+
+@@ 1297
+C- Cenab-ı Hak verdiği cüz'-i ihtiyarî ile ef'al-i ihtiyariye âlemini kesbiyle teşkil etmeğe insanı mükellef kıldığı gibi, ruh-u beşerde vedîa olarak ekilen gayr-ı mütenahî tohumları sulamak ve neşv ü nemalandırmak için de beşeri teklif ile mükellef kılmıştır. Eğer teklif olmasaydı, ruhlardaki o tohumlar neşv ü nema bulamazdı. Evet nev'-i beşerin ahvaline dikkatle bakılırsa görülür ki; ruhun manen terakkisini, vicdanın tekâmülünü, akıl ve fikrin inkişaf ve terakkisini telkîh eden yani aşılayan, şeriatlardır; vücud veren, tekliftir; hayat veren, peygamberlerin gönderilmesidir; ilham eden, dinlerdir. Eğer bu noktalar olmasaydı, insan hayvan olarak kalacaktı ve insandaki bu kadar kemalât-ı vicdaniye ve ahlâk-ı hasene tamamen yok olurlardı. Fakat insanların bir kısmı, arzu ve ihtiyarıyla teklifi kabul etmiştir. Bu kısım, saadet-i şahsiyeyi elde ettiği gibi nev'in saadetine de sebeb olmuştur. Amma insanların büyük bir kısmı, ihtiyarı ile küfrü kabul ve tekâlif-i İlahiyeyi reddetmişlerse de, teklifin bazı nevilerinden süzülen terbiyevî, ahlâkî vesaire güzel şeyleri aldıklarından, teklifin o nevilerini zımnen ve ızdıraren kabul etmiş bulunurlar. İşte bu itibarla, kâfirin her sıfatı ve her hali kâfir değildir.
+
+@@ 1298
+S- İnsanlardan büyük bir kısmın şekaveti meydanda iken, yalnız küçük bir kısmın saadeti nasıl nev'in saadetine sebeb olur ki, "Şeriat rahmettir" diyorsunuz. Halbuki nev'in saadeti, ya bütün efradın veya kısm-ı ekserîsinin saadetiyle olabilir?
+
+@@ 1299
+C- Altına yüz yumurta bırakılan tavuk, o yumurtadan yirmisini civciv çıkarıp seksenini ifsad etse, bu tavuk, yumurta nev'ine hizmet etmiş olur. Çünki bir civciv, bin yumurtanın annesi olabilir. Veya yüz tane çekirdek toprağa ekilse ve su ile sulanıp bilâhere yirmisi neşv ü nema bulup hurma ağacı olsa ve sekseni çürüyüp mahvolsa, yirmi çekirdeğin sünbüllenip ağaç olmasına sebeb olan su, elbette çekirdek nev'ine hizmet etmiş olur. Veyahud bir maden ateşte eritilse, beşte biri altun, mütebâkisi toprak çıksa; elbette ateş, o madenin kemaline, saadetine sebeb olur. Binaenaleyh teklif de insanların beşte birini kurtarsa, o beşte birin saadet-i nev'iyeye sebeb ve âmil olduğuna kat'iyyetle hükmedilebilir. Maahâza yüksek hissiyat ile güzel ahlâkın neşv ü neması, ancak mücahede ve içtihadla olur. Evet sağ el, daima çalıştığı için, sol elden daha kuvvetlidir. Ve bir hükûmet, mücahede ettikçe cesareti artar, terkettiği zaman cesareti azalır ve binnetice cesaret de, hükûmet de söner, mahvolur. Ve keza her şeyin ve her işin tekâmülü, zıdlarının mukabele ve rekabet etmeleriyle olur. Meselâ hidayetin tekâmülüne dalalet yardım ettiği gibi, imanın tekâmülüne de küfür yardım eder. Çünki küfür ve dalaletin ne derece pis ve zararlı olduklarını gören bir mü'minin ⟦P165⟧ imanı ve hidayeti, birden bine çıkar. Bu iki cihet, teklifin eser ve semeresidir. Ve bu iki cihet itibariyle teklif, saadet-i nev'iyenin yegâne âmilidir.
+
+@@ 1300
+⟦A1: وَمَا يُضِلُّ بِه۪ٓ اِلَّا الْفَاسِق۪ينَ⟧ [Meali: "Verdiği misallerle Allah, ancak fasıkları saptırır." Bakara Sûresi, 2:26.]
+
+@@ 1301
+: Bu cümlenin mâkabliyle münasebeti: Evet Kur'an-ı Kerim ⟦A1: يُضِلُّ بِه۪ كَث۪يرًا⟧ [Meali: Allah, onunla çoklarını dalâlete atar.] cümlesinde dalalete atılanlar kimler olduğunu beyan etmeyip mübhem bıraktığından, sâmi' korktu. "Acaba o dalalete atılanlar kimlerdir? Sebeb nedir? Kur'anın nurundan zulmet nasıl geliyor?" diye sorduğu bu üç sual, şu cümle ile cevablandırılmıştır ki: "Onlar, fâsıklardır. Dalalete atılmaları, fısklarının cezasıdır. Fısk sebebiyle, fâsıklar hakkında nur nâra, ziya zulmete inkılab eder." Evet şemsin ziyasıyla, pis maddeler taaffün eder, kokar, berbad olur.
+
+== 1302 (sonra çevrilecek, ATLA) اَلَّذ۪ينَ يَنْقُضُونَ عَهْدَ اللّٰهِ مِنْ بَعْدِ م۪يثَاقِه۪ وَ يَقْطَعُونَ مَٓا اَمَرَ اللّٰهُ بِه۪ٓ اَنْ يُوصَلَ وَ يُفْسِدُونَ فِى الْاَرْضِ …
+
+@@ 1303
+Bu cümlenin evvelki cümle ile vech-i nazmı: Evet bu cümle ile fısk, şerh ve beyan edilmiştir. Şöyle ki: Fısk; haktan udûl, ayrılmak, hadden tecavüz, hayat-ı ebediyeden çıkıp terketmektir. Fıskın menşei; kuvve-i akliye, kuvve-i gazabiye, kuvve-i şeheviye denilen üç kuvvetin ifrat ve tefritinden neş'et eder. Evet ifrat veya tefrit, delillere karşı bir isyandır. Yani sahife-i âlemde yaratılan delail, uhûd-u İlahiye hükmündedir. O delaile muhalefet eden, Cenab-ı Hak'la fıtraten yapmış olduğu ahdini bozmuş olur. Ve keza ifrat ve tefrit hayat-ı nefsiye ve ruhiyenin maraz ve hastalığını intac eden esbabdandır. Buna fıskın birinci sıfatı olan ⟦A1: يَنْقُضُونَ عَهْدَ اللّٰهِ⟧ [Meali: Fâsıklar, Allaha verdikleri ahidlerini bozarlar.] cümlesiyle işaret edilmiştir. Ve keza ifrat ve tefrit, hayat-ı içtimaiyeye karşı isyan ateşini yakan iki âmildir. Evet bu âmiller hayat-ı içtimaiyeyi nizam ve intizam altına alan rabıtaları, kanunları keser atar. Evet şehvet veya gazab haddini aşarsa, ırz ve namuslar pay-mal olur, masumlar mahvolur. Buna da, fıskın ikinci sıfatı olan ⟦A2: وَ يَقْطَعُونَ مَٓا اَمَرَ اللّٰهُ بِه۪ٓ اَنْ يُوصَلَ⟧ [Meali: Allahın akrabalar veya müminler arasında emrettiği bağları koparırlar.] cümlesiyle işaret edilmiştir.
+
+@@ 1304
+Ve keza dünya nizamının bozulmasını intac edip fesad ve ihtilâle sebebiyet veren iki ihtilâlcidirler. Buna dahi, fıskın üçüncü sıfatı olan ⟦A1: وَ يُفْسِدُونَ فِى الْاَرْضِ⟧ [Meali: Onlar yeryüzünde bozgunculuk çıkarırlar.] cümlesiyle işaret edilmiştir. Evet fâsık olan kimsenin kuvve-i akliye ve fikriyesi itidali kaybedip safsatalara düşerse, itikadata ait rabıtaları kesmekle, hayat-ı ebediyesini yırtar atar. Ve keza kuvve-i gazabiyesi hadd-i vasatı tecavüz ederse, hayat-ı içtimaiyenin hem yüzünü, hem astarını yırtar, altüst eder. Ve keza kuvve-i şeheviyesi haddi aşarsa heva-i nefse tâbi olur, kalbinden şefkat-i cinsiye zâil olur, kendisi berbad olacağı gibi başkalarını da berbad edecektir. Bu itibarla fâsıklar hem nev'inin zararına, hem Arz'ın fesadına çalışmış olur.
+
+@@ 1305
+⟦A1: اُولٰٓئِكَ هُمُ الْخَاسِرُونَ⟧
+
+@@ 1306
+: Bu cümle, evvelki cümlenin neticesi ve aynı zamanda te'kididir. Şöyle ki:
+
+@@ 1307
+Evvelki cümlede ahdi bozmak, sıla-i rahmi kesmek, Arz'da fesad yapmak gibi fâsıkın cinayetlerini korkunç bir şekilde söyledikten sonra, bu cümlede evvelki tehdid ve korkuyu te'kid için, fâsıkın cinayetlerinin netice ve cezasını şöyle beyan etmiştir: O fâsıklar, âhiretlerini verip dünyayı aldıkları gibi, hidayeti dalaletle tebdil eden kafasız adamlardır.
+
+@@ 1308
+Şimdi üçüncü vazifeye geldik. Yani bu âyetin ihtiva ettiği cümlelerin heyetlerinden bahsedeceğiz:
+
+@@ 1309
+Evvelâ bunu bilmek lâzımdır ki, Kur'an-ı Kerim'in âyetleri ve âyetlerin cümleleri ve cümlelerin heyetleri; sâniye, dakika, saatleri sayan saatin milleri gibidirler. Millerin her ikincisi birincisine yardım ettiği gibi, bir âyet bir maksadı takib ettiği zaman, cümleleri de o maksadın etrafında dolaşırlar; cümlelerin heyetleri dahi, cümlelerin izini takib ediyorlar. Vaziyetleri öyle bir noktaya gelir ki; halleri, lisan-ı hal ile şu beyti okuyor:
+
+== 1310 (tekrar; ÇEVRİLMEYECEK) عِبَارَاتُنَا شَتّٰى وَ حُسْنُكَ وَاحِدٌ وَ كُلٌّ اِلٰى ذَاكَ الْجَمَالِ يُش۪يرُ 
+
+@@ 1311
+Yani: "Söylediğimiz sözler ayrı ayrı ise de, senin hüsnün birdir. Bütün sözlerimiz, o hüsn-ü cemale işaret ediyorlar." Bunun içindir ki, Kur'an-ı Kerim'in selaseti ve yüksek belâgatı ve nakşındaki inceliği tabaka-i i'caza vâsıl olmuştur.
+
+== 1312 (sonra çevrilecek, ATLA) اِنَّ اللّٰهَ لَا يَسْتَحْي۪ٓى اَنْ يَضْرِبَ مَثَلاً مَا بَعُوضَةً فَمَا فَوْقَهَا…
+
+@@ 1313
+Bu cümledeki kelimelerin nüktelerinden bahsedeceğiz:
+
+@@ 1314
+⟦A1: اِنَّ⟧ [Meali: (*) اِنْ şayet مَسَّتْ hafifçe; نَفْحَةٌ küçük bir esinti, bir üfürük; مِنْ ...dan عَذَابٌ az bir azap; رَبِّكَ Rabbin.] kelimesi, hem hükmün hakikata bağlı olduğuna, hem hükümde vaki' olan tereddüd ve inkârların def'ine delalet eder. Öyle ise bu ⟦A2: اِنَّ⟧ [Meali: (*) اِنْ şayet مَسَّتْ hafifçe; نَفْحَةٌ küçük bir esinti, bir üfürük; مِنْ ...dan عَذَابٌ az bir azap; رَبِّكَ Rabbin.] , âyetin başında zikredilen müteselsil tereddüdlere işarettir.
+
+@@ 1315
+⟦A1: اَللّٰه⟧ kelimesi, bundan önce zikredilen Cenab-ı Hak ile mümkinat arasında yaptıkları kıyastaki hatayı, zihnin gözüne sokuyor. Yani "Nasıl Allah diyorsunuz ve nasıl Allah'ı mümkinata kıyas ediyorsunuz, Allah ünvanını taşıyan zât, mümkinata kıyas edilebilir mi?"
+
+== 1316 (tekrar; ÇEVRİLMEYECEK) S-
+
+@@ 1317
+⟦A1: لَا يَسْتَحْي۪ى⟧
+
+@@ 1318
+Hayâ, nefsin sıkılmasıyla yüzde peyda olan kızartıdan ibaret olduğundan, Cenab-ı Hak hakkında bu kelimenin kullanılması muhaldir; muhali nefyetmekte faide yoktur. Binaenaleyh ⟦A1: لَا يَسْتَحْي۪ى⟧ yerinde ⟦A2: لَا يَتْرُكُ⟧ [Meali: Terk etmez.] denilmiş olsaydı, muhaliyete mahal kalmazdı?
+
+@@ 1319
+C- Baûda ile yapılan temsili iktiza eden ve hüsnünü takdir eden hikmet, belâgat vesaire gibi esbaba karşı temsili terketmek isteyen, hayâdan maada tek bir esbab yoktur. Hayâ da Cenab-ı Hak hakkında muhaldir. Öyle ise o temsili terketmeye aslâ sebeb bulunmadığına işareten, ⟦A1: لَا يَسْتَحْي۪ى⟧ kelimesi ⟦A2: لَا يَتْرُكُ⟧ [Meali: Terk etmez.] kelimesine tercih edilmiştir. Çünki ⟦A3: لَا يَتْرُكُ⟧ [Meali: Terk etmez.] kelimesi, bu manayı ifade edemez. Yahut ⟦A4: يَسْتَحْي۪ى⟧ [Meali: Çekinmez.] nin zikri, onların ahmakçasına söyledikleri ⟦A5: اَمَا يَسْتَحْي۪ى رَبُّ مُحَمَّدٍ اَنْ يُمَثِّلَ بِهٰذِهِ الْمُحَقَّرَاتِ⟧ yani "Muhammed'in Rabbi bu hakir şeylerden temsil getirmeye hayâ etmez mi?" diye söyledikleri sözlerindeki ⟦A6: يَسْتَحْي۪ى⟧ [Meali: Çekinmez.] kelimesine müşakelet ⟦P168⟧ ve müşabehet içindir. Kur'an-ı Kerim belâgatça kıymetli olan ⟦A7: مُشَاكَلَةً فِى الصُّحْبَةِ⟧ [Meali: Karşılıklı konuşmada muhatabın bildiği kelime ve mânâları kullanarak açıklama.] üslûbuna binaen, onların kullandıkları ⟦A8: يَسْتَحْي۪ى⟧ [Meali: Çekinmez.] kelimesini aynen kullanmıştır.
+
+@@ 1320
+Onların bu sözlerine müşakelet ve müşabehet nokta-i nazarından ⟦A1: اَنْ يَضْرِبَ⟧ [Meali: Bir mesele hakkında örnek verme.] yerinde ⟦A2: مِنَ الْمَثَلِ الْحَق۪يرِ⟧ [Meali: Değersiz ve sıradan bir örnekden.] denilmesi, müşabeheti saklamak için daha münasib olurdu. Fakat bu münasebetin nazara alınmaması, latif bir üslûba işarettir ki: Temsiller, mühür veya imzalar gibi tasdik ve isbat içindir. Nasılki yazılan bir şey mühürlenmekle tasdik edilmiş olur; aynen bunun gibi, söylenilen bir söz de bir misal ile tasdik ve isbat edilmiş olur. Yahut ⟦A3: اَنْ يَضْرِبَ⟧ [Meali: Bir mesele hakkında örnek verme.] ile paranın darbına îma edilmiştir. Yani temsillerin darbı ve darb-ı meseller, sikkenin darbı kadar kelâma kıymet veriyor. Yani nasılki sikke; gümüş ve altuna kıymet veriyor, darb-ı meseller de kelâmlara o nisbette kıymet ve itibar veriyor. Ve bu işaretle, vehimleri def'etmek için temsillerin güzel bir vasıta olduklarına ve temsillerin bid'a olmayıp belâgat sahasında işlek ve güzel bir cadde olduğuna îma edilmiştir. Evet durub-u emsal, malûm kaidelerdendir. Daha kısa ve muhtasar olan ⟦A4: ضَرْب⟧ [Meali: Vurmak, basmak, bir örnek vermek.] masdarı üzerine ⟦A5: اَنْ يَضْرِبَ⟧ [Meali: Bir mesele hakkında örnek verme.] nin fiil sîgasıyla tercihan zikredilmesi, itirazlarının menşei bizzât temsil olmayıp, baûdanın hakareti olduğuna işarettir. Çünki temsiller haddizâtında kıymetli olup, itirazlara mahal değildirler. Zira ⟦A6: اَنْ يَضْرِبَ⟧ [Meali: Bir mesele hakkında örnek verme.] fiildir. Fiil, müstakil ve sabit olmadığından, sanki latiftir. Mütekellimin kasdı onda durmuyor, mef'ule geçiyor. Masdar olan "darb" ise isimdir. İsim, müstakil ve sabit olduğu için sanki kesiftir. Mütekellimin kasdını cezbedip, mef'ule vermemesi ihtimali vardır.
+
+@@ 1321
+Binaenaleyh ⟦A1: اِنَّ اللّٰهَ لَا يَسْتَحْي۪ى ضَرْبَ الْبَعُوضَةِ مَثَلاً⟧ [Meali: "Cenâb-ı Hak, kullarını irşad ve ikaz etmek üzere bir misal getirmede çekinmez." Bakara Sûresi, 2:26.] denilmiş olsaydı; ⟦P169⟧ istihya mahalli, "darb" olurdu. Halbuki istihyanın mahalli, "baûda"dır.
+
+@@ 1322
+⟦A1: مَثَلاً⟧ [Meali: Örnek.]
+
+@@ 1323
+: Bundan murad, temsilin hâsiyeti olan aklî bir şeyi, hissî bir şeyle ve aslı olmayan mevhum birşeyi muhakkak ve mevcud olan bir şeyle ve gaib olan birşeyi, hazır bir şeyle tasvir etmektir.
+
+@@ 1324
+⟦A1: مَثَلاً⟧ [Meali: Örnek.] deki tenkirden anlaşılır ki, burada medar-ı nazar, bizzât meselin zâtıdır, sıfatları değildir. Sıfatları ise makamın iktizasına veya mümessel-i lehin haline havale edilmiştir.
+
+@@ 1325
+⟦A1: مَا⟧ tamimi ifade ettiğinden, kaidenin umumî olduğuna işarettir ki, cevab yalnız onların itiraz ettikleri şeye münhasır kalmasın.
+
+@@ 1326
+⟦A1: بَعُوضَةً⟧ [Meali: Sivrisinek.]
+
+@@ 1327
+: Pek çok küçük ve hakir şeyler ve hayvanlar bulunduğu halde baûdanın tahsisi, ind-el bülega temsil için istimali çok olduğuna binaendir.
+
+@@ 1328
+⟦A1: فَمَا فَوْقَهَا⟧
+
+@@ 1329
+Yani: Kıymet ve belâgatça baûdanın (sinek) mâfevki veya küçüklükte baûdanın madûnu veyahud hem kıymette hem küçüklükte baûdanın madûnu olan şeyler. Fakat ⟦A1: مَا فَوْقَهَا⟧ tabiri, küçük şeyin belâgatça daha garib, hilkatçe daha acib olduğuna işarettir.
+
+== 1330 (sonra çevrilecek, ATLA) فَاَمَّا الَّذ۪ينَ اٰمَنُوا فَيَعْلَمُونَ اَنَّهُ الْحَقُّ مِنْ رَبِّهِمْ وَ اَمَّا الَّذ۪ينَ كَفَرُوا فَيَقُولُونَ مَاذَٓا اَرَادَ اللّٰهُ بِهٰذَا مَثَلاً …
+
+@@ 1331
+Bu cümlenin evvelki cümleden teferru' ve teşa'ub ettiğini ifade eden ⟦A1: ف⟧ , bu cümleyi her iki şıkkıyla intac eden zımnî ve gizli bir delile ⟦P170⟧ işarettir. Tasviri şöyle olsa gerektir:
+
+@@ 1332
+Cenab-ı Hak, temsili terketmez. Zira belâgatın iktiza ettiği bir temsildir. Belâgatın iktiza ettiği şey terkedilmez. Öyle ise Cenab-ı Hak bu temsili terketmez. Binaenaleyh insafı olan, o temsilin belig, hak ve Allah'tan olduğunu bilir. İnad ile bakan adam ise hikmetini bilmez, tereddüde düşer, sorar, sual eder, en nihayet istihkar ile inkâra girer. Hülâsa: Mü'min, insaflı olduğu için Allah'tan olduğunu tasdik eder. Kâfir olan adam inadcı olduğundan, "Bunda ne faide var?" der.
+
+@@ 1333
+⟦A1: اَمَّا⟧
+
+@@ 1334
+: Bu ⟦A1: اَمَّا⟧ şart edatıdır. Dâhil olduğu her iki cümleyi birincisi melzum, ikincisi lâzım; veya evvelkisi şart, ötekisi meşrut olmak üzere, ikincisini birinci ile bağlar. Evet bu ⟦A2: اَمَّا⟧ , iki cümle arasında lüzumu tesis etmek için vaz'edilmiştir. Binaenaleyh burada ⟦A3: فَيَعْلَمُونَ اَنَّهُ الْحَقُّ⟧ [Meali: "Onlar bunun hak olduğunu bilirler." Bakara Sûresi, 2:26.] cümlesinin ⟦A4: اَلَّذ۪ينَ اٰمَنُوا⟧ [Meali: İman edenler.] cümlesine lâzım ve zarurî olduğuna delalet eder. Yani imanı olanın şe'ni, onun hak olduğunu bilmektir.
+
+@@ 1335
+Kendisinden daha kısa olan ⟦A1: اَلْمُؤْمِنُونَ⟧ [Meali: Müminler.] kelimesine bedel ⟦A2: اَلَّذ۪ينَ اٰمَنُوا⟧ [Meali: İman edenler.] denilmesi, onun hak olduğunu bilmek iman sebebiyle olduğuna ve keza onun hak olduğunu bilmek iman olduğuna işarettir.
+
+## Sonraki bağlam (çevrilmeyecek)
+Belâgat nokta-i nazarından makama daha münasib olan اَنَّهُ الْبَلِيغُ [Meali: Şüphesiz ki o çok belagatlidir.] cümlesine tercihan اَنَّهُ الْحَقُّ [Meali: Şüphesiz ki o haktır.] denilmesi, onların itirazlarından kasdettikleri son neticeye işarettir. Çünki onların maksadları, Allah'tan olduğunu nefy
+اَنَّهُ الْحَقُّ [Meali: Şüphesiz ki o haktır.] hakkaniyetin o temsile hasredilmesinden anlaşılır ki, takbih edilmeyip istihsan edilen yalnız baûda temsilidir. Baûdanın gayrısı ve baûdadan daha iyisi, ayıblardan hâlî olsa bile, belâgatça baûdanın yerini tutamaz. Çünki yalnız ayıblardan selâmet, kema

@@ -1,0 +1,525 @@
+# PARÇA mesnevi_004 — Mesnevî-i Nuriye (sayfa 46–61)
+
+## Terimler (bu parçada geçenler; bağlayıcı)
+allahu teala → いと高きアッラー
+vacib ul vucud → 必然的に在る御方
+vucub u vucud → （御存在の）必然性  ※vücub-u vücud ve vahdet: 御存在の必然性と唯一性
+zat i zulcelal → 威厳あふれる御方
+hayy u kayyum → 永生にして自存なる御方
+kayyum → 自存し万物を支え給う御方（カイユーム）
+hayy → 永生なる御方（ハイイ）
+sani i hakim → 英明なる造り主
+sani → 造り主  ※Sâni' (masnu' = 御作品, san'at = 匠の技・御業)
+halik → 創造主
+mucid → 存在を与える御方
+hakim i mutlak → 絶対的に英明なる御方  ※Hakîm-i Mutlak; Hâkim-i Mutlak ise 絶対的統治者
+rahman i rahim → 慈悲あまねく慈愛深き御方
+rahman → 慈悲あまねく御方（ラフマーン）
+rezzak → 糧を授け給う御方（ラッザーク）
+munim → 恵み主
+kerim → 寛大なる御方  ※Kur'an-ı Kerim'de 尊き
+vahid i ehad → 唯一にして独一なる御方
+samed → サマドなる御方  ※万物が必要として求め、自らは何ものも必要とされない御方。bir bölümde ilk geçişte bu açıklama
+vahdaniyet → 唯一性
+vahdet → 一性  ※çokluğun mukabili; bağlama göre 統一・唯一性
+nakkas → 彩りの匠
+malik i hakiki → 真の所有者
+mahbub → 愛される者  ※Mahbub-u Hakikî: 真に愛さるべき御方
+rabb i rahim → 慈愛深き主
+hafiz → 守護し給う御方  ※Allah'ın ismi Hafîz; hâfız (şahıs): クルアーン暗誦者; unvan 「ハーフズ・アリ」
+ferd → 無二なる御方（ファルド）  ※İsm-i Ferd
+esma i husna → 最も美しき御名（美名）
+esma i ilahiye → アッラーの御名
+musemma → 御名の主  ※isim için 名指されるもの
+suunat → 御働きの本然（シュウーナート）  ※şuunat-ı İlahiye
+sifat → 属性  ※Allah için 御属性
+tecelli → 顕現
+cilve → 顕れ
+tecelliyat → 諸々の顕現
+celal → 威厳（ジャラール）  ※cemal ile karşıt kullanımda
+cemal → 美（ジャマール）
+kemal → 完全性  ※kemal-i intizam: 完全なる秩序; kemalât: 諸々の完成・完全性
+uluhiyet → 神性（ウルーヒーヤ）
+rububiyet → 主性（ルブービーヤ）  ※養い育て統べる主としての働き
+azamet → 偉大さ
+kudret i ilahiye → アッラーの御力
+kudret i ezeliye → 無始の御力
+kudret → 御力  ※insan/mahluk için 力
+hikmet → 叡智  ※felsefe/tabiî ilim manasında 哲学・学問; "hikmet-i beşeriye" 人間の哲学
+inayet → 恩顧
+ihsan → 恵与  ※tasavvuf bağlamında 善美（イフサーン）
+lutuf → 恩恵
+rahmet → 慈悲
+merhamet → 憐れみ
+kader i ilahi → アッラーの定命
+kader → 定命（カダル）
+sikke → 刻印
+kuran i hakim → 英知に満ちたクルアーン
+kur an i mu ciz → 奇跡の語りなるクルアーン  ※Kur'an-ı Mu'ciz-ül Beyan
+kuran i kerim → 尊きクルアーン
+furkan i hakim → 英知に満ちた識別の書（フルカーン）
+furkan → 識別の書（フルカーン）
+mucize → 奇跡  ※mu'cizat 諸奇跡
+ayet i kerime → 尊き御言葉（アーヤ）
+ayet → 御言葉（アーヤ）  ※Kur'an âyeti; kevnî delil manasında 徴; sayı verirken 節
+ayat → 御言葉・徴
+sure → 章  ※sure adı §7
+vahy → 啓示（ワフイ）
+tefsir → 解釈（タフスィール）  ※eser için 注釈書
+fahr i kainat → 万有の誉れなる御方
+resul i ekrem → 最も高貴なる使徒
+peygamber → 預言者
+resul → 使徒
+seriat → シャリーア（聖法）
+farz → 義務（ファルド）  ※farz-ı kifaye 連帯義務, farz-ı ayn 個人義務
+vacib → 必須（ワージブ）  ※kelâm/felsefede 必然（的存在）
+teslim → 帰順  ※silah/evrak teslimi vb. ise bağlama göre
+tesbih → 讃美（タスビーフ）  ※alet ise 数珠
+hamd → 称讃
+fikir → 思索・考え
+tefekkur → 省察（タファックル）
+ibadet → 崇拝行為（イバーダ）
+iman → 信仰（イーマーン）  ※parantez yalnız ilk geçişte
+hakikat → 真理  ※bir şeyin iç yüzü manasında 真実相・実相
+hakaik → 諸真理
+tevhid → 唯一性の信仰（タウヒード）
+serik → 同位者  ※şürekâ 諸々の同位者
+dalalet → 迷誤
+ehl i dalalet → 迷誤の徒
+hidayet → 導き
+hasir → 復活（ハシュル）  ※haşr-i cismanî 肉体の復活, haşr-i a'zam 最大の復活
+mizan → 秤（ミーザーン）  ※düzen/ölçü manasında 均衡・尺度
+ahiret → 来世
+saadet i ebediye → 永遠の幸福
+cennet → 楽園  ※cennet-i a'lâ 至高の楽園, Firdevs フィルダウス
+cehennem → 火獄
+melaike → 天使
+cin → ジン
+seytan → シャイターン
+alem i gayb → 不可視界
+alem i sehadet → 可視界
+gayb → 不可視（ガイブ）  ※gaybî 不可視界よりの
+alem i melekut → 内的王権（マラクート）  ※mülk ve melekût 外的王国と内的王権
+dunya → 現世  ※yerküre/âlem manasında 世界
+fani → はかない・滅びゆく
+baki → 永続する
+beka → 永続
+zeval → 衰滅
+ezeli → 無始の
+ebedi → 永遠の
+sermedi → 常久の
+hudus → 生起（フドゥース）
+imkan → 可能性（イムカーン）  ※kelâm; mümkinat 可能的存在
+mevcudat → 存在物
+mahlukat → 被造物
+kainat → 万有  ※bağlama göre 宇宙
+alem → 世界
+nizam → 秩序
+intizam → 整然たる秩序
+esbab → 諸原因  ※sebeb 原因
+tesaduf → 偶然
+muhal → 不可能  ※farz-ı muhal: 不可能を仮定するならば
+mana yi harfi → 他を指し示す意味（文字的意味）
+mana yi ismi → 自らを示す意味（名詞的意味）
+aynelyakin → 目睹による確信（アイン・アルヤキーン）
+nefis → ナフス（自我）  ※bölümde ilk geçişten sonra ナフス; "nefsinde/nefs-i emirde" gibi deyimlere dikkat
+ene → 「我」（アナー）
+kalb → 心  ※organ ise 心臓
+ruh → 魂  ※霊魂; "Ruh-ul Kudüs" 聖なる霊
+akil → 理性
+mahiyet → 本質
+istidad → 素質
+fitrat → 天性（フィトラ）  ※yaratılış manasında 創造
+kuvve i hafiza → 記憶力
+acz → 無力  ※âciz 無力なる
+fakr → 貧しさ（欠乏）
+musibet → 災厄
+bela → 試練・災い
+rizk → 糧（リズク）
+sevab → 報奨
+gunah → 罪
+nev i beser → 人類
+veli → 聖者（ワリー）  ※evliya 聖者たち
+kutub → 極（クトゥブ）  ※kutb-u a'zam 最大の極
+kesf → 霊的開示（カシュフ）  ※fennî keşif: 発見
+ehl i kesf → 開示を得た人々
+naksi → ナクシュバンディー  ※şah-ı nakşibend シャー・ナクシュバンド
+kadiri → カーディリー
+cezbe → 霊的牽引（ジャズバ）
+tevafuk → 符合（タワーフク）
+ehl i hakikat → 真理の徒
+havas → 選ばれた人々
+risale → 論考
+said → サイード
+sozler → 『言葉集』  ※tek söz: 第〜の言葉
+soz → 言葉  ※Yirminci Söz: 第二十の言葉
+lem alar → 『閃光集』
+lem a → 閃光  ※Otuzuncu Lem'a: 第三十の閃光
+sualar → 『光線集』
+sua → 光線  ※Yedinci Şua: 第七の光線
+zerre → 微粒子
+katre → 『雫（カトラ）』
+hakki → ハック
+efendi → エフェンディ
+medeniyet → 文明
+kure i arz → 地球
+semavat → 諸天
+nebatat → 植物
+hayvanat → 動物
+zihayat → 生命あるもの
+manzume i semsiye → 太陽系
+seyyarat → 惑星
+hakim → 英明なる御方（ハキーム）  ※Hakîm (hikmet sahibi); Hâkim (hükmeden) ise 統治者・裁定者; mahkeme hâkimi 裁判官; felsefeci "hakîm/hükema" 哲人
+rahim → 慈愛深き御方（ラヒーム）
+alim → 全知なる御方  ※Alîm; âlim/ülema (şahıs): 学者
+kadir → 全能なる御方  ※Kadîr; Leyle-i Kadir ayrıdır
+mudebbir → 差配し給う御方
+muhyi → 生を与え給う御方
+mumit → 死を与え給う御方
+musavvir → 形づくり給う御方
+vehim → 妄想・思い過ごし
+hilkat → 創造
+icad → 存在を与えること
+hak → 真理・権利・正当  ※bağlama göre; ihkak-ı hak 権利の実現
+batil → 虚偽・偽り
+vucud → 存在  ※beden manasında 身体
+kufv → 比類
+mazhar → 顕れの場
+ziya → 光輝  ※nur'dan ayrı
+timsal → 写し像  ※güneşin
+suluk → 霊的な旅路（スルーク）
+asfiya → 清められし人々（アスフィヤー）
+kesret → 多
+kabiliyet → 受容力
+nesir → ナスル（鷲）  ※hamele-i arş meleği
+imkan i zati → 自体的可能性（イムカーン・ザーティー）
+masiva → アッラー以外のもの（マースィワー）
+marifet i ilahiye → アッラーを知ること（マアリファ）
+safi → 癒し給う御方（シャーフィー）  ※ism-i İlahî
+huzur → 御前にあるという自覚（フズール）  ※gafletin zıddı
+malik → 所有し給う御方（マーリク）  ※ism-i İlahî
+aktab → 枢軸（クトゥブ）たる大聖者たち
+dustur → 規範
+tesanud → 連帯
+mevlevi → メヴレヴィーの修道者
+insa → 築き上げること（インシャー）
+cihat i sitte → 六方
+fail i muhtar → 自らの選択によって行い給う御方
+sadik → サードゥク  ※şahıs
+hassa → 特質  ※hayatın hâssaları
+vahid i kiyasi → 比較の単位
+esbab i zahiriye → 外面の諸原因
+tanzim → 秩序づけ  ※fiil-i tanzim
+tevzin → 量り整えること
+tezyin → 飾りつけ
+kull → 全体（クッル）
+kulli → 普遍なるもの（クッリー）
+cuzi → 個別なるもの（ジュズイー）
+infirad → 独一
+camiiyet → 包括性
+muhtar → 村長
+bari → 創り出し給う御方（バーリウ）
+vekil → 委ねられる御方（ワキール）  ※ni'mel vekil
+muvazene → 均衡
+terkib → 組み合わせること（タルキーブ）
+sahsiyet i maneviye → 霊的人格  ※Hz. Peygamber
+adil → 公正なる御方（アーディル）  ※ism-i İlahî
+icma → 合意（イジュマー）
+maslahat → 福利
+aziz → 威力並びなき御方（アズィーズ）  ※esmâ
+mevcud → 存在し給う御方（マウジュード）  ※isim
+fitrat i selime → 健やかなる天性
+kelime → 句（第一の句…第十一の句）  ※Yirminci Mektub'un onbir kelimesi
+tesahhus → 個体としての姿
+sahsiyet → 人格
+
+## Önceki bağlam (çevrilmeyecek)
+Maahâza, insanların haşri nebatatın haşri gibidir. Bunu gören onu nasıl inkâr eder? Haşrin icadına olan va'di ise, bütün enbiyanın tevatürüyle ve büyük insanların icmaiyle sabit olduğu gibi Kur'an-ı Kerim'in lisanıyla da sabittir.
+Ezcümle:
+اَللّٰهُ لَٓا اِلٰهَ اِلَّا هُوَ لَيَجْمَعَنَّكُمْ اِلٰى يَوْمِ الْقِيَامَةِ لَا رَيْبَ ف۪يهِ وَ مَنْ اَصْدَقُ مِنَ اللّٰهِ حَد۪يثًا [Meali: Allah Teâlâ ki, Ondan başka ibâdete lâyık hiçbir ilâh yoktur. And olsun ki, geleceğinde şüphe olmayan kıyamet gününde O sizi kabirlerinizden toplayıp diriltecektir. Allahtan daha doğru sözlü kim vardır?" Nisâ Sûresi, 4:87.] olan âyet-i kerime, büyük bir şiddet ve kuvvetle haşrin icadına söz veriyor. Fakat, bazı insan pek nankördür ki; bütün mevcudat, sıdkına ve hak olduğuna delalet ettiği o Mâlik-ül Mülk'ün sözlerini tasdik etmez, kendi hezeyanına ve ahmaklığına itimad eder.
+
+## BİRİMLER
+
+@@ 281
+Ve keza bu âlemde pek ihtişamlı bir rububiyet âsârıyla şaşaalı bir saltanatın şuaları görünmektedir. Evet görüyoruz ki: Koca arz -sekenesiyle beraber- ehlî, zelil, muti' bir hayvan gibi o rububiyetin emri altında beslenir. Güzde ölmesi, baharda dirilmesi ve bir Mevlevî gibi raks ve hareketi ve sair bütün işleri o emre tâbi olduğu gibi, şemsin de seyyaratıyla tanzim ve teshiri ve sair vaziyetleri o emre bağlıdır. Halbuki, azametli şu rububiyet-i sermediye ve bu saltanat-ı ebediye şöyle zaîf, zâil, muvakkat temeller ve esaslar üzerine bina edilemez. Ve bu mütebeddil, belalı, kederli, fâni dünya üzerine kaim olamaz. Ancak, bu dünya o azametli rububiyetin pek azîm ve geniş dairesi içinde insanları tecrübe ve imtihan, kudretin mu'cizelerini teşhir ve ilân için kurulmuş muvakkat bir menzildir ki; tahrib edilip pek muazzam, geniş, ebedî ve bâki bir âleme cüz' olmak için tebdil edilecektir. Binaenaleyh bu tebeddülât ma'rezi olan âlemin Sâni'i için diğer tegayyürsüz, sabit bir âlemin vücudu zarurîdir.
+
+@@ 282
+Maahâza, zahirden hakikata geçen ervah-ı neyyire ashabı ve kulûb-ü münevvere aktabı ve ukûl-ü nuraniye erbabı ve kurb-u huzur-u İlahîde dâhil olanlar, o Zât-ı Zülcelal'in muti'ler için bir dâr-ı mükâfat ve âsiler için bir dâr-ı mücazat ihzar ettiğini ve pek metin va'dler ile şedid tehdidleri olduğunu kat'î ihbar ediyorlar. Malûmdur ki, va'dleri îfa etmemek bir zülldür. Hâlık-ı Âlem züll ve zilletlerden ⟦P47⟧ münezzehtir. Ve aynı zamanda, o hakikatı ihbar eden ehl-i hakikat ve enbiya ve evliya ve asfiya cemaatlerine kâinat bütün âyâtıyla, kelimatıyla zahir olarak ihbarlarını teyid ve takviye ediyor. Ey insan! Bu haberden daha doğru bir haber ve bu sözden daha doğru bir söz var mıdır?
+
+@@ 283
+Ve keza bu âlemin mutasarrıfı, dar ve muvakkat şu arz meydanında, âlem-i âhiretin büyük meydanının çok misallerini, nümunelerini her vakit gösteriyor.
+
+== 284 (tekrar; ÇEVRİLMEYECEK) Ezcümle:
+   → たとえば、
+
+@@ 285
+Bahar mevsiminde arzın sathında yapılan nebatî haşirlere dikkat lâzımdır. Evet altı gün zarfında, o karışık nebatatın tohumlarından ölmüş, çürümüş, kaybolmuş olan cesedleri galatsız, haltsız kema-fi-s sâbık inşa ve iade etmekle, arz meydanında nebatî haşirleri yapan kudret, semavat ve arzı altı günde halketmesinden âciz değildir. Ve o kudrete nazaran göz işareti kadar kolay olan haşr-i insanîyi yapmamak imkânı var mıdır? Evet haşr-i nebatîde kelimeleri, yazıları tamamen silinmiş üçyüz bin kadar sahifeleri, birlikte, bilâ-halt ve bilâ-galat kısa bir zamanda eski yazılarını iade eden bir kudrete, tek bir sahifeden ibaret bulunan haşr-i insanî ağır gelir mi? Hâşâ!
+
+@@ 286
+İşte o kudret sahibi, lisan-ı Kur'an ile emrettiği ⟦A1: فَانْظُرْ اِلٰى اٰثَارِ رَحْمَتِ اللّٰهِ كَيْفَ يُحْيِى الْاَرْضَ بَعْدَ مَوْتِهَا اِنَّ ذٰلِكَ لَمُحْيِى الْمَوْتٰى وَهُوَ عَلٰى كُلِّ شَيْءٍ قَد۪يرٌ⟧ [Meali: "Şimdi bak Allahın rahmet eserlerine: Yeryüzünü ölümünün ardından nasıl diriltiyor. Bunu yapan, elbette ölüleri de öylece diriltecektir; O herşeye hakkıyla kadirdir." Rum Sûresi, 30:50.] âyet-i kerimesi bu mes'elenin hakikat olduğuna sarahat ile şehadet ediyor.
+~~ BENZER sozler:00248
+~~ KAYNAK: فَانْظُرْ اِلٰٓى اٰثَارِ رَحْمَتِ اللّٰهِ كَيْفَ يُحْيِى الْاَرْضَ بَعْدَ مَوْتِهَا اِنَّ ذٰلِكَ لَمُحْيِى الْمَوْتٰى وَهُوَ عَلٰى كُلِّ شَيْءٍ قَد۪يرٌ 
+~~ ÇEVİRİSİ: فَانْظُرْ اِلٰٓى اٰثَارِ رَحْمَتِ اللّٰهِ كَيْفَ يُحْيِى الْاَرْضَ بَعْدَ مَوْتِهَا اِنَّ ذٰلِكَ لَمُحْيِى الْمَوْتٰى وَهُوَ عَلٰى كُلِّ شَيْءٍ قَد۪يرٌ［「さあ、アッラーの慈悲の跡を見よ。かれが大地を、その死の後にいかに生き返らせ給うかを。まことにその御方こそ、死者たちを生き返らせ給う御方であり、かれはあらゆることに全能であられる」（ローマ人章30:50）］
+
+@@ 287
+Ey aziz arkadaş! Cenab-ı Hakk'ın şu tasarrufatından ve şuunatından anlaşıldı ki, arz meydanında yapılan nebatî haşirler ve neşirler ve sair içtima ve iftiraklar maksud-u bizzât değildir. Çünki öteki âlemin meydan-ı kebirinde yapılan o büyük ve mühim ihtifaller ile kısa bir zamanda yapılan şu cüz'î gayr-ı sabit bu semereler arasında münasebet yoktur. Ancak bu cüz'î semereler, bir takım misal ve nümunelerdir ki, bunların suret ve neticelerine o mecma-i kebirde muameleler tatbik ve icra edilsin. Demek bu fâni şeylerin suretleri o âlemde bâki semereleri meyve verecektir.
+
+@@ 288
+Ve keza görüyoruz ki: Sâni'-i Sermedî, Sultan-ı Ebedî, şu inhidama meyyal menzillerde ve zevale mahkûm meydanlarda öyle bir hikmet-i bahirenin ve bir inayet-i zahirenin ve bir adalet-i âliyenin ve bir merhamet-i câmianın âsârını izhar ediyor ki, kalbi paslanmamış, gözü kör olmamış bir insan, aynelyakîn ile anlar ki, o hikmetten daha ekmel bir hikmet olamaz. Ve o âsârı görünen inayetten daha ecmel bir inayet kabil değil. Ve emaratı görünen adaletten daha ecell bir adalet yoktur. Ve o semeratı görünen merhametten daha eşmel bir merhamet tasavvur edilemez. Öyle ise, o sultanın memleketinde daimî mekânlar, sabit meskenler, daimî ve mukim sâkinler bulunmazsa, şu görünen hikmet, inayet, merhamet ve adaletin, kalb ve fikir sahiblerince inkârları lâzım gelir. Ve aynı zamanda o ef'al-i hakîmane sahibinin, -hâşâ- sefih, zalim olmasını istilzam eder. Bu ise, hakikatı zıddına kalbeden bir muhaldir.
+~~ BENZER sozler:00476
+~~ KAYNAK: Hem hiç mümkün müdür ki, bir ağaca taktığı neticeler, meyveler miktarınca herbir zîhayata, belki lisan gibi herbir uzvuna, belki herbir masnua o derece hikmetleri, maslahatları takmakla kendisinin bir Hakîm-i Mutlak olduğunu isbat edip göstersin, sonra bütün hikmetlerin en büyüğü ve bütün maslahatların en mühimmi ve bütün neticelerin en elzemi ve hikmeti hikmet, nimeti nimet, rahmeti rahmet eden ve bütün hikmetlerin, nimetlerin, rahmetlerin, maslahatların menbaı ve gayesi olan beka ve likayı ve saadet-i ebediyeyi vermeyip terkederek, bütün işlerini abesiyet-i mutlaka derekesine düşürsün ve kendini o zâta benzetsin ki; öyle bir saray yapar, herbir taşında binlerce nakışlar, herbir tarafında binler zînetler ve herbir menzilinde binler kıymetdar âlât ve levazımat-ı beytiye bulundursun da sonra ona dam yapmasın, her şey çürüsün, beyhude bozulsun. Hâşâ ve kellâ!. Hayr-ı Mutlak'tan hayır gelir, Cemil-i Mutlak'tan güzellik gelir, Hakîm-i Mutlak'tan abes bir şey gelmez. Evet her kim fikren tarihe binip mazi cihetine gitse, şu zaman-ı hazırda gördüğümüz menzil-i dünya, meydan-ı ibtilâ, meşher-i eşya gibi, seneler adedince vefat etmiş menziller, meydanlar, meşherler, âlemler görecek. Suretçe, keyfiyetçe birbirinden ayrı oldukları halde; intizamca, acaibce, Sâni'in kudret ve hikmetini göstermekçe birbirine benzer. Hem görecek ki; o sebatsız menzillerde, o devamsız meydanlarda, o bekasız meşherlerde o kadar bahir bir hikmetin intizamatını, o derece ⟦P85⟧ zahir bir inayetin işaratını, o mertebe kahir bir adaletin emaratını, o derece vâsi bir merhametin semeratını görecek. Basiretsiz olmamak şartıyla yakînen bilecek ki: O hikmetten daha ekmel bir hikmet olamaz ve o âsârı görünen inayetten daha ecmel bir inayet kabil değil ve o emaratı görünen adaletten daha ecell bir adalet yoktur ve o semeratı görünen merhametten daha eşmel bir merhamet tasavvur edilmez.
+~~ ÇEVİRİSİ: また、はたして、ありうることであろうか。一本の樹に付け給うた成果と果実との数ほどに、一つひとつの生命あるものに、いや、舌のようなその一つひとつの器官に、いや、一つひとつの御作品に、それほどまでの叡智と益とを付けることによって、御自らが絶対的に英明なる御方であられることを証明し、示しておきながら、そののち、すべての叡智のうちの最大のもの、すべての益のうちの最も重要なもの、すべての成果のうちの最も必要なものであって、叡智を叡智たらしめ、恵みを恵みたらしめ、慈悲を慈悲たらしめ、すべての叡智、恵み、慈悲、益の源泉にして目的である、永続と、御前に見えること（リカー）と、永遠の幸福とを授け給わずに捨て置き、その御業のすべてを絶対的な無意味さの底へと落とし、御自らを次のような人物に似せ給うなどということが。すなわち、一つの宮殿を築き、その一つひとつの石に幾千の彩りを、その一つひとつの側面に幾千の装飾を施し、その一つひとつの部屋に幾千の高価な道具と家財とを備えておきながら、そののち、それに屋根を造らず、すべてを朽ち果てさせ、空しく損なわれるに任せる者に。否、断じて、断じてありえない！　絶対的に善なる御方からは、善が来る。絶対的に美しき御方からは、美が来る。絶対的に英明なる御方から、無意味なものが来ることはない。まことに、誰であれ、思考のうちに歴史に乗り、過去の方へと赴くならば、この現在の時においてわれらが見ている、現世という宿駅、試練の広場、諸物の展示場のような、年の数ほどの、すでに世を去った宿駅、広場、展示場、世界を見るであろう。それらは、姿においても、質においても、互いに異なっていながら、整然たる秩序において、驚くべきさまにおいて、造り主の御力と叡智とを示すことにおいて、互いに似通っている。さらにその人は見るであろう。かの定まりなき宿駅において、かの続くことなき広場において、かの永続なき展示場において、かくも輝かしい叡智の整然たる秩序の数々を、かくも⟦P85⟧明らかな恩顧のしるしの数々を、かくも圧倒的な公正の徴候の数々を、かくも広大なる憐れみの果実の数々を見るであろう。心の眼識を欠いていないかぎり、その人は確信をもって知るであろう。かの叡智よりも完全なる叡智はありえず、御業の跡の見えるかの恩顧よりも美しい恩顧は不可能であり、徴候の見えるかの公正よりも崇高なる公正はなく、果実の見えるかの憐れみよりも広くすべてを包む憐れみは、思い描くことさえできない、と。
+
+@@ 289
+Ey sözlerimi dinleyen arkadaş! Haşrin vücuduna ve vukuuna dair delillerin, şu zikredilen kısma, emarelere münhasır olduğunu zannetme. Kur'an-ı Kerim'in gösterdiği gayr-ı mütenahî emarelerden istihrac edilen hakikat şudur ki: Hâlıkımız, şu muvakkat dünya meşherlerinde daimî olan rububiyetinin sabit karargâhına bizleri nakledecektir. Ve bu seyyal memleketi sermedî bir memlekete tebdil edecektir. Ve yine zannetme ki, haşir ve âhireti iktiza eden, esma-i hüsnadan yalnız "Hakîm, Kerim, Rahîm, Âdil, Hafîz" isimleridir. Belki kâinatın tedbiriyle alâkadar olan her bir isim, âhiret ve haşri iktiza eder.
+
+== 290 (tekrar; ÇEVRİLMEYECEK) Hülâsa:
+
+@@ 291
+Haşir mes'elesi öyle bir hakikattır ki, celaliyle, cemaliyle, esmasıyla Hâlık-ı Zîşan, bütün kütüb-ü semaviye ile enbiya ve evliya ve asfiyanın icmalarını tazammun eden Kur'an-ı Mu'ciz-ül Beyan ve Fahr-i Kâinat Hazret-i Muhammed (A.S.M.) -ekmel-ül halk ve eşref-ül insan- haşrin geleceğine ittifakla hükmettikleri gibi, şu kâinat dahi, bütün âyâtıyla ve kelimatıyla haşrin vücud ve icadına şehadet ediyor. Hattâ her bir cüz'ün, cüz'î olsun küllî olsun, cüz' olsun küll olsun, iki vechi vardır. Bir vecihle Hâlıka bakar, vahdaniyete delalet eder. Diğer vecihle de âhirete nâzırdır ki, haşrin, âhiretin vücudlarını ister.
+
+@@ 292
+Meselâ: Bir insan kendi vücuduyla, hüsn-ü san'atıyla Sâni'in vücub-u vücuduna ve vahdetine delalet ettiği gibi; âmâl ve istidadları ⟦P49⟧ ebede kadar uzandığı halde pek sür'atle ölüm ve zevali, âhiretin vücuduna delalet eder. Bütün mevcudatta görünen intizam-ı hikmet, tezyin-i inayet, taltif-i rahmet, tevzin-i adalet, Sâni'-i Hakîm'in vücud ve vahdetine şahid oldukları gibi, âhiretin ve saadet-i ebediyenin de icad ve vücudlarına delalet ederler.
+
+@@ 293
+⟦A1: اَللّٰهُمَّ اجْعَلْنَا مِنْ اَهْلِ السَّعَادَةِ وَاحْشُرْنَا فِى زُمْرَةِ السُّعَدَٓاءِ وَ اَدْخِلْنَا الْجَنَّةَ مَعَ السُّعَدَٓاءِ بِشَفَاعَةِ نَبِيِّكَ الْمُخْتَارِ فَصَلِّ وَسَلِّمْ عَلَيْهِ وَعَلٰٓى اٰلِه۪ كَمَا يَل۪يقُ بِرَحْمَتِكَ وَ بِحُرْمَتِه۪ اٰم۪ينَ اٰم۪ينَ اٰم۪ينَ⟧ [Meali: Allahım, bizi saadet ehlinden kıl, Saidler zümresinde haşret ve Saidlerle beraber, Nebiyy-i Muhtârının şefaatiyle Cennete idhal et. Ona ve Âline de, Senin rahmetine ve onun hürmetine lâyık şekilde salât ve selâm et. Âmin, âmin, âmin.]
+
+@@ 294 [başlık]
+Katre
+
+@@ 295
+(Tevhid Denizinden)
+
+== 296 (tekrar; ÇEVRİLMEYECEK) İFADE-İ MERAM
+
+@@ 297
+Malûmdur ki insan, hasb-el kader çok yollara sülûk eder. Ve o yolda çok musibet ve düşmanlara rastgelir. Bazan kurtulursa da bazan da boğulur. Ben de kader-i İlahînin sevkiyle pek acib bir yola girmiştim. Ve pek çok belalara ve düşmanlara tesadüf ettim. Fakat, acz ve fakrımı vesile yaparak Rabbime iltica ettim. İnayet-i ezeliye beni Kur'ana teslim edip Kur'anı bana muallim yaptı. İşte Kur'andan aldığım dersler sayesinde o belalardan halâs olduğum gibi nefis ve şeytan ile yaptığım muharebelerden de muzafferen kurtuldum. Bütün ehl-i dalaletin vekili olan nefis ve şeytanla ilk müsademe, ⟦A1: سُبْحَانَ اللّٰهِ وَ الْحَمْدُ لِلّٰهِ وَ لَٓا اِلٰهَ اِلَّا اللّٰهُ وَ اللّٰهُ اَكْبَرُ وَ لَا حَوْلَ وَ لَا قُوَّةَ اِلَّا بِاللّٰهِ⟧ [Meali: Allah her noksandan münezzehtir. Ve hamd Allaha mahsustur. Ve Allahtan başka ilâh yoktur. Ve Allah herşeyden büyüktür. Ve havl ve kuvvet ancak Allaha aittir.] kelimelerinde vuku buldu. Bu kelimelerin kal'alarında tahassun ederek o düşmanlarla münakaşalara giriştim. Her bir kelimede otuz defa meydan muharebesi vukua geldi. Bu risalede yazılan her bir kelime, her bir kayıd, kazandığım bir muzafferiyete işarettir.
+
+@@ 298
+Bu risalede yazılan hakikatler, zıdlarına bir imkân-ı vehmî kalmayacak derecede yazılmıştır. Uzun bir hakikate (delili ile beraber) bir kayıd veya bir sıfatla işaret yapılıyor...
+
+== 299 (tekrar; ÇEVRİLMEYECEK) İhtar:
+   → 注意
+
+@@ 300
+Bu zamanın cereyanı, benim gibi çoklarını vehmî tehlikelere atmıştır. İnşâallah, bu eser Allah'ın izniyle onları kurtaracak ümidindeyim.
+
+== 301 (tekrar; ÇEVRİLMEYECEK) بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ 
+   → بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ［「慈悲あまねく慈愛深きアッラーの御名によって」］
+
+@@ 302
+⟦A1: اَلْحَمْدُ لِلّٰهِ وَ الصَّلَاةُ عَلٰى نَبِيِّه۪⟧ [Meali: Rahmân ve Rahîm olan Allahın adıyla. Hamd Allaha mahsustur. Salât Onun peygamberi üzerine olsun.]
+
+@@ 303
+(Bu risale, dört Bâb ile bir Hâtime ve bir Mukaddeme üzerine tertib edilmiştir.)
+
+== 304 (tekrar; ÇEVRİLMEYECEK) Mukaddeme
+   → 序論
+
+@@ 305
+Kırk sene ömrümde, otuz sene tahsilimde yalnız dört kelime ile dört kelâm öğrendim; tafsilen beyan edilecektir. Burada yalnız icmalen işaret edilecektir. Kelimelerden maksad: Mana-yı harfî, mana-yı ismî, niyet, nazardır. Şöyle ki:
+
+@@ 306
+Cenab-ı Hakk'ın masivasına (yani kâinata) mana-yı harfiyle ve Onun hesabına bakmak lâzımdır. Mana-yı ismiyle ve esbab hesabına bakmak hatadır.
+
+@@ 307
+Evet her şeyin iki ciheti vardır. Bir ciheti Hakk'a bakar. Diğer ciheti de halka bakar. Halka bakan cihet, Hakk'a bakan cihete tenteneli bir perde veya şeffaf bir cam parçası gibi, altında Hakk'a bakan cihet-i isnadı gösterecek bir perde gibi olmalıdır. Binaenaleyh nimete bakıldığı zaman Mün'im, san'ata bakıldığı zaman Sâni', esbaba nazar edildiği vakit Müessir-i Hakikî zihne ve fikre gelmelidir.
+
+@@ 308
+Ve keza nazar ile niyet, mahiyet-i eşyayı tağyir eder. Günahı sevaba, sevabı günaha kalbeder. Evet niyet âdi bir hareketi ibadete çevirir. Ve gösteriş için yapılan bir ibadeti günaha kalbeder. Maddiyata esbab hesabıyla bakılırsa cehalettir. Allah hesabıyla olursa, marifet-i İlahiyedir.
+
+@@ 309 [başlık]
+Birinci Kelâm:
+
+@@ 310
+⟦A1: اِنّ۪ى لَسْتُ مَالِك۪ى⟧
+
+@@ 311
+Ben kendime mâlik değilim. Ancak mâlikim kâinatın mâlikidir. Fakat kendime mâlik nazarıyla bakıyorum ki, Mâlik-i Hakikî'nin sıfâtını ve sıfatların bir derece mahiyetini ve hududunu bileyim. Evet mevhum, mütenahî hududum ile Mâlik-i Hakikî'nin sıfatlarının bir cihette gayr-ı mütenahî hududunu bildim.
+
+@@ 312 [başlık]
+İkinci Kelâm:
+
+@@ 313
+⟦A1: اَلْمَوْتُ حَقٌّ⟧ [Meali: Ölüm haktır.]
+
+@@ 314
+Ölüm haktır. Evet bu hayat ve bu beden şu azîm dünyaya direk olacak kabiliyette değildir. Zira onlar demir ve taştan değildir. Ancak et, kan ve kemik gibi mütehalif şeylerden terekküb etmiş. Kısa bir zamanda tevafukları, içtimaları varsa da, iftirakları ve dağılmaları her vakit melhuzdur.
+
+@@ 315 [başlık]
+Üçüncü Kelâm:
+
+@@ 316
+⟦A1: رَبّ۪ى وَاحِدٌ⟧
+
+@@ 317
+Rabbim birdir. Evet herkesin bütün saadetleri, bir Rabb-ı Rahîm'e olan teslimiyete bağlıdır. Aksi takdirde pek çok rablere muhtaç olur. Çünki insan, câmiiyeti itibariyle bütün eşyaya ihtiyacı ve alâkası vardır. Ve her şeye karşı (hissederek veya etmeyerek) teessürü elemleri vardır. Bu ise tam cehennem gibi bir halettir. Fakat erbab tevehhüm edilen esbab yed-i kudretine bir perde olan Rabb-ı Vâhid'e teslimiyet, firdevsî bir vaziyettir.
+
+@@ 318 [başlık]
+Dördüncü Kelâm:
+
+@@ 319
+⟦A1: اَنَا⟧ ile tabir edilen benlik, yani kendisine bir vücud, bir kıymet vermektir ki; bu ene, Cenab-ı Hakk'ın sıfâtını, şuunatını bilmek için bir santral ve bir vâhid-i kıyasîdir.
+
+@@ 320 [başlık]
+Birinci Bâb
+
+@@ 321
+⟦A1: لَٓا اِلٰهَ اِلَّا اللّٰهُ⟧ [Meali: Allahtan başka ilâh yoktur.] beyanındadır.
+
+@@ 322
+⟦A1: اَلْحَمْدُ لِلّٰهِ رَبِّ الْعَالَم۪ينَ وَالصَّلَاةُ وَالسَّلَامُ عَلٰى سَيِّدِ الْمُرْسَل۪ينَ مُحَمَّدٍ وَعَلٰٓى اٰلِه۪ وَصَحْبِه۪ اَجْمَع۪ينَ⟧ [Meali: Her türlü hamd ve övgü, medih ve minnet, Âlemlerin Rabbi olan Allaha mahsustur. Salât ve selâm ise, Efendimiz Muhammedin ve bütün âl ve ashabının üzerine olsun.]
+
+@@ 323
+Allah'tan başka hak bir İlah'ın bulunmadığını kalben tasdik ve lisanen ikrar ettiğime, bütün gören ve görünen eşyayı şahid gösteriyorum.
+
+@@ 324
+Öyle bir Allah ki, vücub-u vücuduna ve Vâhid, Ehad, Ferd, Samed olduğuna Hazret-i Muhammed (A.S.M.) bir şahid-i sadık ve bir bürhan-ı nâtıktır.
+
+@@ 325
+Öyle Muhammed (A.S.M.) ki, icma ve tasdiklerine mazhar olmakla, enbiya ve mürselîne siyadet ünvanını; ve ittifak ve tahkiklerini almakla, imam-ül evliya ve'l-ülema lakabını almıştır. Ve öyle Muhammed (A.S.M.) ki, âyât-ı bahire, mu'cizat-ı katıa ve secaya-yı sâmiye ve ahlâk-ı âliye sahibi olmakla mehbit-i vahy-i İlahî olmuştur. Ve öyle bir Muhammed (A.S.M.) ki, âlem-i gayb ve melekûtu seyr ve ziyaret etmekle, ervahı müşahede ve melaike ile musahabe, cin ve insanlara irşad vazifesini almıştır. Ve öyle bir Muhammed (A.S.M.)dır ki, şahsiyet-i maneviyesiyle kâinatın kemaline bir fihriste olmakla, bütün saadetlerin ve medeniyetlerin düsturlarını hâvi bir şeriata sahibdir. Ve öyle bir Muhammed (A.S.M.)dır ki, âlem-i şehadette iken gaybiyattan haber verir bir beşîr ve nezîr olup bütün kuvvetiyle, kemal-i ciddiyetle ve vüsuk ile, itminan ile yüksek bir iman ile nev'-i beşere karşı "Tevhid Dini"ni ⟦A1: لَٓا اِلٰهَ اِلَّا اللّٰهُ⟧ [Meali: Allahtan başka ilâh yoktur.] ile ilân ve i'lam ediyor.
+
+@@ 326
+Ve keza öyle bir Allah ki, vücub ve vücuduna, celal ve cemaline, Vâhid-i Ehad olduğuna şehadet edenlerden birisi de "Furkan-ı Hakîm"dir.
+
+@@ 327
+Ve öyle bir Furkan-ı Hakîm'dir ki, bütün enbiya kitablarının tasdiklerine mazhardır. Ve öyle bir Furkan-ı Hakîm'dir ki, bütün akıllar ve kalbler, hükümlerini kabul ve tasdike icma ettikleri ve cihat-ı sittesinden nur-efşan bir kitabdır.
+
+@@ 328
+Ve öyle bir Furkan-ı Hakîm'dir ki, mazhar-ı vahy olan resullerce, mahz-ı vahydir. Ehl-i keşf ve ilhamca ayn-ı hidayettir. Maden-i iman ve mecma-i hakaiktir. Hükümleri delail-i akliye ile müeyyed ve fıtrat-ı selimenin şehadetiyle musaddaktır. Lisan-ül gayb olup, âlem-i şehadette nev'-i beşeri ⟦A1: فَاعْلَمْ اَنَّهُ لَٓا اِلٰهَ اِلَّا اللّٰهُ⟧ [Meali: "Bil ki Allahtan başka ilâh yoktur." Muhammed Sûresi, 47:19.] ile tevhide emir ve davet ediyor.
+
+@@ 329
+Öyle bir Allah ki, vücub-u vücud ve vahdetine, şu kitab-ı kebir denilen âlem, bütün yazıları ve fasıllarıyla, sahifeleriyle, satırlarıyla, cümleleriyle, harfleriyle şehadet ettiği gibi; şu insan-ı kebir denilen kâinat da, bütün a'zâsıyla, cevarihiyle, hüceyratıyla, zerratıyla, evsafıyla, ahvaliyle delalet eder. Yani bu kâinat, ihtiva ettiği bütün enva'ıyla ⟦A1: لَٓا اِلٰهَ اِلَّا اللّٰهُ⟧ [Meali: Allahtan başka ilâh yoktur.] ve o âlemlerin erkânıyla ⟦A2: لَا خَالِقَ اِلَّا هُوَ⟧ [Meali: Ondan başka hiçbir Yaratıcı yoktur.] ve o erkânın a'zâsıyla ⟦A3: لَا صَانِعَ اِلَّا هُوَ⟧ ve o a'zânın eczasıyla ⟦A4: لَا مُدَبِّرَ اِلَّا هُوَ⟧ ve o eczanın cüz'iyatıyla ⟦A5: لَا مُرَبِّىَ اِلَّا هُوَ⟧ ve o cüz'iyatın hüceyratıyla ⟦A6: لَا مُتَصَرِّفَ اِلَّا هُوَ⟧ ve o hüceyratın zerratıyla ⟦A7: لَا خَالِقَ اِلَّا هُوَ⟧ [Meali: Ondan başka hiçbir Yaratıcı yoktur.] ve o zerratın tarlası olan esîriyle ⟦A8: لَٓا اِلٰهَ اِلَّا هُوَ⟧ [Meali: "Ondan başka hiçbir ilâh yoktur." Bakara Sûresi, 2:163; Âl-i İmrân Sûresi, 3:2; Haşir Sûresi, 59:22.] söyleyerek; bütün enva'ıyla, erkânıyla, a'zâsıyla, eczasıyla, hüceyratıyla, zerratıyla, esîriyle (ellibeş lisan ile) vücub-u vücud ve vahdetine şehadet ve delalet eder. Şu lisanların tafsili gelecektir. Şimdi icmal ile zikredeceğim. Şöyle ki:
+
+@@ 330
+Kâinat terkiblerindeki intizam, cereyan-ı ahvaldeki nizam, suretlerdeki garabet, nakışlarındaki zînet, yüksek hikmetler, eşyadaki muhalefet ve mümaselet, camidattaki muavenet, birbirinden uzak olan ⟦P55⟧ şeylerdeki tesanüd, hikmet-i âmme, inayet-i tâmme, rahmet-i vasia, rızk-ı âmm, hayatlar, tasarruf, tahvil, tağyir, tanzim, imkân, hudûs, ihtiyaç, za'f, mevt, cehil, ibadet, tesbihat, daavat ve hâkeza pek çok sıfatlar lisanlarıyla Hâlık-ı Kadîm-i Kadîr'in vücub ve vücuduna ve evsaf-ı kemaliyesine şehadet ettikleri gibi; esma-i hüsnayı tilavet ederek, Cenab-ı Hakk'a tesbih ve Kur'an-ı Hakîm'i tefsir ve Resul-i Ekrem'in (A.S.M.) ihbaratını tasdik ediyorlar.
+
+@@ 331
+Geçen lisanların tafsiline geçiyoruz. Şöyle ki:
+
+@@ 332
+Kâinatta görünen tanzimat, nizamat, müvazenat kabza-i tasarrufunda bir mizan ve nizam bulunan Hâlık'ın vücub-u vücuduna delalet etmekle ⟦A1: اَللّٰهُ لَٓا اِلٰهَ اِلَّا هُوَ⟧ [Meali: "Allah Teâlâ ki, Ondan başka hiçbir ilâh yoktur." Bakara Sûresi, 2:255.] cümlesini okur.
+
+@@ 333
+Ve keza kâinatta intizam ve ıttırad hüküm-fermadır. Bu iki sıfat, mutasarrıfın vahdetine ve bir olduğuna şehadet etmekle ⟦A1: اَللّٰهُ لَٓا اِلٰهَ اِلَّا هُوَ⟧ [Meali: "Allah Teâlâ ki, Ondan başka hiçbir ilâh yoktur." Bakara Sûresi, 2:255.] hakikatini ilân ediyor.
+
+@@ 334
+Ve keza semavat sahifesini güneş ve yıldızlarla yazan kudretle, bal arısıyla karıncanın sahifelerini hüceyrat ve zerrat ile yazan kudret bir olduğundan ⟦A1: اَللّٰهُ لَٓا اِلٰهَ اِلَّا هُوَ⟧ [Meali: "Allah Teâlâ ki, Ondan başka hiçbir ilâh yoktur." Bakara Sûresi, 2:255.] ile (mes'elenin ilânıyla) Hâlıkın bir olduğuna delalet ve şehadet eder.
+
+@@ 335
+Ve keza meselâ bulut ile arz gibi camid ve mütehalif şeylerde tecavüb ve muavenet, yani birbirinin hacetine cevab vermek ve seyyarat gibi şemsten pek uzak olan yıldızların şemse veya birbirine tesanüd etmeleri, bütün eşyanın bir Müdebbirin idaresinde bulunduğuna şehadet ederek ⟦A1: اَللّٰهُ لَٓا اِلٰهَ اِلَّا هُوَ⟧ [Meali: "Allah Teâlâ ki, Ondan başka hiçbir ilâh yoktur." Bakara Sûresi, 2:255.] ile ilân eder.
+
+@@ 336
+Ve keza semavatın yıldızlar gibi âsâr-ı muntazamadaki müşabehet ve arzın birbirine benzeyen çiçeklerinde, hayvanatındaki münasebet, Hâlıkın bir olduğuna delaletle şehadetini ⟦A1: اَللّٰهُ لَٓا اِلٰهَ اِلَّا هُوَ⟧ [Meali: "Allah Teâlâ ki, Ondan başka hiçbir ilâh yoktur." Bakara Sûresi, 2:255.] ile ilân eder.
+
+@@ 337
+Ve keza her bir zîhayat, çok isim ve sıfatların tecellisine mazhardır. Meselâ, bir zîhayat vücuda geldiğinde Bari' isminin cilvesine, teşekkülünde Musavvir sıfatının cilvesine, gıdalandığı zaman Rezzak isminin cilvesine; hastalıktan şifa bulduğunda, Şâfî isminin tecellisine ve hâkeza tesirde mütesanid, âsârda mütehalif, çok sıfat ve isimlere mazhardır. Bu sıfatların ve isimlerin hedefleri bir olduğundan, elbette müsemmaları da bir olur. İşte her bir zîhayat, şu mazhariyetle Hâlık'ın bir olduğuna dair olan şehadetini ⟦A1: اَللّٰهُ لَٓا اِلٰهَ اِلَّا هُوَ⟧ [Meali: "Allah Teâlâ ki, Ondan başka hiçbir ilâh yoktur." Bakara Sûresi, 2:255.] ile ilân eder.
+
+@@ 338
+Ve keza manzume-i şemsiye ile bal arısının gözleri arasındaki irtibat ve keyfiyetçe birbiriyle münasebetleri, ikisinin bir Nakkaş'ın nakşı olduğuna olan delaletlerini ⟦A1: اَللّٰهُ لَٓا اِلٰهَ اِلَّا هُوَ⟧ [Meali: "Allah Teâlâ ki, Ondan başka hiçbir ilâh yoktur." Bakara Sûresi, 2:255.] ile i'lam ediyorlar.
+
+@@ 339
+Ve keza zerrat arasındaki cazibenin, güneş ve yıldızlar arasında bulunan cazibeye kardeş olması, her iki kısmın da bir kalem-i vâhidin yazısı olduğunu ⟦A1: اَللّٰهُ لَٓا اِلٰهَ اِلَّا هُوَ⟧ [Meali: "Allah Teâlâ ki, Ondan başka hiçbir ilâh yoktur." Bakara Sûresi, 2:255.] ile izhar ediyorlar.
+
+@@ 340
+Ve keza terkib ve mürekkebatta görünen intizam, o mürekkebattaki her zerrenin, lâyık mevziine konulmasıyla hasıl olmuştur. Binaenaleyh o zerreleri, aralarındaki münasebetler bozulmamak şartıyla, lâyık mevkilerine koyabilmek, ancak bütün o mürekkebatı yaratabilecek bir kudret sahibine hastır. İşte zerrattaki intizam ve şu vaziyetin lisanıyla Allahüekber diyerek ⟦A1: اَللّٰهُ لَٓا اِلٰهَ اِلَّا هُوَ⟧ [Meali: "Allah Teâlâ ki, Ondan başka hiçbir ilâh yoktur." Bakara Sûresi, 2:255.] yu okur.
+
+@@ 341
+Ve keza bir neviden bir ferdin, bütün efraddan imtiyazını temin edecek teşahhus ve taayyününün kalem-i kudretle yazılması, bütün nev'-i beşerin, meselâ efradının nazar-ı kudrette meşhud ve melhuz olduğunu istilzam eder. Çünki bir ferd, alâmet-i farikası cihetiyle bütün efrada muhalif olacaktır. Eğer bütün efrad hazır bulunmazsa, taayyünlerinde, alâmatlarında muhalefetin bulunmaması ihtimali vardır. Bu ihtimal ise bâtıldır. Öyle ise, bir ferdin Hâlıkı bir nev'in Hâlıkı olacaktır.
+
+@@ 342
+Ve keza bir nev'e Hâlık olabilmek, cinse de Hâlık olabilmeye mütevakkıftır. En nihayet iş ⟦A1: اَللّٰهُ لَٓا اِلٰهَ اِلَّا هُوَ⟧ [Meali: "Allah Teâlâ ki, Ondan başka hiçbir ilâh yoktur." Bakara Sûresi, 2:255.] da nihayet bulur.
+
+@@ 343
+Ve keza hilkat ve yaratılışın Vâcib-ül Vücud'a isnad edilmesini, nazarları çok kısa olanlar, baîd, garib, külfetli olduğunu tevehhüm etmekle inkârına zehab ediyorlar. Halbuki esbaba isnad edilir ise onların tevehhüm ettikleri bu'd, garabet, külfet kat kat muzaaf olarak hakikate inkılab eder. Çünki vâcibe daha kolay olur. Meselâ, bir adamdan birkaç şeyin sudûru, birkaç adamdan bir şeyin sudûrundan daha ehvendir. Meselâ bal arısının hilkati, kudret-i İlahiyeye isnad edilmezse nihayetsiz müşkilât olur.
+
+@@ 344
+Maahâza, vâhidin kesrete yaptığı vaziyet ve maslahatı, kesret çok meşakkatlerden sonra yapabilir. Meselâ, bir kumandanın pek çok neferlere verdiği intizam vaziyeti, o neferlere verilse sühuletle yapamazlar. Demek Hâlık-ı Vâhid'e yapılan isnadda, zahiren bu'd ve garabet varsa da esbab ve kesrete edilen isnadda, muzaaf olarak müteselsil muhaller vardır. Şöyle ki:
+
+@@ 345
+Her bir zerrede, Vâcib-ül Vücud'un sıfatlarını farzetmek lâzım geliyor. Çünki nakıştaki kemal, san'attaki hüsün o sıfatları ister. Hem şirketi kabul etmeyen vücub hakkında, gayr-ı mütenahî şeriklerin farzı lâzımdır. Hem her bir zerrenin, bütün zerrelere hem hâkim-i mutlak, hem mahkûm-u mutlak olması lâzım geliyor. Çünki nizam ve intizam öyle ister. Hem her bir zerrede, ihatalı bir şuur, tam bir ilim lâzımdır. Çünki zerreler arasında tesanüd ve müvazene vardır. Bu tesanüd ve müvazene ise ilim ile olur.
+
+@@ 346
+İşte, eşyayı esbaba isnad etmekte bu kadar muhaller vardır. Amma sahib-i hakikî olan Vâcib-ül Vücud'a isnad edildiği vakit, o zerreler şöyle bir vaziyete girerler ki, şemsin cilvelerine, timsallerine, lem'alarına mazhar olan su katreleri gibi; kudret-i ezeliyenin nuranî tecellisine, cilvelerine, lem'alarına o zerreler de mazhar olup, sahib-i kudretin izniyle, gayr-ı mütenahî olan ilim ve iradesiyle, o zerrelerde teşekkülât ve terkibat yapılır. Binaenaleyh kudret-i ezeliyenin bir lem'ası kudretin hâsiyetine mâlik olduğundan, esbabın binler lem'asından ve esbabın sultanından daha tesirlidir. Çünki bunda tecezzi ve inkısam vardır, kudret-i ezeliyede ise yoktur.
+
+@@ 347
+Ve keza külfet ve uğraşmak da yoktur. Çünki kudret Sâni'in zâtına zâtîdir, arazî değildir. Acz, kudretine tahallül edemez. Kudretin bir lem'asına zerreler, şemsler mütesavidir. Büyük, küçükten ağır ve zahmetli değildir. Ve keza hayat, vücud, nur gibi şeylerin zahir ve bâtınları şeffaf olduğundan, icadları zamanında, vesait-i esbab altında kudretin tasarrufu görünür. Evet hayatın vaziyetlerine ve derecelerine dikkat edilirse, kudretin tasarrufu görünür.
+
+@@ 348
+Meselâ: Bir salkım üzümün yapılması için ince, camid bir dal ve bir cam parçasında şemsin timsalini tersim için küçük bir delikten ziyanın geçmesi ve bir evi tenvir için bir kibrit tavassut ediyor. Ve bu gibi basit esbab altında yapılan o azîm ve garib işlerde kudretin tasarrufu gündüz gibi görünmesi aşikârdır.
+
+@@ 349
+Ve keza eşyanın esbaba isnadındaki istib'addan ve istiğrabdan hasıl olan inkârdan neş'et eden dalaletlerden hasıl olan ızdırabat, bütün akılları, ruhları Vâcib-ül Vücud'a firar ve iltica etmeye mecbur eder. Çünki ancak Onun kudretiyle, iradesiyle her müşkil hallolur ve kapalı kapılar açılır. Ve Onun zikriyle kalbler mutmain olurlar. Binaenaleyh necat ve halas ancak Allah'a iltica ile olur.
+
+@@ 350
+⟦A1: فَفِرّوُٓا اِلَى اللّٰهِ ٭ اَلَا بِذِكْرِ اللّٰهِ تَطْمَئِنُّ الْقُلُوبُ⟧
+
+@@ 351
+İşte kâinat şu hakikatın lisanıyla ⟦A1: اَللّٰهُ لَٓا اِلٰهَ اِلَّا هُوَ⟧ [Meali: "Allah Teâlâ ki, Ondan başka hiçbir ilâh yoktur." Bakara Sûresi, 2:255.] yu söylüyor.
+
+@@ 352
+Ve keza esbab-ı zahiriye pek basit, mahdud, fakir, camid, şuursuz, iradesiz ve kanunlar kısmı da itibarî, mevhum şeylerdir. Müsebbebatta bulunan hârika nakışlar, zînetler, garib ve acib san'atların o gibi kıymetsiz esbab ile kat'iyyen münasebetleri yoktur. Binaenaleyh meselâ bedenin hüceyratındaki nizamlı, intizamlı teşekkülâtı, ekmek yemesine; ve kuvve-i hâfızada yazılan gayr-ı mahdud muntazam nakışları, kulaktaki ve baştaki telâfife; ve konuşmakta, tefekkürde, harflerin teşekkülâtına ve suver-i zihniyenin husulüne, lisan ve zihnin hareketleri gibi esbaba isnadları ahmakçasına bir hükümdür. Ancak o gibi müsebbebat, gayr-ı mütenahî bir kudret ile bir ilim ve bir iradeyi iktiza ediyorlar. Bu hakikate binaen sabittir ki, kevn ü vücudda müessir-i hakikî, ancak kudreti gayr-ı mütenahî bir Hâlık-ı Kadîr'dir. Esbab ise bahanelerdir, vesait de perdelerdir.
+
+@@ 353
+Havas ve hâsiyetler dahi kudretin tecelliyatına ve lem'alarına isim ve ünvanlardır.
+
+@@ 354
+Hem kanunlar ve nevamis denilen şeyler, ancak ilim ile irade ve emrin enva'a olan tecellilerinin isimleridir. Evet kanun emirdendir, namus iradedendir. İşte kâinat müsebbebatın lisanıyla ⟦A1: اَللّٰهُ لَٓا اِلٰهَ اِلَّا هُوَ⟧ [Meali: "Allah Teâlâ ki, Ondan başka hiçbir ilâh yoktur." Bakara Sûresi, 2:255.] ile Hâlık-ı Hakikî'yi ilân ediyor.
+
+@@ 355
+Ve keza kâinat sahifesinde pek büyük bir itina ve ihtimam ile hârika bir tarzda yazılan nakışlar, münferiden ve müçtemian, gayr-ı mütenahî bir kudreti iktiza ettiklerinden, kâinat da bir Vâcib-ül Vücud, bir Hâlık-ı Kadîr'in vücuduna bizzarure delalet eder ki, o Hâlık'ın tesir-i kudretine nihayet olmadığından, şeriklerden bilbedahe müstağnidir, şerike ihtiyacı yoktur.
+
+@@ 356
+Maahâza, şerik hadd-i zâtında mümteni'dir. Bir ferdinin vücudu mümkün değildir. Çünki kudret-i kâmilenin tesiri gayr-ı mütenahîdir. Şerik olduğu takdirde, kudretin tesiri mahdud olur. Mütenahî olmadığı halde mütenahî olur, inkıtaa uğrar. Bu ise, birkaç cihetten muhaldir. Öyle ise istiklal ve infirad, uluhiyet için zâtî hâssalardır.
+
+@@ 357
+Maahâza şerike bir mahal, bir makam, bir imkân-ı zâtî yoktur. Ve şerikin vücudu hakkında ne bir delil ve ne de bir delilden neş'et eden bir ihtimal ve ne de bir emare ve kâinatın hiçbir cihetinde şerike bir mevzi yoktur. Bilakis hangi şeye, hangi cihete bakılırsa tevhid sikkesi görünür. Demek müessir-i hakikî ancak ve ancak Allah'tır.
+
+@@ 358
+Evet insan kâinatın en eşrefi ve esbab içinde ihtiyarı en geniş olduğu halde, ef'al-i ihtiyarîsi içinde yemek ve içmek gibi en âdi bir fiilinde, yüz cüz'ünden ancak bir cüz'ü insana ait olabilir. Esbabın sultanı olan insan, böyle eli bağlı, tesirsiz olursa öteki esbab-ı camide ne halt edebilir?
+
+@@ 359
+İşte kâinat şu hakikatten tebarüz eden vücud ve vahdet lisanıyla ⟦A1: اَللّٰهُ لَٓا اِلٰهَ اِلَّا هُوَ⟧ [Meali: "Allah Teâlâ ki, Ondan başka hiçbir ilâh yoktur." Bakara Sûresi, 2:255.] yu tilavet eder.
+
+@@ 360
+Ve keza kâinatın bütün ecza ve zerratına tecelli eden esma-i İlahiye arasındaki tesanüd, yani birbirine dayanarak tecelli ettikleri ⟦P60⟧ bir temazüç, yani elvan-ı seb'a gibi birbiriyle memzuc olarak eşyayı cilvelendirdikleri eserleri bir olduğu gibi, müsemmalarının da vâhid, ehad olduğuna şehadet eder. Ve bu şehadet lisanıyla, kâinat ⟦A1: اَللّٰهُ لَٓا اِلٰهَ اِلَّا هُوَ⟧ [Meali: "Allah Teâlâ ki, Ondan başka hiçbir ilâh yoktur." Bakara Sûresi, 2:255.] diyerek ilân ediyor.
+
+@@ 361
+Ve keza kâinatın -küllî ve cüz'î- ihtiva ettiği bütün eczasını istila eden bir hikmet-i âmme görünür. Ve bu hikmet-i âmme, kasd, şuur, irade, ihtiyar sıfatlarını tazammun ediyor. Bu sıfatlar, bir Hakîm-i Mutlak'ın vücub-u vücuduna delalet eder. Çünki kâinat mef'ul ve münfaildir. Mef'ul fâilsiz olamadığı gibi, mef'ulün camid bir cüz'ü de fâil olamaz.
+
+@@ 362
+Ve keza kâinat sahifesinde bir inayet-i tâmme parlıyor. Bu inayet, tazammun ettiği hikmet, lütuf, tahsin sıfatlarıyla bir Hâlık-ı Kerim'in vücub-u vücuduna delalet eder. Çünki in'am ve ihsan, mün'im ve muhsinsiz olamaz.
+
+@@ 363
+Ve keza kâinatı müştemilâtıyla beraber içine alan pek geniş bir merhamet görünüyor. Bu merhamet, rahmet, hikmet, inayet, in'am gibi çok sıfatları tazammun ediyor. Bu sıfatlar, bir Rahman-ı Rahîm'in vücub-u vücuduna şehadet eder. Çünki sıfat mevsufsuz olamaz.
+
+@@ 364
+Ve keza zevilhayat ve canlı mahlukata tevzi edilen bir rızk-ı âmm vardır. Ve bu rızk sıfatı, geçen sıfatları istilzam etmekle bir Rezzak-ı Rahîm'in vücuduna delalet eder. Çünki fiil fâilsiz olamaz.
+
+@@ 365
+Ve keza bütün kâinatta intişar eden bir hayat vardır. Bu hayat sıfatı dahi, geçen sıfatları iktiza etmekle bir Hayy-u Kayyum, bir Muhyî ve Mümit Hâlık'ın vücub-u vücuduna delalet eder. Arkadaş! Elvan-ı seb'a gibi memzuc olan şu beş hakikat, kâinata bir Rab, Kadîr, Alîm, Hakîm, Kadîm, Rahîm, Rahman, Rezzak, Hayy-u Kayyum zarurî olduğuna bilbedahe delalet ve şehadet eder. Ve kâinat bu şehadetlerini ⟦A1: اَللّٰهُ لَٓا اِلٰهَ اِلَّا هُوَ⟧ [Meali: "Allah Teâlâ ki, Ondan başka hiçbir ilâh yoktur." Bakara Sûresi, 2:255.] ile ilân eder.
+
+@@ 366
+Ve keza kâinat yüzünde hüsn-ü zâtîyi gösteren bir hüsn-ü arazî ve bir cemal-i mücerredi gösteren bir cemal-i hazîn ve mahbub-u hakikîye işaret eden bir aşk-ı sadık ve bütün esrarı cezbeden bir hakikat-ı cazibeye işaret eden bir cezbe ve bir incizab vardır.
+
+@@ 367
+Bu hakikatler, kâinata bir Rabb-i Vâcib-ül Vücud lâzım ve zarurî olduğuna şehadet ettiklerini, kâinat ⟦A1: اَللّٰهُ لَٓا اِلٰهَ اِلَّا هُوَ⟧ [Meali: "Allah Teâlâ ki, Ondan başka hiçbir ilâh yoktur." Bakara Sûresi, 2:255.] ile talim ve i'lam ediyor.
+
+@@ 368
+Ve keza bütün enva'ın cüz'iyatında bir tasarruf var. Bu tasarruf, faideli iş ve maslahatlar içindir. Ve nebatat ve hayvanatta bir tebeddül ve tahavvül var. Bu da pek çok menfaatler içindir. Küre-i arzda gece ve gündüz cihetiyle bir tağyir var. Bu dahi büyük büyük gayeler içindir. Kâinatta hükümferma olan nizam ve intizamla beraber, faaliyet hususunda elvan-ı seb'a gibi tebarüz eden şu hakikatler, bilbedahe bir mutasarrıf-ı hakîm, kadîr, fâil-i muhtar gibi bütün evsaf-ı kemaliye ile muttasıf bir Hâlık'ın vücub-u vücuduna yaptıkları delaleti, kâinat ⟦A1: اَللّٰهُ لَٓا اِلٰهَ اِلَّا هُوَ⟧ [Meali: "Allah Teâlâ ki, Ondan başka hiçbir ilâh yoktur." Bakara Sûresi, 2:255.] ile tebliğ ediyor.
+
+@@ 369
+Ve keza kâinatın ihtiva ettiği bütün enva' ve ecza ve zerratı istila eden hudûs, bir muhdis ve bir mûcidi iktiza eder.
+
+@@ 370
+Ve keza kâinat bütün eczasıyla beraber gayr-ı mütenahî eşkâl ve vaziyetlere kabiliyeti, ihtimali, imkânı varken bu şekl-i hazıra girmesi, elbette bir Hâlık-ı Vâcib-ül Vücud'un ihtiyar, irade ve tercihiyle olmuştur.
+
+@@ 371
+Ve keza büyük bir fakr u ihtiyaçta bulunan kâinatın enva' ve eczasına lâzım olan işlerini, hacetlerini evkat-ı münasibde ⟦A1: مِنْ حَيْثُ لَا يَحْتَسِبُ⟧ [Meali: "Umulmadık yerlerden." Talâk Sûresi, 65:3.] îfa ve is'af etmek, bir Rezzak-ı Kerim'in vücub-u vücuduna delalet eder.
+
+@@ 372
+Ve keza kâinat, umumî ve hususî, maddî ve manevî pek büyük ihtiyaçlar içindedir. Gerek vücuduna ve gerek bekasına lâzım şeyleri, işleri görmekten âcizdir. Bu gibi matlublarının şuuru olmaksızın yerine getirilmesi, elbette Rahman-ı Rahîm ve Vâcib-ül Vücud bir Sâni'-i Hakîm tarafındandır.
+
+## Sonraki bağlam (çevrilmeyecek)
+Ve keza kevn ü vücudda, imkân, kesret, infial mertebeleri vardır. İmkân mertebesi, vücub mertebesine bakar ve onu istilzam eder. Kesret mertebesi, vahdet mertebesine nâzırdır, onu iktiza eder. İnfial mertebesi, fâiliyet mertebesine mütevakkıftır. Bu mertebeler arasındaki ⟦P62⟧ istilzam, bizzarure vâ
+Ve keza bakıyoruz ki, kâinatta herhangi bir şey, hadd-i kemale vâsıl olmayınca hareket etmekten durmuyor. Kemaline vâsıl olduğu zaman hareketi terk edip sükûnda oturur. Bundan anlaşılıyor ki, vücud kemali ister, kemal de sübutu iktiza eder. Öyle ise, vücudun vücudu kemal iledir. Kemalin kemali de de

@@ -1,0 +1,463 @@
+# PARÇA isarat_015 — İşârâtü'l-İ'caz (sayfa 200–212)
+
+## Terimler (bu parçada geçenler; bağlayıcı)
+cenab i hak → 至高なるアッラー  ※Cenab-ı Hak(k)
+kerim → 寛大なる御方  ※Kur'an-ı Kerim'de 尊き
+musemma → 御名の主  ※isim için 名指されるもの
+lafza i celal → 「アッラー」という威厳ある御名
+sifat → 属性  ※Allah için 御属性
+tecelli → 顕現
+tecelliyat → 諸々の顕現
+celal → 威厳（ジャラール）  ※cemal ile karşıt kullanımda
+uluhiyet → 神性（ウルーヒーヤ）
+azamet → 偉大さ
+ilm i ilahi → アッラーの御知識
+hikmet → 叡智  ※felsefe/tabiî ilim manasında 哲学・学問; "hikmet-i beşeriye" 人間の哲学
+inayet → 恩顧
+ihsan → 恵与  ※tasavvuf bağlamında 善美（イフサーン）
+sefkat → 慈愛
+levh i mahfuz → 護られた書板
+kitab i mubin → 明白なる書
+kuran i kerim → 尊きクルアーン
+i caz → 奇跡性（イウジャーズ）  ※i'caz 模倣を許さぬ奇跡性; îcaz (kısalık) ise 簡潔さ
+mucize → 奇跡  ※mu'cizat 諸奇跡
+ayet i kerime → 尊き御言葉（アーヤ）
+ayet → 御言葉（アーヤ）  ※Kur'an âyeti; kevnî delil manasında 徴; sayı verirken 節
+sure → 章  ※sure adı §7
+vahy → 啓示（ワフイ）
+ilham → 霊感（イルハーム）
+tefsir → 解釈（タフスィール）  ※eser için 注釈書
+nubuvvet → 預言者性
+sunnet → スンナ
+ehl i sunnet → スンナの民  ※Ehl-i Sünnet ve Cemaat: スンナと共同体の民
+mezheb → 法学派
+takva → 敬畏（タクワー）
+tovbe → 悔悟（タウバ）
+tesbih → 讃美（タスビーフ）  ※alet ise 数珠
+takdis → 聖化・聖なりと称えること
+zikir → 唱念（ズィクル）  ※"söz etme" manasında 言及
+fikir → 思索・考え
+ibadet → 崇拝行為（イバーダ）
+iman → 信仰（イーマーン）  ※parantez yalnız ilk geçişte
+hakikat → 真理  ※bir şeyin iç yüzü manasında 真実相・実相
+hakaik → 諸真理
+melaike → 天使
+azrail → アズラーイール
+cin → ジン
+seytan → シャイターン
+iblis → イブリース
+mevcudat → 存在物
+kainat → 万有  ※bağlama göre 宇宙
+alem → 世界
+nizam → 秩序
+esbab → 諸原因  ※sebeb 原因
+tabiat → 自然
+nefis → ナフス（自我）  ※bölümde ilk geçişten sonra ナフス; "nefsinde/nefs-i emirde" gibi deyimlere dikkat
+enaniyet → 我執
+kalb → 心  ※organ ise 心臓
+ruh → 魂  ※霊魂; "Ruh-ul Kudüs" 聖なる霊
+akil → 理性
+vicdan → 良心
+sirr i → 秘義  ※latife olarak sır: 秘奥（スィッル）
+letaif → 精妙なる諸機能（ラターイフ）  ※latife 精妙な機能; "latife" şaka manasında 戯言
+istidad → 素質
+fitrat → 天性（フィトラ）  ※yaratılış manasında 創造
+kuvve i gazabiye → 怒りの力
+kuvve i seheviye → 欲望の力
+acz → 無力  ※âciz 無力なる
+gunah → 罪
+nev i beser → 人類
+nev i insan → 人類
+halife i arz → 代理者（ハリーファ）  ※siyasî: カリフ
+kesf → 霊的開示（カシュフ）  ※fennî keşif: 発見
+avam → 一般の人々
+havas → 選ばれた人々
+nur talebe → ヌールの学徒
+said nursi → サイード・ヌルスィー
+said → サイード
+sozler → 『言葉集』  ※tek söz: 第〜の言葉
+soz → 言葉  ※Yirminci Söz: 第二十の言葉
+mektub → 書簡  ※Yirminci Mektub: 第二十の書簡; sıradan mektup: 手紙
+sua → 光線  ※Yedinci Şua: 第七の光線
+suleyman → スレイマン  ※peygamber/Kanuni: スライマーン／スレイマン1世
+abdulmecid → アブドゥルメジド
+hakki → ハック
+adem → アーダム  ※aleyhisselâm; "adem" (yokluk) ise 無
+ibrahim → イブラーヒーム  ※Türk şahıs: イブラヒム
+yusuf → ユースフ  ※Türk şahıs: ユスフ
+yakub → ヤアクーブ
+musa → ムーサー
+davud → ダーウード
+isa → イーサー
+belkis → ビルキース
+nurs → ヌルス
+misir → エジプト
+kure i arz → 地球
+semavat → 諸天
+hayvanat → 動物
+hakim → 英明なる御方（ハキーム）  ※Hakîm (hikmet sahibi); Hâkim (hükmeden) ise 統治者・裁定者; mahkeme hâkimi 裁判官; felsefeci "hakîm/hükema" 哲人
+alim → 全知なる御方  ※Alîm; âlim/ülema (şahıs): 学者
+kadir → 全能なる御方  ※Kadîr; Leyle-i Kadir ayrıdır
+hilkat → 創造
+icad → 存在を与えること
+hak → 真理・権利・正当  ※bağlama göre; ihkak-ı hak 権利の実現
+adem i → 〜の無・〜しないこと  ※adem-i kabul 受け入れないこと, kabul-ü adem 無を肯定すること
+vucud → 存在  ※beden manasında 身体
+mazhar → 顕れの場
+timsal → 写し像  ※güneşin
+kabiliyet → 受容力
+ifrit → イフリート
+mucahede → 奮闘（ムジャーハダ）
+ismet → 無謬性（イスマ）
+himmet → 霊的な助力（ヒンマ）  ※Gavs'ın himmeti
+masiva → アッラー以外のもの（マースィワー）
+hisset → 吝嗇
+malik → 所有し給う御方（マーリク）  ※ism-i İlahî
+fazilet → 徳
+insa → 築き上げること（インシャー）
+sadik → サードゥク  ※şahıs
+hassa → 特質  ※hayatın hâssaları
+tathir → 浄化
+mertebe → 位階  ※Lem'a-i Arabiye
+camiiyet → 包括性
+hilafet i kubra → 最大の代理者たる地位（ヒラーファ）
+maslahat → 福利
+talim i esma → 諸々の名の教示
+muaraza → 対抗
+mevcud → 存在し給う御方（マウジュード）  ※isim
+kelime → 句（第一の句…第十一の句）  ※Yirminci Mektub'un onbir kelimesi
+sahsiyet → 人格
+tefeul → 吉兆を求めること（タファーウル）
+
+## Önceki bağlam (çevrilmeyecek)
+اِنّ۪ى [Meali: Şüphesiz ki ben.]
+: Melaikenin اَتَجْعَلُ [Meali: Yapacak mısın?] ile yaptıkları istifhamdan anlaşılan tereddüdlerini reddetmekle, mes'elenin azamet ve ehemmiyetine işarettir.
+اِنّ۪ى [Meali: Şüphesiz ki ben.]
+
+## BİRİMLER
+
+@@ 1606
+: Burada ⟦A1: ى⟧ mütekellim-i vahde ile ⟦A2: وَ اِذْ قُلْنَا⟧ [Meali: Şöyle dedik.] da, mütekellim-i maalgayr zamirinin zikirlerinden şöyle bir işaret çıkıyor ki: Cenab-ı Hakk'ın halk ve icad fiilinde vasıtanın bulunmadığına, kelâm ve hitabında vasıtaların bulunduğuna işarettir. Bu nükteye delalet eden başka âyetler de vardır. Ezcümle:
+
+@@ 1607
+⟦A1: اِنَّٓا اَنْزَلْنَٓا اِلَيْكَ الْكِتَابَ بِالْحَقِّ لِتَحْكُمَ بَيْنَ النَّاسِ بِمَٓا اَرٰيكَ اللّٰهُ⟧ [Meali: "Muhakkak ki Biz, Allahın sana gösterdiği şekilde insanlar arasında hükmedesin diye Kurânı sana hak ile indirdik." Nisâ Sûresi, 4:105.] âyet-i kerimesinde azamete delalet eden ⟦A2: نَا⟧ zamir-i cem'i, vahiyde vasıtanın bulunduğuna işaret olduğu gibi;
+
+@@ 1608
+⟦A1: بِمَٓا اَرٰيكَ اللّٰهُ⟧ [Meali: "Allahın sana gösterdiği şeyler." Nisâ Sûresi, 4:105.] de müfred hükmünde olan Lafza-i Celal, manaları ilham etmekte vasıtanın bulunmadığına işarettir.
+
+@@ 1609
+⟦A1: جَاعِلٌ⟧ [Meali: Kılan, bir işi yapan.] kelimesinin, ⟦A2: خَالِقٌ⟧ [Meali: Yaratıcı.] kelimesine tercihen zikri: Melaikenin ⟦P201⟧ medar-ı şübhe ve mûcib-i istifsarları, halk ve icad fiili değildir. Zira vücud hayr-ı mahzdır, halk Allah'ın fiilidir, Allah'ın fiili lâyüs'eldir. Ancak melaikeyi şübheye davet eden ve istifsarlarına mûcib olan ca'ldir. Yani Cenab-ı Hakk'ın beşeri Arz'ın tamirine tahsis etmesidir.
+
+@@ 1610
+⟦A1: فِى الْاَرْضِ⟧ [Meali: Yeryüzünde.] daki ⟦A2: فِى⟧ nin ⟦A3: عَلٰى⟧ [Meali: …üzerine .] ya tercihi: Beşerin yer üstünde olduğu, ⟦A4: عَلٰى⟧ [Meali: …üzerine .] kelimesinin manasına muvafık ve münasib iken tercihan ⟦A5: فِى⟧ nin zikredilmesi; beşerin bir ruh gibi Arz'ın cesedine nefh ve nüfuz ettiğine ve beşerin ölüp inkıraz etmesiyle Arz'ın yıkılmasına işarettir.
+
+@@ 1611
+⟦A1: خَل۪يفَة⟧ [Meali: Halife.]
+
+@@ 1612
+: Bu tabir, Arz'ın insanların hayatına elverişli şeraiti haiz olmazdan evvel Arz'da idrakli bir mahlukun bulunmuş olduğuna ve o mahlukun hayatına o zamandaki Arz'ın evvelki vaziyetleri muvafık ve müsaid bulunduğuna işarettir.
+
+@@ 1613
+⟦A1: خَل۪يفَة⟧ [Meali: Halife.] tabirinin bu manaya delaleti, mukteza-yı hikmettir. Amma meşhur olan manaya nazaran, o idrakli mahluk, cinlerden bir nev' imiş; yaptıkları fesaddan dolayı insanlar ile mübadele edilmişlerdir.
+
+== 1614 (sonra çevrilecek, ATLA) قَالُٓوا اَتَجْعَلُ ف۪يهَا مَنْ يُفْسِدُ ف۪يهَا وَ يَسْفِكُ الدِّمَٓاءَ …
+
+@@ 1615
+: Bu cümle müste'nifedir. Bu istînaftan anlaşılıyor ki; Cenab-ı Hakk'ın melaike ile olan hitabı, sâmii şöyle bir suale mecbur etmiştir ki: "Acaba melaikeler komşuluklarına gelecek insanları nasıl karşılayacaklardır? Hem onlar ile beraber olmaya ve komşu olmaya rızaları var mıdır? Hem fikirleri nedir?" Kur'an-ı Kerim ⟦A1: قَالُٓوا اَتَجْعَلُ⟧ [Meali: Yapacak mısın? dediler.] cümlesiyle o suali cevablandırmıştır.
+
+@@ 1616
+S- ⟦A1: قَالُٓوا اَتَجْعَلُ⟧ [Meali: Yapacak mısın? dediler.] ilââhir... cümlesi ⟦A2: اِذْ قَالَ⟧ [Meali: Şöyle dedi.] cümlesine ceza olduğuna nazaran, aralarında lüzum lâzımdır. Halbuki lüzum görünmüyor?
+
+@@ 1617
+C- Melaike Arz'ın müekkelleri bulundukları cihetle, Arz onların idaresinde olur. Bu itibarla insanların Arz'a halife kılınması hakkında melaikenin fikirlerini izhar etmek lüzumu vardır.
+
+@@ 1618
+⟦A1: قَالَ⟧ – ⟦A2: قَالُٓوا⟧ tabirleri, mukavele ve muhavere şeklinde müşavere üslûbunu insanlara öğretmek içindir. Yoksa Cenab-ı Hak müşavereden münezzehtir.
+
+@@ 1619
+Melaikenin ⟦A1: اَتَجْعَلُ⟧ [Meali: Yapacak mısın?] ile yaptıkları istifhamdan maksad, ca'le itiraz, ca'li inkâr etmek değildir. Çünki Cenab-ı Hakk'ın fiillerine itiraz etmeye ismetleri mânidir. Ancak ca'lin sebebi mahfî olduğundan, taaccüble sebeb ve hikmetini sormuşlardır. Ca'l tabirinden anlaşılıyor ki; insanın ahvali, vaziyetleri ne tabiatın iktizasıdır ve ne de fıtratın îcabıdır, ancak bir câilin ca'li iledir.
+
+== 1620 (tekrar; ÇEVRİLMEYECEK) S-
+
+== 1621 (tekrar; ÇEVRİLMEYECEK) ف۪يهَا
+
+@@ 1622
+: Mesafe pek kısa olduğu halde, ikinci ⟦A1: ف۪يهَا⟧ nin zikrine ne ihtiyaç vardır?
+
+@@ 1623
+C- Birinci ⟦A1: ف۪يهَا⟧ ile, beşerin bir ruh gibi Arz'a nüfuz etmesiyle Arz'ı ihya etmesine; ikinci ⟦A2: ف۪يهَا⟧ ise, beşerin fesadı dahi Azrail gibi Arz'ın kalbine kadar pençesini sokup Arz'ı imatesine işarettir. Demek beşer, bir taraftan Arz'ın şifası için bir ilâç iken, diğer taraftan ölümünü intac eden bir zehirdir.
+
+== 1624 (tekrar; ÇEVRİLMEYECEK) مَنْ 
+   → مِنْ［ミン、「〜のうちから」］
+
+@@ 1625
+: Beşerden kinayedir. Kinayenin tasrihe sebeb-i tercihi: Melaikenin maksadı, beşerin şahsiyeti olmayıp, ancak kendilerine sakil, ağır gelen bir mahlukun Allah'a isyan etmesine işarettir.
+
+@@ 1626
+⟦A1: يُفْسِدُ⟧ [Meali: Bozgunculuk yapar.]
+
+@@ 1627
+: Fesadın "isyan"a bedel zikri, isyanlarının nizam-ı âlemin fesadına sebeb olacağına işarettir. Devam ile teceddüdü ifade eden muzari sîgasıyla fesadın zikredilmesi, melaikenin asıl istemedikleri ve inkâr ettikleri, ancak isyanlarının devam ve istimrar ile vukua geleceğine ait olduğuna işarettir. Melaike beşerin isyanlarının devam ve istimrarını, ya Cenab-ı Hakk'ın i'lamıyla bilmişlerdir veya Levh-i Mahfuz'a bakıp ondan almışlardır veyahut insanlardaki kuvve-i gazabiye ve şeheviyeden anlamışlardır.
+
+== 1628 (tekrar; ÇEVRİLMEYECEK) ف۪يهَا
+
+@@ 1629
+: Kuvve-i şeheviye ile Arz'da fesad hasıl olur, kuvve-i gazabiyenin tecavüzüyle katl ü kıtale mahal olur. Halbuki Arz, takva üzerine tesis edilmiş bir mescid hükmündedir.
+
+@@ 1630
+⟦A1: و⟧ [Meali: Vakitlerde.]
+
+@@ 1631
+: Fesad ile sefk gibi iki rezileyi birbirine atf ve cem'eder. Çünki fesad, sefk-i dima'ya sebebdir.
+
+@@ 1632
+⟦A1: يَسْفِكُونَ⟧ [Meali: Kan akıtırlar.] nin ⟦A2: يَقْتُلُونَ⟧ [Meali: İnsan öldürürler.] ye tercihan zikrinden anlaşılıyor ki; sefk, zulmen yapılan katildir. Bu ise fesada daha münasibdir. Çünki katlin ifade ettiği mana, katlin mubah kısmına da şamildir. Cihadda veya bir cemaatı kurtarmak için yapılan katiller gibi ki; bu katil, fesada münasib olmaz.
+
+@@ 1633
+⟦A1: الدِّمَٓاءَ⟧ [Meali: Kanlar.]
+
+@@ 1634
+: Sefk kelimesinin delalet ettiği irâka-i demdeki demi te'kiddir.
+
+== 1635 (sonra çevrilecek, ATLA) وَ نَحْنُ نُسَبِّحُ بِحَمْدِكَ وَ نُقَدِّسُ لَكَ …
+
+@@ 1636
+: Beşerin ca'lindeki hikmeti soran melaikeye, sanki şöyle bir itiraz vârid olmuştur: "Beşerin Allah'a yapacağı ibadet ve takdis, onun ca'line sebeb-i kâfi gelmez mi ki, ca'linin hikmetini soruyorsunuz?" İşte "vav-ı haliye" ile zikredilen ⟦A1: وَ نَحْنُ نُسَبِّحُ⟧ [Meali: Biz tesbih ediyoruz.] ilââhir cümlesi, güya o itirazı def'etmeye işarettir.
+
+@@ 1637
+⟦A1: نَحْنُ⟧ [Meali: Biz.]
+
+@@ 1638
+: Maasiden masum melaikenin cemaatlerinden kinayedir. Cümlenin cümle-i ismiye şeklinde zikredilmesi; tesbihin melaikeye bir seciye olduğuna ve melaikenin tesbihata mülazım ve müdavim olduklarına işarettir.
+
+@@ 1639
+⟦A1: نُسَبِّحُ بِحَمْدِكَ⟧
+
+@@ 1640
+: Bizler, bütün ibadetlerin sana mahsus olduğunu kâinata ilân ve Cenab-ı Uluhiyetine lâyık olmayan şeylerden münezzeh olduğuna iman ve bütün evsaf-ı azamet ve celal ile muttasıf olduğuna itikad ediyoruz.
+
+@@ 1641
+⟦A1: وَ نُقَدِّسُ لَكَ⟧ [Meali: Her türlü eksiklik ve çirkinlikten uzak tutarak takdis ediyoruz.]
+
+@@ 1642
+: Bu "lâm" ya sıladır, bir manayı ifade etmez veya ta'lil ⟦P204⟧ ve sebebiyet içindir. Birinci ihtimale göre, ⟦A1: نُقَدِّسُكَ⟧ takdirinde olur. Yani "Seni takdis ve tathir ediyoruz" demektir. İkinci ihtimale nazaran, ⟦A2: نُقَدِّسُ لَاجْلِكَ⟧ takdirinde olur. Yani biz nefislerimizi, fiillerimizi günahlardan temizlemekle beraber, kalblerimizi masivandan çeviriyoruz demektir.
+
+@@ 1643
+Bu "vav" ise, iki rezileyi cem' ve birbirine atfeden ⟦A1: يَسْفِكُ⟧ deki "vav"ın aksine ve inadına olarak, biri takdis, diğeri tesbih iki fazileti cem' ve birbirine atfediyor.
+
+@@ 1644
+⟦A1: قَالَ اِنّ۪ٓى اَعْلَمُ مَالَا تَعْلَمُونَ⟧ [Meali: "Allah buyurdu ki: Şüphesiz ki ben sizin bilmediklerinizi bilirim." Bakara Sûresi, 2:30]
+
+@@ 1645
+: Bu cümle, melaikenin istifsarından sonra acaba Cenab-ı Hak istifsarlarına nasıl cevab verdi ve taaccüblerini ne ile izale etti ve beşerin onlara tercihindeki hikmet nedir diye sâmiin kalbine gelen suale icmalî bir cevabdır, tafsili sonra gelecektir.
+
+@@ 1646
+⟦A1: اِنّ۪ٓى اَعْلَمُ⟧ [Meali: Şüphesiz ki ben bilirim.] deki ⟦A2: اِنَّ⟧ [Meali: (*) اِنْ şayet مَسَّتْ hafifçe; نَفْحَةٌ küçük bir esinti, bir üfürük; مِنْ ...dan عَذَابٌ az bir azap; رَبِّكَ Rabbin.] , tahkiki ifade etmekle tereddüd ve şübheyi def'etmek içindir. Bu ise, müsellem olmayan nazarî hükümlerde olur. Halbuki burada Allah'ın halkın bilmediklerini bilmesi müsellem ve bedihî bir hükümdür; hâşâ melaikenin bu hükümde tereddüdleri yoktur. Binaenaleyh burada bu ⟦A3: اِنَّ⟧ [Meali: (*) اِنْ şayet مَسَّتْ hafifçe; نَفْحَةٌ küçük bir esinti, bir üfürük; مِنْ ...dan عَذَابٌ az bir azap; رَبِّكَ Rabbin.] , Kur'an-ı Kerim'in îcaz için ihtisaren icmal ettiği birkaç cümleye işarettir:
+
+@@ 1647
+1- Beşerdeki maslahatlar ve beşerin hayr-ı kesîre nisbeten mefsedetleri, şerr-i kalildir. Şerr-i kalil için hayr-ı kesîri terketmek, hikmete muhaliftir.
+
+@@ 1648
+2- Beşerin hilafete olan sırr-ı liyakatı, melaikece meçhul, Hâlıkça malûmdur.
+
+@@ 1649
+3- Beşerin onlara tercih hakkını veren hikmet, melaikece meçhuldür.
+
+@@ 1650
+4- ⟦A1: اِنَّ⟧ [Meali: (*) اِنْ şayet مَسَّتْ hafifçe; نَفْحَةٌ küçük bir esinti, bir üfürük; مِنْ ...dan عَذَابٌ az bir azap; رَبِّكَ Rabbin.] nin ifade ettiği tahkik, bazan sarih hükme değil, cümlenin bir kaydından istifade edilen zımnî bir hükme raci' olur. Burada ⟦A2: اِنَّ⟧ [Meali: (*) اِنْ şayet مَسَّتْ hafifçe; نَفْحَةٌ küçük bir esinti, bir üfürük; مِنْ ...dan عَذَابٌ az bir azap; رَبِّكَ Rabbin.] nin tahkiki, ⟦A3: لَا تَعْلَمُونَ⟧ kaydından istifade edilen hükm-ü zımnîye raci'dir.
+
+@@ 1651
+Yani "Sizler muhakkak bilmiyorsunuz ve keza Allah'ın ilmi lâzım, beşerin vücudu melzumdur." Bu cümlede ilm-i İlahînin vücuduna delalet eden ⟦A1: اَعْلَمُ⟧ [Meali: Ben bilirim.] den, beşerin vücuda geleceği tebarüz eder. Çünki ⟦A2: اَعْلَمُ⟧ [Meali: Ben bilirim.] nün delaletine göre, ilm-i İlahî taalluk ve tahakkuk etmiştir. Öyle ise beşerin vücudu herhalde olacaktır.
+
+@@ 1652
+Melaikeye verilen o icmalî cevabın tahkiki hakkında ⟦A1: اِنَّ اللّٰهَ عَل۪يمٌ حَك۪يمٌ⟧ [Meali: "Şüphesiz ki Allah her şeyi hakkıyla bilir ve her şeyi hikmetle yaratır." Tevbe Sûresi, 9:28] âyetinden şöyle bir izahat alınabilir ki: Cenab-ı Hakk'ın ef'ali hikmetlerden, maslahatlardan hâlî değildir. Öyle ise mevcudat, halkın malûmatında münhasır değildir. Öyle ise melaikenin adem-i ilimleri, beşerin adem-i vücuduna delil olamaz. Ve keza Cenab-ı Hak hayr-ı mahz olarak melaikeyi yaratmıştır, şerr-i mahz olarak da şeytanı yaratmıştır, hayır ve şerden mahrum olarak behaim ve hayvanatı halketmiştir. Hikmetin iktizasına göre, hayır ve şerre kadir ve câmi' olarak dördüncü kısmı teşkil eden beşerin yaratılması da lâzımdır ki; beşerin şeheviye ve gazabiye kuvvetleri kuvve-i akliyesine münkad ve mağlub olursa, beşer mücahedesinden dolayı melaikeye tefevvuk eder. Aksi halde hayvanattan daha aşağı olur, çünki özrü yoktur.
+
+@@ 1653
+⟦A1: وَعَلَّمَ اٰدَمَ الْاَسْمَٓاءَ كُلَّهَا ثُمَّ عَرَضَهُمْ عَلَى الْمَلٰٓئِكَةِ فَقَالَ اَنْبِئُون۪ى بِاَسْمَٓاءِ هٰٓؤُلَٓاءِ اِنْ كُنْتُمْ صَادِق۪ينَ ٭ قَالُوا سُبْحَانَكَ لَا عِلْمَ لَنَٓا اِلَّا مَا عَلَّمْتَنَا اِنَّكَ اَنْتَ الْعَل۪يمُ الْحَك۪يم ٭ قَالَ يَٓا اٰدَمُ اَنْبِئْهُمْ بِاَسْمَٓائِهِمْ فَلَمَّٓا اَنْبَاَهُمْ بِاَسْمَٓائِهِمْ قَالَ اَلَمْ اَقُلْ لَكُمْ اِنّ۪ٓى اَعْلَمُ غَيْبَ السَّمٰوَاتِ وَالْاَرْضِ وَاَعْلَمُ مَا تُبْدُونَ وَمَا كُنْتُمْ تَكْتُمُونَ⟧ [Meali: Bakara Sûresi, 2:31-33.]
+~~ BENZER sozler:02636
+~~ KAYNAK: وَعَلَّمَ اٰدَمَ الْاَسْمَٓاءَ كُلَّهَا ثُمَّ عَرَضَهُمْ عَلَى الْمَلٰٓئِكَةِ فَقَالَ اَنْبِئُون۪ى بِاَسْمَٓاءِ هٰٓؤُلَٓاءِ اِنْ كُنْتُمْ صَادِق۪ينَ ٭ قَالُوا سُبْحَانَكَ لَا عِلْمَ لَنَٓا اِلَّا مَا عَلَّمْتَنَٓا اِنَّكَ اَنْتَ الْعَل۪يمُ الْحَك۪يمُ 
+~~ ÇEVİRİSİ: وَعَلَّمَ اٰدَمَ الْاَسْمَٓاءَ كُلَّهَا ثُمَّ عَرَضَهُمْ عَلَى الْمَلٰٓئِكَةِ فَقَالَ اَنْبِئُون۪ى بِاَسْمَٓاءِ هٰٓؤُلَٓاءِ اِنْ كُنْتُمْ صَادِق۪ينَ ٭ قَالُوا سُبْحَانَكَ لَا عِلْمَ لَنَٓا اِلَّا مَا عَلَّمْتَنَٓا اِنَّكَ اَنْتَ الْعَل۪يمُ الْحَك۪يمُ［「そしてかれは、アーダムにすべての名を教え給い、次いで、それらのものを天使たちに示して仰せになった、『もしおまえたちの言うことが真であるならば、これらのものの名をわれに告げよ』。彼らは申し上げた、『あなたに讃えあれ。あなたがわれらに教え給うたもののほかに、われらには何の知識もありません。まことにあなたこそ、全知にして英明なる御方であられます』」（雌牛章2:31-32）］
+
+@@ 1654
+Cenab-ı Hak, bütün eşyanın isimlerini Âdem'e (A.S.) öğretti. Sonra o eşyayı melaikeye göstererek dedi ki: "Eğer iddianızda sadık iseniz, bunların isimlerini bana söyleyiniz." Melaike dediler ki: "Seni her nekaisten tenzih ve bütün sıfât-ı kemaliye ile muttasıf olduğunu ikrar ederiz. Senin bize öğrettiğin ilimden başka bir ilmimiz yoktur, herşeyi bilici ve her kimseye liyakatına göre ilm ü irfan ihsan edici sensin." Cenab-ı Hak dedi ki: "Yâ Âdem! Bunların isimlerini onlara söyle." Vakta ki Âdem, isimlerini onlara söyledi. Cenab-ı Hak dedi ki: "Size demedim mi semavat ve Arz'ın gaybını bilirim ve sizin Âdem hakkında lisanla izhar ettiğinizi ve kalben gizlediğinizi bilirim."
+
+== 1655 (tekrar; ÇEVRİLMEYECEK) Mukaddeme
+   → 序論
+
+@@ 1656
+Bu talim-i esma mes'elesi ya Hazret-i Âdem Aleyhisselâm'ın melaikenin inkârlarına karşı mu'cizesi olup, melaikeyi inkârdan ikrara icbar etmiştir; yahut melaikenin, hilafetine itiraz ettikleri nev'-i beşerin hilafete liyakatını melaikeye kabul ettirmek için izhar ettiği bir mu'cizedir.
+
+@@ 1657
+Ey arkadaş! Herşeyin Kitab-ı Mübin'de mevcud olduğunu tasrih eden ⟦A1: وَلَا رَطْبٍ وَلَا يَابِسٍ اِلَّا ف۪ى كِتَابٍ مُب۪ينٍ⟧ [Meali: "Yaş ve kuru ne varsa ap açık bir kitapta yazılmıştır." Enâm Sûresi, 6:59.] âyet-i kerimesinin ⟦P207⟧ hükmüne göre: Kur'an-ı Kerim zahiren ve bâtınen, nassen ve delaleten, remzen ve işareten her zamanda vücuda gelmiş veya gelecek herşeyi ifade ediyor. Buna binaen gerek enbiyanın kıssa ve hikâyeleri, gerek mu'cizeleri hakkında Kur'an-ı Kerim'in işaratından fehmettiğime göre,
+
+@@ 1658
+{(Haşiye): Eğer müellifin, Tenzil'in nazmından çıkardığı letaifte şübhen varsa ben derim ki: İbn-ül Fârıd kitabından tefe'ül ederken şu beyit çıktı:
+
+@@ 1659
+⟦A1: كَاَنَّ كِرَامَ الْكَاتِب۪ينَ تَنَزَّلُوا عَلٰى قَلْبِه۪ وَحْيًا بِمَا ف۪ى صَح۪يفَةٍ⟧
+
+@@ 1660
+Habib} mu'cizat-ı enbiyadan iki gaye ve hikmet takib edilmiştir:
+
+== 1661 (tekrar; ÇEVRİLMEYECEK) Birincisi:
+   → 第一は、
+
+@@ 1662
+Nübüvvetlerini halka tasdik ve kabul ettirmektir.
+
+== 1663 (tekrar; ÇEVRİLMEYECEK) İkincisi:
+   → 第二は、
+
+@@ 1664
+Terakkiyat-ı maddiye için lâzım olan örnekleri nev'-i beşere göstererek, o mu'cizelerin benzerlerini meydana getirmek için nev'-i beşeri teşvik ve teşci' etmektir. Sanki Kur'an-ı Kerim, enbiyanın kıssa ve hikâyeleriyle terakkiyatın esaslarına, temellerine parmakla işaret ederek: "Ey beşer! Şu gördüğün mu'cizeler, bir takım örnek ve nümunelerdir. Telahuk-u efkârınızla, çalışmalarınızla şu örneklerin emsalini yapacaksınız." diye ihtar etmiştir. Evet mazi, istikbalin âyinesidir; istikbalde vücuda gelecek icadlar, mazide kurulan esas ve temeller üzerine bina edilir. Evet şu terakkiyat-ı hazıra tamamıyla dinlerden alınan işaretlerden, vecizelerden hasıl olan ilhamlar üzerine vücuda gelmişlerdir. Evet:
+
+@@ 1665
+1- İlk saat ve sefine, mu'cize eliyle beşere verilmiştir.
+
+@@ 1666
+2- Kâinatın ihtiva ettiği bütün nevi'lerin isimlerini, sıfatlarını, hâssalarını beyan zımnında; beşerin telahuk-u efkârıyla meydana gelen binlerce fünun sayesinde ⟦A1: وَ عَلَّمَ اٰدَمَ الْاَسْمَٓاءَ كُلَّهَا⟧ [Meali: "Allah, Âdeme bütün isimleri öğretti." Bakara Sûresi, 2:31.] âyetiyle işaret edilen Hazret-i Âdem'in mu'cizesine mazhar olmuştur.
+
+@@ 1667
+3- Bütün san'atların medarı olan demirin yumuşatılıp kullanılması sayesinde icad edilen bu kadar terakkiyatla nev'-i insan, ⟦A1: وَ اَلَنَّا لَهُ الْحَد۪يدَ⟧ [Meali: "Demiri de onun için yumuşattık." Sebe Sûresi, 34:10.] âyetiyle işaret edilen Hazret-i Davud'un mu'cizesine mazhardır.
+
+@@ 1668
+4- Yine telahuk-u efkâr ile, tayyare gibi icad edilen terakkiyat-ı havaiye sayesinde nev'-i beşer, ⟦A1: غُدُوُّهَا شَهْرٌ وَ رَوَاحُهَا شَهْرٌ⟧ [Meali: "Süleymana da, sabah gidişi bir aylık, akşam gidişi de bir aylık mesafe olan rüzgârı verdik, ve onun için erimiş bakırı da kaynağından sel gibi akıttık." Sebe Sûresi, 34:12.] âyetiyle ⟦P208⟧ sür'ati beyan edilen Hazret-i Süleyman'ın mu'cizesine yaklaşıyor.
+
+@@ 1669
+5- Kıraç ve kumlu yerlerden suları çıkartan santrafüj âleti, ⟦A1: اَنِ اضْرِبْ بِعَصَاكَ الْحَجَرَ⟧ [Meali: "Mûsâya ‘Âsânı taşa vur dedik. Derhal (taştan) on iki pınar su aktı." Bakara Sûresi, 2:60.] âyetiyle işaret edilen Hazret-i Musa'nın (A.S.) asâsından ders almıştır.
+
+@@ 1670
+6- Tecrübeler sayesinde ve telahuk-u efkâr ile husule gelen terakkiyat-ı tıbbiye, Hazret-i İsa'nın (A.S.) mu'cizesinin ilhamatındandır. Hakikaten şu mu'cizeler ile bu terakkiyat arasında pek büyük münasebet ve muvafakat vardır. Evet dikkat eden adam, bilâ-tereddüd o mu'cizeler bu terakkiyata birer mikyas ve nümunelerdir diye hükmeder. Ve keza ⟦A1: يَا نَارُ كُون۪ى بَرْدًا وَ سَلَامًا⟧ [Meali: "Ey ateş, serin ve selâmetli ol." Enbiyâ Sûresi, 21:69.] âyet-i kerimesinin delaletine göre, Hazret-i İbrahim ateşe atıldığı zaman, ateşin harareti bürudete inkılab etmesi; beşerin keşfettiği yakıcı olmayan mertebe-i nâriyeye örnek ve me'hazdir.
+
+@@ 1671
+7- ⟦A1: لَوْلَٓا اَنْ رَاٰ بُرْهَانَ رَبِّه۪⟧ [Meali: "Eğer Rabbinin delilini görmeseydi." Yûsuf Sûresi, 12:24.] âyet-i kerimesinin -bir kavle göre- işaret ettiği gibi, Hazret-i Yusuf'un (A.S.) Ken'an'da bulunan babasının timsalini görür görmez Zeliha'dan geri çekilmesi; ve kervanları Mısır'dan avdet ettiğinde Hazret-i Ya'kub'un ⟦A2: اِنّ۪ى لَاَجِدُ ر۪يحَ يُوسُفَ⟧ [Meali: Yûsuf Sûresi, 12:94.] yani "Ben Yusuf'un kokusunu alıyorum" demesi; ve bir ifritin Hazret-i Süleyman'a "Gözünü açıp yummazdan evvel Belkıs'ın tahtını getiririm" demesine işaret eden ⟦A3: اَنَا اٰت۪يكَ بِه۪ قَبْلَ اَنْ يَرْتَدَّ اِلَيْكَ طَرْفُكَ⟧ [Meali: "Sen daha gözünü açıp kapamadan ben onu sana getiririm." Neml Sûresi, 27:40.] âyet-i kerimesi; pek uzak mesafelerden celb-i savt, suret vesaire gibi beşerin keşfettiği veya edeceği icadata nümune ve me'hazdirler.
+
+@@ 1672
+8- Hazret-i Süleyman'a kuş dilini öğrettik manasında ⟦A1: عُلِّمْنَا مَنْطِقَ الطَّيْرِ⟧ [Meali: "Bize kuşların dili öğretildi." Neml Sûresi, 27:16.] olan âyet-i kerime; beşerin keşfiyatından radyo, papağan, güvercin gibi âlât ve hayvanların konuşmalarına ve mühim işlerde kullanılmasına me'hazdir. Ve hâkeza beşerin henüz keşfedemediği ⟦P209⟧ çok mu'cizeler vardır, istikbalde yavaş yavaş keşfine muvaffak olur.
+
+@@ 1673
+Bu âyetin nazmında dahi, emsali gibi üç vecih vardır:
+
+== 1674 (tekrar; ÇEVRİLMEYECEK) Birinci Vecih:
+   → 第一の側面
+
+@@ 1675
+Evvelki âyetle irtibatıdır. Şöyle ki:
+
+@@ 1676
+1- İnsanın hilkati hakkında melaikenin itirazlarına, evvelki âyette umumî, fehmi kolay, ikna' edici bir cevab verilmiştir. Bu âyetle, avam ve havassı ikna' eden tafsilâtlı bir cevab verilmiştir.
+
+@@ 1677
+2- Evvelki âyette, beşerin hilafet mes'elesi tasrih edilmiştir; bu âyette ise, nev'-i beşerin melaikeye karşı gösterdiği mu'cize ile, dava-yı hilafeti isbat edilmiştir.
+
+@@ 1678
+3- Evvelki âyette, beşerin melaikeye tereccuh etmesine işaret edilmiştir; bu âyette, tereccuhunun illetine işaret edilmiştir.
+
+@@ 1679
+4- Beşerin Arz'da hilafet-i kübraya mazhar olmasına evvelki âyetle delalet edilmiştir; burada ise, bütün tecelliyata mazhar bir nüsha-i câmia olarak gösterilmiştir. Bu da, ayrı ayrı istidadlara mâlik ve ilim ve istifadelerinin yolları çok olduğundandır. Evet beşer, zahir ve bâtın havâs ve duygularıyla, bilhâssa derinliğine nihayet olmayan vicdanıyla kâinatı ihata etmiş bir kabiliyettedir.
+
+== 1680 (tekrar; ÇEVRİLMEYECEK) İkinci Vecih:
+   → 第二の側面
+
+@@ 1681
+Cümlelerin birbiriyle irtibatlarıdır. Şöyle ki:
+
+@@ 1682
+⟦A1: وَعَلَّمَ اٰدَمَ الْاَسْمَٓاءَ⟧ [Meali: "Allah, Âdeme bütün isimleri öğretti." Bakara Sûresi, 2:31.] cümlesi, ⟦A2: اِنّ۪ٓى اَعْلَمُ مَا لَا تَعْلَمُونَ⟧ [Meali: "Şüphesiz ki ben sizin bilmediklerinizi bilirim." Bakara Sûresi, 2:29] cümlesinin mazmununu tahkik ve icmalini tafsil ve ibhamını tefsirdir. Ve keza Cenab-ı Hakk'ın Arz'ında beşerin halife olması, Allah'ın hükümlerini icra ve kanunlarını tatbik etmesi içindir. Bu ise, tam bir ilme mütevakkıftır. Ve keza birinci âyette kelâmın sevkiyatı iktizasınca şöyle bir takdir olacaktır: Âdem'i halketti, tesviye etti, cesedine nefh-i ruh etti, terbiye etti, sonra esmayı talim etti ve hilafete namzed kıldı. Sonra vakta ki Âdem'i melaikeye tercih etmekle rüchan mes'elesinde ve hilafet istihkakında ilm-i esma ile mümtaz kıldı; makamın iktizası üzerine, eşyayı melaikeye arz ve onlardan muarazayı taleb etti; sonra melaike aczlerini hissetmekle Cenab-ı Hakk'ın hikmetini ikrar ettiler. Kur'an-ı Kerim buna işareten, ⟦A3: ثُمَّ عَرَضَهُمْ عَلَى الْمَلٰٓئِكَةِ فَقَالَ اَنْبِئُون۪ى بِاَسْمَٓاءِ هٰٓؤُلَٓاءِ اِنْ كُنْتُمْ صَادِق۪ينَ⟧ [Meali: "Sonra Allah bütün varlıkları melâikeye göstererek dedi ki: ‘Eğer iddianızda sadık iseniz, bunların isimlerini bana söyleyiniz." Bakara Sûresi,] dedikten sonra,
+
+@@ 1683
+⟦A1: قَالُوا⟧ [Meali: Dediler ki.]
+
+@@ 1684
+: Evvelce iblisin enaniyet ve kibrine kanarak yaptıkları istifsardan pişman olarak, ⟦A1: سُبْحَانَكَ لَا عِلْمَ لَنَٓا اِلَّا مَا عَلَّمْتَنَٓا اِنَّكَ اَنْتَ الْعَل۪يمُ الْحَك۪يمُ⟧ [Meali: "Seni her türlü noksandan tenzih ederiz. Senin bize öğrettiğinden başka bilgimiz yoktur. Muhakkak ki Sen, ilmi ve hikmeti herşeyi kuşatan Alîm-i Hakîmsin." Bakara Sûresi, 2:32.] dediler. Sonra vakta ki istidadlarının adem-i câmiiyetinden dolayı melaikenin aczi zahir oldu; makamın iktizası üzerine Âdem'in iktidarının beyanı îcab etti ki, muaraza tamam olsun. Bunun için, ⟦A2: قَالَ يَٓا اٰدَمُ اَنْبِئْهُمْ بِاَسْمَٓائِهِمْ⟧ [Meali: "Cenab-ı Hak dedi ki: ‘Ya Âdem! Bunların isimlerini onlara söyle." Bakara Sûresi, 2:33.] hitabıyla Âdem'e ferman etti. Sonra vakta ki mes'ele tebeyyün etti ve hikmetin sırrı zahir oldu; geçen cevab-ı icmalînin bu tafsilâta netice kılınması makamın iktizasından olduğuna binaen, ⟦A3: قَالَ اَلَمْ اَقُلْ لَكُمْ اِنّ۪ٓى اَعْلَمُ غَيْبَ السَّمٰوَاتِ وَالْاَرْضِ وَاَعْلَمُ مَا تُبْدُونَ وَمَا كُنْتُمْ تَكْتُمُونَ⟧ [Meali: "Cenab-ı Hak dedi ki: ‘Size demedim mi semavat ve arzın gaybını bilirim ve sizin izhar ettiğinizi ve gizlediğinizi bilirim." Bakara Sûresi, 2:33.] yani "Sizin ketmettiğiniz şeyi bilirim."
+
+@@ 1685
+Şu mukavele ve mükâlemeden anlaşılıyor ki; iblisin enaniyeti, kibri, melaikeye sirayet etmiştir ve yaptıkları istifsara, bir taifenin itirazı da karışmıştır.
+
+== 1686 (tekrar; ÇEVRİLMEYECEK) Üçüncü Vecih:
+   → 第三の側面
+
+@@ 1687
+Cümlelerin heyet ve nükteleri:
+
+@@ 1688
+⟦A1: وَ عَلَّمَ اٰدَمَ الْاَسْمَٓاءَ كُلَّهَا⟧ [Meali: "Allah, Âdeme bütün isimleri öğretti." Bakara Sûresi, 2:31.]
+
+@@ 1689
+Yani: Cenab-ı Hak Âdem'i (A.S.) bütün kemalâtın mebadisini tazammun eden âlî bir fıtratla tasvir etmiştir ve bütün maâlînin tohumlarına mezraa olarak yüksek bir istidad ile halketmiştir ve mevcudatı ihata eden ulvî bir vicdan ve ihatalı on duygu ile teçhiz etmiştir; ve bu üç meziyet sayesinde, bütün hakaik-i eşyayı öğretmeye hazırlamıştır, sonra bütün esmayı kendisine öğretmiştir. Demek bu cümlenin evvelindeki "vav", şu mukadder olan üç cümleye işarettir.
+
+@@ 1690
+⟦A1: عَلَّمَ⟧ [Meali: Öğretti.]
+
+@@ 1691
+: Bu kelimenin ihtiyar edilmesi, ilmin ulüvv-ü kadrine ve kadrinin yüksek derecesine ve hilafete mihver olduğuna işarettir. Ve keza esmanın tevkifine, yani Şâri' tarafından bildirilmiş olduğuna remizdir. Zâten esma ile müsemmeyat arasında takib edilen münasebat-ı vaz'iye, ⟦P211⟧ bunu teyid ediyor. Ve keza mu'cizenin vasıtasız Allah'ın fiili olduğuna îmadır. Fakat felasifeye göre hârikalar, ervah-ı hârikanın fiilidir.
+
+@@ 1692
+⟦A1: اٰدَمَ⟧
+
+@@ 1693
+: Hilafeti irade edilen ve Âdem ismiyle tesmiye edilen Küre-i Arz'ın sahibi şahs-ı ma'huddur. İsminin tasrihi, teşrif ve teşhiri içindir.
+
+@@ 1694
+⟦A1: الْاَسْمَٓاءَ⟧ [Meali: İsimler.]
+
+@@ 1695
+: İsim ve sıfat ve hâsiyet gibi eşyayı birbirinden ayırıp temyiz ve tayin eden alâmet ve nişanlardır; yahut insanlar arasında münkasım olan lügatlardır.
+
+@@ 1696
+⟦A1: عَرَضَهُمْ⟧ [Meali: Onlara arzetti, sundu.]
+
+@@ 1697
+: Arzedilen eşya olduğu halde zamirin esmaya rücuundan; ismin ayn-ı müsemma olduğuna kail olan Ehl-i Sünnet'in mezhebine işarettir.
+
+@@ 1698
+⟦A1: كُلَّهَا⟧ [Meali: Hepsini, tamamını.]
+
+@@ 1699
+: Âdem'in melaikeden cihet-i imtiyazı ve melaikenin muarazadan sebeb ve medar-ı aczi, esmanın heyet-i mecmuası olduğuna işarettir. Yoksa esmanın bir kısmını, belki kısm-ı a'zamını melekler de bilirler.
+
+@@ 1700
+⟦A1: ثُمَّ عَرَضَهُمْ عَلَى الْمَلٰٓئِكَةِ فَقَالَ اَنْبِئُون۪ى بِاَسْمَٓاءِ هٰٓؤُلَٓاءِ اِنْ كُنْتُمْ صَادِق۪ينَ⟧ [Meali: "Sonra Allah bütün varlıkları melâikeye göstererek dedi ki: ‘Eğer iddianızda sadık iseniz, bunların isimlerini bana söyleyiniz." Bakara Sûresi,]
+~~ BENZER sozler:02636
+~~ KAYNAK: وَعَلَّمَ اٰدَمَ الْاَسْمَٓاءَ كُلَّهَا ثُمَّ عَرَضَهُمْ عَلَى الْمَلٰٓئِكَةِ فَقَالَ اَنْبِئُون۪ى بِاَسْمَٓاءِ هٰٓؤُلَٓاءِ اِنْ كُنْتُمْ صَادِق۪ينَ ٭ قَالُوا سُبْحَانَكَ لَا عِلْمَ لَنَٓا اِلَّا مَا عَلَّمْتَنَٓا اِنَّكَ اَنْتَ الْعَل۪يمُ الْحَك۪يمُ 
+~~ ÇEVİRİSİ: وَعَلَّمَ اٰدَمَ الْاَسْمَٓاءَ كُلَّهَا ثُمَّ عَرَضَهُمْ عَلَى الْمَلٰٓئِكَةِ فَقَالَ اَنْبِئُون۪ى بِاَسْمَٓاءِ هٰٓؤُلَٓاءِ اِنْ كُنْتُمْ صَادِق۪ينَ ٭ قَالُوا سُبْحَانَكَ لَا عِلْمَ لَنَٓا اِلَّا مَا عَلَّمْتَنَٓا اِنَّكَ اَنْتَ الْعَل۪يمُ الْحَك۪يمُ［「そしてかれは、アーダムにすべての名を教え給い、次いで、それらのものを天使たちに示して仰せになった、『もしおまえたちの言うことが真であるならば、これらのものの名をわれに告げよ』。彼らは申し上げた、『あなたに讃えあれ。あなたがわれらに教え給うたもののほかに、われらには何の知識もありません。まことにあなたこそ、全知にして英明なる御方であられます』」（雌牛章2:31-32）］
+
+== 1701 (tekrar; ÇEVRİLMEYECEK) ثُمَّ 
+
+@@ 1702
+: Terahi ve bu'd-u mesafeyi ifade ettiği cihetle, şöyle bir takdire işarettir:
+
+@@ 1703
+⟦A1: هُوَ اَكْرَمُ مِنْكُمْ وَ اَحَقُّ بِالْخِلَافَةِ⟧
+
+@@ 1704
+Yani: Âdem, sizden daha kerim ve hilafete daha müstehak ve lâyıktır.
+
+== 1705 (tekrar; ÇEVRİLMEYECEK) عَرَضَهُمْ 
+
+@@ 1706
+: Müşterilere gösterilmek üzere kumaş toplarının açılıp arzedildiği gibi, eşyanın enva'ı da bastedilerek enzar-ı melaikeye gösterilmiştir. Bu tabirden şöyle bir işaret çıkıyor ki: Mevcudat, müdrik ve âlimin malıdır. İlim ile alır, isimle ahzeder, suretlerinin temessülüyle temellük eder.
+
+@@ 1707
+⟦A1: هُمْ⟧ [Meali: Onlar] , müzekker ve âkıllar cemaatinden kinayedir. Burada müzekkerin müennese ve âkılın gayr-ı âkıla taglib ve teşmiliyle, ⟦P212⟧ mecazen enva'-ı eşyaya irca' edilmiştir. Bu itibarla, ⟦A2: هُمْ⟧ [Meali: Onlar] kelimesinde bir mecaz, iki taglib vardır. Bu mecaz ile o taglibleri icbar eden esbab, ⟦A3: عَرَضَ⟧ [Meali: Arzetti, sundu.] kelimesinin işaret ettiği üslûbdur. Çünki melaikeye enva'-ı eşyanın arzı, manevî bir resm-i geçit manzarasını andırıyor. Malûm ya, resm-i geçitleri yapan, müzekker ve âkıl insanlardır. Bunun için, burada iki taglibe ve dolayısıyla bir mecaza mecburiyet hasıl olmuştur.
+
+== 1708 (tekrar; ÇEVRİLMEYECEK) عَلٰى 
+
+@@ 1709
+: Arzedilenin levh-i a'lâda nakşedilen suretler olduğuna işarettir.
+
+== 1710 (tekrar; ÇEVRİLMEYECEK) سُبْحَانَكَ لَا عِلْمَ لَنَٓا اِلَّا مَا عَلَّمْتَنَٓا اِنَّكَ اَنْتَ الْعَل۪يمُ الْحَك۪يمُ 
+   → سُبْحَانَكَ لَا عِلْمَ لَنَٓا اِلَّا مَا عَلَّمْتَنَٓا اِنَّكَ اَنْتَ الْعَل۪يمُ الْحَك۪يمُ［「あなたに讃えあれ。あなたがわれらに教え給うたもののほか…
+
+== 1711 (tekrar; ÇEVRİLMEYECEK) وَ اٰخِرُ دَعْوٰيهُمْ اَنِ الْحَمْدُ لِلّٰهِ رَبِّ الْعَالَم۪ينَ 
+   → وَ اٰخِرُ دَعْوٰيهُمْ اَنِ الْحَمْدُ لِلّٰهِ رَبِّ الْعَالَم۪ينَ［「そして彼らの祈りの結びは、『称讃は、万有の主アッラーに属す』である」（ユーヌス章10:10）］
+
+@@ 1712
+{(Haşiye): İntihabım olmayarak, ihtiyarsız bir tarzda, âdeta umum Sözlerin ve Mektubların âhirlerinde şu âyet ⟦A1: سُبْحَانَكَ لَا عِلْمَ لَنَٓا اِلَّا مَا عَلَّمْتَنَٓا اِنَّكَ اَنْتَ الْعَل۪يمُ الْحَك۪يمُ⟧ [Meali: "Seni her türlü noksandan tenzih ederiz. Senin bize öğrettiğinden başka bilgimiz yoktur. Muhakkak ki Sen, ilmi ve hikmeti herşeyi kuşatan Alîm-i Hakîmsin." Bakara Sûresi, 2:32.] bana söylettirilmiş. Şimdi anladım ki; tefsirim de, şu âyet ile hitam buluyor. Demek inşâallah bütün Sözler, hakikî bir tefsir ve şu âyetin bahrinden birer cedveldir. En-nihayet yine o denize dökülüyorlar. Şu tefsirin hitamında, güya her Söz manen şu âyetten başlıyor. Demek o zamandan beri yirmi senedir daha şu âyeti tefsir ediyorum; bitiremedim ki tefsirin ikinci cildini yazayım. Said Nursî
+
+@@ 1713
+Allah'ın avn ü inayetiyle ümidimin, iktidarımın fevkinde şu tercümeyi iyi kötü yaptım; noksanları çoktur, müellifçe ıslahları lâzımdır. Zâten onun himmetiyle bu kadarını ancak yapabildim. Yoksa nazm-ı Kur'andaki îcazlı olan i'cazı, kısa ve veciz olarak beyan eden bu tefsiri sönük, kör bir fikirle tercüme etmek, Abdülmecid'in işi değildir. Yine onun fart-ı şefkatinden himmeti yetişti, ikmaline muvaffak oldum. Müellifin küçük kardeşi ve Nur talebesi Abdülmecid}
+
+## Sonraki bağlam (çevrilmeyecek)
+Ecnebi feylesofların Kur'an'ı tasdiklerine dair şehadetleri
+(Bu feylesofların Kur'an hakkındaki senalarının bir hülâsası Küçük Tarihçe-i Hayat'ta ve Nur Çeşmesi Mecmuası'nda yazılmıştır.)
